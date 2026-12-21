@@ -79,6 +79,9 @@ enum class PadControlKind {
      * 兩個控件會把命中框互相擠掉，而使用者要的其實是「這一塊現在是什麼」。
      */
     STICK_DPAD_TOGGLE,
+
+    /** Tombol tambahan / kombinasi: menekan beberapa tombol sekaligus (lihat params.comboMask). */
+    COMBO,
     ;
 
     /** 對應的按鍵位元；沒有直接對應的回 0。 */
@@ -161,6 +164,15 @@ data class PadControlParams(
 
     /** [PadControlKind.STICK_DPAD_TOGGLE] 在搖桿模式驅動左或右搖桿。 */
     val toggleSide: PadStickSide = PadStickSide.LEFT,
+
+    /** Khusus COMBO: gabungan bit tombol yang ditekan sekaligus. */
+    val comboMask: Int = 0,
+
+    /** Khusus COMBO: teks di tombol, misalnya "L1+R1". */
+    val comboLabel: String = "",
+
+    /** Khusus COMBO: id unik untuk menyimpan gambar kustomnya. */
+    val comboId: String = "",
 ) {
     /** 夾到合法範圍；解析外部 JSON 後一律走一次。 */
     fun sanitized(): PadControlParams = copy(
@@ -301,3 +313,11 @@ fun PadControlSpec.containsPoint(x: Float, y: Float, width: Float, height: Float
     val dy = (y - box.centerY) / box.halfHeight
     return if (kind.isRound) dx * dx + dy * dy <= 1f else dx in -1f..1f && dy in -1f..1f
 }
+
+/** Bit tombol yang dikirim saat kontrol ini ditekan; COMBO memakai comboMask. */
+val PadControlSpec.effectiveMask: Int
+    get() = if (kind == PadControlKind.COMBO) params.comboMask else kind.buttonMask
+
+/** Kunci penyimpanan gambar kustom: satu per jenis tombol, atau satu per tombol COMBO. */
+val PadControlSpec.skinKey: String
+    get() = if (kind == PadControlKind.COMBO) "COMBO_" + params.comboId else kind.name
