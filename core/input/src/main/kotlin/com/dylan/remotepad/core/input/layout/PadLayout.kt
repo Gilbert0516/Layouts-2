@@ -321,3 +321,51 @@ val PadControlSpec.effectiveMask: Int
 /** Kunci penyimpanan gambar kustom: satu per jenis tombol, atau satu per tombol COMBO. */
 val PadControlSpec.skinKey: String
     get() = if (kind == PadControlKind.COMBO) "COMBO_" + params.comboId else kind.name
+
+/** Satu dari 4 tombol arah hasil pemisahan D-pad. Id tetap supaya gambar kustomnya sama di semua layout. */
+private class DpadPart(val id: String, val label: String, val mask: Int, val dx: Float, val dy: Float)
+
+private val dpadParts: List<DpadPart> = listOf(
+    DpadPart("dpad_up", "\u2191", ControllerButton.DPAD_UP, 0f, -1f),
+    DpadPart("dpad_down", "\u2193", ControllerButton.DPAD_DOWN, 0f, 1f),
+    DpadPart("dpad_left", "\u2190", ControllerButton.DPAD_LEFT, -1f, 0f),
+    DpadPart("dpad_right", "\u2192", ControllerButton.DPAD_RIGHT, 1f, 0f),
+)
+
+/** Jarak pusat tombol arah dari pusat D-pad (x sisi D-pad). */
+private const val SEPARATED_DPAD_OFFSET: Float = 0.34f
+
+/** Diameter tombol arah (x sisi D-pad). */
+private const val SEPARATED_DPAD_BUTTON: Float = 0.32f
+
+/**
+ * Memecah satu kontrol DPAD (palang) menjadi 4 tombol bulat yang berdiri sendiri
+ * (atas, bawah, kiri, kanan). Kontrol selain DPAD dikembalikan apa adanya.
+ *
+ * [canvasWidth] dan [canvasHeight] dalam piksel dipakai untuk mengubah jarak piksel ke rasio layar.
+ */
+fun PadControlSpec.separatedDpad(canvasWidth: Float, canvasHeight: Float): List<PadControlSpec> {
+    if (kind != PadControlKind.DPAD) return listOf(this)
+    val w = if (canvasWidth > 0f) canvasWidth else 1920f
+    val h = if (canvasHeight > 0f) canvasHeight else 1080f
+    val offsetPx = SEPARATED_DPAD_OFFSET * size * min(w, h)
+    return dpadParts.map { part ->
+        PadControlSpec(
+            kind = PadControlKind.COMBO,
+            centerX = centerX + part.dx * offsetPx / w,
+            centerY = centerY + part.dy * offsetPx / h,
+            size = (size * SEPARATED_DPAD_BUTTON).coerceAtLeast(PadControlSpec.MIN_SIZE),
+            opacity = opacity,
+            visible = visible,
+            params = PadControlParams(comboMask = part.mask, comboLabel = part.label, comboId = part.id),
+        )
+    }
+}
+
+/** Seluruh D-pad di layout ini dipecah jadi 4 tombol terpisah (dipakai untuk layout bawaan). */
+fun PadLayout.withSeparatedDpad(): PadLayout {
+    val portrait = orientation == PadOrientation.PORTRAIT
+    val w = if (portrait) 1080f else 1920f
+    val h = if (portrait) 1920f else 1080f
+    return copy(controls = controls.flatMap { it.separatedDpad(w, h) })
+}
