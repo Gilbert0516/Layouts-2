@@ -5,6 +5,9 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.dylan.remotepad.core.data.repo.PadLayoutRepository
 import com.dylan.remotepad.core.input.layout.BuiltInLayouts
+import com.dylan.remotepad.core.input.layout.PadControlKind
+import com.dylan.remotepad.core.input.layout.PadControlParams
+import com.dylan.remotepad.core.input.layout.PadControlSpec
 import com.dylan.remotepad.core.input.layout.PadLayout
 import com.dylan.remotepad.core.input.layout.PadLayoutJson
 import com.dylan.remotepad.core.input.layout.PadOrientation
@@ -42,6 +45,7 @@ data class EditorUiState(
     /** 使用者手動換過邊之後就不再自動跟著選取跑。 */
     val panelPinned: Boolean = false,
     val dragging: Boolean = false,
+    val comboDialogOpen: Boolean = false,
 )
 
 /** 面板停靠的一側；START／END 交給 UI 依語系方向解讀。 */
@@ -154,6 +158,45 @@ class LayoutEditorViewModel @Inject constructor(
 
     private fun fork(layout: PadLayout, state: EditorUiState): PadLayout =
         EditorLogic.forkIfBuiltIn(layout, state.isBuiltIn, "user.${UUID.randomUUID()}", COPY_SUFFIX)
+
+    fun setComboDialogOpen(open: Boolean) = _uiState.update { it.copy(comboDialogOpen = open) }
+
+    /** Tambah tombol baru (satu tombol = tombol tambahan, beberapa = kombinasi) di tengah layar. */
+    fun addCombo(mask: Int, label: String) {
+        val layout = _uiState.value.layout ?: return
+        if (mask == 0) return
+        val spec = PadControlSpec(
+            kind = PadControlKind.COMBO,
+            centerX = 0.5f,
+            centerY = 0.5f,
+            size = 0.12f,
+            params = PadControlParams(
+                comboMask = mask,
+                comboLabel = label,
+                comboId = UUID.randomUUID().toString().replace("-", "").take(8),
+            ),
+        )
+        val edited = layout.copy(controls = layout.controls + spec)
+        _uiState.update {
+            it.copy(
+                layout = fork(edited, it),
+                isBuiltIn = false,
+                dirty = true,
+                selectedIndex = edited.controls.lastIndex,
+                comboDialogOpen = false,
+            )
+        }
+    }
+
+    /** Hapus tombol terpilih; hanya tombol COMBO yang boleh dihapus. */
+    fun removeSelected() {
+        val state = _uiState.value
+        val layout = state.layout ?: return
+        val index = state.selectedIndex ?: return
+        if (layout.controls.getOrNull(index)?.kind != PadControlKind.COMBO) return
+        val edited = layout.copy(controls = layout.controls.filterIndexed { i, _ -> i != index })
+        _uiState.update { it.copy(layout = fork(edited, it), isBuiltIn = false, dirty = true, selectedIndex = null) }
+    }
 
     fun setPresetMenuOpen(open: Boolean) = _uiState.update { it.copy(presetMenuOpen = open) }
 
