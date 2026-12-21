@@ -452,6 +452,11 @@ private fun EditorPanel(
                 )
             }
         }
+        SettingRow(
+            title = "+ Tambah tombol",
+            subtitle = "Tombol tambahan atau kombinasi",
+            onClick = onAddCombo,
+        )
         SectionLabel(text = stringResource(R.string.editor_section_control))
         if (selected == null) {
             Text(
@@ -493,11 +498,6 @@ private fun EditorPanel(
         }
 
         SectionLabel(text = stringResource(R.string.editor_section_layout))
-        SettingRow(
-            title = "Tambah tombol",
-            subtitle = "Tombol tambahan atau kombinasi",
-            onClick = onAddCombo,
-        )
         SettingRow(title = stringResource(R.string.editor_presets), onClick = onPresetMenu)
         SettingRow(title = stringResource(R.string.editor_export), subtitle = stringResource(R.string.editor_export_subtitle), onClick = onExport)
         SettingRow(title = stringResource(R.string.editor_import), subtitle = stringResource(R.string.editor_import_subtitle), onClick = onImport)
