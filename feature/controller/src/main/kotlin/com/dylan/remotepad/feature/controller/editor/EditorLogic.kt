@@ -1,9 +1,11 @@
 package com.dylan.remotepad.feature.controller.editor
 
+import com.dylan.remotepad.core.input.layout.PadControlKind
 import com.dylan.remotepad.core.input.layout.PadControlSpec
 import com.dylan.remotepad.core.input.layout.PadLayout
 import com.dylan.remotepad.core.input.layout.PadOrientation
 import com.dylan.remotepad.core.input.layout.boxIn
+import com.dylan.remotepad.core.input.layout.StickMode
 import com.dylan.remotepad.core.input.layout.containsPoint
 
 /** 安全區（畫布 0..1 比例）：挖孔與手勢區以外的範圍（05 §9 佈局編輯器）。 */
@@ -20,7 +22,12 @@ object EditorLogic {
     fun hitTest(layout: PadLayout, x: Float, y: Float, width: Float, height: Float): Int? {
         for (index in layout.controls.indices.reversed()) {
             val spec = layout.controls[index]
-            if (spec.containsPoint(x, y, width, height)) return index
+            if (!spec.isSwipeZone && spec.containsPoint(x, y, width, height)) return index
+        }
+        // Area SWIPE digambar di lapisan paling belakang, jadi baru dipilih bila tidak ada kontrol lain di titik itu.
+        for (index in layout.controls.indices.reversed()) {
+            val spec = layout.controls[index]
+            if (spec.isSwipeZone && spec.containsPoint(x, y, width, height)) return index
         }
         return null
     }
@@ -51,8 +58,64 @@ object EditorLogic {
         return clampIntoSafeArea(resized, safe, width, height)
     }
 
+    /** Area SWIPE boleh sampai 0.0 (tak terlihat tapi tetap aktif); kontrol lain minimal [PadControlSpec.MIN_OPACITY]. */
     fun setOpacity(spec: PadControlSpec, opacity: Float): PadControlSpec =
-        spec.copy(opacity = opacity.coerceIn(PadControlSpec.MIN_OPACITY, 1f))
+        spec.copy(opacity = opacity.coerceIn(spec.minOpacity, 1f))
+
+    /**
+     * Ganti stickMode STICK_RIGHT (FIXED / FOLLOW / SWIPE). Kontrol lain tidak diubah.
+     * Keluar dari SWIPE dengan opacity 0.0 menaikkan opacity ke minimum kontrol biasa.
+     */
+    fun setStickMode(spec: PadControlSpec, mode: StickMode): PadControlSpec {
+        if (spec.kind != PadControlKind.STICK_RIGHT) return spec
+        val updated = spec.copy(params = spec.params.copy(stickMode = mode))
+        return updated.copy(opacity = updated.opacity.coerceAtLeast(updated.minOpacity))
+    }
+
+    fun setSensitivity(spec: PadControlSpec, value: Float): PadControlSpec =
+        spec.copy(params = spec.params.copy(sensitivity = value.coerceIn(MIN_SENSITIVITY, MAX_SENSITIVITY)))
+
+    fun setDeadZone(spec: PadControlSpec, value: Float): PadControlSpec =
+        spec.copy(params = spec.params.copy(deadZone = value.coerceIn(0f, MAX_DEAD_ZONE)))
+
+    /**
+     * Atur ukuran area SWIPE lewat widthRatio / heightRatio (0 = pakai ukuran bawaan), lalu
+     * dorong kembali ke dalam safe area.
+     */
+    fun setSwipeArea(
+        spec: PadControlSpec,
+        widthRatio: Float,
+        heightRatio: Float,
+        safe: SafeArea,
+        width: Float,
+        height: Float,
+    ): PadControlSpec {
+        if (!spec.isSwipeZone) return spec
+        val resized = spec.copy(
+            params = spec.params.copy(
+                widthRatio = areaRatio(widthRatio),
+                heightRatio = areaRatio(heightRatio),
+            ),
+        )
+        return clampIntoSafeArea(resized, safe, width, height)
+    }
+
+    /**
+     * Pindahkan area SWIPE ke separuh kanan layar dengan ukuran bawaan (ratio 0), lalu
+     * dorong ke dalam safe area. Pada layar landscape 16:9 hasilnya kira-kira menutup separuh kanan.
+     */
+    fun swipeFillRightHalf(spec: PadControlSpec, safe: SafeArea, width: Float, height: Float): PadControlSpec {
+        if (!spec.isSwipeZone) return spec
+        val filled = spec.copy(
+            centerX = 0.75f,
+            centerY = 0.5f,
+            size = SWIPE_FILL_SIZE,
+            params = spec.params.copy(widthRatio = 0f, heightRatio = 0f),
+        )
+        return clampIntoSafeArea(filled, safe, width, height)
+    }
+
+    private fun areaRatio(value: Float): Float = if (value <= 0f) 0f else value.coerceIn(MIN_AREA_RATIO, MAX_AREA_RATIO)
 
     /** 使用者佈局的 id 與名稱：內建佈局不能被覆寫，編輯時複製一份。 */
     fun forkIfBuiltIn(layout: PadLayout, builtIn: Boolean, newId: String, copySuffix: String): PadLayout =
@@ -70,4 +133,11 @@ object EditorLogic {
 
     /** 05 §6：手柄面鍵可放大到 96dp；以短邊比例表示的上限。 */
     const val MAX_EDIT_SIZE: Float = 0.6f
+
+    const val MIN_SENSITIVITY: Float = 0.25f
+    const val MAX_SENSITIVITY: Float = 5f
+    const val MAX_DEAD_ZONE: Float = 0.5f
+    const val MIN_AREA_RATIO: Float = 0.3f
+    const val SWIPE_FILL_SIZE: Float = 0.5f
+    const val MAX_AREA_RATIO: Float = 4f
 }
