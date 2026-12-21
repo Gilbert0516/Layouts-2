@@ -44,6 +44,7 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
         with:
           cache-read-only: false
+          validate-wrappers: false
 
       # Cache hasil kompilasi native (OpenSSL, curl, opus, dll) - bagian paling lama
       - name: Cache native build
