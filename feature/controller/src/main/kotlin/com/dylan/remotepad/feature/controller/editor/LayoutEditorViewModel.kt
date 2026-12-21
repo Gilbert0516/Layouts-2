@@ -11,6 +11,7 @@ import com.dylan.remotepad.core.input.layout.PadControlSpec
 import com.dylan.remotepad.core.input.layout.PadLayout
 import com.dylan.remotepad.core.input.layout.PadLayoutJson
 import com.dylan.remotepad.core.input.layout.PadOrientation
+import com.dylan.remotepad.core.input.layout.StickMode
 import com.dylan.remotepad.core.input.layout.separatedDpad
 import com.dylan.remotepad.core.input.layout.toPadLayout
 import com.dylan.remotepad.core.input.layout.toStored
@@ -146,6 +147,23 @@ class LayoutEditorViewModel @Inject constructor(
     fun setOpacity(opacity: Float) = editSelected { spec, _ -> EditorLogic.setOpacity(spec, opacity) }
 
     fun toggleVisible() = editSelected { spec, _ -> spec.copy(visible = !spec.visible) }
+
+    /** Mode joystick kanan (FIXED / FOLLOW / SWIPE). */
+    fun setStickMode(mode: StickMode) = editSelected { spec, _ -> EditorLogic.setStickMode(spec, mode) }
+
+    fun setSensitivity(value: Float) = editSelected { spec, _ -> EditorLogic.setSensitivity(spec, value) }
+
+    fun setDeadZone(value: Float) = editSelected { spec, _ -> EditorLogic.setDeadZone(spec, value) }
+
+    /** Pindahkan area SWIPE ke separuh kanan layar dengan ukuran bawaan. */
+    fun fillSwipeRightHalf() = editSelected { spec, safe ->
+        EditorLogic.swipeFillRightHalf(spec, safe, width, height)
+    }
+
+    /** Ukuran area SWIPE; 0 pada salah satu sisi berarti pakai ukuran bawaan sisi itu. */
+    fun setSwipeArea(widthRatio: Float, heightRatio: Float) = editSelected { spec, safe ->
+        EditorLogic.setSwipeArea(spec, widthRatio, heightRatio, safe, width, height)
+    }
 
     private fun editSelected(transform: (spec: com.dylan.remotepad.core.input.layout.PadControlSpec, safe: SafeArea) -> com.dylan.remotepad.core.input.layout.PadControlSpec) {
         val state = _uiState.value
