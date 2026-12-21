@@ -323,7 +323,7 @@ private fun ControlView(
             )
         }
 
-        // Tombol COMBO: lingkaran dengan teks dari comboLabel (mis. "L1+R1").
+        // Tombol tambahan / kombinasi: lingkaran dengan teks dari comboLabel (mis. "L1+R1").
         PadControlKind.COMBO ->
             SmallButton(
                 label = spec.params.comboLabel.ifBlank { "+" },
