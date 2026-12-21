@@ -16,6 +16,7 @@ import com.dylan.remotepad.core.session.Motion
 import com.dylan.remotepad.core.session.Touch
 import kotlin.math.abs
 import kotlin.math.atan2
+import kotlin.math.exp
 import kotlin.math.hypot
 import kotlin.math.roundToInt
 import kotlin.math.sqrt
@@ -33,6 +34,18 @@ data class PadEngineOptions(
     val tapPulseMillis: Long = 60L,
     /** 同時追蹤的 pointer 上限。 */
     val maxPointers: Int = 10,
+    /** SWIPE: tanpa gerak baru selama ini (ms) -> analog kanan di-reset ke (0, 0) walau jari masih menempel. */
+    val swipeIdleResetMs: Long = 45L,
+    /** SWIPE: filter anti-tremor; gerak lebih kecil dari ini (pecahan sisi pendek layar) tidak dihitung. */
+    val swipeSlopFraction: Float = 0.0015f,
+    /** SWIPE: kecepatan jari (sisi pendek layar per detik) yang memberi defleksi penuh pada sensitivity 1. */
+    val swipeFullSpeed: Float = 2.5f,
+    /** SWIPE: konstanta waktu smoothing ringan (ms); makin kecil makin responsif. */
+    val swipeSmoothTauMs: Float = 8f,
+    /** SWIPE: dorongan minimum bila deadZone = 0 (anti-deadzone game PS4, sekitar 0.15..0.20). */
+    val swipeDefaultFloor: Float = 0.18f,
+    /** SWIPE: selisih kecil di atas deadzone supaya output benar-benar melewatinya. */
+    val swipeFloorMargin: Float = 0.02f,
 )
 
 /**
@@ -107,8 +120,13 @@ class VirtualPadEngine(
         if (spec.kind == PadControlKind.TOUCHPAD) {
             binding.touchId = allocateTouchId()
         }
+        if (spec.isSwipeZone) {
+            binding.isSwipe = true
+            // Satu area SWIPE hanya melacak satu pointer aktif.
+            binding.inert = bindings.values.any { it.isSwipe && !it.inert && it.controlIndex == index }
+        }
         bindings[pointerId] = binding
-        updateBinding(binding, x, y)
+        updateBinding(binding, x, y, nowMs)
         publish(nowMs)
         return true
     }
@@ -119,7 +137,7 @@ class VirtualPadEngine(
         binding.lastX = x
         binding.lastY = y
         binding.maxMove = maxOf(binding.maxMove, hypot(x - binding.downX, y - binding.downY))
-        updateBinding(binding, x, y)
+        updateBinding(binding, x, y, nowMs)
         publish(nowMs)
         return true
     }
@@ -147,10 +165,24 @@ class VirtualPadEngine(
 
     /** 沒有輸入事件時也要定期呼叫，讓點擊脈衝能結束。 */
     fun tick(nowMs: Long) {
+        var changed = false
         if (tapPulseUntil != 0L && nowMs >= tapPulseUntil) {
             tapPulseUntil = 0L
-            publish(nowMs)
+            changed = true
         }
+        // SWIPE: jari diam di layar tidak boleh membuat kamera nyangkut.
+        for (binding in bindings.values) {
+            if (!binding.isSwipe || binding.inert) continue
+            val active = binding.stickX != 0f || binding.stickY != 0f
+            if (active && nowMs - binding.lastMotionMs >= options.swipeIdleResetMs) {
+                binding.stickX = 0f
+                binding.stickY = 0f
+                binding.smoothX = 0f
+                binding.smoothY = 0f
+                changed = true
+            }
+        }
+        if (changed) publish(nowMs)
     }
 
     fun reset(nowMs: Long = 0L) {
@@ -195,13 +227,33 @@ class VirtualPadEngine(
         var stickY: Float = 0f
         var directions: Set<DpadDirection> = emptySet()
         var triggerValue: Int = 0
+
+        // ---- SWIPE (hanya dipakai bila isSwipe) ----
+        var isSwipe: Boolean = false
+
+        /** Pointer kedua di area SWIPE yang sama: ditelan supaya tidak memicu long-press, tapi tak menghasilkan output. */
+        var inert: Boolean = false
+        var anchorX: Float = downX
+        var anchorY: Float = downY
+        var anchorMs: Long = downMs
+        var lastMotionMs: Long = downMs
+        var smoothX: Float = 0f
+        var smoothY: Float = 0f
     }
 
-    private fun hitTest(x: Float, y: Float): Int? {
+    /**
+     * Area SWIPE ada di lapisan paling belakang: tombol dan kontrol lain dicari dulu,
+     * area SWIPE baru dipakai bila sentuhan jatuh di ruang kosongnya.
+     */
+    private fun hitTest(x: Float, y: Float): Int? =
+        nearestHit(x, y, swipeZones = false) ?: nearestHit(x, y, swipeZones = true)
+
+    private fun nearestHit(x: Float, y: Float, swipeZones: Boolean): Int? {
         var best: Int? = null
         var bestDistance = Float.MAX_VALUE
         controls.forEachIndexed { index, spec ->
             if (!spec.visible) return@forEachIndexed
+            if (spec.isSwipeZone != swipeZones) return@forEachIndexed
             if (!spec.containsPoint(x, y, width, height)) return@forEachIndexed
             val box = spec.boxIn(width, height)
             val distance = hypot(x - box.centerX, y - box.centerY)
@@ -231,14 +283,18 @@ class VirtualPadEngine(
     private fun PadControlSpec.stickSideOf(): PadStickSide? =
         if (kind == PadControlKind.STICK_DPAD_TOGGLE) params.toggleSide else null
 
-    private fun updateBinding(binding: PointerBinding, x: Float, y: Float) {
+    private fun updateBinding(binding: PointerBinding, x: Float, y: Float, nowMs: Long) {
+        if (binding.inert) return
         val spec = controls.getOrNull(binding.controlIndex) ?: return
         val box = spec.boxIn(width, height)
         when {
+            binding.isSwipe -> updateSwipe(binding, spec, x, y, nowMs)
+
             spec.actsAsStick() -> {
                 val radius = box.inscribedRadius
                 if (radius <= 0f) return
-                if (spec.params.stickMode == StickMode.FIXED) {
+                // SWIPE di kontrol selain STICK_RIGHT diperlakukan FIXED (hanya FOLLOW yang mengikuti jari).
+                if (spec.params.stickMode != StickMode.FOLLOW) {
                     binding.originX = box.centerX
                     binding.originY = box.centerY
                 } else {
@@ -280,6 +336,65 @@ class VirtualPadEngine(
         }
     }
 
+    /**
+     * SWIPE: hitung analog kanan dari selisih gerak jari (bukan jarak dari titik awal).
+     *
+     * 1. delta dihitung terhadap sampel terakhir yang diterima; gerak di bawah ambang anti-tremor
+     *    dikumpulkan dulu (anchor tidak maju) supaya gerak sangat pelan tidak hilang.
+     * 2. delta dinormalisasi ke sisi pendek layar dan waktu (kecepatan), jadi rasanya sama di
+     *    resolusi / kepadatan layar dan refresh rate 60 / 120 Hz yang berbeda.
+     * 3. dikali sensitivity, dihaluskan EMA ringan, lalu diberi dorongan minimum anti-deadzone
+     *    dan di-clamp radial.
+     */
+    private fun updateSwipe(binding: PointerBinding, spec: PadControlSpec, x: Float, y: Float, nowMs: Long) {
+        val shortSide = minOf(width, height)
+        if (shortSide <= 0f) return
+        val dx = x - binding.anchorX
+        val dy = y - binding.anchorY
+        val distance = hypot(dx, dy)
+        if (distance < shortSide * options.swipeSlopFraction) return
+
+        val gap = nowMs - binding.anchorMs
+        // Setelah jeda lama (jari diam lalu bergerak lagi) jangan hitung selisih waktu mentah:
+        // itu akan membuat kecepatan terlihat sangat pelan.
+        val dtMs = if (gap > options.swipeIdleResetMs) SWIPE_NOMINAL_DT_MS else gap.toFloat().coerceAtLeast(SWIPE_MIN_DT_MS)
+        binding.anchorX = x
+        binding.anchorY = y
+        binding.anchorMs = nowMs
+        binding.lastMotionMs = nowMs
+
+        val speed = distance / shortSide / (dtMs / 1000f)
+        val magnitude = (speed / options.swipeFullSpeed * spec.params.sensitivity).coerceIn(0f, 1f)
+        val rawX = dx / distance * magnitude
+        val rawY = dy / distance * magnitude
+
+        if (binding.smoothX == 0f && binding.smoothY == 0f) {
+            // Awal gerakan: tanpa smoothing supaya tidak ada lag di sentuhan pertama.
+            binding.smoothX = rawX
+            binding.smoothY = rawY
+        } else {
+            val alpha = 1f - exp(-dtMs / options.swipeSmoothTauMs)
+            binding.smoothX += alpha * (rawX - binding.smoothX)
+            binding.smoothY += alpha * (rawY - binding.smoothY)
+        }
+        val shaped = swipeOutput(binding.smoothX, binding.smoothY, spec.params.deadZone)
+        binding.stickX = shaped.first
+        binding.stickY = shaped.second
+    }
+
+    /**
+     * Anti-deadzone: begitu ada gerak, output langsung melewati deadzone game
+     * (deadZone bila > 0, kalau tidak [PadEngineOptions.swipeDefaultFloor]) lalu naik linear ke 1.0.
+     */
+    private fun swipeOutput(x: Float, y: Float, deadZone: Float): Pair<Float, Float> {
+        val magnitude = hypot(x, y)
+        if (magnitude < SWIPE_EPSILON) return Pair(0f, 0f)
+        val base = if (deadZone > 0f) deadZone else options.swipeDefaultFloor
+        val floor = (base + options.swipeFloorMargin).coerceAtMost(SWIPE_MAX_FLOOR)
+        val level = floor + (1f - floor) * magnitude.coerceAtMost(1f)
+        return clampToUnitCircle(x / magnitude * level, y / magnitude * level)
+    }
+
     private fun publish(nowMs: Long) {
         val next = compose(nowMs)
         if (next == lastOutput) return
@@ -304,6 +419,7 @@ class VirtualPadEngine(
         val touches = ArrayList<Touch>(ControllerButton.TOUCHES_MAX)
 
         for (binding in bindings.values) {
+            if (binding.inert) continue
             val spec = controls.getOrNull(binding.controlIndex) ?: continue
             pressed += binding.controlIndex
             when {
@@ -404,6 +520,12 @@ class VirtualPadEngine(
 
     private companion object {
         const val TRIGGER_MAX = 255
+
+        // SWIPE
+        const val SWIPE_MIN_DT_MS = 4f
+        const val SWIPE_NOMINAL_DT_MS = 16f
+        const val SWIPE_EPSILON = 1e-4f
+        const val SWIPE_MAX_FLOOR = 0.6f
 
         fun clampToUnitCircle(x: Float, y: Float): Pair<Float, Float> {
             val magnitude = hypot(x, y)
