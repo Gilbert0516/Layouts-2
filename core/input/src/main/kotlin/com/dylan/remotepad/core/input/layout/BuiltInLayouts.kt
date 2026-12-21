@@ -25,7 +25,7 @@ object BuiltInLayouts {
      * 種子只在資料庫空的時候寫入，所以沒有這個版本通道的話，改座標對既有安裝完全無效
      * （實機回饋 一-3）。啟動時由 PadLayoutSeeder 比對，舊的就重寫內建那幾列。
      */
-    const val BUILT_IN_VERSION: Int = 4
+    const val BUILT_IN_VERSION: Int = 5
 
     /** 全部內建佈局，順序即預設排序。 */
     val all: List<PadLayout> by lazy {
@@ -87,7 +87,7 @@ object BuiltInLayouts {
             touchpad(0.50f, 0.42f, 0.26f),
             round(PadControlKind.PS, 0.50f, 0.90f, 0.09f),
         ),
-    )
+    ).withSeparatedDpad()
 
     /** 直向標準：控件集中在下半部，上半部留給串流畫面。 */
     fun standardPortrait(): PadLayout = PadLayout(
@@ -114,7 +114,7 @@ object BuiltInLayouts {
             touchpad(0.50f, 0.36f, 0.38f),
             round(PadControlKind.PS, 0.50f, 0.945f, 0.09f),
         ),
-    )
+    ).withSeparatedDpad()
 
     // -----------------------------------------------------------------------
     // 串流精簡（15 §2.5）：串流頁的預設。所有控件是標準佈局對應控件的 0.7 倍、
@@ -136,11 +136,10 @@ object BuiltInLayouts {
             shoulderCompact(PadControlKind.L1, 0.088f, 0.600f, SHOULDER_L),
             shoulderCompact(PadControlKind.R2, 0.855f, 0.485f, SHOULDER_L),
             shoulderCompact(PadControlKind.R1, 0.912f, 0.600f, SHOULDER_L),
-            // 左邊預設搖桿模式；點下緣膠囊可整塊換成十字鍵
-            toggle(PadStickSide.LEFT, 0.20f, 0.70f, TOGGLE_L),
-            // 右邊同樣預設搖桿（＝右搖桿）；切成十字鍵時當第二組方向鍵用（少數遊戲），
-            // 面鍵不受影響，永遠在旁邊獨立存在
-            toggle(PadStickSide.RIGHT, 0.80f, 0.70f, TOGGLE_L),
+            // Joystick kiri dan kanan berdiri sendiri; D-pad dipecah jadi 4 tombol terpisah
+            compactStick(PadControlKind.STICK_LEFT, 0.20f, 0.70f, TOGGLE_L),
+            compactStick(PadControlKind.STICK_RIGHT, 0.80f, 0.70f, TOGGLE_L),
+            compactDpad(0.15f, 0.29f, DPAD_L),
             // 面鍵：沿右側合體控件的外緣順時針排（△ 在上、□ 在下），與實體手柄的相對順序一致
             compactRound(PadControlKind.FACE_PYRAMID, 0.8985f, 0.735f, FACE_L),
             compactRound(PadControlKind.FACE_MOON, 0.8705f, 0.841f, FACE_L),
@@ -154,7 +153,7 @@ object BuiltInLayouts {
             compactRound(PadControlKind.PS, 0.52f, 0.92f, SMALL_L),
             compactRound(PadControlKind.OPTIONS, 0.56f, 0.92f, SMALL_L),
         ),
-    )
+    ).withSeparatedDpad()
 
     /** 串流直向精簡佈局：與橫向同一套結構，照直向標準的比例往下收。 */
     fun streamCompactPortrait(): PadLayout = PadLayout(
@@ -166,8 +165,9 @@ object BuiltInLayouts {
             shoulderCompact(PadControlKind.L1, 0.13f, 0.720f, SHOULDER_P),
             shoulderCompact(PadControlKind.R2, 0.78f, 0.645f, SHOULDER_P),
             shoulderCompact(PadControlKind.R1, 0.87f, 0.720f, SHOULDER_P),
-            toggle(PadStickSide.LEFT, 0.25f, 0.83f, TOGGLE_P),
-            toggle(PadStickSide.RIGHT, 0.75f, 0.83f, TOGGLE_P),
+            compactStick(PadControlKind.STICK_LEFT, 0.25f, 0.83f, TOGGLE_P),
+            compactStick(PadControlKind.STICK_RIGHT, 0.75f, 0.83f, TOGGLE_P),
+            compactDpad(0.16f, 0.53f, DPAD_P),
             compactRound(PadControlKind.FACE_PYRAMID, 0.922f, 0.845f, FACE_P),
             compactRound(PadControlKind.FACE_MOON, 0.874f, 0.892f, FACE_P),
             compactRound(PadControlKind.FACE_CROSS, 0.780f, 0.916f, FACE_P),
@@ -180,7 +180,7 @@ object BuiltInLayouts {
             compactRound(PadControlKind.PS, 0.54f, 0.955f, SMALL_P),
             compactRound(PadControlKind.OPTIONS, 0.62f, 0.955f, SMALL_P),
         ),
-    )
+    ).withSeparatedDpad()
 
     // -----------------------------------------------------------------------
     // 單手遙控：大按鍵、只留媒體操作（方向、確認、返回、播放暫停、主鍵長按）
@@ -198,7 +198,7 @@ object BuiltInLayouts {
             round(PadControlKind.PS, 0.87f, 0.72f, 0.22f, opacity = 0.9f),
             round(PadControlKind.SHARE, 0.50f, 0.12f, 0.14f, opacity = 0.9f),
         ),
-    )
+    ).withSeparatedDpad()
 
     fun remotePortrait(): PadLayout = PadLayout(
         id = REMOTE_PORTRAIT,
@@ -212,7 +212,7 @@ object BuiltInLayouts {
             round(PadControlKind.PS, 0.70f, 0.80f, 0.22f, opacity = 0.9f),
             round(PadControlKind.SHARE, 0.50f, 0.22f, 0.16f, opacity = 0.9f),
         ),
-    )
+    ).withSeparatedDpad()
 
     // -----------------------------------------------------------------------
     // 格鬥：左邊大十字鍵，右邊 2 × 4 攻擊鍵矩陣
@@ -241,7 +241,7 @@ object BuiltInLayouts {
             round(PadControlKind.MIC, 0.68f, 0.10f, 0.09f),
             touchpad(0.62f, 0.88f, 0.18f),
         ),
-    )
+    ).withSeparatedDpad()
 
     // -----------------------------------------------------------------------
     // 賽車：左下煞車、右下油門，轉向用跟隨式左搖桿
@@ -270,7 +270,7 @@ object BuiltInLayouts {
             touchpad(0.68f, 0.62f, 0.24f),
             round(PadControlKind.PS, 0.54f, 0.90f, 0.09f),
         ),
-    )
+    ).withSeparatedDpad()
 
     // -----------------------------------------------------------------------
     // 建構輔助
@@ -346,6 +346,8 @@ object BuiltInLayouts {
     private const val FACE_P: Float = 0.13f * 0.7f
     private const val SMALL_P: Float = 0.09f * 0.7f
     private const val COMPACT_TOUCHPAD: Float = 0.18f
+    private const val DPAD_L: Float = 0.26f
+    private const val DPAD_P: Float = 0.26f
 
     private fun compactRound(kind: PadControlKind, x: Float, y: Float, size: Float) =
         PadControlSpec(kind = kind, centerX = x, centerY = y, size = size, opacity = COMPACT_OPACITY)
@@ -353,6 +355,19 @@ object BuiltInLayouts {
     /** 精簡肩鍵：命中框仍是 05 §6 的 96 × 34 矩形，只換擺放位置（15 §2.5）。 */
     private fun shoulderCompact(kind: PadControlKind, x: Float, y: Float, size: Float) =
         PadControlSpec(kind = kind, centerX = x, centerY = y, size = size, opacity = COMPACT_OPACITY)
+
+    private fun compactStick(kind: PadControlKind, x: Float, y: Float, size: Float) = PadControlSpec(
+        kind = kind,
+        centerX = x,
+        centerY = y,
+        size = size,
+        opacity = COMPACT_OPACITY,
+        params = PadControlParams(stickMode = StickMode.FIXED),
+    )
+
+    /** D-pad versi ringkas; otomatis dipecah jadi 4 tombol oleh withSeparatedDpad(). */
+    private fun compactDpad(x: Float, y: Float, size: Float) =
+        PadControlSpec(kind = PadControlKind.DPAD, centerX = x, centerY = y, size = size, opacity = COMPACT_OPACITY)
 
     private fun toggle(side: PadStickSide, x: Float, y: Float, size: Float) = PadControlSpec(
         kind = PadControlKind.STICK_DPAD_TOGGLE,
