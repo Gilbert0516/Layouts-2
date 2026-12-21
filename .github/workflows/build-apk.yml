@@ -15,14 +15,11 @@ jobs:
       - name: Ensure chiaki-ng source exists
         run: |
           if [ ! -f "native/chiaki-ng/CMakeLists.txt" ]; then
-            echo "native/chiaki-ng belum ada, cloning chiaki-ng..."
             rm -rf native/chiaki-ng
-            git clone https://github.com/chiaki-ng/chiaki-ng.git native/chiaki-ng
+            git clone https://github.com/streetpea/chiaki-ng.git native/chiaki-ng
             cd native/chiaki-ng
             git checkout 6547d8aed03503646fe1043512616e26c03fa9db
             git submodule update --init --recursive
-          else
-            echo "native/chiaki-ng sudah ada."
           fi
 
       - name: Setup JDK 17
@@ -36,20 +33,42 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y protobuf-compiler perl make cmake ninja-build python3-pip
           python3 -m pip install --break-system-packages --upgrade 'protobuf>=5.27'
-          python3 -c "import google.protobuf; print('protobuf OK:', google.protobuf.__version__)"
 
       - name: Setup Android SDK & NDK r28
         uses: android-actions/setup-android@v3
         with:
           packages: 'ndk;28.2.13676358 cmake;3.22.1'
 
+      # Cache Gradle (dependensi + build cache) supaya build berikutnya jauh lebih cepat
+      - name: Setup Gradle cache
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          cache-read-only: false
+
+      # Cache hasil kompilasi native (OpenSSL, curl, opus, dll) - bagian paling lama
+      - name: Cache native build
+        uses: actions/cache@v4
+        with:
+          path: core/session/.cxx
+          key: native-${{ runner.os }}-${{ hashFiles('native/CMakeLists.txt', 'native/jni/**', 'native/cmake/**', 'core/session/build.gradle.kts') }}
+          restore-keys: |
+            native-${{ runner.os }}-
+
       - name: Build APK (ARM64)
         run: |
           chmod +x gradlew
-          ./gradlew :app:assembleRelease -PnativeAbis=arm64-v8a
+          ./gradlew :app:assembleRelease -PnativeAbis=arm64-v8a --stacktrace 2>&1 | tee build.log
+          exit ${PIPESTATUS[0]}
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: relaypad-arm64-apk
           path: app/build/outputs/apk/release/*.apk
+
+      - name: Upload build log
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-log
+          path: build.log
