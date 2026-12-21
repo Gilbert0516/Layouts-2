@@ -40,7 +40,8 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateListOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -107,9 +108,9 @@ fun LayoutEditorScreen(
     val layoutDirection = LocalLayoutDirection.current
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
-    val skinKey = state.selectedIndex?.let { state.layout?.controls?.getOrNull(it)?.skinKey }
+    var pendingSkinKey by remember { mutableStateOf<String?>(null) }
     val pickImage = rememberLauncherForActivityResult(ActivityResultContracts.PickVisualMedia()) { uri ->
-        val key = skinKey
+        val key = pendingSkinKey
         if (uri != null && key != null) {
             scope.launch { ButtonSkins.set(context, key, uri) }
         }
@@ -231,19 +232,14 @@ fun LayoutEditorScreen(
                     },
                     onSave = viewModel::save,
                     onDone = done,
-                    onPickSkin = {
+                    onPickSkin = { key ->
+                        pendingSkinKey = key
                         pickImage.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly))
                     },
-                    onClearSkin = {
-                        val key = skinKey
-                        if (key != null) scope.launch { ButtonSkins.clear(context, key) }
-                    },
+                    onClearSkin = { key -> scope.launch { ButtonSkins.clear(context, key) } },
                     onAddCombo = { viewModel.setComboDialogOpen(true) },
-                    onRemoveCombo = {
-                        val key = skinKey
-                        if (key != null) scope.launch { ButtonSkins.clear(context, key) }
-                        viewModel.removeSelected()
-                    },
+                    onRemoveCombo = viewModel::removeSelected,
+                    onSplitDpad = viewModel::splitSelectedDpad,
                 )
             }
             AnimatedVisibility(
@@ -304,45 +300,47 @@ fun LayoutEditorScreen(
     }
 }
 
-/** Pilihan tombol untuk dialog "Tambah tombol": label singkat di layar + bit tombolnya. */
-private class ComboChoice(val label: String, val mask: Int)
+/** Pilihan tombol untuk dialog "Tambah tombol": label singkat di layar, nama, dan bit tombolnya. */
+private class ComboChoice(val label: String, val name: String, val mask: Int)
 
 private val comboChoices: List<ComboChoice> = listOf(
-    ComboChoice("X", ControllerButton.CROSS),
-    ComboChoice("O", ControllerButton.MOON),
-    ComboChoice("SQ", ControllerButton.BOX),
-    ComboChoice("TRI", ControllerButton.PYRAMID),
-    ComboChoice("L1", ControllerButton.L1),
-    ComboChoice("R1", ControllerButton.R1),
-    ComboChoice("L3", ControllerButton.L3),
-    ComboChoice("R3", ControllerButton.R3),
-    ComboChoice("OPT", ControllerButton.OPTIONS),
-    ComboChoice("SHR", ControllerButton.SHARE),
-    ComboChoice("PS", ControllerButton.PS),
-    ComboChoice("TP", ControllerButton.TOUCHPAD),
-    ComboChoice("UP", ControllerButton.DPAD_UP),
-    ComboChoice("DN", ControllerButton.DPAD_DOWN),
-    ComboChoice("LT", ControllerButton.DPAD_LEFT),
-    ComboChoice("RT", ControllerButton.DPAD_RIGHT),
+    ComboChoice("X", "Cross", ControllerButton.CROSS),
+    ComboChoice("O", "Circle", ControllerButton.MOON),
+    ComboChoice("SQ", "Square", ControllerButton.BOX),
+    ComboChoice("TRI", "Triangle", ControllerButton.PYRAMID),
+    ComboChoice("L1", "Bahu kiri", ControllerButton.L1),
+    ComboChoice("R1", "Bahu kanan", ControllerButton.R1),
+    ComboChoice("L3", "Tekan joystick kiri", ControllerButton.L3),
+    ComboChoice("R3", "Tekan joystick kanan", ControllerButton.R3),
+    ComboChoice("OPT", "Options", ControllerButton.OPTIONS),
+    ComboChoice("SHR", "Share / Create", ControllerButton.SHARE),
+    ComboChoice("PS", "Tombol PS", ControllerButton.PS),
+    ComboChoice("TP", "Klik touchpad", ControllerButton.TOUCHPAD),
+    ComboChoice("\u2191", "D-pad atas", ControllerButton.DPAD_UP),
+    ComboChoice("\u2193", "D-pad bawah", ControllerButton.DPAD_DOWN),
+    ComboChoice("\u2190", "D-pad kiri", ControllerButton.DPAD_LEFT),
+    ComboChoice("\u2192", "D-pad kanan", ControllerButton.DPAD_RIGHT),
 )
 
-/** Dialog tambah tombol: pilih satu tombol (tombol tambahan) atau beberapa (kombinasi). */
+/**
+ * Dialog tambah tombol, maksimal dua tombol:
+ * ketuk tombol A lalu tombol B untuk kombinasi A+B (langsung ditambahkan),
+ * atau ketuk tombol yang sama dua kali untuk menambah satu tombol saja.
+ */
 @Composable
 private fun ComboDialog(onAdd: (Int, String) -> Unit, onDismiss: () -> Unit) {
-    val picked = remember { mutableStateListOf<Int>() }
+    var first by remember { mutableStateOf<Int?>(null) }
+    val firstChoice = first?.let { comboChoices[it] }
     RpDialog(
         title = "Tambah tombol",
-        text = "Pilih satu tombol, atau beberapa tombol untuk kombinasi yang ditekan bersamaan.",
+        text = if (firstChoice == null) {
+            "Ketuk tombol pertama. Lalu ketuk tombol kedua untuk kombinasi, atau ketuk tombol yang sama lagi untuk menambah satu tombol saja."
+        } else {
+            "Dipilih: " + firstChoice.label + ". Ketuk tombol kedua untuk kombinasi, atau ketuk " + firstChoice.label + " lagi untuk satu tombol saja."
+        },
         confirmText = "Tambah",
         onConfirm = {
-            if (picked.isEmpty()) {
-                onDismiss()
-            } else {
-                val sorted = picked.sorted()
-                val mask = sorted.fold(0) { acc, i -> acc or comboChoices[i].mask }
-                val label = sorted.joinToString("+") { comboChoices[it].label }
-                onAdd(mask, label)
-            }
+            if (firstChoice == null) onDismiss() else onAdd(firstChoice.mask, firstChoice.label)
         },
         onDismissRequest = onDismiss,
         dismissText = "Batal",
@@ -354,17 +352,35 @@ private fun ComboDialog(onAdd: (Int, String) -> Unit, onDismiss: () -> Unit) {
                     .verticalScroll(rememberScrollState()),
             ) {
                 comboChoices.forEachIndexed { index, choice ->
-                    val isPicked = index in picked
                     SettingRow(
-                        title = choice.label,
-                        value = if (isPicked) "\u2713" else null,
-                        onClick = { if (isPicked) picked.remove(index) else picked.add(index) },
+                        title = choice.label + "  " + choice.name,
+                        value = if (index == first) "dipilih" else null,
+                        onClick = {
+                            val f = first
+                            when {
+                                f == null -> first = index
+                                f == index -> onAdd(choice.mask, choice.label)
+                                else -> {
+                                    val a = comboChoices[f]
+                                    onAdd(a.mask or choice.mask, a.label + "+" + choice.label)
+                                }
+                            }
+                        },
                         dense = true,
                     )
                 }
             }
         },
     )
+}
+
+/** Baris "ganti gambar" (dan "hapus gambar" kalau sudah ada gambar) untuk satu kunci gambar. */
+@Composable
+private fun SkinRows(title: String, key: String, onPick: (String) -> Unit, onClear: (String) -> Unit) {
+    SettingRow(title = title, subtitle = "Pilih gambar dari galeri", onClick = { onPick(key) })
+    if (ButtonSkins.get(key) != null) {
+        SettingRow(title = "Hapus gambar: " + title, onClick = { onClear(key) })
+    }
 }
 
 /** 收起後留在邊緣的把手：箭頭指向面板會滑出來的方向。 */
@@ -413,10 +429,11 @@ private fun EditorPanel(
     onImport: () -> Unit,
     onSave: () -> Unit,
     onDone: () -> Unit,
-    onPickSkin: () -> Unit,
-    onClearSkin: () -> Unit,
+    onPickSkin: (String) -> Unit,
+    onClearSkin: (String) -> Unit,
     onAddCombo: () -> Unit,
     onRemoveCombo: () -> Unit,
+    onSplitDpad: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
     val colors = RemotePadTheme.colors
@@ -482,15 +499,18 @@ private fun EditorPanel(
                 title = stringResource(if (selected.visible) R.string.editor_hide else R.string.editor_show),
                 onClick = onToggleVisible,
             )
-            if (ButtonSkins.supports(selected.kind)) {
+            if (selected.kind.isStick) {
+                SkinRows("Gambar dasar joystick", selected.skinKey, onPickSkin, onClearSkin)
+                SkinRows("Gambar bulatan joystick", selected.skinKey + ButtonSkins.KNOB_SUFFIX, onPickSkin, onClearSkin)
+            } else if (ButtonSkins.supports(selected.kind)) {
+                SkinRows("Ganti gambar tombol", selected.skinKey, onPickSkin, onClearSkin)
+            }
+            if (selected.kind == PadControlKind.DPAD) {
                 SettingRow(
-                    title = "Ganti gambar tombol",
-                    subtitle = "Pilih gambar dari galeri",
-                    onClick = onPickSkin,
+                    title = "Pisahkan D-pad jadi 4 tombol",
+                    subtitle = "Atas, bawah, kiri, kanan berdiri sendiri",
+                    onClick = onSplitDpad,
                 )
-                if (ButtonSkins.get(selected.skinKey) != null) {
-                    SettingRow(title = "Kembalikan gambar asli", onClick = onClearSkin)
-                }
             }
             if (selected.kind == PadControlKind.COMBO) {
                 SettingRow(title = "Hapus tombol ini", onClick = onRemoveCombo)
