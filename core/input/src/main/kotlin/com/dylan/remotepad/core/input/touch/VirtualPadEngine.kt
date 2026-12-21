@@ -7,6 +7,7 @@ import com.dylan.remotepad.core.input.layout.PadStickSide
 import com.dylan.remotepad.core.input.layout.StickDpadMode
 import com.dylan.remotepad.core.input.layout.StickMode
 import com.dylan.remotepad.core.input.layout.boxIn
+import com.dylan.remotepad.core.input.layout.effectiveMask
 import com.dylan.remotepad.core.input.layout.containsPoint
 import com.dylan.remotepad.core.input.layout.togglePillContains
 import com.dylan.remotepad.core.session.ControllerButton
@@ -354,7 +355,7 @@ class VirtualPadEngine(
 
                 spec.kind == PadControlKind.MIC -> micPressed = true
 
-                else -> buttons = buttons or spec.kind.buttonMask
+                else -> buttons = buttons or spec.effectiveMask
             }
         }
 
