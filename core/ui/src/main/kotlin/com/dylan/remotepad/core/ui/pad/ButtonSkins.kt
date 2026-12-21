@@ -25,6 +25,7 @@ object ButtonSkins {
         PadControlKind.L1, PadControlKind.R1, PadControlKind.L2, PadControlKind.R2,
         PadControlKind.L3, PadControlKind.R3,
         PadControlKind.OPTIONS, PadControlKind.SHARE, PadControlKind.PS, PadControlKind.MIC,
+        PadControlKind.COMBO,
     )
 
     private val images = mutableStateMapOf<String, ImageBitmap>()
@@ -34,7 +35,7 @@ object ButtonSkins {
 
     fun get(kind: PadControlKind): ImageBitmap? = images[kind.name]
 
-    /** Ambil gambar berdasarkan kunci (skinKey): jenis tombol, atau COMBO_<id> untuk tombol COMBO. */
+    /** Ambil gambar berdasarkan kunci (skinKey): nama jenis tombol, atau COMBO_<id> untuk tombol COMBO. */
     fun get(key: String): ImageBitmap? = images[key]
 
     private fun dir(context: Context): File = File(context.filesDir, "button_skins").also { it.mkdirs() }
@@ -53,8 +54,7 @@ object ButtonSkins {
         loaded = true
     }
 
-    suspend fun set(context: Context, kind: PadControlKind, uri: Uri): Boolean {
-        if (!supports(kind)) return false
+    suspend fun set(context: Context, key: String, uri: Uri): Boolean {
         val bmp: Bitmap = withContext(Dispatchers.IO) {
             runCatching<Bitmap?> {
                 val raw = context.contentResolver.openInputStream(uri)?.use { BitmapFactory.decodeStream(it) }
@@ -70,16 +70,16 @@ object ButtonSkins {
                 } else {
                     raw
                 }
-                File(dir(context), kind.name + ".png").outputStream().use { scaled.compress(Bitmap.CompressFormat.PNG, 100, it) }
+                File(dir(context), "$key.png").outputStream().use { scaled.compress(Bitmap.CompressFormat.PNG, 100, it) }
                 scaled
             }.getOrNull()
         } ?: return false
-        images[kind.name] = bmp.asImageBitmap()
+        images[key] = bmp.asImageBitmap()
         return true
     }
 
-    suspend fun clear(context: Context, kind: PadControlKind) {
-        withContext(Dispatchers.IO) { File(dir(context), kind.name + ".png").delete() }
-        images.remove(kind.name)
+    suspend fun clear(context: Context, key: String) {
+        withContext(Dispatchers.IO) { File(dir(context), "$key.png").delete() }
+        images.remove(key)
     }
 }
