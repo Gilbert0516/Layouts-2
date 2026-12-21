@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 控制器頁 -->
+    <string name="controller_title">Tay cầm</string>
+    <string name="controller_menu">Menu</string>
+    <string name="controller_hold_to_exit">Giữ để thoát</string>
+    <string name="controller_hud_battery">Pin %1$d%%</string>
+    <string name="controller_close_menu">Đóng</string>
+    <string name="controller_exit">Thoát</string>
+    <string name="controller_open_doctor">Chẩn đoán kết nối</string>
+    <string name="controller_ok">OK</string>
+    <string name="controller_cancel">Hủy</string>
+    <string name="controller_retry">Thử lại</string>
+    <string name="controller_unlock">Mở khóa</string>
+
+    <string name="controller_phase_loading">Đang tải</string>
+    <string name="controller_phase_connecting">Đang kết nối</string>
+    <string name="controller_phase_waking">Đánh thức lần %1$d</string>
+    <string name="controller_phase_connected">Đã kết nối</string>
+    <string name="controller_phase_ended">Đã kết thúc</string>
+    <string name="controller_phase_failed">Thất bại</string>
+
+    <string name="controller_section_layout">Bố cục</string>
+    <string name="controller_remote_layout">Bố cục kiểu remote</string>
+    <string name="controller_remote_layout_subtitle">Phím to cho các ứng dụng giải trí</string>
+    <string name="controller_layout_current">Hiện tại</string>
+    <string name="controller_layout_remote_note">Đang dùng bố cục kiểu remote. Tắt để chọn bố cục khác.</string>
+    <string name="controller_edit_layout">Chỉnh sửa bố cục</string>
+
+    <string name="controller_section_input">Nhập liệu</string>
+    <string name="controller_gyro">Cảm biến chuyển động</string>
+    <string name="controller_gyro_subtitle">Gửi con quay hồi chuyển và gia tốc kế</string>
+    <string name="controller_haptics">Rung phản hồi khi bấm</string>
+    <string name="controller_mic">Micrô</string>
+    <string name="controller_mic_muted">Đã tắt tiếng</string>
+    <string name="controller_mic_live">Đang bật</string>
+
+    <string name="controller_section_actions">Thao tác</string>
+    <string name="controller_wake">Đánh thức máy chơi game</string>
+    <string name="controller_sleep">Cho máy chơi game nghỉ</string>
+    <string name="controller_home">Màn hình chính của máy</string>
+    <string name="controller_lock">Khóa màn hình</string>
+    <string name="controller_lock_subtitle">Bỏ qua thao tác chạm cho tới khi mở khóa</string>
+    <string name="controller_switch_stream">Chuyển sang stream</string>
+
+    <string name="controller_notice_wake_sent">Đã gửi gói tin đánh thức. Hãy cho máy chơi game vài giây.</string>
+    <string name="controller_notice_wake_failed">Không gửi được gói tin đánh thức.</string>
+    <string name="controller_notice_sleep_sent">Đã gửi yêu cầu chuyển sang chế độ nghỉ.</string>
+
+    <string name="controller_login_pin_title">Mã PIN đăng nhập</string>
+    <string name="controller_login_pin_hint">Hãy nhập mã PIN hiển thị trên máy chơi game</string>
+    <string name="controller_login_pin_incorrect">Sai mã PIN, hãy thử lại.</string>
+
+    <string name="controller_ended_title">Phiên đã kết thúc</string>
+    <string name="controller_failed_title">Không khởi động được</string>
+    <string name="controller_error_not_found">Máy chơi game này không còn được lưu.</string>
+    <string name="controller_error_needs_repair">Khóa ghép nối đã mất sau khi khôi phục dữ liệu. Hãy ghép nối lại máy chơi game.</string>
+    <string name="controller_error_no_address">Chưa biết địa chỉ của máy chơi game này. Hãy quét tìm nó trước.</string>
+    <string name="controller_error_start_failed">Không khởi động được phiên.</string>
+
+    <string name="controller_quit_stopped">Đã dừng.</string>
+    <string name="controller_quit_refused">Máy chơi game đã từ chối kết nối.</string>
+    <string name="controller_quit_in_use">Remote Play trên máy chơi game đang được dùng.</string>
+    <string name="controller_quit_crash">Máy chơi game đã kết thúc phiên một cách bất thường.</string>
+    <string name="controller_quit_version">Phiên bản hệ thống của máy chơi game chưa được hỗ trợ. Vui lòng chờ bản cập nhật của ứng dụng.</string>
+    <string name="controller_quit_unreachable">Không kết nối được tới máy chơi game.</string>
+    <string name="controller_quit_disconnected">Máy chơi game đã ngắt kết nối.</string>
+    <string name="controller_quit_shutdown">Máy chơi game đã tắt.</string>
+    <string name="controller_quit_regist_failed">Máy chơi game không thể đăng nhập vào tài khoản của bạn. Hãy kiểm tra xem máy đã đăng nhập chưa, tính năng chơi từ xa đã được bật chưa, và ứng dụng có dùng cùng tài khoản đó không.</string>
+    <string name="controller_quit_remote_play_off">Remote Play đang tắt trên máy chơi game. Trên máy, vào Cài đặt → Hệ thống → Remote Play, bật Bật Remote Play rồi thử lại.</string>
+    <string name="controller_quit_unknown">Không rõ nguyên nhân.</string>
+
+    <!-- 佈局編輯器 -->
+    <string name="editor_section_control">Nút đang chọn</string>
+    <string name="editor_select_hint">Chạm vào một nút để chọn, kéo để di chuyển.</string>
+    <string name="editor_size">Kích thước</string>
+    <string name="editor_opacity">Độ mờ</string>
+    <string name="editor_hide">Ẩn nút này</string>
+    <string name="editor_show">Hiện nút này</string>
+    <string name="editor_section_layout">Bố cục</string>
+    <string name="editor_presets">Bố cục dựng sẵn</string>
+    <string name="editor_presets_text">Thay bố cục hiện tại bằng một bố cục dựng sẵn.</string>
+    <string name="editor_export">Xuất JSON</string>
+    <string name="editor_export_subtitle">Sao chép bố cục vào khay nhớ tạm</string>
+    <string name="editor_import">Nhập JSON</string>
+    <string name="editor_import_subtitle">Đọc bố cục từ khay nhớ tạm</string>
+    <string name="editor_close">Đóng</string>
+    <string name="editor_save">Lưu</string>
+    <string name="editor_unsaved">Có thay đổi chưa lưu</string>
+    <string name="editor_saved">Đã lưu bố cục.</string>
+    <string name="editor_import_failed">Khay nhớ tạm không chứa bố cục hợp lệ.</string>
+    <string name="editor_imported">Đã nhập bố cục. Hãy lưu để giữ lại.</string>
+    <string name="editor_exported">Đã sao chép bố cục vào khay nhớ tạm.</string>
+    <string name="editor_panel_expand">Hiện bảng chỉnh sửa</string>
+    <string name="editor_panel_collapse">Ẩn bảng chỉnh sửa</string>
+    <string name="editor_panel_swap_side">Chuyển bảng sang bên kia</string>
+
+    <!-- 佈局清單頁（19 B2c） -->
+    <string name="layouts_title">Bố cục tay cầm</string>
+    <string name="layouts_hint">Chạm vào một bố cục để chỉnh sửa. Khi chỉnh một bố cục dựng sẵn, thay đổi của bạn được lưu thành bản sao.</string>
+    <string name="layouts_tab_landscape">Ngang</string>
+    <string name="layouts_tab_portrait">Dọc</string>
+    <string name="layouts_builtin_tag">Dựng sẵn</string>
+    <string name="layouts_rename">Đổi tên</string>
+    <string name="layouts_rename_title">Đổi tên bố cục</string>
+    <string name="layouts_rename_hint">Tên này hiển thị trong menu bố cục trên màn hình tay cầm.</string>
+    <string name="layouts_rename_label">Tên</string>
+    <string name="layouts_delete">Xóa</string>
+    <string name="layouts_delete_title">Xóa bố cục này?</string>
+    <string name="layouts_delete_text">%1$s sẽ bị xóa. Bạn không thể hoàn tác thao tác này.</string>
+    <string name="controller_section_gamepad">Tay cầm vật lý</string>
+    <string name="controller_gamepad_none">Chưa có tay cầm nào kết nối. Tay cầm Bluetooth và USB được chuyển tiếp tự động.</string>
+    <string name="controller_gamepad_active">Đang dùng %1$s. Hãy mở menu để hiện tay cầm ảo.</string>
+    <string name="controller_virtual_pad">Tay cầm ảo</string>
+    <string name="controller_virtual_pad_subtitle">Tự động vẫn hiện tay cầm ảo ở trang này, chỉ ẩn khi đang stream và có tay cầm vật lý kết nối. Luôn hiện thì hiện ở cả hai trang.</string>
+    <string name="controller_pad_auto">Tự động</string>
+    <string name="controller_pad_always">Luôn hiện</string>
+    <string name="controller_pad_hidden">Ẩn</string>
+    <string name="controller_gamepad_connected_hint">Đã kết nối %1$s. Muốn xem game trên điện thoại này, hãy chuyển sang stream.</string>
+    <string name="controller_pad_alpha">Độ mờ tay cầm ảo</string>
+    <string name="controller_confirm_end_title">Kết thúc phiên?</string>
+    <string name="controller_confirm_end_text">Kết nối tới máy chơi game sẽ bị ngắt.</string>
+    <string name="controller_mic_off">Đang tắt. Chạm để bật</string>
+    <string name="controller_notice_mic_denied">Quyền dùng micrô đã bị từ chối.</string>
+    <string name="controller_notice_mic_failed">Không khởi động được micrô.</string>
+    <string name="controller_notice_mic_not_connected">Hãy kết nối với máy chơi game trước.</string>
+    <string name="controller_gamepad_mapping">Gán phím</string>
+
+    <!-- 手柄映射頁 -->
+    <string name="mapping_title">Gán phím</string>
+    <string name="mapping_back">Quay lại</string>
+    <string name="mapping_section_devices">Tay cầm</string>
+    <string name="mapping_selected">Đang chỉnh</string>
+    <string name="mapping_empty_title">Chưa có tay cầm nào kết nối</string>
+    <string name="mapping_empty_description">Hãy kết nối một tay cầm qua Bluetooth hoặc USB rồi quay lại đây.</string>
+    <string name="mapping_section_test">Thử trực tiếp</string>
+    <string name="mapping_section_buttons">Nút bấm</string>
+    <string name="mapping_unbound">Chưa gán</string>
+    <string name="mapping_clear">Xóa gán</string>
+    <string name="mapping_section_combos">Tổ hợp phím</string>
+    <string name="mapping_combos_note">Tổ hợp phím là cố định. Để dùng PS, touchpad hoặc MIC chỉ bằng một nút, hãy gán trong mục “Nút bấm” ở trên.</string>
+    <string name="mapping_section_axes">Cần analog</string>
+    <string name="mapping_invert">Đảo chiều</string>
+    <string name="mapping_reset">Đặt lại</string>
+    <string name="mapping_save">Lưu</string>
+    <string name="mapping_cancel">Hủy</string>
+    <string name="mapping_capture_title">Gán %1$s</string>
+    <string name="mapping_capture_text">Hãy bấm một nút trên tay cầm.</string>
+    <string name="mapping_saved">Đã lưu sơ đồ phím cho tay cầm này.</string>
+    <string name="mapping_reset_done">Đã đặt lại về sơ đồ phím mặc định. Hãy lưu để giữ lại.</string>
+</resources>

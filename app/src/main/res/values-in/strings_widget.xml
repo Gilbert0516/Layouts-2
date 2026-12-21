@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_quick_wake_title">Bangunkan %1$s</string>
+    <string name="home_quick_wake_hint">Dalam mode istirahat. Bangunkan dulu, lalu tombol ini berganti menjadi Streaming.</string>
+    <string name="home_quick_wake_sending">Mengirim sinyal bangun…</string>
+    <string name="home_quick_wake_sent">Sinyal bangun terkirim. Beri konsol beberapa detik.</string>
+    <string name="home_quick_wake_failed">Tidak bisa mengirim sinyal bangun. Ketuk untuk mencoba lagi.</string>
+
+    <string name="widget_name">Pintasan konsol</string>
+    <string name="widget_description">Bangunkan konsol tersanding atau langsung masuk ke mode kontroler.</string>
+    <string name="widget_action_wake">Bangunkan</string>
+    <string name="widget_action_connect">Sambungkan</string>
+    <string name="widget_status_sending">Mengirim…</string>
+    <string name="widget_status_sent">Sinyal terkirim</string>
+    <string name="widget_status_failed">Gagal membangunkan</string>
+    <string name="widget_status_no_address">Belum ada alamat</string>
+    <string name="widget_host_removed">Konsol dihapus</string>
+    <string name="widget_host_removed_hint">Ketuk untuk menyetel ulang</string>
+    <string name="widget_not_configured">Belum pilih konsol</string>
+    <string name="widget_not_configured_hint">Ketuk untuk memilih</string>
+    <string name="widget_preview_name">Ruang tamu</string>
+
+    <string name="widget_config_title">Pilih konsol</string>
+    <string name="widget_config_subtitle">Widget akan membangunkan dan menyambung ke konsol ini.</string>
+    <string name="widget_config_empty_title">Belum ada konsol tersanding</string>
+    <string name="widget_config_empty_description">Sandingkan konsol di aplikasi dulu, lalu tambahkan widget lagi.</string>
+    <string name="widget_config_open_app">Buka aplikasi</string>
+</resources>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  導線アンケート（日本語）。translatable="false" の製品名 key はこのファイルに入れない。
+  Relaypad、Gamepad Pro、JoyLink、PS5、PS4、PC、Mac、Android TV、Bluetooth は訳さない（04 §5.1）。
+-->
+<resources>
+
+    <!-- ヘッダー -->
+    <string name="promo_welcome_title">はじめる前に</string>
+    <string name="promo_welcome_subtitle">ひとつだけ質問です</string>
+    <string name="promo_welcome_body">Relaypad は、お持ちの PS5 または PS4 に接続するアプリです。お手元にあるのはどれですか。</string>
+    <string name="promo_welcome_section">ひとつ選ぶ</string>
+
+    <!-- 選択肢 1 -->
+    <string name="promo_option_console_title">PS5 か PS4 のゲーム機がある</string>
+    <string name="promo_option_console_body">ゲーム機が自宅にあり、電源を入れられるなら、このスマートフォンにストリーミングしたり、スマートフォンをコントローラーとして使ったりできます。</string>
+    <string name="promo_option_console_action">続ける</string>
+
+    <!-- 選択肢 2 -->
+    <string name="promo_option_gamepad_title">コントローラーはあるが、ゲーム機はない</string>
+    <string name="promo_option_gamepad_body">Gamepad Pro は、お持ちのコントローラーをタッチ操作に割り当てるアプリです。実物のボタン、スティック、トリガーで Android のゲームを遊べます。root 化は不要です。</string>
+
+    <!-- 選択肢 3 -->
+    <string name="promo_option_joylink_title">どちらもない</string>
+    <string name="promo_option_joylink_body">JoyLink はこのスマートフォンを、PC、Mac、Android TV 向けの Bluetooth コントローラー、タッチパッド、テレビのリモコンに変えます。機器を買い足す必要はありません。</string>
+
+    <!-- 導線ボタン -->
+    <string name="promo_action_get">%1$s を入手</string>
+    <string name="promo_action_open">%1$s を開く</string>
+    <string name="promo_from_developer">Relaypad と同じ開発者のアプリです。</string>
+    <string name="promo_skip">今はスキップ</string>
+
+    <!-- 首頁空狀態的「我沒有主機」面板（27 B1） -->
+    <string name="promo_no_console_action">ゲーム機がない</string>
+    <string name="promo_no_console_title">ゲーム機がなくても使えるアプリ</string>
+    <string name="promo_no_console_body">Relaypad は PS5 と PS4 専用です。</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tv_home_subtitle">Elige una consola para jugar</string>
+    <string name="tv_home_add_host">Añadir consola</string>
+    <string name="tv_home_add_host_subtitle">Empareja con el PIN que muestra la consola</string>
+    <string name="tv_home_empty_description">Empareja una consola de tu misma red doméstica y luego conecta un mando para empezar a transmitir.</string>
+    <string name="tv_home_need_gamepad">Conecta un mando para transmitir. Sirve por Bluetooth o por USB.</string>
+
+    <string name="tv_host_status_standby">En reposo</string>
+    <string name="tv_host_status_offline">Sin conexión</string>
+    <string name="tv_host_status_searching">Buscando…</string>
+    <string name="tv_host_playing">Jugando a %1$s</string>
+
+    <string name="tv_paywall_same_account">¿Compraste Pro en tu teléfono con la misma cuenta de Google? Aquí se desbloquea solo. Si no, pulsa «Restaurar compra».</string>
+    <string name="tv_settings_restore_subtitle">¿Lo compraste en el teléfono? Restáuralo en este televisor.</string>
+</resources>

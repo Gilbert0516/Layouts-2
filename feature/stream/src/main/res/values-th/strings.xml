@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 連線與重連 -->
+    <string name="stream_connecting">กำลังเชื่อมต่อ…</string>
+    <string name="stream_reconnecting">กำลังเชื่อมต่อใหม่ (%1$d/%2$d)</string>
+
+    <!-- 快捷面板 -->
+    <string name="stream_panel_title">แผงลัด</string>
+    <string name="stream_panel_quality">คุณภาพวิดีโอ</string>
+    <string name="stream_quality_value">%1$dp · %2$d fps · %3$s</string>
+    <string name="stream_quality_live">%1$d fps · %2$dp</string>
+    <string name="stream_quality_unknown">ยังไม่เริ่ม</string>
+    <string name="stream_quality_resolution">ความละเอียด</string>
+    <string name="stream_quality_fps">อัตราเฟรม</string>
+    <string name="stream_quality_fps_format">%1$d fps</string>
+    <string name="stream_quality_apply">เชื่อมต่อใหม่เพื่อใช้ค่านี้</string>
+    <string name="stream_quality_apply_note">ระหว่างเชื่อมต่อใหม่ ภาพจะหยุดไปไม่กี่วินาที</string>
+    <string name="stream_quality_remote_note">การเชื่อมต่อระยะไกลเปลี่ยนกลางคันไม่ได้ ค่าที่เลือกจะใช้ในการเชื่อมต่อครั้งถัดไป</string>
+    <string name="stream_quality_more_note">1080p และ 60 fps เป็นฟีเจอร์ Pro ส่วนโคเดก บิตเรต และตัวถอดรหัส ปรับได้ที่ การตั้งค่า</string>
+    <string name="stream_quality_more_note_free">โคเดก บิตเรต และตัวถอดรหัส ปรับได้ที่ การตั้งค่า</string>
+    <string name="stream_panel_scaling">การปรับขนาดภาพ</string>
+    <string name="stream_scaling_fit">พอดีหน้าจอ</string>
+    <string name="stream_scaling_stretch">ยืดให้เต็ม</string>
+    <string name="stream_scaling_crop">ซูมให้เต็ม</string>
+    <string name="stream_panel_layout">การจัดวาง</string>
+    <string name="stream_layout_auto">อัตโนมัติ</string>
+    <string name="stream_layout_overlay">ซ้อนทับ</string>
+    <string name="stream_layout_split">แยกส่วน</string>
+    <string name="stream_layout_subtitle">แยกส่วน จะแยกภาพกับแป้นบนหน้าจอออกจากกัน จึงไม่บังกัน ส่วน อัตโนมัติ จะแยกส่วนเมื่อหน้าจออยู่ในแนวตั้งหรือเมื่อมือถือจอพับกางออกครึ่งหนึ่ง</string>
+    <string name="stream_pad_preset_compact">กะทัดรัด</string>
+    <string name="stream_pad_preset_standard">มาตรฐาน</string>
+    <string name="stream_pad_preset_subtitle">กะทัดรัด จะใช้ปุ่มที่เล็กและจางกว่า จึงบังภาพน้อยลง ส่วน มาตรฐาน จะใช้เกมแพดขนาดเต็ม และ กำหนดเอง จะใช้ผังปุ่มที่คุณสร้างไว้</string>
+    <string name="stream_pad_preset_custom">กำหนดเอง</string>
+    <string name="stream_pad_preset_custom_empty">ยังไม่มีผังปุ่มที่กำหนดเอง สร้างได้ที่ การตั้งค่า → ผังปุ่ม</string>
+    <string name="stream_panel_pad">เกมแพด</string>
+    <string name="stream_pad_visible_subtitle">อัตโนมัติ จะซ่อนแป้นบนหน้าจอเมื่อมีคอนโทรลเลอร์จริงเชื่อมต่ออยู่ ส่วน แสดงเสมอ จะใช้ได้ทั้งสองแบบพร้อมกัน</string>
+    <string name="stream_pad_auto">อัตโนมัติ</string>
+    <string name="stream_pad_always">แสดงเสมอ</string>
+    <string name="stream_pad_hidden">ซ่อน</string>
+    <string name="stream_pad_alpha">ความทึบของแป้น</string>
+    <string name="stream_pad_scrim">หรี่หน้าจอ</string>
+    <string name="stream_pad_scrim_subtitle">ทำให้ภาพมืดลงเพื่อให้ปุ่มบนหน้าจอเห็นชัดขึ้น ตั้งเป็น 0% เพื่อปิด</string>
+    <string name="stream_pad_coexist_hint">มีคอนโทรลเลอร์เชื่อมต่ออยู่ ต้องการแสดงแป้นบนหน้าจอด้วยไหม</string>
+    <string name="stream_pad_coexist_action">แสดงทั้งสอง</string>
+    <string name="stream_pad_coexist_dismiss">ไว้ก่อน</string>
+    <string name="stream_panel_actions">การกระทำ</string>
+    <string name="stream_screenshot">ภาพหน้าจอ</string>
+    <string name="stream_screenshot_saved">บันทึกภาพหน้าจอลงคลังภาพแล้ว</string>
+    <string name="stream_screenshot_failed">บันทึกภาพหน้าจอไม่สำเร็จ</string>
+    <string name="stream_key_frame">ซ่อมภาพ</string>
+    <string name="stream_key_frame_requested">ขอภาพใหม่จากเครื่องเกมแล้ว</string>
+    <string name="stream_switch_controller">สลับไปโหมดคอนโทรลเลอร์</string>
+    <string name="stream_close_panel">ปิด</string>
+    <string name="stream_end_session">จบเซสชัน</string>
+    <string name="stream_hold_to_exit">กดค้างเพื่อออก</string>
+
+    <!-- 共用按鈕 -->
+    <string name="stream_ok">ตกลง</string>
+    <string name="stream_cancel">ยกเลิก</string>
+    <string name="stream_back_home">กลับหน้าหลัก</string>
+    <string name="stream_open_doctor">ตัวตรวจสอบการเชื่อมต่อ</string>
+
+    <!-- 結束確認 -->
+    <string name="stream_confirm_end_title">จบเซสชันไหม</string>
+    <string name="stream_confirm_end_text">เกมจะยังทำงานต่อบนเครื่องเกม</string>
+
+    <!-- 登入 PIN -->
+    <string name="stream_login_pin_title">PIN เข้าสู่ระบบ</string>
+    <string name="stream_login_pin_text">เครื่องเกมกำลังขอ PIN ที่คุณตั้งไว้สำหรับการเข้าถึงระยะไกล</string>
+    <string name="stream_login_pin_hint">PIN 4 หลัก</string>
+    <string name="stream_login_pin_incorrect">PIN นั้นใช้ไม่ได้ ลองอีกครั้ง</string>
+
+    <!-- 主機要求輸入文字（19 B1） -->
+
+    <!-- 結束原因 -->
+    <string name="stream_end_stopped_title">เซสชันสิ้นสุดแล้ว</string>
+    <string name="stream_end_stopped_body">คุณเป็นผู้จบเซสชันนี้</string>
+    <string name="stream_end_in_use_title">เครื่องเกมไม่ว่าง</string>
+    <string name="stream_end_in_use_body">มีคนกำลังสตรีมจากเครื่องเกมนี้อยู่ ให้จบเซสชันนั้นแล้วลองใหม่</string>
+    <string name="stream_end_shutdown_title">เครื่องเกมปิดอยู่</string>
+    <string name="stream_end_shutdown_body">เครื่องเกมปิดเครื่องแล้ว ปลุกขึ้นมาแล้วเริ่มใหม่</string>
+    <string name="stream_end_version_title">ต้องอัปเดตแอป</string>
+    <string name="stream_end_version_body">ระบบของเครื่องเกมได้รับการอัปเดตแล้ว โปรดรออัปเดตแอปที่รองรับ</string>
+    <string name="stream_end_unreachable_title">เชื่อมต่อกับเครื่องเกมไม่ได้</string>
+    <string name="stream_end_unreachable_body">ตรวจสอบว่าโทรศัพท์กับเครื่องเกมอยู่บนเครือข่าย Wi-Fi เดียวกัน และเปิดใช้การเล่นระยะไกลไว้แล้ว</string>
+    <string name="stream_end_unreachable_remote_body">ช่องทางข้อมูลไปยังเครื่องเกมเชื่อมไม่สำเร็จ ถ้าเปิดแอป VPN หรือพร็อกซีอยู่ ให้เพิ่ม Relaypad ลงในรายการบายพาสของแอปนั้น หรือตรวจเครือข่ายของเครื่องเกมได้ในตัวตรวจสอบการเชื่อมต่อ</string>
+    <string name="stream_end_vpn_hint">มี VPN เปิดอยู่ระหว่างการเชื่อมต่อครั้งนี้ ถ้าเป็นแอป VPN หรือพร็อกซี ให้เพิ่ม Relaypad ลงในรายการบายพาสของแอปนั้นแล้วลองอีกครั้ง</string>
+    <string name="stream_end_setup_failed_title">เครื่องเกมไม่ได้เริ่มเซสชัน</string>
+    <string name="stream_end_setup_failed_body">เชื่อมต่อกับเครื่องเกมได้แล้ว แต่เครื่องเกมหยุดไประหว่างเริ่มเซสชัน รอสักครู่แล้วลองอีกครั้ง ถ้ายังเกิดขึ้นอีก ให้แตะ \"แชร์ข้อมูลวินิจฉัย\" แล้วส่งมาให้เรา</string>
+    <string name="stream_share_diagnostics">แชร์ข้อมูลวินิจฉัย</string>
+    <string name="stream_end_disconnected_title">การเชื่อมต่อหลุด</string>
+    <string name="stream_end_disconnected_body">เครื่องเกมตัดการเชื่อมต่อ ส่วนใหญ่เกิดจากสัญญาณ Wi-Fi อ่อน</string>
+    <string name="stream_end_unknown_title">เซสชันสิ้นสุดแล้ว</string>
+    <string name="stream_end_unknown_body">เซสชันสิ้นสุดด้วยสาเหตุที่ไม่ทราบ</string>
+    <string name="stream_end_regist_title">เครื่องเกมปฏิเสธการเชื่อมต่อ</string>
+    <string name="stream_end_regist_body">เครื่องเกมเข้าสู่ระบบบัญชีของคุณไม่ได้ ตรวจสอบว่าเครื่องเกมเข้าสู่ระบบอยู่ เปิด Remote Play ไว้ และแอปใช้บัญชีเดียวกัน</string>
+    <string name="stream_end_remote_play_off_title">การเล่นระยะไกลปิดอยู่ที่เครื่องเกม</string>
+    <string name="stream_end_remote_play_off_body">เครื่องเกมเปิดอยู่ แต่ไม่รับการเชื่อมต่อการเล่นระยะไกล ที่เครื่องเกม ไปที่ การตั้งค่า → ระบบ → การเล่นระยะไกล แล้วเปิด เปิดใช้การเล่นระยะไกล จากนั้นลองอีกครั้ง</string>
+    <string name="stream_end_not_found_title">ไม่ได้บันทึกเครื่องเกมไว้</string>
+    <string name="stream_end_not_found_body">เครื่องเกมนี้ไม่อยู่ในรายการของคุณแล้ว เพิ่มอีกครั้งเพื่อสตรีม</string>
+    <string name="stream_end_repair_title">ต้องจับคู่ใหม่</string>
+    <string name="stream_end_repair_body">อ่านคีย์ที่บันทึกไว้ของเครื่องเกมนี้ไม่ได้ ให้จับคู่กับเครื่องนี้อีกครั้ง</string>
+    <string name="stream_end_no_address_title">ไม่มีที่อยู่ที่บันทึกไว้</string>
+    <string name="stream_end_no_address_body">ค้นหาเครื่องเกมบนเครือข่ายของคุณก่อน แล้วจึงเริ่มสตรีม</string>
+    <string name="stream_share">แชร์</string>
+    <string name="stream_usb_pad_title">คอนโทรลเลอร์ผ่าน USB</string>
+    <string name="stream_usb_pad_permission">อนุญาตการเข้าถึง USB เพื่อใช้ทริกเกอร์ปรับแรงต้านและการสั่น</string>
+    <string name="stream_usb_pad_grant">อนุญาต</string>
+    <string name="stream_usb_pad_busy_title">การเข้าถึง USB ถูกบล็อก</string>
+    <string name="stream_usb_pad_busy_body">มีไดรเวอร์อื่นบนโทรศัพท์เครื่องนี้ยึดคอนโทรลเลอร์ไว้ จึงส่งการสั่นและแรงต้านไม่ได้ ให้เชื่อมต่อผ่านบลูทูธแทน</string>
+    <string name="stream_minimal_mode">โหมดมินิมอล</string>
+    <string name="stream_minimal_mode_subtitle">ซ่อนแป้นบนหน้าจอ เหลือไว้แค่ภาพ</string>
+    <string name="stream_perf_overlay">แผงแสดงประสิทธิภาพ</string>
+    <string name="stream_perf_overlay_subtitle">แสดงตัวเลขวิดีโอและเครือข่ายแบบเรียลไทม์ทับบนภาพ</string>
+    <string name="stream_perf_style_compact">กะทัดรัด</string>
+    <string name="stream_perf_style_detailed">ละเอียด</string>
+    <string name="stream_stats_video">วิดีโอ</string>
+    <string name="stream_stats_fps">เฟรม</string>
+    <string name="stream_stats_bitrate">บิตเรต</string>
+    <string name="stream_stats_rtt">เวลาส่งไปกลับ</string>
+    <string name="stream_stats_loss">แพ็กเก็ตหาย</string>
+    <string name="stream_stats_decode">ถอดรหัส</string>
+    <string name="stream_stats_render">เรนเดอร์</string>
+    <string name="stream_stats_total">รวม ≈ เวลาส่งไปกลับ + ถอดรหัส + เรนเดอร์</string>
+    <string name="stream_stats_latency_short">ความหน่วง</string>
+    <string name="stream_stats_loss_short">สูญหาย</string>
+    <string name="stream_notice_hevc_unavailable">อุปกรณ์นี้ถอดรหัส HEVC ไม่ได้ จึงสตรีมด้วย H.264 แทน</string>
+    <string name="stream_notice_hdr_unavailable">อุปกรณ์หรือหน้าจอนี้แสดง HDR ไม่ได้ จึงสตรีมด้วย SDR แทน</string>
+    <string name="stream_notice_codec_ps4_h264">PS4 สตรีมได้เฉพาะ H.264 จึงปิด HEVC สำหรับเครื่องเกมนี้</string>
+    <string name="stream_notice_fsr_unavailable">อุปกรณ์นี้รัน FSR ไม่ได้ จึงแสดงภาพโดยตรงแทน</string>
+    <string name="stream_notice_mic_denied">ไม่ได้รับสิทธิ์ใช้ไมโครโฟน</string>
+    <string name="stream_notice_mic_failed">เริ่มใช้ไมโครโฟนไม่สำเร็จ</string>
+    <string name="stream_notice_mic_not_connected">เชื่อมต่อกับเครื่องเกมก่อน</string>
+    <string name="stream_cant_display">เครื่องเกมกำลังแสดงเนื้อหาที่สตรีมไม่ได้ ภาพจะกลับมาเมื่อออกจากหน้าจอนั้น</string>
+    <string name="stream_remote_title">การเชื่อมต่อระยะไกล</string>
+    <string name="stream_remote_back">ย้อนกลับ</string>
+    <string name="stream_remote_cancel">ยกเลิก</string>
+    <string name="stream_remote_retry">ลองอีกครั้ง</string>
+    <string name="stream_remote_open_doctor">เปิดตัวตรวจสอบการเชื่อมต่อ</string>
+    <string name="stream_remote_failed_section">เชื่อมต่อไม่ได้</string>
+    <string name="stream_remote_retrying">ความพยายามแรกไปไม่ถึง กำลังลองใหม่ด้วยการเดาพอร์ตที่กว้างขึ้น</string>
+    <string name="stream_remote_step_token">กำลังเข้าสู่ระบบบัญชีของคุณ</string>
+    <string name="stream_remote_step_session">กำลังเปิดเซสชันระยะไกล</string>
+    <string name="stream_remote_step_addresses">กำลังแลกเปลี่ยนที่อยู่เครือข่าย</string>
+    <string name="stream_remote_step_direct">กำลังสร้างการเชื่อมต่อโดยตรง</string>
+    <string name="stream_remote_fail_no_account">เพิ่มบัญชีก่อน การเข้าสู่ระบบในแอปหรือผ่านเบราว์เซอร์ใช้ได้ทั้งคู่ แต่การค้นหาด้วย Online ID ใช้ไม่ได้</string>
+    <string name="stream_remote_fail_needs_relogin">การเข้าสู่ระบบของบัญชีนี้หมดอายุแล้ว หรือทำไว้ก่อนที่จะมีฟีเจอร์การเชื่อมต่อระยะไกล เข้าสู่ระบบอีกครั้งแล้วลองใหม่</string>
+    <string name="stream_remote_fail_needs_match">เครื่องเกมนี้ยังไม่ได้ผูกกับเครื่องเกมในบัญชีของคุณ เปิด เครื่องเกมในบัญชีของคุณ แล้วเลือกสักครั้ง</string>
+    <string name="stream_remote_fail_needs_pairing">โทรศัพท์เครื่องนี้ไม่มีคีย์จับคู่ของเครื่องเกมนี้ ให้จับคู่ที่บ้านสักครั้งก่อน</string>
+    <string name="stream_remote_fail_host_remote_off">การเล่นระยะไกลถูกปิดไว้ที่เครื่องเกมเอง เปิดได้ที่ การตั้งค่า → ระบบ → การเล่นระยะไกล → เปิดใช้การเล่นระยะไกล</string>
+    <string name="stream_remote_fail_check_remote_play">ตรวจสอบด้วยว่าการเล่นระยะไกลที่เครื่องเกมยังเปิดอยู่: การตั้งค่า → ระบบ → การเล่นระยะไกล → เปิดใช้การเล่นระยะไกล</string>
+    <string name="stream_remote_fail_psn">บริการบัญชีไม่ตอบสนอง ตรวจสอบการเชื่อมต่อแล้วลองใหม่อีกครั้ง ถ้าพื้นที่ของคุณเชื่อมต่อ PlayStation Network ได้ยาก ให้ไปที่ การตั้งค่า → พร็อกซีการเชื่อมต่อ PSN เพื่อส่งทราฟฟิก PSN ผ่านแอปพร็อกซีบนโทรศัพท์</string>
+    <string name="stream_remote_fail_host_offline">เครื่องเกมไม่ตอบสนอง ตรวจสอบว่าเครื่องเปิดอยู่หรืออยู่ในโหมดพัก และเปิด คงการเชื่อมต่ออินเทอร์เน็ต กับ เปิดเครื่องเกมจากเครือข่ายได้ ไว้ในการตั้งค่าพลังงานของเครื่อง</string>
+    <string name="stream_remote_fail_nat_symmetric">เครือข่ายที่ใช้อยู่ไม่อนุญาตให้เชื่อมต่อโดยตรง ลองใช้เครือข่ายอื่น เปิดการเดาพอร์ตในการตั้งค่า หรือใช้ VPN ที่พาคุณไปอยู่บนเครือข่ายเดียวกับเครื่องเกม</string>
+    <string name="stream_remote_fail_cgnat">ผู้ให้บริการของคุณให้ผู้ใช้หลายรายใช้ที่อยู่สาธารณะเดียวกัน เครื่องเกมจึงเข้าถึงคุณโดยตรงไม่ได้ การส่งต่อพอร์ตเองไม่ช่วยในกรณีนี้ ลองใช้เครือข่ายอื่นหรือ VPN</string>
+    <string name="stream_remote_fail_signaling_timeout">เครื่องเกมได้รับคำขอแล้ว แต่คำตอบกลับมาผ่าน PlayStation Network ช้าเกินไป ลองอีกครั้ง ถ้า PSN ในพื้นที่ของคุณช้าหรือไม่เสถียร ให้ตั้งค่าที่ การตั้งค่า → พร็อกซีการเชื่อมต่อ PSN และตรวจสอบด้วยว่าเปิด คงการเชื่อมต่ออินเทอร์เน็ต ไว้ในการตั้งค่าพลังงานของเครื่องเกม</string>
+    <string name="stream_remote_fail_host_network_strict">ฝั่งโทรศัพท์ไม่มีปัญหา แต่เครื่องเกมอยู่หลัง NAT มากกว่าหนึ่งชั้น (โมเด็มไม่ได้อยู่ในโหมดบริดจ์ หรือผู้ให้บริการใช้ CGNAT) การเชื่อมต่อโดยตรงจึงแทบไม่สำเร็จ ให้ตั้งโมเด็มเป็นโหมดบริดจ์หรือเปิด UPnP บนเราเตอร์ ขอที่อยู่ IP สาธารณะจากผู้ให้บริการ หรือใช้ VPN ที่บ้าน เช่น Tailscale</string>
+    <string name="stream_remote_fail_vpn_blocking">แอป VPN หรือพร็อกซีบนโทรศัพท์เครื่องนี้ดักการสตรีมเกมไว้ ให้เพิ่ม Relaypad ลงในรายการบายพาสของแอปนั้น (พร็อกซีแยกตามแอป) แล้วกรอกพอร์ตภายในเครื่องของแอปนั้นที่ การตั้งค่า → พร็อกซีการเชื่อมต่อ PSN เช่น 127.0.0.1:7890</string>
+    <string name="stream_remote_fail_punch">เชื่อมต่อถึงเครื่องเกมโดยตรงไม่ได้ ปกติแปลว่าเครือข่ายปิดกั้นไว้ ลองใช้เครือข่ายอื่น หรือใช้ VPN ที่พาคุณไปอยู่บนเครือข่ายเดียวกับเครื่องเกม</string>
+    <string name="stream_remote_fail_cancelled">ยกเลิกแล้ว</string>
+    <string name="stream_remote_fail_unknown">เชื่อมต่อไม่ได้ ตัวตรวจสอบการเชื่อมต่อบอกได้ว่าเครือข่ายส่วนไหนมีปัญหา</string>
+    <string name="stream_remote_fail_disabled">การเชื่อมต่อระยะไกลใช้ไม่ได้ชั่วคราว โปรดอัปเดตแอปหรือลองใหม่ภายหลัง</string>
+    <string name="stream_remote_open_accounts">ไปที่บัญชี</string>
+    <string name="stream_remote_open_match">ผูกเครื่องเกม</string>
+    <string name="stream_remote_open_pairing">จับคู่เครื่องเกม</string>
+    <string name="stream_remote_open_psn_proxy">การตั้งค่าพร็อกซีการเชื่อมต่อ PSN</string>
+
+    <!-- 外接顯示（13）：手機接電視，畫面過去、手柄留下 -->
+    <string name="stream_external_stage_title">ภาพอยู่บนทีวี</string>
+    <string name="stream_external_stage_body">หน้าจอนี้คือคอนโทรลเลอร์ของคุณ ถอดสายหรือหยุดแคสต์เพื่อให้ภาพกลับมาที่นี่</string>
+    <string name="stream_external_locked">มีหน้าจอเชื่อมต่ออยู่ Pro จะส่งเฉพาะภาพเกมไปที่หน้าจอนั้น และเก็บคอนโทรลเลอร์ไว้บนโทรศัพท์</string>
+    <string name="stream_external_locked_action">ปลดล็อก</string>
+    <string name="stream_external_hint_title">เปิดโหมดเกมของทีวี</string>
+    <string name="stream_external_hint_body">ในโหมดภาพปกติ ทีวีส่วนใหญ่เพิ่มดีเลย์ราว 60 ถึง 120 ms โหมดเกมลดเหลือ 10 ถึง 30 ms ซึ่งเป็นสิ่งที่ช่วยได้มากที่สุด การต่อสายก็เร็วกว่าการแคสต์ เพราะการแคสต์เพิ่มดีเลย์อีก 100 ms ขึ้นไป</string>
+    <string name="stream_external_hint_dismiss">รับทราบ</string>
+
+    <!-- 直播助手（docs/28 §4.1、§7.2）：QuickPanel 入口、HDR 提示、返回確認多的一句 -->
+    <string name="stream_live_entry">เริ่มไลฟ์</string>
+    <string name="stream_live_entry_subtitle">ไลฟ์เกมนี้ไปที่ช่องของคุณ</string>
+    <string name="stream_live_entry_active">คุณกำลังไลฟ์ แตะเพื่อควบคุมไลฟ์</string>
+    <string name="stream_live_hdr_notice">HDR เปิดอยู่ สีบนไลฟ์อาจดูซีด ถ้าต้องการสีที่ถูกต้อง ให้ปิด HDR ในการตั้งค่าแล้วเชื่อมต่อใหม่</string>
+    <string name="stream_confirm_end_live">คุณกำลังไลฟ์อยู่ ถ้าออกจากหน้านี้ ไลฟ์จะจบลง</string>
+</resources>

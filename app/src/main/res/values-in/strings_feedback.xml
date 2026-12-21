@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_feedback">Kirim masukan</string>
+    <string name="settings_feedback_desc">Pertanyaan, bug atau ide — kirim email ke kami.</string>
+    <string name="feedback_subject">Masukan Relaypad</string>
+    <string name="feedback_body_hint">Detail di bawah ini membantu pengembang mendiagnosis masalah. Mohon jangan dihapus.</string>
+    <string name="feedback_body_prompt">Silakan jelaskan masalah atau saran Anda di bawah ini:</string>
+    <string name="feedback_diagnostics_copied">Data diagnostik disalin</string>
+    <string name="error_no_app_to_handle">Tidak ada aplikasi yang bisa menangani ini.</string>
+</resources>

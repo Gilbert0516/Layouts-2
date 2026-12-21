@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- إطار الصفحة -->
+    <string name="doctor_title">تشخيص الاتصال</string>
+    <string name="doctor_back">رجوع</string>
+    <string name="doctor_status_checking">جارٍ الفحص…</string>
+    <string name="doctor_status_all_good">كل شيء سليم</string>
+    <string name="doctor_status_issue_one">مشكلة واحدة</string>
+    <string name="doctor_status_issues">%1$d مشكلات</string>
+    <string name="doctor_how_to_fix">كيفية الإصلاح</string>
+    <string name="doctor_copy_report">نسخ التقرير</string>
+    <string name="doctor_share">مشاركة</string>
+    <string name="doctor_run_again">إعادة الفحص</string>
+    <string name="doctor_copied">تم نسخ التقرير</string>
+    <string name="doctor_dismiss">تجاهل</string>
+    <string name="doctor_share_unavailable">لا يوجد تطبيق يمكنه مشاركة النص على هذا الجهاز</string>
+    <string name="doctor_hint_no_console">أعدّ جهاز ألعاب أولًا لتُنفَّذ أيضًا الفحوص التي تحتاج إليه.</string>
+
+    <!-- نص التقرير (للنسخ والمشاركة) -->
+    <string name="doctor_report_console">جهاز الألعاب</string>
+    <string name="doctor_report_generated">تاريخ الإنشاء</string>
+    <string name="doctor_report_fix">الحل</string>
+
+    <!-- مشترك -->
+    <string name="doctor_detail_pending">جارٍ الفحص…</string>
+    <string name="doctor_value_ms">%1$s ms</string>
+    <string name="doctor_value_mb">%1$d MB</string>
+    <string name="doctor_band_unknown">نطاق غير معروف</string>
+
+    <!-- 01 نوع شبكة الهاتف والنطاق -->
+    <string name="doctor_check_network_title">شبكة الهاتف</string>
+    <string name="doctor_check_network_wifi">Wi-Fi، %1$s</string>
+    <string name="doctor_check_network_ethernet">شبكة سلكية</string>
+    <string name="doctor_check_network_cellular">بيانات الجوال</string>
+    <string name="doctor_check_network_other">متصل، لكن ليس عبر Wi-Fi ولا عبر شبكة سلكية</string>
+    <string name="doctor_check_network_none">غير متصل بأي شبكة</string>
+    <string name="doctor_check_network_fix_band">نطاق 2.4 GHz مزدحم ويؤدي إلى فقدان الإطارات. انضم إلى شبكة 5 GHz أو 6 GHz من جهاز التوجيه نفسه.</string>
+    <string name="doctor_check_network_fix_cellular">يتطلب اللعب المحلي وجود الهاتف وجهاز الألعاب على الشبكة نفسها. أوقف بيانات الجوال وانضم إلى شبكة Wi-Fi المنزلية.</string>
+    <string name="doctor_check_network_fix_none">وصّل الهاتف بشبكة Wi-Fi المنزلية أولًا، ثم أعد الفحص.</string>
+    <string name="doctor_check_network_fix_other">انضم إلى شبكة Wi-Fi المنزلية ليتمكن الهاتف وجهاز الألعاب من رؤية بعضهما.</string>
+
+    <!-- 02 على الشبكة نفسها مع جهاز الألعاب -->
+    <string name="doctor_check_subnet_title">على الشبكة نفسها مع جهاز الألعاب</string>
+    <string name="doctor_check_subnet_pass">الهاتف %1$s وجهاز الألعاب %2$s على شبكة فرعية واحدة</string>
+    <string name="doctor_check_subnet_fail">الهاتف %1$s وجهاز الألعاب %2$s على شبكتين فرعيتين مختلفتين</string>
+    <string name="doctor_check_subnet_no_local">لا يملك هذا الهاتف عنوان IPv4 على الشبكة الحالية</string>
+    <string name="doctor_check_subnet_skipped">لا يوجد عنوان لجهاز الألعاب لمقارنته</string>
+    <string name="doctor_check_subnet_fix">الجهازان خلف جهازي توجيه مختلفين، أو أن أحدهما على شبكة ضيوف. ضعهما على جهاز التوجيه نفسه وأوقف وضع الضيوف وعزل نقطة الوصول.</string>
+
+    <!-- 03 حالة جهاز الألعاب -->
+    <string name="doctor_check_console_title">حالة جهاز الألعاب</string>
+    <string name="doctor_check_console_ready">جاهز للاتصال</string>
+    <string name="doctor_check_console_standby">في وضع السكون</string>
+    <string name="doctor_check_console_missing">لا استجابة على هذه الشبكة</string>
+    <string name="doctor_check_console_skipped">لم يتم إعداد أي جهاز ألعاب بعد</string>
+    <string name="doctor_check_console_fix_standby">أيقظ جهاز الألعاب من الإعدادات → أجهزة الألعاب بالضغط على «إيقاظ»، أو اضغط «ابدأ البث» مباشرةً فهو يوقظه أولًا. وتأكد أيضًا من السماح لجهاز الألعاب بالتشغيل عبر جهاز على الشبكة.</string>
+    <string name="doctor_check_console_fix_missing">شغّل جهاز الألعاب، وتحقق من تفعيل Remote Play عليه، وتأكد من أنه على الشبكة نفسها مع هذا الهاتف.</string>
+    <string name="doctor_check_remote_play_title">Remote Play على جهاز الألعاب</string>
+    <string name="doctor_check_remote_play_on">مفعّل، بحسب حسابك</string>
+    <string name="doctor_check_remote_play_off">معطّل، بحسب حسابك</string>
+    <string name="doctor_check_remote_play_refused">رفض جهاز الألعاب آخر اتصال لأن Remote Play كان معطّلًا</string>
+    <string name="doctor_check_remote_play_unknown">لا يمكن التحقق من ذلك من هذا الهاتف حاليًا</string>
+    <string name="doctor_check_remote_play_fix">على جهاز الألعاب، افتح الإعدادات → النظام → اللعب عن بُعد وفعّل خيار تفعيل اللعب عن بُعد، ثم اتصل مرة أخرى.</string>
+
+    <!-- 04 اتصال جهاز الألعاب سلكي أم لاسلكي -->
+
+    <!-- 05 زمن الذهاب والإياب إلى جهاز الألعاب والتذبذب -->
+    <string name="doctor_check_rtt_title">زمن الذهاب والإياب والتذبذب</string>
+    <string name="doctor_check_rtt_detail">المتوسط %1$s ms، التذبذب %2$s ms، %3$d مفقودة من %4$d</string>
+    <string name="doctor_check_rtt_lost">لا استجابة من جهاز الألعاب على منفذ TCP 9295</string>
+    <string name="doctor_check_rtt_skipped">لا يوجد عنوان لجهاز الألعاب لفحصه</string>
+    <string name="doctor_check_rtt_fix_slow">تجاوز 30 ms على شبكة منزلية يعني في الغالب ضعف إشارة Wi-Fi. اقترب من جهاز التوجيه، أو انتقل إلى 5 GHz، أو وصّل جهاز الألعاب بكابل.</string>
+    <string name="doctor_check_rtt_fix_lost">أيقظ جهاز الألعاب، ثم تحقق من أن لا شيء في جهاز التوجيه يحجب حركة البيانات بين الأجهزة.</string>
+
+    <!-- 06 تقدير سرعة التنزيل والرفع -->
+    <string name="doctor_check_bandwidth_title">تقدير سرعة الاتصال</string>
+    <string name="doctor_check_bandwidth_detail">التنزيل %1$s Mbps، الرفع %2$s Mbps (تقدير يبلّغ عنه النظام)</string>
+    <string name="doctor_check_bandwidth_skipped">لا يبلّغ النظام عن أي سرعة اتصال على هذه الشبكة</string>
+    <string name="doctor_check_bandwidth_fix">دون 15 Mbps ستتقطع الصورة. اخفض جودة البث، أو اقترب من جهاز التوجيه.</string>
+
+    <!-- 07 تطبيقات VPN والتصفية -->
+    <string name="doctor_check_vpn_title">تطبيقات VPN والتصفية</string>
+    <string name="doctor_check_vpn_pass">لا يوجد VPN على الشبكة النشطة</string>
+    <string name="doctor_check_vpn_fail">يستحوذ تطبيق VPN أو تطبيق تصفية على الشبكة النشطة</string>
+    <string name="doctor_check_vpn_tunnel">VPN مفعّل، لكن جهاز الألعاب يستجيب عبره. هذه هي الطريقة المدعومة للعب من خارج شبكتك المنزلية.</string>
+    <string name="doctor_check_vpn_fix">تطبيقات VPN و DNS الخاص وحجب الإعلانات قد تعيد توجيه حركة البيانات المحلية وتخفي جهاز الألعاب. في المنزل، أوقفها أثناء اللعب. ومع VPN منزلي، تأكد من أنه يوجّه حركة البيانات إلى شبكتك المنزلية.</string>
+
+    <!-- 08 تداخل Bluetooth -->
+    <string name="doctor_check_bluetooth_title">تداخل Bluetooth</string>
+    <string name="doctor_check_bluetooth_off">‏Bluetooth مُوقف</string>
+    <string name="doctor_check_bluetooth_pad">‏Bluetooth مُفعّل مع يد تحكم متصلة</string>
+    <string name="doctor_check_bluetooth_idle">‏Bluetooth وWi-Fi يعملان معًا على نطاق 2.4 GHz، ويتشاركان هذا النطاق، ما قد يسبب تقطيعًا.</string>
+    <string name="doctor_check_bluetooth_5ghz">‏Bluetooth مُفعّل، لكن Wi-Fi ليس على نطاق 2.4 GHz، فلا مشكلة في ذلك.</string>
+    <string name="doctor_check_bluetooth_fix">إذا تقطّع البث، فانقل Wi-Fi إلى نطاق 5 GHz. واستخدم كابل USB مع يد التحكم فقط إذا أردت تجنّب Bluetooth تمامًا.</string>
+    <!-- مدخل الملاحظات بالبريد -->
+    <string name="doctor_send_report">راسلنا بالبريد</string>
+    <string name="doctor_feedback_subject">تقرير اتصال Relaypad</string>
+    <string name="doctor_port_title">منافذ الراوتر</string>
+    <string name="doctor_port_back">رجوع</string>
+    <string name="doctor_port_open">افتح إعدادات منافذ الراوتر</string>
+    <string name="doctor_port_console_section">جهاز الألعاب</string>
+    <string name="doctor_port_no_console">لم يُقترن أي جهاز ألعاب بعد</string>
+    <string name="doctor_port_generation_5">الجيل الخامس</string>
+    <string name="doctor_port_generation_4">الجيل الرابع</string>
+    <string name="doctor_port_address_label">عنوان جهاز الألعاب على شبكتك المنزلية</string>
+    <string name="doctor_port_address_hint">192.168.1.20</string>
+    <string name="doctor_port_address_invalid">هذا لا يبدو عنوانًا محليًا بعد.</string>
+    <string name="doctor_port_upnp_section">تلقائي (UPnP)</string>
+    <string name="doctor_port_gateway_found">راوترك يقبل UPnP</string>
+    <string name="doctor_port_gateway_missing">لم يُعثر على راوتر يدعم UPnP على هذه الشبكة</string>
+    <string name="doctor_port_gateway_checking">جارٍ فحص الراوتر…</string>
+    <string name="doctor_port_wan">يبلغ الراوتر أن عنوان الإنترنت لديه هو %1$s</string>
+    <string name="doctor_port_map">مرّر المنافذ تلقائيًا</string>
+    <string name="doctor_port_renew">جدّد تمرير المنافذ</string>
+    <string name="doctor_port_remove">أزل تمرير المنافذ</string>
+    <string name="doctor_port_mapped">تم تمرير كل المنافذ.</string>
+    <string name="doctor_port_removed">تمت إزالة تمرير المنافذ.</string>
+    <string name="doctor_port_failed">رفض الراوتر الطلب.</string>
+    <string name="doctor_port_no_gateway">لا يوجد راوتر يدعم UPnP على هذه الشبكة، لذا لم يتغير شيء. استخدم القائمة اليدوية أدناه.</string>
+    <string name="doctor_port_not_same_lan">هاتفك ليس على الشبكة نفسها مع جهاز الألعاب، لذا لم يتغير شيء. اتصل بشبكة Wi-Fi المنزلية وأعد المحاولة.</string>
+    <string name="doctor_port_partial">رُفضت بعض المنافذ، عادةً لأن شيئًا آخر يستخدمها بالفعل.</string>
+    <string name="doctor_port_upnp_disabled">التعيين التلقائي غير متاح مؤقتًا. اضبط المنافذ يدويًا أدناه.</string>
+    <string name="doctor_port_permanent_lease">لا يقبل الراوتر إلا التعيينات الدائمة. أزلها من هنا عندما لا تعود بحاجة إليها.</string>
+    <string name="doctor_port_entry_ok">ممرَّر</string>
+    <string name="doctor_port_entry_failed">مرفوض</string>
+    <string name="doctor_port_role_wake">الإيقاظ</string>
+    <string name="doctor_port_role_control">التحكم</string>
+    <string name="doctor_port_role_data">الفيديو والصوت</string>
+    <string name="doctor_port_manual_section">الإعداد يدويًا</string>
+    <string name="doctor_port_manual_steps">افتح صفحة إدارة الراوتر، وابحث عن تمرير المنافذ، وأضف قاعدة واحدة لكل سطر أدناه. وجّه كل قاعدة إلى عنوان جهاز الألعاب أعلاه، واستخدم الرقم نفسه للمنفذ الخارجي والداخلي.</string>
+    <string name="doctor_port_copy">انسخ هذه الإعدادات</string>
+    <string name="doctor_port_router_hint">صفحة الإدارة تكون عادةً على أحد هذه العناوين:</string>
+    <string name="doctor_port_security_note">تمرير المنافذ يفتح جهاز الألعاب على الإنترنت. الأفضل استخدام VPN يضع هاتفك على الشبكة نفسها مع جهاز الألعاب، وأزل التمرير عندما لا تعود تحتاجه.</string>
+    <string name="doctor_check_upnp_title">UPnP في الراوتر</string>
+    <string name="doctor_check_upnp_pass">راوترك يقبل تمرير المنافذ تلقائيًا</string>
+    <string name="doctor_check_upnp_warn">لا يوجد راوتر يدعم UPnP على هذه الشبكة</string>
+    <string name="doctor_check_upnp_unknown">تعذّر فحص الراوتر</string>
+    <string name="doctor_check_upnp_fix">التمرير التلقائي غير متاح، لذا اضبط المنافذ يدويًا من الإعدادات → تمرير منافذ الراوتر. كل شيء آخر يظل يعمل.</string>
+    <string name="doctor_check_nat_title">ترجمة عناوين الشبكة</string>
+    <string name="doctor_check_nat_pass">شبكتك تسمح باتصال مباشر</string>
+    <string name="doctor_check_nat_cgnat">مزوّدك يشارك عنوانًا واحدًا بين منازل كثيرة</string>
+    <string name="doctor_check_nat_symmetric">شبكتك تخصص منفذًا مختلفًا لكل وجهة</string>
+    <string name="doctor_check_nat_random_ports">المنافذ تُخصص عشوائيًا، لذا يلزم تخمينها</string>
+    <string name="doctor_check_nat_skipped">تعذّر الوصول إلى خادم اختبار</string>
+    <string name="doctor_check_nat_fix">الاتصالات المباشرة تفشل عادةً هنا. جرّب شبكة أخرى، أو استخدم VPN يضع هاتفك على الشبكة نفسها مع جهاز الألعاب.</string>
+    <string name="doctor_check_public_ip_title">عنوان IPv4 عام</string>
+    <string name="doctor_check_public_ip_pass">هذه الشبكة لديها عنوان IPv4 عام</string>
+    <string name="doctor_check_public_ip_fail">هذه الشبكة ليس لديها عنوان IPv4 عام</string>
+    <string name="doctor_check_public_ip_skipped">تعذّر الوصول إلى خادم اختبار</string>
+    <string name="doctor_check_public_ip_fix">اللعب عن بُعد يحتاج إلى IPv4. انتقل إلى شبكة توفره.</string>
+    <string name="doctor_check_account_title">الحساب</string>
+    <string name="doctor_check_account_ready">هذا الهاتف لديه حساب يصلح للعب عن بُعد</string>
+    <string name="doctor_check_account_none">لا يوجد حساب محفوظ على هذا الهاتف</string>
+    <string name="doctor_check_account_none_fix">سجّل الدخول من معالج الإعداد أو من الإعدادات، ثم أعد الفحص.</string>
+    <string name="doctor_check_account_needs_relogin">تسجيل الدخول المحفوظ لا يصلح للعب عن بُعد</string>
+    <string name="doctor_check_account_needs_relogin_fix">سجّل الدخول مرة أخرى بالحساب نفسه. يظل الإقران المحلي يعمل، لكن اللعب عن بُعد يحتاج إلى تسجيل دخول جديد.</string>
+    <string name="doctor_check_device_title">قدرات الجهاز</string>
+    <string name="doctor_check_device_ok">ذاكرة %1$s، مع فك ترميز H.264 عتادي</string>
+    <string name="doctor_check_device_warn">قد يجد هذا الهاتف صعوبة في البث: %1$s</string>
+    <string name="doctor_check_device_fix">اضبط الصورة على 720p / 30 fps في الإعدادات. ما زال البث يعمل على هذا الهاتف، لكن الإعدادات الأعلى ستتقطّع أو تنقطع.</string>
+    <string name="doctor_check_device_reason_separator">"، "</string>
+    <string name="doctor_check_device_reason_ram">ذاكرة أقل من 4 GB</string>
+    <string name="doctor_check_device_reason_low_ram">وضع الأجهزة منخفضة الذاكرة</string>
+    <string name="doctor_check_device_reason_decoder">بلا وحدة فك ترميز فيديو عتادية</string>
+
+    <!-- 外接顯示（13 §5.4）：回答「線插了但 app 沒反應」 -->
+    <string name="doctor_check_external_display_title">شاشة خارجية</string>
+    <string name="doctor_check_external_display_ready">هناك شاشة متصلة، لذا يمكن إرسال الصورة إليها أثناء البث</string>
+    <string name="doctor_check_external_display_none">لا توجد شاشة خارجية متصلة الآن</string>
+    <string name="doctor_check_external_display_fix">إذا كان الكابل موصولًا بالفعل، فقد لا يستطيع هاتفك إخراج الفيديو عبر USB-C. كثير من هواتف الفئة المتوسطة لا تستطيع ذلك، ولا توجد طريقة للتحقق قبل التجربة. والبث اللاسلكي من إعدادات النظام يعمل أيضًا، لكن بتأخير أكبر.</string>
+
+    <!--
+      2026-10 大陸等地區的遠端連線：PSN 連線、VPN 繞過、主機網路三項、分享遠端診斷記錄。
+      「PlayStation Network」「PSN」屬 app 內敘述性使用（04 §5.6 收窄後允許）。
+      「Settings, PSN connection proxy」引用 app 模組 settings_row_psn_proxy 的字面，各語言要跟著那條走。
+      doctor_check_host_detail_measured 的 %2$s 是系統產生的相對時間（「3 hours ago」），本身已在地化。
+    -->
+    <string name="doctor_action_open_settings">فتح الإعدادات</string>
+    <string name="doctor_share_diagnostics">مشاركة سجل الاتصال عن بُعد</string>
+    <string name="doctor_share_diagnostics_subject">سجل الاتصال عن بُعد في Relaypad</string>
+
+    <string name="doctor_check_vpn_bypass_ok">VPN مفعّل، لكن اللعب عن بُعد يمرّر بث اللعبة خارجه تلقائيًا</string>
+    <string name="doctor_check_vpn_bypass_blocked">تطبيق VPN أو البروكسي هذا لا يسمح للتطبيقات الأخرى بتجاوزه، لذا يحجب بث اللعبة عن بُعد</string>
+    <string name="doctor_check_vpn_bypass_fix">في تطبيق VPN أو البروكسي، أضف Relaypad إلى قائمة التجاوز (بروكسي لكل تطبيق)، ثم اضبط الإعدادات → بروكسي اتصال PSN حتى تظل حركة بيانات PSN تمر عبر البروكسي.</string>
+
+    <string name="doctor_check_psn_title">اتصال PlayStation Network</string>
+    <string name="doctor_check_psn_pass">يمكن الوصول إليها من هذا الهاتف</string>
+    <string name="doctor_check_psn_pass_proxy">يمكن الوصول إليها عبر البروكسي</string>
+    <string name="doctor_check_psn_slow">يمكن الوصول إليها لكن ببطء، لذا سيستغرق تسجيل الدخول والاتصال عن بُعد وقتًا أطول</string>
+    <string name="doctor_check_psn_fail">تعذّر الوصول إلى PlayStation Network من هذا الهاتف</string>
+    <string name="doctor_check_psn_fail_proxy">تعذّر الوصول إلى PlayStation Network عبر البروكسي المضبوط في الإعدادات</string>
+    <string name="doctor_check_psn_skipped">لم يكتمل الفحص في الوقت المحدد</string>
+    <string name="doctor_check_psn_fix">إذا كانت PlayStation Network محجوبة أو بطيئة في منطقتك، فاضبط ذلك من الإعدادات → بروكسي اتصال PSN. تمر حركة بيانات PSN وحدها عبر البروكسي، ويبقى بث اللعبة متصلًا مباشرة.</string>
+    <string name="doctor_check_psn_fix_proxy">تأكد من أن تطبيق البروكسي يعمل، وأن المنفذ في الإعدادات → بروكسي اتصال PSN يطابق المنفذ الذي يستخدمه.</string>
+
+    <string name="doctor_section_host_network">شبكة جهاز الألعاب المنزلية</string>
+    <string name="doctor_section_host_network_hint">الفحوص أعلاه تخص الشبكة التي عليها هاتفك الآن، أما هذه فتخص الشبكة في جهة جهاز الألعاب.</string>
+    <string name="doctor_check_host_detail_measured">%1$s (آخر فحص %2$s)</string>
+    <string name="doctor_check_host_unknown">لم يُفحص بعد. شغّل التشخيص مرة وهاتفك على شبكة Wi-Fi التي عليها جهاز الألعاب، أو اتصل عن بُعد مرة واحدة.</string>
+
+    <string name="doctor_check_host_public_title">العنوان العام لجهاز الألعاب</string>
+    <string name="doctor_check_host_public_ok">لدى شبكة جهاز الألعاب عنوان IP عام خاص بها</string>
+    <string name="doctor_check_host_public_cgnat">مزوّد جهاز الألعاب يشارك عنوانًا واحدًا بين منازل كثيرة (CGNAT)</string>
+    <string name="doctor_check_host_public_double_nat">جهاز الألعاب خلف راوترين (NAT مزدوج)</string>
+    <string name="doctor_check_host_public_cgnat_fix">مع عنوان مشترك لا تنجح الاتصالات المباشرة من الخارج تقريبًا، ولن يفيد تمرير المنافذ. اطلب من مزوّدك عنوان IP عامًا، أو استخدم VPN منزليًا مثل Tailscale يضع هاتفك على شبكتك المنزلية.</string>
+    <string name="doctor_check_host_public_double_nat_fix">يكون هذا عادةً مودم المزوّد مع راوترك الخاص. ضع المودم في وضع الجسر، أو فعّل DMZ في المودم ووجّهه إلى راوترك.</string>
+
+    <string name="doctor_check_host_upnp_title">UPnP في راوتر جهاز الألعاب</string>
+    <string name="doctor_check_host_upnp_ok">الراوتر في المنزل يقبل تمرير المنافذ تلقائيًا</string>
+    <string name="doctor_check_host_upnp_off">UPnP معطّل في الراوتر المنزلي</string>
+    <string name="doctor_check_host_upnp_fix">فعّل UPnP من إعدادات راوتر منزلك، أو مرِّر المنافذ يدويًا من صفحة «منافذ الراوتر» وأنت في المنزل.</string>
+
+    <string name="doctor_check_host_nat_title">نوع NAT لجهاز الألعاب</string>
+    <string name="doctor_check_host_nat_ok">الراوتر في المنزل يُبقي المنافذ ثابتة، لذا تنجح الاتصالات المباشرة</string>
+    <string name="doctor_check_host_nat_strict">الراوتر في المنزل يختار المنافذ بشكل غير متوقع، لذا تفشل الاتصالات المباشرة غالبًا</string>
+    <string name="doctor_check_host_nat_fix">فعّل UPnP على راوتر منزلك أو مرِّر المنافذ يدويًا. وإذا أظهر فحص العنوان أعلاه أن العنوان مشترك، فلن يفيد ذلك، فاستخدم VPN منزليًا بدلًا منه.</string>
+</resources>

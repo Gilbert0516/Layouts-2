@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tv_home_subtitle">Oynamak için bir konsol seçin</string>
+    <string name="tv_home_add_host">Konsol ekle</string>
+    <string name="tv_home_add_host_subtitle">Konsolda gösterilen PIN ile eşleştirin</string>
+    <string name="tv_home_empty_description">Aynı ev ağındaki bir konsolu eşleştirin, ardından akışı başlatmak için bir oyun kumandası bağlayın.</string>
+    <string name="tv_home_need_gamepad">Akış için bir oyun kumandası bağlayın. Bluetooth da USB de olur.</string>
+    <string name="tv_host_status_standby">Dinlenme modu</string>
+    <string name="tv_host_status_offline">Çevrimdışı</string>
+    <string name="tv_host_status_searching">Aranıyor…</string>
+    <string name="tv_host_playing">Oynanıyor: %1$s</string>
+    <string name="tv_paywall_same_account">Pro\'yu telefonunuzda aynı Google hesabıyla mı satın aldınız? Burada otomatik olarak açılır. Açılmazsa “Satın almayı geri yükle” düğmesine basın.</string>
+    <string name="tv_settings_restore_subtitle">Telefonunuzda mı satın aldınız? Bu TV\'de geri yükleyin.</string>
+</resources>

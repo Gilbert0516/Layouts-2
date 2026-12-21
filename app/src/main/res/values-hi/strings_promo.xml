@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  प्रोमो सवाल (hi)। translatable="false" वाले प्रोडक्ट नाम इस फ़ाइल में नहीं हैं।
+  अनुवाद नहीं: Relaypad, Gamepad Pro, JoyLink, PS5, PS4, PC, Mac, Android TV, Bluetooth।
+-->
+<resources>
+
+    <!-- हेडर -->
+    <string name="promo_welcome_title">शुरू करने से पहले</string>
+    <string name="promo_welcome_subtitle">बस एक छोटा सवाल</string>
+    <string name="promo_welcome_body">Relaypad आपके अपने PS5 या PS4 से कनेक्ट होता है। आपके पास क्या है?</string>
+    <string name="promo_welcome_section">एक चुनें</string>
+
+    <!-- पहला विकल्प -->
+    <string name="promo_option_console_title">PS5 या PS4 कंसोल</string>
+    <string name="promo_option_console_body">आपका कंसोल घर पर है और आप उसे चालू कर सकते हैं। उसे इस फ़ोन पर स्ट्रीम करें, या फ़ोन को ही उसका कंट्रोलर बना लें।</string>
+    <string name="promo_option_console_action">जारी रखें</string>
+
+    <!-- दूसरा विकल्प -->
+    <string name="promo_option_gamepad_title">कंट्रोलर है, कंसोल नहीं</string>
+    <string name="promo_option_gamepad_body">Gamepad Pro आपके मौजूदा कंट्रोलर को स्क्रीन के टच पर मैप करता है, ताकि कोई भी Android गेम असली बटन, स्टिक और ट्रिगर से खेला जा सके। root की ज़रूरत नहीं।</string>
+
+    <!-- तीसरा विकल्प -->
+    <string name="promo_option_joylink_title">दोनों में से कोई नहीं</string>
+    <string name="promo_option_joylink_body">JoyLink इस फ़ोन को PC, Mac और Android TV के लिए Bluetooth कंट्रोलर, टचपैड और TV रिमोट बना देता है। अलग से कोई हार्डवेयर नहीं चाहिए।</string>
+
+    <!-- प्रोमो बटन -->
+    <string name="promo_action_get">%1$s पाएँ</string>
+    <string name="promo_action_open">%1$s खोलें</string>
+    <string name="promo_from_developer">Relaypad बनाने वाले डेवलपर की ही ऐप।</string>
+    <string name="promo_skip">अभी रहने दें</string>
+
+    <!-- 首頁空狀態的「我沒有主機」面板（27 B1） -->
+    <string name="promo_no_console_action">मेरे पास कंसोल नहीं है</string>
+    <string name="promo_no_console_title">कंसोल नहीं है? इन्हें कंसोल की ज़रूरत नहीं</string>
+    <string name="promo_no_console_body">Relaypad सिर्फ़ PS5 या PS4 के साथ काम करता है।</string>
+</resources>

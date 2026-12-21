@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AI 副駕駛：串流頁入口、提問列、字幕條、錯誤文案（docs/23/06 §3.2、§3.3、§3.9）。 -->
+<resources>
+    <!-- HUD 入口（無障礙描述） -->
+    <string name="copilot_hud_voice">Tanya AI dengan suara</string>
+
+    <!-- 提問列 -->
+    <string name="copilot_prompt_listening">Mendengarkan…</string>
+    <string name="copilot_prompt_mic">Tahan untuk bicara</string>
+    <string name="copilot_prompt_no_speech">Suaranya kurang jelas. Tahan untuk bicara lagi</string>
+    <string name="copilot_prompt_mic_denied">Tidak ada akses mikrofon. Ketik saja di panel panduan game</string>
+    <string name="copilot_close">Tutup</string>
+
+    <!-- 字幕條 -->
+    <string name="copilot_bar_thinking">Sedang berpikir…</string>
+    <string name="copilot_bar_guess">Tebakan</string>
+    <string name="copilot_bar_expand">Tampilkan jawaban lengkap</string>
+    <string name="copilot_bar_collapse">Ciutkan</string>
+    <string name="copilot_open_settings">Buka Setelan</string>
+
+    <!-- 快捷面板 -->
+    <string name="copilot_panel_title">Asisten AI</string>
+    <string name="copilot_panel_enabled">Tanya soal layar</string>
+    <string name="copilot_panel_enabled_subtitle">Gambar hanya dikirim ke penyedia Anda saat Anda bertanya</string>
+    <string name="copilot_panel_describe">Jelaskan layar</string>
+
+    <!-- 錯誤：每一種 CopilotError 一條 -->
+    <string name="copilot_bar_error_no_key">Tambahkan API key di Setelan terlebih dulu</string>
+    <string name="copilot_bar_error_unauthorized">Key ini tidak diterima. Periksa di Setelan</string>
+    <string name="copilot_bar_error_rate_limited">Terlalu banyak pertanyaan sekaligus. Tunggu sebentar lalu coba lagi</string>
+    <string name="copilot_bar_error_timeout">Penyedia tidak merespons</string>
+    <string name="copilot_bar_error_network">Tidak bisa menjangkau penyedia. Periksa koneksi Anda</string>
+    <string name="copilot_bar_error_refused">Saya tidak akan menjawab itu</string>
+    <string name="copilot_bar_error_server">Penyedia sedang bermasalah. Coba lagi nanti</string>
+    <string name="copilot_bar_error_malformed">Balasannya kacau. Coba tanyakan lagi</string>
+    <string name="copilot_bar_error_unknown">Terjadi kesalahan. Coba lagi</string>
+    <string name="copilot_bar_error_search_disabled">Organisasi pemilik key ini menonaktifkan pencarian web.</string>
+
+    <!-- 攻略面板（docs/23/08 §2.2、§2.3） -->
+    <string name="copilot_hud_guide">Panduan game</string>
+    <string name="copilot_panel_guide">Panel panduan game</string>
+    <string name="copilot_guide_title">Panduan</string>
+    <string name="copilot_guide_tab_current">Saat ini</string>
+    <string name="copilot_guide_tab_recent">Terbaru</string>
+    <string name="copilot_guide_game_hint">Nama game (agar lebih akurat)</string>
+    <string name="copilot_guide_topic_hint">Butuh bantuan soal apa?</string>
+    <string name="copilot_guide_search">Cari</string>
+    <string name="copilot_guide_cancel">Batal</string>
+    <string name="copilot_guide_quick_boss">Lawan bos</string>
+    <string name="copilot_guide_quick_stuck">Mentok di cerita</string>
+    <string name="copilot_guide_quick_collect">Item koleksi</string>
+    <string name="copilot_guide_quick_build">Build &amp; skill</string>
+    <string name="copilot_guide_quick_start">Tips pemula</string>
+    <string name="copilot_guide_suggest_loading">Mengenali game dari layar…</string>
+    <string name="copilot_guide_suggest_refresh">Deteksi ulang</string>
+    <string name="copilot_guide_searching">Mencari…</string>
+    <string name="copilot_guide_searching_query">Mencari: %1$s</string>
+    <plurals name="copilot_guide_searched_count">
+        <item quantity="other">%1$d pencarian</item>
+    </plurals>
+    <string name="copilot_guide_elapsed">%1$d dtk</string>
+    <string name="copilot_guide_plain_notice">Tanpa pencarian web: ditulis dari pengetahuan model sendiri dan mungkin sudah usang.</string>
+    <string name="copilot_guide_search_incomplete">Sebagian pencarian tidak selesai.</string>
+    <string name="copilot_guide_sources">Sumber</string>
+    <string name="copilot_guide_version">v%1$d</string>
+    <string name="copilot_guide_copy">Salin</string>
+    <string name="copilot_guide_copied">Disalin</string>
+    <string name="copilot_guide_followup_hint">Tanya lanjutan atau minta ditulis ulang…</string>
+    <string name="copilot_guide_attach_frame">Lampirkan layar saat ini</string>
+    <string name="copilot_guide_send">Kirim</string>
+    <string name="copilot_guide_recent_empty">Panduan yang Anda cari tersimpan di sini.</string>
+    <string name="copilot_guide_delete">Hapus</string>
+    <string name="copilot_guide_disclaimer">Ikuti petunjuk di dalam game jika berbeda.</string>
+    <string name="copilot_guide_unknown_game">Game tidak dikenal</string>
+    <string name="copilot_guide_section_summary">Ringkasan</string>
+    <string name="copilot_guide_section_prep">Persiapan</string>
+    <string name="copilot_guide_section_steps">Langkah-langkah</string>
+    <string name="copilot_guide_section_pitfalls">Kesalahan umum</string>
+    <string name="copilot_guide_step_done">Selesai</string>
+    <string name="copilot_guide_step_todo">Belum</string>
+</resources>

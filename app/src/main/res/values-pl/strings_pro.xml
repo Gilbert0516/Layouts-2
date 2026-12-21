@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Nagłówek -->
+    <string name="pro_title">Odblokuj Pro</string>
+    <string name="pro_subtitle">Jeden zakup, wszystko odblokowane na stałe. Bez subskrypcji, bez reklam.</string>
+    <string name="pro_close">Zamknij</string>
+
+    <!-- Porównanie wersji darmowej i Pro -->
+    <string name="pro_column_free">Darmowe</string>
+    <string name="pro_row_controller">Tryb kontrolera w całości</string>
+    <string name="pro_row_stream_local">Lokalne strumieniowanie 720p / 30 fps</string>
+    <string name="pro_row_doctor">Diagnostyka połączenia</string>
+    <string name="pro_row_hosts">Wiele konsol i kont</string>
+    <string name="pro_row_resolution">1080p i 60 fps</string>
+    <string name="pro_row_bitrate">Ręczny bitrate</string>
+    <string name="pro_row_hevc">HEVC i HDR</string>
+    <string name="pro_row_enhance">Wyostrzanie FSR i nakładka wydajności</string>
+    <string name="pro_row_remote">Gra spoza sieci domowej</string>
+    <string name="pro_row_tv">Android TV</string>
+    <string name="pro_row_pip">Obraz w obrazie</string>
+    <string name="pro_row_external_display">Gra na telewizorze, kontroler na telefonie</string>
+    <string name="pro_row_haptics">Wibracje przez USB i adaptacyjne spusty</string>
+    <string name="pro_row_soon">W jednej z kolejnych aktualizacji</string>
+    <string name="pro_section_roadmap">W jednej z kolejnych aktualizacji (zakup teraz nie odblokuje niczego wcześniej)</string>
+
+    <!-- Karta ceny -->
+    <string name="pro_discount_label">Cena premierowa</string>
+    <string name="pro_discount_countdown">Kończy się za %1$s</string>
+    <string name="pro_countdown_days">%1$d d %2$02d:%3$02d</string>
+    <string name="pro_price_original_label">Cena standardowa</string>
+
+    <!-- Zakup -->
+    <string name="pro_buy_now">Odblokuj teraz</string>
+    <string name="pro_one_time_note">Płatność jednorazowa. Dostępne na każdym urządzeniu zalogowanym na to samo konto Google.</string>
+    <string name="pro_restore">Przywróć zakup</string>
+    <string name="pro_privacy_policy">Prywatność</string>
+    <string name="pro_pending_note">Twoja płatność jest jeszcze przetwarzana w Google Play. Pro odblokuje się samo, gdy tylko płatność przejdzie, więc nie musisz kupować ponownie.</string>
+    <string name="pro_refund_note">Zwroty: w ciągu 48 godzin od zakupu poproś o zwrot w Google Play. Później napisz do nas w ciągu 7 dni od zakupu, a zwrócimy pieniądze bez pytania o powód.</string>
+
+    <!-- Stan odblokowany -->
+    <string name="pro_unlocked_title">Pro odblokowane</string>
+    <string name="pro_unlocked_desc">Wszystkie funkcje Pro są dostępne na tym urządzeniu.</string>
+
+    <!-- Komunikaty -->
+    <string name="pro_purchase_success">Zakup zakończony, Pro odblokowane.</string>
+    <string name="pro_purchase_failed">Zakup nie powiódł się, spróbuj ponownie później.</string>
+    <string name="pro_purchase_canceled">Zakup anulowany.</string>
+    <string name="pro_restore_success">Zakup przywrócony, Pro odblokowane.</string>
+    <string name="pro_restore_none">Nie znaleziono zakupu na koncie Google zalogowanym w Google Play.</string>
+    <string name="pro_price_not_ready">Łączenie z Google Play, spróbuj ponownie za chwilę.</string>
+    <string name="pro_purchase_pending">Płatność w toku. Pro odblokuje się automatycznie, gdy Google Play ją potwierdzi.</string>
+    <string name="pro_restore_error">Nie udało się połączyć z Google Play. Sprawdź połączenie i czy jesteś zalogowany w Google Play, a potem spróbuj ponownie.</string>
+    <string name="pro_restore_pending">Twój zakup jest jeszcze w toku w Google Play. Pro odblokuje się, gdy płatność przejdzie.</string>
+
+</resources>

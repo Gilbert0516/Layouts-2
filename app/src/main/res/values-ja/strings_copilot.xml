@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AI 副駕駛：設定頁、語音指令表（docs/23/06 §3.6、§3.8、§3.11）。服務商與產品名不翻譯。 -->
+<resources>
+    <!-- 設定頁入口 -->
+    <string name="copilot_section">AI コパイロット</string>
+    <string name="copilot_settings_row">AI コパイロット</string>
+    <string name="copilot_settings_row_subtitle">ストリーミング画面での攻略検索、音声コマンド、画面の説明</string>
+
+    <!-- 設定頁 -->
+    <string name="copilot_title">AI コパイロット</string>
+    <string name="copilot_remote_off">この機能は現在オフになっています。</string>
+    <string name="copilot_enable">AI コパイロットを使う</string>
+    <string name="copilot_enable_subtitle">ストリーミング中に画面を長押しすると、映っているものについて質問できます</string>
+    <string name="copilot_not_set_up">まだ設定されていません。プロバイダーを選んでキーを追加してください。</string>
+
+    <string name="copilot_section_provider">プロバイダー</string>
+    <string name="copilot_provider_anthropic">Anthropic</string>
+    <string name="copilot_provider_anthropic_desc">お持ちの Anthropic のキーで Claude モデルを使います</string>
+    <string name="copilot_provider_google">Google</string>
+    <string name="copilot_provider_google_desc">お持ちの Google AI Studio のキーで Gemini モデルを使います</string>
+    <string name="copilot_provider_deepseek">DeepSeek</string>
+    <string name="copilot_provider_deepseek_desc">お持ちの DeepSeek のキーで DeepSeek V4.1 Flash モデルを使います</string>
+    <string name="copilot_provider_openai">OpenAI 互換</string>
+    <string name="copilot_provider_openai_desc">OpenAI、OpenRouter、Ollama など、互換性のあるエンドポイント</string>
+    <string name="copilot_provider_short_anthropic">Anthropic</string>
+    <string name="copilot_provider_short_google">Google</string>
+    <string name="copilot_provider_short_deepseek">DeepSeek</string>
+    <string name="copilot_provider_short_openai">OpenAI</string>
+    <string name="copilot_get_key">キーを取得</string>
+    <string name="copilot_price_format">質問 1 回あたり約 $%1$s</string>
+    <string name="copilot_price_unknown">費用はエンドポイントによって異なります</string>
+
+    <string name="copilot_key_saved">保存済みのキー</string>
+    <string name="copilot_key_stored_note">このスマートフォンにのみ暗号化して保存されます。</string>
+    <string name="copilot_key_clear">消去</string>
+    <string name="copilot_key_label">API キー</string>
+    <string name="copilot_key_label_replace">キーを置き換える</string>
+    <string name="copilot_key_placeholder">ここにキーを貼り付け</string>
+    <string name="copilot_key_show">表示</string>
+    <string name="copilot_key_hide">非表示</string>
+    <string name="copilot_key_paste">貼り付け</string>
+    <string name="copilot_key_save">保存</string>
+    <string name="copilot_key_warning_format">%1$s のキーのようです。このまま保存することもできます。</string>
+
+    <string name="copilot_model_label">モデル</string>
+    <string name="copilot_model_placeholder_empty">モデル名を入力</string>
+    <string name="copilot_base_url_label">Base URL</string>
+
+    <string name="copilot_probe">接続をテスト</string>
+    <string name="copilot_probe_running">テスト中…</string>
+    <string name="copilot_probe_ok_format">%1$d ms で接続しました。返答：%2$s</string>
+    <string name="copilot_probe_missing_base_url">先に Base URL を入力してください。</string>
+    <string name="copilot_probe_missing_model">先にモデル名を入力してください。</string>
+
+    <string name="copilot_error_no_key">先にキーを追加してください。</string>
+    <string name="copilot_error_unauthorized">キーが拒否されました。全部貼り付けられているか、このプロバイダーのキーかを確認してください。</string>
+    <string name="copilot_error_rate_limited">リクエストが多すぎるか、アカウントのクレジットが残っていません。しばらくしてからもう一度お試しください。</string>
+    <string name="copilot_error_timeout">時間内に返答がありませんでした。接続を確認してください。</string>
+    <string name="copilot_error_network">プロバイダーに接続できません。接続を確認してください。</string>
+    <string name="copilot_error_refused">モデルが回答を断りました。</string>
+    <string name="copilot_error_server_format">プロバイダー側で問題が発生しました（%1$d）。しばらくしてからもう一度お試しください。</string>
+    <string name="copilot_error_malformed">読み取れない形式で返答が届きました。モデル名を確認してください。</string>
+    <string name="copilot_error_unknown">問題が発生しました。もう一度お試しください。</string>
+    <string name="copilot_error_search_disabled">このキーの組織では Web 検索がオフになっています。</string>
+
+    <string name="copilot_section_behavior">動作</string>
+    <string name="copilot_long_press">長押しで攻略</string>
+    <string name="copilot_long_press_subtitle">ストリーミング画面を長押しすると、攻略パネルが開きます</string>
+    <string name="copilot_tts">回答を読み上げる</string>
+    <string name="copilot_tts_subtitle">スマートフォンの音声読み上げ機能を使います</string>
+
+    <string name="copilot_section_guide">攻略検索</string>
+    <string name="copilot_guide_depth">検索の深さ</string>
+    <string name="copilot_guide_depth_subtitle">攻略 1 件で使う Web 検索の最大回数</string>
+    <string name="copilot_guide_depth_low">ライト（最大 3 回）</string>
+    <string name="copilot_guide_depth_medium">標準（最大 5 回）</string>
+    <string name="copilot_guide_depth_high">じっくり（最大 8 回）</string>
+    <string name="copilot_guide_english">英語でも検索</string>
+    <string name="copilot_guide_english_subtitle">英語の情報源がいちばん充実していることが多いです。攻略はこれまでどおりお使いの言語で書かれます</string>
+    <string name="copilot_guide_price">攻略 1 件あたりの費用（目安）</string>
+    <string name="copilot_guide_price_value">約 $%1$s</string>
+    <string name="copilot_guide_clear">保存した攻略を削除</string>
+    <plurals name="copilot_guide_clear_subtitle">
+        <item quantity="other">このスマートフォンに %1$d 件の攻略を保存中</item>
+    </plurals>
+    <string name="copilot_guide_clear_confirm">保存した攻略をすべて削除しますか？元に戻すことはできません。</string>
+
+    <string name="copilot_section_voice">音声コマンド</string>
+    <string name="copilot_voice_row">音声コマンド</string>
+    <string name="copilot_voice_row_subtitle">「マップを開いて」と言うだけでボタンを押します。モデルは使いません</string>
+
+    <string name="copilot_section_usage">使用量</string>
+    <string name="copilot_usage_title">今月</string>
+    <string name="copilot_usage_subtitle">このスマートフォンだけで集計し、アップロードはしません。費用は概算です。</string>
+    <plurals name="copilot_usage_value">
+        <item quantity="other">%1$d 回 · 約 $%2$s</item>
+    </plurals>
+    <plurals name="copilot_usage_searches">
+        <item quantity="other">Web 検索 %1$d 回</item>
+    </plurals>
+
+    <string name="copilot_privacy_title">キーを保存する前に</string>
+    <string name="copilot_privacy_body">画面が送信されるのは質問したときだけで、送信先はここで設定したプロバイダーだけです。間に私たちのサーバーはなく、質問や画面を見ることはなく、ログも残しません。</string>
+    <string name="copilot_privacy_ok">わかりました</string>
+    <string name="copilot_action_cancel">キャンセル</string>
+
+    <!-- 語音指令表 -->
+    <string name="copilot_voice_title">音声コマンド</string>
+    <string name="copilot_voice_intro">一致したコマンドは、モデルに問い合わせずにすぐ実行されます。タップすると、押すボタンを変えたり、自分の言い方を追加したりできます。</string>
+    <string name="copilot_voice_off">オフ</string>
+    <string name="copilot_voice_action_buttons_format">%1$s を押す</string>
+    <string name="copilot_voice_action_changed_format">%1$s（変更済み）</string>
+    <string name="copilot_voice_action_screenshot">このスマートフォンにスクリーンショットを保存</string>
+    <string name="copilot_voice_action_home">ゲーム機のホーム画面に戻る</string>
+    <string name="copilot_voice_action_mic">ゲーム機のマイクのミュートを切り替え</string>
+    <string name="copilot_voice_action_describe">画面に映っているものを説明</string>
+    <string name="copilot_voice_button">ボタン</string>
+    <string name="copilot_voice_button_default">デフォルト</string>
+    <string name="copilot_voice_button_picker_title">どのボタンを押しますか</string>
+    <string name="copilot_voice_button_picker_text">このコマンドを言うと 1 回押します。</string>
+    <string name="copilot_voice_synonyms">自分の言い方</string>
+    <string name="copilot_voice_synonyms_empty">今は組み込みの言い方だけです。</string>
+    <string name="copilot_voice_synonym_label">言い方を追加</string>
+    <string name="copilot_voice_synonym_placeholder">例：地図を見せて</string>
+    <string name="copilot_voice_synonym_add">追加</string>
+    <string name="copilot_voice_synonym_remove">削除</string>
+
+    <string name="voice_cmd_name_map">マップを開く</string>
+    <string name="voice_cmd_name_pause">ポーズ</string>
+    <string name="voice_cmd_name_screenshot">スクリーンショット</string>
+    <string name="voice_cmd_name_share">共有</string>
+    <string name="voice_cmd_name_home">ゲーム機のホーム</string>
+    <string name="voice_cmd_name_touchpad">タッチパッド</string>
+    <string name="voice_cmd_name_mic">ゲーム機のマイク</string>
+    <string name="voice_cmd_name_describe">画面を説明</string>
+
+    <!-- 改鍵選單的鍵名 -->
+    <string name="copilot_btn_cross">✕ ボタン</string>
+    <string name="copilot_btn_circle">○ ボタン</string>
+    <string name="copilot_btn_square">□ ボタン</string>
+    <string name="copilot_btn_triangle">△ ボタン</string>
+    <string name="copilot_btn_dpad_up">十字キー上</string>
+    <string name="copilot_btn_dpad_down">十字キー下</string>
+    <string name="copilot_btn_dpad_left">十字キー左</string>
+    <string name="copilot_btn_dpad_right">十字キー右</string>
+    <string name="copilot_btn_share">Create／Share</string>
+    <string name="copilot_btn_touchpad">タッチパッド</string>
+    <string name="copilot_btn_ps">PS ボタン</string>
+</resources>

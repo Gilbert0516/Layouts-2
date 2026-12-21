@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 控制器頁 -->
+    <string name="controller_title">Kontroler</string>
+    <string name="controller_menu">Menu</string>
+    <string name="controller_hold_to_exit">Tahan untuk keluar</string>
+    <string name="controller_hud_battery">Baterai %1$d%%</string>
+    <string name="controller_close_menu">Tutup</string>
+    <string name="controller_exit">Keluar</string>
+    <string name="controller_open_doctor">Dokter Koneksi</string>
+    <string name="controller_ok">OK</string>
+    <string name="controller_cancel">Batal</string>
+    <string name="controller_retry">Coba lagi</string>
+    <string name="controller_unlock">Buka kunci</string>
+
+    <string name="controller_phase_loading">Memuat</string>
+    <string name="controller_phase_connecting">Menyambungkan</string>
+    <string name="controller_phase_waking">Membangunkan ke-%1$d</string>
+    <string name="controller_phase_connected">Tersambung</string>
+    <string name="controller_phase_ended">Berakhir</string>
+    <string name="controller_phase_failed">Gagal</string>
+
+    <string name="controller_section_layout">Tata letak</string>
+    <string name="controller_remote_layout">Tata letak remote</string>
+    <string name="controller_remote_layout_subtitle">Tombol besar untuk aplikasi media</string>
+    <string name="controller_layout_current">Sedang dipakai</string>
+    <string name="controller_layout_remote_note">Tata letak remote sedang dipakai. Matikan untuk memilih tata letak lain.</string>
+    <string name="controller_edit_layout">Ubah tata letak</string>
+
+    <string name="controller_section_input">Input</string>
+    <string name="controller_gyro">Sensor gerak</string>
+    <string name="controller_gyro_subtitle">Kirim giroskop dan akselerometer</string>
+    <string name="controller_haptics">Getaran tombol</string>
+    <string name="controller_mic">Mikrofon</string>
+    <string name="controller_mic_muted">Dibisukan</string>
+    <string name="controller_mic_live">Aktif</string>
+
+    <string name="controller_section_actions">Aksi</string>
+    <string name="controller_wake">Bangunkan konsol</string>
+    <string name="controller_sleep">Istirahatkan konsol</string>
+    <string name="controller_home">Beranda konsol</string>
+    <string name="controller_lock">Kunci layar</string>
+    <string name="controller_lock_subtitle">Abaikan sentuhan sampai kuncinya dibuka</string>
+    <string name="controller_switch_stream">Beralih ke streaming</string>
+
+    <string name="controller_notice_wake_sent">Paket bangun terkirim. Beri konsol beberapa detik.</string>
+    <string name="controller_notice_wake_failed">Tidak bisa mengirim paket bangun.</string>
+    <string name="controller_notice_sleep_sent">Permintaan istirahat terkirim.</string>
+
+    <string name="controller_login_pin_title">PIN login</string>
+    <string name="controller_login_pin_hint">Masukkan PIN yang tampil di konsol</string>
+    <string name="controller_login_pin_incorrect">PIN salah, coba lagi.</string>
+
+    <string name="controller_ended_title">Sesi berakhir</string>
+    <string name="controller_failed_title">Tidak bisa memulai</string>
+    <string name="controller_error_not_found">Konsol ini sudah tidak tersimpan lagi.</string>
+    <string name="controller_error_needs_repair">Kunci penyandingan hilang setelah pemulihan. Sandingkan konsol lagi.</string>
+    <string name="controller_error_no_address">Belum ada alamat yang diketahui untuk konsol ini. Pindai dulu.</string>
+    <string name="controller_error_start_failed">Sesi tidak bisa dimulai.</string>
+
+    <string name="controller_quit_stopped">Dihentikan.</string>
+    <string name="controller_quit_refused">Konsol menolak koneksi.</string>
+    <string name="controller_quit_in_use">Remote Play sedang dipakai di konsol.</string>
+    <string name="controller_quit_crash">Konsol mengakhiri sesi secara tiba-tiba.</string>
+    <string name="controller_quit_version">Versi sistem konsol belum didukung. Silakan tunggu pembaruan aplikasi.</string>
+    <string name="controller_quit_unreachable">Tidak bisa menjangkau konsol.</string>
+    <string name="controller_quit_disconnected">Konsol memutus koneksi.</string>
+    <string name="controller_quit_shutdown">Konsol dimatikan.</string>
+    <string name="controller_quit_regist_failed">Konsol tidak bisa masuk ke akun Anda. Periksa apakah konsol sudah masuk, apakah main jarak jauh sudah aktif, dan apakah aplikasi memakai akun yang sama.</string>
+    <string name="controller_quit_remote_play_off">Remote Play dinonaktifkan di konsol. Di konsol, buka Setelan → Sistem → Remote Play, nyalakan Aktifkan Remote Play, lalu coba lagi.</string>
+    <string name="controller_quit_unknown">Alasan tidak diketahui.</string>
+
+    <!-- 佈局編輯器 -->
+    <string name="editor_section_control">Kontrol terpilih</string>
+    <string name="editor_select_hint">Ketuk sebuah kontrol untuk memilihnya, seret untuk memindahkan.</string>
+    <string name="editor_size">Ukuran</string>
+    <string name="editor_opacity">Opasitas</string>
+    <string name="editor_hide">Sembunyikan kontrol ini</string>
+    <string name="editor_show">Tampilkan kontrol ini</string>
+    <string name="editor_section_layout">Tata letak</string>
+    <string name="editor_presets">Preset</string>
+    <string name="editor_presets_text">Ganti tata letak saat ini dengan sebuah preset.</string>
+    <string name="editor_export">Ekspor JSON</string>
+    <string name="editor_export_subtitle">Menyalin tata letak ke papan klip</string>
+    <string name="editor_import">Impor JSON</string>
+    <string name="editor_import_subtitle">Membaca tata letak dari papan klip</string>
+    <string name="editor_close">Tutup</string>
+    <string name="editor_save">Simpan</string>
+    <string name="editor_unsaved">Perubahan belum disimpan</string>
+    <string name="editor_saved">Tata letak tersimpan.</string>
+    <string name="editor_import_failed">Papan klip tidak berisi tata letak yang sah.</string>
+    <string name="editor_imported">Tata letak diimpor. Simpan agar tidak hilang.</string>
+    <string name="editor_exported">Tata letak disalin ke papan klip.</string>
+    <string name="editor_panel_expand">Tampilkan panel edit</string>
+    <string name="editor_panel_collapse">Sembunyikan panel edit</string>
+    <string name="editor_panel_swap_side">Pindahkan panel ke sisi lain</string>
+
+    <!-- 佈局清單頁（19 B2c） -->
+    <string name="layouts_title">Tata letak gamepad</string>
+    <string name="layouts_hint">Ketuk tata letak untuk mengubahnya. Mengubah tata letak bawaan menyimpan perubahan Anda sebagai salinan.</string>
+    <string name="layouts_tab_landscape">Lanskap</string>
+    <string name="layouts_tab_portrait">Potret</string>
+    <string name="layouts_builtin_tag">Bawaan</string>
+    <string name="layouts_rename">Ganti nama</string>
+    <string name="layouts_rename_title">Ganti nama tata letak</string>
+    <string name="layouts_rename_hint">Nama ini muncul di menu tata letak pada layar gamepad.</string>
+    <string name="layouts_rename_label">Nama</string>
+    <string name="layouts_delete">Hapus</string>
+    <string name="layouts_delete_title">Hapus tata letak ini?</string>
+    <string name="layouts_delete_text">%1$s akan dihapus. Tindakan ini tidak bisa diurungkan.</string>
+    <string name="controller_section_gamepad">Kontroler fisik</string>
+    <string name="controller_gamepad_none">Tidak ada kontroler yang tersambung. Kontroler Bluetooth dan USB diteruskan otomatis.</string>
+    <string name="controller_gamepad_active">Memakai %1$s. Buka menu untuk menampilkan gamepad layar.</string>
+    <string name="controller_virtual_pad">Gamepad layar</string>
+    <string name="controller_virtual_pad_subtitle">Pilihan Otomatis tetap menampilkan gamepad layar di halaman ini dan hanya menyembunyikannya saat streaming jika ada kontroler yang tersambung. Pilihan Selalu menampilkannya di keduanya.</string>
+    <string name="controller_pad_auto">Otomatis</string>
+    <string name="controller_pad_always">Selalu</string>
+    <string name="controller_pad_hidden">Tersembunyi</string>
+    <string name="controller_gamepad_connected_hint">%1$s tersambung. Untuk melihat game di ponsel ini, beralih ke streaming.</string>
+    <string name="controller_pad_alpha">Opasitas gamepad layar</string>
+    <string name="controller_confirm_end_title">Akhiri sesi ini?</string>
+    <string name="controller_confirm_end_text">Koneksi ke konsol akan diputus.</string>
+    <string name="controller_mic_off">Mati. Ketuk untuk menyalakan</string>
+    <string name="controller_notice_mic_denied">Izin mikrofon ditolak.</string>
+    <string name="controller_notice_mic_failed">Tidak bisa menyalakan mikrofon.</string>
+    <string name="controller_notice_mic_not_connected">Sambungkan dulu ke konsol.</string>
+    <string name="controller_gamepad_mapping">Pemetaan tombol</string>
+
+    <!-- 手柄映射頁 -->
+    <string name="mapping_title">Pemetaan tombol</string>
+    <string name="mapping_back">Kembali</string>
+    <string name="mapping_section_devices">Kontroler</string>
+    <string name="mapping_selected">Sedang diubah</string>
+    <string name="mapping_empty_title">Tidak ada kontroler tersambung</string>
+    <string name="mapping_empty_description">Sambungkan kontroler lewat Bluetooth atau USB, lalu kembali ke sini.</string>
+    <string name="mapping_section_test">Uji langsung</string>
+    <string name="mapping_section_buttons">Tombol</string>
+    <string name="mapping_unbound">Belum ditetapkan</string>
+    <string name="mapping_clear">Kosongkan</string>
+    <string name="mapping_section_combos">Kombinasi</string>
+    <string name="mapping_combos_note">Kombinasi tombol bersifat tetap. Untuk memakai PS, touchpad, atau MIC dengan satu tombol saja, petakan di bagian Tombol di atas.</string>
+    <string name="mapping_section_axes">Stik</string>
+    <string name="mapping_invert">Balik</string>
+    <string name="mapping_reset">Reset</string>
+    <string name="mapping_save">Simpan</string>
+    <string name="mapping_cancel">Batal</string>
+    <string name="mapping_capture_title">Tetapkan %1$s</string>
+    <string name="mapping_capture_text">Tekan sebuah tombol pada kontroler.</string>
+    <string name="mapping_saved">Pemetaan tersimpan untuk kontroler ini.</string>
+    <string name="mapping_reset_done">Dikembalikan ke pemetaan bawaan. Simpan agar tidak hilang.</string>
+</resources>

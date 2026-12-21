@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- TV 配對頁（docs/11 批次 8）。能沿用 feature-hosts 精靈字串的都直接用，這裡只放 TV 才有的。 -->
+    <string name="tv_pairing_step_progress">Step %1$d of %2$d</string>
+    <string name="tv_pairing_method_account_id_title">Enter Account ID</string>
+    <string name="tv_pairing_method_account_id_desc">Works with every console. Copy it from the app on your phone.</string>
+    <string name="tv_pairing_account_id_where">On your phone, open Relaypad and go to Settings → Accounts to see your Account ID, then type it here.</string>
+    <string name="tv_pairing_account_id_placeholder">12 characters, usually ending with =</string>
+    <string name="tv_pairing_discover_empty_desc">Connect this TV to the same network as the console, and leave the console on or in rest mode. You can also type its address below.</string>
+    <string name="tv_pairing_discover_network_warning">This TV is not on a local network. Local play needs the TV and the console on the same network.</string>
+    <string name="tv_pairing_code_input_hint">Pick a field, then enter the digits with the keypad or the number keys on your remote.</string>
+    <string name="tv_pairing_pad_delete">Delete</string>
+    <string name="tv_pairing_pad_clear">Clear</string>
+    <string name="tv_pairing_saving">Saving the console…</string>
+</resources>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  直播 Pro 的付費牆內容（docs/28 §9.2、§9.3、§9.7）。key 前綴 live_pro_。
+  文案規則（docs/28 §9.3 第 1、2 點）：不寫「沒有訂閱」「永久」「一次付清就是全部」「以後所有功能」，
+  寫的是買斷「目前的」Pro 功能。不得含主機商標字樣（04 §5.6）。
+  這一輪只寫 en，19 語在 docs/28 第四輪統一走 android-strings-sync。
+-->
+<resources>
+
+    <!-- 付費牆標題下的一句 -->
+    <string name="live_pro_subtitle">Mua một lần để mở khóa các tính năng phát trực tiếp Pro hiện có.</string>
+    <!-- 早期用戶（live_paid_since 之前裝的，進階功能免費）：取代上一句，對照表只剩關浮水印那一列。不提試用 -->
+    <string name="live_pro_subtitle_early">Bạn đã có mọi tính năng phát trực tiếp. Giờ Pro chỉ thêm một thứ: tắt hình mờ ở góc.</string>
+
+    <!-- 對照表：免費也有的列 -->
+    <string name="live_pro_row_free_live">Phát trực tiếp lên một nền tảng ở tối đa 1080p60, không giới hạn thời gian</string>
+    <string name="live_pro_row_free_tools">Thẻ cảnh và ghi hình</string>
+
+    <!-- 對照表：Pro 列，順序與 ProFeature 的五個 LIVE_* 對應。圖片與文字圖層還沒有介面，不列 -->
+    <string name="live_pro_row_overlays">Khung camera và các bố cục chừa chỗ cho nó</string>
+    <string name="live_pro_row_vertical">Bố cục dọc 9:16</string>
+    <string name="live_pro_row_simulcast">Hai nền tảng cùng lúc, thêm một bản ở khung hình còn lại</string>
+    <string name="live_pro_row_replay">Phát lại tức thì 30 giây gần nhất</string>
+    <string name="live_pro_row_watermark">Tắt hình mờ ở góc</string>
+
+    <!-- 對照表下的一行：既有的串流功能本來就免費，Pro 只多直播這一組 -->
+    <string name="live_pro_existing_free">Chơi máy chơi game ở tối đa 1080p và 60 fps, chế độ Tay cầm, chơi từ bên ngoài mạng nhà và Android TV vốn đã miễn phí. Pro chỉ thêm các tính năng phát trực tiếp ở trên.</string>
+
+    <!-- 從試用結束的總結頁進來時（PaywallSource.LIVE_TRIAL_END） -->
+    <string name="live_pro_trial_end_note">Bạn đã dùng hết các buổi dùng thử Pro. Camera, bố cục và các cài đặt khác của bạn vẫn được lưu và sẽ trở lại ngay khi bạn mở khóa Pro.</string>
+
+    <!-- 已解鎖 -->
+    <string name="live_pro_unlocked_desc">Các tính năng phát trực tiếp Pro ở trên đã được mở khóa.</string>
+    <!-- 早期用戶買完：表上只有浮水印，直接說去哪裡關 -->
+    <string name="live_pro_unlocked_desc_early">Giờ bạn có thể tắt hình mờ ở mục “Hình mờ” trong tab “Cảnh” của bảng phát trực tiếp.</string>
+
+    <!--
+      設定頁 Pro 入口的副標，給設定頁換掉 settings_row_pro_subtitle（那一句列的是 17 D10 起已經免費的功能）。
+      設定頁由另一批維護，這裡只先備好字串。
+    -->
+    <string name="live_pro_settings_subtitle">Camera · Khung dọc · Hai nền tảng · Không hình mờ</string>
+    <string name="live_pro_settings_subtitle_early">Tắt hình mờ ở góc</string>
+
+</resources>

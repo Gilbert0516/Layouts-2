@@ -1,0 +1,424 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ============================== Struttura della pagina ============================== -->
+    <string name="faq_title">FAQ</string>
+    <string name="faq_intro">Le domande che ci fanno più spesso e cosa fare in ciascun caso. Tocca una domanda per aprirla.</string>
+    <string name="faq_footer_title">Ancora bloccato?</string>
+    <string name="faq_footer_body">Scrivici una mail e raccontaci che cosa è successo. Il modello del telefono, la versione dell\'app e l\'ultimo riepilogo della Diagnostica connessione vengono allegati automaticamente, così possiamo dare subito un\'occhiata.</string>
+
+    <!-- Punti di accesso: barra in alto della home e Impostazioni → Informazioni -->
+    <string name="home_faq">FAQ</string>
+    <string name="settings_faq">FAQ</string>
+    <string name="settings_faq_desc">Modi di giocare, connessione, configurazione, streaming, controller e Pro</string>
+    <string name="settings_faq_desc_paid">Modi di giocare, connessione, configurazione, streaming e controller</string>
+
+    <!-- Pulsanti di azione -->
+    <string name="faq_action_settings">Apri le impostazioni</string>
+    <string name="faq_action_email">Scrivici</string>
+
+    <!-- ============================== Sezioni ============================== -->
+    <string name="faq_section_modes">Modi di giocare</string>
+    <string name="faq_section_connection">Connessione</string>
+    <string name="faq_section_login">Configurazione e accesso</string>
+    <string name="faq_section_quality">Streaming e immagine</string>
+    <string name="faq_section_gamepad">Controller</string>
+    <!-- 與設定頁分區 settings_section_live 同名 -->
+    <string name="faq_section_live">Dirette</string>
+    <string name="faq_section_copilot">Copilota IA</string>
+    <string name="faq_section_purchase">Pro, acquisti e rimborsi</string>
+    <string name="faq_section_purchase_paid">Acquisto e rimborsi</string>
+    <string name="faq_section_other">Altro</string>
+
+    <!-- ============================== 0. Modi di giocare ============================== -->
+    <string name="faq_q_home_card_modes">Che differenza c\'è tra «Streaming», «Remoto» e «Pad» nella scheda della console?</string>
+    <string name="faq_a_home_card_modes">«Streaming» porta la console su questo telefono attraverso la rete di casa. È gratuito e, se la console è in modalità riposo, prima la riattiva. «Remoto» fa la stessa cosa da qualsiasi luogo tramite l\'account con cui hai effettuato l\'accesso e fa parte di Pro. «Pad» trasforma il telefono in un controller senza immagine, per quando guardi il gioco sulla TV, ed è gratuito anche questo. La scheda ricorda l\'ultima scelta per ogni console.</string>
+    <string name="faq_a_home_card_modes_paid">«Streaming» porta la console su questo telefono attraverso la rete di casa e, se la console è in modalità riposo, prima la riattiva. «Remoto» fa la stessa cosa da qualsiasi luogo tramite l\'account con cui hai effettuato l\'accesso. «Pad» trasforma il telefono in un controller senza immagine, per quando guardi il gioco sulla TV. La scheda ricorda l\'ultima scelta per ogni console.</string>
+
+    <string name="faq_q_pad_mode_what">Perché in modalità pad non c\'è l\'immagine?</string>
+    <string name="faq_a_pad_mode_what">La modalità pad invia alla console solo i tuoi comandi, quindi il gioco lo guardi sulla TV. Il telefono e la console devono essere sulla stessa rete e, se la console è in modalità riposo, la riattiva e continua a riprovare per circa 30 secondi. Per vedere il gioco sul telefono, apri il menu e tocca «Passa allo streaming».</string>
+
+    <string name="faq_q_extra_controller">Il telefono può fare da secondo controller accanto a quello collegato alla console?</string>
+    <string name="faq_a_extra_controller">No. Il telefono si collega come controller Remote Play dell\'account con cui è stato configurato, quindi prende il posto del tuo controller invece di aggiungersi. Un controller collegato direttamente alla console non può giocare nello stesso momento: la console gli fa usare un altro utente, per esempio un ospite, e i due continuano a togliersi il controllo a vicenda. Usa il telefono quando non hai un controller sotto mano, non come giocatore in più.</string>
+
+    <string name="faq_q_stream_switched_to_remote">Ho toccato «Avvia streaming» e la scheda è passata a «Remoto».</string>
+    <string name="faq_a_stream_switched_to_remote">L\'app cerca la console sulla rete attuale per qualche secondo. Se non la trova, la scheda passa a «Remoto» senza connettersi, così decidi tu se passare dal tuo account. A casa di solito la causa è una VPN, una rete ospiti o una console spenta del tutto. La Diagnostica connessione mostra quale delle tre.</string>
+
+    <string name="faq_q_remote_goes_local">A casa ho scelto «Remoto», ma lo streaming avviene in locale.</string>
+    <string name="faq_a_remote_goes_local">Quando la console è sulla stessa rete, «Remoto» passa allo streaming locale, perché è più veloce, e non serve Pro. Se vuoi che «Remoto» passi sempre dal tuo account, per esempio per provarlo prima di uscire di casa, disattiva «Streaming locale quando sei a casa» nelle Impostazioni.</string>
+    <string name="faq_a_remote_goes_local_paid">Quando la console è sulla stessa rete, «Remoto» passa allo streaming locale, perché è più veloce. Se vuoi che «Remoto» passi sempre dal tuo account, per esempio per provarlo prima di uscire di casa, disattiva «Streaming locale quando sei a casa» nelle Impostazioni.</string>
+
+    <!-- ============================== A. Connessione ============================== -->
+    <string name="faq_q_no_console_found">La scansione non trova nessuna console.</string>
+    <string name="faq_a_no_console_found">Una console compare in due modi: trovata sulla stessa rete Wi-Fi del telefono, oppure elencata dal tuo account dopo l\'accesso. La ricerca in rete non passa attraverso una rete ospiti, un secondo router o una VPN, quindi controlla prima questi punti e tieni la console accesa o in modalità riposo. Se ancora non compare, tocca «Inserisci un indirizzo IP» nel passaggio «Scegli la tua console» e digita l\'indirizzo della console. Un indirizzo inserito a mano va abbinato con un codice.</string>
+
+    <string name="faq_q_same_network_but_not">Dice «Non è su questa rete», ma il telefono è sullo stesso Wi-Fi.</string>
+    <string name="faq_a_same_network_but_not">Su quella che sembra un\'unica rete le cause possibili sono diverse. Una rete ospiti è separata da quella principale anche se il router è lo stesso. Un router che dà nomi diversi alle bande da 2,4 GHz e 5 GHz può mettere i due dispositivi su sottoreti separate, e alcuni router impediscono ai dispositivi wireless di vedersi tra loro. Anche una VPN o un\'app di DNS privato può prendere il controllo del percorso. Esegui la Diagnostica connessione e leggi la voce «Stessa rete della console», che mostra entrambi gli indirizzi.</string>
+
+    <string name="faq_q_wake_from_rest">La console è in modalità riposo e non si connette, oppure riattivarla non fa niente.</string>
+    <string name="faq_a_wake_from_rest">«Avvia streaming» riattiva da solo una console in modalità riposo e aspetta fino a circa 25 secondi, mentre la modalità pad continua a riprovare per circa 30 secondi. Puoi anche riattivarla a mano da Impostazioni → Console, con «Riattiva la console» nel menu della modalità pad oppure con il widget nella schermata Home. Funzionano solo sulla stessa rete e solo se la console lo consente: nelle sue impostazioni di risparmio energetico attiva «Resta connesso a Internet» e «Consenti l\'accensione della console dalla rete».</string>
+
+    <string name="faq_q_console_in_use">Dice «Console occupata».</string>
+    <string name="faq_a_console_in_use">La console gestisce una sola sessione remota alla volta e un altro telefono, tablet o computer la sta ancora usando. Conta anche la modalità pad aperta su un altro telefono. Chiudi la sessione su quel dispositivo, oppure dalla console stessa, poi riprova.</string>
+
+    <string name="faq_q_busy_wait_on_switch">Dopo aver cambiato modalità o qualità, resta in connessione per un po\'.</string>
+    <string name="faq_a_busy_wait_on_switch">La console impiega qualche secondo a liberare la sessione precedente. Nel frattempo l\'app riprova in silenzio ogni 2 secondi, per un massimo di 20 secondi, e si connette appena la console è pronta. Solo se dopo quel tempo la console è ancora occupata compare «Console occupata».</string>
+
+    <string name="faq_q_remote_play_off">Dice «Remote Play è disattivato sulla console».</string>
+    <string name="faq_a_remote_play_off">La console è accesa, ma rifiuta le connessioni remote. Sulla console apri Impostazioni → Sistema → Remote Play, attiva «Attiva Remote Play» e connettiti di nuovo. La voce «Remote Play sulla console» della Diagnostica connessione mostra l\'ultimo stato noto.</string>
+
+    <string name="faq_q_reconnect_three">Si riconnette da solo quando lo streaming cade?</string>
+    <string name="faq_a_reconnect_three">Sì, se lo streaming è in locale. Riprova fino a tre volte, con pause sempre più lunghe, si arrende dopo circa 30 secondi e poi propone la Diagnostica connessione. Una connessione «Remoto» non riprova, quindi connettiti di nuovo dalla scheda della console. Non riprova nemmeno quando la console è occupata, è spenta, ha Remote Play disattivato o serve un aggiornamento dell\'app, perché riprovare non servirebbe.</string>
+
+    <string name="faq_q_doctor_what">Che cosa controlla la Diagnostica connessione?</string>
+    <string name="faq_a_doctor_what">Diciotto cose su questo telefono, sul percorso verso la console, su quello in uscita verso internet e sulla rete di casa della console: capacità del dispositivo, rete del telefono, stessa rete della console, stato della console, Remote Play sulla console, tempo di andata e ritorno e jitter, stima della velocità del collegamento, VPN e app di filtraggio, interferenze Bluetooth, UPnP del router, traduzione degli indirizzi di rete, indirizzo IPv4 pubblico, connessione a PlayStation Network, account, schermo esterno, indirizzo pubblico della console, UPnP del router della console e tipo di NAT della console. Le voci in rosso e in giallo hanno il loro «Come risolvere», e il rapporto si può copiare, condividere o inviarci per email.</string>
+
+    <string name="faq_q_away_from_home">Funziona a casa ma non quando sono fuori.</string>
+    <string name="faq_a_away_from_home">Fuori casa, scegli «Remoto» nella scheda della console e tocca «Gioca da remoto». Fa parte di Pro e si collega tramite il tuo account, quindi l\'account va aggiunto con l\'accesso e la console va associata una volta. Una connessione richiede di solito da 20 a 40 secondi e prova da sola l\'UPnP sul router di casa. Se non riesce, il messaggio spiega il motivo; le domande seguenti coprono le cause più comuni, e una VPN di casa è il modo gratuito per aggirare il problema.</string>
+    <string name="faq_a_away_from_home_paid">Fuori casa, scegli «Remoto» nella scheda della console e tocca «Gioca da remoto». Si collega tramite il tuo account, quindi l\'account va aggiunto con l\'accesso e la console va associata una volta. Una connessione richiede di solito da 20 a 40 secondi e prova da sola l\'UPnP sul router di casa. Se non riesce, il messaggio spiega il motivo; le domande seguenti coprono le cause più comuni, e una VPN di casa è un altro modo per aggirare il problema.</string>
+
+    <string name="faq_q_remote_needs_match">«Remoto» dice che prima bisogna associare la console.</string>
+    <string name="faq_a_remote_needs_match">«Remoto» deve sapere quale console del tuo account è quella abbinata su questo telefono. Tocca la scheda, oppure apri Impostazioni → Connessione remota, e sceglila una volta in «Console del tuo account». La console deve essere già abbinata su questo telefono e l\'account deve essere stato aggiunto con l\'accesso, non con un Online ID.</string>
+
+    <string name="faq_q_remote_failed">La connessione remota non riesce. Quali sono le cause più comuni?</string>
+    <string name="faq_a_remote_failed">Il messaggio sullo schermo indica la causa. La console non ha risposto: tienila accesa o in modalità riposo, con «Resta connesso a Internet» e «Consenti l\'accensione della console dalla rete» attivi nelle impostazioni di risparmio energetico. La rete non consente una connessione diretta: prova un\'altra rete, attiva «Ricerca delle porte per la connessione remota» nelle Impostazioni oppure usa una VPN di casa. Il tuo operatore condivide un unico indirizzo pubblico tra molti utenti: l\'inoltro delle porte non serve, quindi cambia rete o usa una VPN. L\'accesso è scaduto: accedi di nuovo a quell\'account.</string>
+
+    <!-- 2026-10: proxy per le zone in cui PSN è instabile (Impostazioni → Proxy di connessione PSN). Clash, v2rayNG e HTTP non si traducono; i numeri di porta restano invariati -->
+    <string name="faq_q_psn_proxy_drops">PSN non si connette, o la connessione cade appena attivo il proxy?</string>
+    <string name="faq_a_psn_proxy_drops">Dove PSN è difficile da raggiungere, una connessione remota ha bisogno di due percorsi diversi: lo streaming del gioco deve connettersi direttamente, mentre l\'accesso e la connessione a PSN possono passare da un proxy. Un\'app di proxy in modalità VPN trascina nel suo tunnel anche lo streaming del gioco, e la sessione si interrompe. Passa l\'app di proxy alla modalità proxy per app e aggiungi Relaypad al suo elenco di esclusione. Poi apri Impostazioni → Proxy di connessione PSN e scegli «Automatico», oppure scegli «Manuale» e inserisci la porta locale della tua app di proxy (tipo HTTP, host 127.0.0.1; Clash di solito usa la 7890, v2rayNG la 10809). La voce «Connessione a PlayStation Network» della Diagnostica connessione ti dice se funziona.</string>
+
+    <string name="faq_q_port_forward_when">Devo configurare l\'inoltro delle porte?</string>
+    <string name="faq_a_port_forward_when">Di solito no. «Remoto» prova l\'UPnP da solo, e l\'inoltro serve solo quando a bloccare la connessione è il router di casa, non quando un operatore condivide un indirizzo tra molti utenti. Se ti serve davvero, Impostazioni → Inoltro delle porte del router può configurare le porte in automatico oppure elencarle per impostarle a mano. Le porte inoltrate espongono la console a internet, quindi una VPN di casa è la scelta più sicura.</string>
+
+    <!-- 2026-10: i tre casi della sezione «Rete di casa della console» della diagnostica e come risolverli. CGNAT, NAT, DMZ e Tailscale non si traducono -->
+    <string name="faq_q_console_cgnat">E se la rete della console è dietro CGNAT o doppio NAT?</string>
+    <string name="faq_a_console_cgnat">Apri la Diagnostica connessione e guarda la sezione «Rete di casa della console». Viene misurata quando il telefono è sul Wi-Fi della console oppure quando ti connetti da remoto. Doppio NAT significa due router in fila, di solito il modem del tuo operatore più il tuo router: metti il modem in modalità bridge, oppure attiva la DMZ sul modem e indirizzala verso il tuo router. CGNAT significa che il tuo operatore condivide un unico indirizzo pubblico tra molte case, quindi l\'inoltro delle porte non serve: chiedi all\'operatore un indirizzo IP pubblico. In entrambi i casi funziona anche una VPN di casa come Tailscale, perché non dipende da una connessione diretta dall\'esterno.</string>
+
+    <string name="faq_q_away_vpn">Posso giocare fuori dalla rete di casa tramite una VPN?</string>
+    <string name="faq_a_away_vpn">Sì, con una VPN di casa. Metti un dispositivo sempre acceso sulla rete della console e collegati a quella rete dal telefono: Tailscale su un NAS, un Raspberry Pi o un PC basta con un solo comando (tailscale up --advertise-routes=tua.rete.di.casa, poi approvi la rotta nel pannello di amministrazione), e un router con un server WireGuard o OpenVPN integrato funziona allo stesso modo. Con la VPN connessa, tocca «Avvia streaming» sulla scheda della console come al solito: la ricerca in rete non attraversa una VPN, quindi l\'app prova anche l\'indirizzo che la console aveva a casa. La console deve essere stata abbinata prima a casa, e la velocità di upload di casa diventa il limite.</string>
+
+    <string name="faq_q_multiple_hosts">Posso tenere più di una console, o più di un account?</string>
+    <string name="faq_a_multiple_hosts">Entrambe le cose, e non costano nulla. Ogni console che abbini resta nell\'elenco e ognuna può essere collegata a un account diverso in Impostazioni → Console. Gli account si gestiscono in Impostazioni → Account.</string>
+
+    <string name="faq_q_restore_lost_keys">Sono passato a un telefono nuovo e le mie console sono sparite o non si connettono.</string>
+    <string name="faq_a_restore_lost_keys">Console, account e chiavi di abbinamento non sono inclusi nei backup sul cloud, quindi sul telefono nuovo devi rifare la configurazione: aggiungi il tuo account e abbina ogni console una volta. Se un trasferimento da telefono a telefono ha portato con sé l\'elenco delle console, le chiavi restano comunque indietro, perché sono legate al vecchio telefono: apri Impostazioni → Console, scegli la console e tocca «Abbina di nuovo». Un account aggiunto con l\'accesso potrebbe chiederti anche di accedere di nuovo.</string>
+
+    <!-- ============================== B. Configurazione e accesso ============================== -->
+    <string name="faq_q_account_id_why">Perché serve un Account ID?</string>
+    <string name="faq_a_account_id_why">La console si abbina solo con un dispositivo che dice a quale account appartiene, quindi l\'Account ID fa parte dell\'abbinamento stesso. È un ID di 12 caratteri legato al tuo account, non una password. La configurazione lo chiede per primo, e più avanti puoi aggiungere altri account in Impostazioni → Account. Un account aggiunto con l\'accesso può anche elencare le console del tuo account, configurarle senza codice e usare «Remoto».</string>
+
+    <string name="faq_q_login_paths">In quali modi posso aggiungere un account?</string>
+    <string name="faq_a_login_paths">«Ottieni il tuo Account ID» offre due gruppi. L\'accesso, quello consigliato, comprende «Accedi dentro l\'app», che usa la tua password sulla pagina ufficiale, e «Accedi con il browser», che funziona con passkey e gestori di password. «Solo configurazione locale» non richiede l\'accesso: apri «Avanzate», scegli «Inserisci un Account ID» e digita l\'ID di 12 caratteri preso da un altro telefono su cui questa app ha già effettuato l\'accesso. Senza accesso puoi comunque abbinare e giocare a casa, ma non configurare senza codice né usare «Remoto».</string>
+
+    <string name="faq_q_passkey_login">Il mio account usa una passkey. Come accedo?</string>
+    <string name="faq_a_passkey_login">Scegli «Accedi con il browser». Le passkey non funzionano sulla pagina di accesso dentro l\'app, ma nel browser funzionano normalmente, e l\'indirizzo viene rilevato da solo quando torni nell\'app.</string>
+
+    <string name="faq_q_browser_paste">Che cosa devo fare dopo l\'accesso con il browser?</string>
+    <string name="faq_a_browser_paste">Al termine dell\'accesso il browser si ferma su una pagina bianca: è normale. Copia tutto l\'indirizzo dalla barra degli indirizzi e torna nell\'app, dove viene rilevato da solo. Se non succede niente, incollalo nel campo qui sotto e controlla di aver copiato anche tutto quello che segue code=.</string>
+
+    <string name="faq_q_embedded_login_blank">La pagina di accesso dentro l\'app resta vuota o non si carica.</string>
+    <string name="faq_a_embedded_login_blank">Alcune reti e alcuni telefoni bloccano quella pagina dentro le app. L\'app si accorge quando resta vuota o non si carica, spiega il motivo e propone «Riprova» e «Usa il browser». L\'accesso con il browser dà lo stesso risultato, quindi passa a quello se riprovare non basta. La verifica in due passaggi si fa direttamente sulla pagina di accesso.</string>
+
+    <string name="faq_q_sign_in_code_expired">Dice che il codice di accesso è scaduto.</string>
+    <string name="faq_a_sign_in_code_expired">Il codice contenuto nell\'indirizzo dura poco. Tocca «Riapri la pagina di accesso», accedi e torna subito nell\'app. Con il browser, tocca di nuovo «Apri la pagina di accesso» e copia il nuovo indirizzo.</string>
+
+    <string name="faq_q_local_setup_limits">Posso configurare tutto senza accedere?</string>
+    <string name="faq_a_local_setup_limits">Sì, con «Solo configurazione locale». Apri «Avanzate», scegli «Inserisci un Account ID» e digita l\'ID di 12 caratteri che trovi in Impostazioni → Account su un altro telefono dove questa app ha effettuato l\'accesso. Basta per abbinare e giocare sulla rete di casa, ma la configurazione senza codice, le console del tuo account e «Remoto» richiedono un account con l\'accesso effettuato. Se non hai un altro telefono con l\'accesso effettuato, usa invece «Accedi dentro l\'app» o «Accedi con il browser».</string>
+
+    <string name="faq_q_account_relogin">Il mio account indica «Accesso scaduto».</string>
+    <string name="faq_a_account_relogin">In Impostazioni → Account tocca «Accedi di nuovo» accanto all\'account: si apre nello stesso modo in cui avevi effettuato l\'accesso. L\'accesso serve solo per «Remoto», la configurazione senza codice e l\'elenco delle console del tuo account, quindi le console già abbinate continuano comunque a funzionare a casa.</string>
+
+    <string name="faq_q_pin_vs_no_pin">Meglio «Abbinamento con un codice» o «Configurazione senza codice»?</string>
+    <string name="faq_a_pin_vs_no_pin">«Abbinamento con un codice» richiede pochi secondi, ma devi essere davanti alla console e il telefono deve essere sulla stessa rete. «Configurazione senza codice» funziona da qualsiasi luogo, anche con la console in modalità riposo, e richiede circa 30 secondi. Servono una console di 5ª generazione collegata allo stesso account, un account aggiunto con l\'accesso, Remote Play attivato e il software di sistema più recente. In entrambi i casi, dopo la console funziona allo stesso modo.</string>
+
+    <string name="faq_q_pair_failed">L\'abbinamento non è riuscito, oppure il codice di abbinamento è scaduto.</string>
+    <string name="faq_a_pair_failed">Un codice di abbinamento vale 300 secondi e si può usare una volta sola. Prendine uno nuovo sulla console in Impostazioni → Sistema → Remote Play → Collega dispositivo, oppure in Impostazioni → Impostazioni connessione Remote Play → Aggiungi dispositivo su una console di 4ª generazione, e inseriscilo subito. «Codice della console (facoltativo)» è un altro numero, il codice di quattro cifre impostato sulla console, e resta vuoto a meno che la console non lo chieda. Su una console di 5ª generazione puoi anche toccare «Scegli un altro metodo» e provare «Configurazione senza codice».</string>
+
+    <string name="faq_q_no_pin_failed">«Configurazione senza codice» non è riuscita.</string>
+    <string name="faq_a_no_pin_failed">Il messaggio indica la causa: la console non è nel tuo account o non è la sua console principale, Remote Play è disattivato, la console non ha risposto, due console hanno lo stesso nome, la rete non ha consentito una connessione diretta oppure l\'accesso è scaduto. Risolvi e riprova senza codice, oppure tocca «Scegli un altro metodo» e abbina con un codice davanti alla console, cosa che richiede il telefono sulla stessa rete.</string>
+
+    <string name="faq_q_remove_account">Che cosa succede se rimuovo un account?</string>
+    <string name="faq_a_remove_account">Lo dimentica solo questo telefono, insieme al suo accesso. Le console collegate continuano a funzionare a casa, ma restano senza account finché non ne scegli uno in Impostazioni → Console → la console → Account della console. Sulla console e sull\'account stesso non cambia niente.</string>
+
+    <string name="faq_q_login_privacy">Vedete la mia password?</string>
+    <string name="faq_a_login_privacy">No. La password la digiti sulla pagina di accesso ufficiale e questa app non ha un server proprio, quindi niente di ciò che digiti lì passa da noi. L\'app conserva su questo telefono l\'Account ID, l\'Online ID e i token di accesso, e token e chiavi di abbinamento sono cifrati con il keystore Android. La ricerca di un Online ID passa da un servizio pubblico.</string>
+
+    <!-- ============================== C. Streaming e immagine ============================== -->
+    <string name="faq_q_hud_panel_where">Dove sono i comandi durante lo streaming?</string>
+    <string name="faq_a_hud_panel_where">La barra in alto sparisce dopo qualche secondo. Tocca un punto vuoto dell\'immagine per farla tornare: l\'icona dei cursori apre il pannello rapido e «Tieni premuto per uscire» chiude lo streaming. Anche una pressione prolungata su un punto vuoto apre il pannello rapido.</string>
+
+    <string name="faq_q_free_720p">Quali sono i limiti della versione gratuita?</string>
+    <string name="faq_a_free_720p">Streaming sulla rete di casa fino a 720p e 30 fps in H.264, senza limiti di tempo e senza pubblicità. Il limite viene applicato ogni volta che inizia una sessione. La modalità pad è gratuita per intero e senza limiti. Lo streaming su Android TV richiede Pro.</string>
+
+    <string name="faq_q_pro_quality">Come attivo 1080p e 60 fps?</string>
+    <string name="faq_a_pro_quality">Entrambi richiedono Pro, che è un acquisto una tantum. Sceglili in Impostazioni → Qualità video: si apre la pagina di acquisto e la tua scelta viene applicata quando torni. Puoi sceglierli anche in «Qualità video» nel pannello rapido durante lo streaming; se acquisti da lì, scegli di nuovo l\'impostazione e tocca «Riconnetti per applicare».</string>
+    <string name="faq_a_pro_quality_paid">Sceglili in Impostazioni → Qualità video. Puoi sceglierli anche in «Qualità video» nel pannello rapido durante lo streaming e toccare «Riconnetti per applicare». Il telefono deve riuscire a starci dietro, quindi se l\'immagine scatta a 1080p vale la pena eseguire la Diagnostica connessione.</string>
+
+    <string name="faq_q_change_quality_mid_stream">Posso cambiare risoluzione o frequenza fotogrammi durante lo streaming?</string>
+    <string name="faq_a_change_quality_mid_stream">Sì. Apri il pannello rapido, scegli in «Qualità video» e tocca «Riconnetti per applicare»; l\'immagine si ferma per qualche secondo. Una connessione «Remoto» non può cambiare a streaming in corso, quindi la scelta vale dalla connessione successiva. Codec, bitrate e decoder sono in Impostazioni → Qualità video.</string>
+
+    <string name="faq_q_aspect_modes">Che differenza c\'è tra «Adatta allo schermo», «Estendi per riempire» e «Ingrandisci per riempire»?</string>
+    <string name="faq_a_aspect_modes">«Adatta allo schermo» mantiene le proporzioni e lascia le bande nere. «Estendi per riempire» riempie lo schermo deformando leggermente l\'immagine. «Ingrandisci per riempire» riempie lo schermo tagliando i bordi, ed è la scelta abituale su un telefono allungato. Si cambia in Impostazioni → Ridimensionamento, oppure in «Ridimensionamento» nel pannello rapido.</string>
+
+    <string name="faq_q_split_layout">Su un tablet o un pieghevole il pad su schermo copre l\'immagine.</string>
+    <string name="faq_a_split_layout">Apri il pannello rapido e imposta «Layout» su «Diviso»: l\'immagine e il pad su schermo vengono separati, così nessuno dei due copre l\'altro. «Auto» lo fa già quando lo schermo è in verticale o un pieghevole è semiaperto. Queste opzioni compaiono solo su tablet e pieghevoli, e sono gratuite.</string>
+
+    <string name="faq_q_screen_dim">L\'immagine sembra più scura del dovuto.</string>
+    <string name="faq_a_screen_dim">È «Oscuramento schermo» nel pannello rapido. Scurisce l\'immagine per far risaltare i pulsanti su schermo; portalo al minimo per disattivarlo. È un\'opzione diversa da «Opacità dell\'overlay», che rende più tenui i pulsanti stessi.</string>
+
+    <string name="faq_q_stutter">L\'immagine scatta o perde fotogrammi.</string>
+    <string name="faq_a_stutter">Quasi sempre è il collegamento wireless, non il telefono. Collegati alla rete a 5 GHz dello stesso router, avvicinati e, se puoi, collega la console via cavo. Esegui la Diagnostica connessione e guarda il tempo di andata e ritorno e la stima della velocità del collegamento: sopra i 30 ms o sotto i 15 Mbps l\'immagine non regge. Durante lo streaming, abbassare la risoluzione o la frequenza fotogrammi dal pannello rapido aiuta subito.</string>
+
+    <string name="faq_q_picture_glitch_fix">L\'immagine si rompe o si blocca, ma l\'audio continua.</string>
+    <string name="faq_a_picture_glitch_fix">Apri il pannello rapido e tocca «Ripristina l\'immagine» in «Azioni»: chiede alla console un\'immagine nuova. Se continua a succedere, abbassa la risoluzione ed esegui la Diagnostica connessione.</string>
+
+    <string name="faq_q_perf_overlay_numbers">Che cosa indicano i numeri dell\'overlay prestazioni?</string>
+    <string name="faq_a_perf_overlay_numbers">La latenza somma il tempo di andata e ritorno e il tempo che questo telefono impiega a decodificare e disegnare un fotogramma, quindi è una stima che non include la console né il tuo schermo. È verde sotto i 60 ms e rossa sopra i 100 ms. Se il bitrate è molto più basso di quello impostato, a frenarlo è la rete; se il bitrate va bene ma la decodifica è lenta, è il telefono. Scegli «Compatto» o «Dettagliato» nel pannello rapido. L\'overlay fa parte di Pro.</string>
+    <string name="faq_a_perf_overlay_numbers_paid">La latenza somma il tempo di andata e ritorno e il tempo che questo telefono impiega a decodificare e disegnare un fotogramma, quindi è una stima che non include la console né il tuo schermo. È verde sotto i 60 ms e rossa sopra i 100 ms. Se il bitrate è molto più basso di quello impostato, a frenarlo è la rete; se il bitrate va bene ma la decodifica è lenta, è il telefono. Scegli «Compatto» o «Dettagliato» nel pannello rapido.</string>
+
+    <string name="faq_q_hevc_hdr_unavailable">Non riesco a selezionare HEVC o HDR, oppure lo streaming usa H.264.</string>
+    <string name="faq_a_hevc_hdr_unavailable">Fanno parte entrambi di Pro. HEVC richiede anche un decoder adatto su questo telefono e HDR uno schermo che lo supporti; la pagina della qualità spiega perché un\'opzione non è disponibile. Se all\'avvio dello streaming il telefono non riesce a decodificare il formato, lo streaming passa da solo a H.264 o SDR e te lo segnala.</string>
+    <string name="faq_a_hevc_hdr_unavailable_paid">HEVC richiede un decoder adatto su questo telefono e HDR uno schermo che lo supporti; la pagina della qualità spiega perché un\'opzione non è disponibile. Se all\'avvio dello streaming il telefono non riesce a decodificare il formato, lo streaming passa da solo a H.264 o SDR e te lo segnala.</string>
+
+    <string name="faq_q_ps4_hevc">HEVC o HDR funzionano con una PS4?</string>
+    <string name="faq_a_ps4_hevc">No. Tutte le PS4, comprese Slim e Pro, inviano solo H.264; HEVC e HDR sono funzioni di PS5. L\'impostazione del codec vale per tutte le tue console: su una PS5 viene usata così com\'è, mentre lo streaming verso una PS4 passa da solo a H.264 e te lo dice, quindi puoi lasciare HEVC attivo se hai anche una PS5.</string>
+
+    <string name="faq_q_pip">Lo streaming può continuare quando passo a un\'altra app?</string>
+    <string name="faq_a_pip">Sì, con Pro. Se esci dall\'app durante lo streaming, l\'immagine si riduce in una piccola finestra che continua la riproduzione. Toccala per tornare a schermo intero senza riconnetterti, oppure chiudila per terminare lo streaming. Non si attiva mentre l\'immagine è su una TV, e puoi disattivarlo in Impostazioni → Picture-in-picture.</string>
+    <string name="faq_a_pip_paid">Sì. Se esci dall\'app durante lo streaming, l\'immagine si riduce in una piccola finestra che continua la riproduzione. Toccala per tornare a schermo intero senza riconnetterti, oppure chiudila per terminare lo streaming. Non si attiva mentre l\'immagine è su una TV, e puoi disattivarlo in Impostazioni → Picture-in-picture.</string>
+
+    <string name="faq_q_mobile_data">Quanti dati consuma lo streaming?</string>
+    <string name="faq_a_mobile_data">Dipende dalla risoluzione: fino a circa 1 GB all\'ora a 360p, 2,7 GB a 540p, 4,5 GB a 720p e 6,8 GB a 1080p, e di più con un bitrate manuale. Il consumo reale è spesso inferiore. Sui dati mobili l\'app usa 720p a 30 fps per impostazione predefinita, sia per lo streaming attraverso una VPN di casa sia con «Remoto». Per mantenere la tua qualità, disattiva Impostazioni → Dati mobili.</string>
+
+    <!-- Schermo esterno: telefono collegato alla TV, l’immagine va sulla TV e il pad resta sul telefono -->
+    <string name="faq_q_external_display">Posso portare l\'immagine su una TV?</string>
+    <string name="faq_a_external_display">Sì. Durante lo streaming collega il telefono alla TV con un cavo da USB-C a HDMI, oppure avvia la trasmissione dello schermo dalle impostazioni di sistema. La TV mostra allora solo il gioco e il telefono diventa il controller. Fa parte di Pro; senza, la TV duplica comunque l\'intero schermo del telefono, pulsanti virtuali compresi. Sulla TV non si installa niente e non devi mai accedere, quindi la TV di un hotel o di un amico va benissimo.</string>
+    <string name="faq_a_external_display_paid">Sì. Durante lo streaming collega il telefono alla TV con un cavo da USB-C a HDMI, oppure avvia la trasmissione dello schermo dalle impostazioni di sistema. La TV mostra allora solo il gioco e il telefono diventa il controller. Sulla TV non si installa niente e non devi mai accedere, quindi la TV di un hotel o di un amico va benissimo.</string>
+
+    <string name="faq_q_external_lag">L\'immagine sulla TV sembra in ritardo</string>
+    <string name="faq_a_external_lag">Per prima cosa passa la TV alla modalità gioco. Nelle modalità immagine normali la maggior parte delle TV aggiunge dai 60 ai 120 ms di ritardo; la modalità gioco scende a 10-30 ms e nessun\'altra regolazione ci si avvicina. Poi viene il cavo, che batte la trasmissione wireless: senza fili l\'immagine va codificata una seconda volta, e questo aggiunge altri 100 ms o più. Per ultimo c\'è lo streaming in sé, più veloce su una rete buona e molto più veloce in casa che via internet.</string>
+
+    <string name="faq_q_external_not_working">Ho collegato il cavo e non succede niente</string>
+    <string name="faq_a_external_not_working">Non tutti i telefoni riescono a far uscire il video dalla porta USB-C. I top di gamma di solito sì, quelli di fascia media spesso no, e non c\'è modo di saperlo prima di provare. Esegui la Diagnostica connessione con il cavo collegato: la voce Schermo esterno dice se il sistema vede la TV. Se non la vede, la causa è il telefono o l\'adattatore, e la via d\'uscita è la trasmissione wireless dalle impostazioni di sistema.</string>
+
+    <string name="faq_q_external_power">Posso ricaricare mentre il cavo HDMI è collegato?</string>
+    <string name="faq_a_external_power">Solo con un adattatore che abbia un suo ingresso di alimentazione. La porta USB-C è occupata dal segnale video, e tra streaming e decodifica la batteria si consuma in fretta: per le sessioni lunghe conviene un hub USB-C con HDMI e ricarica passante.</string>
+
+    <string name="faq_q_external_hotel_tv">La TV della camera d\'albergo non funziona</string>
+    <string name="faq_a_external_hotel_tv">Alcune TV degli hotel hanno le porte HDMI disattivate o nascoste dietro il pannello, e l\'app non può farci niente. Se la TV ha una porta raggiungibile, il cavo si comporta come su qualsiasi altra TV. Altrimenti lo streaming continua a funzionare sul telefono come sempre.</string>
+
+    <string name="faq_q_external_hdcp">La protezione anticopia farà diventare nera l\'immagine?</string>
+    <string name="faq_a_external_hdcp">No. Quello che l\'app decodifica è un normale flusso video, non contenuto protetto, quindi la TV lo mostra regolarmente via HDMI. Non comparirà la schermata nera che alcune app video danno su uno schermo esterno.</string>
+
+    <!-- ============================== D. Controller ============================== -->
+    <string name="faq_q_virtual_pad_layout">Posso spostare i pulsanti su schermo?</string>
+    <string name="faq_a_virtual_pad_layout">Sì, ed è gratis. Apri Impostazioni → Layout del pad per vedere tutti i layout e rinominare o eliminare i tuoi, poi toccane uno per trascinare, ridimensionare, sfumare o nascondere qualsiasi comando. «Preset» offre Standard, Compact, Remote, Fighting e Racing da cui partire, ed «Esporta JSON» e «Importa JSON» spostano un layout su un altro telefono tramite gli appunti. Sul telefono modifichi i layout orizzontali; sui tablet c\'è anche la scheda «Verticale» per i layout usati a schermo diviso.</string>
+
+    <string name="faq_q_custom_layout_in_stream">Posso usare un mio layout durante lo streaming?</string>
+    <string name="faq_a_custom_layout_in_stream">Sì. Nel pannello rapido, in «Layout», tocca «Personalizzato» e scegli uno dei tuoi layout orizzontali. «Compatto» e «Standard» sono le opzioni integrate, pensate per coprire il meno possibile l\'immagine. Se il layout scelto viene eliminato, lo streaming torna a «Compatto». Se modifichi un layout integrato, la tua versione viene salvata come copia, così l\'originale resta disponibile.</string>
+
+    <string name="faq_q_pad_in_stream">Durante lo streaming il pad su schermo non c\'è o si vede poco.</string>
+    <string name="faq_a_pad_in_stream">Controlla «Gamepad» nel pannello rapido: «Auto» nasconde il pad mentre è collegato un controller fisico, «Nascosto» lo nasconde sempre e «Sempre» lo tiene sullo schermo. Anche «Modalità minima» lo nasconde. Lo streaming parte con il layout «Compatto», che ha tasti più piccoli e tenui, quindi se si vedono poco imposta «Layout» su «Standard» o alza «Opacità dell\'overlay».</string>
+
+    <string name="faq_q_stick_dpad_toggle">Come passo dalla levetta alla croce direzionale nel layout «Compatto»?</string>
+    <string name="faq_a_stick_dpad_toggle">Tocca la piccola linguetta sul bordo inferiore del comando rotondo. Passa dalla levetta alla croce direzionale e viceversa, e il lato sinistro e quello destro si cambiano separatamente.</string>
+
+    <string name="faq_q_touchpad_onscreen">Come funziona il touchpad su schermo?</string>
+    <string name="faq_a_touchpad_onscreen">Fai scorrere uno o due dita sopra per inviare i tocchi, e toccalo rapidamente per un clic del touchpad. Tenere premuto il clic non è supportato.</string>
+
+    <string name="faq_q_physical_gamepad">Posso usare un controller vero?</string>
+    <string name="faq_a_physical_gamepad">Sì. Qualsiasi controller che Android riconosce via Bluetooth o USB viene inoltrato, con una mappatura predefinita scelta in base al produttore. In modalità pad il pad su schermo resta utilizzabile insieme al controller. Durante lo streaming l\'app chiede una volta se mostrare anche il pad su schermo, e in seguito puoi cambiarlo con «Gamepad» nel pannello rapido. Più controller e il pad su schermo contano tutti come un unico controller sulla console.</string>
+
+    <string name="faq_q_remap_buttons">I pulsanti del mio controller sono nei posti sbagliati.</string>
+    <string name="faq_a_remap_buttons">Con il controller collegato apri Impostazioni → Mappatura tasti e sceglilo. Tocca un\'azione e premi il tasto che vuoi; le levette si possono invertire e «Prova dal vivo» mostra che cosa invia ogni tasto. Tocca «Salva» per conservare le modifiche. La mappatura viene salvata per modello di controller, quindi due controller dello stesso modello la condividono, e «Ripristina» rimette quella predefinita.</string>
+
+    <string name="faq_q_missing_ps_button">Il mio controller non ha il tasto PS o il touchpad, oppure non fanno niente.</string>
+    <string name="faq_a_missing_ps_button">La maggior parte dei controller ha delle combinazioni: Select e Start insieme fanno da tasto PS, Select e L3 da clic del touchpad. Un controller che ha già il tasto PS riceve solo la combinazione del touchpad. Le combinazioni non si possono cambiare, ma in Impostazioni → Mappatura tasti puoi assegnare PS, Touchpad o MIC a un singolo tasto qualsiasi. Anche il layout su schermo «Standard» ha tutti i tasti.</string>
+
+    <string name="faq_q_console_controller_phone">Un controller fatto per la console funziona al completo sul telefono?</string>
+    <string name="faq_a_console_controller_phone">Via Bluetooth vengono inoltrati tasti e levette, ma non gli scorrimenti sul touchpad, il sensore di movimento e il microfono. Se è collegato via USB durante lo streaming, tocca «Consenti» nel pannello rapido per avere grilletti adattivi, barra luminosa e vibrazione del controller, gratis per tutti. Se compare «Accesso USB bloccato», un altro driver sul telefono sta usando il controller, quindi collegalo via Bluetooth.</string>
+
+    <string name="faq_q_vibration">Come funzionano la vibrazione e la vibrazione dei tasti?</string>
+    <string name="faq_a_vibration">La vibrazione del gioco va al controller fisico se ha i motori, altrimenti al telefono. La breve vibrazione quando premi i tasti su schermo è «Vibrazione dei tasti», in «Input» nel menu della modalità pad: ogni tocco passa al livello successivo, da spento fino a 3, e il livello scelto viene ricordato.</string>
+
+    <string name="faq_q_mic_gyro">Dove sono il microfono e il rilevamento del movimento?</string>
+    <string name="faq_a_mic_gyro">In modalità pad sono entrambi in «Input» nel menu. Il rilevamento del movimento invia giroscopio e accelerometro del telefono e parte disattivato a ogni connessione. Il microfono chiede prima il permesso; dopo, toccandolo passi da «Attivo» a «Disattivato» e viceversa. Durante lo streaming il rilevamento del movimento non c\'è, e il microfono è il tasto MIC del pad su schermo. Sono gratuiti tutti e due.</string>
+
+    <string name="faq_q_quick_actions">Come metto la console a riposo o torno alla sua schermata Home?</string>
+    <string name="faq_a_quick_actions">In modalità pad, «Azioni» nel menu contiene «Riattiva la console», «Metti la console a riposo», «Home della console» e «Blocca lo schermo», che ignora i tocchi finché non lo sblocchi. Funziona anche il tasto PS del pad su schermo.</string>
+
+    <string name="faq_q_remote_layout">Posso usarlo per controllare le app video sulla console?</string>
+    <string name="faq_a_remote_layout">Sì. In modalità pad attiva «Layout telecomando» in «Layout» nel menu per avere tasti grandi pensati per le app multimediali. Disattivalo di nuovo per scegliere un altro layout.</string>
+
+    <!-- ============================== D1. 直播（docs/28 §4.7、L10）==============================
+         答案逐題對過程式碼（2026-11-16）：畫面用詞照 feature/live 的 strings.xml（Go live、Live mode、
+         Status／Scene／Audio／Chat 分頁、Show my camera、Mic on stream、Hide、BRB 等），設定路徑照 app 的
+         settings_row_live_destinations。功能名稱暫定（docs/28 §14 #1），答案裡盡量少重複。
+         還沒真機驗證的行為（隊友語音進不進直播、主機內建直播能不能並用）寫成不承諾的說法；熄屏直播這一版沒開放。
+         平台名不翻譯（Twitch、YouTube、Kick、TikTok LIVE、Restream 等）。
+         收費相關三題依 FaqLiveOffer 放（FaqContent.live）：live_watermark 人人都有，關浮水印收費時用 _pro 那一版答案；
+         live_pro_trial 只給新用戶（進階功能收費）；live_early_access 只給 live_paid_since 之前裝的早期用戶。 -->
+    <string name="faq_q_live_what_needed">Che cosa mi serve per andare in diretta?</string>
+    <string name="faq_a_live_what_needed">La tua console, già configurata in questa app, e un account sulla piattaforma su cui vuoi trasmettere. Niente computer e niente scheda di acquisizione. Tocca «Vai in diretta» nella scheda della console e segui i passaggi: come giochi, dove trasmetti, collegamento della piattaforma e un controllo finale. Se stai già giocando, apri il pannello rapido e tocca «Vai in diretta» da lì. Mentre sei in diretta, tocca l\'indicatore nell\'angolo per aprire il pannello della diretta.</string>
+
+    <string name="faq_q_live_platforms">Su quali piattaforme posso trasmettere?</string>
+    <string name="faq_a_live_platforms">Twitch, YouTube e Kick, più TikTok LIVE, Facebook, Instagram, X, Rumble, Telegram, Bilibili, Huya, Douyu, TwitCasting, niconico, SOOP, CHZZK e VK Video Live. I servizi di multistreaming come Restream e Castr inoltrano una sola diretta a molte altre piattaforme, e «Server personalizzato» accetta qualsiasi indirizzo RTMP o RTMPS. Le piattaforme con l\'etichetta «Requisiti» consentono di trasmettere solo ad alcuni account; scegline una per vedere che cosa chiede.</string>
+
+    <string name="faq_q_live_no_pc_quality">Funziona davvero senza computer né scheda di acquisizione? Come si vede?</string>
+    <string name="faq_a_live_no_pc_quality">Sì. Il telefono fa entrambi i lavori: riceve il gioco dalla console, aggiunge quello che ci metti sopra e invia il risultato alla piattaforma. L\'immagine parte da quello che invia Remote Play, al massimo 1080p senza HDR e già compressa una volta dalla console, quindi con una scheda di acquisizione si vede più nitida. Per il risultato migliore, trasmetti la console a 1080p sul Wi-Fi di casa. Se lo streaming della console usa l\'HDR quando vai in diretta, i colori della diretta possono sembrare sbiaditi, quindi disattiva l\'HDR in Impostazioni → Qualità video e riconnettiti.</string>
+
+    <string name="faq_q_live_capture_mode">Che cos\'è la «Modalità live» e dove collego il controller?</string>
+    <string name="faq_a_live_capture_mode">Serve per giocare sulla TV mentre il telefono si occupa della diretta, come una scheda di acquisizione. Scegli «Sulla TV» nel primo passaggio. Il telefono mostra allora quello che vedono gli spettatori, senza pad su schermo e senza l\'audio del gioco, perché lo riproduce la TV. Collega il controller al telefono via Bluetooth o USB, che è la soluzione più stabile, e gioca guardando la TV. Un controller collegato direttamente alla console non può giocare nello stesso momento: la console lo tratta come un altro utente e i due continuano a togliersi il controllo a vicenda. Con le cuffie, o tenendo il telefono lontano dagli altoparlanti della TV, l\'audio della TV non entra nel tuo microfono.</string>
+
+    <string name="faq_q_live_stream_key">Dove trovo l\'URL del server e la chiave stream?</string>
+    <string name="faq_a_live_stream_key">Dopo aver scelto una piattaforma, il passaggio di collegamento ha «Dove trovare la chiave stream»: tocca «Mostra i passaggi» per le istruzioni di quella piattaforma, oppure il pulsante sotto per aprire la sua pagina. Copia la chiave stream, e anche l\'URL del server se la piattaforma te ne dà uno. Quando negli appunti c\'è un indirizzo o una chiave, l\'app ti propone di usarli e divide un indirizzo completo nelle due caselle. Per Twitch e YouTube può comparire invece un pulsante «Accedi con», e in quel caso la chiave viene recuperata per te. Le chiavi sono salvate crittografate su questo telefono; puoi cambiarle o eliminarle in Impostazioni → Destinazioni.</string>
+
+    <string name="faq_q_live_key_rejected">Dice che la piattaforma ha rifiutato la chiave stream.</string>
+    <string name="faq_a_live_key_rejected">La chiave potrebbe essere scritta male, scaduta o sostituita da una più recente, oppure l\'account non ha ancora il permesso di trasmettere. Copia una chiave nuova dalla piattaforma e incollala in Impostazioni → Destinazioni → «Cambia chiave». Se la chiave è giusta, controlla i requisiti della piattaforma: Twitch mostra la chiave solo dopo che hai attivato l\'autenticazione a due fattori, un canale YouTube deve essere verificato e la prima volta possono servire fino a 24 ore, e TikTok e Facebook hanno un minimo di follower. Se la piattaforma chiude una diretta già in corso, la stessa chiave potrebbe essere in diretta altrove.</string>
+
+    <string name="faq_q_live_tiktok_key">TikTok non mi dà una chiave stream. E adesso?</string>
+    <string name="faq_a_live_tiktok_key">È TikTok a decidere quali account la ricevono: devi avere almeno 18 anni e di solito almeno 1.000 follower, e anche così non è garantito. Quando il tuo account ce l\'ha, la chiave si trova nel LIVE Center di TikTok da computer, dopo aver impostato un titolo e una categoria. TikTok di solito dà una nuova chiave per ogni diretta, quindi l\'app ti chiede di incollare quella nuova ogni volta che vai in diretta; Instagram, Bilibili e Douyu funzionano allo stesso modo. Instagram richiede anche 1.000 follower su un account pubblico, e Bilibili 5.000 follower con la verifica dell\'identità.</string>
+
+    <string name="faq_q_live_mic_voice">Gli spettatori sentono il mio microfono e i miei compagni di squadra?</string>
+    <string name="faq_a_live_mic_voice">Il tuo microfono va in diretta solo quando lo attivi, con «Mic» in cima al pannello della diretta o con «Microfono in diretta» nella scheda «Audio»; parte disattivato. È una cosa separata dalla chat vocale con la console, che è il tasto MIC del pad su schermo, quindi puoi parlare con gli spettatori, con i compagni, con entrambi o con nessuno. I compagni finiscono in diretta solo se la console mescola le loro voci nell\'audio del gioco che invia a questo telefono: quello che senti dal telefono durante un normale streaming è quello che sentono gli spettatori.</string>
+
+    <string name="faq_q_live_viewers_see">Gli spettatori vedranno le mie notifiche o i pulsanti sullo schermo?</string>
+    <string name="faq_a_live_viewers_see">No. La diretta è composta dall\'immagine e dall\'audio del gioco che invia la console, più la tua fotocamera, le schermate di scena e il piccolo marchio nell\'angolo quando sono attivi. Il pad su schermo, il pannello rapido, il pannello della diretta e il suo indicatore, le notifiche e tutto il resto del telefono non arrivano mai nella diretta. Per coprire il gioco per un attimo, per esempio mentre digiti una password sulla console, tocca «Nascondi» in cima al pannello della diretta: immagine e audio del gioco vengono sostituiti da una schermata finché non lo tocchi di nuovo.</string>
+
+    <string name="faq_q_live_camera">Come aggiungo la mia fotocamera?</string>
+    <string name="faq_a_live_camera">Apri il pannello della diretta e, nella scheda «Scena», attiva «Mostra la mia fotocamera» in «Fotocamera». Scegli un layout che le lasci spazio, come «Fotocamera nell\'angolo» o «Barra laterale»; «Schermo intero» non ne ha. Trascina il riquadro per spostare la fotocamera e si aggancerà all\'angolo più vicino; nella stessa scheda trovi fotocamera anteriore o posteriore, specchio, forma, bordo e dimensione. L\'app chiede l\'accesso alla fotocamera la prima volta, e tutto il resto continua a funzionare se rifiuti.</string>
+
+    <string name="faq_q_live_vertical">Come faccio una diretta in verticale?</string>
+    <string name="faq_a_live_vertical">Nell\'ultimo passaggio prima di andare in diretta, imposta «Formato» su «Verticale 9:16». I layout verticali della scheda «Scena» sono «Centrato», con il gioco al centro su uno sfondo sfocato; «Impilato», con il gioco in alto e spazio per la fotocamera sotto; e «Riempi», con il gioco ritagliato per riempire lo schermo. Se scegli una piattaforma che si guarda in verticale, come TikTok o Instagram, il formato passa in verticale da solo quando è possibile.</string>
+
+    <string name="faq_q_live_two_platforms">Posso trasmettere su due piattaforme insieme?</string>
+    <string name="faq_a_live_two_platforms">Sì. La stessa diretta può andare su due piattaforme, e puoi anche inviare una copia nell\'altro formato a una terza, per esempio in orizzontale su Twitch e YouTube e in verticale su TikTok. Configuralo in «Trasmetti anche su», nell\'ultimo passaggio prima di andare in diretta. Ogni trasmissione parte dal tuo telefono, quindi ognuna richiede la sua parte di velocità di upload, e un secondo formato fa anche lavorare di più il telefono. Se una destinazione non funziona, le altre restano in diretta. Per raggiungere più piattaforme, trasmetti una sola volta verso un servizio di multistreaming come Restream e collega lì le tue piattaforme.</string>
+
+    <string name="faq_q_live_stutter">La diretta va a scatti o continua a cadere.</string>
+    <string name="faq_a_live_stutter">Di solito la causa è la velocità di upload, perché la diretta esce dallo stesso Wi-Fi da cui arriva il gioco. Quando l\'upload fa fatica, l\'app abbassa prima il bitrate e poi il frame rate, e li rialza quando la connessione si riprende; durante una diretta non cambia la risoluzione. Se la connessione cade, si ricollega da sola e la registrazione continua. Trasmetti dal Wi-Fi di casa, meglio a 5 GHz e vicino al router, scegli una qualità più bassa prima di andare in diretta e guarda la scheda «Stato» nel pannello della diretta per capire cosa succede. Con i dati mobili o giocando fuori casa funziona, ma l\'immagine ne risente.</string>
+
+    <string name="faq_q_live_phone_hot">Il telefono si scalda mentre sono in diretta.</string>
+    <string name="faq_a_live_phone_hot">Ricevere il gioco, comporre la diretta e codificarla tutto insieme è un lavoro pesante per un telefono. Man mano che si scalda, l\'app alleggerisce il carico da sola: prima il frame rate, poi la fotocamera a 15 fps, poi spegne la fotocamera e infine la seconda versione, se c\'è, e la scheda «Stato» spiega il perché. La risoluzione resta la stessa durante la diretta, quindi se il telefono continua a scaldarsi, la prossima volta parti da 720p30. Togli la cover e tieni il telefono all\'aperto; nella «Modalità live» aiuta anche «Schermo nero».</string>
+
+    <string name="faq_q_live_screen_off">Posso spegnere lo schermo o cambiare app mentre sono in diretta?</string>
+    <string name="faq_a_live_screen_off">No. La diretta gira nella pagina dello streaming. Con Picture-in-picture attivo nelle Impostazioni, uscendo dall\'app il gioco si riduce in una piccola finestra e la diretta continua. Se la pagina dello streaming resta fuori dallo schermo per più di circa 15 secondi, per esempio dietro un\'altra app o con lo schermo spento, la diretta si ferma, e uscire dalla pagina dello streaming la termina subito. Nella «Modalità live», «Schermo nero» oscura lo schermo e abbassa la luminosità mentre la diretta continua; tocca un punto qualsiasi per riattivarlo.</string>
+
+    <string name="faq_q_live_console_drop">Che cosa succede se la console si disconnette mentre sono in diretta?</string>
+    <string name="faq_a_live_console_drop">La diretta continua e gli spettatori vedono la schermata «Torno subito». Quando la connessione con la console torna, il gioco riappare da solo; dopo circa 3 minuti senza connessione, la diretta termina. Vale solo quando la connessione cade da sola: se chiudi tu la sessione, termina anche la diretta. Puoi anche mostrare tu stesso la schermata con «BRB» in cima al pannello della diretta.</string>
+
+    <string name="faq_q_live_blocked_card">Gli spettatori vedono una schermata che dice che questa parte non si può mostrare in diretta.</string>
+    <string name="faq_a_live_blocked_card">Alcuni giochi e alcune schermate della console non consentono la visualizzazione remota, quindi la console smette di inviarne l\'immagine. Invece di un\'immagine nera o bloccata, gli spettatori vedono quella schermata, e il gioco torna da solo appena la console lo invia di nuovo. Nessuna impostazione lo cambia; dipende dal gioco.</string>
+
+    <string name="faq_q_live_recordings">Dove vengono salvate le mie registrazioni?</string>
+    <string name="faq_a_live_recordings">Attiva «Salva anche un video su questo telefono» nell\'ultimo passaggio prima di andare in diretta, oppure scegli «Solo registrazione, niente diretta». Su Android 10 e versioni successive il video finito va in Movies/Relaypad, quindi compare nella galleria e nel gestore file. Sulle versioni precedenti resta nella cartella dell\'app, Android/data/com.relaypad.remoteplay.app/files/Movies, e viene eliminato quando disinstalli l\'app. Il riepilogo dopo la diretta ha «Apri» e «Condividi» per il video.</string>
+
+    <!-- 人人都有這一題。關浮水印不收費（live_watermark_paid 關著）時用這一版：任何人都能關，答案不提 Pro -->
+    <string name="faq_q_live_watermark">Posso spostare o disattivare il marchio nell\'angolo della diretta?</string>
+    <string name="faq_a_live_watermark">Sì. Nella scheda «Scena» del pannello della diretta, la sezione «Filigrana» ha «Mostra filigrana» e la scelta dell\'angolo.</string>
+    <string name="faq_a_live_watermark_pro">Puoi spostarlo, ma per disattivarlo serve Pro. Ogni diretta mostra un piccolo marchio Relaypad in un angolo, fin dalla prima. Scegli uno dei quattro angoli in «Filigrana», nella scheda «Scena» del pannello della diretta; all\'inizio è in alto a destra. Con Pro, disattiva «Mostra filigrana» nello stesso punto.</string>
+
+    <!-- 只給新用戶（進階功能收費）。清單不在這裡重寫，指到購買區 faq_q_pro_contents 的題目原文，兩邊不會講得不一樣 -->
+    <string name="faq_q_live_pro_trial">Che cosa includono le dirette di prova Pro e che cosa succede dopo?</string>
+    <string name="faq_a_live_pro_trial">Nelle tue prime dirette puoi usare la finestra della fotocamera, il formato verticale 9:16, una seconda piattaforma e il replay istantaneo, e il pannello della diretta mostra quante dirette di prova ti restano; una diretta più corta di 5 minuti non conta. La prova non disattiva la filigrana nell\'angolo. Dopo puoi continuare a trasmettere gratis senza limiti di tempo, su una piattaforma fino a 1080p60 e con la registrazione; il resto richiede Pro ed è elencato in «Che cosa aggiunge Pro?». Fotocamera, layout e le altre impostazioni restano salvati, quindi acquistando Pro tornano subito.</string>
+
+    <!-- 只給早期用戶（live_paid_since 有設、這支手機在那之前就裝了，FaqLiveOffer.earlyAccess）。
+         比的是首次安裝時間：換新手機或解除安裝重裝才算新安裝，清除資料不算 -->
+    <string name="faq_q_live_early_access">Mi serve Pro per la fotocamera, il formato verticale o una seconda piattaforma?</string>
+    <string name="faq_a_live_early_access">No. Relaypad è stato installato su questo telefono prima che quelle funzioni richiedessero Pro, quindi la finestra della fotocamera, il formato verticale 9:16, una seconda piattaforma e il replay istantaneo qui sono gratuiti, senza prove da consumare. Installarlo su un telefono nuovo, o disinstallarlo e reinstallarlo, conta come una nuova installazione.</string>
+
+    <string name="faq_q_live_console_broadcast">Posso usare nello stesso momento la funzione di trasmissione della console?</string>
+    <string name="faq_a_live_console_broadcast">Di solito no: in genere la console non trasmette mentre è in corso una sessione di Remote Play, e questa app non tocca mai quella funzione. Comunque non ti serve, perché il telefono trasmette da solo e su più piattaforme di quelle offerte dalla console.</string>
+
+    <!-- ============================== D2. AI 副駕駛 ============================== -->
+    <string name="faq_q_copilot_cost">Copilota IA costa qualcosa?</string>
+    <string name="faq_a_copilot_cost">Non da parte nostra. Funziona con la tua chiave API: non la gestiamo mai e non aggiungiamo nulla, e il provider ti addebita direttamente ciò che usi. La sezione «Guide ai giochi» in Impostazioni → Copilota IA mostra un costo indicativo per guida con il provider scelto, e «Utilizzo» tiene una stima per questo mese, compreso il numero di ricerche web fatte.</string>
+
+    <string name="faq_q_copilot_privacy">Dove finisce il mio schermo?</string>
+    <string name="faq_a_copilot_privacy">Solo quando chiedi: l\'argomento della guida, il nome del gioco e, se lo alleghi, un fotogramma ridotto dello streaming vanno direttamente al provider che hai configurato, che esegue le ricerche web. In mezzo non c\'è nessun nostro server e non conserviamo registri; le guide sono salvate solo su questo telefono. La chiave è salvata crittografata su questo telefono, e senza chiave non viene inviato niente da nessuna parte.</string>
+
+    <string name="faq_q_copilot_guide">Da dove vengono le guide ai giochi?</string>
+    <string name="faq_a_copilot_guide">Quando cerchi una guida, è il modello che hai configurato a cercare sul web: Anthropic, Google, OpenAI e DeepSeek eseguono le ricerche sui propri server. Il modello legge i risultati e scrive una guida passo passo nella tua lingua, con le fonti elencate sotto. Le guide sono salvate solo su questo telefono, quindi riaprirne una non costa nulla.</string>
+
+    <string name="faq_q_copilot_guide_nosearch">Perché la mia guida dice «Nessuna ricerca web»?</string>
+    <string name="faq_a_copilot_guide_nosearch">Solo Anthropic, Google, DeepSeek e l\'endpoint ufficiale di OpenAI possono cercare sul web. Un endpoint compatibile con OpenAI self-hosted o di terze parti, come OpenRouter o Ollama, risponde con le conoscenze del modello, che per i giochi più recenti potrebbero non essere aggiornate. Per avere guide con ricerca web, scegli la scheda Anthropic, Google o DeepSeek, oppure inserisci l\'endpoint ufficiale di OpenAI nella scheda «Compatibile con OpenAI».</string>
+
+    <string name="faq_q_copilot_guide_cost">Quanto costa una guida?</string>
+    <string name="faq_a_copilot_guide_cost">Anthropic e OpenAI addebitano circa un centesimo di dollaro per ricerca web oltre ai token, quindi una guida costa più o meno dagli 8 ai 15 centesimi. Google include migliaia di ricerche gratuite al mese. DeepSeek addebita solo i token, ben meno di un centesimo. «Profondità di ricerca» in Impostazioni limita il numero di ricerche, e «Utilizzo» mostra la stima di questo mese.</string>
+
+    <string name="faq_q_copilot_get_key">Come ottengo una chiave API?</string>
+    <string name="faq_a_copilot_get_key">Anthropic: creala in «API keys» nella Anthropic Console. Google: tocca «Get API key» in Google AI Studio. DeepSeek: creala in «API keys» nella piattaforma DeepSeek. Compatibile con OpenAI: usa la chiave della dashboard del tuo provider, come OpenAI o OpenRouter; per Ollama sul tuo computer, inserisci il suo indirizzo come «URL di base», scrivi qualsiasi cosa come chiave e scegli un modello che sappia leggere le immagini. Le schede Anthropic, Google e DeepSeek in Impostazioni → Copilota IA hanno il link «Ottieni una chiave».</string>
+
+    <string name="faq_q_copilot_wrong">Perché la guida è sbagliata?</string>
+    <string name="faq_a_copilot_wrong">Le fonti possono essere datate o riferirsi a un\'altra versione o piattaforma; quando le fonti indicano la versione, la guida la riporta. Fai una domanda di approfondimento con il capitolo, il nome del boss o la tua build, e la guida viene riscritta per te. Se il nome del gioco manca o è sbagliato, correggilo nel pannello prima di cercare, oppure prova un altro modello in Impostazioni.</string>
+
+    <string name="faq_q_copilot_voice">Come cambio i comandi vocali?</string>
+    <string name="faq_a_copilot_voice">Ci sono 8 comandi integrati, come «Apri la mappa», «Pausa» e «Screenshot». Apri Impostazioni → Copilota IA → Comandi vocali e toccane uno per cambiare il tasto che preme o aggiungere frasi tue; tutto ciò che non è un comando va al pannello guide, come argomento o come domanda di approfondimento. Sui telefoni senza un servizio di riconoscimento vocale, o senza il permesso del microfono, scrivi nel pannello.</string>
+
+    <string name="faq_q_copilot_region">Copilota IA non riesce a raggiungere il provider?</string>
+    <string name="faq_a_copilot_region">Le richieste IA non passano dal «Proxy di connessione PSN» dell\'app; escono dalla connessione del telefono stesso. Se dove ti trovi Anthropic, Google o DeepSeek non sono raggiungibili, passa a un altro provider o a «Compatibile con OpenAI» e inserisci un endpoint che riesci a raggiungere, oppure Ollama sul tuo computer. «Prova la connessione», nella stessa pagina, ti dice se funziona.</string>
+
+    <string name="faq_q_copilot_off">Come disattivo Copilota IA?</string>
+    <string name="faq_a_copilot_off">Disattiva «Usa Copilota IA» in Impostazioni → Copilota IA. A quel punto una pressione prolungata sullo streaming apre di nuovo il pannello rapido e i tasti IA spariscono dalla barra in alto. Per eliminare anche la chiave, tocca «Cancella» accanto; la copia crittografata viene eliminata subito.</string>
+
+    <string name="faq_q_copilot_accessibility">Posso usarlo se non vedo bene lo schermo?</string>
+    <string name="faq_a_copilot_accessibility">Sì. «Descrivi lo schermo» nel pannello rapido, oppure dire «leggimelo» al tasto voce, dice prima la cosa più importante e poi legge il testo sullo schermo. Le guide nel pannello funzionano con TalkBack e ogni passaggio si può spuntare. Con TalkBack attivo, le descrizioni dello schermo nella barra dei sottotitoli vengono lette da TalkBack; senza, attiva «Leggi le risposte ad alta voce» in Impostazioni.</string>
+
+    <!-- ============================== E. Pro, acquisti e rimborsi ============================== -->
+    <string name="faq_q_controller_free">Devo pagare per usare il telefono come controller?</string>
+    <string name="faq_a_controller_free">No. La modalità pad è gratuita per intero, senza limiti di tempo e senza pubblicità: pad su schermo, editor del layout, controller fisici, mappatura tasti, vibrazione, rilevamento del movimento, touchpad, microfono, riattivazione e messa a riposo della console, e tutte le console e gli account che vuoi. Nella modalità pad niente ti chiede un acquisto.</string>
+
+    <string name="faq_q_pro_not_subscription">Pro è un abbonamento?</string>
+    <string name="faq_a_pro_not_subscription">Al momento Pro è un acquisto una tantum legato al tuo account Google. Paghi una volta per le funzioni Pro disponibili al momento dell\'acquisto, senza costi per ogni diretta, e il prezzo che paghi è quello mostrato nella finestra di pagamento di Google Play. Se un acquisto viene rimborsato, Pro viene rimosso la volta successiva che l\'app verifica con Google Play.</string>
+
+    <string name="faq_q_pro_contents">Che cosa aggiunge Pro?</string>
+    <string name="faq_a_pro_contents">Pro aggiunge alle dirette: la finestra della fotocamera e i layout che le fanno spazio, layout verticali 9:16, due piattaforme insieme più una copia nell\'altro formato per una terza, replay istantaneo degli ultimi 30 secondi e la possibilità di disattivare la filigrana nell\'angolo. Nelle tue prime dirette puoi provare tutto tranne la disattivazione della filigrana. Tutto il resto è gratuito: la modalità pad per intero, lo streaming fino a 1080p e 60 fps con HEVC e HDR, il gioco fuori dalla rete di casa, Android TV, picture-in-picture, la Diagnostica connessione e le dirette su una piattaforma fino a 1080p60 senza limiti di tempo, con bitrate manuale e registrazione.</string>
+    <string name="faq_a_pro_contents_watermark">Su questo telefono, Pro aggiunge una sola cosa: disattivare la filigrana nell\'angolo delle tue dirette. Tutte le funzioni per le dirette, compresi fotocamera, formato verticale, due piattaforme e replay istantaneo, qui sono già gratuite, così come la modalità pad, lo streaming fino a 1080p e 60 fps, il gioco fuori dalla rete di casa e Android TV.</string>
+
+    <string name="faq_q_pro_restore">Ho cambiato telefono e Pro è sparito.</string>
+    <string name="faq_a_pro_restore">Gli acquisti seguono l\'account Google, non il telefono. All\'avvio l\'app verifica con Google Play e sblocca Pro da sola, purché Google Play su questo telefono usi l\'account con cui hai acquistato. Se non succede, apri Impostazioni → Passa a Pro e tocca «Ripristina acquisto». Se Google Play non è raggiungibile, l\'app te lo dice subito; controlla la connessione e di aver eseguito l\'accesso a Google Play, poi riprova.</string>
+
+    <string name="faq_q_purchase_pending_failed">Ho pagato, ma Pro non è ancora sbloccato.</string>
+    <string name="faq_a_purchase_pending_failed">Alcuni metodi di pagamento, come il pagamento in contanti in un negozio, restano in sospeso finché il pagamento non viene confermato. Pro si sblocca appena Google Play lo conferma: subito se l\'app è aperta, altrimenti al prossimo avvio. Se l\'acquisto non è riuscito, controlla il metodo di pagamento in Google Play e riprova più tardi.</string>
+    <string name="faq_q_legacy_paid_locked">Ho comprato l\'app quando era a pagamento e ora alcune funzioni sono bloccate.</string>
+    <string name="faq_a_legacy_paid_locked">Tutto quello che avevi resta tuo. Di solito succede dopo aver cancellato i dati dell\'app o dopo averla reinstallata su un telefono nuovo, perché si azzera la data di installazione che l\'app usa per riconoscerti. Scrivici indicando il numero d\'ordine della ricevuta di Google Play dell\'app stessa e ti inviamo un codice promozionale che sblocca di nuovo tutto.</string>
+
+    <string name="faq_q_refund">Come chiedo un rimborso?</string>
+    <string name="faq_a_refund">Entro 48 ore dall\'acquisto chiedi tu il rimborso dalla cronologia ordini di Google Play: è la via più veloce. Dopo, scrivici entro 7 giorni dall\'acquisto e ti rimborsiamo senza chiederti il motivo. Indica il numero d\'ordine della ricevuta di Google Play, così troviamo l\'acquisto.</string>
+    <string name="faq_q_paid_not_subscription">È un abbonamento?</string>
+    <string name="faq_a_paid_not_subscription">No. Acquisti l\'app una volta su Google Play e basta: nessun abbonamento, nessun acquisto in-app, nessuna pubblicità e nessuna funzione che chieda un secondo pagamento più tardi. L\'acquisto è legato al tuo account Google, non al telefono.</string>
+    <string name="faq_q_paid_promo_forever">L\'ho installata durante una promozione gratuita. Alcune funzioni verranno bloccate più avanti?</string>
+    <string name="faq_a_paid_promo_forever">No. Installarla durante una promozione equivale ad acquistare l\'app a quel prezzo, quindi è tua per sempre e con tutte le funzioni. Resta così anche dopo la fine della promozione, e lo stesso account Google può installarla di nuovo su un telefono nuovo senza pagare niente.</string>
+    <string name="faq_q_paid_reinstall">Come la installo su un telefono nuovo?</string>
+    <string name="faq_a_paid_reinstall">Apri la pagina dello store con lo stesso account Google usato per l\'acquisto e comparirà «Installa» invece del prezzo. Le console non vengono trasferite, quindi abbina di nuovo ogni console sul telefono nuovo; le chiavi di abbinamento restano sul telefono su cui sono state create.</string>
+    <string name="faq_q_paid_included">Che cosa è incluso?</string>
+    <string name="faq_a_paid_included">Tutto, dal primo avvio: streaming a 1080p e 60 fps, bitrate manuale, HEVC e HDR, nitidezza FSR e overlay prestazioni, giocare fuori dalla rete di casa, streaming su Android TV, picture-in-picture e il gioco sulla TV con il telefono come controller. Ci sono anche la modalità pad, la Diagnostica connessione, il widget «Scorciatoia console» e tutte le console e gli account che vuoi.</string>
+    <string name="faq_q_paid_bought_before_sale">Ho pagato il prezzo pieno poco prima dell\'inizio di un\'offerta.</string>
+    <string name="faq_a_paid_bought_before_sale">Scrivici. Entro 48 ore dall\'acquisto la via più veloce è chiedere tu il rimborso dalla cronologia ordini di Google Play e riacquistare al prezzo in offerta. Dopo, scrivici indicando il numero d\'ordine della ricevuta di Google Play e ti rimborsiamo la differenza.</string>
+
+    <!-- ============================== F. Altro ============================== -->
+    <string name="faq_q_widget">Posso riattivare la console dalla schermata principale?</string>
+    <string name="faq_a_widget">Sì. Aggiungi il widget «Scorciatoia console» dall\'elenco dei widget della schermata Home e scegli una console. «Riattiva» invia la riattivazione senza aprire l\'app. «Connetti» apre la modalità pad se l\'ultima volta il widget ha trovato la console sulla tua rete, altrimenti apre l\'app. Funzionano entrambi solo sulla stessa rete, e il widget è gratuito.</string>
+
+    <string name="faq_q_android_tv">Esiste una versione per Android TV?</string>
+    <string name="faq_a_android_tv">Sì, la stessa app si installa su Android TV e Google TV. Lo streaming su una TV fa parte di Pro, e un acquisto fatto sul telefono con lo stesso account Google lo sblocca anche sulla TV. Per giocare la TV ha bisogno di un controller Bluetooth o USB; il telecomando serve solo a muoversi nei menu. Durante lo streaming, premi OK o Menu sul telecomando, oppure tieni premuti insieme L1, R1, L3 e R3 sul controller, per aprire il pannello rapido.</string>
+    <string name="faq_a_android_tv_paid">Sì, la stessa app si installa su Android TV e Google TV. Apri lo store sulla TV con lo stesso account Google usato per l\'acquisto e si installa senza costi aggiuntivi. Per giocare la TV ha bisogno di un controller Bluetooth o USB; il telecomando serve solo a muoversi nei menu. Durante lo streaming, premi OK o Menu sul telecomando, oppure tieni premuti insieme L1, R1, L3 e R3 sul controller, per aprire il pannello rapido.</string>
+    <!-- 免費下載版用（17 D10 起 TV 串流免費）：上面 _paid 那條講「用買的帳號裝」，只對付費下載版成立 -->
+    <string name="faq_a_android_tv_free">Sì, la stessa app si installa su Android TV e Google TV, e lo streaming sulla TV è gratuito. Per giocare la TV ha bisogno di un controller Bluetooth o USB; il telecomando serve solo a muoversi nei menu. Durante lo streaming, premi OK o Menu sul telecomando, oppure tieni premuti insieme L1, R1, L3 e R3 sul controller, per aprire il pannello rapido.</string>
+
+    <string name="faq_q_tv_pairing">Come abbino una console sulla TV?</string>
+    <string name="faq_a_tv_pairing">Scegli «Aggiungi console» nella schermata principale della TV e seleziona il modello della tua console. Al passaggio dell\'account, apri questa app sul telefono, vai in Impostazioni → Account, copia l\'Account ID mostrato lì e inseriscilo sulla TV: è di 12 caratteri e di solito finisce con =. Poi scegli la console e inserisci il codice di abbinamento mostrato sulla console con il tastierino sullo schermo della TV. Sulla TV l\'abbinamento si fa solo con un codice.</string>
+
+    <string name="faq_q_version_mismatch">Dice che il sistema della console è stato aggiornato e che devo aspettare.</string>
+    <string name="faq_a_version_mismatch">Un aggiornamento di sistema della console ha cambiato la versione del protocollo Remote Play che usa, e dal lato telefono non c\'è modo di aggirarlo. La soluzione è un aggiornamento dell\'app, che per noi è urgente. Se sono passati più di pochi giorni, scrivici indicando la versione del software di sistema della console.</string>
+
+    <string name="faq_q_language">Posso cambiare la lingua dell\'app?</string>
+    <string name="faq_a_language">L\'app segue la lingua del telefono e supporta 19 lingue. Da Android 13 in poi puoi scegliere una lingua solo per questa app nelle impostazioni di sistema, in App → Relaypad → Lingua. Nelle versioni precedenti, cambia la lingua del telefono.</string>
+
+    <string name="faq_q_privacy_data">Quali dati raccoglie questa app?</string>
+    <string name="faq_a_privacy_data">Eventi di utilizzo anonimi, così vediamo quali schermate si rompono, e impostazioni remote, che attivano o disattivano le funzioni. Gli eventi non contengono mai il tuo Account ID, il tuo indirizzo IP o il nome della tua console, e tra te e la console non c\'è nessun nostro server. «Statistiche di utilizzo» si può disattivare in Impostazioni → Privacy; le impostazioni remote vengono comunque scaricate.</string>
+
+    <string name="faq_q_feedback">Come segnalo un problema o propongo un\'idea?</string>
+    <string name="faq_a_feedback">Usa «Invia un feedback» in Impostazioni → Informazioni, il pulsante in fondo a questa pagina oppure «Scrivici» nella Diagnostica connessione. La mail arriva precompilata con il modello del telefono, la versione di sistema e quella dell\'app, la lingua, l\'ultimo riepilogo della Diagnostica connessione e il tuo stato Pro, cioè quello che ci serve per collegare la tua segnalazione a quello che vediamo. Scrivi solo che cosa hai fatto e che cosa è successo.</string>
+    <string name="faq_a_feedback_paid">Usa «Invia un feedback» in Impostazioni → Informazioni, il pulsante in fondo a questa pagina oppure «Scrivici» nella Diagnostica connessione. La mail arriva precompilata con il modello del telefono, la versione di sistema e quella dell\'app, la lingua e l\'ultimo riepilogo della Diagnostica connessione, cioè quello che ci serve per collegare la tua segnalazione a quello che vediamo. Scrivi solo che cosa hai fatto e che cosa è successo.</string>
+
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 邊襯區由 enableEdgeToEdge() 與 Compose 處理；視覺全部在 core-ui 的 RemotePadTheme -->
+    <style name="Theme.RemotePad" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/window_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <!--
+      冷啟動 splash（docs/14 §5）：品牌橘底 + 深色軌道環，與 launcher icon 連續，不隨主題變。
+      只掛在 MainActivity；小工具設定頁是桌面叫起的短暫頁面，不需要 splash。
+    -->
+    <style name="Theme.RemotePad.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/brand</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/splash_icon</item>
+        <item name="postSplashScreenTheme">@style/Theme.RemotePad</item>
+        <!-- 系統 splash 視窗的狀態列圖示用深色（docs/14 §3.2：橘底上一律深色） -->
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

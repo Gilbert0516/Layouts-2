@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_quick_wake_title">إيقاظ %1$s</string>
+    <string name="home_quick_wake_hint">في وضع السكون. أيقظه أولًا، وبعدها يتحول هذا الزر إلى «البث».</string>
+    <string name="home_quick_wake_sending">جارٍ إرسال أمر الإيقاظ…</string>
+    <string name="home_quick_wake_sent">تم إرسال أمر الإيقاظ. امنح جهاز الألعاب بضع ثوانٍ.</string>
+    <string name="home_quick_wake_failed">تعذّر إرسال أمر الإيقاظ. اضغط للمحاولة مجددًا.</string>
+
+    <string name="widget_name">اختصار جهاز الألعاب</string>
+    <string name="widget_description">أيقظ جهاز ألعاب مقترنًا أو انتقل مباشرةً إلى وضع يد التحكم.</string>
+    <string name="widget_action_wake">إيقاظ</string>
+    <string name="widget_action_connect">اتصال</string>
+    <string name="widget_status_sending">جارٍ الإرسال…</string>
+    <string name="widget_status_sent">أُرسل الإيقاظ</string>
+    <string name="widget_status_failed">تعذّر الإيقاظ</string>
+    <string name="widget_status_no_address">لا عنوان معروف</string>
+    <string name="widget_host_removed">أُزيل جهاز الألعاب</string>
+    <string name="widget_host_removed_hint">اضغط لإعادة الإعداد</string>
+    <string name="widget_not_configured">لم يُختر جهاز ألعاب</string>
+    <string name="widget_not_configured_hint">اضغط لاختيار جهاز</string>
+    <string name="widget_preview_name">غرفة المعيشة</string>
+
+    <string name="widget_config_title">اختر جهاز ألعاب</string>
+    <string name="widget_config_subtitle">ستوقظ الأداة هذا الجهاز وتتصل به.</string>
+    <string name="widget_config_empty_title">لا يوجد جهاز ألعاب مقترن بعد</string>
+    <string name="widget_config_empty_description">أقرِن جهاز ألعاب في التطبيق أولًا، ثم أضف الأداة مرة أخرى.</string>
+    <string name="widget_config_open_app">فتح التطبيق</string>
+</resources>

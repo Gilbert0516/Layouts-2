@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rp_connect_wait_estimate">Suele tardar entre 20 y 40 segundos</string>
+    <string name="rp_connect_wait_details_show">Ver detalles</string>
+    <string name="rp_connect_wait_details_hide">Ocultar detalles</string>
+    <string name="rp_connect_wait_details_empty">Aún no hay nada registrado.</string>
+    <string name="rp_connect_wait_tip_label">Consejo</string>
+    <string name="rp_connect_wait_tip_setup_once">Esto solo se configura una vez. Después basta con pulsar «Jugar» en la pantalla de inicio.</string>
+    <string name="rp_connect_wait_tip_psn_wait">Casi toda esta espera es PlayStation Network haciendo llegar la solicitud a tu consola. No se ha quedado colgado.</string>
+    <string name="rp_connect_wait_tip_same_wifi">En la misma Wi-Fi que la consola, «Jugar» conecta en pocos segundos.</string>
+    <string name="rp_connect_wait_tip_wake_settings">Para encender la consola cuando estás fuera, activa «Mantener la conexión a Internet» y «Permitir encender la consola desde la red» en sus ajustes de energía.</string>
+    <string name="rp_connect_wait_tip_5ghz">Con Wi-Fi de 5 GHz en el móvil y la consola conectada por cable, la imagen va más fluida.</string>
+    <string name="rp_connect_wait_tip_mobile_data">También funciona con datos móviles, con un consumo de unos 2 a 6 GB por hora. En «Ajustes → Datos móviles» puedes bajar la transmisión a 720p.</string>
+</resources>

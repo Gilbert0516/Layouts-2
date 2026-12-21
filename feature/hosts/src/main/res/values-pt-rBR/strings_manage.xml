@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="hosts_manage_title">Consoles</string>
+    <string name="hosts_manage_back">Voltar</string>
+    <string name="hosts_manage_unit">UNIDADE %1$02d</string>
+    <string name="hosts_manage_status_ready">Pronto</string>
+    <string name="hosts_manage_status_rest">Em repouso</string>
+    <string name="hosts_manage_status_offline">Fora desta rede</string>
+    <string name="hosts_manage_wake">Ativar</string>
+    <string name="hosts_manage_dismiss">Dispensar</string>
+    <string name="hosts_manage_running_now">Jogando: %1$s</string>
+    <string name="hosts_manage_last_connected_at">Última conexão %1$s</string>
+    <string name="hosts_manage_never_connected">Nunca conectado</string>
+    <string name="hosts_manage_empty_title">Nenhum console ainda</string>
+    <string name="hosts_manage_empty_desc">Configure um console uma vez e ele fica nesta lista.</string>
+    <string name="hosts_manage_empty_action">Configurar um console</string>
+    <string name="hosts_manage_add_another">Adicionar outro console</string>
+    <string name="hosts_manage_wake_no_address">Ainda não há endereço para este console. Faça uma busca primeiro.</string>
+
+    <string name="hosts_manage_detail_untitled">Console</string>
+    <string name="hosts_manage_section_console">Console</string>
+    <string name="hosts_manage_section_account">Conta</string>
+    <string name="hosts_manage_section_actions">Ações</string>
+    <string name="hosts_manage_row_name">Nome</string>
+    <string name="hosts_manage_row_generation">Geração</string>
+    <string name="hosts_manage_row_system">Versão do sistema</string>
+    <string name="hosts_manage_row_address">Endereço</string>
+    <string name="hosts_manage_row_paired">Pareado</string>
+    <string name="hosts_manage_row_last_connected">Última conexão</string>
+    <string name="hosts_manage_generation_4">4ª geração</string>
+    <string name="hosts_manage_generation_5">5ª geração</string>
+    <string name="hosts_manage_value_unknown">Desconhecido</string>
+    <string name="hosts_manage_value_never">Nunca</string>
+    <string name="hosts_manage_cancel">Cancelar</string>
+    <string name="hosts_manage_rename_title">Renomear console</string>
+    <string name="hosts_manage_rename_desc">Este nome é usado só dentro deste app.</string>
+    <string name="hosts_manage_rename_label">Nome</string>
+    <string name="hosts_manage_rename_confirm">Salvar</string>
+    <string name="hosts_manage_account_none">Nenhuma</string>
+    <string name="hosts_manage_account_title">Conta do console</string>
+    <string name="hosts_manage_account_desc">Escolha a conta com que este console está pareado.</string>
+    <string name="hosts_manage_account_empty">Adicione uma conta em Configurações → Contas</string>
+    <string name="hosts_manage_account_done">Concluído</string>
+    <string name="hosts_manage_repair">Parear de novo</string>
+    <string name="hosts_manage_repair_notice">As chaves de pareamento se perderam na restauração. Pareie de novo.</string>
+    <string name="hosts_manage_forget">Esquecer este console</string>
+    <string name="hosts_manage_forget_title">Esquecer este console?</string>
+    <string name="hosts_manage_forget_desc">Você vai precisar parear de novo antes da próxima sessão.</string>
+    <string name="hosts_manage_forget_confirm">Esquecer</string>
+
+    <string name="hosts_accounts_title">Contas</string>
+    <string name="hosts_accounts_back">Voltar</string>
+    <string name="hosts_accounts_empty_title">Nenhuma conta ainda</string>
+    <string name="hosts_accounts_empty_desc">Uma conta é necessária para parear um console e para conectar de fora da sua rede doméstica.</string>
+    <string name="hosts_accounts_add">Adicionar conta</string>
+    <string name="hosts_accounts_cancel">Cancelar</string>
+    <string name="hosts_accounts_signed_in">Login feito</string>
+    <string name="hosts_accounts_online_id_only">Só Online ID</string>
+    <string name="hosts_accounts_expired">%1$s · Login expirado</string>
+    <string name="hosts_accounts_needs_relogin">%1$s · Entre de novo para a conexão remota</string>
+    <string name="hosts_accounts_remove">Remover</string>
+    <string name="hosts_accounts_remove_title">Remover esta conta?</string>
+    <string name="hosts_accounts_remove_desc">Os consoles ligados a ela continuam funcionando na rede local, mas ficam sem conta até você escolher outra.</string>
+    <string name="hosts_accounts_remove_confirm">Remover</string>
+    <string name="hosts_accounts_account_id_copy">Copiar</string>
+    <string name="hosts_accounts_account_id_copied">Account ID copiado</string>
+
+    <string name="hosts_psn_match_title">Consoles da sua conta</string>
+    <string name="hosts_psn_match_back">Voltar</string>
+    <string name="hosts_psn_match_subtitle">Escolha qual console da sua conta é o que já está pareado neste celular. A associação fica guardada, então renomear um console ou parear outro depois não a quebra.</string>
+    <plurals name="hosts_psn_match_auto">
+        <item quantity="one">%1$d console associado por nome automaticamente.</item>
+        <item quantity="other">%1$d consoles associados por nome automaticamente.</item>
+    </plurals>
+    <string name="hosts_psn_match_unbound">Ainda sem associação · toque para escolher</string>
+    <string name="hosts_psn_match_bound">Associado a %1$s</string>
+    <string name="hosts_psn_match_disabled">A conexão remota está desligada no próprio console, então a conexão vai falhar até você ligá-la nele.</string>
+    <string name="hosts_psn_match_pick_title">Qual console pareado é este?</string>
+    <string name="hosts_psn_match_pick_desc">Escolha o console deste celular que corresponde a ele. A conexão remota exige que o console tenha sido pareado aqui pelo menos uma vez.</string>
+    <string name="hosts_psn_match_pick_empty">Nenhum console foi pareado neste celular ainda. Pareie um primeiro, na tela inicial.</string>
+    <string name="hosts_psn_match_current">Atual</string>
+    <string name="hosts_psn_match_choose">Escolher</string>
+    <string name="hosts_psn_match_unbind">Limpar esta associação</string>
+    <string name="hosts_psn_match_cancel">Cancelar</string>
+    <string name="hosts_psn_match_none_title">Nenhum console encontrado</string>
+    <string name="hosts_psn_match_none_desc">Esta conta não tem nenhum console que possa ser usado com a conexão remota. Verifique se a conexão remota está ligada no console.</string>
+    <string name="hosts_psn_match_needs_relogin">Entre na sua conta de novo para usá-la na conexão remota.</string>
+    <string name="hosts_psn_match_no_account">Adicione uma conta primeiro. Tanto entrar no app quanto entrar pelo navegador funcionam; a busca por Online ID não, porque a conexão remota exige um login completo.</string>
+</resources>

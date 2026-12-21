@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Descriptions pour accessibilité, intégrées aux composants -->
+    <string name="rp_expand">Développer</string>
+    <string name="rp_collapse">Réduire</string>
+    <string name="rp_close">Fermer</string>
+    <string name="rp_check_passed">Réussi</string>
+    <string name="rp_check_failed">Échec</string>
+    <string name="rp_step_of">Étape %1$d sur %2$d</string>
+</resources>

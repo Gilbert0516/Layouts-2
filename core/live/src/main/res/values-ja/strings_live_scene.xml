@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 直播場景卡片上的預設大字（docs/28 §5.1）。觀眾看得到，使用者沒自訂時才用。保持一行內能放完 -->
+    <string name="live_card_starting">まもなく開始</string>
+    <string name="live_card_brb">すぐ戻ります</string>
+    <string name="live_card_ended">ご視聴ありがとうございました</string>
+    <!-- 主機不允許顯示目前畫面時（例如系統選單、部分過場），蓋在遊戲區給觀眾看 -->
+    <string name="live_scene_blocked">この場面は配信に映せません</string>
+    <!-- 主播開了隱私遮罩（輸入密碼、看訊息時），蓋在遊戲區給觀眾看 -->
+    <string name="live_scene_privacy">ただいま画面を隠しています</string>
+</resources>

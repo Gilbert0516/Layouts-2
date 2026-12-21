@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  批次 E：設定頁完整版、畫質頁、隱私頁、關於頁與開源授權二級頁（zh-TW）。
+  translatable="false" 的 key 不在此檔（規格代號、編碼名稱、Mbps 格式、原始碼網址）。
+-->
+<resources>
+
+    <!-- 設定頁新增列（01 §6、04 §5.5） -->
+    <string name="settings_section_pro">Pro</string>
+    <string name="settings_row_pro">升級 Pro</string>
+    <string name="settings_row_pro_subtitle">1080p · 60 fps · 外網連線 · 電視</string>
+    <string name="settings_row_pro_unlocked">已解鎖 Pro</string>
+    <string name="settings_row_pro_unlocked_subtitle">這台裝置已可使用全部 Pro 功能。</string>
+    <string name="settings_row_scaling">畫面比例</string>
+    <string name="settings_row_scaling_subtitle">點一下切換畫面填滿螢幕的方式</string>
+    <string name="settings_row_mobile_data">行動數據</string>
+    <string name="settings_row_mobile_data_subtitle">使用行動數據時改用 720p／30fps</string>
+    <string name="settings_row_pip">子母畫面</string>
+    <string name="settings_row_pip_subtitle">離開 app 時縮成小視窗繼續串流</string>
+    <string name="settings_row_gamepads">按鍵映射</string>
+    <string name="settings_row_gamepads_subtitle">實體手柄</string>
+    <string name="settings_row_privacy">隱私</string>
+    <string name="settings_row_privacy_subtitle">我們會收集什麼、不會收集什麼</string>
+    <string name="settings_row_about">關於</string>
+
+    <!-- 畫質頁（01 §4.3、01 §4.10） -->
+    <string name="quality_title">畫質</string>
+    <string name="quality_section_resolution">解析度</string>
+    <string name="quality_section_fps">幀率</string>
+    <string name="quality_section_codec">編碼</string>
+    <string name="quality_section_scaling">畫面比例</string>
+    <string name="quality_scaling_fit">完整顯示</string>
+    <string name="quality_scaling_fit_subtitle">顯示完整畫面，比例不同時會有黑邊</string>
+    <string name="quality_scaling_stretch">拉伸填滿</string>
+    <string name="quality_scaling_stretch_subtitle">填滿螢幕，畫面會變形</string>
+    <string name="quality_scaling_crop">放大填滿</string>
+    <string name="quality_scaling_crop_subtitle">填滿螢幕，邊緣會被裁掉</string>
+    <string name="quality_section_bitrate">位元率</string>
+    <string name="quality_summary_format">%1$s · %2$d fps</string>
+    <string name="quality_fps_format">%1$d fps</string>
+    <string name="quality_bitrate_auto">自動</string>
+    <string name="quality_bitrate_auto_subtitle">依解析度使用建議值</string>
+    <string name="quality_bitrate_manual">手動</string>
+    <string name="quality_codec_unsupported_device">這台裝置不支援</string>
+    <string name="quality_codec_unsupported_screen">這個螢幕不支援 HDR</string>
+    <string name="quality_codec_unavailable">暫時無法使用</string>
+    <string name="quality_codec_ps5_only">僅 PS5 支援；PS4 一律用 H.264 串流</string>
+    <string name="quality_section_decoder">解碼器</string>
+    <string name="quality_decoder_auto">自動</string>
+    <string name="quality_decoder_auto_desc">有低延遲硬體解碼器時優先選它</string>
+    <string name="quality_decoder_hardware">只用硬體</string>
+    <string name="quality_decoder_hardware_desc">不會退回軟體解碼器</string>
+    <string name="quality_decoder_hw">硬體</string>
+    <string name="quality_decoder_sw">軟體</string>
+    <string name="quality_decoder_low_latency">低延遲</string>
+
+    <!-- FSR（Pro，02 §4）：設定改了要下一場串流才生效，因為 GL 路徑是另一條管線 -->
+    <string name="quality_section_enhance">畫質增強</string>
+    <string name="quality_fsr">FSR 畫質增強</string>
+    <string name="quality_fsr_subtitle">把串流畫面放大到填滿螢幕並銳化</string>
+    <string name="quality_fsr_sharpening_format">銳化程度：%1$s</string>
+    <string name="quality_fsr_restart">下次開始串流時生效</string>
+    <string name="quality_hint">免費版最高 720p · 30 fps，更高的設定需要 Pro。</string>
+
+    <!-- 隱私頁（01 §4.8） -->
+    <string name="privacy_title">隱私</string>
+    <string name="privacy_collect_title">我們會收集什麼</string>
+    <string name="privacy_collect_body">匿名的使用事件與遠端設定，用來了解哪些頁面會出錯，並在主機系統更新導致功能失效時把它暫時關掉。你可以在下方關閉使用統計。事件不會帶有你的 Account ID、IP 位址或主機名稱。</string>
+    <string name="privacy_no_collect_title">我們不會收集什麼</string>
+    <string name="privacy_no_collect_body">這個 app 沒有帳號系統，你和主機之間也沒有我們的伺服器。配對金鑰與登入憑證以 Android Keystore 加密，只保存在這台裝置上。你輸入的內容不會傳給我們；唯一的例外是用 Online ID 查詢 Account ID：你輸入的 Online ID 會送到第三方公開查詢服務（psn.flipscreen.games）。</string>
+    <string name="privacy_signin_title">為什麼需要登入</string>
+    <string name="privacy_signin_body">登入頁面屬於主機製造商，不是我們的。登入憑證保存在這台裝置上，只會送到主機製造商的服務，用來取回你的 Account ID、列出帳號上的主機、免配對碼設定主機、從家用網路以外連線，以及讓連線醫生檢查主機有沒有開啟 Remote Play。</string>
+
+    <!-- 關於頁（02 §2.1） -->
+    <string name="about_title">關於</string>
+    <string name="about_row_source">原始碼</string>
+    <string name="about_section_help">說明與反饋</string>
+    <string name="about_section_app">App 資訊</string>
+    <string name="about_trademark_title">商標聲明</string>
+    <string name="about_trademark_notice">PlayStation®、PS4®、PS5® 是 Sony Interactive Entertainment Inc. 的商標。Relaypad 是搭配這些主機使用的獨立 Remote Play 客戶端，與 Sony 沒有關聯，未獲其授權或認可。本 app 僅供你在自己擁有的主機上、以自己的帳號、搭配你擁有或已獲授權的內容使用。Relaypad 不會破解防拷保護，不會繞過任何帳號或授權驗證，也不會助長盜版。</string>
+
+    <!-- 開源授權二級頁（02 §2.1） -->
+    <string name="licenses_title">開源授權</string>
+    <string name="licenses_summary">這是一個以 AGPL-3.0 授權的自由軟體。</string>
+    <string name="licenses_summary_with_source">這是一個以 AGPL-3.0 授權的自由軟體。原始碼：%1$s</string>
+    <string name="licenses_section_third_party">第三方元件</string>
+    <string name="licenses_section_license">授權條款</string>
+    <string name="licenses_loading">載入中…</string>
+
+</resources>

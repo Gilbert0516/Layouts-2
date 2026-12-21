@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="connect_log_token_refreshed">Accesso all\'account aggiornato</string>
+    <string name="connect_log_token_reused">Accesso all\'account ancora valido, riutilizzato</string>
+    <string name="connect_log_nat_ok">Il tipo di rete consente una connessione diretta</string>
+    <string name="connect_log_nat_strict">Tipo di rete restrittivo, potrebbe servire un secondo tentativo</string>
+    <string name="connect_log_upnp_searching">Verifica del supporto UPnP sul router…</string>
+    <string name="connect_log_upnp_found">Il router supporta UPnP, porta aperta</string>
+    <string name="connect_log_upnp_not_found">Il router non ha UPnP, saltato</string>
+    <string name="connect_log_upnp_skipped">Questa rete era già risultata senza UPnP, saltato</string>
+    <string name="connect_log_public_address">Indirizzo pubblico: %1$s</string>
+    <string name="connect_log_public_address_found">Indirizzo pubblico trovato</string>
+    <string name="connect_log_session_created">Sessione aperta su PlayStation Network</string>
+    <string name="connect_log_console_notified">Chiesto a PlayStation Network di avvisare la console</string>
+    <string name="connect_log_waiting_console">In attesa della risposta della console…</string>
+    <string name="connect_log_console_answered_from">La console ha risposto da %1$s</string>
+    <string name="connect_log_console_answered">La console ha risposto</string>
+    <string name="connect_log_connected">Connessione diretta stabilita</string>
+    <string name="connect_log_retrying">Il primo tentativo non è passato, si riprova in un altro modo</string>
+    <string name="connect_log_registering">Registrazione di questo telefono sulla console…</string>
+    <string name="connect_log_registered_with">Registrato su %1$s</string>
+    <string name="connect_log_registered">Registrato sulla console</string>
+    <string name="connect_log_failed">Questo tentativo non è andato a buon fine</string>
+</resources>

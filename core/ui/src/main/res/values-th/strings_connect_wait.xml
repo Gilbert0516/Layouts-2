@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rp_connect_wait_estimate">ปกติใช้เวลา 20–40 วินาที</string>
+    <string name="rp_connect_wait_details_show">แสดงรายละเอียด</string>
+    <string name="rp_connect_wait_details_hide">ซ่อนรายละเอียด</string>
+    <string name="rp_connect_wait_details_empty">ยังไม่มีบันทึก</string>
+    <string name="rp_connect_wait_tip_label">เคล็ดลับ</string>
+    <string name="rp_connect_wait_tip_setup_once">ตั้งค่านี้แค่ครั้งเดียว หลังจากนั้นแค่กด “เล่น” ที่หน้าหลัก</string>
+    <string name="rp_connect_wait_tip_psn_wait">เวลารอส่วนใหญ่คือ PlayStation Network กำลังส่งคำขอไปยังเครื่องเกมของคุณ ไม่ได้ค้าง</string>
+    <string name="rp_connect_wait_tip_same_wifi">ถ้าอยู่ Wi-Fi เดียวกับเครื่องเกม “เล่น” จะเชื่อมต่อได้ในไม่กี่วินาที</string>
+    <string name="rp_connect_wait_tip_wake_settings">หากต้องการเปิดเครื่องเกมจากนอกบ้าน ให้เปิด “คงการเชื่อมต่ออินเทอร์เน็ต” และ “เปิดเครื่องเกมจากเครือข่ายได้” ในการตั้งค่าพลังงานของเครื่อง</string>
+    <string name="rp_connect_wait_tip_5ghz">ใช้ Wi-Fi 5 GHz กับโทรศัพท์และต่อสายแลนให้เครื่องเกม ภาพจะลื่นที่สุด</string>
+    <string name="rp_connect_wait_tip_mobile_data">ใช้อินเทอร์เน็ตมือถือได้เช่นกัน ใช้ราว 2 ถึง 6 GB ต่อชั่วโมง ไปที่ “การตั้งค่า → อินเทอร์เน็ตมือถือ” เพื่อลดสตรีมลงเป็น 720p ได้</string>
+</resources>

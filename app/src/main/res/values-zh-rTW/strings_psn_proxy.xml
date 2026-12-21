@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 設定 → 網路 → PSN 連線代理。 -->
+<resources>
+    <string name="settings_row_psn_proxy">PSN 連線代理</string>
+    <string name="settings_row_psn_proxy_subtitle">連不上 PlayStation Network 的地區才需要</string>
+    <string name="settings_psn_proxy_value_auto">自動</string>
+    <string name="settings_psn_proxy_value_off">關閉</string>
+
+    <string name="settings_psn_proxy_dialog_body">所在地區連不上 PlayStation Network 時，讓 PSN 連線走你手機上的代理 App（例如 Clash 的本機埠）；遊戲串流本身仍然直連。</string>
+    <string name="settings_psn_proxy_vpn_tip">若代理 App 是 VPN 模式，建議把 Relaypad 加入它的繞過名單。</string>
+
+    <string name="settings_psn_proxy_mode_auto">自動（建議）</string>
+    <string name="settings_psn_proxy_mode_auto_subtitle">有系統或 VPN App 提供的代理就用，沒有就直連</string>
+    <string name="settings_psn_proxy_mode_off">關閉</string>
+    <string name="settings_psn_proxy_mode_off_subtitle">一律直接連 PlayStation Network</string>
+    <string name="settings_psn_proxy_mode_manual">手動</string>
+    <string name="settings_psn_proxy_mode_manual_subtitle">指定代理 App 的本機埠</string>
+
+    <string name="settings_psn_proxy_type">類型</string>
+    <string name="settings_psn_proxy_host">位址</string>
+    <string name="settings_psn_proxy_port">埠</string>
+    <string name="settings_psn_proxy_host_error">請填位址。</string>
+    <string name="settings_psn_proxy_port_error">埠要在 1 到 65535 之間。</string>
+
+    <string name="settings_psn_proxy_detect">偵測本機代理</string>
+    <string name="settings_psn_proxy_detecting">偵測中…</string>
+    <string name="settings_psn_proxy_detect_found">找到 %1$s</string>
+    <string name="settings_psn_proxy_detect_none">常用的埠上沒找到代理 App。請確認它有在執行，或自己填埠。</string>
+
+    <string name="settings_psn_proxy_test">測試連線</string>
+    <string name="settings_psn_proxy_testing">測試中…</string>
+    <string name="settings_psn_proxy_test_ok">連得上 · %1$d 毫秒</string>
+    <string name="settings_psn_proxy_test_slow">偏慢 · %1$d 毫秒</string>
+    <string name="settings_psn_proxy_test_fail">連不上 PlayStation Network</string>
+
+    <string name="settings_psn_proxy_save">儲存</string>
+    <string name="settings_psn_proxy_cancel">取消</string>
+</resources>

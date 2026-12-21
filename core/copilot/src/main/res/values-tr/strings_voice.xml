@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 語音指令關鍵詞（docs/23/06 §3.8）。名稱與順序跟 values/strings_voice.xml 一致。 -->
+<resources>
+    <string-array name="voice_cmd_map">
+        <item>haritayı aç</item>
+        <item>harita aç</item>
+        <item>haritayı göster</item>
+        <item>haritaya bak</item>
+        <item>harita</item>
+    </string-array>
+    <string-array name="voice_cmd_pause">
+        <item>duraklat</item>
+        <item>oyunu duraklat</item>
+        <item>durdur</item>
+        <item>oyunu durdur</item>
+        <item>pause</item>
+    </string-array>
+    <string-array name="voice_cmd_screenshot">
+        <item>ekran görüntüsü</item>
+        <item>ekran görüntüsü al</item>
+        <item>ss al</item>
+        <item>ekranı kaydet</item>
+        <item>screenshot</item>
+    </string-array>
+    <string-array name="voice_cmd_share">
+        <item>paylaş</item>
+        <item>bunu paylaş</item>
+        <item>paylaş tuşu</item>
+        <item>create tuşu</item>
+        <item>create menüsünü aç</item>
+    </string-array>
+    <string-array name="voice_cmd_home">
+        <item>ana ekran</item>
+        <item>ana ekrana dön</item>
+        <item>ana ekrana git</item>
+        <item>ps tuşu</item>
+        <item>ps düğmesi</item>
+        <item>playstation tuşu</item>
+    </string-array>
+    <string-array name="voice_cmd_touchpad">
+        <item>dokunmatik yüzey</item>
+        <item>dokunmatik yüzeye bas</item>
+        <item>touchpad</item>
+        <item>touchpad\'e bas</item>
+    </string-array>
+    <string-array name="voice_cmd_mic">
+        <item>sessize al</item>
+        <item>mikrofonu sessize al</item>
+        <item>mikrofonu kapat</item>
+        <item>mikrofonu aç</item>
+        <item>mikrofon</item>
+    </string-array>
+    <string-array name="voice_cmd_describe">
+        <item>ekranı anlat</item>
+        <item>ekranı oku</item>
+        <item>ekranda ne var</item>
+        <item>bana oku</item>
+        <item>anlat</item>
+    </string-array>
+</resources>

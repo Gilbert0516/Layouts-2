@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Account ID 三條路徑 -->
+    <string name="hosts_account_existing">Opgeslagen accounts</string>
+    <string name="hosts_account_in_use">In gebruik</string>
+    <string name="hosts_account_masked">%1$s••••••••</string>
+    <string name="hosts_account_paths">Je Account ID ophalen</string>
+    <string name="hosts_account_recommended">Aanbevolen</string>
+    <string name="hosts_account_path_embedded_title">Aanmelden in de app</string>
+    <string name="hosts_account_path_embedded_desc">Meld je met je wachtwoord aan op de officiële pagina, zonder de app te verlaten. Passkeys werken hier niet — kies daarvoor de browser.</string>
+    <string name="hosts_account_path_browser_title">Aanmelden via je browser</string>
+    <string name="hosts_account_path_browser_desc">Opent je browser, zodat passkeys en wachtwoordmanagers werken. Het adres wordt automatisch overgenomen zodra je terugkomt.</string>
+    <string name="hosts_account_path_online_id_title">Je Online ID gebruiken</string>
+    <string name="hosts_account_path_online_id_desc">Geen aanmelding. Alleen lokaal koppelen; voor een verbinding van buitenaf is later een aanmelding nodig.</string>
+    <string name="hosts_account_login_notice">De aanmeldpagina is van de fabrikant van de console. Deze app heeft geen server en ziet je wachtwoord nooit.</string>
+    <string name="hosts_account_try_other_path">Probeer hieronder een andere manier.</string>
+    <string name="hosts_account_reopen_login">Aanmeldpagina opnieuw openen</string>
+    <string name="hosts_account_relogin_notice">De aanmelding van dit account is verlopen. Meld je opnieuw aan om het te blijven gebruiken.</string>
+    <string name="hosts_account_back_to_paths">Een andere manier kiezen</string>
+    <string name="hosts_account_browser_steps">1. Tik op de knop hieronder om de aanmeldpagina te openen.\n2. Meld je aan. De browser komt daarna op een lege pagina uit — dat hoort zo.\n3. Kopieer het volledige adres uit de adresbalk.\n4. Kom hierheen terug. Het adres wordt automatisch overgenomen.</string>
+    <string name="hosts_account_redirect_label">Zo ziet het adres eruit</string>
+    <string name="hosts_account_redirect_hint">Kopieer alles, ook het deel na code=. Op die pagina staat niets, dus de adresbalk is de enige plek waar je het vandaan haalt.</string>
+    <string name="hosts_account_paste_manual">Niet automatisch overgenomen? Plak het hier</string>
+    <string name="hosts_account_open_browser">Aanmeldpagina openen</string>
+    <string name="hosts_account_paste_label">Doorstuuradres</string>
+    <string name="hosts_account_paste_hint">https://…/redirect?code=…</string>
+    <string name="hosts_account_paste_from_clipboard">Plakken vanaf klembord</string>
+    <string name="hosts_account_online_id_steps">Voer het Online ID in dat op de console staat. Het wordt opgezocht via een openbare dienst.</string>
+    <string name="hosts_account_online_id_label">Online ID</string>
+    <string name="hosts_account_lookup">Opzoeken</string>
+    <string name="hosts_account_online_id_limit">Online ID werkt alleen voor lokaal koppelen op consoles van de 4e generatie met een versie onder 8.0.</string>
+    <string name="hosts_account_error_no_code">Dat adres bevat geen aanmeldcode. Kopieer het volledige doorstuuradres.</string>
+    <string name="hosts_account_error_login_page">De aanmeldpagina kon niet worden geladen.</string>
+    <string name="hosts_account_error_network">Geen netwerk. Controleer je verbinding en probeer het opnieuw.</string>
+    <string name="hosts_account_error_service">De accountdienst reageerde niet zoals verwacht.</string>
+    <string name="hosts_account_error_expired">Die aanmeldcode is verlopen. Open de aanmeldpagina opnieuw om een nieuwe te krijgen.</string>
+    <string name="hosts_account_error_not_found">Er is geen account met dat Online ID gevonden.</string>
+    <string name="hosts_account_error_online_id_service">Het opzoeken van Online ID\'s reageert op dit moment niet. Meld je in plaats daarvan aan bij PlayStation Network.</string>
+    <string name="hosts_account_error_account_id_format">Dat is geen geldig Account ID. Het bestaat uit 12 tekens en eindigt meestal op =.</string>
+    <string name="hosts_account_group_sign_in_title">Aanmelden bij PlayStation Network</string>
+    <string name="hosts_account_group_sign_in_desc">Haalt je Account ID op en houdt je aangemeld, zodat je ook van buiten je thuisnetwerk kunt verbinden.</string>
+    <string name="hosts_account_group_local_title">Alleen lokaal instellen</string>
+    <string name="hosts_account_group_local_desc">Geen aanmelding. Genoeg om op je eigen netwerk te koppelen; verbinden van buitenaf vraagt later om een aanmelding.</string>
+    <string name="hosts_account_advanced_show">Geavanceerd</string>
+    <string name="hosts_account_advanced_hide">Geavanceerd verbergen</string>
+    <string name="hosts_account_path_account_id_title">Account ID invoeren</string>
+    <string name="hosts_account_path_account_id_desc">Typ het ID van 12 tekens over van een apparaat waarop je al bent aangemeld. Er wordt niets verstuurd.</string>
+    <string name="hosts_account_account_id_steps">Open deze app op een apparaat waarop je al bent aangemeld, kopieer daar het Account ID uit de accountlijst en typ het hier over.</string>
+    <string name="hosts_account_account_id_label">Account ID</string>
+    <string name="hosts_account_account_id_hint">12 tekens, meestal eindigend op =</string>
+    <string name="hosts_account_account_id_use">Dit ID gebruiken</string>
+    <!-- Account ID 欄打進 Online ID 或 email 時的即時提示（docs/38 B1） -->
+    <string name="hosts_account_account_id_looks_online_id">Dat lijkt op een Online ID, je PlayStation-naam. Het Account ID is een andere code van 12 tekens. Heb je die niet, meld je dan in plaats daarvan aan.</string>
+    <string name="hosts_account_account_id_looks_email">Dat lijkt op een e-mailadres. Meld je in plaats daarvan aan bij PlayStation Network.</string>
+    <string name="hosts_account_account_id_sign_in_instead">In plaats daarvan aanmelden</string>
+    <!-- 帳號步選擇器底下的出口：回首頁並打開「沒有主機」面板（docs/38 B2） -->
+    <string name="hosts_account_no_account_exit">Ik heb geen PlayStation-account of console</string>
+    <string name="hosts_account_web_error_http">De aanmeldpagina gaf een fout terug (HTTP %1$d).</string>
+    <string name="hosts_account_web_error_ssl">De aanmeldpagina heeft een beveiligingscertificaat dat dit apparaat niet vertrouwt, dus is de pagina niet geopend.</string>
+    <string name="hosts_account_web_error_blank">De aanmeldpagina is geladen maar bleef leeg. Sommige netwerken en apparaten blokkeren de pagina hier.</string>
+    <string name="hosts_account_web_error_network">De aanmeldpagina is niet bereikbaar. Controleer je verbinding.</string>
+    <string name="hosts_account_web_error_renderer">De aanmeldpagina reageerde niet meer en moest opnieuw worden geladen.</string>
+    <string name="hosts_account_web_retry">Opnieuw proberen</string>
+    <string name="hosts_account_web_use_browser">In plaats daarvan de browser gebruiken</string>
+    <string name="hosts_accounts_relogin">Opnieuw aanmelden</string>
+
+    <!-- 探索、喚醒、配對 -->
+    <string name="hosts_discovery_failed">Scannen mislukt. Controleer of Wi-Fi aanstaat.</string>
+    <string name="hosts_wake_sent">Wekpakket verzonden. Geef de console een paar seconden.</string>
+    <string name="hosts_wake_failed">Het wekpakket kon niet worden verzonden.</string>
+    <string name="hosts_pair_error_account">Voeg een account toe voordat je koppelt.</string>
+    <string name="hosts_pair_error_failed">Koppelen mislukt. Controleer de koppelcode en probeer het opnieuw.</string>
+</resources>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Başlık alanı -->
+    <string name="pro_title">Pro\'nun kilidini açın</string>
+    <string name="pro_subtitle">Tek satın alma, her şey kalıcı olarak açık. Abonelik yok, reklam yok.</string>
+    <string name="pro_close">Kapat</string>
+
+    <!-- Ücretsiz ile Pro karşılaştırması -->
+    <string name="pro_column_free">Ücretsiz</string>
+    <string name="pro_row_controller">Kumanda modunun tamamı</string>
+    <string name="pro_row_stream_local">720p / 30 fps yerel akış</string>
+    <string name="pro_row_doctor">Bağlantı doktoru</string>
+    <string name="pro_row_hosts">Birden fazla konsol ve hesap</string>
+    <string name="pro_row_resolution">1080p ve 60 fps</string>
+    <string name="pro_row_bitrate">Elle bit hızı</string>
+    <string name="pro_row_hevc">HEVC ve HDR</string>
+    <string name="pro_row_enhance">FSR keskinleştirme ve performans bindirmesi</string>
+    <string name="pro_row_remote">Ev ağınızın dışından oynama</string>
+    <string name="pro_row_tv">Android TV</string>
+    <string name="pro_row_pip">Pencere içinde pencere</string>
+    <string name="pro_row_external_display">Oyun TV\'de, kumanda telefonunuzda</string>
+    <string name="pro_row_haptics">USB titreşimi ve uyarlanabilir tetikler</string>
+    <string name="pro_row_soon">İleriki bir güncellemede geliyor</string>
+    <string name="pro_section_roadmap">İleriki bir güncellemede geliyor (şimdi satın almak erken açmaz)</string>
+
+    <!-- Fiyat kartı -->
+    <string name="pro_discount_label">Lansman fiyatı</string>
+    <string name="pro_discount_countdown">Bitmesine %1$s</string>
+    <string name="pro_countdown_days">%1$dg %2$02d:%3$02d</string>
+    <string name="pro_price_original_label">Standart fiyat</string>
+
+    <!-- Satın alma alanı -->
+    <string name="pro_buy_now">Şimdi kilidi aç</string>
+    <string name="pro_one_time_note">Tek seferlik ödeme. Aynı Google hesabıyla giriş yapılan her cihazda sizindir.</string>
+    <string name="pro_restore">Satın almayı geri yükle</string>
+    <string name="pro_privacy_policy">Gizlilik</string>
+    <string name="pro_pending_note">Ödemeniz Google Play\'de hâlâ işleniyor. Ödeme tamamlanınca Pro\'nun kilidi kendiliğinden açılır, tekrar satın almanıza gerek yok.</string>
+    <string name="pro_refund_note">İadeler: satın aldıktan sonraki 48 saat içinde Google Play\'den isteyin. Bundan sonra satın alma tarihinden itibaren 7 gün içinde bize e-posta gönderin, neden diye sormadan iade edelim.</string>
+
+    <!-- Kilidi açılmış durum -->
+    <string name="pro_unlocked_title">Pro açıldı</string>
+    <string name="pro_unlocked_desc">Bu cihazda tüm Pro özellikleri kullanılabilir.</string>
+
+    <!-- Bildirim çubuğu -->
+    <string name="pro_purchase_success">Satın alma tamamlandı, Pro açıldı.</string>
+    <string name="pro_purchase_failed">Satın alma başarısız oldu, lütfen daha sonra tekrar deneyin.</string>
+    <string name="pro_purchase_canceled">Satın alma iptal edildi.</string>
+    <string name="pro_restore_success">Satın alma geri yüklendi, Pro açıldı.</string>
+    <string name="pro_restore_none">Google Play\'de giriş yapılmış Google hesabına ait bir satın alma bulunamadı.</string>
+    <string name="pro_price_not_ready">Google Play\'e bağlanılıyor, lütfen birazdan tekrar deneyin.</string>
+    <string name="pro_purchase_pending">Ödeme beklemede. Google Play onayladığında Pro\'nun kilidi otomatik olarak açılır.</string>
+    <string name="pro_restore_error">Google Play\'e ulaşılamadı. Bağlantınızı ve Google Play\'de giriş yapmış olduğunuzu kontrol edip tekrar deneyin.</string>
+    <string name="pro_restore_pending">Satın alma işleminiz Google Play\'de hâlâ ödeme bekliyor. Ödeme tamamlanınca Pro\'nun kilidi açılır.</string>
+
+</resources>

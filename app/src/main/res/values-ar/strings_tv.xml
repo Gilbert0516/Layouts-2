@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="tv_home_subtitle">اختر جهاز ألعاب للعب</string>
+    <string name="tv_home_add_host">إضافة جهاز ألعاب</string>
+    <string name="tv_home_add_host_subtitle">أقرِن باستخدام رمز PIN الظاهر على جهاز الألعاب</string>
+    <string name="tv_home_empty_description">أقرِن جهاز ألعاب على الشبكة المنزلية نفسها، ثم وصّل يد تحكم لبدء البث.</string>
+    <string name="tv_home_need_gamepad">وصّل يد تحكم للبث. يعمل Bluetooth و USB كلاهما.</string>
+
+    <string name="tv_host_status_standby">وضع السكون</string>
+    <string name="tv_host_status_offline">غير متصل</string>
+    <string name="tv_host_status_searching">جارٍ البحث…</string>
+    <string name="tv_host_playing">قيد اللعب: %1$s</string>
+
+    <string name="tv_paywall_same_account">هل اشتريت Pro على هاتفك بحساب Google نفسه؟ سيُفتح هنا تلقائيًا. وإن لم يحدث ذلك، فاضغط «استعادة عملية الشراء».</string>
+    <string name="tv_settings_restore_subtitle">اشتريته على هاتفك؟ استعده على هذا التلفزيون.</string>
+
+</resources>

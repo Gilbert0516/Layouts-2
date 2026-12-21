@@ -1,0 +1,55 @@
+name: Build Relaypad APK
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo & submodules
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Ensure chiaki-ng source exists
+        run: |
+          if [ ! -f "native/chiaki-ng/CMakeLists.txt" ]; then
+            echo "native/chiaki-ng belum ada, cloning chiaki-ng..."
+            rm -rf native/chiaki-ng
+            git clone https://github.com/chiaki-ng/chiaki-ng.git native/chiaki-ng
+            cd native/chiaki-ng
+            git checkout 6547d8aed03503646fe1043512616e26c03fa9db
+            git submodule update --init --recursive
+          else
+            echo "native/chiaki-ng sudah ada."
+          fi
+
+      - name: Setup JDK 17
+        uses: actions/setup-java@v5
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Setup Python & protobuf
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y protobuf-compiler perl make cmake ninja-build python3-pip
+          python3 -m pip install --break-system-packages --upgrade 'protobuf>=5.27'
+          python3 -c "import google.protobuf; print('protobuf OK:', google.protobuf.__version__)"
+
+      - name: Setup Android SDK & NDK r28
+        uses: android-actions/setup-android@v3
+        with:
+          packages: 'ndk;28.2.13676358 cmake;3.22.1'
+
+      - name: Build APK (ARM64)
+        run: |
+          chmod +x gradlew
+          ./gradlew :app:assembleRelease -PnativeAbis=arm64-v8a
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: relaypad-arm64-apk
+          path: app/build/outputs/apk/release/*.apk

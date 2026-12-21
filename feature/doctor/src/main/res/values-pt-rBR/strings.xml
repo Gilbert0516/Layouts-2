@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="doctor_title">Diagnóstico de conexão</string>
+    <string name="doctor_back">Voltar</string>
+    <string name="doctor_status_checking">Verificando…</string>
+    <string name="doctor_status_all_good">Tudo certo</string>
+    <string name="doctor_status_issue_one">1 problema</string>
+    <string name="doctor_status_issues">%1$d problemas</string>
+    <string name="doctor_how_to_fix">Como resolver</string>
+    <string name="doctor_copy_report">Copiar relatório</string>
+    <string name="doctor_share">Compartilhar</string>
+    <string name="doctor_run_again">Executar de novo</string>
+    <string name="doctor_copied">Relatório copiado</string>
+    <string name="doctor_dismiss">Dispensar</string>
+    <string name="doctor_share_unavailable">Nenhum app deste aparelho compartilha texto</string>
+    <string name="doctor_hint_no_console">Configure um console primeiro e as verificações que dependem dele também vão rodar.</string>
+
+    <string name="doctor_report_console">Console</string>
+    <string name="doctor_report_generated">Gerado em</string>
+    <string name="doctor_report_fix">Correção</string>
+
+    <string name="doctor_detail_pending">Verificando…</string>
+    <string name="doctor_value_ms">%1$s ms</string>
+    <string name="doctor_value_mb">%1$d MB</string>
+    <string name="doctor_band_unknown">banda desconhecida</string>
+
+    <string name="doctor_check_network_title">Rede do celular</string>
+    <string name="doctor_check_network_wifi">Wi-Fi, %1$s</string>
+    <string name="doctor_check_network_ethernet">Rede com fio</string>
+    <string name="doctor_check_network_cellular">Dados móveis</string>
+    <string name="doctor_check_network_other">Conectado, mas nem por Wi-Fi nem por cabo</string>
+    <string name="doctor_check_network_none">Sem conexão com nenhuma rede</string>
+    <string name="doctor_check_network_fix_band">A banda de 2.4 GHz vive cheia e derruba quadros. Entre na rede de 5 GHz ou de 6 GHz do mesmo roteador.</string>
+    <string name="doctor_check_network_fix_cellular">Para jogar na rede local, o celular e o console precisam estar na mesma rede. Desligue os dados móveis e entre no Wi-Fi de casa.</string>
+    <string name="doctor_check_network_fix_none">Conecte o celular ao Wi-Fi de casa primeiro e faça a verificação de novo.</string>
+    <string name="doctor_check_network_fix_other">Entre no Wi-Fi de casa para que o celular e o console se enxerguem.</string>
+
+    <string name="doctor_check_subnet_title">Mesma rede do console</string>
+    <string name="doctor_check_subnet_pass">O celular %1$s e o console %2$s estão na mesma sub-rede</string>
+    <string name="doctor_check_subnet_fail">O celular %1$s e o console %2$s estão em sub-redes diferentes</string>
+    <string name="doctor_check_subnet_no_local">Este celular não tem endereço IPv4 na rede atual</string>
+    <string name="doctor_check_subnet_skipped">Nenhum endereço de console para comparar</string>
+    <string name="doctor_check_subnet_fix">Os dois aparelhos estão atrás de roteadores diferentes, ou um deles está em uma rede de convidados. Coloque os dois no mesmo roteador e desligue o modo convidado e o isolamento de AP.</string>
+
+    <string name="doctor_check_console_title">Status do console</string>
+    <string name="doctor_check_console_ready">Pronto para conectar</string>
+    <string name="doctor_check_console_standby">Em modo de repouso</string>
+    <string name="doctor_check_console_missing">Sem resposta nesta rede</string>
+    <string name="doctor_check_console_skipped">Nenhum console configurado ainda</string>
+    <string name="doctor_check_console_fix_standby">Ative o console em Configurações, Consoles, tocando em “Ativar”, ou simplesmente toque em “Iniciar transmissão”, que ativa o console antes. Verifique também se ele pode ser ligado por um dispositivo da rede.</string>
+    <string name="doctor_check_console_fix_missing">Ligue o console, confira se o Remote Play está ativado nele e verifique se ele está na mesma rede que este celular.</string>
+    <string name="doctor_check_remote_play_title">Remote Play no console</string>
+    <string name="doctor_check_remote_play_on">Ativado, segundo a sua conta</string>
+    <string name="doctor_check_remote_play_off">Desativado, segundo a sua conta</string>
+    <string name="doctor_check_remote_play_refused">O console recusou a última conexão porque o Remote Play estava desligado</string>
+    <string name="doctor_check_remote_play_unknown">Não dá para verificar por este celular agora</string>
+    <string name="doctor_check_remote_play_fix">No console, abra Configurações, Sistema, Remote Play, ative Ativar Remote Play e conecte de novo.</string>
+
+    <string name="doctor_check_rtt_title">Tempo de resposta e jitter</string>
+    <string name="doctor_check_rtt_detail">Média de %1$s ms, jitter de %2$s ms, %3$d de %4$d perdidos</string>
+    <string name="doctor_check_rtt_lost">Sem resposta do console na porta TCP 9295</string>
+    <string name="doctor_check_rtt_skipped">Nenhum endereço de console para testar</string>
+    <string name="doctor_check_rtt_fix_slow">Acima de 30 ms em uma rede doméstica quase sempre significa Wi-Fi fraco. Chegue mais perto do roteador, mude para 5 GHz ou ligue o console por cabo.</string>
+    <string name="doctor_check_rtt_fix_lost">Ative o console e depois verifique se nada no roteador bloqueia o tráfego entre os aparelhos.</string>
+
+    <string name="doctor_check_bandwidth_title">Estimativa de velocidade do link</string>
+    <string name="doctor_check_bandwidth_detail">Download %1$s Mbps, upload %2$s Mbps (estimativa informada pelo sistema)</string>
+    <string name="doctor_check_bandwidth_skipped">O sistema não informa a velocidade do link nesta rede</string>
+    <string name="doctor_check_bandwidth_fix">Abaixo de 15 Mbps a imagem trava. Diminua a qualidade da transmissão ou chegue mais perto do roteador.</string>
+
+    <string name="doctor_check_vpn_title">Apps de VPN e de filtragem</string>
+    <string name="doctor_check_vpn_pass">Nenhuma VPN na rede ativa</string>
+    <string name="doctor_check_vpn_fail">Um app de VPN ou de filtragem está com a rede ativa</string>
+    <string name="doctor_check_vpn_tunnel">Há uma VPN ligada, mas o console responde através dela. É a forma suportada de jogar de fora da sua rede doméstica.</string>
+    <string name="doctor_check_vpn_fix">Apps de VPN, DNS privado e bloqueadores de anúncios podem desviar o tráfego local e esconder o console. Em casa, desligue esses apps enquanto joga. Com uma VPN doméstica, verifique se ela roteia a rede da sua casa.</string>
+
+    <string name="doctor_check_bluetooth_title">Interferência de Bluetooth</string>
+    <string name="doctor_check_bluetooth_off">O Bluetooth está desligado</string>
+    <string name="doctor_check_bluetooth_pad">O Bluetooth está ligado com um controle conectado</string>
+    <string name="doctor_check_bluetooth_idle">O Bluetooth e o Wi-Fi estão ambos em 2.4 GHz. Eles dividem a mesma banda, o que pode causar travamentos.</string>
+    <string name="doctor_check_bluetooth_5ghz">O Bluetooth está ligado, mas o Wi-Fi não está em 2.4 GHz, então está tudo bem.</string>
+    <string name="doctor_check_bluetooth_fix">Se a transmissão travar, mude o Wi-Fi para 5 GHz. Só use um cabo USB no controle se quiser evitar o Bluetooth por completo.</string>
+    <string name="doctor_send_report">Enviar e-mail</string>
+    <string name="doctor_feedback_subject">Relatório de conexão do Relaypad</string>
+
+    <string name="doctor_port_title">Portas do roteador</string>
+    <string name="doctor_port_back">Voltar</string>
+    <string name="doctor_port_open">Abrir as configurações de portas do roteador</string>
+    <string name="doctor_port_console_section">Console</string>
+    <string name="doctor_port_no_console">Nenhum console pareado ainda</string>
+    <string name="doctor_port_generation_5">5ª geração</string>
+    <string name="doctor_port_generation_4">4ª geração</string>
+    <string name="doctor_port_address_label">Endereço do console na sua rede doméstica</string>
+    <string name="doctor_port_address_hint">192.168.1.20</string>
+    <string name="doctor_port_address_invalid">Isso ainda não parece um endereço local.</string>
+    <string name="doctor_port_upnp_section">Automático (UPnP)</string>
+    <string name="doctor_port_gateway_found">O seu roteador aceita UPnP</string>
+    <string name="doctor_port_gateway_missing">Nenhum roteador com UPnP encontrado nesta rede</string>
+    <string name="doctor_port_gateway_checking">Verificando o seu roteador…</string>
+    <string name="doctor_port_wan">O roteador informa %1$s como endereço de internet</string>
+    <string name="doctor_port_map">Encaminhar as portas automaticamente</string>
+    <string name="doctor_port_renew">Renovar os encaminhamentos de portas</string>
+    <string name="doctor_port_remove">Remover os encaminhamentos de portas</string>
+    <string name="doctor_port_mapped">Todas as portas encaminhadas.</string>
+    <string name="doctor_port_removed">Encaminhamentos de portas removidos.</string>
+    <string name="doctor_port_failed">O roteador recusou a solicitação.</string>
+    <string name="doctor_port_no_gateway">Esta rede não tem roteador com UPnP, então nada foi alterado. Use a lista manual abaixo.</string>
+    <string name="doctor_port_not_same_lan">O seu celular não está na mesma rede do console, então nada foi alterado. Conecte-se ao Wi-Fi de casa e tente de novo.</string>
+    <string name="doctor_port_partial">Algumas portas foram recusadas, geralmente porque outra coisa já as usa.</string>
+    <string name="doctor_port_upnp_disabled">O encaminhamento automático está temporariamente indisponível. Configure as portas à mão abaixo.</string>
+    <string name="doctor_port_permanent_lease">O seu roteador só aceita encaminhamentos permanentes. Remova-os aqui quando não precisar mais deles.</string>
+    <string name="doctor_port_entry_ok">Encaminhada</string>
+    <string name="doctor_port_entry_failed">Recusada</string>
+    <string name="doctor_port_role_wake">Ativação</string>
+    <string name="doctor_port_role_control">Controle</string>
+    <string name="doctor_port_role_data">Vídeo e áudio</string>
+    <string name="doctor_port_manual_section">Configure à mão</string>
+    <string name="doctor_port_manual_steps">Abra a página de administração do roteador, encontre o encaminhamento de portas e adicione uma regra para cada linha abaixo. Aponte cada regra para o endereço do console acima e use o mesmo número na porta externa e na interna.</string>
+    <string name="doctor_port_copy">Copiar estas configurações</string>
+    <string name="doctor_port_router_hint">A página de administração costuma ficar em um destes endereços:</string>
+    <string name="doctor_port_security_note">Encaminhar portas expõe o console à internet. Prefira uma VPN que coloque o celular na mesma rede do console e remova os encaminhamentos quando não precisar mais deles.</string>
+    <string name="doctor_check_upnp_title">UPnP do roteador</string>
+    <string name="doctor_check_upnp_pass">O seu roteador aceita encaminhamento automático de portas</string>
+    <string name="doctor_check_upnp_warn">Nenhum roteador com UPnP nesta rede</string>
+    <string name="doctor_check_upnp_unknown">Não foi possível verificar o roteador</string>
+    <string name="doctor_check_upnp_fix">O encaminhamento automático não está disponível, então configure as portas à mão em Configurações, Encaminhamento de portas do roteador. Todo o resto continua funcionando.</string>
+    <string name="doctor_check_nat_title">Tradução de endereços de rede</string>
+    <string name="doctor_check_nat_pass">A sua rede permite uma conexão direta</string>
+    <string name="doctor_check_nat_cgnat">A sua operadora compartilha um endereço entre várias casas</string>
+    <string name="doctor_check_nat_symmetric">A sua rede atribui uma porta diferente para cada destino</string>
+    <string name="doctor_check_nat_random_ports">As portas são atribuídas aleatoriamente, então é preciso adivinhá-las</string>
+    <string name="doctor_check_nat_skipped">Não foi possível alcançar um servidor de teste</string>
+    <string name="doctor_check_nat_fix">Aqui as conexões diretas costumam falhar. Tente outra rede ou use uma VPN que coloque o celular na mesma rede do console.</string>
+    <string name="doctor_check_public_ip_title">Endereço IPv4 público</string>
+    <string name="doctor_check_public_ip_pass">Esta rede tem um endereço IPv4 público</string>
+    <string name="doctor_check_public_ip_fail">Esta rede não tem endereço IPv4 público</string>
+    <string name="doctor_check_public_ip_skipped">Não foi possível alcançar um servidor de teste</string>
+    <string name="doctor_check_public_ip_fix">A conexão remota precisa de IPv4. Mude para uma rede que forneça um.</string>
+    <string name="doctor_check_account_title">Conta</string>
+    <string name="doctor_check_account_ready">Este celular tem uma conta que funciona para a conexão remota</string>
+    <string name="doctor_check_account_none">Nenhuma conta está salva neste celular</string>
+    <string name="doctor_check_account_none_fix">Entre pelo assistente de configuração ou em Configurações → Contas, depois faça esta verificação de novo.</string>
+    <string name="doctor_check_account_needs_relogin">O login salvo não pode ser usado para a conexão remota</string>
+    <string name="doctor_check_account_needs_relogin_fix">Entre de novo com a mesma conta. O pareamento na rede local continua funcionando, mas a conexão remota precisa de um novo login.</string>
+    <string name="doctor_check_device_title">Capacidade do aparelho</string>
+    <string name="doctor_check_device_ok">%1$s de memória, com decodificação H.264 por hardware</string>
+    <string name="doctor_check_device_warn">Este celular pode ter dificuldade com a transmissão: %1$s</string>
+    <string name="doctor_check_device_fix">Deixe a imagem em 720p / 30 fps nas Configurações. A transmissão continua funcionando neste celular, mas em ajustes mais altos ela vai travar ou cair.</string>
+    <string name="doctor_check_device_reason_separator">", "</string>
+    <string name="doctor_check_device_reason_ram">menos de 4 GB de memória</string>
+    <string name="doctor_check_device_reason_low_ram">modo de aparelho com pouca memória</string>
+    <string name="doctor_check_device_reason_decoder">sem decodificador de vídeo por hardware</string>
+
+    <string name="doctor_check_external_display_title">Tela externa</string>
+    <string name="doctor_check_external_display_ready">Tem uma tela conectada, então a imagem pode ir para ela durante a transmissão</string>
+    <string name="doctor_check_external_display_none">Nenhuma tela externa conectada no momento</string>
+    <string name="doctor_check_external_display_fix">Se o cabo já está conectado, pode ser que este celular não consiga enviar vídeo pela USB-C. Muitos celulares intermediários não conseguem, e não dá para saber sem testar. O espelhamento sem fio pelas configurações do sistema também funciona, com mais atraso.</string>
+
+    <string name="doctor_action_open_settings">Abrir Configurações</string>
+    <string name="doctor_share_diagnostics">Compartilhar registro da conexão remota</string>
+    <string name="doctor_share_diagnostics_subject">Registro da conexão remota do Relaypad</string>
+
+    <string name="doctor_check_vpn_bypass_ok">Há uma VPN ligada, mas a conexão remota desvia a transmissão do jogo dela automaticamente</string>
+    <string name="doctor_check_vpn_bypass_blocked">Este app de VPN ou de proxy não deixa outros apps passarem por fora dele, então bloqueia a transmissão remota do jogo</string>
+    <string name="doctor_check_vpn_bypass_fix">No seu app de VPN ou de proxy, adicione o Relaypad à lista de exceções (proxy por app) e depois ajuste Configurações, Proxy de conexão PSN para que o tráfego da PSN continue passando pelo seu proxy.</string>
+
+    <string name="doctor_check_psn_title">Conexão com a PlayStation Network</string>
+    <string name="doctor_check_psn_pass">Acessível deste celular</string>
+    <string name="doctor_check_psn_pass_proxy">Acessível pelo seu proxy</string>
+    <string name="doctor_check_psn_slow">Acessível, mas lenta, então o login e as conexões remotas vão demorar mais</string>
+    <string name="doctor_check_psn_fail">Não foi possível acessar a PlayStation Network deste celular</string>
+    <string name="doctor_check_psn_fail_proxy">Não foi possível acessar a PlayStation Network pelo proxy definido em Configurações</string>
+    <string name="doctor_check_psn_skipped">A verificação não terminou a tempo</string>
+    <string name="doctor_check_psn_fix">Se a PlayStation Network estiver bloqueada ou lenta onde você está, configure um proxy em Configurações, Proxy de conexão PSN. Só o tráfego da PSN passa pelo proxy; a transmissão do jogo continua conectando diretamente.</string>
+    <string name="doctor_check_psn_fix_proxy">Verifique se o seu app de proxy está aberto e se a porta em Configurações, Proxy de conexão PSN é a mesma que ele usa.</string>
+
+    <string name="doctor_section_host_network">Rede doméstica do console</string>
+    <string name="doctor_section_host_network_hint">As verificações acima são sobre a rede em que o seu celular está agora. Estas são sobre a rede do lado do console.</string>
+    <string name="doctor_check_host_detail_measured">%1$s (última verificação: %2$s)</string>
+    <string name="doctor_check_host_unknown">Ainda não verificado. Rode o diagnóstico de conexão uma vez com o celular no Wi-Fi do console, ou conecte remotamente uma vez.</string>
+
+    <string name="doctor_check_host_public_title">Endereço público do console</string>
+    <string name="doctor_check_host_public_ok">A rede do console tem o próprio endereço IP público</string>
+    <string name="doctor_check_host_public_cgnat">A operadora do console compartilha um endereço entre várias casas (CGNAT)</string>
+    <string name="doctor_check_host_public_double_nat">O console está atrás de dois roteadores (NAT duplo)</string>
+    <string name="doctor_check_host_public_cgnat_fix">Com um endereço compartilhado, conexões diretas de fora quase nunca funcionam, e encaminhar portas não adianta. Peça um endereço IP público à operadora ou use uma VPN doméstica como o Tailscale, que coloca o seu celular na rede de casa.</string>
+    <string name="doctor_check_host_public_double_nat_fix">Geralmente é o modem da operadora mais o seu próprio roteador. Coloque o modem em modo bridge ou ative a DMZ no modem apontando para o seu roteador.</string>
+
+    <string name="doctor_check_host_upnp_title">UPnP do roteador do console</string>
+    <string name="doctor_check_host_upnp_ok">O roteador de casa aceita encaminhamento automático de portas</string>
+    <string name="doctor_check_host_upnp_off">O roteador de casa está com o UPnP desligado</string>
+    <string name="doctor_check_host_upnp_fix">Ative o UPnP nas configurações do roteador de casa ou encaminhe as portas à mão na página Portas do roteador enquanto estiver em casa.</string>
+
+    <string name="doctor_check_host_nat_title">Tipo de NAT do console</string>
+    <string name="doctor_check_host_nat_ok">O roteador de casa mantém as portas estáveis, então conexões diretas funcionam</string>
+    <string name="doctor_check_host_nat_strict">O roteador de casa escolhe as portas de forma imprevisível, então conexões diretas costumam falhar</string>
+    <string name="doctor_check_host_nat_fix">Ative o UPnP no roteador de casa ou encaminhe as portas à mão. Se a verificação de endereço acima mostrar um endereço compartilhado, isso não vai adiantar; use uma VPN doméstica.</string>
+</resources>

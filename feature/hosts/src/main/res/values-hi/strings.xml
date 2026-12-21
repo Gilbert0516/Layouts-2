@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Account ID के तीन रास्ते -->
+    <string name="hosts_account_existing">सेव किए गए अकाउंट</string>
+    <string name="hosts_account_in_use">इस्तेमाल में</string>
+    <string name="hosts_account_masked">%1$s••••••••</string>
+    <string name="hosts_account_paths">अपना Account ID लें</string>
+    <string name="hosts_account_recommended">सुझाया गया</string>
+    <string name="hosts_account_path_embedded_title">ऐप में ही साइन इन करें</string>
+    <string name="hosts_account_path_embedded_desc">ऐप से बाहर गए बिना, आधिकारिक पेज पर अपने पासवर्ड से साइन इन करें। यहाँ पासकी काम नहीं करतीं — उनके लिए ब्राउज़र चुनें।</string>
+    <string name="hosts_account_path_browser_title">अपने ब्राउज़र से साइन इन करें</string>
+    <string name="hosts_account_path_browser_desc">आपका ब्राउज़र खुलता है, इसलिए पासकी और पासवर्ड मैनेजर चलते हैं। वापस आते ही पता अपने आप ले लिया जाता है।</string>
+    <string name="hosts_account_path_online_id_title">अपना Online ID इस्तेमाल करें</string>
+    <string name="hosts_account_path_online_id_desc">कोई साइन इन नहीं। सिर्फ़ लोकल पेयरिंग; रिमोट कनेक्शन के लिए आगे चलकर साइन इन चाहिए।</string>
+    <string name="hosts_account_login_notice">साइन-इन पेज कंसोल बनाने वाली कंपनी का है। इस ऐप का कोई सर्वर नहीं है और यह आपका पासवर्ड कभी नहीं देखता।</string>
+    <string name="hosts_account_try_other_path">नीचे कोई दूसरा तरीक़ा आज़माएँ।</string>
+    <string name="hosts_account_reopen_login">साइन-इन पेज दोबारा खोलें</string>
+    <string name="hosts_account_relogin_notice">इस अकाउंट का साइन-इन खत्म हो चुका है। इस्तेमाल जारी रखने के लिए दोबारा साइन इन करें।</string>
+    <string name="hosts_account_back_to_paths">दूसरा तरीक़ा चुनें</string>
+    <string name="hosts_account_browser_steps">1. साइन-इन पेज खोलने के लिए नीचे दिए बटन पर टैप करें।\n2. साइन इन करें। उसके बाद ब्राउज़र एक ख़ाली पेज पर पहुँचता है, यह सामान्य है।\n3. पता पट्टी से पूरा पता कॉपी करें।\n4. यहाँ वापस आएँ। पता अपने आप ले लिया जाता है।</string>
+    <string name="hosts_account_redirect_label">पता ऐसा दिखता है</string>
+    <string name="hosts_account_redirect_hint">code= के बाद वाला हिस्सा मिलाकर पूरा पता कॉपी करें। उस पेज पर कुछ नहीं दिखता, इसलिए पता सिर्फ़ पता पट्टी से ही मिलेगा।</string>
+    <string name="hosts_account_paste_manual">अगर अपने आप न आए, तो यहाँ पेस्ट करें</string>
+    <string name="hosts_account_open_browser">साइन-इन पेज खोलें</string>
+    <string name="hosts_account_paste_label">रीडायरेक्ट पता</string>
+    <string name="hosts_account_paste_hint">https://…/redirect?code=…</string>
+    <string name="hosts_account_paste_from_clipboard">क्लिपबोर्ड से पेस्ट करें</string>
+    <string name="hosts_account_online_id_steps">कंसोल पर दिख रहा Online ID डालें। उसे एक सार्वजनिक सेवा से खोजा जाता है।</string>
+    <string name="hosts_account_online_id_label">Online ID</string>
+    <string name="hosts_account_lookup">खोजें</string>
+    <string name="hosts_account_online_id_limit">Online ID सिर्फ़ 8.0 से नीचे वाली चौथी पीढ़ी के कंसोल पर लोकल पेयरिंग के लिए चलता है।</string>
+    <string name="hosts_account_error_no_code">इस पते में साइन-इन कोड नहीं है। पूरा रीडायरेक्ट पता कॉपी करें।</string>
+    <string name="hosts_account_error_login_page">साइन-इन पेज लोड नहीं हो सका।</string>
+    <string name="hosts_account_error_network">नेटवर्क नहीं है। अपना कनेक्शन जाँचें और फिर कोशिश करें।</string>
+    <string name="hosts_account_error_service">अकाउंट सेवा ने उम्मीद के मुताबिक़ जवाब नहीं दिया।</string>
+    <string name="hosts_account_error_expired">इस साइन-इन कोड की मियाद ख़त्म हो गई है। नया कोड लेने के लिए साइन-इन पेज दोबारा खोलें।</string>
+    <string name="hosts_account_error_not_found">उस Online ID वाला कोई अकाउंट नहीं मिला।</string>
+    <string name="hosts_account_error_online_id_service">Online ID खोजने की सेवा अभी जवाब नहीं दे रही है। इसके बजाय PlayStation Network में साइन इन करें।</string>
+    <string name="hosts_account_error_account_id_format">यह मान्य Account ID नहीं है। इसमें 12 कैरेक्टर होते हैं और आम तौर पर आख़िर में = होता है।</string>
+
+    <!-- दो चरणों वाला रास्ता चुनने वाला हिस्सा -->
+    <string name="hosts_account_group_sign_in_title">PlayStation Network में साइन इन करें</string>
+    <string name="hosts_account_group_sign_in_desc">आपका Account ID ले लेता है और आपको साइन इन रखता है, ताकि आप घर के नेटवर्क से बाहर से भी कनेक्ट कर सकें।</string>
+    <string name="hosts_account_group_local_title">सिर्फ़ लोकल सेटअप</string>
+    <string name="hosts_account_group_local_desc">कोई साइन इन नहीं। अपने ही नेटवर्क पर पेयर करने के लिए काफ़ी है; बाहर से कनेक्ट करने के लिए आगे चलकर साइन इन चाहिए।</string>
+    <string name="hosts_account_advanced_show">एडवांस्ड</string>
+    <string name="hosts_account_advanced_hide">एडवांस्ड छिपाएँ</string>
+    <string name="hosts_account_path_account_id_title">Account ID डालें</string>
+    <string name="hosts_account_path_account_id_desc">जिस डिवाइस पर आप पहले से साइन इन हैं, वहाँ से 12 कैरेक्टर वाला ID टाइप करें। कहीं कुछ नहीं भेजा जाता।</string>
+    <string name="hosts_account_account_id_steps">पहले से साइन इन किसी डिवाइस पर यह ऐप खोलें, उसकी अकाउंट सूची से Account ID कॉपी करें, और यहाँ टाइप करें।</string>
+    <string name="hosts_account_account_id_label">Account ID</string>
+    <string name="hosts_account_account_id_hint">12 कैरेक्टर, आम तौर पर आख़िर में =</string>
+    <string name="hosts_account_account_id_use">यही ID इस्तेमाल करें</string>
+    <!-- Account ID 欄打進 Online ID 或 email 時的即時提示（docs/38 B1） -->
+    <string name="hosts_account_account_id_looks_online_id">यह Online ID लगता है, यानी आपका PlayStation नाम। Account ID एक अलग 12 कैरेक्टर का कोड है। अगर आपके पास यह नहीं है, तो इसके बजाय साइन इन करें।</string>
+    <string name="hosts_account_account_id_looks_email">यह ईमेल पता लगता है। इसके बजाय PlayStation Network में साइन इन करें।</string>
+    <string name="hosts_account_account_id_sign_in_instead">इसके बजाय साइन इन करें</string>
+    <!-- 帳號步選擇器底下的出口：回首頁並打開「沒有主機」面板（docs/38 B2） -->
+    <string name="hosts_account_no_account_exit">मेरे पास PlayStation अकाउंट या कंसोल नहीं है</string>
+
+    <!-- इनबिल्ट साइन-इन पेज न खुलने पर दिखने वाले संदेश -->
+    <string name="hosts_account_web_error_http">साइन-इन पेज ने एरर लौटाया (HTTP %1$d)।</string>
+    <string name="hosts_account_web_error_ssl">साइन-इन पेज का सुरक्षा सर्टिफ़िकेट इस डिवाइस को भरोसेमंद नहीं लगा, इसलिए वह नहीं खोला गया।</string>
+    <string name="hosts_account_web_error_blank">साइन-इन पेज लोड तो हुआ पर ख़ाली रहा। कुछ नेटवर्क और डिवाइस इसे यहाँ रोक देते हैं।</string>
+    <string name="hosts_account_web_error_network">साइन-इन पेज तक नहीं पहुँचा जा सका। अपना कनेक्शन जाँचें।</string>
+    <string name="hosts_account_web_error_renderer">साइन-इन पेज ने जवाब देना बंद कर दिया, इसलिए उसे दोबारा लोड करना पड़ा।</string>
+    <string name="hosts_account_web_retry">फिर कोशिश करें</string>
+    <string name="hosts_account_web_use_browser">इसकी जगह ब्राउज़र इस्तेमाल करें</string>
+    <!-- अकाउंट पेज का «दोबारा साइन इन» रास्ता -->
+    <string name="hosts_accounts_relogin">दोबारा साइन इन करें</string>
+
+    <!-- खोज, वेक-अप और पेयरिंग -->
+    <string name="hosts_discovery_failed">स्कैन विफल रहा। जाँचें कि Wi-Fi चालू है।</string>
+    <string name="hosts_wake_sent">वेक-अप भेज दिया गया। कंसोल को कुछ सेकंड दें।</string>
+    <string name="hosts_wake_failed">वेक-अप पैकेट नहीं भेजा जा सका।</string>
+    <string name="hosts_pair_error_account">पेयर करने से पहले कोई अकाउंट जोड़ें।</string>
+    <string name="hosts_pair_error_failed">पेयरिंग विफल रही। पेयरिंग कोड जाँचें और फिर कोशिश करें।</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tv_stream_pro_title">Откройте трансляцию на телевизоре</string>
+    <string name="tv_stream_pro_body">Трансляция на Android TV входит в Pro. Если вы уже купили Pro на телефоне с тем же аккаунтом Google, здесь он тоже откроется.</string>
+    <string name="tv_stream_pro_action">Открыть Pro</string>
+    <string name="tv_stream_back">Назад</string>
+    <string name="tv_stream_gamepad_title">Подключите контроллер, чтобы начать</string>
+    <string name="tv_stream_gamepad_body">Выполните сопряжение контроллера с этим телевизором по Bluetooth или подключите его кабелем USB. Трансляция начнётся сама, как только контроллер подключится.</string>
+    <string name="tv_stream_gamepad_lost">Контроллер отключён. Подключите его снова, чтобы продолжить игру.</string>
+    <string name="tv_stream_back_again">Нажмите «Назад» ещё раз, чтобы завершить сеанс</string>
+    <string name="tv_stream_panel_hint">Нажмите OK на пульте или удерживайте L1 + R1 + L3 + R3, чтобы открыть быструю панель</string>
+    <string name="tv_stream_waking">Будим консоль (попытка %1$d)</string>
+    <string name="tv_stream_waking_body">Консоль пока не отвечает. Сигнал пробуждения отправлен, попытки продолжатся около 30 секунд.</string>
+    <string name="tv_stream_on">Вкл.</string>
+    <string name="tv_stream_off">Выкл.</string>
+</resources>

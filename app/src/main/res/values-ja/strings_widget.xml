@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_quick_wake_title">%1$s を起動</string>
+    <string name="home_quick_wake_hint">スタンバイモードです。先に起動すると、このボタンがストリーミングに切り替わります。</string>
+    <string name="home_quick_wake_sending">起動の要求を送信しています…</string>
+    <string name="home_quick_wake_sent">起動の要求を送信しました。ゲーム機が起動するまで数秒お待ちください。</string>
+    <string name="home_quick_wake_failed">起動の要求を送信できませんでした。タップしてもう一度お試しください。</string>
+
+    <string name="widget_name">ゲーム機ショートカット</string>
+    <string name="widget_description">ペアリング済みのゲーム機を起動するか、コントローラーモードをすぐに開きます。</string>
+    <string name="widget_action_wake">起動</string>
+    <string name="widget_action_connect">接続</string>
+    <string name="widget_status_sending">送信中…</string>
+    <string name="widget_status_sent">起動を送信済み</string>
+    <string name="widget_status_failed">起動に失敗</string>
+    <string name="widget_status_no_address">アドレス不明</string>
+    <string name="widget_host_removed">削除済みのゲーム機</string>
+    <string name="widget_host_removed_hint">タップして再設定</string>
+    <string name="widget_not_configured">ゲーム機が未選択</string>
+    <string name="widget_not_configured_hint">タップして選択</string>
+    <string name="widget_preview_name">リビング</string>
+
+    <string name="widget_config_title">ゲーム機を選択</string>
+    <string name="widget_config_subtitle">ウィジェットはこのゲーム機を起動して接続します。</string>
+    <string name="widget_config_empty_title">ペアリング済みのゲーム機がありません</string>
+    <string name="widget_config_empty_description">先にアプリでゲーム機をペアリングしてから、もう一度ウィジェットを追加してください。</string>
+    <string name="widget_config_open_app">アプリを開く</string>
+</resources>

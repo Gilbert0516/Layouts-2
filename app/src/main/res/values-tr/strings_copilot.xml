@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AI 副駕駛：設定頁、語音指令表（docs/23/06 §3.6、§3.8、§3.11）。服務商與產品名不翻譯。 -->
+<resources>
+    <!-- 設定頁入口 -->
+    <string name="copilot_section">AI yardımcı pilot</string>
+    <string name="copilot_settings_row">AI yardımcı pilot</string>
+    <string name="copilot_settings_row_subtitle">Akış ekranında oyun rehberi araması, sesli komutlar, ekran açıklamaları</string>
+
+    <!-- 設定頁 -->
+    <string name="copilot_title">AI yardımcı pilot</string>
+    <string name="copilot_remote_off">Bu özellik şimdilik kapalı.</string>
+    <string name="copilot_enable">AI yardımcı pilotu kullan</string>
+    <string name="copilot_enable_subtitle">Gördüğünüz şeyi sormak için akışa uzun basın</string>
+    <string name="copilot_not_set_up">Henüz kurulmadı. Bir sağlayıcı seçip anahtar ekleyin.</string>
+
+    <string name="copilot_section_provider">Sağlayıcı</string>
+    <string name="copilot_provider_anthropic">Anthropic</string>
+    <string name="copilot_provider_anthropic_desc">Kendi Anthropic anahtarınızla Claude modelleri</string>
+    <string name="copilot_provider_google">Google</string>
+    <string name="copilot_provider_google_desc">Kendi Google AI Studio anahtarınızla Gemini modelleri</string>
+    <string name="copilot_provider_deepseek">DeepSeek</string>
+    <string name="copilot_provider_deepseek_desc">Kendi DeepSeek anahtarınızla DeepSeek V4.1 Flash modelleri</string>
+    <string name="copilot_provider_openai">OpenAI uyumlu</string>
+    <string name="copilot_provider_openai_desc">OpenAI, OpenRouter, Ollama ya da uyumlu herhangi bir uç nokta</string>
+    <string name="copilot_provider_short_anthropic">Anthropic</string>
+    <string name="copilot_provider_short_google">Google</string>
+    <string name="copilot_provider_short_deepseek">DeepSeek</string>
+    <string name="copilot_provider_short_openai">OpenAI</string>
+    <string name="copilot_get_key">Anahtar al</string>
+    <string name="copilot_price_format">Soru başına yaklaşık $%1$s</string>
+    <string name="copilot_price_unknown">Maliyet uç noktaya göre değişir</string>
+
+    <string name="copilot_key_saved">Kayıtlı anahtar</string>
+    <string name="copilot_key_stored_note">Yalnızca bu telefonda, şifreli olarak saklanır.</string>
+    <string name="copilot_key_clear">Temizle</string>
+    <string name="copilot_key_label">API anahtarı</string>
+    <string name="copilot_key_label_replace">Anahtarı değiştir</string>
+    <string name="copilot_key_placeholder">Anahtarınızı buraya yapıştırın</string>
+    <string name="copilot_key_show">Göster</string>
+    <string name="copilot_key_hide">Gizle</string>
+    <string name="copilot_key_paste">Yapıştır</string>
+    <string name="copilot_key_save">Kaydet</string>
+    <string name="copilot_key_warning_format">Bu bir %1$s anahtarına benziyor. Yine de kaydedebilirsiniz.</string>
+
+    <string name="copilot_model_label">Model</string>
+    <string name="copilot_model_placeholder_empty">Bir model adı girin</string>
+    <string name="copilot_base_url_label">Temel URL</string>
+
+    <string name="copilot_probe">Bağlantıyı test et</string>
+    <string name="copilot_probe_running">Test ediliyor…</string>
+    <string name="copilot_probe_ok_format">Bağlantı kuruldu (%1$d ms). Yanıt: %2$s</string>
+    <string name="copilot_probe_missing_base_url">Önce temel URL\'yi girin.</string>
+    <string name="copilot_probe_missing_model">Önce bir model adı girin.</string>
+
+    <string name="copilot_error_no_key">Önce bir anahtar ekleyin.</string>
+    <string name="copilot_error_unauthorized">Anahtar reddedildi. Eksiksiz olduğunu ve bu sağlayıcıya ait olduğunu kontrol edin.</string>
+    <string name="copilot_error_rate_limited">Çok fazla istek gönderildi ya da hesabın kredisi bitti. Daha sonra tekrar deneyin.</string>
+    <string name="copilot_error_timeout">Zamanında yanıt gelmedi. Bağlantınızı kontrol edin.</string>
+    <string name="copilot_error_network">Sağlayıcıya ulaşılamıyor. Bağlantınızı kontrol edin.</string>
+    <string name="copilot_error_refused">Model yanıt vermeyi reddetti.</string>
+    <string name="copilot_error_server_format">Sağlayıcıda bir sorun oluştu (%1$d). Daha sonra tekrar deneyin.</string>
+    <string name="copilot_error_malformed">Yanıt okunamayan bir biçimde geldi. Model adını kontrol edin.</string>
+    <string name="copilot_error_unknown">Bir şeyler ters gitti. Tekrar deneyin.</string>
+    <string name="copilot_error_search_disabled">Bu anahtarın bağlı olduğu kuruluş web aramasını kapatmış.</string>
+
+    <string name="copilot_section_behavior">Davranış</string>
+    <string name="copilot_long_press">Uzun basarak rehber aç</string>
+    <string name="copilot_long_press_subtitle">Oyun rehberi panelini açmak için akışa uzun basın</string>
+    <string name="copilot_tts">Yanıtları sesli oku</string>
+    <string name="copilot_tts_subtitle">Telefonunuzun metin okuma sesini kullanır</string>
+
+    <string name="copilot_section_guide">Oyun rehberleri</string>
+    <string name="copilot_guide_depth">Arama derinliği</string>
+    <string name="copilot_guide_depth_subtitle">Bir rehberin en fazla kaç web araması yapabileceği</string>
+    <string name="copilot_guide_depth_low">Hafif (en fazla 3)</string>
+    <string name="copilot_guide_depth_medium">Standart (en fazla 5)</string>
+    <string name="copilot_guide_depth_high">Kapsamlı (en fazla 8)</string>
+    <string name="copilot_guide_english">İngilizce de ara</string>
+    <string name="copilot_guide_english_subtitle">İngilizce kaynaklar genellikle en kapsamlısıdır; rehber yine de sizin dilinizde yazılır</string>
+    <string name="copilot_guide_price">Rehber başına tahmini maliyet</string>
+    <string name="copilot_guide_price_value">Yaklaşık $%1$s</string>
+    <string name="copilot_guide_clear">Kayıtlı rehberleri sil</string>
+    <plurals name="copilot_guide_clear_subtitle">
+        <item quantity="one">Bu telefonda %1$d rehber kayıtlı</item>
+        <item quantity="other">Bu telefonda %1$d rehber kayıtlı</item>
+    </plurals>
+    <string name="copilot_guide_clear_confirm">Kayıtlı tüm rehberler silinsin mi? Bu işlem geri alınamaz.</string>
+
+    <string name="copilot_section_voice">Sesli komutlar</string>
+    <string name="copilot_voice_row">Sesli komutlar</string>
+    <string name="copilot_voice_row_subtitle">“Haritayı aç” deyin, tuşa hemen basılsın; model gerekmez</string>
+
+    <string name="copilot_section_usage">Kullanım</string>
+    <string name="copilot_usage_title">Bu ay</string>
+    <string name="copilot_usage_subtitle">Yalnızca bu telefonda sayılır, hiçbir yere yüklenmez. Maliyet tahminidir.</string>
+    <plurals name="copilot_usage_value">
+        <item quantity="one">%1$d soru · yaklaşık $%2$s</item>
+        <item quantity="other">%1$d soru · yaklaşık $%2$s</item>
+    </plurals>
+    <plurals name="copilot_usage_searches">
+        <item quantity="one">%1$d web araması</item>
+        <item quantity="other">%1$d web araması</item>
+    </plurals>
+
+    <string name="copilot_privacy_title">Anahtarı kaydetmeden önce</string>
+    <string name="copilot_privacy_body">Ekran yalnızca siz soru sorduğunuzda ve yalnızca burada ayarladığınız sağlayıcıya gönderilir. Arada bir sunucumuz yok; sorularınızı ve ekranınızı hiçbir zaman görmeyiz ve kayıt tutmayız.</string>
+    <string name="copilot_privacy_ok">Anladım</string>
+    <string name="copilot_action_cancel">İptal</string>
+
+    <!-- 語音指令表 -->
+    <string name="copilot_voice_title">Sesli komutlar</string>
+    <string name="copilot_voice_intro">Eşleşen bir komut modele sorulmadan hemen çalışır. Tuşunu değiştirmek ya da kendi ifadelerinizi eklemek için bir komuta dokunun.</string>
+    <string name="copilot_voice_off">Kapalı</string>
+    <string name="copilot_voice_action_buttons_format">Basar: %1$s</string>
+    <string name="copilot_voice_action_changed_format">%1$s (değiştirildi)</string>
+    <string name="copilot_voice_action_screenshot">Bu telefona ekran görüntüsü kaydeder</string>
+    <string name="copilot_voice_action_home">Konsolun ana ekranına gider</string>
+    <string name="copilot_voice_action_mic">Konsol mikrofonunu sessize alır ya da açar</string>
+    <string name="copilot_voice_action_describe">Ekranda ne olduğunu anlatır</string>
+    <string name="copilot_voice_button">Tuş</string>
+    <string name="copilot_voice_button_default">Varsayılan</string>
+    <string name="copilot_voice_button_picker_title">Hangi tuş?</string>
+    <string name="copilot_voice_button_picker_text">Bu komutu söylediğinizde bir kez basılır.</string>
+    <string name="copilot_voice_synonyms">İfadeleriniz</string>
+    <string name="copilot_voice_synonyms_empty">Şimdilik yalnızca yerleşik ifadeler var.</string>
+    <string name="copilot_voice_synonym_label">İfade ekle</string>
+    <string name="copilot_voice_synonym_placeholder">örn. haritayı göster</string>
+    <string name="copilot_voice_synonym_add">Ekle</string>
+    <string name="copilot_voice_synonym_remove">Kaldır</string>
+
+    <string name="voice_cmd_name_map">Haritayı aç</string>
+    <string name="voice_cmd_name_pause">Duraklat</string>
+    <string name="voice_cmd_name_screenshot">Ekran görüntüsü</string>
+    <string name="voice_cmd_name_share">Paylaş</string>
+    <string name="voice_cmd_name_home">Konsol ana ekranı</string>
+    <string name="voice_cmd_name_touchpad">Dokunmatik yüzey</string>
+    <string name="voice_cmd_name_mic">Konsol mikrofonu</string>
+    <string name="voice_cmd_name_describe">Ekranı anlat</string>
+
+    <!-- 改鍵選單的鍵名（ControllerButton 的 16 個常數） -->
+    <string name="copilot_btn_cross">Çarpı</string>
+    <string name="copilot_btn_circle">Daire</string>
+    <string name="copilot_btn_square">Kare</string>
+    <string name="copilot_btn_triangle">Üçgen</string>
+    <string name="copilot_btn_dpad_up">Yön tuşu yukarı</string>
+    <string name="copilot_btn_dpad_down">Yön tuşu aşağı</string>
+    <string name="copilot_btn_dpad_left">Yön tuşu sol</string>
+    <string name="copilot_btn_dpad_right">Yön tuşu sağ</string>
+    <string name="copilot_btn_share">Create / Share</string>
+    <string name="copilot_btn_touchpad">Dokunmatik yüzey</string>
+    <string name="copilot_btn_ps">PS düğmesi</string>
+</resources>

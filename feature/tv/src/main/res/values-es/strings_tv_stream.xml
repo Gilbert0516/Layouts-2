@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tv_stream_pro_title">Desbloquea la transmisión en la TV</string>
+    <string name="tv_stream_pro_body">Transmitir en Android TV forma parte de Pro. Si ya compraste Pro en tu teléfono con la misma cuenta de Google, aquí también se desbloquea.</string>
+    <string name="tv_stream_pro_action">Desbloquear Pro</string>
+    <string name="tv_stream_back">Atrás</string>
+    <string name="tv_stream_gamepad_title">Conecta un mando para empezar</string>
+    <string name="tv_stream_gamepad_body">Empareja un mando con este televisor por Bluetooth o conéctalo con un cable USB. La transmisión empieza sola en cuanto esté conectado.</string>
+    <string name="tv_stream_gamepad_lost">Mando desconectado. Vuelve a conectarlo para seguir jugando.</string>
+    <string name="tv_stream_back_again">Pulsa Atrás otra vez para terminar la sesión</string>
+    <string name="tv_stream_panel_hint">Pulsa OK en el mando a distancia o mantén L1 + R1 + L3 + R3 para abrir el panel rápido</string>
+    <string name="tv_stream_waking">Encendiendo la consola (intento %1$d)</string>
+    <string name="tv_stream_waking_body">La consola todavía no responde. Se ha enviado una señal para encenderla y seguiremos intentándolo unos 30 segundos.</string>
+    <string name="tv_stream_on">Activado</string>
+    <string name="tv_stream_off">Desactivado</string>
+</resources>

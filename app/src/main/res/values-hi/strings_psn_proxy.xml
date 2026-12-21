@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  設定 → 網路 → PSN 連線代理（大陸等連不上 PSN 的地區用）。key 前綴 settings_psn_proxy_／settings_row_psn_proxy。
+  「PlayStation Network」「PSN」屬敘述性使用（04 §5.6 收窄後允許）；Clash、VPN、HTTP、SOCKS5 不翻譯。
+-->
+<resources>
+    <string name="settings_row_psn_proxy">PSN कनेक्शन प्रॉक्सी</string>
+    <string name="settings_row_psn_proxy_subtitle">सिर्फ़ वहीं ज़रूरी है जहाँ PlayStation Network तक पहुँचना मुश्किल हो</string>
+    <string name="settings_psn_proxy_value_auto">ऑटो</string>
+    <string name="settings_psn_proxy_value_off">बंद</string>
+
+    <string name="settings_psn_proxy_dialog_body">अगर आपकी जगह से PlayStation Network तक नहीं पहुँचा जा पा रहा, तो PSN ट्रैफ़िक को अपने फ़ोन के प्रॉक्सी ऐप से होकर भेजें (जैसे Clash का लोकल पोर्ट)। गेम स्ट्रीमिंग ख़ुद फिर भी सीधे कनेक्ट होती है।</string>
+    <string name="settings_psn_proxy_vpn_tip">अगर आपका प्रॉक्सी ऐप VPN मोड में चलता है, तो Relaypad को उसकी बायपास सूची में जोड़ें।</string>
+
+    <string name="settings_psn_proxy_mode_auto">ऑटो (सुझाया गया)</string>
+    <string name="settings_psn_proxy_mode_auto_subtitle">सिस्टम या VPN ऐप की दी हुई प्रॉक्सी इस्तेमाल करता है, न हो तो सीधे कनेक्ट करता है</string>
+    <string name="settings_psn_proxy_mode_off">बंद</string>
+    <string name="settings_psn_proxy_mode_off_subtitle">PlayStation Network से हमेशा सीधे कनेक्ट करें</string>
+    <string name="settings_psn_proxy_mode_manual">मैनुअल</string>
+    <string name="settings_psn_proxy_mode_manual_subtitle">अपने प्रॉक्सी ऐप का लोकल पोर्ट इस्तेमाल करें</string>
+
+    <string name="settings_psn_proxy_type">प्रकार</string>
+    <string name="settings_psn_proxy_host">होस्ट</string>
+    <string name="settings_psn_proxy_port">पोर्ट</string>
+    <string name="settings_psn_proxy_host_error">होस्ट डालें।</string>
+    <string name="settings_psn_proxy_port_error">1 से 65535 के बीच का पोर्ट डालें।</string>
+
+    <string name="settings_psn_proxy_detect">लोकल प्रॉक्सी ढूँढें</string>
+    <string name="settings_psn_proxy_detecting">ढूँढा जा रहा है…</string>
+    <string name="settings_psn_proxy_detect_found">%1$s मिला</string>
+    <string name="settings_psn_proxy_detect_none">आम पोर्ट पर कोई प्रॉक्सी ऐप नहीं मिला। देख लें कि वह चल रहा है, या पोर्ट ख़ुद डालें।</string>
+
+    <string name="settings_psn_proxy_test">कनेक्शन टेस्ट करें</string>
+    <string name="settings_psn_proxy_testing">टेस्ट हो रहा है…</string>
+    <string name="settings_psn_proxy_test_ok">पहुँच रहा है · %1$d ms</string>
+    <string name="settings_psn_proxy_test_slow">धीमा · %1$d ms</string>
+    <string name="settings_psn_proxy_test_fail">PlayStation Network तक नहीं पहुँच सके</string>
+
+    <string name="settings_psn_proxy_save">सेव करें</string>
+    <string name="settings_psn_proxy_cancel">रद्द करें</string>
+</resources>

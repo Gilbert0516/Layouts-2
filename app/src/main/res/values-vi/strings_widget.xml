@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_quick_wake_title">Đánh thức %1$s</string>
+    <string name="home_quick_wake_hint">Đang ở chế độ nghỉ. Hãy đánh thức máy trước, sau đó nút này sẽ chuyển thành Stream.</string>
+    <string name="home_quick_wake_sending">Đang gửi lệnh đánh thức…</string>
+    <string name="home_quick_wake_sent">Đã gửi lệnh đánh thức. Hãy cho máy chơi game vài giây.</string>
+    <string name="home_quick_wake_failed">Không gửi được lệnh đánh thức. Chạm để thử lại.</string>
+
+    <string name="widget_name">Lối tắt máy chơi game</string>
+    <string name="widget_description">Đánh thức máy chơi game đã ghép nối hoặc vào thẳng chế độ tay cầm.</string>
+    <string name="widget_action_wake">Đánh thức</string>
+    <string name="widget_action_connect">Kết nối</string>
+    <string name="widget_status_sending">Đang gửi…</string>
+    <string name="widget_status_sent">Đã gửi lệnh</string>
+    <string name="widget_status_failed">Đánh thức thất bại</string>
+    <string name="widget_status_no_address">Chưa có địa chỉ</string>
+    <string name="widget_host_removed">Đã xóa máy</string>
+    <string name="widget_host_removed_hint">Chạm để thiết lập lại</string>
+    <string name="widget_not_configured">Chưa chọn máy</string>
+    <string name="widget_not_configured_hint">Chạm để chọn máy</string>
+    <string name="widget_preview_name">Phòng khách</string>
+
+    <string name="widget_config_title">Chọn máy chơi game</string>
+    <string name="widget_config_subtitle">Tiện ích sẽ đánh thức và kết nối tới máy này.</string>
+    <string name="widget_config_empty_title">Chưa có máy chơi game đã ghép nối</string>
+    <string name="widget_config_empty_description">Hãy ghép nối máy chơi game trong ứng dụng trước, rồi thêm lại tiện ích.</string>
+    <string name="widget_config_open_app">Mở ứng dụng</string>
+</resources>

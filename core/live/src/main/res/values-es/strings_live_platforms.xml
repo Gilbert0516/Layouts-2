@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        平台目錄的資格門檻與「去哪裡拿金鑰」的教程步驟（docs/28 §4.6、§6.3）。
+        key 名稱必須和 assets/live_platforms.json 的 requirementKey／guideStepKeys 一致（PlatformCatalogResourcesTest 會檢查）。
+        寫給沒用過推流軟體的人看：講在哪個選單拿到伺服器位址與串流金鑰。各平台改版快，選單名稱寫穩定的說法；
+        中日韓平台的介面只有當地語言，括號裡留原文選單名，翻譯時保留括號內原文不要譯。
+        2026-11-16 核實。
+    -->
+
+    <!-- Twitch -->
+    <string name="live_platform_req_twitch">Twitch solo muestra tu clave de transmisión después de activar la autenticación en dos pasos.</string>
+    <string name="live_platform_guide_twitch_1">Abre twitch.tv en un navegador e inicia sesión. La app de Twitch no muestra la clave, así que en el teléfono cambia el navegador a la versión para ordenador.</string>
+    <string name="live_platform_guide_twitch_2">Toca tu foto de perfil y luego Panel de control del creador.</string>
+    <string name="live_platform_guide_twitch_3">En el menú de la izquierda, abre Configuración y luego Transmisión.</string>
+    <string name="live_platform_guide_twitch_4">Copia la clave de transmisión principal y pégala aquí. El servidor ya está rellenado.</string>
+    <string name="live_platform_guide_twitch_5">No compartas la clave con nadie. Si se filtra, pulsa Restablecer en esa misma página y pega la nueva.</string>
+
+    <!-- YouTube -->
+    <string name="live_platform_req_youtube">Tu canal tiene que estar verificado con un número de teléfono. La primera vez que activas las emisiones en directo, puede tardar hasta 24 horas.</string>
+    <string name="live_platform_guide_youtube_1">Abre studio.youtube.com en un navegador e inicia sesión en tu canal.</string>
+    <string name="live_platform_guide_youtube_2">Toca Crear arriba a la derecha y luego Emitir en directo.</string>
+    <string name="live_platform_guide_youtube_3">Si YouTube te pregunta cómo quieres emitir, elige software de emisión (Stream).</string>
+    <string name="live_platform_guide_youtube_4">Copia la clave de transmisión y pégala aquí. El servidor ya está rellenado.</string>
+
+    <!-- Kick -->
+    <string name="live_platform_guide_kick_1">Abre dashboard.kick.com/stream en un navegador e inicia sesión.</string>
+    <string name="live_platform_guide_kick_2">Abre el menú Channel y elige Stream URL and Key.</string>
+    <string name="live_platform_guide_kick_3">Copia la Stream Key y pégala aquí. El servidor ya está rellenado. Si Kick muestra otra Stream URL, pégala también.</string>
+    <string name="live_platform_guide_kick_4">Pon un título y una categoría en Kick antes de emitir, o puede que el directo no empiece.</string>
+
+    <!-- TikTok -->
+    <string name="live_platform_req_tiktok">TikTok solo da claves de transmisión a algunas cuentas. Tienes que tener 18 años o más y normalmente al menos 1000 seguidores, y aun así no está garantizado.</string>
+    <string name="live_platform_guide_tiktok_1">En un ordenador, abre livecenter.tiktok.com/producer e inicia sesión.</string>
+    <string name="live_platform_guide_tiktok_2">Haz clic en Go LIVE, añade un título y elige una categoría.</string>
+    <string name="live_platform_guide_tiktok_3">Guárdalo. La Server URL y la Stream Key aparecen en los ajustes de la transmisión.</string>
+    <string name="live_platform_guide_tiktok_4">Copia las dos aquí. TikTok suele darte una clave nueva en cada directo, así que revísala cada vez.</string>
+
+    <!-- Facebook -->
+    <string name="live_platform_req_facebook">Tu perfil o tu página tienen que tener al menos 60 días de antigüedad y al menos 100 seguidores.</string>
+    <string name="live_platform_guide_facebook_1">En un ordenador, abre facebook.com/live/create e inicia sesión.</string>
+    <string name="live_platform_guide_facebook_2">Elige software de streaming como forma de emitir en directo.</string>
+    <string name="live_platform_guide_facebook_3">Opcional: en la configuración avanzada, activa una clave de transmisión persistente para no necesitar una nueva cada vez.</string>
+    <string name="live_platform_guide_facebook_4">Copia la clave de transmisión y pégala aquí. El servidor ya está rellenado. Si Facebook muestra otra URL del servidor, pégala también.</string>
+    <string name="live_platform_guide_facebook_5">Cuando aparezca la vista previa en Facebook, inicia también allí el directo.</string>
+
+    <!-- Instagram -->
+    <string name="live_platform_req_instagram">Tu cuenta tiene que ser pública y tener al menos 1000 seguidores.</string>
+    <string name="live_platform_guide_instagram_1">En un ordenador, inicia sesión en instagram.com. Las claves de transmisión solo están en la web, no en la app.</string>
+    <string name="live_platform_guide_instagram_2">Haz clic en Crear (+) y luego en la opción de directo.</string>
+    <string name="live_platform_guide_instagram_3">Añade un título y elige quién puede verlo. La opción de práctica (Practice) lo mantiene privado mientras haces pruebas.</string>
+    <string name="live_platform_guide_instagram_4">Copia aquí la URL de transmisión y la clave de transmisión. La clave cambia cada vez.</string>
+    <string name="live_platform_guide_instagram_5">Empieza aquí primero y luego inicia el directo en Instagram. Para acabar, termina el directo en Instagram antes de pararlo aquí.</string>
+
+    <!-- X -->
+    <string name="live_platform_req_x">Para emitir en X desde otra app necesitas X Premium. Las cuentas protegidas (privadas) no pueden emitir en directo.</string>
+    <string name="live_platform_guide_x_1">En un ordenador, abre x.com/i/live-studio e inicia sesión.</string>
+    <string name="live_platform_guide_x_2">Ve a la sección de directos y crea una nueva fuente de emisión. Elige RTMP.</string>
+    <string name="live_platform_guide_x_3">Copia la URL RTMP en la casilla del servidor de aquí y la clave de transmisión en la casilla de la clave.</string>
+    <string name="live_platform_guide_x_4">Empieza aquí primero y luego inicia el directo desde esa misma página de X.</string>
+
+    <!-- Rumble -->
+    <string name="live_platform_guide_rumble_1">Abre rumble.com/live en un navegador e inicia sesión.</string>
+    <string name="live_platform_guide_rumble_2">Toca el icono de la cámara arriba a la derecha y luego Go Live.</string>
+    <string name="live_platform_guide_rumble_3">Rellena los datos del directo y envíalos.</string>
+    <string name="live_platform_guide_rumble_4">Abre la configuración del streamer y copia aquí la Stream URL y la Stream key.</string>
+    <string name="live_platform_guide_rumble_5">Si no quieres una clave nueva cada vez, crea una clave de transmisión fija (static stream key) en rumble.com/account/static-stream-key y usa esa a partir de entonces.</string>
+
+    <!-- Telegram -->
+    <string name="live_platform_guide_telegram_1">Abre tu canal o tu grupo en Telegram. Tienes que ser el propietario o un administrador.</string>
+    <string name="live_platform_guide_telegram_2">Toca el nombre del canal arriba y luego la opción de transmisión en directo. En un grupo se llama videochat.</string>
+    <string name="live_platform_guide_telegram_3">Elige transmitir con otra app y copia aquí la URL del servidor y la clave de transmisión.</string>
+    <string name="live_platform_guide_telegram_4">Empieza aquí primero y luego inicia la transmisión en Telegram.</string>
+
+    <!-- Bilibili -->
+    <string name="live_platform_req_bilibili">Bilibili solo permite emitir desde otras apps a cuentas con al menos 5000 seguidores y verificación de identidad real. Las cuentas registradas fuera de China continental tienen que solicitar antes a Bilibili el acceso para emitir.</string>
+    <string name="live_platform_guide_bilibili_1">En un ordenador, inicia sesión en link.bilibili.com para abrir el centro de directos (直播中心).</string>
+    <string name="live_platform_guide_bilibili_2">Ve a Mi sala de directo (我的直播间) y luego a Ajustes de emisión (开播设置).</string>
+    <string name="live_platform_guide_bilibili_3">Elige una categoría (los juegos de consola están en 单机游戏 › 主机游戏) y pulsa Empezar directo (开始直播). Bilibili prohíbe emitir algunos juegos, así que revisa la lista antes de empezar.</string>
+    <string name="live_platform_guide_bilibili_4">El servidor ya está rellenado. Copia la clave de transmisión (串流密钥) y pégala aquí. Si la dirección del servidor (服务器地址) que aparece es otra, pégala también. La clave cambia cada vez que empiezas.</string>
+    <string name="live_platform_guide_bilibili_5">Parar aquí no cierra tu sala de directo. Termínalo también en Bilibili.</string>
+
+    <!-- 虎牙 -->
+    <string name="live_platform_req_huya">Primero tienes que superar la verificación de streamer de Huya.</string>
+    <string name="live_platform_guide_huya_1">Inicia sesión en i.huya.com en un navegador.</string>
+    <string name="live_platform_guide_huya_2">Abre Soy streamer (我是主播) y luego Ajustes de streamer (主播设置).</string>
+    <string name="live_platform_guide_huya_3">Elige la emisión remota (远程推流) y consigue la dirección de emisión.</string>
+    <string name="live_platform_guide_huya_4">Cópiala aquí. Si solo te dan una dirección larga, pégala entera en la casilla del servidor y se separa sola.</string>
+    <string name="live_platform_guide_huya_5">Desactiva antes cualquier VPN, o puede que te toque un servidor de otra región.</string>
+
+    <!-- 斗鱼 -->
+    <string name="live_platform_req_douyu">Necesitas la verificación de identidad real en Douyu.</string>
+    <string name="live_platform_guide_douyu_1">Inicia sesión en douyu.com y abre la página de directos del centro de creadores.</string>
+    <string name="live_platform_guide_douyu_2">Pulsa Empezar directo (开始直播).</string>
+    <string name="live_platform_guide_douyu_3">Copia aquí la dirección RTMP y el código de emisión (直播码). Empieza a emitir en unos 5 minutos o el código caducará y tendrás que conseguir otro.</string>
+    <string name="live_platform_guide_douyu_4">Desactiva antes cualquier VPN, o puede que te toque un servidor de otra región.</string>
+
+    <!-- 视频号 -->
+    <string name="live_platform_req_wechat_channels">Primero tienes que desbloquear la emisión con software (推流直播): una cuenta verificada con al menos 500 seguidores, 10 vídeos públicos y 3 directos anteriores. Los juegos sin licencia de publicación en China (版号) no se pueden emitir.</string>
+    <string name="live_platform_guide_wechat_channels_1">En un ordenador, abre channels.weixin.qq.com e inicia sesión escaneando el código QR con WeChat.</string>
+    <string name="live_platform_guide_wechat_channels_2">En el menú de la izquierda, abre Directo (直播) y luego Gestión de directos (直播管理).</string>
+    <string name="live_platform_guide_wechat_channels_3">Rellena la categoría, la portada y el título, y haz clic en Crear (创建).</string>
+    <string name="live_platform_guide_wechat_channels_4">Copia aquí la dirección de emisión (推流地址) y la clave de emisión (推流密钥). La dirección vale durante 2 horas y deja de funcionar cuando termina el directo.</string>
+    <string name="live_platform_guide_wechat_channels_5">Para acabar, haz clic primero en Terminar directo (结束直播) en la web y luego páralo aquí.</string>
+
+    <!-- ツイキャス -->
+    <string name="live_platform_guide_twitcasting_1">Inicia sesión en twitcasting.tv en un navegador.</string>
+    <string name="live_platform_guide_twitcasting_2">Ve a Emitir (配信する) y luego a Emisión con herramienta (ツール配信).</string>
+    <string name="live_platform_guide_twitcasting_3">Abre los ajustes de herramientas (ツールとの連携設定), cambia a la pestaña Servidor / Clave de transmisión (サーバー/ストリームキー) y copia aquí la URL y la clave de transmisión (ストリームキー).</string>
+    <string name="live_platform_guide_twitcasting_4">La URL cambia cuando cambias allí el ajuste de calidad, así que vuelve a copiarla después de cualquier cambio.</string>
+
+    <!-- ニコニコ生放送 -->
+    <string name="live_platform_req_niconico">La mayoría de las cuentas pueden emitir hasta 720p. 1080p solo está disponible para algunas cuentas.</string>
+    <string name="live_platform_guide_niconico_1">Inicia sesión en live.nicovideo.jp y crea un programa (番組).</string>
+    <string name="live_platform_guide_niconico_2">La URL de transmisión y la clave de transmisión aparecen debajo del reproductor.</string>
+    <string name="live_platform_guide_niconico_3">Copia las dos aquí. Si se filtran, usa Volver a emitir (再発行) para conseguir otras nuevas.</string>
+    <string name="live_platform_guide_niconico_4">Empieza a emitir aquí. Cuando aparezca la imagen, vuelve al navegador y pulsa Empezar programa (番組開始).</string>
+
+    <!-- SOOP -->
+    <string name="live_platform_guide_soop_1">Inicia sesión en dashboard.sooplive.com en un navegador.</string>
+    <string name="live_platform_guide_soop_2">Abre los ajustes de emisión con dispositivo externo (외부장치 방송 설정). Los ajustes del codificador (인코더 설정) están casi al final de la página.</string>
+    <string name="live_platform_guide_soop_3">Copia el nombre de la transmisión (스트림 이름) y pégalo aquí. Esa es tu clave de transmisión. El servidor ya está rellenado. Si la URL del servidor (서버 URL) que aparece es otra, pégala también.</string>
+
+    <!-- CHZZK -->
+    <string name="live_platform_req_chzzk">Necesitas una cuenta de Naver, y los menores no pueden emitir en CHZZK.</string>
+    <string name="live_platform_guide_chzzk_1">Inicia sesión en studio.chzzk.naver.com con tu cuenta de Naver.</string>
+    <string name="live_platform_guide_chzzk_2">En el menú de la izquierda, abre Gestión de emisiones (방송 관리) y luego Ajustes (설정).</string>
+    <string name="live_platform_guide_chzzk_3">En los ajustes de transmisión (스트림 설정), toca Ver clave de transmisión (스트림 키 보기) y copia la clave aquí. El servidor ya está rellenado. Si CHZZK muestra otro, pégalo también.</string>
+    <string name="live_platform_guide_chzzk_4">Cuando se conecte la transmisión, pulsa Empezar emisión (방송 시작) en CHZZK Studio.</string>
+
+    <!-- VK Video Live -->
+    <string name="live_platform_req_vk_live">Necesitas un VK ID con el correo confirmado y un canal creado.</string>
+    <string name="live_platform_guide_vk_live_1">Inicia sesión en live.vkvideo.ru con tu VK ID.</string>
+    <string name="live_platform_guide_vk_live_2">Toca tu avatar y luego Estudio (Студия).</string>
+    <string name="live_platform_guide_vk_live_3">Abre Claves y widgets (Ключи и виджеты).</string>
+    <string name="live_platform_guide_vk_live_4">Copia aquí la URL del servidor y la clave de transmisión.</string>
+
+    <!-- Restream -->
+    <string name="live_platform_guide_restream_1">Inicia sesión en app.restream.io y conecta las plataformas en las que quieres emitir.</string>
+    <string name="live_platform_guide_restream_2">Empieza una nueva transmisión y elige emitir con un codificador (RTMP).</string>
+    <string name="live_platform_guide_restream_3">Copia aquí la clave de transmisión. El servidor ya está rellenado.</string>
+    <string name="live_platform_guide_restream_4">Restream reenvía tu directo a todas las plataformas que hayas conectado, así que tu teléfono solo lo sube una vez.</string>
+
+    <!-- Castr -->
+    <string name="live_platform_req_castr">Castr tiene una prueba gratuita y luego necesita un plan de pago.</string>
+    <string name="live_platform_guide_castr_1">Inicia sesión en castr.com y abre tu panel.</string>
+    <string name="live_platform_guide_castr_2">Abre tu transmisión, o crea una, y ve a la configuración de la fuente.</string>
+    <string name="live_platform_guide_castr_3">Copia aquí la URL del servidor y la clave de transmisión.</string>
+    <string name="live_platform_guide_castr_4">Añade en Castr las plataformas que quieras. Castr reenvía tu directo a todas ellas.</string>
+
+    <!-- 自訂 -->
+    <string name="live_platform_guide_custom_1">En los ajustes de emisión de tu plataforma, busca la dirección del servidor (empieza por rtmp:// o rtmps://) y la clave de transmisión. Suele estar en la parte que explica cómo emitir con OBS.</string>
+    <string name="live_platform_guide_custom_2">Pega el servidor y la clave. Si tienes una sola dirección larga con la clave al final, pégala entera y se separa sola.</string>
+    <string name="live_platform_guide_custom_3">Si la plataforma ofrece rtmps://, úsalo para que tu clave no viaje sin cifrar.</string>
+
+    <!--
+        推流錯誤翻成人話（docs/28 §4.6 錯誤頁），每種 PublishError 一條；鍵名對應見 PublishErrorAdvice。
+        動作按鈕的字也在這裡（live_error_action_*）。
+    -->
+    <string name="live_error_bad_url">Esa dirección del servidor no parece correcta. Tiene que empezar por rtmp:// o rtmps://.</string>
+    <string name="live_error_dns">No se encuentra ese servidor. Revisa la dirección y tu conexión a internet.</string>
+    <string name="live_error_connect_timeout">El servidor no ha respondido. Revisa tu conexión y vuelve a intentarlo.</string>
+    <string name="live_error_tls">No se ha podido establecer una conexión segura. Revisa la dirección del servidor y comprueba que la fecha y la hora del teléfono son correctas.</string>
+    <string name="live_error_handshake">El servidor ha rechazado la conexión. Lo más probable es que la dirección del servidor sea incorrecta.</string>
+    <string name="live_error_rejected">La plataforma no ha aceptado la clave de transmisión. Puede que sea incorrecta o haya caducado, o que tu cuenta todavía no pueda emitir.</string>
+    <string name="live_error_network_lost">Se ha perdido la conexión con la plataforma.</string>
+    <string name="live_error_closed_by_server">La plataforma ha terminado el directo. Puede que lo hayan parado allí o que la misma clave esté emitiendo en otro sitio.</string>
+    <string name="live_error_missing_key">No hay ninguna clave de transmisión guardada para este destino. Vuelve a pegarla para emitir.</string>
+    <string name="live_error_unknown">Algo ha fallado durante el directo.</string>
+
+    <string name="live_error_action_repaste_key">Volver a pegar la clave</string>
+    <string name="live_error_action_edit_server">Corregir la dirección del servidor</string>
+    <string name="live_error_action_check_network">Revisar la conexión</string>
+    <string name="live_error_action_see_requirements">Ver requisitos</string>
+    <string name="live_error_action_retry">Reintentar</string>
+</resources>

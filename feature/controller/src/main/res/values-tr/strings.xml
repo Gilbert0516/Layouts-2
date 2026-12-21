@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Kumanda sayfası -->
+    <string name="controller_title">Kumanda</string>
+    <string name="controller_menu">Menü</string>
+    <string name="controller_hold_to_exit">Çıkmak için basılı tutun</string>
+    <string name="controller_hud_battery">Pil %1$d%%</string>
+    <string name="controller_close_menu">Kapat</string>
+    <string name="controller_exit">Çık</string>
+    <string name="controller_open_doctor">Bağlantı doktoru</string>
+    <string name="controller_ok">Tamam</string>
+    <string name="controller_cancel">İptal</string>
+    <string name="controller_retry">Tekrar dene</string>
+    <string name="controller_unlock">Kilidi aç</string>
+
+    <string name="controller_phase_loading">Yükleniyor</string>
+    <string name="controller_phase_connecting">Bağlanıyor</string>
+    <string name="controller_phase_waking">%1$d. deneme</string>
+    <string name="controller_phase_connected">Bağlandı</string>
+    <string name="controller_phase_ended">Sona erdi</string>
+    <string name="controller_phase_failed">Başarısız</string>
+
+    <string name="controller_section_layout">Yerleşim</string>
+    <string name="controller_remote_layout">Uzaktan kumanda yerleşimi</string>
+    <string name="controller_remote_layout_subtitle">Medya uygulamaları için büyük tuşlar</string>
+    <string name="controller_layout_current">Geçerli</string>
+    <string name="controller_layout_remote_note">Uzaktan kumanda yerleşimi açık. Başka bir yerleşim seçmek için kapatın.</string>
+    <string name="controller_edit_layout">Yerleşimi düzenle</string>
+
+    <string name="controller_section_input">Giriş</string>
+    <string name="controller_gyro">Hareket algılama</string>
+    <string name="controller_gyro_subtitle">Jiroskop ve ivmeölçer verisi gönder</string>
+    <string name="controller_haptics">Tuş titreşimi</string>
+    <string name="controller_mic">Mikrofon</string>
+    <string name="controller_mic_muted">Sessiz</string>
+    <string name="controller_mic_live">Açık</string>
+
+    <string name="controller_section_actions">Eylemler</string>
+    <string name="controller_wake">Konsolu uyandır</string>
+    <string name="controller_sleep">Konsolu dinlenmeye al</string>
+    <string name="controller_home">Konsol ana ekranı</string>
+    <string name="controller_lock">Ekranı kilitle</string>
+    <string name="controller_lock_subtitle">Kilit açılana kadar dokunuşları yoksay</string>
+    <string name="controller_switch_stream">Akışa geç</string>
+
+    <string name="controller_notice_wake_sent">Uyandırma paketi gönderildi. Konsola birkaç saniye tanıyın.</string>
+    <string name="controller_notice_wake_failed">Uyandırma paketi gönderilemedi.</string>
+    <string name="controller_notice_sleep_sent">Dinlenme isteği gönderildi.</string>
+
+    <string name="controller_login_pin_title">Giriş PIN\'i</string>
+    <string name="controller_login_pin_hint">Konsolda görünen PIN\'i girin</string>
+    <string name="controller_login_pin_incorrect">Yanlış PIN, tekrar deneyin.</string>
+
+    <string name="controller_ended_title">Oturum sona erdi</string>
+    <string name="controller_failed_title">Başlatılamıyor</string>
+    <string name="controller_error_not_found">Bu konsol artık kayıtlı değil.</string>
+    <string name="controller_error_needs_repair">Geri yükleme sonrasında eşleştirme anahtarları eksik. Konsolu yeniden eşleştirin.</string>
+    <string name="controller_error_no_address">Bu konsol için bilinen bir adres yok. Önce tarama yapın.</string>
+    <string name="controller_error_start_failed">Oturum başlatılamadı.</string>
+
+    <string name="controller_quit_stopped">Durduruldu.</string>
+    <string name="controller_quit_refused">Konsol bağlantıyı reddetti.</string>
+    <string name="controller_quit_in_use">Konsolda Remote Play zaten kullanılıyor.</string>
+    <string name="controller_quit_crash">Konsol oturumu beklenmedik şekilde sonlandırdı.</string>
+    <string name="controller_quit_version">Konsolun sistem sürümü henüz desteklenmiyor. Lütfen uygulama güncellemesini bekleyin.</string>
+    <string name="controller_quit_unreachable">Konsola ulaşılamadı.</string>
+    <string name="controller_quit_disconnected">Konsol bağlantıyı kesti.</string>
+    <string name="controller_quit_shutdown">Konsol kapandı.</string>
+    <string name="controller_quit_regist_failed">Konsol hesabınıza giriş yapamadı. Konsolun bir hesaba giriş yaptığını, Remote Play\'in açık olduğunu ve uygulamanın aynı hesabı kullandığını kontrol edin.</string>
+    <string name="controller_quit_remote_play_off">Konsolda uzaktan bağlantı kapalı. Konsolda Ayarlar → Sistem → Uzaktan bağlantı bölümüne gidip Uzaktan bağlantıyı etkinleştir seçeneğini açın ve tekrar deneyin.</string>
+    <string name="controller_quit_unknown">Bilinmeyen neden.</string>
+
+    <!-- Yerleşim düzenleyici -->
+    <string name="editor_section_control">Seçili denetim</string>
+    <string name="editor_select_hint">Seçmek için bir denetime dokunun, taşımak için sürükleyin.</string>
+    <string name="editor_size">Boyut</string>
+    <string name="editor_opacity">Saydamlık</string>
+    <string name="editor_hide">Bu denetimi gizle</string>
+    <string name="editor_show">Bu denetimi göster</string>
+    <string name="editor_section_layout">Yerleşim</string>
+    <string name="editor_presets">Hazır yerleşimler</string>
+    <string name="editor_presets_text">Geçerli yerleşimi hazır bir yerleşimle değiştirin.</string>
+    <string name="editor_export">JSON olarak dışa aktar</string>
+    <string name="editor_export_subtitle">Yerleşimi panoya kopyalar</string>
+    <string name="editor_import">JSON içe aktar</string>
+    <string name="editor_import_subtitle">Yerleşimi panodan okur</string>
+    <string name="editor_close">Kapat</string>
+    <string name="editor_save">Kaydet</string>
+    <string name="editor_unsaved">Kaydedilmemiş değişiklikler</string>
+    <string name="editor_saved">Yerleşim kaydedildi.</string>
+    <string name="editor_import_failed">Panoda geçerli bir yerleşim yok.</string>
+    <string name="editor_imported">Yerleşim içe aktarıldı. Kalıcı olması için kaydedin.</string>
+    <string name="editor_exported">Yerleşim panoya kopyalandı.</string>
+    <string name="editor_panel_expand">Düzenleme panelini göster</string>
+    <string name="editor_panel_collapse">Düzenleme panelini gizle</string>
+    <string name="editor_panel_swap_side">Paneli diğer tarafa taşı</string>
+
+    <!-- 佈局清單頁（19 B2c） -->
+    <string name="layouts_title">Kumanda yerleşimleri</string>
+    <string name="layouts_hint">Düzenlemek için bir yerleşime dokunun. Yerleşik bir yerleşimi düzenlediğinizde değişiklikleriniz kopya olarak kaydedilir.</string>
+    <string name="layouts_tab_landscape">Yatay</string>
+    <string name="layouts_tab_portrait">Dikey</string>
+    <string name="layouts_builtin_tag">Yerleşik</string>
+    <string name="layouts_rename">Yeniden adlandır</string>
+    <string name="layouts_rename_title">Yerleşimi yeniden adlandır</string>
+    <string name="layouts_rename_hint">Bu ad, kumanda ekranındaki “Yerleşim” menüsünde görünür.</string>
+    <string name="layouts_rename_label">Ad</string>
+    <string name="layouts_delete">Sil</string>
+    <string name="layouts_delete_title">Bu yerleşim silinsin mi?</string>
+    <string name="layouts_delete_text">“%1$s” silinecek. Bu işlem geri alınamaz.</string>
+    <string name="controller_section_gamepad">Fiziksel kumanda</string>
+    <string name="controller_gamepad_none">Bağlı kumanda yok. Bluetooth ve USB kumandalar otomatik olarak iletilir.</string>
+    <string name="controller_gamepad_active">%1$s kullanılıyor. Ekran kumandasını göstermek için menüyü açın.</string>
+    <string name="controller_virtual_pad">Ekran kumandası</string>
+    <string name="controller_virtual_pad_subtitle">“Otomatik”, ekran kumandasını bu sayfada gösterir; yalnızca kumanda bağlıyken akışta gizler. “Her zaman” ikisinde de gösterir.</string>
+    <string name="controller_pad_auto">Otomatik</string>
+    <string name="controller_pad_always">Her zaman</string>
+    <string name="controller_pad_hidden">Gizli</string>
+    <string name="controller_gamepad_connected_hint">%1$s bağlandı. Oyunu bu telefonda görmek için akışa geçin.</string>
+    <string name="controller_pad_alpha">Ekran kumandası saydamlığı</string>
+    <string name="controller_confirm_end_title">Oturum bitirilsin mi?</string>
+    <string name="controller_confirm_end_text">Konsolla bağlantı kapatılacak.</string>
+    <string name="controller_mic_off">Kapalı. Açmak için dokunun</string>
+    <string name="controller_notice_mic_denied">Mikrofon izni reddedildi.</string>
+    <string name="controller_notice_mic_failed">Mikrofon başlatılamadı.</string>
+    <string name="controller_notice_mic_not_connected">Önce konsola bağlanın.</string>
+    <string name="controller_gamepad_mapping">Tuş eşlemesi</string>
+
+    <!-- Tuş eşlemesi sayfası -->
+    <string name="mapping_title">Tuş eşlemesi</string>
+    <string name="mapping_back">Geri</string>
+    <string name="mapping_section_devices">Kumandalar</string>
+    <string name="mapping_selected">Düzenleniyor</string>
+    <string name="mapping_empty_title">Bağlı kumanda yok</string>
+    <string name="mapping_empty_description">Bluetooth veya USB üzerinden bir kumanda bağlayın, sonra buraya dönün.</string>
+    <string name="mapping_section_test">Canlı test</string>
+    <string name="mapping_section_buttons">Tuşlar</string>
+    <string name="mapping_unbound">Atanmadı</string>
+    <string name="mapping_clear">Temizle</string>
+    <string name="mapping_section_combos">Kombinasyonlar</string>
+    <string name="mapping_combos_note">Tuş kombinasyonları sabittir. PS, dokunmatik yüzey veya MIC\'e tek tuşla ulaşmak için yukarıdaki “Tuşlar” bölümünden atayın.</string>
+    <string name="mapping_section_axes">Çubuklar</string>
+    <string name="mapping_invert">Ters çevir</string>
+    <string name="mapping_reset">Sıfırla</string>
+    <string name="mapping_save">Kaydet</string>
+    <string name="mapping_cancel">İptal</string>
+    <string name="mapping_capture_title">%1$s için tuş ata</string>
+    <string name="mapping_capture_text">Kumandada bir tuşa basın.</string>
+    <string name="mapping_saved">Eşleme bu kumanda için kaydedildi.</string>
+    <string name="mapping_reset_done">Varsayılan eşlemeye sıfırlandı. Kalıcı olması için kaydedin.</string>
+</resources>

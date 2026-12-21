@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Relaypad 圖示背景（方案 R3 亮底反轉）：亮橘實底，與遠端串流類目普遍的深藍底拉開距離。
+     色系與 Mecha 主題（#FF6A1A）同源，但獨立於 app 內主題，切主題不換品牌識別。 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:pathData="M0,0h108v108h-108z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="54"
+                android:startY="0"
+                android:endX="54"
+                android:endY="108">
+                <item android:offset="0" android:color="#FFFF9426" />
+                <item android:offset="1" android:color="#FFFF5A0A" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

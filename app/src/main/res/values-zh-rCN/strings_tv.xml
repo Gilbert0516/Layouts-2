@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tv_home_subtitle">选一台主机开始玩</string>
+    <string name="tv_home_add_host">添加主机</string>
+    <string name="tv_home_add_host_subtitle">用主机上显示的 PIN 码配对</string>
+    <string name="tv_home_empty_description">配对一台在同一个家庭网络里的主机，接上手柄就能开始串流。</string>
+    <string name="tv_home_need_gamepad">需要接上手柄才能串流，蓝牙或 USB 手柄都可以。</string>
+
+    <string name="tv_host_status_standby">待机</string>
+    <string name="tv_host_status_offline">离线</string>
+    <string name="tv_host_status_searching">搜索中…</string>
+    <string name="tv_host_playing">正在玩：%1$s</string>
+
+    <string name="tv_paywall_same_account">用同一个 Google 账号在手机上买过 Pro 的话，这里会自动解锁；没有解锁的话，按“恢复购买”。</string>
+    <string name="tv_settings_restore_subtitle">在手机上买过？在这台电视上恢复。</string>
+</resources>

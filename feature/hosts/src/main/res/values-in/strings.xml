@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Account ID 三條路徑 -->
+    <string name="hosts_account_existing">Akun tersimpan</string>
+    <string name="hosts_account_in_use">Sedang dipakai</string>
+    <string name="hosts_account_masked">%1$s••••••••</string>
+    <string name="hosts_account_paths">Dapatkan Account ID Anda</string>
+    <string name="hosts_account_recommended">Disarankan</string>
+    <string name="hosts_account_path_embedded_title">Masuk di dalam aplikasi</string>
+    <string name="hosts_account_path_embedded_desc">Masuk dengan kata sandi di halaman resmi, tanpa keluar dari aplikasi. Passkey tidak bisa dipakai di sini — pilih browser untuk itu.</string>
+    <string name="hosts_account_path_browser_title">Masuk lewat browser</string>
+    <string name="hosts_account_path_browser_desc">Membuka browser Anda, jadi passkey dan pengelola kata sandi bisa dipakai. Alamatnya diambil otomatis saat Anda kembali.</string>
+    <string name="hosts_account_path_online_id_title">Pakai Online ID Anda</string>
+    <string name="hosts_account_path_online_id_desc">Tanpa proses masuk. Hanya untuk penyandingan lokal; koneksi jarak jauh tetap butuh proses masuk nanti.</string>
+    <string name="hosts_account_login_notice">Halaman masuk itu milik pembuat konsol. Aplikasi ini tidak punya server dan tidak pernah melihat kata sandi Anda.</string>
+    <string name="hosts_account_try_other_path">Coba cara lain di bawah ini.</string>
+    <string name="hosts_account_reopen_login">Buka lagi halaman masuk</string>
+    <string name="hosts_account_relogin_notice">Login akun ini sudah kedaluwarsa. Masuk lagi untuk terus memakainya.</string>
+    <string name="hosts_account_back_to_paths">Pilih cara lain</string>
+    <string name="hosts_account_browser_steps">1. Ketuk tombol di bawah untuk membuka halaman masuk.\n2. Masuk ke akun Anda. Setelah itu browser berhenti di halaman kosong — itu wajar.\n3. Salin seluruh alamat dari bilah alamat.\n4. Kembali ke sini. Alamatnya diambil secara otomatis.</string>
+    <string name="hosts_account_redirect_label">Bentuk alamatnya seperti ini</string>
+    <string name="hosts_account_redirect_hint">Salin semuanya, termasuk bagian setelah code=. Halaman itu tidak menampilkan apa pun, jadi bilah alamat adalah satu-satunya tempat untuk mengambilnya.</string>
+    <string name="hosts_account_paste_manual">Kalau tidak terambil otomatis, tempelkan di sini</string>
+    <string name="hosts_account_open_browser">Buka halaman masuk</string>
+    <string name="hosts_account_paste_label">Alamat pengalihan</string>
+    <string name="hosts_account_paste_hint">https://…/redirect?code=…</string>
+    <string name="hosts_account_paste_from_clipboard">Tempel dari papan klip</string>
+    <string name="hosts_account_online_id_steps">Masukkan Online ID yang tampil di konsol. Data ini dicari lewat layanan publik.</string>
+    <string name="hosts_account_online_id_label">Online ID</string>
+    <string name="hosts_account_lookup">Cari</string>
+    <string name="hosts_account_online_id_limit">Online ID hanya berfungsi untuk penyandingan lokal pada konsol generasi ke-4 di bawah 8.0.</string>
+    <string name="hosts_account_error_no_code">Alamat itu tidak berisi kode masuk. Salin alamat pengalihan secara lengkap.</string>
+    <string name="hosts_account_error_login_page">Halaman masuk tidak bisa dimuat.</string>
+    <string name="hosts_account_error_network">Tidak ada jaringan. Periksa koneksi Anda lalu coba lagi.</string>
+    <string name="hosts_account_error_service">Layanan akun tidak merespons seperti yang diharapkan.</string>
+    <string name="hosts_account_error_expired">Kode masuk itu sudah kedaluwarsa. Buka lagi halaman masuk untuk mendapatkan kode baru.</string>
+    <string name="hosts_account_error_not_found">Tidak ada akun dengan Online ID tersebut.</string>
+    <string name="hosts_account_error_online_id_service">Pencarian Online ID sedang tidak merespons. Sebagai gantinya, masuk ke PlayStation Network.</string>
+    <string name="hosts_account_error_account_id_format">Itu bukan Account ID yang valid. Panjangnya 12 karakter dan biasanya diakhiri =.</string>
+    <string name="hosts_account_group_sign_in_title">Masuk ke PlayStation Network</string>
+    <string name="hosts_account_group_sign_in_desc">Mengambil Account ID Anda dan menjaga Anda tetap masuk, sehingga Anda juga bisa menyambung dari luar jaringan rumah.</string>
+    <string name="hosts_account_group_local_title">Hanya penyiapan lokal</string>
+    <string name="hosts_account_group_local_desc">Tanpa proses masuk. Cukup untuk menyandingkan di jaringan Anda sendiri; menyambung dari luar tetap butuh proses masuk nanti.</string>
+    <string name="hosts_account_advanced_show">Lanjutan</string>
+    <string name="hosts_account_advanced_hide">Sembunyikan lanjutan</string>
+    <string name="hosts_account_path_account_id_title">Masukkan Account ID</string>
+    <string name="hosts_account_path_account_id_desc">Ketik ID 12 karakter dari perangkat yang sudah masuk ke akun Anda. Tidak ada yang dikirim ke mana pun.</string>
+    <string name="hosts_account_account_id_steps">Buka aplikasi ini di perangkat yang sudah masuk, salin Account ID dari daftar akunnya, lalu ketik di sini.</string>
+    <string name="hosts_account_account_id_label">Account ID</string>
+    <string name="hosts_account_account_id_hint">12 karakter, biasanya diakhiri =</string>
+    <string name="hosts_account_account_id_use">Pakai ID ini</string>
+    <!-- Account ID 欄打進 Online ID 或 email 時的即時提示（docs/38 B1） -->
+    <string name="hosts_account_account_id_looks_online_id">Sepertinya itu Online ID, nama PlayStation Anda. Account ID adalah kode 12 karakter yang berbeda. Jika Anda tidak punya, masuk saja.</string>
+    <string name="hosts_account_account_id_looks_email">Sepertinya itu alamat email. Masuk ke PlayStation Network saja.</string>
+    <string name="hosts_account_account_id_sign_in_instead">Masuk saja</string>
+    <!-- 帳號步選擇器底下的出口：回首頁並打開「沒有主機」面板（docs/38 B2） -->
+    <string name="hosts_account_no_account_exit">Saya tidak punya akun atau konsol PlayStation</string>
+    <string name="hosts_account_web_error_http">Halaman masuk mengembalikan error (HTTP %1$d).</string>
+    <string name="hosts_account_web_error_ssl">Sertifikat keamanan halaman masuk tidak dipercaya perangkat ini, jadi halamannya tidak dibuka.</string>
+    <string name="hosts_account_web_error_blank">Halaman masuk termuat tetapi tetap kosong. Sebagian jaringan dan perangkat memblokirnya di sini.</string>
+    <string name="hosts_account_web_error_network">Halaman masuk tidak bisa dijangkau. Periksa koneksi Anda.</string>
+    <string name="hosts_account_web_error_renderer">Halaman masuk berhenti merespons dan harus dimuat ulang.</string>
+    <string name="hosts_account_web_retry">Coba lagi</string>
+    <string name="hosts_account_web_use_browser">Pakai browser saja</string>
+    <string name="hosts_accounts_relogin">Masuk lagi</string>
+
+    <!-- 探索、喚醒、配對 -->
+    <string name="hosts_discovery_failed">Pemindaian gagal. Pastikan Wi-Fi menyala.</string>
+    <string name="hosts_wake_sent">Sinyal bangun terkirim. Beri konsol beberapa detik.</string>
+    <string name="hosts_wake_failed">Tidak bisa mengirim paket bangun.</string>
+    <string name="hosts_pair_error_account">Tambahkan akun sebelum menyandingkan.</string>
+    <string name="hosts_pair_error_failed">Penyandingan gagal. Periksa kode penyandingan lalu coba lagi.</string>
+</resources>

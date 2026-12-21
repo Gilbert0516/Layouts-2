@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 冷啟動視窗底色：取三套主題底色（HUD #07090D、Mecha #0C0C0C、Sunset #100A1C）的視覺中位，
+         splash 退場到 Compose 首幀之間不論使用者選哪套，落差都最小（docs/14 §5.1） -->
+    <color name="window_background">#FF0B0A11</color>
+    <!-- 品牌橘（docs/14 §3）：只給 app 外部識別鏈用（icon、splash），app 內頁面一律用主題色 -->
+    <color name="brand">#FFFF7718</color>
+    <color name="ic_launcher_background">@color/brand</color>
+</resources>

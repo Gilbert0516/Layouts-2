@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 主機管理清單 -->
+    <string name="hosts_manage_title">Consolas</string>
+    <string name="hosts_manage_back">Atrás</string>
+    <string name="hosts_manage_unit">UNIDAD %1$02d</string>
+    <string name="hosts_manage_status_ready">Lista</string>
+    <string name="hosts_manage_status_rest">En reposo</string>
+    <string name="hosts_manage_status_offline">No está en esta red</string>
+    <string name="hosts_manage_wake">Encender</string>
+    <string name="hosts_manage_dismiss">Descartar</string>
+    <string name="hosts_manage_running_now">Jugando: %1$s</string>
+    <string name="hosts_manage_last_connected_at">Última conexión: %1$s</string>
+    <string name="hosts_manage_never_connected">Nunca conectada</string>
+    <string name="hosts_manage_empty_title">Todavía no hay consolas</string>
+    <string name="hosts_manage_empty_desc">Configura una consola una vez y se quedará en esta lista.</string>
+    <string name="hosts_manage_empty_action">Configurar una consola</string>
+    <string name="hosts_manage_add_another">Añadir otra consola</string>
+    <string name="hosts_manage_wake_no_address">Todavía no hay ninguna dirección de esta consola. Búscala primero.</string>
+
+    <!-- 主機詳情 -->
+    <string name="hosts_manage_detail_untitled">Consola</string>
+    <string name="hosts_manage_section_console">Consola</string>
+    <string name="hosts_manage_section_account">Cuenta</string>
+    <string name="hosts_manage_section_actions">Acciones</string>
+    <string name="hosts_manage_row_name">Nombre</string>
+    <string name="hosts_manage_row_generation">Generación</string>
+    <string name="hosts_manage_row_system">Versión del sistema</string>
+    <string name="hosts_manage_row_address">Dirección</string>
+    <string name="hosts_manage_row_paired">Emparejada</string>
+    <string name="hosts_manage_row_last_connected">Última conexión</string>
+    <string name="hosts_manage_generation_4">4.ª generación</string>
+    <string name="hosts_manage_generation_5">5.ª generación</string>
+    <string name="hosts_manage_value_unknown">Desconocido</string>
+    <string name="hosts_manage_value_never">Nunca</string>
+    <string name="hosts_manage_cancel">Cancelar</string>
+    <string name="hosts_manage_rename_title">Renombrar la consola</string>
+    <string name="hosts_manage_rename_desc">Este nombre solo se usa dentro de esta app.</string>
+    <string name="hosts_manage_rename_label">Nombre</string>
+    <string name="hosts_manage_rename_confirm">Guardar</string>
+    <string name="hosts_manage_account_none">Ninguna</string>
+    <string name="hosts_manage_account_title">Cuenta de la consola</string>
+    <string name="hosts_manage_account_desc">Elige la cuenta con la que está emparejada esta consola.</string>
+    <string name="hosts_manage_account_empty">Añade una cuenta en Ajustes → Cuentas</string>
+    <string name="hosts_manage_account_done">Listo</string>
+    <string name="hosts_manage_repair">Volver a emparejar</string>
+    <string name="hosts_manage_repair_notice">Faltan las claves de emparejamiento tras la restauración. Vuelve a emparejar.</string>
+    <string name="hosts_manage_forget">Olvidar esta consola</string>
+    <string name="hosts_manage_forget_title">¿Olvidar esta consola?</string>
+    <string name="hosts_manage_forget_desc">Tendrás que volver a emparejarla antes de la próxima sesión.</string>
+    <string name="hosts_manage_forget_confirm">Olvidar</string>
+
+    <!-- 帳號頁 -->
+    <string name="hosts_accounts_title">Cuentas</string>
+    <string name="hosts_accounts_back">Atrás</string>
+    <string name="hosts_accounts_empty_title">Todavía no hay cuentas</string>
+    <string name="hosts_accounts_empty_desc">Hace falta una cuenta para emparejar una consola y para conectarte desde fuera de tu red doméstica.</string>
+    <string name="hosts_accounts_add">Añadir cuenta</string>
+    <string name="hosts_accounts_cancel">Cancelar</string>
+    <string name="hosts_accounts_signed_in">Sesión iniciada</string>
+    <string name="hosts_accounts_online_id_only">Solo Online ID</string>
+    <string name="hosts_accounts_expired">%1$s · Sesión caducada</string>
+    <string name="hosts_accounts_needs_relogin">%1$s · Vuelve a iniciar sesión para la conexión remota</string>
+    <string name="hosts_accounts_remove">Quitar</string>
+    <string name="hosts_accounts_remove_title">¿Quitar esta cuenta?</string>
+    <string name="hosts_accounts_remove_desc">Las consolas vinculadas a ella seguirán funcionando en local, pero se quedarán sin cuenta hasta que elijas otra.</string>
+    <string name="hosts_accounts_remove_confirm">Quitar</string>
+    <string name="hosts_accounts_account_id_copy">Copiar</string>
+    <string name="hosts_accounts_account_id_copied">Account ID copiado</string>
+
+    <string name="hosts_psn_match_title">Consolas de tu cuenta</string>
+    <string name="hosts_psn_match_back">Atrás</string>
+    <string name="hosts_psn_match_subtitle">Elige qué consola de tu cuenta es la que ya está emparejada en este teléfono. La asociación se recuerda, así que cambiar el nombre de una consola o emparejar otra más adelante no la rompe.</string>
+    <plurals name="hosts_psn_match_auto">
+        <item quantity="one">Se asoció %1$d consola por nombre automáticamente.</item>
+        <item quantity="other">Se asociaron %1$d consolas por nombre automáticamente.</item>
+    </plurals>
+    <string name="hosts_psn_match_unbound">Sin asociar · toca para elegir</string>
+    <string name="hosts_psn_match_bound">Asociada a %1$s</string>
+    <string name="hosts_psn_match_disabled">La conexión remota está desactivada en la propia consola, así que la conexión fallará hasta que la actives allí.</string>
+    <string name="hosts_psn_match_pick_title">¿Qué consola emparejada es esta?</string>
+    <string name="hosts_psn_match_pick_desc">Elige la consola de este teléfono que le corresponde. La conexión remota necesita que la consola se haya emparejado aquí al menos una vez.</string>
+    <string name="hosts_psn_match_pick_empty">Todavía no se ha emparejado ninguna consola en este teléfono. Empareja una primero desde la pantalla de inicio.</string>
+    <string name="hosts_psn_match_current">Actual</string>
+    <string name="hosts_psn_match_choose">Elegir</string>
+    <string name="hosts_psn_match_unbind">Borrar esta asociación</string>
+    <string name="hosts_psn_match_cancel">Cancelar</string>
+    <string name="hosts_psn_match_none_title">No se encontró ninguna consola</string>
+    <string name="hosts_psn_match_none_desc">Esta cuenta no tiene ninguna consola que se pueda usar con la conexión remota. Comprueba que la conexión remota esté activada en la consola.</string>
+    <string name="hosts_psn_match_needs_relogin">Vuelve a iniciar sesión en tu cuenta para usarla con la conexión remota.</string>
+    <string name="hosts_psn_match_no_account">Añade una cuenta primero. Sirve tanto iniciar sesión dentro de la app como con el navegador; la búsqueda por Online ID no, porque la conexión remota necesita una sesión completa.</string>
+</resources>

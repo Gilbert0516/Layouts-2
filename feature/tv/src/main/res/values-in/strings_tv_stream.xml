@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tv_stream_pro_title">Buka streaming TV</string>
+    <string name="tv_stream_pro_body">Streaming di Android TV termasuk dalam Pro. Jika Anda sudah membeli Pro di ponsel dengan akun Google yang sama, Pro juga terbuka di sini.</string>
+    <string name="tv_stream_pro_action">Buka Pro</string>
+    <string name="tv_stream_back">Kembali</string>
+    <string name="tv_stream_gamepad_title">Sambungkan kontroler untuk mulai</string>
+    <string name="tv_stream_gamepad_body">Sandingkan kontroler dengan TV ini lewat Bluetooth, atau colokkan dengan kabel USB. Streaming dimulai sendiri setelah kontroler tersambung.</string>
+    <string name="tv_stream_gamepad_lost">Kontroler terputus. Sambungkan lagi untuk terus bermain.</string>
+    <string name="tv_stream_back_again">Tekan kembali sekali lagi untuk mengakhiri sesi</string>
+    <string name="tv_stream_panel_hint">Tekan OK di remote, atau tahan L1 + R1 + L3 + R3, untuk membuka panel cepat</string>
+    <string name="tv_stream_waking">Membangunkan konsol (percobaan ke-%1$d)</string>
+    <string name="tv_stream_waking_body">Konsol belum merespons. Sinyal bangun sudah dikirim, dan kami akan terus mencoba selama sekitar 30 detik.</string>
+    <string name="tv_stream_on">Aktif</string>
+    <string name="tv_stream_off">Nonaktif</string>
+</resources>

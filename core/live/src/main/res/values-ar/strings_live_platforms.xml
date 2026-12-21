@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        平台目錄的資格門檻與「去哪裡拿金鑰」的教程步驟（docs/28 §4.6、§6.3）。
+        key 名稱必須和 assets/live_platforms.json 的 requirementKey／guideStepKeys 一致（PlatformCatalogResourcesTest 會檢查）。
+        寫給沒用過推流軟體的人看：講在哪個選單拿到伺服器位址與串流金鑰。各平台改版快，選單名稱寫穩定的說法；
+        中日韓平台的介面只有當地語言，括號裡留原文選單名，翻譯時保留括號內原文不要譯。
+        2026-11-16 核實。
+    -->
+
+    <!-- Twitch -->
+    <string name="live_platform_req_twitch">لا تعرض Twitch مفتاح البث إلا بعد تفعيل المصادقة الثنائية.</string>
+    <string name="live_platform_guide_twitch_1">افتح twitch.tv في متصفح وسجّل الدخول. لا يعرض تطبيق Twitch المفتاح، لذا بدّل المتصفح على الهاتف إلى إصدار سطح المكتب.</string>
+    <string name="live_platform_guide_twitch_2">اضغط صورة ملفك الشخصي، ثم Creator Dashboard.</string>
+    <string name="live_platform_guide_twitch_3">في القائمة الجانبية، افتح Settings، ثم Stream.</string>
+    <string name="live_platform_guide_twitch_4">انسخ Primary Stream key والصقه هنا. الخادم مملوء مسبقًا.</string>
+    <string name="live_platform_guide_twitch_5">لا تشارك المفتاح مع أحد. وإذا تسرّب، فاضغط Reset في الصفحة نفسها والصق المفتاح الجديد.</string>
+
+    <!-- YouTube -->
+    <string name="live_platform_req_youtube">يجب توثيق قناتك برقم هاتف. وعند تفعيل البث المباشر أول مرة، قد يستغرق ذلك حتى 24 ساعة.</string>
+    <string name="live_platform_guide_youtube_1">افتح studio.youtube.com في متصفح وسجّل الدخول إلى قناتك.</string>
+    <string name="live_platform_guide_youtube_2">اضغط «إنشاء» (Create) في أعلى الصفحة، ثم «بدء بث مباشر» (Go live).</string>
+    <string name="live_platform_guide_youtube_3">إذا سألك YouTube كيف تريد بدء البث المباشر، فاختر برنامج البث (Stream).</string>
+    <string name="live_platform_guide_youtube_4">انسخ «مفتاح البث» (Stream key) والصقه هنا. الخادم مملوء مسبقًا.</string>
+
+    <!-- Kick -->
+    <string name="live_platform_guide_kick_1">افتح dashboard.kick.com/stream في متصفح وسجّل الدخول.</string>
+    <string name="live_platform_guide_kick_2">افتح قائمة Channel واختر Stream URL and Key.</string>
+    <string name="live_platform_guide_kick_3">انسخ Stream Key والصقه هنا. الخادم مملوء مسبقًا. وإذا عرضت Kick رابط Stream URL مختلفًا، فالصقه أيضًا.</string>
+    <string name="live_platform_guide_kick_4">اضبط عنوانًا وفئة على Kick قبل أن تبدأ البث المباشر، وإلا فقد لا يبدأ البث.</string>
+
+    <!-- TikTok -->
+    <string name="live_platform_req_tiktok">لا تمنح TikTok مفاتيح البث إلا لبعض الحسابات. يجب أن يكون عمرك 18 عامًا أو أكثر وأن يكون لديك عادةً 1000 متابع على الأقل، وحتى عندها ليس ذلك مضمونًا.</string>
+    <string name="live_platform_guide_tiktok_1">على حاسوب، افتح livecenter.tiktok.com/producer وسجّل الدخول.</string>
+    <string name="live_platform_guide_tiktok_2">انقر Go LIVE، وأضف عنوانًا واختر فئة.</string>
+    <string name="live_platform_guide_tiktok_3">احفظ. يظهر Server URL و Stream Key في إعدادات البث.</string>
+    <string name="live_platform_guide_tiktok_4">انسخهما كليهما هنا. تعطيك TikTok عادةً مفتاحًا جديدًا لكل بث مباشر، لذا تحقق منه في كل مرة.</string>
+
+    <!-- Facebook -->
+    <string name="live_platform_req_facebook">يجب أن يكون عمر ملفك الشخصي أو صفحتك 60 يومًا على الأقل، وأن يكون لديه 100 متابع على الأقل.</string>
+    <string name="live_platform_guide_facebook_1">على حاسوب، افتح facebook.com/live/create وسجّل الدخول.</string>
+    <string name="live_platform_guide_facebook_2">اختر برنامج البث (Streaming software) طريقةً لبدء البث المباشر.</string>
+    <string name="live_platform_guide_facebook_3">اختياري: في الإعدادات المتقدمة، فعّل مفتاح بث دائمًا (persistent stream key) حتى لا تحتاج إلى مفتاح جديد في كل مرة.</string>
+    <string name="live_platform_guide_facebook_4">انسخ Stream key والصقه هنا. الخادم مملوء مسبقًا. وإذا عرض Facebook رابط Stream URL مختلفًا، فالصقه أيضًا.</string>
+    <string name="live_platform_guide_facebook_5">عندما تظهر المعاينة على Facebook، اضغط Go live هناك أيضًا.</string>
+
+    <!-- Instagram -->
+    <string name="live_platform_req_instagram">يجب أن يكون حسابك عامًا وأن يكون لديه 1000 متابع على الأقل.</string>
+    <string name="live_platform_guide_instagram_1">على حاسوب، سجّل الدخول في instagram.com. مفاتيح البث موجودة في الموقع فقط، لا في التطبيق.</string>
+    <string name="live_platform_guide_instagram_2">انقر Create (+)، ثم Live.</string>
+    <string name="live_platform_guide_instagram_3">أضف عنوانًا واختر من يمكنه المشاهدة. يُبقي Practice البث خاصًا أثناء التجربة.</string>
+    <string name="live_platform_guide_instagram_4">انسخ Stream URL و Stream key هنا. يتغير المفتاح في كل مرة.</string>
+    <string name="live_platform_guide_instagram_5">ابدأ هنا أولًا، ثم اضغط Go live على Instagram. وللإنهاء، اضغط End live video على Instagram قبل أن توقف البث هنا.</string>
+
+    <!-- X -->
+    <string name="live_platform_req_x">البث إلى X من تطبيق آخر يتطلب اشتراك X Premium. لا يمكن للحسابات المحمية (الخاصة) البث المباشر.</string>
+    <string name="live_platform_guide_x_1">على حاسوب، افتح x.com/i/live-studio وسجّل الدخول.</string>
+    <string name="live_platform_guide_x_2">انتقل إلى قسم البث المباشر وأنشئ مصدر بث مباشر جديدًا. اختر RTMP.</string>
+    <string name="live_platform_guide_x_3">انسخ RTMP URL إلى خانة الخادم هنا، ومفتاح البث (stream key) إلى خانة المفتاح.</string>
+    <string name="live_platform_guide_x_4">ابدأ هنا أولًا، ثم ابدأ البث المباشر من الصفحة نفسها على X.</string>
+
+    <!-- Rumble -->
+    <string name="live_platform_guide_rumble_1">افتح rumble.com/live في متصفح وسجّل الدخول.</string>
+    <string name="live_platform_guide_rumble_2">اضغط أيقونة الكاميرا في أعلى الصفحة، ثم Go Live.</string>
+    <string name="live_platform_guide_rumble_3">املأ تفاصيل البث وأرسلها.</string>
+    <string name="live_platform_guide_rumble_4">افتح إعدادات برنامج البث (streamer configuration) وانسخ Stream URL و Stream key هنا.</string>
+    <string name="live_platform_guide_rumble_5">إذا كنت لا تريد مفتاحًا جديدًا في كل مرة، فأنشئ مفتاح بث ثابتًا (static stream key) من rumble.com/account/static-stream-key واستخدمه من بعدها.</string>
+
+    <!-- Telegram -->
+    <string name="live_platform_guide_telegram_1">افتح قناتك أو مجموعتك في Telegram. يجب أن تكون المالك أو مشرفًا.</string>
+    <string name="live_platform_guide_telegram_2">اضغط اسم القناة في الأعلى، ثم Live Stream. وفي المجموعة اسمه Video Chat.</string>
+    <string name="live_platform_guide_telegram_3">اختر Stream With…، ثم انسخ Server URL و Stream Key هنا.</string>
+    <string name="live_platform_guide_telegram_4">ابدأ هنا أولًا، ثم اضغط Start Streaming في Telegram.</string>
+
+    <!-- Bilibili -->
+    <string name="live_platform_req_bilibili">لا تسمح Bilibili بالبث المباشر من تطبيقات أخرى إلا للحسابات التي لديها 5000 متابع على الأقل وتوثيق بالاسم الحقيقي. أما الحسابات المسجّلة خارج البر الرئيسي للصين، فعليها أولًا أن تطلب من Bilibili صلاحية البث.</string>
+    <string name="live_platform_guide_bilibili_1">على حاسوب، سجّل الدخول في link.bilibili.com لفتح مركز البث المباشر (直播中心).</string>
+    <string name="live_platform_guide_bilibili_2">انتقل إلى غرفة البث الخاصة بي (我的直播间)، ثم إعدادات البث (开播设置).</string>
+    <string name="live_platform_guide_bilibili_3">اختر فئة (ألعاب الكونسول ضمن 单机游戏 › 主机游戏) واضغط بدء البث المباشر (开始直播). تحظر Bilibili بث بعض الألعاب، فراجع القائمة قبل أن تبدأ البث.</string>
+    <string name="live_platform_guide_bilibili_4">الخادم مملوء مسبقًا. انسخ مفتاح البث (串流密钥) والصقه هنا. وإذا كان عنوان الخادم (服务器地址) المعروض مختلفًا، فالصقه أيضًا. يتغير المفتاح في كل مرة تبدأ فيها.</string>
+    <string name="live_platform_guide_bilibili_5">إيقاف البث هنا لا يغلق غرفة البث المباشر. أنهِها على Bilibili أيضًا.</string>
+
+    <!-- 虎牙 -->
+    <string name="live_platform_req_huya">يجب أن تجتاز توثيق المذيعين في Huya أولًا.</string>
+    <string name="live_platform_guide_huya_1">سجّل الدخول في i.huya.com من متصفح.</string>
+    <string name="live_platform_guide_huya_2">افتح «أنا مذيع» (我是主播)، ثم إعدادات المذيع (主播设置).</string>
+    <string name="live_platform_guide_huya_3">اختر البث عن بُعد (远程推流) واحصل على عنوان البث.</string>
+    <string name="live_platform_guide_huya_4">انسخه هنا. وإذا حصلت على عنوان طويل واحد فقط، فالصقه كاملًا في خانة الخادم وسيُقسَّم لك.</string>
+    <string name="live_platform_guide_huya_5">أوقف أي VPN أولًا، وإلا فقد تحصل على خادم في منطقة خاطئة.</string>
+
+    <!-- 斗鱼 -->
+    <string name="live_platform_req_douyu">تحتاج إلى توثيق بالاسم الحقيقي على Douyu.</string>
+    <string name="live_platform_guide_douyu_1">سجّل الدخول في douyu.com وافتح صفحة البث المباشر في مركز صنّاع المحتوى.</string>
+    <string name="live_platform_guide_douyu_2">اضغط بدء البث المباشر (开始直播).</string>
+    <string name="live_platform_guide_douyu_3">انسخ عنوان RTMP ورمز البث (直播码) هنا. ابدأ البث خلال 5 دقائق تقريبًا، وإلا تنتهي صلاحية الرمز وتحتاج إلى رمز جديد.</string>
+    <string name="live_platform_guide_douyu_4">أوقف أي VPN أولًا، وإلا فقد تحصل على خادم في منطقة خاطئة.</string>
+
+    <!-- 视频号 -->
+    <string name="live_platform_req_wechat_channels">عليك أولًا تفعيل البث عبر برنامج (推流直播): حساب موثّق لديه 500 متابع على الأقل و10 فيديوهات عامة و3 بثوث مباشرة سابقة. ولا يمكن بث الألعاب التي ليس لها ترخيص نشر صيني (版号).</string>
+    <string name="live_platform_guide_wechat_channels_1">على حاسوب، افتح channels.weixin.qq.com وسجّل الدخول بمسح رمز QR باستخدام WeChat.</string>
+    <string name="live_platform_guide_wechat_channels_2">من القائمة الجانبية، افتح البث المباشر (直播)، ثم إدارة البث المباشر (直播管理).</string>
+    <string name="live_platform_guide_wechat_channels_3">املأ الفئة والغلاف والعنوان، ثم انقر إنشاء (创建).</string>
+    <string name="live_platform_guide_wechat_channels_4">انسخ عنوان البث (推流地址) ومفتاح البث (推流密钥) هنا. يعمل العنوان لمدة ساعتين، ويتوقف عن العمل بمجرد انتهاء البث.</string>
+    <string name="live_platform_guide_wechat_channels_5">للإنهاء، انقر أولًا إنهاء البث المباشر (结束直播) في صفحة الويب، ثم أوقف البث هنا.</string>
+
+    <!-- ツイキャス -->
+    <string name="live_platform_guide_twitcasting_1">سجّل الدخول في twitcasting.tv من متصفح.</string>
+    <string name="live_platform_guide_twitcasting_2">انتقل إلى البث (配信する)، ثم البث عبر الأدوات (ツール配信).</string>
+    <string name="live_platform_guide_twitcasting_3">افتح إعدادات الأدوات (ツールとの連携設定)، وانتقل إلى تبويب الخادم / مفتاح البث (サーバー/ストリームキー)، ثم انسخ عنوان URL ومفتاح البث (ストリームキー) هنا.</string>
+    <string name="live_platform_guide_twitcasting_4">يتغير العنوان عندما تغيّر إعداد الجودة هناك، لذا انسخه مرة أخرى بعد أي تغيير.</string>
+
+    <!-- ニコニコ生放送 -->
+    <string name="live_platform_req_niconico">تستطيع معظم الحسابات البث المباشر بدقة تصل إلى 720p. أما 1080p فمتاح لبعض الحسابات فقط.</string>
+    <string name="live_platform_guide_niconico_1">سجّل الدخول في live.nicovideo.jp وأنشئ برنامجًا (番組).</string>
+    <string name="live_platform_guide_niconico_2">يظهر رابط البث ومفتاح البث أسفل المشغّل.</string>
+    <string name="live_platform_guide_niconico_3">انسخهما كليهما هنا. وإذا تسرّبا، فاستخدم إعادة الإصدار (再発行) للحصول على جديدين.</string>
+    <string name="live_platform_guide_niconico_4">ابدأ البث من هنا. وبعد ظهور الصورة، ارجع إلى المتصفح واضغط بدء البرنامج (番組開始).</string>
+
+    <!-- SOOP -->
+    <string name="live_platform_guide_soop_1">سجّل الدخول في dashboard.sooplive.com من متصفح.</string>
+    <string name="live_platform_guide_soop_2">افتح إعدادات البث من جهاز خارجي (외부장치 방송 설정). ستجد إعدادات الترميز (인코더 설정) قرب أسفل الصفحة.</string>
+    <string name="live_platform_guide_soop_3">انسخ اسم البث (스트림 이름) والصقه هنا، فهو مفتاح البث الخاص بك. الخادم مملوء مسبقًا. وإذا كان رابط الخادم (서버 URL) المعروض مختلفًا، فالصقه أيضًا.</string>
+
+    <!-- CHZZK -->
+    <string name="live_platform_req_chzzk">تحتاج إلى حساب Naver، ولا يمكن للقاصرين البث المباشر على CHZZK.</string>
+    <string name="live_platform_guide_chzzk_1">سجّل الدخول في studio.chzzk.naver.com بحساب Naver.</string>
+    <string name="live_platform_guide_chzzk_2">من القائمة الجانبية، افتح إدارة البث (방송 관리)، ثم الإعدادات (설정).</string>
+    <string name="live_platform_guide_chzzk_3">في إعدادات البث (스트림 설정)، اضغط عرض مفتاح البث (스트림 키 보기) وانسخ المفتاح هنا. الخادم مملوء مسبقًا. وإذا عرضت CHZZK شيئًا مختلفًا، فالصقه أيضًا.</string>
+    <string name="live_platform_guide_chzzk_4">بعد اتصال البث، اضغط بدء البث (방송 시작) في CHZZK Studio.</string>
+
+    <!-- VK Video Live -->
+    <string name="live_platform_req_vk_live">تحتاج إلى VK ID ببريد إلكتروني مؤكَّد وقناة مُعدّة.</string>
+    <string name="live_platform_guide_vk_live_1">سجّل الدخول في live.vkvideo.ru باستخدام VK ID.</string>
+    <string name="live_platform_guide_vk_live_2">اضغط صورتك الرمزية، ثم الاستوديو (Студия).</string>
+    <string name="live_platform_guide_vk_live_3">افتح المفاتيح والأدوات (Ключи и виджеты).</string>
+    <string name="live_platform_guide_vk_live_4">انسخ عنوان الخادم ومفتاح البث هنا.</string>
+
+    <!-- Restream -->
+    <string name="live_platform_guide_restream_1">سجّل الدخول في app.restream.io واربط المنصات التي تريد البث المباشر عليها.</string>
+    <string name="live_platform_guide_restream_2">ابدأ بثًا جديدًا واختر البث باستخدام برنامج ترميز (RTMP).</string>
+    <string name="live_platform_guide_restream_3">انسخ مفتاح البث هنا. الخادم مملوء مسبقًا.</string>
+    <string name="live_platform_guide_restream_4">يمرّر Restream بثك إلى كل منصة ربطتها، فلا يرفع هاتفك إلا مرة واحدة.</string>
+
+    <!-- Castr -->
+    <string name="live_platform_req_castr">لدى Castr فترة تجريبية مجانية، ثم تحتاج إلى خطة مدفوعة.</string>
+    <string name="live_platform_guide_castr_1">سجّل الدخول في castr.com وافتح لوحة التحكم.</string>
+    <string name="live_platform_guide_castr_2">افتح بثك أو أنشئ واحدًا، وانتقل إلى إعداد مصدر البث.</string>
+    <string name="live_platform_guide_castr_3">انسخ عنوان الخادم ومفتاح البث هنا.</string>
+    <string name="live_platform_guide_castr_4">أضف المنصات التي تريدها في Castr، وهو يمرّر بثك إليها جميعًا.</string>
+
+    <!-- 自訂 -->
+    <string name="live_platform_guide_custom_1">في إعدادات البث لدى منصتك، ابحث عن عنوان الخادم (يبدأ بـ rtmp:// أو rtmps://) ومفتاح البث. وغالبًا تجدهما في الجزء الخاص بالبث عبر OBS.</string>
+    <string name="live_platform_guide_custom_2">الصق الخادم والمفتاح. وإذا كان لديك عنوان طويل واحد في آخره المفتاح، فالصقه كاملًا وسيُقسَّم لك.</string>
+    <string name="live_platform_guide_custom_3">إذا كانت المنصة توفّر rtmps://، فاستخدمه حتى لا يُرسَل مفتاحك نصًا غير مشفّر.</string>
+
+    <!--
+        推流錯誤翻成人話（docs/28 §4.6 錯誤頁），每種 PublishError 一條；鍵名對應見 PublishErrorAdvice。
+        動作按鈕的字也在這裡（live_error_action_*）。
+    -->
+    <string name="live_error_bad_url">لا يبدو عنوان الخادم هذا صحيحًا. يجب أن يبدأ بـ rtmp:// أو rtmps://.</string>
+    <string name="live_error_dns">تعذّر العثور على ذلك الخادم. تحقق من العنوان ومن اتصالك بالإنترنت.</string>
+    <string name="live_error_connect_timeout">لم يستجب الخادم. تحقق من اتصالك وحاول مرة أخرى.</string>
+    <string name="live_error_tls">تعذّر إنشاء اتصال آمن. تحقق من عنوان الخادم وتأكد من صحة تاريخ هاتفك ووقته.</string>
+    <string name="live_error_handshake">رفض الخادم الاتصال. على الأرجح أن عنوان الخادم خاطئ.</string>
+    <string name="live_error_rejected">لم تقبل المنصة مفتاح البث. ربما يكون خاطئًا أو منتهي الصلاحية، أو أن حسابك لا يستطيع البث المباشر بعد.</string>
+    <string name="live_error_network_lost">انقطع الاتصال بالمنصة.</string>
+    <string name="live_error_closed_by_server">أنهت المنصة البث المباشر. ربما أُوقف من هناك، أو أن المفتاح نفسه مستخدم في بث مباشر آخر.</string>
+    <string name="live_error_missing_key">لا يوجد مفتاح بث محفوظ لهذه الوجهة. الصقه مرة أخرى لبدء البث المباشر.</string>
+    <string name="live_error_unknown">حدث خطأ ما أثناء البث المباشر.</string>
+
+    <string name="live_error_action_repaste_key">الصق المفتاح مرة أخرى</string>
+    <string name="live_error_action_edit_server">أصلح عنوان الخادم</string>
+    <string name="live_error_action_check_network">تحقق من الاتصال</string>
+    <string name="live_error_action_see_requirements">عرض الشروط</string>
+    <string name="live_error_action_retry">حاول مرة أخرى</string>
+</resources>

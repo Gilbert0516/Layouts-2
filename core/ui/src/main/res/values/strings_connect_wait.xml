@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 等待面板（ConnectWaitPanel）：免 PIN 註冊與遠端連線共用，docs/16 §9 -->
+    <!-- 提示 wake_settings 的兩個設定名要與 feature-stream 的 stream_remote_fail_host_offline 逐字一致 -->
+    <string name="rp_connect_wait_estimate">Usually takes 20–40 seconds</string>
+    <string name="rp_connect_wait_details_show">Show details</string>
+    <string name="rp_connect_wait_details_hide">Hide details</string>
+    <string name="rp_connect_wait_details_empty">Nothing recorded yet.</string>
+    <string name="rp_connect_wait_tip_label">Tip</string>
+    <string name="rp_connect_wait_tip_setup_once">You only set this up once. After that, just press Play on the home screen.</string>
+    <string name="rp_connect_wait_tip_psn_wait">Most of this wait is PlayStation Network passing the request to your console. Nothing is stuck.</string>
+    <string name="rp_connect_wait_tip_same_wifi">On the same Wi-Fi as the console, Play connects within a few seconds.</string>
+    <string name="rp_connect_wait_tip_wake_settings">To wake the console while you are away, turn on “Stay connected to the internet” and “Enable turning on the console from the network” in its power settings.</string>
+    <string name="rp_connect_wait_tip_5ghz">5 GHz Wi-Fi on the phone and a cable on the console give the smoothest picture.</string>
+    <string name="rp_connect_wait_tip_mobile_data">Mobile data works too and uses roughly 2 to 6 GB per hour. Settings, Mobile data can drop the stream to 720p.</string>
+</resources>

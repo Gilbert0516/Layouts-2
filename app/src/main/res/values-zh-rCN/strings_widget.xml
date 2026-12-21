@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_quick_wake_title">唤醒 %1$s</string>
+    <string name="home_quick_wake_hint">主机在待机。先唤醒，醒来后这个按钮会换成串流。</string>
+    <string name="home_quick_wake_sending">正在发出唤醒包…</string>
+    <string name="home_quick_wake_sent">已发出唤醒包，请等主机几秒。</string>
+    <string name="home_quick_wake_failed">唤醒包发不出去，点一下重试。</string>
+
+    <string name="widget_name">主机快捷方式</string>
+    <string name="widget_description">唤醒已配对的主机，或直接进入控制器模式。</string>
+    <string name="widget_action_wake">唤醒</string>
+    <string name="widget_action_connect">连接</string>
+    <string name="widget_status_sending">发送中…</string>
+    <string name="widget_status_sent">已发出唤醒</string>
+    <string name="widget_status_failed">唤醒失败</string>
+    <string name="widget_status_no_address">没有已知地址</string>
+    <string name="widget_host_removed">主机已移除</string>
+    <string name="widget_host_removed_hint">点一下重新设置</string>
+    <string name="widget_not_configured">还没选主机</string>
+    <string name="widget_not_configured_hint">点一下选一台</string>
+    <string name="widget_preview_name">客厅</string>
+
+    <string name="widget_config_title">选择主机</string>
+    <string name="widget_config_subtitle">小组件会唤醒并连接这台主机。</string>
+    <string name="widget_config_empty_title">还没有已配对的主机</string>
+    <string name="widget_config_empty_description">先在 app 里配对一台主机，再回来添加小组件。</string>
+    <string name="widget_config_open_app">打开 app</string>
+</resources>

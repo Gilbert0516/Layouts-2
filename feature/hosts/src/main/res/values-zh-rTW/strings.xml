@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Account ID 三條路徑 -->
+    <string name="hosts_account_existing">已儲存的帳號</string>
+    <string name="hosts_account_in_use">使用中</string>
+    <string name="hosts_account_masked">%1$s••••••••</string>
+    <string name="hosts_account_paths">取得你的 Account ID</string>
+    <string name="hosts_account_recommended">建議</string>
+    <string name="hosts_account_path_embedded_title">在 app 內登入</string>
+    <string name="hosts_account_path_embedded_desc">不離開 app，在官方頁面用密碼登入。這裡無法使用 passkey，要用 passkey 請選瀏覽器。</string>
+    <string name="hosts_account_path_browser_title">用瀏覽器登入</string>
+    <string name="hosts_account_path_browser_desc">開啟你的瀏覽器，passkey 與密碼管理工具都能用。回到 app 後會自動抓到網址。</string>
+    <string name="hosts_account_path_online_id_title">使用 Online ID</string>
+    <string name="hosts_account_path_online_id_desc">不用登入。只能本地配對；之後要用遠端連線再登入。</string>
+    <string name="hosts_account_login_notice">登入頁是主機製造商的。這個 app 沒有伺服器，也看不到你的密碼。</string>
+    <string name="hosts_account_try_other_path">試試下面的其他方式。</string>
+    <string name="hosts_account_reopen_login">重新開啟登入頁</string>
+    <string name="hosts_account_relogin_notice">這個帳號的登入已經過期。重新登入一次就能繼續使用。</string>
+    <string name="hosts_account_back_to_paths">改用其他方式</string>
+    <string name="hosts_account_browser_steps">1. 點下方按鈕開啟登入頁。\n2. 登入後瀏覽器會停在一張空白頁，這是正常的。\n3. 從網址列複製整段網址。\n4. 回到這裡，網址會自動帶入。</string>
+    <string name="hosts_account_redirect_label">網址長這樣</string>
+    <string name="hosts_account_redirect_hint">請連同 code= 後面的部分整段複製。那一頁不會顯示任何內容，網址列是唯一拿得到的地方。</string>
+    <string name="hosts_account_paste_manual">如果沒有自動帶入，貼在這裡</string>
+    <string name="hosts_account_open_browser">開啟登入頁</string>
+    <string name="hosts_account_paste_label">跳轉網址</string>
+    <string name="hosts_account_paste_hint">https://…/redirect?code=…</string>
+    <string name="hosts_account_paste_from_clipboard">從剪貼簿貼上</string>
+    <string name="hosts_account_online_id_steps">輸入主機上顯示的 Online ID，會透過公開服務查詢。</string>
+    <string name="hosts_account_online_id_label">Online ID</string>
+    <string name="hosts_account_lookup">查詢</string>
+    <string name="hosts_account_online_id_limit">Online ID 只適用於 8.0 以下的第四代主機本地配對。</string>
+    <string name="hosts_account_error_no_code">這個網址裡沒有登入碼。請複製完整的跳轉網址。</string>
+    <string name="hosts_account_error_login_page">登入頁無法載入。</string>
+    <string name="hosts_account_error_network">沒有網路。檢查連線後再試一次。</string>
+    <string name="hosts_account_error_service">帳號服務沒有正常回應。</string>
+    <string name="hosts_account_error_expired">這組登入碼已經過期。重新開啟登入頁取一組新的。</string>
+    <string name="hosts_account_error_not_found">找不到這個 Online ID 的帳號。</string>
+    <string name="hosts_account_error_online_id_service">Online ID 查詢目前沒有回應，請改用登入 PlayStation Network。</string>
+    <string name="hosts_account_error_account_id_format">這不是有效的 Account ID。它有 12 個字元，通常以 = 結尾。</string>
+    <string name="hosts_account_group_sign_in_title">登入 PlayStation Network</string>
+    <string name="hosts_account_group_sign_in_desc">取得你的 Account ID 並保持登入，之後在家以外的網路也能連線。</string>
+    <string name="hosts_account_group_local_title">只做本地設定</string>
+    <string name="hosts_account_group_local_desc">不登入。在自家網路配對就夠用；之後要從外面連線再登入。</string>
+    <string name="hosts_account_advanced_show">進階</string>
+    <string name="hosts_account_advanced_hide">收起進階</string>
+    <string name="hosts_account_path_account_id_title">輸入 Account ID</string>
+    <string name="hosts_account_path_account_id_desc">從已經登入的裝置抄下 12 個字元的 ID 輸入。不會傳送到任何地方。</string>
+    <string name="hosts_account_account_id_steps">在已經登入的裝置上開啟這個 app，從帳號清單複製 Account ID，再輸入到這裡。</string>
+    <string name="hosts_account_account_id_label">Account ID</string>
+    <string name="hosts_account_account_id_hint">12 個字元，通常以 = 結尾</string>
+    <string name="hosts_account_account_id_use">使用這個 ID</string>
+    <!-- Account ID 欄打進 Online ID 或 email 時的即時提示（docs/38 B1） -->
+    <string name="hosts_account_account_id_looks_online_id">這看起來是 Online ID，也就是你的 PlayStation 名稱。Account ID 是另一組 12 個字元的代碼；沒有的話請改用登入。</string>
+    <string name="hosts_account_account_id_looks_email">這看起來是電子郵件地址。請改用登入 PlayStation Network。</string>
+    <string name="hosts_account_account_id_sign_in_instead">改用登入</string>
+    <!-- 帳號步選擇器底下的出口：回首頁並打開「沒有主機」面板（docs/38 B2） -->
+    <string name="hosts_account_no_account_exit">我沒有 PlayStation 帳號或主機</string>
+    <string name="hosts_account_web_error_http">登入頁回傳了錯誤（HTTP %1$d）。</string>
+    <string name="hosts_account_web_error_ssl">登入頁的安全憑證不受這台裝置信任，所以沒有開啟。</string>
+    <string name="hosts_account_web_error_blank">登入頁載入了但一片空白。有些網路和裝置會在這裡擋住它。</string>
+    <string name="hosts_account_web_error_network">連不上登入頁，請檢查網路。</string>
+    <string name="hosts_account_web_error_renderer">登入頁停止回應，已重新載入。</string>
+    <string name="hosts_account_web_retry">再試一次</string>
+    <string name="hosts_account_web_use_browser">改用瀏覽器登入</string>
+    <string name="hosts_accounts_relogin">重新登入</string>
+
+    <!-- 探索、喚醒、配對 -->
+    <string name="hosts_discovery_failed">掃描失敗。確認 Wi‑Fi 已開啟。</string>
+    <string name="hosts_wake_sent">喚醒封包已送出，給主機幾秒鐘。</string>
+    <string name="hosts_wake_failed">無法送出喚醒封包。</string>
+    <string name="hosts_pair_error_account">配對前先新增帳號。</string>
+    <string name="hosts_pair_error_failed">配對失敗。檢查配對碼後再試一次。</string>
+</resources>

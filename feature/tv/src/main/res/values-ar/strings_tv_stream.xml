@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tv_stream_pro_title">فتح البث على التلفزيون</string>
+    <string name="tv_stream_pro_body">البث على Android TV جزء من Pro. إذا كنت قد اشتريت Pro على هاتفك بحساب Google نفسه، فسيُفتح هنا أيضًا.</string>
+    <string name="tv_stream_pro_action">فتح Pro</string>
+    <string name="tv_stream_back">رجوع</string>
+    <string name="tv_stream_gamepad_title">وصّل يد تحكم للبدء</string>
+    <string name="tv_stream_gamepad_body">أقرِن يد تحكم بهذا التلفزيون عبر Bluetooth، أو وصّلها بكابل USB. يبدأ البث تلقائيًا بمجرد اتصالها.</string>
+    <string name="tv_stream_gamepad_lost">انقطع اتصال يد التحكم. أعد توصيلها لمواصلة اللعب.</string>
+    <string name="tv_stream_back_again">اضغط رجوع مرة أخرى لإنهاء الجلسة</string>
+    <string name="tv_stream_panel_hint">اضغط زر التأكيد في جهاز التحكم عن بُعد، أو اضغط مطوّلًا على L1 + R1 + L3 + R3، لفتح اللوحة السريعة</string>
+    <string name="tv_stream_waking">جارٍ إيقاظ جهاز الألعاب (المحاولة %1$d)</string>
+    <string name="tv_stream_waking_body">لا يستجيب جهاز الألعاب بعد. أُرسلت إشارة إيقاظ، وسنواصل المحاولة لنحو 30 ثانية.</string>
+    <string name="tv_stream_on">تشغيل</string>
+    <string name="tv_stream_off">إيقاف</string>
+</resources>

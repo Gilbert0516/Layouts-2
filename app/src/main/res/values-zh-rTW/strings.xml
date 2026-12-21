@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="host_state_ready">就緒</string>
+    <string name="console_generation_4">第四代</string>
+    <string name="console_generation_5">第五代</string>
+
+
+    <string name="action_controller_mode">控制器</string>
+    <string name="action_stream_mode">串流</string>
+    <string name="action_ok">確定</string>
+
+
+
+    <!-- 首頁 -->
+    <string name="home_subtitle">// Lobby</string>
+    <string name="home_section_hosts">主機</string>
+    <string name="home_notice_dismiss">不再顯示</string>
+    <string name="device_warning_body">這支手機串流可能會吃力：%1$s。仍然可以試試看，720p / 30 fps 是最保險的設定。</string>
+    <string name="device_warning_reason_separator">、</string>
+    <string name="device_warning_reason_ram">記憶體不到 4 GB</string>
+    <string name="device_warning_reason_low_ram">系統標記為低記憶體裝置</string>
+    <string name="device_warning_reason_decoder">沒有硬體影片解碼器</string>
+    <string name="home_section_modes">開始</string>
+    <string name="home_section_doctor">連線</string>
+    <string name="home_empty_title">還沒有主機</string>
+    <string name="home_empty_description">Relaypad 玩的是你自己的 PS5 或 PS4，本身不含遊戲，也不是雲端遊戲。</string>
+    <string name="home_empty_action">設定主機</string>
+    <string name="home_add_host">新增另一台主機</string>
+    <string name="home_manage_hosts">管理</string>
+    <string name="home_host_paired">已配對</string>
+    <string name="home_host_never_connected">尚未連線過</string>
+    <string name="home_host_status_lan_ready">在這個網路 · 已開機</string>
+    <string name="home_host_status_lan_standby">在這個網路 · 待機中</string>
+    <string name="home_host_status_searching">正在尋找…</string>
+    <string name="home_host_status_away">不在這個網路</string>
+    <string name="home_host_status_offline">離線</string>
+    <string name="home_host_running_app">正在玩：%1$s</string>
+    <string name="home_play_searching">正在尋找主機…</string>
+    <string name="home_play_waking">正在喚醒…</string>
+    <string name="home_play_cancel">取消</string>
+    <string name="home_mode_stream">串流</string>
+    <string name="home_mode_remote">遠端</string>
+    <string name="home_mode_pad">手柄</string>
+    <string name="home_start_stream">開始串流</string>
+    <string name="home_start_remote">遠端遊玩</string>
+    <string name="home_start_pad">當手柄用</string>
+    <string name="home_hint_stream_ready">走這個網路串流，延遲最低</string>
+    <string name="home_hint_standby_wake">主機在待機，會先把它喚醒。</string>
+    <string name="home_hint_stream_away">這個網路上找不到主機。人不在家的話，請選遠端。</string>
+    <string name="home_hint_remote_fallback">這個網路上找不到主機，已經切到遠端。按一下開始連線。</string>
+    <string name="home_hint_pad_away">手柄模式需要手機和主機在同一個網路上</string>
+    <string name="home_controller_subtitle">把這支手機當手柄</string>
+    <string name="home_doctor_title">連線醫生</string>
+    <string name="home_doctor_description">檢查你的網路和主機。</string>
+    <string name="home_doctor_action">檢測</string>
+    <string name="home_footer_unofficial">非官方 app，與主機製造商無關。</string>
+    <string name="action_settings">設定</string>
+    <string name="action_back">返回</string>
+
+    <!-- 設定 -->
+    <string name="settings_title">設定</string>
+    <string name="settings_section_consoles">主機</string>
+    <string name="settings_row_hosts">主機</string>
+    <string name="settings_row_hosts_subtitle">改名、喚醒、重新配對或移除</string>
+    <string name="settings_row_accounts">帳號</string>
+    <string name="settings_row_accounts_subtitle">配對用的登入帳號</string>
+    <string name="settings_section_stream">串流</string>
+    <string name="settings_section_pad">手柄</string>
+    <string name="settings_section_network">網路</string>
+    <string name="settings_section_privacy">隱私</string>
+    <string name="settings_section_appearance">外觀</string>
+    <string name="settings_section_about">關於</string>
+    <string name="settings_row_quality">畫質</string>
+    <string name="settings_row_layouts">手柄佈局</string>
+    <string name="settings_row_layouts_subtitle">編輯、改名或刪除螢幕手柄佈局</string>
+    <string name="settings_row_remote">遠端連線</string>
+    <string name="settings_row_doctor">連線醫生</string>
+    <string name="settings_row_doctor_subtitle">一鍵檢查網路與主機</string>
+    <string name="settings_row_port_forward">路由器埠轉發</string>
+    <string name="settings_row_port_forward_subtitle">在路由器上映射或移除主機的埠</string>
+    <string name="settings_row_port_guessing">遠端連線的埠猜測</string>
+    <string name="settings_row_port_guessing_subtitle">在熱點與嚴格的網路上有幫助。會多開很多 socket，連線沒失敗過就先關著。</string>
+    <string name="settings_row_analytics">使用統計</string>
+    <string name="settings_row_analytics_subtitle">只有匿名事件，不含帳號與網路資訊。</string>
+    <string name="settings_row_theme">主題</string>
+    <string name="settings_row_version">版本</string>
+    <string name="settings_row_licenses">開源授權</string>
+
+    <!-- 外觀 -->
+    <string name="appearance_title">外觀</string>
+    <string name="theme_hud_name">競技 HUD</string>
+    <string name="theme_hud_description">冷色深底、切角面板、藍色發光。</string>
+    <string name="theme_mecha_name">機甲工業</string>
+    <string name="theme_mecha_description">碳纖面板、實邊、橘色與警示黃。</string>
+    <string name="theme_sunset_name">日落大道</string>
+    <string name="theme_sunset_description">深紫底色、日落天空、洋紅與青色霓虹。</string>
+    <string name="theme_preview_host">客廳</string>
+
+    <!-- Lab -->
+
+    <string name="home_remote_subtitle">從家用網路以外的地方遊玩</string>
+    <string name="home_remote_disabled">暫時停用</string>
+    <string name="home_remote_host_off">主機尚未開啟遠端遊玩</string>
+    <string name="home_remote_local_auto">主機就在這個網路上，會直接用區網串流</string>
+    <string name="home_remote_local_hint">主機就在這個網路上，用串流更快</string>
+    <string name="home_remote_needs_match">需要先對應主機，點一下開始設定。</string>
+    <string name="settings_row_remote_subtitle">對應主機後即可從任何地方連線</string>
+    <string name="settings_row_remote_prefer_local">在家自動改走區網</string>
+    <string name="settings_row_remote_prefer_local_subtitle">主機和手機在同一個網路時，遠端連線會直接改用區網串流。關閉後一律經由 PSN 連線。</string>
+
+    <!-- 直播助手（docs/28 §4.3）：設定頁的目的地管理入口。19 語等直播功能做完一次補（docs/28 §15.2） -->
+    <string name="settings_section_live">直播</string>
+    <string name="settings_row_live_destinations">直播目的地</string>
+    <string name="settings_row_live_destinations_subtitle">已儲存的平台與串流金鑰</string>
+    <string name="settings_row_live_scene">畫面設定</string>
+    <string name="settings_row_live_scene_subtitle">版面、鏡頭與浮水印</string>
+    <!-- 應用內更新（docs/38 A2）：flexible 更新下載完，畫面底部的重新啟動橫條 -->
+    <string name="update_ready_title">更新已下載</string>
+    <string name="update_ready_action">重新啟動</string>
+    <!-- 付費牆（docs/38 A4）：Play 在這個地區或裝置不能付款時，價格區與購買失敗提示共用 -->
+    <string name="pro_billing_unavailable">你所在的地區或這台裝置無法購買。</string>
+</resources>

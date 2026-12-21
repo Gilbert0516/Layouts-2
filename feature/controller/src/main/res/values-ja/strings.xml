@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- コントローラーページ -->
+    <string name="controller_title">コントローラー</string>
+    <string name="controller_menu">メニュー</string>
+    <string name="controller_hold_to_exit">長押しで終了</string>
+    <string name="controller_hud_battery">バッテリー %1$d%%</string>
+    <string name="controller_close_menu">閉じる</string>
+    <string name="controller_exit">終了</string>
+    <string name="controller_open_doctor">接続診断</string>
+    <string name="controller_ok">OK</string>
+    <string name="controller_cancel">キャンセル</string>
+    <string name="controller_retry">再試行</string>
+    <string name="controller_unlock">ロック解除</string>
+
+    <string name="controller_phase_loading">読み込み中</string>
+    <string name="controller_phase_connecting">接続中</string>
+    <string name="controller_phase_waking">起動 %1$d回目</string>
+    <string name="controller_phase_connected">接続済み</string>
+    <string name="controller_phase_ended">終了</string>
+    <string name="controller_phase_failed">失敗</string>
+
+    <string name="controller_section_layout">レイアウト</string>
+    <string name="controller_remote_layout">リモコンレイアウト</string>
+    <string name="controller_remote_layout_subtitle">動画アプリ向けの大きなキー</string>
+    <string name="controller_layout_current">使用中</string>
+    <string name="controller_layout_remote_note">リモコンレイアウトを使用中です。オフにすると他のレイアウトを選べます。</string>
+    <string name="controller_edit_layout">レイアウトを編集</string>
+
+    <string name="controller_section_input">入力</string>
+    <string name="controller_gyro">モーションセンサー</string>
+    <string name="controller_gyro_subtitle">ジャイロと加速度センサーを送ります</string>
+    <string name="controller_haptics">ボタンの振動</string>
+    <string name="controller_mic">マイク</string>
+    <string name="controller_mic_muted">ミュート中</string>
+    <string name="controller_mic_live">オン</string>
+
+    <string name="controller_section_actions">操作</string>
+    <string name="controller_wake">ゲーム機を起動</string>
+    <string name="controller_sleep">ゲーム機をスタンバイにする</string>
+    <string name="controller_home">ゲーム機のホーム</string>
+    <string name="controller_lock">画面をロック</string>
+    <string name="controller_lock_subtitle">ロックを解除するまでタッチを無視します</string>
+    <string name="controller_switch_stream">ストリーミングに切り替え</string>
+
+    <string name="controller_notice_wake_sent">起動パケットを送信しました。ゲーム機が起動するまで数秒お待ちください。</string>
+    <string name="controller_notice_wake_failed">起動パケットを送信できませんでした。</string>
+    <string name="controller_notice_sleep_sent">スタンバイの要求を送信しました。</string>
+
+    <string name="controller_login_pin_title">ログイン PIN</string>
+    <string name="controller_login_pin_hint">ゲーム機の画面に表示されている PIN を入力してください</string>
+    <string name="controller_login_pin_incorrect">PIN が違います。もう一度お試しください。</string>
+
+    <string name="controller_ended_title">セッションが終了しました</string>
+    <string name="controller_failed_title">開始できません</string>
+    <string name="controller_error_not_found">このゲーム機は保存されていません。</string>
+    <string name="controller_error_needs_repair">バックアップの復元後、ペアリングキーが失われています。ゲーム機と再度ペアリングしてください。</string>
+    <string name="controller_error_no_address">このゲーム機のアドレスが分かりません。先に検索してください。</string>
+    <string name="controller_error_start_failed">セッションを開始できませんでした。</string>
+
+    <string name="controller_quit_stopped">停止しました。</string>
+    <string name="controller_quit_refused">ゲーム機に接続を拒否されました。</string>
+    <string name="controller_quit_in_use">ゲーム機で Remote Play がすでに使用されています。</string>
+    <string name="controller_quit_crash">ゲーム機側でセッションが予期せず終了しました。</string>
+    <string name="controller_quit_version">このゲーム機のシステムバージョンにはまだ対応していません。アプリの更新をお待ちください。</string>
+    <string name="controller_quit_unreachable">ゲーム機に接続できませんでした。</string>
+    <string name="controller_quit_disconnected">ゲーム機との接続が切断されました。</string>
+    <string name="controller_quit_shutdown">ゲーム機の電源が切れました。</string>
+    <string name="controller_quit_regist_failed">ゲーム機がお使いのアカウントにログインできませんでした。ゲーム機がログイン済みかどうか、リモートプレイが有効になっているか、このアプリが同じアカウントを使っているかを確認してください。</string>
+    <string name="controller_quit_remote_play_off">ゲーム機側でリモートプレイがオフになっています。ゲーム機の「設定 → システム → リモートプレイ」で「リモートプレイを有効にする」をオンにしてから、もう一度お試しください。</string>
+    <string name="controller_quit_unknown">原因は不明です。</string>
+
+    <!-- レイアウトエディター -->
+    <string name="editor_section_control">選択中のボタン</string>
+    <string name="editor_select_hint">ボタンをタップして選び、ドラッグで移動します。</string>
+    <string name="editor_size">サイズ</string>
+    <string name="editor_opacity">不透明度</string>
+    <string name="editor_hide">このボタンを隠す</string>
+    <string name="editor_show">このボタンを表示</string>
+    <string name="editor_section_layout">レイアウト</string>
+    <string name="editor_presets">プリセット</string>
+    <string name="editor_presets_text">現在のレイアウトをプリセットで置き換えます。</string>
+    <string name="editor_export">JSON を書き出す</string>
+    <string name="editor_export_subtitle">レイアウトをクリップボードにコピーします</string>
+    <string name="editor_import">JSON を読み込む</string>
+    <string name="editor_import_subtitle">クリップボードからレイアウトを読み取ります</string>
+    <string name="editor_close">閉じる</string>
+    <string name="editor_save">保存</string>
+    <string name="editor_unsaved">未保存の変更があります</string>
+    <string name="editor_saved">レイアウトを保存しました。</string>
+    <string name="editor_import_failed">クリップボードに正しいレイアウトがありません。</string>
+    <string name="editor_imported">レイアウトを読み込みました。保存すると反映されます。</string>
+    <string name="editor_exported">レイアウトをクリップボードにコピーしました。</string>
+    <string name="editor_panel_expand">編集パネルを表示</string>
+    <string name="editor_panel_collapse">編集パネルを非表示</string>
+    <string name="editor_panel_swap_side">パネルを反対側に移動</string>
+
+    <!-- 佈局清單頁（19 B2c） -->
+    <string name="layouts_title">パッドのレイアウト</string>
+    <string name="layouts_hint">レイアウトをタップすると編集できます。組み込みのレイアウトを編集すると、変更はコピーとして保存されます。</string>
+    <string name="layouts_tab_landscape">横向き</string>
+    <string name="layouts_tab_portrait">縦向き</string>
+    <string name="layouts_builtin_tag">組み込み</string>
+    <string name="layouts_rename">名前を変更</string>
+    <string name="layouts_rename_title">レイアウトの名前を変更</string>
+    <string name="layouts_rename_hint">この名前は、パッド画面のレイアウトメニューに表示されます。</string>
+    <string name="layouts_rename_label">名前</string>
+    <string name="layouts_delete">削除</string>
+    <string name="layouts_delete_title">このレイアウトを削除しますか</string>
+    <string name="layouts_delete_text">「%1$s」を削除します。この操作は元に戻せません。</string>
+    <string name="controller_section_gamepad">実物のコントローラー</string>
+    <string name="controller_gamepad_none">コントローラーが接続されていません。Bluetooth と USB のコントローラーは自動で転送されます。</string>
+    <string name="controller_gamepad_active">%1$s を使用中です。画面上のパッドを表示するにはメニューを開いてください。</string>
+    <string name="controller_virtual_pad">画面上のパッド</string>
+    <string name="controller_virtual_pad_subtitle">「自動」はこのページでは画面上のパッドをそのまま表示し、ストリーミング中にコントローラーが接続されているときだけ隠します。「常に表示」なら両方のページで表示します。</string>
+    <string name="controller_pad_auto">自動</string>
+    <string name="controller_pad_always">常に表示</string>
+    <string name="controller_pad_hidden">非表示</string>
+    <string name="controller_gamepad_connected_hint">%1$s が接続されました。スマートフォンでゲーム画面を見るには、ストリーミングに切り替えてください。</string>
+    <string name="controller_pad_alpha">画面上のパッドの不透明度</string>
+    <string name="controller_confirm_end_title">セッションを終了しますか</string>
+    <string name="controller_confirm_end_text">ゲーム機との接続を切断します。</string>
+    <string name="controller_mic_off">オフです。タップするとオンになります</string>
+    <string name="controller_notice_mic_denied">マイクの権限が許可されませんでした。</string>
+    <string name="controller_notice_mic_failed">マイクを開始できませんでした。</string>
+    <string name="controller_notice_mic_not_connected">先にゲーム機へ接続してください。</string>
+    <string name="controller_gamepad_mapping">ボタン割り当て</string>
+
+    <!-- ボタン割り当てページ -->
+    <string name="mapping_title">ボタン割り当て</string>
+    <string name="mapping_back">戻る</string>
+    <string name="mapping_section_devices">コントローラー</string>
+    <string name="mapping_selected">編集中</string>
+    <string name="mapping_empty_title">コントローラーが接続されていません</string>
+    <string name="mapping_empty_description">Bluetooth または USB でコントローラーを接続してから、このページに戻ってください。</string>
+    <string name="mapping_section_test">動作テスト</string>
+    <string name="mapping_section_buttons">ボタン</string>
+    <string name="mapping_unbound">未割り当て</string>
+    <string name="mapping_clear">解除</string>
+    <string name="mapping_section_combos">同時押し</string>
+    <string name="mapping_combos_note">同時押しの組み合わせは固定です。PS、タッチパッド、MIC を 1 つのボタンで使うには、上の「ボタン」で割り当ててください。</string>
+    <string name="mapping_section_axes">スティック</string>
+    <string name="mapping_invert">反転</string>
+    <string name="mapping_reset">リセット</string>
+    <string name="mapping_save">保存</string>
+    <string name="mapping_cancel">キャンセル</string>
+    <string name="mapping_capture_title">%1$s を割り当て</string>
+    <string name="mapping_capture_text">コントローラーのボタンを押してください。</string>
+    <string name="mapping_saved">このコントローラーの割り当てを保存しました。</string>
+    <string name="mapping_reset_done">既定の割り当てに戻しました。保存すると反映されます。</string>
+</resources>

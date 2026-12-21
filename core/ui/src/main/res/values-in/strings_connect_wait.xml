@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rp_connect_wait_estimate">Biasanya butuh 20–40 detik</string>
+    <string name="rp_connect_wait_details_show">Tampilkan detail</string>
+    <string name="rp_connect_wait_details_hide">Sembunyikan detail</string>
+    <string name="rp_connect_wait_details_empty">Belum ada yang tercatat.</string>
+    <string name="rp_connect_wait_tip_label">Tips</string>
+    <string name="rp_connect_wait_tip_setup_once">Penyiapan ini cukup sekali. Setelah itu, cukup tekan “Main” di layar beranda.</string>
+    <string name="rp_connect_wait_tip_psn_wait">Sebagian besar waktu tunggu ini dipakai PlayStation Network untuk meneruskan permintaan ke konsol Anda. Tidak ada yang macet.</string>
+    <string name="rp_connect_wait_tip_same_wifi">Di Wi-Fi yang sama dengan konsol, “Main” tersambung dalam beberapa detik.</string>
+    <string name="rp_connect_wait_tip_wake_settings">Untuk menyalakan konsol saat Anda di luar rumah, aktifkan “Tetap Terhubung ke Internet” dan “Aktifkan Menyalakan Konsol dari Jaringan” di setelan daya konsol.</string>
+    <string name="rp_connect_wait_tip_5ghz">Wi-Fi 5 GHz di ponsel dan kabel di konsol memberi gambar paling mulus.</string>
+    <string name="rp_connect_wait_tip_mobile_data">Data seluler juga bisa dipakai, sekitar 2 sampai 6 GB per jam. Di “Setelan → Data seluler”, stream bisa diturunkan ke 720p.</string>
+</resources>

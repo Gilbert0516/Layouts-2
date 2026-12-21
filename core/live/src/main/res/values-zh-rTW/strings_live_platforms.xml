@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        平台目錄的資格門檻與「去哪裡拿金鑰」的教程步驟（docs/28 §4.6、§6.3）。
+        key 名稱必須和 assets/live_platforms.json 的 requirementKey／guideStepKeys 一致（PlatformCatalogResourcesTest 會檢查）。
+        寫給沒用過推流軟體的人看：講在哪個選單拿到伺服器位址與串流金鑰。各平台改版快，選單名稱寫穩定的說法；
+        中日韓平台的介面只有當地語言，括號裡留原文選單名，翻譯時保留括號內原文不要譯。
+        2026-11-16 核實。
+    -->
+
+    <!-- Twitch -->
+    <string name="live_platform_req_twitch">要先開啟雙重驗證，Twitch 才會顯示你的串流金鑰。</string>
+    <string name="live_platform_guide_twitch_1">用瀏覽器打開 twitch.tv 並登入。Twitch app 不會顯示金鑰，用手機的話把瀏覽器切成電腦版網站。</string>
+    <string name="live_platform_guide_twitch_2">點你的大頭貼，再點「創作者儀表板」（Creator Dashboard）。</string>
+    <string name="live_platform_guide_twitch_3">在左邊的選單打開「設定」，再點「直播」（Stream）。</string>
+    <string name="live_platform_guide_twitch_4">複製「主要串流金鑰」（Primary Stream key），貼到這裡。伺服器已經填好了。</string>
+    <string name="live_platform_guide_twitch_5">金鑰別給任何人。外流的話，在同一頁按「重設」（Reset），再貼上新的金鑰。</string>
+
+    <!-- YouTube -->
+    <string name="live_platform_req_youtube">頻道要先完成手機號碼驗證。第一次開啟直播功能，最多可能要等 24 小時。</string>
+    <string name="live_platform_guide_youtube_1">用瀏覽器打開 studio.youtube.com，登入你的頻道。</string>
+    <string name="live_platform_guide_youtube_2">點右上角的「建立」，再點「進行直播」。</string>
+    <string name="live_platform_guide_youtube_3">如果 YouTube 問你要怎麼直播，選用串流軟體（「串流」）。</string>
+    <string name="live_platform_guide_youtube_4">複製「串流金鑰」，貼到這裡。伺服器已經填好了。</string>
+
+    <!-- Kick -->
+    <string name="live_platform_guide_kick_1">用瀏覽器打開 dashboard.kick.com/stream 並登入。</string>
+    <string name="live_platform_guide_kick_2">打開「Channel」選單，選「Stream URL and Key」。</string>
+    <string name="live_platform_guide_kick_3">複製「Stream Key」貼到這裡，伺服器已經填好了。Kick 上顯示的「Stream URL」不一樣的話，也一起貼上。</string>
+    <string name="live_platform_guide_kick_4">開播前先在 Kick 設定好標題和分類，不然直播可能開不起來。</string>
+
+    <!-- TikTok -->
+    <string name="live_platform_req_tiktok">TikTok 只給部分帳號串流金鑰。你要年滿 18 歲，通常還要有至少 1,000 位粉絲，就算符合也不保證拿得到。</string>
+    <string name="live_platform_guide_tiktok_1">在電腦上打開 livecenter.tiktok.com/producer 並登入。</string>
+    <string name="live_platform_guide_tiktok_2">點「Go LIVE」，加上標題並選擇分類。</string>
+    <string name="live_platform_guide_tiktok_3">儲存之後，直播設定裡會出現「Server URL」和「Stream Key」。</string>
+    <string name="live_platform_guide_tiktok_4">兩個都複製到這裡。TikTok 通常每場都會給新的金鑰，每次都要確認一下。</string>
+
+    <!-- Facebook -->
+    <string name="live_platform_req_facebook">個人檔案或粉絲專頁要建立滿 60 天，並且有至少 100 位追蹤者。</string>
+    <string name="live_platform_guide_facebook_1">在電腦上打開 facebook.com/live/create 並登入。</string>
+    <string name="live_platform_guide_facebook_2">直播方式選「串流軟體」。</string>
+    <string name="live_platform_guide_facebook_3">選用：在進階設定裡開啟固定的串流金鑰（persistent stream key），就不用每次換新的。</string>
+    <string name="live_platform_guide_facebook_4">複製串流金鑰（Stream key）貼到這裡，伺服器已經填好了。Facebook 上顯示的串流網址（Stream URL）不一樣的話，也一起貼上。</string>
+    <string name="live_platform_guide_facebook_5">Facebook 上出現預覽畫面後，也要在那邊按「開始直播」（Go live）。</string>
+
+    <!-- Instagram -->
+    <string name="live_platform_req_instagram">帳號要設為公開，並且有至少 1,000 位粉絲。</string>
+    <string name="live_platform_guide_instagram_1">在電腦上登入 instagram.com。串流金鑰只在網站上有，app 裡沒有。</string>
+    <string name="live_platform_guide_instagram_2">點「建立」（+），再點「直播」（Live）。</string>
+    <string name="live_platform_guide_instagram_3">加上標題，選擇誰看得到。選「練習」（Practice）的話只有你看得到，方便測試。</string>
+    <string name="live_platform_guide_instagram_4">把串流網址（Stream URL）和串流金鑰（Stream key）複製到這裡。金鑰每次都會換。</string>
+    <string name="live_platform_guide_instagram_5">先在這裡開始，再到 Instagram 按「開始直播」（Go live）。要結束時，先在 Instagram 按「結束直播」（End live video），再停掉這裡。</string>
+
+    <!-- X -->
+    <string name="live_platform_req_x">要有 X Premium 才能從其他 app 推流。受保護（不公開）的帳號不能直播。</string>
+    <string name="live_platform_guide_x_1">在電腦上打開 x.com/i/live-studio 並登入。</string>
+    <string name="live_platform_guide_x_2">到直播區新增一個直播來源，選 RTMP。</string>
+    <string name="live_platform_guide_x_3">把 RTMP URL 複製到這裡的伺服器欄位，串流金鑰複製到金鑰欄位。</string>
+    <string name="live_platform_guide_x_4">先在這裡開始，再到 X 的同一頁開播。</string>
+
+    <!-- Rumble -->
+    <string name="live_platform_guide_rumble_1">用瀏覽器打開 rumble.com/live 並登入。</string>
+    <string name="live_platform_guide_rumble_2">點右上角的攝影機圖示，再點「Go Live」。</string>
+    <string name="live_platform_guide_rumble_3">填好直播資訊後送出。</string>
+    <string name="live_platform_guide_rumble_4">打開直播設定（streamer configuration），把「Stream URL」和「Stream key」複製到這裡。</string>
+    <string name="live_platform_guide_rumble_5">不想每次都換新金鑰的話，到 rumble.com/account/static-stream-key 建一把固定金鑰（static stream key），之後都用它。</string>
+
+    <!-- Telegram -->
+    <string name="live_platform_guide_telegram_1">在 Telegram 打開你的頻道或群組，你必須是擁有者或管理員。</string>
+    <string name="live_platform_guide_telegram_2">點上方的頻道名稱，再點「直播」（Live Stream）。在群組裡叫「視訊聊天」（Video Chat）。</string>
+    <string name="live_platform_guide_telegram_3">選「Stream With…」，再把伺服器網址（Server URL）和串流金鑰（Stream Key）複製到這裡。</string>
+    <string name="live_platform_guide_telegram_4">先在這裡開始，再到 Telegram 點「開始直播」（Start Streaming）。</string>
+
+    <!-- Bilibili -->
+    <string name="live_platform_req_bilibili">Bilibili 只開放粉絲數至少 5,000、並完成實名認證的帳號用其他 app 直播。在中國大陸以外註冊的帳號，要先向 Bilibili 申請開播資格。</string>
+    <string name="live_platform_guide_bilibili_1">在電腦上登入 link.bilibili.com，打開「直播中心」。</string>
+    <string name="live_platform_guide_bilibili_2">進入「我的直播间」，再點「开播设置」。</string>
+    <string name="live_platform_guide_bilibili_3">選好分類（主機遊戲在「单机游戏 › 主机游戏」），按「开始直播」。Bilibili 有禁播遊戲名單，開播前先確認一下。</string>
+    <string name="live_platform_guide_bilibili_4">伺服器已經填好了，複製「串流密钥」貼到這裡。顯示的「服务器地址」不一樣的話，也一起貼上。每次開播金鑰都會換。</string>
+    <string name="live_platform_guide_bilibili_5">在這裡停止不會關掉你的直播間，也要到 Bilibili 那邊結束。</string>
+
+    <!-- 虎牙 -->
+    <string name="live_platform_req_huya">要先通過 Huya 的主播認證。</string>
+    <string name="live_platform_guide_huya_1">用瀏覽器登入 i.huya.com。</string>
+    <string name="live_platform_guide_huya_2">打開「我是主播」，再點「主播设置」。</string>
+    <string name="live_platform_guide_huya_3">選「远程推流」，取得推流位址。</string>
+    <string name="live_platform_guide_huya_4">複製到這裡。如果只拿到一整串長位址，整串貼進伺服器欄位，會自動幫你拆開。</string>
+    <string name="live_platform_guide_huya_5">先關掉 VPN，不然可能會分到錯誤地區的伺服器。</string>
+
+    <!-- 斗鱼 -->
+    <string name="live_platform_req_douyu">要在 Douyu 完成實名認證。</string>
+    <string name="live_platform_guide_douyu_1">登入 douyu.com，打開創作者中心的直播頁面。</string>
+    <string name="live_platform_guide_douyu_2">按「开始直播」。</string>
+    <string name="live_platform_guide_douyu_3">把 RTMP 位址和「直播码」複製到這裡。直播碼大約 5 分鐘內要開始推，過期就要重拿。</string>
+    <string name="live_platform_guide_douyu_4">先關掉 VPN，不然可能會分到錯誤地區的伺服器。</string>
+
+    <!-- 视频号 -->
+    <string name="live_platform_req_wechat_channels">要先開通「推流直播」：帳號完成認證、至少 500 位粉絲、10 支公開影片，並且開過 3 場直播。沒有版號的遊戲不能播。</string>
+    <string name="live_platform_guide_wechat_channels_1">在電腦上打開 channels.weixin.qq.com，用微信掃碼登入。</string>
+    <string name="live_platform_guide_wechat_channels_2">在左邊的選單點「直播」，再點「直播管理」。</string>
+    <string name="live_platform_guide_wechat_channels_3">填好分類、封面和主題，點「创建」。</string>
+    <string name="live_platform_guide_wechat_channels_4">把「推流地址」和「推流密钥」複製到這裡。位址 2 小時內有效，關播就失效。</string>
+    <string name="live_platform_guide_wechat_channels_5">要結束時，先在網頁按「结束直播」，再停掉這裡。</string>
+
+    <!-- ツイキャス -->
+    <string name="live_platform_guide_twitcasting_1">用瀏覽器登入 twitcasting.tv。</string>
+    <string name="live_platform_guide_twitcasting_2">進入「配信する」，再點「ツール配信」。</string>
+    <string name="live_platform_guide_twitcasting_3">打開「ツールとの連携設定」，切到「サーバー/ストリームキー」分頁，把 URL 和「ストリームキー」複製到這裡。</string>
+    <string name="live_platform_guide_twitcasting_4">在那裡改畫質設定時 URL 會跟著變，改過之後要重新複製。</string>
+
+    <!-- ニコニコ生放送 -->
+    <string name="live_platform_req_niconico">多數帳號最高可以直播 720p，1080p 只開放給部分帳號。</string>
+    <string name="live_platform_guide_niconico_1">登入 live.nicovideo.jp，建立一個節目（「番組」）。</string>
+    <string name="live_platform_guide_niconico_2">串流 URL 和串流金鑰會顯示在播放器下方。</string>
+    <string name="live_platform_guide_niconico_3">兩個都複製到這裡。外流的話，用「再発行」重新取得。</string>
+    <string name="live_platform_guide_niconico_4">在這裡開始推流，畫面連上之後，回到瀏覽器按「番組開始」。</string>
+
+    <!-- SOOP -->
+    <string name="live_platform_guide_soop_1">用瀏覽器登入 dashboard.sooplive.com。</string>
+    <string name="live_platform_guide_soop_2">打開「외부장치 방송 설정」，在頁面下方找到「인코더 설정」。</string>
+    <string name="live_platform_guide_soop_3">複製「스트림 이름」貼到這裡，這就是串流金鑰，伺服器已經填好了。顯示的「서버 URL」不一樣的話，也一起貼上。</string>
+
+    <!-- CHZZK -->
+    <string name="live_platform_req_chzzk">你需要 Naver 帳號，未成年不能在 CHZZK 直播。</string>
+    <string name="live_platform_guide_chzzk_1">用 Naver 帳號登入 studio.chzzk.naver.com。</string>
+    <string name="live_platform_guide_chzzk_2">在左邊的選單打開「방송 관리」，再點「설정」。</string>
+    <string name="live_platform_guide_chzzk_3">在「스트림 설정」點「스트림 키 보기」，複製串流金鑰貼到這裡，伺服器已經填好了。CHZZK 上顯示的不一樣的話，也一起貼上。</string>
+    <string name="live_platform_guide_chzzk_4">直播連上之後，在 CHZZK Studio 按「방송 시작」。</string>
+
+    <!-- VK Video Live -->
+    <string name="live_platform_req_vk_live">你需要一個已驗證電子郵件的 VK ID，並且已經建立頻道。</string>
+    <string name="live_platform_guide_vk_live_1">用 VK ID 登入 live.vkvideo.ru。</string>
+    <string name="live_platform_guide_vk_live_2">點你的頭像，再點「Студия」。</string>
+    <string name="live_platform_guide_vk_live_3">打開「Ключи и виджеты」。</string>
+    <string name="live_platform_guide_vk_live_4">把伺服器位址和串流金鑰複製到這裡。</string>
+
+    <!-- Restream -->
+    <string name="live_platform_guide_restream_1">登入 app.restream.io，連接你要直播的平台。</string>
+    <string name="live_platform_guide_restream_2">開一場新的直播，選擇用編碼器直播（RTMP）。</string>
+    <string name="live_platform_guide_restream_3">把串流金鑰複製到這裡，伺服器已經填好了。</string>
+    <string name="live_platform_guide_restream_4">Restream 會把你的直播轉送到所有連接的平台，手機只要上傳一份。</string>
+
+    <!-- Castr -->
+    <string name="live_platform_req_castr">Castr 有免費試用，之後要付費方案。</string>
+    <string name="live_platform_guide_castr_1">登入 castr.com，打開你的控制台。</string>
+    <string name="live_platform_guide_castr_2">打開你的直播（或新建一個），進入直播來源設定。</string>
+    <string name="live_platform_guide_castr_3">把伺服器位址和串流金鑰複製到這裡。</string>
+    <string name="live_platform_guide_castr_4">在 Castr 加入你要的平台，它會把直播轉送到每一個平台。</string>
+
+    <!-- 自訂 -->
+    <string name="live_platform_guide_custom_1">在平台的直播設定裡，找到伺服器位址（rtmp:// 或 rtmps:// 開頭）和串流金鑰，通常寫在用 OBS 直播的那一段。</string>
+    <string name="live_platform_guide_custom_2">貼上伺服器和金鑰。如果拿到的是金鑰接在最後的一整串長位址，整串貼上，會自動幫你拆開。</string>
+    <string name="live_platform_guide_custom_3">平台有提供 rtmps:// 的話就用它，金鑰才不會以明文傳送。</string>
+
+    <!--
+        推流錯誤翻成人話（docs/28 §4.6 錯誤頁），每種 PublishError 一條；鍵名對應見 PublishErrorAdvice。
+        動作按鈕的字也在這裡（live_error_action_*）。
+    -->
+    <string name="live_error_bad_url">這個伺服器位址看起來不對，開頭應該是 rtmp:// 或 rtmps://。</string>
+    <string name="live_error_dns">找不到這個伺服器。檢查位址和網路連線。</string>
+    <string name="live_error_connect_timeout">伺服器沒有回應。檢查網路後再試一次。</string>
+    <string name="live_error_tls">無法建立安全連線。檢查伺服器位址，並確認手機的日期和時間正確。</string>
+    <string name="live_error_handshake">伺服器拒絕了連線，多半是伺服器位址錯了。</string>
+    <string name="live_error_rejected">平台不接受這個串流金鑰。可能是金鑰錯了或過期，也可能是你的帳號還不能直播。</string>
+    <string name="live_error_network_lost">跟平台的連線中斷了。</string>
+    <string name="live_error_closed_by_server">平台結束了直播。可能是在平台那邊被停掉，或同一個金鑰正在別處直播。</string>
+    <string name="live_error_missing_key">這個目的地沒有存串流金鑰，重新貼上才能開播。</string>
+    <string name="live_error_unknown">直播時出了點問題。</string>
+
+    <string name="live_error_action_repaste_key">重新貼上金鑰</string>
+    <string name="live_error_action_edit_server">修正伺服器位址</string>
+    <string name="live_error_action_check_network">檢查網路</string>
+    <string name="live_error_action_see_requirements">查看門檻</string>
+    <string name="live_error_action_retry">再試一次</string>
+</resources>

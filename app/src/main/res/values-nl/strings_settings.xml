@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 設定頁新增列 -->
+    <string name="settings_section_pro">Pro</string>
+    <string name="settings_row_pro">Upgraden naar Pro</string>
+    <string name="settings_row_pro_subtitle">1080p · 60 fps · Verbinding van buitenaf · TV</string>
+    <string name="settings_row_pro_unlocked">Pro ontgrendeld</string>
+    <string name="settings_row_pro_unlocked_subtitle">Alle Pro-functies zijn beschikbaar op dit apparaat.</string>
+    <string name="settings_row_scaling">Schaling</string>
+    <string name="settings_row_scaling_subtitle">Tik om te wisselen hoe het beeld het scherm vult</string>
+    <string name="settings_row_mobile_data">Mobiele data</string>
+    <string name="settings_row_mobile_data_subtitle">720p met 30 fps gebruiken op mobiele data</string>
+    <string name="settings_row_pip">Scherm-in-scherm</string>
+    <string name="settings_row_pip_subtitle">Blijf streamen in een klein venster als je de app verlaat</string>
+    <string name="settings_row_gamepads">Knoppentoewijzing</string>
+    <string name="settings_row_gamepads_subtitle">Fysieke controllers</string>
+    <string name="settings_row_privacy">Privacy</string>
+    <string name="settings_row_privacy_subtitle">Wat we verzamelen en wat niet</string>
+    <string name="settings_row_about">Over</string>
+
+    <!-- 畫質頁 -->
+    <string name="quality_title">Beeldkwaliteit</string>
+    <string name="quality_section_resolution">Resolutie</string>
+    <string name="quality_section_fps">Framerate</string>
+    <string name="quality_section_codec">Codec</string>
+    <string name="quality_section_scaling">Schaling</string>
+    <string name="quality_scaling_fit">Volledig beeld</string>
+    <string name="quality_scaling_fit_subtitle">Toont het hele beeld; zwarte balken als de verhoudingen verschillen</string>
+    <string name="quality_scaling_stretch">Uitgerekt vullen</string>
+    <string name="quality_scaling_stretch_subtitle">Vult het scherm en vervormt het beeld</string>
+    <string name="quality_scaling_crop">Ingezoomd vullen</string>
+    <string name="quality_scaling_crop_subtitle">Vult het scherm en snijdt de randen af</string>
+    <string name="quality_section_bitrate">Bitrate</string>
+    <string name="quality_summary_format">%1$s · %2$d fps</string>
+    <string name="quality_fps_format">%1$d fps</string>
+    <string name="quality_bitrate_auto">Automatisch</string>
+    <string name="quality_bitrate_auto_subtitle">Gebruikt de aanbevolen bitrate voor de resolutie</string>
+    <string name="quality_bitrate_manual">Handmatig</string>
+    <string name="quality_codec_unsupported_device">Niet ondersteund op dit apparaat</string>
+    <string name="quality_codec_unsupported_screen">Dit scherm ondersteunt geen HDR</string>
+    <string name="quality_codec_unavailable">Tijdelijk niet beschikbaar</string>
+    <string name="quality_codec_ps5_only">Alleen PS5; een PS4 streamt altijd in H.264</string>
+    <string name="quality_section_decoder">Decoder</string>
+    <string name="quality_decoder_auto">Automatisch</string>
+    <string name="quality_decoder_auto_desc">Kiest een hardwaredecoder met lage latentie als er een beschikbaar is</string>
+    <string name="quality_decoder_hardware">Alleen hardware</string>
+    <string name="quality_decoder_hardware_desc">Valt nooit terug op een softwaredecoder</string>
+    <string name="quality_decoder_hw">Hardware</string>
+    <string name="quality_decoder_sw">Software</string>
+    <string name="quality_decoder_low_latency">lage latentie</string>
+
+    <!-- FSR (Pro, 02 §4): wijzigingen gelden pas bij de volgende stream, want het GL-pad is een aparte pijplijn -->
+    <string name="quality_section_enhance">Verbetering</string>
+    <string name="quality_fsr">FSR-opschaling</string>
+    <string name="quality_fsr_subtitle">Schaalt de stream op om je scherm te vullen en scherpt het beeld aan</string>
+    <string name="quality_fsr_sharpening_format">Verscherping: %1$s</string>
+    <string name="quality_fsr_restart">Wordt van kracht zodra je de volgende keer gaat streamen</string>
+    <string name="quality_hint">De gratis versie streamt tot 720p · 30 fps. Hogere instellingen vereisen Pro.</string>
+
+    <!-- 隱私頁 -->
+    <string name="privacy_title">Privacy</string>
+    <string name="privacy_collect_title">Wat we verzamelen</string>
+    <string name="privacy_collect_body">Anonieme gebruiksgebeurtenissen en instellingen op afstand, zodat we kunnen zien welke schermen stukgaan en een functie kunnen uitzetten als een console-update die breekt. Je kunt de statistieken hieronder uitschakelen. Gebeurtenissen bevatten nooit je Account ID, je IP-adres of de naam van je console.</string>
+    <string name="privacy_no_collect_title">Wat we niet verzamelen</string>
+    <string name="privacy_no_collect_body">Deze app heeft geen account en er staat geen server van ons tussen jou en je console. Koppelsleutels en aanmeldtokens worden versleuteld met de Android Keystore en blijven op dit apparaat. Niets van wat je invult, wordt naar ons gestuurd. De enige uitzondering is het opzoeken van een Online ID: de naam die je typt, gaat naar een openbare dienst van derden (psn.flipscreen.games) die er je Account ID bij zoekt.</string>
+    <string name="privacy_signin_title">Waarom aanmelden</string>
+    <string name="privacy_signin_body">De aanmeldpagina is van de fabrikant van de console, niet van ons. Het aanmeldtoken blijft op dit apparaat en gaat alleen naar de diensten van de consolefabrikant: om je Account ID op te halen, de consoles op je account te tonen, een console zonder code in te stellen, van buiten je thuisnetwerk verbinding te maken en de verbindingsdokter te laten controleren of Remote Play aanstaat.</string>
+
+    <!-- 關於頁 -->
+    <string name="about_title">Over</string>
+    <string name="about_row_source">Broncode</string>
+    <string name="about_section_help">Hulp</string>
+    <string name="about_section_app">App-info</string>
+    <string name="about_trademark_title">Merkenverklaring</string>
+    <string name="about_trademark_notice">PlayStation®, PS4® en PS5® zijn handelsmerken van Sony Interactive Entertainment Inc. Relaypad is een onafhankelijke Remote Play-client voor die consoles, niet gelieerd aan Sony en niet door Sony geautoriseerd of goedgekeurd. De app is bedoeld voor gebruik met hardware die je zelf bezit, met je eigen account en met content die je bezit of waarvoor je een licentie hebt. Relaypad omzeilt geen kopieerbeveiliging, omzeilt geen account- of licentiecontrole en maakt piraterij niet mogelijk.</string>
+
+    <!-- 開源授權二級頁 -->
+    <string name="licenses_title">Opensourcelicenties</string>
+    <string name="licenses_summary">Deze app is vrije software onder de AGPL-3.0-licentie.</string>
+    <string name="licenses_summary_with_source">Deze app is vrije software onder de AGPL-3.0-licentie. Broncode: %1$s</string>
+    <string name="licenses_section_third_party">Componenten van derden</string>
+    <string name="licenses_section_license">Licentie</string>
+    <string name="licenses_loading">Laden…</string>
+
+</resources>

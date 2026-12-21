@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Eingebaute Bedienungshilfen-Beschreibungen der Komponenten -->
+    <string name="rp_expand">Aufklappen</string>
+    <string name="rp_collapse">Zuklappen</string>
+    <string name="rp_close">Schließen</string>
+    <string name="rp_check_passed">Bestanden</string>
+    <string name="rp_check_failed">Fehlgeschlagen</string>
+    <string name="rp_step_of">Schritt %1$d von %2$d</string>
+</resources>

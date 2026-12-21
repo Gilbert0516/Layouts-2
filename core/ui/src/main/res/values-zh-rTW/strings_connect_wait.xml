@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rp_connect_wait_estimate">通常需要 20–40 秒</string>
+    <string name="rp_connect_wait_details_show">顯示詳細資料</string>
+    <string name="rp_connect_wait_details_hide">隱藏詳細資料</string>
+    <string name="rp_connect_wait_details_empty">目前還沒有紀錄。</string>
+    <string name="rp_connect_wait_tip_label">小提示</string>
+    <string name="rp_connect_wait_tip_setup_once">這個設定只要做一次，之後在首頁按「Play」就好。</string>
+    <string name="rp_connect_wait_tip_psn_wait">這段等待大多是 PlayStation Network 在把請求轉給主機，不是卡住了。</string>
+    <string name="rp_connect_wait_tip_same_wifi">和主機連同一個 Wi-Fi 時，按「Play」幾秒內就能連上。</string>
+    <string name="rp_connect_wait_tip_wake_settings">想在外面喚醒主機，請在主機的電源設定裡開啟「保持連線至網際網路」與「允許透過網路開啟主機」。</string>
+    <string name="rp_connect_wait_tip_5ghz">手機連 5 GHz Wi-Fi、主機接網路線，畫面最順。</string>
+    <string name="rp_connect_wait_tip_mobile_data">行動數據也能用，每小時大約 2 到 6 GB。在「設定 → 行動數據」可以讓串流降到 720p。</string>
+</resources>

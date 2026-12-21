@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 語音指令關鍵詞（docs/23/06 §3.8）。名稱與順序跟 values/strings_voice.xml 一致。 -->
+<resources>
+    <string-array name="voice_cmd_map">
+        <item>karte öffnen</item>
+        <item>öffne die karte</item>
+        <item>zeig die karte</item>
+        <item>karte zeigen</item>
+        <item>karte</item>
+    </string-array>
+    <string-array name="voice_cmd_pause">
+        <item>pause</item>
+        <item>pausieren</item>
+        <item>spiel pausieren</item>
+        <item>spielmenü</item>
+    </string-array>
+    <string-array name="voice_cmd_screenshot">
+        <item>screenshot</item>
+        <item>mach einen screenshot</item>
+        <item>screenshot machen</item>
+        <item>bildschirmfoto</item>
+    </string-array>
+    <string-array name="voice_cmd_share">
+        <item>teilen</item>
+        <item>das teilen</item>
+        <item>create taste</item>
+        <item>create menü öffnen</item>
+    </string-array>
+    <string-array name="voice_cmd_home">
+        <item>startseite</item>
+        <item>zur startseite</item>
+        <item>startbildschirm</item>
+        <item>home</item>
+        <item>ps taste</item>
+        <item>playstation taste</item>
+    </string-array>
+    <string-array name="voice_cmd_touchpad">
+        <item>touchpad</item>
+        <item>touchpad drücken</item>
+        <item>aufs touchpad tippen</item>
+        <item>touchpad klicken</item>
+    </string-array>
+    <string-array name="voice_cmd_mic">
+        <item>stumm</item>
+        <item>stummschalten</item>
+        <item>mikro an</item>
+        <item>mikro aus</item>
+        <item>mikrofon aus</item>
+        <item>mikrofon</item>
+    </string-array>
+    <string-array name="voice_cmd_describe">
+        <item>beschreib den bildschirm</item>
+        <item>bildschirm beschreiben</item>
+        <item>was ist auf dem bildschirm</item>
+        <item>lies es mir vor</item>
+        <item>vorlesen</item>
+        <item>beschreiben</item>
+    </string-array>
+</resources>

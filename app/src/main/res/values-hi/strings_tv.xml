@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="tv_home_subtitle">खेलने के लिए कंसोल चुनें</string>
+    <string name="tv_home_add_host">कंसोल जोड़ें</string>
+    <string name="tv_home_add_host_subtitle">कंसोल पर दिख रहे PIN से पेयर करें</string>
+    <string name="tv_home_empty_description">उसी होम नेटवर्क पर कोई कंसोल पेयर करें, फिर स्ट्रीमिंग शुरू करने के लिए गेमपैड जोड़ें।</string>
+    <string name="tv_home_need_gamepad">स्ट्रीम करने के लिए गेमपैड जोड़ें। ब्लूटूथ और USB दोनों चलते हैं।</string>
+
+    <string name="tv_host_status_standby">रेस्ट मोड</string>
+    <string name="tv_host_status_offline">ऑफ़लाइन</string>
+    <string name="tv_host_status_searching">ढूँढ रहे हैं…</string>
+    <string name="tv_host_playing">खेल रहे हैं: %1$s</string>
+
+    <string name="tv_paywall_same_account">फ़ोन पर इसी Google अकाउंट से Pro ख़रीदा था? यहाँ वह अपने आप अनलॉक हो जाता है। न हो, तो “ख़रीद बहाल करें” दबाएँ।</string>
+    <string name="tv_settings_restore_subtitle">फ़ोन पर ख़रीदा था? इस TV पर बहाल करें।</string>
+
+</resources>

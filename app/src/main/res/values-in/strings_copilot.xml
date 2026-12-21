@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AI 副駕駛：設定頁、語音指令表（docs/23/06 §3.6、§3.8、§3.11）。服務商與產品名不翻譯。 -->
+<resources>
+    <!-- 設定頁入口 -->
+    <string name="copilot_section">Asisten AI</string>
+    <string name="copilot_settings_row">Asisten AI</string>
+    <string name="copilot_settings_row_subtitle">Cari panduan game di layar streaming, perintah suara, deskripsi layar</string>
+
+    <!-- 設定頁 -->
+    <string name="copilot_title">Asisten AI</string>
+    <string name="copilot_remote_off">Fitur ini sedang dinonaktifkan untuk sementara.</string>
+    <string name="copilot_enable">Gunakan Asisten AI</string>
+    <string name="copilot_enable_subtitle">Tekan lama layar streaming untuk bertanya tentang apa yang Anda lihat</string>
+    <string name="copilot_not_set_up">Belum disiapkan. Pilih penyedia dan tambahkan key.</string>
+
+    <string name="copilot_section_provider">Penyedia</string>
+    <string name="copilot_provider_anthropic">Anthropic</string>
+    <string name="copilot_provider_anthropic_desc">Model Claude, dengan key Anthropic milik Anda sendiri</string>
+    <string name="copilot_provider_google">Google</string>
+    <string name="copilot_provider_google_desc">Model Gemini, dengan key Google AI Studio milik Anda sendiri</string>
+    <string name="copilot_provider_deepseek">DeepSeek</string>
+    <string name="copilot_provider_deepseek_desc">Model DeepSeek V4.1 Flash, dengan key DeepSeek milik Anda sendiri</string>
+    <string name="copilot_provider_openai">Kompatibel OpenAI</string>
+    <string name="copilot_provider_openai_desc">OpenAI, OpenRouter, Ollama, atau endpoint lain yang kompatibel</string>
+    <string name="copilot_provider_short_anthropic">Anthropic</string>
+    <string name="copilot_provider_short_google">Google</string>
+    <string name="copilot_provider_short_deepseek">DeepSeek</string>
+    <string name="copilot_provider_short_openai">OpenAI</string>
+    <string name="copilot_get_key">Dapatkan key</string>
+    <string name="copilot_price_format">Sekitar $%1$s per pertanyaan</string>
+    <string name="copilot_price_unknown">Biaya tergantung endpoint-nya</string>
+
+    <string name="copilot_key_saved">Key tersimpan</string>
+    <string name="copilot_key_stored_note">Disimpan terenkripsi, hanya di ponsel ini.</string>
+    <string name="copilot_key_clear">Hapus</string>
+    <string name="copilot_key_label">API key</string>
+    <string name="copilot_key_label_replace">Ganti key</string>
+    <string name="copilot_key_placeholder">Tempel key Anda di sini</string>
+    <string name="copilot_key_show">Tampilkan</string>
+    <string name="copilot_key_hide">Sembunyikan</string>
+    <string name="copilot_key_paste">Tempel</string>
+    <string name="copilot_key_save">Simpan</string>
+    <string name="copilot_key_warning_format">Ini sepertinya key %1$s. Anda tetap bisa menyimpannya.</string>
+
+    <string name="copilot_model_label">Model</string>
+    <string name="copilot_model_placeholder_empty">Masukkan nama model</string>
+    <string name="copilot_base_url_label">Base URL</string>
+
+    <string name="copilot_probe">Uji koneksi</string>
+    <string name="copilot_probe_running">Menguji…</string>
+    <string name="copilot_probe_ok_format">Tersambung dalam %1$d ms. Balasan: %2$s</string>
+    <string name="copilot_probe_missing_base_url">Isi base URL terlebih dulu.</string>
+    <string name="copilot_probe_missing_model">Isi nama model terlebih dulu.</string>
+
+    <string name="copilot_error_no_key">Tambahkan key terlebih dulu.</string>
+    <string name="copilot_error_unauthorized">Key ditolak. Pastikan key-nya lengkap dan memang dari penyedia ini.</string>
+    <string name="copilot_error_rate_limited">Terlalu banyak permintaan, atau saldo akun sudah habis. Coba lagi nanti.</string>
+    <string name="copilot_error_timeout">Tidak ada balasan dalam batas waktu. Periksa koneksi Anda.</string>
+    <string name="copilot_error_network">Tidak bisa menjangkau penyedia. Periksa koneksi Anda.</string>
+    <string name="copilot_error_refused">Model menolak menjawab.</string>
+    <string name="copilot_error_server_format">Penyedia sedang bermasalah (%1$d). Coba lagi nanti.</string>
+    <string name="copilot_error_malformed">Balasan datang dalam format yang tidak bisa kami baca. Periksa nama modelnya.</string>
+    <string name="copilot_error_unknown">Terjadi kesalahan. Coba lagi.</string>
+    <string name="copilot_error_search_disabled">Organisasi pemilik key ini menonaktifkan pencarian web.</string>
+
+    <string name="copilot_section_behavior">Perilaku</string>
+    <string name="copilot_long_press">Tekan lama untuk panduan</string>
+    <string name="copilot_long_press_subtitle">Tekan lama layar streaming untuk membuka panel panduan game</string>
+    <string name="copilot_tts">Bacakan jawaban</string>
+    <string name="copilot_tts_subtitle">Memakai suara text-to-speech di ponsel Anda</string>
+
+    <string name="copilot_section_guide">Panduan game</string>
+    <string name="copilot_guide_depth">Kedalaman pencarian</string>
+    <string name="copilot_guide_depth_subtitle">Berapa banyak pencarian web yang boleh dipakai satu panduan</string>
+    <string name="copilot_guide_depth_low">Ringan (maks. 3)</string>
+    <string name="copilot_guide_depth_medium">Standar (maks. 5)</string>
+    <string name="copilot_guide_depth_high">Menyeluruh (maks. 8)</string>
+    <string name="copilot_guide_english">Cari juga dalam bahasa Inggris</string>
+    <string name="copilot_guide_english_subtitle">Sumber berbahasa Inggris biasanya paling lengkap; panduan tetap ditulis dalam bahasa Anda</string>
+    <string name="copilot_guide_price">Perkiraan biaya per panduan</string>
+    <string name="copilot_guide_price_value">Sekitar $%1$s</string>
+    <string name="copilot_guide_clear">Hapus panduan tersimpan</string>
+    <plurals name="copilot_guide_clear_subtitle">
+        <item quantity="other">%1$d panduan tersimpan di ponsel ini</item>
+    </plurals>
+    <string name="copilot_guide_clear_confirm">Hapus semua panduan tersimpan? Tindakan ini tidak bisa dibatalkan.</string>
+
+    <string name="copilot_section_voice">Perintah suara</string>
+    <string name="copilot_voice_row">Perintah suara</string>
+    <string name="copilot_voice_row_subtitle">Ucapkan “buka peta” dan tombolnya langsung ditekan, tanpa perlu model</string>
+
+    <string name="copilot_section_usage">Penggunaan</string>
+    <string name="copilot_usage_title">Bulan ini</string>
+    <string name="copilot_usage_subtitle">Dihitung hanya di ponsel ini, tidak pernah diunggah. Biayanya hanya perkiraan.</string>
+    <plurals name="copilot_usage_value">
+        <item quantity="other">%1$d pertanyaan · sekitar $%2$s</item>
+    </plurals>
+    <plurals name="copilot_usage_searches">
+        <item quantity="other">%1$d pencarian web</item>
+    </plurals>
+
+    <string name="copilot_privacy_title">Sebelum Anda menyimpan key</string>
+    <string name="copilot_privacy_body">Layar hanya dikirim saat Anda bertanya, dan hanya ke penyedia yang Anda siapkan di sini. Kami tidak punya server perantara, tidak pernah melihat pertanyaan atau layar Anda, dan tidak menyimpan log apa pun.</string>
+    <string name="copilot_privacy_ok">Mengerti</string>
+    <string name="copilot_action_cancel">Batal</string>
+
+    <!-- 語音指令表 -->
+    <string name="copilot_voice_title">Perintah suara</string>
+    <string name="copilot_voice_intro">Perintah yang cocok langsung dijalankan tanpa bertanya ke model. Ketuk salah satu untuk mengganti tombolnya atau menambahkan frasa Anda sendiri.</string>
+    <string name="copilot_voice_off">Nonaktif</string>
+    <string name="copilot_voice_action_buttons_format">Menekan %1$s</string>
+    <string name="copilot_voice_action_changed_format">%1$s (diubah)</string>
+    <string name="copilot_voice_action_screenshot">Menyimpan tangkapan layar di ponsel ini</string>
+    <string name="copilot_voice_action_home">Kembali ke beranda konsol</string>
+    <string name="copilot_voice_action_mic">Membisukan atau menyalakan lagi mikrofon konsol</string>
+    <string name="copilot_voice_action_describe">Menjelaskan apa yang ada di layar</string>
+    <string name="copilot_voice_button">Tombol</string>
+    <string name="copilot_voice_button_default">Default</string>
+    <string name="copilot_voice_button_picker_title">Tombol yang mana?</string>
+    <string name="copilot_voice_button_picker_text">Ditekan sekali saat Anda mengucapkan perintah ini.</string>
+    <string name="copilot_voice_synonyms">Frasa Anda</string>
+    <string name="copilot_voice_synonyms_empty">Untuk saat ini hanya frasa bawaan.</string>
+    <string name="copilot_voice_synonym_label">Tambahkan frasa</string>
+    <string name="copilot_voice_synonym_placeholder">mis. tampilkan peta</string>
+    <string name="copilot_voice_synonym_add">Tambah</string>
+    <string name="copilot_voice_synonym_remove">Hapus</string>
+
+    <string name="voice_cmd_name_map">Buka peta</string>
+    <string name="voice_cmd_name_pause">Jeda</string>
+    <string name="voice_cmd_name_screenshot">Tangkapan layar</string>
+    <string name="voice_cmd_name_share">Bagikan</string>
+    <string name="voice_cmd_name_home">Beranda konsol</string>
+    <string name="voice_cmd_name_touchpad">Touchpad</string>
+    <string name="voice_cmd_name_mic">Mikrofon konsol</string>
+    <string name="voice_cmd_name_describe">Jelaskan layar</string>
+
+    <!-- 改鍵選單的鍵名 -->
+    <string name="copilot_btn_cross">Silang</string>
+    <string name="copilot_btn_circle">Lingkaran</string>
+    <string name="copilot_btn_square">Kotak</string>
+    <string name="copilot_btn_triangle">Segitiga</string>
+    <string name="copilot_btn_dpad_up">D-pad atas</string>
+    <string name="copilot_btn_dpad_down">D-pad bawah</string>
+    <string name="copilot_btn_dpad_left">D-pad kiri</string>
+    <string name="copilot_btn_dpad_right">D-pad kanan</string>
+    <string name="copilot_btn_share">Create / Share</string>
+    <string name="copilot_btn_touchpad">Touchpad</string>
+    <string name="copilot_btn_ps">Tombol PS</string>
+</resources>

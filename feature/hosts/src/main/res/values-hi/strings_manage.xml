@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- कंसोल की सूची -->
+    <string name="hosts_manage_title">कंसोल</string>
+    <string name="hosts_manage_back">वापस</string>
+    <string name="hosts_manage_unit">UNIT %1$02d</string>
+    <string name="hosts_manage_status_ready">तैयार</string>
+    <string name="hosts_manage_status_rest">रेस्ट मोड</string>
+    <string name="hosts_manage_status_offline">इस नेटवर्क पर नहीं है</string>
+    <string name="hosts_manage_wake">जगाएँ</string>
+    <string name="hosts_manage_dismiss">बंद करें</string>
+    <string name="hosts_manage_running_now">चल रहा है: %1$s</string>
+    <string name="hosts_manage_last_connected_at">पिछली बार कनेक्ट %1$s</string>
+    <string name="hosts_manage_never_connected">कभी कनेक्ट नहीं हुआ</string>
+    <string name="hosts_manage_empty_title">अभी कोई कंसोल नहीं</string>
+    <string name="hosts_manage_empty_desc">कंसोल एक बार सेट कर लें, फिर वह इसी सूची में बना रहता है।</string>
+    <string name="hosts_manage_empty_action">कंसोल सेट करें</string>
+    <string name="hosts_manage_add_another">एक और कंसोल जोड़ें</string>
+    <string name="hosts_manage_wake_no_address">इस कंसोल का अभी कोई पता नहीं है। पहले उसे स्कैन करें।</string>
+
+    <!-- कंसोल का विवरण -->
+    <string name="hosts_manage_detail_untitled">कंसोल</string>
+    <string name="hosts_manage_section_console">कंसोल</string>
+    <string name="hosts_manage_section_account">अकाउंट</string>
+    <string name="hosts_manage_section_actions">कार्रवाइयाँ</string>
+    <string name="hosts_manage_row_name">नाम</string>
+    <string name="hosts_manage_row_generation">पीढ़ी</string>
+    <string name="hosts_manage_row_system">सिस्टम वर्शन</string>
+    <string name="hosts_manage_row_address">पता</string>
+    <string name="hosts_manage_row_paired">पेयर किया गया</string>
+    <string name="hosts_manage_row_last_connected">पिछली बार कनेक्ट</string>
+    <string name="hosts_manage_generation_4">चौथी पीढ़ी</string>
+    <string name="hosts_manage_generation_5">पाँचवीं पीढ़ी</string>
+    <string name="hosts_manage_value_unknown">अज्ञात</string>
+    <string name="hosts_manage_value_never">कभी नहीं</string>
+    <string name="hosts_manage_cancel">रद्द करें</string>
+    <string name="hosts_manage_rename_title">कंसोल का नाम बदलें</string>
+    <string name="hosts_manage_rename_desc">यह नाम सिर्फ़ इसी ऐप के अंदर इस्तेमाल होता है।</string>
+    <string name="hosts_manage_rename_label">नाम</string>
+    <string name="hosts_manage_rename_confirm">सेव करें</string>
+    <string name="hosts_manage_account_none">कोई नहीं</string>
+    <string name="hosts_manage_account_title">कंसोल का अकाउंट</string>
+    <string name="hosts_manage_account_desc">वह अकाउंट चुनें जिससे यह कंसोल पेयर है।</string>
+    <string name="hosts_manage_account_empty">सेटिंग्स → अकाउंट में कोई अकाउंट जोड़ें</string>
+    <string name="hosts_manage_account_done">हो गया</string>
+    <string name="hosts_manage_repair">दोबारा पेयर करें</string>
+    <string name="hosts_manage_repair_notice">रीस्टोर के बाद पेयरिंग कीज़ मौजूद नहीं हैं। दोबारा पेयर करें।</string>
+    <string name="hosts_manage_forget">यह कंसोल हटाएँ</string>
+    <string name="hosts_manage_forget_title">यह कंसोल हटाएँ?</string>
+    <string name="hosts_manage_forget_desc">अगली बार खेलने से पहले दोबारा पेयर करना पड़ेगा।</string>
+    <string name="hosts_manage_forget_confirm">हटाएँ</string>
+
+    <!-- अकाउंट पेज -->
+    <string name="hosts_accounts_title">अकाउंट</string>
+    <string name="hosts_accounts_back">वापस</string>
+    <string name="hosts_accounts_empty_title">अभी कोई अकाउंट नहीं</string>
+    <string name="hosts_accounts_empty_desc">कंसोल पेयर करने के लिए, और घर के नेटवर्क के बाहर से कनेक्ट करने के लिए एक अकाउंट चाहिए।</string>
+    <string name="hosts_accounts_add">अकाउंट जोड़ें</string>
+    <string name="hosts_accounts_cancel">रद्द करें</string>
+    <string name="hosts_accounts_signed_in">साइन इन है</string>
+    <string name="hosts_accounts_online_id_only">सिर्फ़ Online ID</string>
+    <string name="hosts_accounts_expired">%1$s · साइन-इन की मियाद ख़त्म</string>
+    <string name="hosts_accounts_needs_relogin">%1$s · रिमोट कनेक्शन के लिए फिर से साइन इन करें</string>
+    <string name="hosts_accounts_remove">हटाएँ</string>
+    <string name="hosts_accounts_remove_title">यह अकाउंट हटाएँ?</string>
+    <string name="hosts_accounts_remove_desc">इससे जुड़े कंसोल लोकल स्तर पर चलते रहेंगे, पर जब तक आप नया अकाउंट न चुनें तब तक उनके पास कोई अकाउंट नहीं होगा।</string>
+    <string name="hosts_accounts_remove_confirm">हटाएँ</string>
+    <string name="hosts_accounts_account_id_copy">कॉपी करें</string>
+    <string name="hosts_accounts_account_id_copied">Account ID कॉपी हो गया</string>
+    <string name="hosts_psn_match_title">आपके अकाउंट के कंसोल</string>
+    <string name="hosts_psn_match_back">वापस</string>
+    <string name="hosts_psn_match_subtitle">चुनें कि आपके अकाउंट का कौन-सा कंसोल वही है जो इस फ़ोन पर पहले से पेयर है। यह मिलान याद रखा जाता है, इसलिए बाद में कंसोल का नाम बदलने या दूसरा पेयर करने से यह नहीं टूटता।</string>
+    <plurals name="hosts_psn_match_auto">
+        <item quantity="one">नाम से %1$d कंसोल का मिलान अपने आप हो गया।</item>
+        <item quantity="other">नाम से %1$d कंसोल का मिलान अपने आप हो गया।</item>
+    </plurals>
+    <string name="hosts_psn_match_unbound">अभी मिलान नहीं हुआ · चुनने के लिए टैप करें</string>
+    <string name="hosts_psn_match_bound">%1$s से मिलान हुआ</string>
+    <string name="hosts_psn_match_disabled">इस कंसोल पर ही रिमोट प्ले बंद है, इसलिए वहाँ चालू होने तक कनेक्ट करना फ़ेल होगा।</string>
+    <string name="hosts_psn_match_pick_title">यह कौन-सा पेयर किया हुआ कंसोल है?</string>
+    <string name="hosts_psn_match_pick_desc">इस फ़ोन पर मौजूद वह कंसोल चुनें जो इससे मेल खाता है। रिमोट कनेक्शन के लिए ज़रूरी है कि कंसोल यहाँ कम से कम एक बार पेयर हुआ हो।</string>
+    <string name="hosts_psn_match_pick_empty">इस फ़ोन पर अभी कोई कंसोल पेयर नहीं हुआ है। पहले होम स्क्रीन से एक पेयर करें।</string>
+    <string name="hosts_psn_match_current">अभी चालू</string>
+    <string name="hosts_psn_match_choose">चुनें</string>
+    <string name="hosts_psn_match_unbind">यह मिलान हटाएँ</string>
+    <string name="hosts_psn_match_cancel">रद्द करें</string>
+    <string name="hosts_psn_match_none_title">कोई कंसोल नहीं मिला</string>
+    <string name="hosts_psn_match_none_desc">इस अकाउंट में रिमोट प्ले के लिए इस्तेमाल हो सकने वाला कोई कंसोल नहीं है। जाँचें कि कंसोल पर रिमोट प्ले चालू है।</string>
+    <string name="hosts_psn_match_needs_relogin">इसे रिमोट कनेक्शन के लिए इस्तेमाल करने हेतु अपने अकाउंट में दोबारा साइन इन करें।</string>
+    <string name="hosts_psn_match_no_account">पहले अकाउंट जोड़ें। ऐप के अंदर साइन इन करना या ब्राउज़र से करना, दोनों चलते हैं; Online ID से खोज नहीं चलती, क्योंकि रिमोट कनेक्शन के लिए पूरा साइन-इन ज़रूरी है।</string>
+</resources>

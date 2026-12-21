@@ -1,0 +1,429 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  FAQ 페이지（한국어）。원문은 values/strings_faq.xml, key 순서는 원문과 동일.
+  답변 안의 기능명과 설정 경로는 이 locale 의 기존 UI 문자열 표기를 그대로 사용.
+-->
+<resources>
+
+    <!-- ============================== 페이지 프레임 ============================== -->
+    <string name="faq_title">자주 묻는 질문</string>
+    <string name="faq_intro">가장 많이 받는 질문과 해결 방법이에요. 질문을 누르면 펼쳐져요.</string>
+    <string name="faq_footer_title">아직 해결되지 않았나요?</string>
+    <string name="faq_footer_body">무슨 일이 있었는지 적어서 메일로 보내 주세요. 휴대폰 모델, 앱 버전, 가장 최근 연결 진단 요약이 자동으로 첨부되기 때문에 바로 확인해 볼 수 있어요.</string>
+
+    <!-- 진입점: 홈 상단바와 설정 → 정보 -->
+    <string name="home_faq">자주 묻는 질문</string>
+    <string name="settings_faq">자주 묻는 질문</string>
+    <string name="settings_faq_desc">플레이 방식, 연결, 설정, 스트리밍, 컨트롤러, Pro</string>
+    <string name="settings_faq_desc_paid">플레이 방식, 연결, 설정, 스트리밍, 컨트롤러</string>
+
+    <!-- 액션 버튼 -->
+    <string name="faq_action_settings">설정 열기</string>
+    <string name="faq_action_email">메일 보내기</string>
+
+    <!-- ============================== 분류 ============================== -->
+    <string name="faq_section_modes">플레이 방식</string>
+    <string name="faq_section_connection">연결</string>
+    <string name="faq_section_login">설정과 로그인</string>
+    <string name="faq_section_quality">스트리밍과 화면</string>
+    <string name="faq_section_gamepad">컨트롤러</string>
+    <!-- 與設定頁分區 settings_section_live 同名 -->
+    <string name="faq_section_live">라이브 방송</string>
+    <string name="faq_section_copilot">AI 코파일럿</string>
+    <string name="faq_section_purchase">Pro, 결제와 환불</string>
+    <string name="faq_section_purchase_paid">결제와 환불</string>
+    <string name="faq_section_other">기타</string>
+
+    <!-- ============================== 0. 플레이 방식 ============================== -->
+    <string name="faq_q_home_card_modes">콘솔 카드의 ‘스트리밍’, ‘원격’, ‘게임패드’는 무엇이 다른가요?</string>
+    <string name="faq_a_home_card_modes">‘스트리밍’은 집 네트워크를 통해 이 휴대폰에서 콘솔 게임을 플레이하는 방식이에요. 무료이고, 콘솔이 대기 모드면 먼저 깨워요. ‘원격’은 로그인한 계정을 거쳐 어디서든 같은 일을 하는 방식으로, Pro 기능이에요. ‘게임패드’는 휴대폰을 화면 없는 컨트롤러로 바꿔서 게임은 TV로 보며 플레이하는 방식이고, 이것도 무료예요. 카드는 콘솔마다 마지막으로 고른 방식을 기억해요.</string>
+    <string name="faq_a_home_card_modes_paid">‘스트리밍’은 집 네트워크를 통해 이 휴대폰에서 콘솔 게임을 플레이하는 방식이에요. 콘솔이 대기 모드면 먼저 깨워요. ‘원격’은 로그인한 계정을 거쳐 어디서든 같은 일을 하는 방식이에요. ‘게임패드’는 휴대폰을 화면 없는 컨트롤러로 바꿔서 게임은 TV로 보며 플레이하는 방식이에요. 카드는 콘솔마다 마지막으로 고른 방식을 기억해요.</string>
+
+    <string name="faq_q_pad_mode_what">게임패드 모드에서는 왜 화면이 안 나오나요?</string>
+    <string name="faq_a_pad_mode_what">게임패드 모드는 입력만 콘솔로 보내기 때문에 게임은 TV로 봐요. 휴대폰과 콘솔이 같은 네트워크에 있어야 하고, 콘솔이 대기 모드면 깨운 뒤 30초 정도 계속 다시 시도해요. 휴대폰에서 게임 화면을 보려면 메뉴를 열고 ‘스트리밍으로 전환’을 누르세요.</string>
+
+    <string name="faq_q_extra_controller">콘솔에 연결된 컨트롤러와 함께 휴대폰을 두 번째 컨트롤러로 쓸 수 있나요?</string>
+    <string name="faq_a_extra_controller">아니요. 휴대폰은 설정할 때 쓴 계정의 리모트 플레이 컨트롤러로 연결되기 때문에, 쓰던 컨트롤러 옆에 하나 더 붙는 게 아니라 그 컨트롤러를 대신해요. 콘솔에 직접 연결된 컨트롤러는 동시에 조작할 수 없어요. 콘솔이 그 컨트롤러를 게스트 같은 다른 사용자로 바꾸게 하고, 그러면 두 컨트롤러가 계속 조작을 서로 빼앗게 돼요. 휴대폰은 손에 컨트롤러가 없을 때 대신 쓰는 용도이고, 플레이어를 한 명 더 늘리는 용도가 아니에요.</string>
+
+    <string name="faq_q_stream_switched_to_remote">‘스트리밍 시작’을 눌렀더니 카드가 ‘원격’으로 바뀌었어요.</string>
+    <string name="faq_a_stream_switched_to_remote">앱은 먼저 지금 네트워크에서 몇 초 동안 콘솔을 찾아요. 찾지 못하면 카드가 ‘원격’으로 바뀌지만 연결은 하지 않아서, 계정을 거쳐 연결할지는 직접 정할 수 있어요. 집에서 이렇게 된다면 보통 VPN, 게스트 네트워크, 또는 콘솔 전원이 완전히 꺼진 경우예요. 연결 진단을 실행하면 어느 쪽인지 알 수 있어요.</string>
+
+    <string name="faq_q_remote_goes_local">집에서 ‘원격’을 골랐는데 로컬로 스트리밍돼요.</string>
+    <string name="faq_a_remote_goes_local">콘솔이 같은 네트워크에 있으면 그쪽이 더 빠르기 때문에 ‘원격’이 대신 로컬로 스트리밍하고, 이때는 Pro가 필요 없어요. 외출하기 전에 미리 시험해 볼 때처럼 ‘원격’이 항상 계정을 거치게 하려면 설정에서 ‘집에서는 로컬 스트리밍으로 전환’을 끄세요.</string>
+    <string name="faq_a_remote_goes_local_paid">콘솔이 같은 네트워크에 있으면 그쪽이 더 빠르기 때문에 ‘원격’이 대신 로컬로 스트리밍해요. 외출하기 전에 미리 시험해 볼 때처럼 ‘원격’이 항상 계정을 거치게 하려면 설정에서 ‘집에서는 로컬 스트리밍으로 전환’을 끄세요.</string>
+
+    <!-- ============================== A. 연결 ============================== -->
+    <string name="faq_q_no_console_found">스캔해도 콘솔을 찾지 못해요.</string>
+    <string name="faq_a_no_console_found">콘솔은 두 가지 방식으로 나타나요. 휴대폰과 같은 Wi-Fi 네트워크에서 찾아지거나, 로그인한 뒤 계정에서 목록으로 불러와져요. 네트워크 검색은 게스트 네트워크, 두 번째 공유기, VPN을 넘지 못하니 이것부터 확인하고, 콘솔은 켜 두거나 대기 모드로 두세요. 그래도 나타나지 않으면 ‘콘솔 선택’ 단계에서 ‘IP 주소 입력’을 누르고 콘솔 주소를 넣어 주세요. 직접 입력한 주소는 페어링 코드로 페어링해야 해요.</string>
+
+    <string name="faq_q_same_network_but_not">휴대폰이 같은 Wi-Fi에 있는데 ‘이 네트워크에 없음’이라고 나와요.</string>
+    <string name="faq_a_same_network_but_not">하나의 네트워크처럼 보여도 이런 일이 생기는 원인이 몇 가지 있어요. 게스트 네트워크는 공유기가 같아도 메인 네트워크와 분리돼 있어요. 2.4 GHz와 5 GHz 대역에 서로 다른 이름을 쓰는 공유기에서는 두 기기가 다른 서브넷에 놓일 수 있고, 무선 기기끼리 서로 보지 못하게 막는 공유기도 있어요. VPN이나 사설 DNS 앱이 경로를 가로챌 수도 있어요. 연결 진단을 실행하고 ‘콘솔과 같은 네트워크’ 항목을 보면 양쪽 주소가 함께 표시돼요.</string>
+
+    <string name="faq_q_wake_from_rest">콘솔이 대기 모드에서 연결되지 않거나, 깨워도 반응이 없어요.</string>
+    <string name="faq_a_wake_from_rest">‘스트리밍 시작’은 대기 모드인 콘솔을 알아서 깨우고 최대 25초 정도 기다려요. 게임패드 모드는 30초 정도 계속 다시 시도해요. 직접 깨우려면 설정 → 콘솔, 게임패드 모드 메뉴의 ‘콘솔 깨우기’, 또는 홈 화면 위젯을 쓰면 돼요. 모두 같은 네트워크에서만 되고, 콘솔이 허용해 둔 경우에만 동작해요. 콘솔의 절전 설정에서 ‘인터넷에 연결 상태 유지’와 ‘네트워크에서 콘솔 켜기 사용’을 켜 주세요.</string>
+
+    <string name="faq_q_console_in_use">‘콘솔이 사용 중이에요’라고 나와요.</string>
+    <string name="faq_a_console_in_use">콘솔은 원격 세션을 한 번에 하나만 실행하는데, 다른 휴대폰, 태블릿, PC가 아직 쓰고 있는 거예요. 다른 휴대폰의 게임패드 모드도 여기에 포함돼요. 그 기기나 콘솔에서 세션을 끝낸 다음 다시 시도해 주세요.</string>
+
+    <string name="faq_q_busy_wait_on_switch">모드를 바꾸거나 화질을 바꾼 뒤 한동안 연결 중 상태로 머물러요.</string>
+    <string name="faq_a_busy_wait_on_switch">콘솔이 이전 세션을 놓기까지 몇 초가 걸려요. 그동안 앱은 2초마다 최대 20초까지 조용히 다시 시도하고, 콘솔이 준비되는 대로 연결해요. 그 뒤에도 콘솔이 계속 사용 중일 때만 ‘콘솔이 사용 중이에요’라고 표시돼요.</string>
+
+    <string name="faq_q_remote_play_off">‘콘솔의 리모트 플레이가 꺼져 있어요’라고 나와요.</string>
+    <string name="faq_a_remote_play_off">콘솔은 켜져 있지만 원격 연결을 거부하고 있어요. 콘솔의 설정 → 시스템 → 리모트 플레이에서 ‘리모트 플레이 활성화’를 켠 다음 다시 연결하세요. 연결 진단의 ‘콘솔의 리모트 플레이’ 항목에 마지막으로 확인된 상태가 표시돼요.</string>
+
+    <string name="faq_q_reconnect_three">스트리밍이 끊기면 자동으로 다시 연결되나요?</string>
+    <string name="faq_a_reconnect_three">로컬 스트리밍은 자동으로 다시 연결돼요. 간격을 조금씩 늘려 가며 최대 세 번 다시 시도하고, 약 30초가 지나면 멈춘 뒤 연결 진단을 안내해요. 원격 연결은 다시 시도하지 않으니 콘솔 카드에서 다시 연결하세요. 콘솔이 사용 중이거나, 꺼져 있거나, 리모트 플레이가 꺼져 있거나, 앱 업데이트가 필요할 때도 다시 시도해 봐야 소용이 없어서 다시 시도하지 않아요.</string>
+
+    <string name="faq_q_doctor_what">연결 진단은 무엇을 확인하나요?</string>
+    <string name="faq_a_doctor_what">휴대폰 자체, 콘솔까지 가는 경로, 인터넷으로 나가는 경로, 콘솔이 있는 집 네트워크에서 열여덟 가지를 확인해요. 기기 성능, 휴대폰 네트워크, 콘솔과 같은 네트워크, 콘솔 상태, 콘솔의 리모트 플레이, 왕복 시간과 지터, 연결 속도 추정치, VPN과 필터링 앱, 블루투스 간섭, 공유기 UPnP, 네트워크 주소 변환, 공인 IPv4 주소, PlayStation Network 연결, 계정, 외부 화면, 그리고 콘솔의 공인 주소, 콘솔 쪽 공유기 UPnP, 콘솔 쪽 NAT 유형이에요. 빨간색과 노란색 항목에는 해결 방법이 붙고, 보고서는 복사하거나 공유하거나 메일로 보낼 수 있어요.</string>
+
+    <string name="faq_q_away_from_home">집에서는 되는데 밖에서는 안 돼요.</string>
+    <string name="faq_a_away_from_home">집 밖에서는 콘솔 카드에서 ‘원격’을 고르고 ‘원격으로 플레이’를 누르세요. Pro 기능이고 계정을 거쳐 연결하기 때문에, 계정은 로그인으로 추가돼 있어야 하고 콘솔도 한 번 매칭해 둬야 해요. 연결에는 보통 20~40초가 걸리고, 집 공유기의 UPnP도 알아서 시도해요. 실패하면 메시지에 이유가 나와요. 흔한 원인은 이어지는 질문에서 다루고, 집 VPN을 쓰면 무료로 우회할 수 있어요.</string>
+    <string name="faq_a_away_from_home_paid">집 밖에서는 콘솔 카드에서 ‘원격’을 고르고 ‘원격으로 플레이’를 누르세요. 계정을 거쳐 연결하기 때문에, 계정은 로그인으로 추가돼 있어야 하고 콘솔도 한 번 매칭해 둬야 해요. 연결에는 보통 20~40초가 걸리고, 집 공유기의 UPnP도 알아서 시도해요. 실패하면 메시지에 이유가 나와요. 흔한 원인은 이어지는 질문에서 다루고, 집 VPN을 쓰는 것도 한 가지 방법이에요.</string>
+
+    <string name="faq_q_remote_needs_match">‘원격’에서 먼저 콘솔을 매칭해야 한다고 나와요.</string>
+    <string name="faq_a_remote_needs_match">‘원격’은 계정의 콘솔 중 어느 것이 이 휴대폰에서 페어링한 콘솔인지 알아야 해요. 카드를 누르거나 설정 → 원격 연결을 열고, ‘계정의 콘솔’에서 한 번만 골라 주세요. 그 콘솔은 이 휴대폰에서 이미 페어링돼 있어야 하고, 계정은 Online ID가 아니라 로그인으로 추가돼 있어야 해요.</string>
+
+    <string name="faq_q_remote_failed">원격 연결이 실패해요. 흔한 원인은 무엇인가요?</string>
+    <string name="faq_a_remote_failed">화면의 메시지가 원인을 알려 줘요. 콘솔이 응답하지 않았다면 콘솔을 켜 두거나 대기 모드로 두고, 절전 설정에서 ‘인터넷에 연결 상태 유지’와 ‘네트워크에서 콘솔 켜기 사용’을 켜 주세요. 네트워크가 직접 연결을 허용하지 않는다면 다른 네트워크를 써 보거나, 설정에서 ‘원격 연결 포트 추측’을 켜거나, 집 VPN을 쓰세요. 통신사가 공인 주소 하나를 여러 가입자에게 나눠 쓰게 한다면 포트 전달로는 해결되지 않으니 네트워크를 바꾸거나 VPN을 쓰세요. 로그인이 만료됐다면 그 계정으로 다시 로그인하세요.</string>
+
+    <string name="faq_q_psn_proxy_drops">PSN에 연결이 안 되거나, 프록시를 켜자마자 끊기나요?</string>
+    <string name="faq_a_psn_proxy_drops">PSN 접속이 어려운 곳에서는 원격 연결에 경로가 두 갈래로 필요해요. 게임 스트림은 직접 연결돼야 하고, 로그인과 PSN 연결은 프록시를 거쳐도 돼요. VPN 모드로 돌아가는 프록시 앱은 게임 스트림까지 터널로 끌어들여서 연결이 끊겨요. 프록시 앱을 앱별 프록시로 바꾸고 Relaypad를 우회 목록에 추가하세요. 그다음 설정 → PSN 연결 프록시에서 ‘자동’을 고르거나, ‘수동’을 골라 프록시 앱의 로컬 포트를 입력하세요(유형 HTTP, 호스트 127.0.0.1, Clash는 보통 7890, v2rayNG는 10809). 제대로 되는지는 연결 진단의 ‘PlayStation Network 연결’ 항목에서 확인할 수 있어요.</string>
+
+    <string name="faq_q_port_forward_when">포트 전달을 설정해야 하나요?</string>
+    <string name="faq_a_port_forward_when">보통은 필요 없어요. ‘원격’이 UPnP를 알아서 시도하고, 포트 전달은 집 공유기가 연결을 막고 있을 때만 도움이 돼요. 통신사가 주소 하나를 여러 가입자에게 나눠 쓰게 할 때는 소용이 없어요. 꼭 필요하다면 설정 → 공유기 포트 전달에서 포트를 자동으로 열거나, 직접 설정할 수 있게 포트 목록을 볼 수 있어요. 전달한 포트는 콘솔을 인터넷에 열어 두는 셈이라, 집 VPN이 더 안전한 선택이에요.</string>
+
+    <string name="faq_q_console_cgnat">콘솔 쪽 네트워크가 CGNAT나 이중 NAT라면 어떻게 하나요?</string>
+    <string name="faq_a_console_cgnat">연결 진단을 열고 ‘콘솔 쪽 네트워크’ 섹션을 보세요. 휴대폰이 콘솔과 같은 Wi-Fi에 있을 때나 원격으로 연결했을 때 측정돼요. 이중 NAT는 공유기가 두 겹으로 있는 상태로, 보통 통신사 모뎀과 직접 단 공유기 조합이에요. 모뎀을 브리지 모드로 바꾸거나, 모뎀에서 DMZ를 켜고 내 공유기를 가리키도록 설정하세요. CGNAT는 통신사가 공인 주소 하나를 여러 가구에 나눠 쓰게 하는 상태라 포트 전달로는 해결되지 않아요. 통신사에 공인 IP 주소를 요청하세요. 두 경우 모두 외부에서 직접 연결할 필요가 없는 Tailscale 같은 집 VPN을 써도 돼요.</string>
+
+    <string name="faq_q_away_vpn">VPN으로 집 네트워크 밖에서 플레이할 수 있나요?</string>
+    <string name="faq_a_away_vpn">네, 집 VPN을 쓰면 돼요. 항상 켜 두는 기기를 콘솔과 같은 네트워크에 두고, 휴대폰에서 그 네트워크에 접속하세요. NAS나 라즈베리 파이, PC에서 Tailscale을 쓰면 명령 한 줄이면 되고(tailscale up --advertise-routes=집 서브넷, 그다음 관리 화면에서 경로를 승인), WireGuard나 OpenVPN 서버가 내장된 공유기도 방식은 같아요. VPN을 연결한 뒤에는 평소처럼 콘솔 카드에서 ‘스트리밍 시작’을 누르세요. 네트워크 검색은 VPN을 넘지 못해서, 앱이 콘솔이 집에서 쓰던 주소로도 바로 연결을 시도해요. 콘솔은 먼저 집에서 페어링해 둬야 하고, 속도 상한은 집 인터넷의 업로드 속도가 돼요.</string>
+
+    <string name="faq_q_multiple_hosts">콘솔이나 계정을 여러 개 등록할 수 있나요?</string>
+    <string name="faq_a_multiple_hosts">둘 다 가능하고, 둘 다 무료예요. 페어링한 콘솔은 모두 목록에 남고, 설정 → 콘솔에서 콘솔마다 다른 계정을 연결할 수 있어요. 계정 자체는 설정 → 계정에서 관리해요.</string>
+
+    <string name="faq_q_restore_lost_keys">새 휴대폰으로 바꿨더니 콘솔이 사라졌거나 연결되지 않아요.</string>
+    <string name="faq_a_restore_lost_keys">콘솔, 계정, 페어링 키는 클라우드 백업에 포함되지 않아서 새 휴대폰에서는 다시 설정해야 해요. 계정을 추가하고 콘솔마다 한 번씩 페어링하세요. 휴대폰 간 데이터 이전으로 콘솔 목록이 따라왔더라도 키는 이전 휴대폰에 묶여 있어서 넘어오지 않아요. 설정 → 콘솔에서 콘솔을 고르고 ‘다시 페어링’을 누르세요. 로그인으로 추가한 계정도 다시 로그인하라고 나올 수 있어요.</string>
+
+    <!-- ============================== B. 설정과 로그인 ============================== -->
+    <string name="faq_q_account_id_why">왜 Account ID가 필요한가요?</string>
+    <string name="faq_a_account_id_why">콘솔은 어느 계정의 기기인지 밝히는 기기와만 페어링하기 때문에, Account ID는 페어링 자체의 일부예요. 계정에 연결된 12자짜리 ID이고 비밀번호가 아니에요. 설정 과정에서 가장 먼저 묻고, 나중에 설정 → 계정에서 계정을 더 추가할 수도 있어요. 로그인으로 추가한 계정은 계정의 콘솔 목록 보기, 코드 없이 설정, ‘원격’까지 쓸 수 있어요.</string>
+
+    <string name="faq_q_login_paths">계정을 추가하는 방법에는 무엇이 있나요?</string>
+    <string name="faq_a_login_paths">‘Account ID 가져오기’에는 두 그룹이 있어요. 추천하는 로그인 그룹에는 공식 페이지에서 비밀번호로 로그인하는 ‘앱 안에서 로그인’과, 패스키와 비밀번호 관리자를 쓸 수 있는 ‘브라우저로 로그인’이 있어요. ‘로컬 설정만’은 로그인이 필요 없어요. ‘고급’을 열고 ‘Account ID 입력’을 고른 다음, 이 앱에 이미 로그인한 다른 휴대폰에 있는 12자 ID를 입력하면 돼요. 로그인하지 않아도 집에서 페어링하고 플레이할 수 있지만, 코드 없이 설정과 ‘원격’은 쓸 수 없어요.</string>
+
+    <string name="faq_q_passkey_login">계정에 패스키를 쓰고 있어요. 어떻게 로그인하나요?</string>
+    <string name="faq_a_passkey_login">‘브라우저로 로그인’을 고르세요. 앱 안의 로그인 페이지에서는 패스키가 동작하지 않지만 브라우저에서는 평소처럼 동작하고, 앱으로 돌아오면 주소를 자동으로 읽어 와요.</string>
+
+    <string name="faq_q_browser_paste">브라우저로 로그인한 다음에는 무엇을 하나요?</string>
+    <string name="faq_a_browser_paste">로그인이 끝나면 브라우저가 빈 페이지에 머무는데, 정상이에요. 주소창에서 주소 전체를 복사하고 앱으로 돌아오면 자동으로 읽어 와요. 아무 반응이 없으면 아래 입력란에 붙여 넣고, code= 뒤의 내용까지 모두 복사됐는지 확인하세요.</string>
+
+    <string name="faq_q_embedded_login_blank">앱 안의 로그인 페이지가 빈 화면이거나 열리지 않아요.</string>
+    <string name="faq_a_embedded_login_blank">일부 네트워크와 휴대폰은 앱 안에서 그 페이지를 막아요. 페이지가 계속 비어 있거나 불러오지 못하면 앱이 이를 알아차리고 이유를 알려 주며, ‘다시 시도’와 ‘브라우저로 열기’를 보여 줘요. 브라우저로 로그인해도 결과는 같으니, 다시 시도해도 안 되면 브라우저로 바꾸세요. 2단계 인증은 로그인 페이지 안에서 처리돼요.</string>
+
+    <string name="faq_q_sign_in_code_expired">로그인 코드가 만료됐다고 나와요.</string>
+    <string name="faq_a_sign_in_code_expired">주소에 담긴 코드는 짧은 시간만 유효해요. ‘로그인 페이지 다시 열기’로 로그인한 뒤 곧바로 앱으로 돌아오세요. 브라우저를 쓴다면 ‘로그인 페이지 열기’를 다시 누르고 새 주소를 복사하세요.</string>
+
+    <string name="faq_q_local_setup_limits">로그인하지 않고 설정할 수 있나요?</string>
+    <string name="faq_a_local_setup_limits">네, ‘로컬 설정만’을 쓰면 돼요. ‘고급’을 열고 ‘Account ID 입력’을 고른 다음, 이 앱에 로그인한 다른 휴대폰의 설정 → 계정에 표시되는 12자 ID를 입력하세요. 그러면 집 네트워크에서 페어링하고 플레이할 수 있지만, 코드 없이 설정, 계정의 콘솔, ‘원격’은 모두 로그인한 계정이 있어야 해요. 로그인한 다른 휴대폰이 없다면 ‘앱 안에서 로그인’이나 ‘브라우저로 로그인’을 쓰세요.</string>
+
+    <string name="faq_q_account_relogin">계정에 ‘로그인 만료됨’이라고 나와요.</string>
+    <string name="faq_a_account_relogin">설정 → 계정에서 그 계정 옆의 ‘다시 로그인’을 누르세요. 전에 로그인했던 방식으로 열려요. 로그인은 ‘원격’, 코드 없이 설정, 계정의 콘솔 목록에만 쓰이기 때문에, 이미 페어링한 콘솔은 어느 쪽이든 집에서 계속 쓸 수 있어요.</string>
+
+    <string name="faq_q_pin_vs_no_pin">‘페어링 코드로 페어링’과 ‘코드 없이 설정’ 중 무엇을 골라야 하나요?</string>
+    <string name="faq_a_pin_vs_no_pin">‘페어링 코드로 페어링’은 몇 초면 끝나지만, 콘솔 앞에 있어야 하고 휴대폰도 같은 네트워크에 있어야 해요. ‘코드 없이 설정’은 어디서든, 콘솔이 대기 모드여도 할 수 있고 30초 정도 걸려요. 같은 계정으로 로그인한 5세대 콘솔, 로그인으로 추가한 계정, 켜져 있는 리모트 플레이, 최신 시스템 소프트웨어가 필요해요. 어느 쪽이든 설정한 뒤에는 똑같이 쓸 수 있어요.</string>
+
+    <string name="faq_q_pair_failed">페어링에 실패하거나 페어링 코드가 만료돼요.</string>
+    <string name="faq_a_pair_failed">페어링 코드는 300초 동안만 유효하고 한 번만 쓸 수 있어요. 콘솔에서 새 코드를 받아 바로 입력해 주세요. 5세대는 설정 → 시스템 → 리모트 플레이 → 기기 연결, 4세대는 설정 → 리모트 플레이 연결 설정 → 기기 추가예요. ‘콘솔 패스코드(선택)’는 다른 번호로, 콘솔에 설정한 4자리 패스코드예요. 콘솔이 요구하지 않으면 비워 두세요. 5세대 콘솔에서는 ‘다른 방법 선택’을 눌러 ‘코드 없이 설정’을 시도할 수도 있어요.</string>
+
+    <string name="faq_q_no_pin_failed">‘코드 없이 설정’에 실패했어요.</string>
+    <string name="faq_a_no_pin_failed">메시지가 원인을 알려 줘요. 콘솔이 계정에 없거나 기본 콘솔이 아닌 경우, 리모트 플레이가 꺼져 있는 경우, 콘솔이 응답하지 않은 경우, 같은 이름의 콘솔이 두 대 있는 경우, 네트워크가 직접 연결을 허용하지 않은 경우, 로그인이 만료된 경우 중 하나예요. 원인을 해결한 뒤 코드 없이 다시 시도하거나, ‘다른 방법 선택’을 눌러 콘솔 앞에서 페어링 코드로 페어링하세요. 이 방법은 휴대폰이 같은 네트워크에 있어야 해요.</string>
+
+    <string name="faq_q_remove_account">계정을 삭제하면 어떻게 되나요?</string>
+    <string name="faq_a_remove_account">이 휴대폰이 그 계정과 로그인 정보를 잊을 뿐이에요. 그 계정에 연결된 콘솔은 집에서 계속 쓸 수 있지만, 설정 → 콘솔 → 해당 콘솔 → 콘솔 계정에서 다시 고르기 전까지는 계정이 없는 상태가 돼요. 콘솔이나 계정 자체에는 아무것도 바뀌지 않아요.</string>
+
+    <string name="faq_q_login_privacy">제 비밀번호를 볼 수 있나요?</string>
+    <string name="faq_a_login_privacy">아니요. 비밀번호는 공식 로그인 페이지에서 입력하고 이 앱에는 자체 서버가 없어서, 거기에 입력한 내용은 저희를 거치지 않아요. 앱은 Account ID, Online ID, 로그인 토큰을 이 휴대폰에 보관하고, 토큰과 페어링 키는 Android 키스토어로 암호화해요. Online ID 조회는 공개 서비스를 거쳐요.</string>
+
+    <!-- ============================== C. 스트리밍과 화면 ============================== -->
+    <string name="faq_q_hud_panel_where">스트리밍 중에 조작 버튼은 어디에 있나요?</string>
+    <string name="faq_a_hud_panel_where">상단 바는 몇 초 뒤에 사라져요. 화면의 빈 곳을 누르면 다시 나타나고, 슬라이더 아이콘은 퀵 패널을 열며 ‘길게 눌러 종료’는 스트리밍을 끝내요. 빈 곳을 길게 눌러도 퀵 패널이 열려요.</string>
+
+    <string name="faq_q_free_720p">무료로는 어디까지 쓸 수 있나요?</string>
+    <string name="faq_a_free_720p">집 네트워크에서 H.264로 최대 720p·30 fps 스트리밍을 시간 제한 없이, 광고 없이 쓸 수 있어요. 이 상한은 세션을 시작할 때마다 적용돼요. 게임패드 모드는 전부 무료이고 상한이 없어요. Android TV에서 스트리밍하려면 Pro가 필요해요.</string>
+
+    <string name="faq_q_pro_quality">1080p와 60 fps는 어떻게 켜나요?</string>
+    <string name="faq_a_pro_quality">둘 다 일회성 결제인 Pro가 필요해요. 설정 → 화질에서 고르면 결제 화면이 열리고, 돌아오면 고른 설정이 적용돼요. 스트리밍 중에 퀵 패널의 ‘화질’에서 고를 수도 있어요. 거기서 구매했다면 설정을 다시 고르고 ‘다시 연결해서 적용’을 누르세요.</string>
+    <string name="faq_a_pro_quality_paid">설정 → 화질에서 고르세요. 스트리밍 중에 퀵 패널의 ‘화질’에서 고른 다음 ‘다시 연결해서 적용’을 눌러도 돼요. 휴대폰도 처리를 따라가야 하니, 1080p에서 화면이 끊기면 연결 진단을 한 번 돌려 볼 만해요.</string>
+
+    <string name="faq_q_change_quality_mid_stream">스트리밍 중에 해상도나 프레임 레이트를 바꿀 수 있나요?</string>
+    <string name="faq_a_change_quality_mid_stream">네. 퀵 패널을 열고 ‘화질’에서 고른 다음 ‘다시 연결해서 적용’을 누르세요. 화면이 몇 초 멈춰요. 원격 연결은 도중에 바꿀 수 없어서 다음 연결부터 적용돼요. 코덱, 비트레이트, 디코더는 설정 → 화질에 있어요.</string>
+
+    <string name="faq_q_aspect_modes">‘화면에 맞추기’, ‘늘여서 채우기’, ‘확대해서 채우기’는 무엇이 다른가요?</string>
+    <string name="faq_a_aspect_modes">‘화면에 맞추기’는 원래 비율을 지키고 검은 여백을 남겨요. ‘늘여서 채우기’는 화면을 채우면서 영상을 살짝 왜곡해요. ‘확대해서 채우기’는 가장자리를 잘라 내서 화면을 채우는데, 화면이 긴 휴대폰에서는 보통 이걸 골라요. 설정 → 화면 비율이나 퀵 패널의 ‘화면 비율’에서 바꿀 수 있어요.</string>
+
+    <string name="faq_q_split_layout">태블릿이나 폴더블에서 화면 패드가 영상을 가려요.</string>
+    <string name="faq_a_split_layout">퀵 패널을 열고 ‘레이아웃’을 ‘분할’로 바꾸세요. 영상과 화면 패드가 따로 배치돼 서로 가리지 않아요. ‘자동’은 화면이 세로일 때나 폴더블을 반쯤 펼쳤을 때 이미 이렇게 배치해요. 이 옵션은 태블릿과 폴더블에서만 나타나고, 무료예요.</string>
+
+    <string name="faq_q_screen_dim">화면이 원래보다 어두워 보여요.</string>
+    <string name="faq_a_screen_dim">퀵 패널의 ‘화면 어둡게’ 때문이에요. 화면 버튼이 잘 보이도록 영상을 어둡게 하는 기능으로, 끝까지 낮추면 꺼져요. 버튼 자체를 흐리게 하는 ‘오버레이 투명도’와는 별개예요.</string>
+
+    <string name="faq_q_stutter">화면이 끊기거나 프레임이 밀려요.</string>
+    <string name="faq_a_stutter">휴대폰보다 무선 연결이 원인인 경우가 대부분이에요. 같은 공유기의 5 GHz 네트워크에 접속하고, 공유기에 더 가까이 가고, 가능하면 콘솔은 유선으로 연결하세요. 연결 진단을 실행해서 왕복 시간과 연결 속도 추정치를 보세요. 30 ms를 넘거나 15 Mbps 아래면 화면이 버티지 못해요. 스트리밍 중에는 퀵 패널에서 해상도나 프레임 레이트를 낮추면 바로 나아져요.</string>
+
+    <string name="faq_q_picture_glitch_fix">화면이 깨지거나 멈추는데 소리는 계속 나와요.</string>
+    <string name="faq_a_picture_glitch_fix">퀵 패널을 열고 ‘동작’의 ‘화면 복구’를 누르세요. 콘솔에 새 화면을 요청해요. 계속 반복되면 해상도를 낮추고 연결 진단을 실행해 보세요.</string>
+
+    <string name="faq_q_perf_overlay_numbers">성능 오버레이의 숫자는 무슨 뜻인가요?</string>
+    <string name="faq_a_perf_overlay_numbers">지연 시간은 왕복 시간에 이 휴대폰이 프레임 하나를 디코딩하고 그리는 시간을 더한 값이라, 콘솔과 화면 자체는 빠진 추정치예요. 60 ms 미만이면 초록색, 100 ms를 넘으면 빨간색으로 표시돼요. 비트레이트가 설정한 값보다 한참 낮으면 네트워크가, 비트레이트는 괜찮은데 디코딩이 오래 걸리면 휴대폰이 발목을 잡고 있는 거예요. 퀵 패널에서 ‘컴팩트’나 ‘상세’를 고를 수 있어요. 성능 오버레이는 Pro 기능이에요.</string>
+    <string name="faq_a_perf_overlay_numbers_paid">지연 시간은 왕복 시간에 이 휴대폰이 프레임 하나를 디코딩하고 그리는 시간을 더한 값이라, 콘솔과 화면 자체는 빠진 추정치예요. 60 ms 미만이면 초록색, 100 ms를 넘으면 빨간색으로 표시돼요. 비트레이트가 설정한 값보다 한참 낮으면 네트워크가, 비트레이트는 괜찮은데 디코딩이 오래 걸리면 휴대폰이 발목을 잡고 있는 거예요. 퀵 패널에서 ‘컴팩트’나 ‘상세’를 고를 수 있어요.</string>
+
+    <string name="faq_q_hevc_hdr_unavailable">HEVC나 HDR을 고를 수 없거나, 스트리밍이 H.264로 바뀌어요.</string>
+    <string name="faq_a_hevc_hdr_unavailable">둘 다 Pro 기능이에요. HEVC는 이 휴대폰에 해당 디코더가 있어야 하고, HDR은 지원하는 화면이 필요해요. 옵션을 쓸 수 없는 이유는 화질 화면에 표시돼요. 스트리밍을 시작할 때 휴대폰이 그 형식을 디코딩하지 못하면 알아서 H.264나 SDR로 바꾸고 알려 줘요.</string>
+    <string name="faq_a_hevc_hdr_unavailable_paid">HEVC는 이 휴대폰에 해당 디코더가 있어야 하고, HDR은 지원하는 화면이 필요해요. 옵션을 쓸 수 없는 이유는 화질 화면에 표시돼요. 스트리밍을 시작할 때 휴대폰이 그 형식을 디코딩하지 못하면 알아서 H.264나 SDR로 바꾸고 알려 줘요.</string>
+
+    <string name="faq_q_ps4_hevc">PS4에서 HEVC나 HDR을 쓸 수 있나요?</string>
+    <string name="faq_a_ps4_hevc">아니요. Slim과 Pro를 포함한 모든 PS4는 H.264만 보내고, HEVC와 HDR은 PS5 기능이에요. 코덱 설정은 모든 콘솔에 공통으로 적용돼요. PS5에서는 그대로 쓰이고, PS4로 스트리밍할 때는 자동으로 H.264로 바뀌면서 알려 주니까 PS5도 있다면 HEVC를 켜 둬도 괜찮아요.</string>
+
+    <string name="faq_q_pip">다른 앱으로 전환해도 스트리밍이 계속되나요?</string>
+    <string name="faq_a_pip">네, Pro에서 돼요. 스트리밍 중에 앱을 벗어나면 화면이 작은 창으로 줄어든 채 계속 재생돼요. 창을 누르면 다시 연결하지 않고 전체 화면으로 돌아가고, 창을 닫으면 스트리밍이 끝나요. TV에 화면을 띄우고 있을 때는 작은 창으로 바뀌지 않아요. 설정 → 화면 속 화면에서 끌 수 있어요.</string>
+    <string name="faq_a_pip_paid">네. 스트리밍 중에 앱을 벗어나면 화면이 작은 창으로 줄어든 채 계속 재생돼요. 창을 누르면 다시 연결하지 않고 전체 화면으로 돌아가고, 창을 닫으면 스트리밍이 끝나요. TV에 화면을 띄우고 있을 때는 작은 창으로 바뀌지 않아요. 설정 → 화면 속 화면에서 끌 수 있어요.</string>
+
+    <string name="faq_q_mobile_data">스트리밍하면 데이터를 얼마나 쓰나요?</string>
+    <string name="faq_a_mobile_data">해상도에 따라 달라요. 시간당 최대 약 360p는 1 GB, 540p는 2.7 GB, 720p는 4.5 GB, 1080p는 6.8 GB이고, 비트레이트를 수동으로 올리면 더 늘어요. 실제 사용량은 이보다 적은 경우가 많아요. 모바일 데이터에서는 VPN으로 집에 연결해 스트리밍할 때도, ‘원격’을 쓸 때도 기본으로 720p, 30 fps를 사용해요. 직접 고른 화질을 유지하려면 설정 → 모바일 데이터를 끄세요.</string>
+
+    <!-- 외부 화면(13): 휴대폰을 TV에 연결하면 화면은 TV로, 패드는 손에 -->
+    <string name="faq_q_external_display">화면을 TV에 띄울 수 있나요?</string>
+    <string name="faq_a_external_display">네. 스트리밍 중에 USB-C to HDMI 케이블로 휴대폰을 TV에 연결하거나, 시스템 설정에서 화면 캐스팅을 시작하세요. 그러면 TV에는 게임 화면만 나오고 휴대폰은 컨트롤러가 돼요. 이건 Pro 기능이에요. Pro가 없어도 TV에는 화면 속 버튼까지 포함한 휴대폰 화면 전체가 그대로 미러링돼요. TV에는 아무것도 설치하지 않고 로그인도 하지 않으니, 호텔이나 친구 집 TV에서도 괜찮아요.</string>
+    <string name="faq_a_external_display_paid">네. 스트리밍 중에 USB-C to HDMI 케이블로 휴대폰을 TV에 연결하거나, 시스템 설정에서 화면 캐스팅을 시작하세요. 그러면 TV에는 게임 화면만 나오고 휴대폰은 컨트롤러가 돼요. TV에는 아무것도 설치하지 않고 로그인도 하지 않으니, 호텔이나 친구 집 TV에서도 괜찮아요.</string>
+
+    <string name="faq_q_external_lag">TV에 나오는 화면이 느리게 느껴져요</string>
+    <string name="faq_a_external_lag">먼저 TV를 게임 모드로 바꾸세요. 대부분의 TV는 일반 화면 모드에서 60~120 ms의 지연이 더해지는데, 게임 모드로 바꾸면 10~30 ms까지 내려가요. 다른 어떤 조정도 여기에는 못 미쳐요. 그다음은 케이블이 캐스팅보다 나아요. 무선 캐스팅은 화면을 한 번 더 인코딩해야 해서 100 ms 이상이 더 붙어요. 마지막이 스트리밍 자체인데, 네트워크가 좋을수록 빠르고 집에서 하면 밖에서 연결할 때보다 훨씬 빨라요.</string>
+
+    <string name="faq_q_external_not_working">케이블을 꽂았는데 아무 반응이 없어요</string>
+    <string name="faq_a_external_not_working">모든 휴대폰이 USB-C 단자로 영상을 내보낼 수 있는 건 아니에요. 플래그십은 대체로 되지만 중급기는 안 되는 경우가 많고, 해 보기 전에는 알 방법이 없어요. 케이블을 꽂은 채로 연결 진단을 한 번 실행해 보세요. ‘외부 화면’ 항목이 시스템에서 TV를 인식하고 있는지 알려 줘요. 인식하지 못한다면 휴대폰이나 어댑터가 원인이고, 시스템 설정의 무선 캐스팅이 그 대안이에요.</string>
+
+    <string name="faq_q_external_power">HDMI 케이블을 꽂은 채로 충전할 수 있나요?</string>
+    <string name="faq_a_external_power">전원 입력이 따로 있는 어댑터라야 돼요. USB-C 단자는 영상 신호가 차지하고 있고, 스트리밍에 디코딩까지 더해지면 배터리가 빨리 닳으니, 오래 플레이할 거라면 HDMI와 패스스루 충전을 지원하는 전원 공급형 USB-C 허브를 하나 갖춰 두면 좋아요.</string>
+
+    <string name="faq_q_external_hotel_tv">호텔 방 TV에서는 안 돼요</string>
+    <string name="faq_a_external_hotel_tv">호텔 TV 중에는 HDMI 단자를 꺼 두거나 패널 뒤에 숨겨 놓은 것이 있는데, 이건 앱이 어떻게 할 수 있는 부분이 아니에요. 손이 닿는 단자가 있다면 다른 TV와 똑같이 동작해요. 그렇지 않으면 스트리밍은 평소처럼 휴대폰에서 계속 즐기면 돼요.</string>
+
+    <string name="faq_q_external_hdcp">복사 방지 때문에 화면이 까맣게 나오지 않나요?</string>
+    <string name="faq_a_external_hdcp">아니에요. 앱이 디코딩하는 건 보호된 콘텐츠가 아니라 평범한 영상 스트림이라, HDMI로 연결해도 TV에 정상으로 나와요. 일부 영상 앱에서 외부 화면에 띄울 때 생기는 검은 화면은 나오지 않아요.</string>
+
+    <!-- ============================== D. 컨트롤러 ============================== -->
+    <string name="faq_q_virtual_pad_layout">화면 버튼을 옮길 수 있나요?</string>
+    <string name="faq_a_virtual_pad_layout">네, 무료예요. 설정 → 패드 레이아웃에서 모든 레이아웃을 보고 내 레이아웃의 이름을 바꾸거나 삭제할 수 있고, 레이아웃을 누르면 어떤 조작키든 끌어서 옮기고, 크기를 바꾸고, 흐리게 하거나 숨길 수 있어요. ‘프리셋’에서 Standard, Compact, Remote, Fighting, Racing 중 하나로 시작할 수 있고, ‘JSON 내보내기’와 ‘JSON 가져오기’로 클립보드를 거쳐 레이아웃을 다른 휴대폰으로 옮길 수 있어요. 휴대폰에서는 가로 레이아웃을 편집하고, 태블릿에는 분할 화면에서 쓰는 레이아웃을 위한 ‘세로’ 탭이 더 있어요.</string>
+
+    <string name="faq_q_custom_layout_in_stream">스트리밍 중에 내 레이아웃을 쓸 수 있나요?</string>
+    <string name="faq_a_custom_layout_in_stream">네. 퀵 패널의 ‘레이아웃’에서 ‘사용자 지정’을 누르고 내 가로 레이아웃 중 하나를 고르세요. ‘컴팩트’와 ‘표준’은 기본 제공 레이아웃으로, 화면을 최대한 덜 가리도록 만들었어요. 고른 레이아웃이 삭제되면 스트리밍은 ‘컴팩트’로 돌아가요. 기본 레이아웃을 편집하면 내 버전이 사본으로 저장되기 때문에 원본도 그대로 남아요.</string>
+
+    <string name="faq_q_pad_in_stream">스트리밍 중에 화면 패드가 보이지 않거나 흐려요.</string>
+    <string name="faq_a_pad_in_stream">퀵 패널의 ‘게임패드’를 확인하세요. ‘자동’은 물리 컨트롤러가 연결돼 있는 동안 패드를 숨기고, ‘숨김’은 항상 숨기고, ‘항상 표시’는 계속 화면에 둬요. ‘미니멀 모드’에서도 숨겨져요. 스트리밍은 더 작고 흐린 키를 쓰는 ‘컴팩트’ 레이아웃으로 시작하니, 잘 안 보이면 ‘레이아웃’을 ‘표준’으로 바꾸거나 ‘오버레이 투명도’를 높이세요.</string>
+
+    <string name="faq_q_stick_dpad_toggle">‘컴팩트’ 레이아웃에서 스틱과 방향키는 어떻게 바꾸나요?</string>
+    <string name="faq_a_stick_dpad_toggle">원형 조작키 아래쪽 가장자리의 작은 탭을 누르세요. 스틱과 방향키가 번갈아 바뀌고, 왼쪽과 오른쪽은 따로 바뀌어요.</string>
+
+    <string name="faq_q_touchpad_onscreen">화면 터치패드는 어떻게 쓰나요?</string>
+    <string name="faq_a_touchpad_onscreen">손가락 한 개나 두 개로 밀면 터치가 전달되고, 빠르게 톡 누르면 터치패드 클릭이 돼요. 클릭을 누른 채로 유지하는 동작은 지원하지 않아요.</string>
+
+    <string name="faq_q_physical_gamepad">실제 컨트롤러도 쓸 수 있나요?</string>
+    <string name="faq_a_physical_gamepad">네. Android가 블루투스나 USB로 인식하는 컨트롤러는 그대로 전달되고, 컨트롤러 제조사에 맞는 기본 매핑이 적용돼요. 게임패드 모드에서는 화면 패드도 함께 쓸 수 있어요. 스트리밍 중에는 화면 패드도 표시할지 한 번 물어보고, 나중에 퀵 패널의 ‘게임패드’에서 바꿀 수 있어요. 여러 컨트롤러와 화면 패드는 콘솔에서 모두 컨트롤러 하나로 인식돼요.</string>
+
+    <string name="faq_q_remap_buttons">컨트롤러 버튼이 엉뚱한 자리에 있어요.</string>
+    <string name="faq_a_remap_buttons">컨트롤러를 연결한 채로 설정 → 버튼 매핑을 열고 컨트롤러를 고르세요. 동작을 누르고 원하는 키를 누르면 돼요. 스틱은 반전할 수 있고, ‘실시간 테스트’에서 각 키가 무엇을 보내는지 볼 수 있어요. 변경 사항을 남기려면 ‘저장’을 누르세요. 매핑은 컨트롤러 모델별로 저장돼서 같은 모델의 컨트롤러 두 대는 같은 매핑을 쓰고, ‘초기화’를 누르면 기본값으로 돌아가요.</string>
+
+    <string name="faq_q_missing_ps_button">컨트롤러에 PS 버튼이나 터치패드가 없거나, 눌러도 반응이 없어요.</string>
+    <string name="faq_a_missing_ps_button">대부분의 컨트롤러에는 조합 키가 있어요. Select와 Start를 함께 누르면 PS 버튼, Select와 L3를 함께 누르면 터치패드 클릭이에요. 원래 PS 버튼이 있는 컨트롤러는 터치패드 조합만 있어요. 조합은 바꿀 수 없지만, 설정 → 버튼 매핑에서 PS, 터치패드, MIC를 원하는 단일 키에 대신 지정할 수 있어요. 화면 패드의 표준 레이아웃에도 모든 키가 있어요.</string>
+
+    <string name="faq_q_console_controller_phone">콘솔용 컨트롤러를 휴대폰에 연결해도 모든 기능이 되나요?</string>
+    <string name="faq_a_console_controller_phone">블루투스로 연결하면 버튼과 스틱은 전달되지만, 터치패드 스와이프, 모션 센서, 마이크는 전달되지 않아요. 스트리밍 중에 USB로 연결했다면 퀵 패널에서 ‘허용’을 눌러 어댑티브 트리거, 라이트 바, 컨트롤러 햅틱을 쓸 수 있고, 누구나 무료예요. ‘USB 접근이 차단됐어요’라고 나오면 휴대폰의 다른 드라이버가 컨트롤러를 쓰고 있는 거니, 블루투스로 연결하세요.</string>
+
+    <string name="faq_q_vibration">진동과 버튼 진동은 어떻게 동작하나요?</string>
+    <string name="faq_a_vibration">게임의 진동은 물리 컨트롤러에 모터가 있으면 컨트롤러로, 없으면 휴대폰으로 전달돼요. 화면 키를 누를 때 짧게 울리는 진동은 게임패드 모드 메뉴의 ‘입력’에 있는 ‘버튼 진동’이에요. 누를 때마다 다음 단계로 바뀌어 꺼짐부터 3까지 있고, 고른 단계는 기억돼요.</string>
+
+    <string name="faq_q_mic_gyro">마이크와 모션 센서는 어디에 있나요?</string>
+    <string name="faq_a_mic_gyro">게임패드 모드에서는 둘 다 메뉴의 ‘입력’ 안에 있어요. ‘모션 센서’는 휴대폰의 자이로스코프와 가속도계 값을 보내고, 연결할 때마다 꺼진 상태로 시작해요. 마이크는 처음에 권한을 요청하고, 그다음부터는 누를 때마다 ‘사용 중’과 ‘음소거’가 바뀌어요. 스트리밍 중에는 모션 센서가 없고, 마이크는 화면 패드의 MIC 키예요. 둘 다 무료예요.</string>
+
+    <string name="faq_q_quick_actions">콘솔을 대기 모드로 두거나 콘솔 홈 화면으로 가려면 어떻게 하나요?</string>
+    <string name="faq_a_quick_actions">게임패드 모드 메뉴의 ‘동작’에 ‘콘솔 깨우기’, ‘콘솔 대기 모드로’, ‘콘솔 홈’, 그리고 잠금을 풀 때까지 터치를 무시하는 ‘화면 잠금’이 있어요. 화면 패드의 PS 버튼도 쓸 수 있어요.</string>
+
+    <string name="faq_q_remote_layout">콘솔의 영상 앱을 조작하는 데 쓸 수 있나요?</string>
+    <string name="faq_a_remote_layout">네. 게임패드 모드에서 메뉴 ‘레이아웃’의 ‘리모컨 레이아웃’을 켜면 미디어 앱에 맞춘 큰 키가 나와요. 다른 레이아웃을 고르려면 다시 끄세요.</string>
+
+    <!-- ============================== D1. 直播（docs/28 §4.7、L10）==============================
+         答案逐題對過程式碼（2026-11-16）：畫面用詞照 feature/live 的 strings.xml（Go live、Live mode、
+         Status／Scene／Audio／Chat 分頁、Show my camera、Mic on stream、Hide、BRB 等），設定路徑照 app 的
+         settings_row_live_destinations。功能名稱暫定（docs/28 §14 #1），答案裡盡量少重複。
+         還沒真機驗證的行為（隊友語音進不進直播、主機內建直播能不能並用）寫成不承諾的說法；熄屏直播這一版沒開放。
+         平台名不翻譯（Twitch、YouTube、Kick、TikTok LIVE、Restream 等）。
+         收費相關三題依 FaqLiveOffer 放（FaqContent.live）：live_watermark 人人都有，關浮水印收費時用 _pro 那一版答案；
+         live_pro_trial 只給新用戶（進階功能收費）；live_early_access 只給 live_paid_since 之前裝的早期用戶。 -->
+    <string name="faq_q_live_what_needed">방송하려면 무엇이 필요한가요?</string>
+    <string name="faq_a_live_what_needed">이 앱에 이미 설정해 둔 내 콘솔, 그리고 방송할 플랫폼의 계정이에요. 컴퓨터도 캡처보드도 필요 없어요. 콘솔 카드에서 ‘방송 시작’을 누르고 플레이 방식, 방송할 곳, 플랫폼 연결, 마지막 확인 순서로 따라가세요. 이미 플레이 중이라면 퀵 패널을 열고 ‘방송 시작’을 누르세요. 방송 중에는 모서리의 배지를 누르면 방송 패널이 열려요.</string>
+
+    <string name="faq_q_live_platforms">어떤 플랫폼으로 방송할 수 있나요?</string>
+    <string name="faq_a_live_platforms">Twitch, YouTube, Kick과 함께 TikTok LIVE, Facebook, Instagram, X, Rumble, Telegram, Bilibili, Huya, Douyu, TwitCasting, niconico, SOOP, CHZZK, VK Video Live를 지원해요. Restream, Castr 같은 멀티 송출 서비스를 쓰면 방송 하나를 더 많은 플랫폼으로 넘길 수 있고, ‘사용자 지정 서버’에는 어떤 RTMP나 RTMPS 주소든 넣을 수 있어요. ‘조건 있음’ 표시가 붙은 플랫폼은 일부 계정만 방송할 수 있으니, 골라서 어떤 조건이 있는지 확인하세요.</string>
+
+    <string name="faq_q_live_no_pc_quality">정말 컴퓨터나 캡처보드 없이 되나요? 화질은 어때요?</string>
+    <string name="faq_a_live_no_pc_quality">네. 휴대폰이 두 가지 일을 다 해요. 콘솔에서 게임 화면을 받고, 위에 올린 요소를 더한 다음, 그 결과를 플랫폼으로 보내요. 화면의 출발점은 리모트 플레이가 보내 주는 영상이라 HDR 없이 최대 1080p이고 콘솔에서 이미 한 번 압축된 상태여서, 캡처보드가 더 선명하게 나와요. 가장 좋은 결과를 내려면 집 Wi-Fi에서 콘솔을 1080p로 스트리밍하세요. 방송을 시작할 때 콘솔 스트리밍이 HDR을 쓰고 있으면 방송 색이 바래 보일 수 있으니, 설정 → 화질에서 HDR을 끄고 다시 연결하세요.</string>
+
+    <string name="faq_q_live_capture_mode">방송 모드가 뭔가요? 컨트롤러는 어디에 연결하나요?</string>
+    <string name="faq_a_live_capture_mode">TV로 플레이하고 휴대폰은 캡처보드처럼 방송을 맡는 방식이에요. 첫 단계에서 ‘TV에서’를 고르세요. 그러면 휴대폰에는 시청자가 보는 화면이 나오고, 화면 패드는 나오지 않으며, 게임 소리는 TV에서 나오니 휴대폰에서는 나지 않아요. 컨트롤러는 블루투스나 USB로 휴대폰에 연결하고(USB가 가장 안정적이에요) TV를 보면서 플레이하세요. 콘솔에 직접 연결한 컨트롤러는 동시에 쓸 수 없어요. 콘솔이 그 컨트롤러를 다른 사용자로 취급해서 두 컨트롤러가 계속 조작을 빼앗아요. 헤드폰을 쓰거나 휴대폰을 TV 스피커에서 멀리 두면 TV 소리가 마이크에 들어가지 않아요.</string>
+
+    <string name="faq_q_live_stream_key">서버 URL과 스트림 키는 어디서 받나요?</string>
+    <string name="faq_a_live_stream_key">플랫폼을 고르면 연결 단계에 ‘스트림 키 찾는 방법’이 있어요. ‘단계 보기’를 누르면 그 플랫폼의 안내가 나오고, 그 아래 버튼으로 플랫폼 페이지를 열 수 있어요. 스트림 키를 복사하고, 플랫폼이 서버 URL도 알려 준다면 그것도 복사하세요. 클립보드에 주소나 키가 들어 있으면 앱이 사용할지 물어보고, 키가 붙은 전체 주소는 두 칸에 나눠 넣어 줘요. Twitch와 YouTube는 대신 ‘…(으)로 로그인’ 버튼이 나올 수 있고, 그러면 키를 알아서 가져와요. 키는 이 휴대폰에 암호화되어 저장되고, 설정 → 송출 대상에서 바꾸거나 지울 수 있어요.</string>
+
+    <string name="faq_q_live_key_rejected">플랫폼이 스트림 키를 거부했다고 나와요.</string>
+    <string name="faq_a_live_key_rejected">키를 잘못 입력했거나, 만료됐거나, 새 키로 바뀌었을 수 있고, 계정이 아직 방송을 허용받지 못했을 수도 있어요. 플랫폼에서 새 키를 복사해 설정 → 송출 대상 → ‘키 변경’에 붙여넣으세요. 키가 맞다면 플랫폼의 조건을 확인하세요. Twitch는 2단계 인증을 켜야 키를 보여 주고, YouTube는 채널 인증이 필요하며 처음에는 최대 24시간이 걸릴 수 있고, TikTok과 Facebook은 팔로워 수 조건이 있어요. 이미 진행 중이던 방송을 플랫폼이 끝냈다면 같은 키로 다른 곳에서 방송 중일 수 있어요.</string>
+
+    <string name="faq_q_live_tiktok_key">TikTok이 스트림 키를 주지 않아요. 어떻게 하나요?</string>
+    <string name="faq_a_live_tiktok_key">어떤 계정에 키를 줄지는 TikTok이 정해요. 만 18세 이상이어야 하고 보통 팔로워가 1,000명 이상이어야 하는데, 그래도 꼭 받을 수 있는 건 아니에요. 계정에 키가 생기면 컴퓨터에서 TikTok LIVE Center를 열고 제목과 카테고리를 정한 뒤 키를 확인할 수 있어요. TikTok은 보통 방송마다 새 키를 주기 때문에 앱은 방송을 시작할 때마다 새 키를 붙여넣으라고 해요. Instagram, Bilibili, Douyu도 같은 방식이에요. Instagram은 공개 계정에 팔로워 1,000명, Bilibili는 팔로워 5,000명과 실명 인증이 필요해요.</string>
+
+    <string name="faq_q_live_mic_voice">시청자에게 내 마이크와 팀원 목소리가 들리나요?</string>
+    <string name="faq_a_live_mic_voice">내 마이크는 방송 패널 위쪽의 ‘마이크’나 ‘오디오’ 탭의 ‘방송에 마이크 송출’을 켰을 때만 방송에 나가고, 처음에는 꺼져 있어요. 이건 화면 패드의 MIC 키로 쓰는 콘솔 음성 채팅과는 별개라서 시청자와만, 팀원과만, 둘 다, 또는 아무와도 말하지 않게 고를 수 있어요. 팀원 목소리는 콘솔이 이 휴대폰으로 보내는 게임 소리에 섞어 줄 때만 방송에 나가요. 평소 스트리밍할 때 휴대폰에서 들리는 소리가 곧 시청자가 듣는 소리예요.</string>
+
+    <string name="faq_q_live_viewers_see">시청자에게 내 알림이나 화면 버튼이 보이나요?</string>
+    <string name="faq_a_live_viewers_see">아니요. 방송은 콘솔이 보내는 게임 화면과 소리에, 켜 둔 경우 카메라, 장면 카드, 모서리의 작은 표시를 더해서 만들어요. 화면 패드, 퀵 패널, 방송 패널과 그 배지, 알림 등 휴대폰의 다른 것은 전혀 들어가지 않아요. 콘솔에서 비밀번호를 입력할 때처럼 잠깐 게임을 가리고 싶다면 방송 패널 위쪽의 ‘가리기’를 누르세요. 다시 누를 때까지 게임 화면과 소리가 카드로 바뀌어요.</string>
+
+    <string name="faq_q_live_camera">내 카메라는 어떻게 넣나요?</string>
+    <string name="faq_a_live_camera">방송 패널을 열고 ‘장면’ 탭의 ‘카메라’에서 ‘내 카메라 보이기’를 켜세요. ‘카메라 모서리’나 ‘사이드바’처럼 카메라 자리가 있는 레이아웃을 고르세요. ‘전체 화면’에는 자리가 없어요. 상자를 끌면 카메라가 움직이고 가장 가까운 모서리에 맞춰지며, 같은 탭에서 전면·후면 카메라, 좌우 반전, 모양, 테두리, 크기도 바꿀 수 있어요. 처음에 카메라 접근 권한을 물어보는데, 거부해도 다른 기능은 그대로 쓸 수 있어요.</string>
+
+    <string name="faq_q_live_vertical">세로로 방송하려면 어떻게 하나요?</string>
+    <string name="faq_a_live_vertical">방송 전 마지막 단계에서 ‘화면 방향’을 ‘세로 9:16’으로 바꾸세요. ‘장면’ 탭의 세로 레이아웃은 흐린 배경 가운데에 게임을 두는 ‘가운데’, 위에 게임을 두고 아래에 카메라 자리를 남기는 ‘위아래’, 게임을 잘라 화면을 꽉 채우는 ‘꽉 채우기’가 있어요. TikTok이나 Instagram처럼 세로로 보는 플랫폼을 고르면 가능한 경우 알아서 세로로 바뀌어요.</string>
+
+    <string name="faq_q_live_two_platforms">두 플랫폼에 동시에 방송할 수 있나요?</string>
+    <string name="faq_a_live_two_platforms">네. 같은 방송을 두 플랫폼에 보낼 수 있고, 다른 방향 버전을 세 번째 플랫폼에 하나 더 보낼 수도 있어요. 예를 들어 가로는 Twitch와 YouTube에, 세로는 TikTok에 보내는 식이에요. 방송 전 마지막 단계의 ‘동시 송출’에서 설정하세요. 모든 송출이 휴대폰에서 업로드되기 때문에 송출마다 업로드 속도가 따로 필요하고, 다른 방향을 하나 더 보내면 휴대폰도 더 힘들어요. 송출 대상 하나가 실패해도 나머지는 계속 방송돼요. 더 많은 플랫폼에 보내려면 Restream 같은 멀티 송출 서비스에 한 번만 방송하고 그곳에서 플랫폼들을 연결하세요.</string>
+
+    <string name="faq_q_live_stutter">방송이 끊기거나 자꾸 끊어져요.</string>
+    <string name="faq_a_live_stutter">보통 업로드 속도 때문이에요. 게임 화면이 들어오는 같은 Wi-Fi로 방송이 나가기 때문이에요. 업로드가 힘들어지면 앱이 먼저 비트레이트를, 그다음 프레임 레이트를 낮추고, 회복되면 다시 올려요. 방송 중에 해상도는 바꾸지 않아요. 연결이 끊기면 알아서 다시 연결하고 녹화는 계속돼요. 집 Wi-Fi에서, 가능하면 5 GHz로 공유기 가까이에서 방송하고, 방송 전에 화질을 낮추고, 방송 패널의 ‘상태’ 탭에서 무슨 일이 일어나는지 확인하세요. 모바일 데이터나 집 밖에서 플레이할 때도 방송은 되지만 화질이 떨어져요.</string>
+
+    <string name="faq_q_live_phone_hot">방송 중에 휴대폰이 뜨거워져요.</string>
+    <string name="faq_a_live_phone_hot">게임을 받으면서 방송 화면을 만들고 인코딩까지 동시에 하는 건 휴대폰에 힘든 일이에요. 뜨거워지면 앱이 알아서 단계적으로 낮춰요. 먼저 프레임 레이트, 그다음 카메라를 15 fps로, 그다음 카메라 끄기, 두 번째 방송이 있다면 그것을 멈추고, ‘상태’ 탭에 이유를 알려 줘요. 방송 중에 해상도는 그대로이니, 휴대폰이 계속 뜨겁다면 다음에는 720p30으로 시작하세요. 휴대폰은 케이스를 벗기고 통풍이 잘되는 곳에 두세요. 방송 모드에서는 ‘화면 끄기 절전’도 도움이 돼요.</string>
+
+    <string name="faq_q_live_screen_off">방송 중에 화면을 끄거나 다른 앱으로 바꿀 수 있나요?</string>
+    <string name="faq_a_live_screen_off">아니요. 방송은 스트리밍 화면에서 돌아가요. 설정에서 화면 속 화면이 켜져 있으면 앱을 벗어날 때 게임이 작은 창으로 줄어들고 방송은 계속돼요. 다른 앱 뒤로 가거나 화면이 꺼져서 스트리밍 화면이 약 15초 넘게 보이지 않으면 방송이 멈추고, 스트리밍 화면을 나가면 바로 종료돼요. 방송 모드에서는 ‘화면 끄기 절전’으로 방송을 계속하면서 화면을 검게 하고 어둡게 할 수 있고, 아무 곳이나 탭하면 다시 켜져요.</string>
+
+    <string name="faq_q_live_console_drop">방송 중에 콘솔 연결이 끊기면 어떻게 되나요?</string>
+    <string name="faq_a_live_console_drop">방송은 계속되고 시청자에게는 ‘자리 비움’ 카드가 보여요. 콘솔 연결이 돌아오면 게임도 알아서 돌아오고, 약 3분 동안 돌아오지 않으면 방송이 끝나요. 이건 연결이 저절로 끊겼을 때만 해당돼요. 직접 세션을 끝내면 방송도 함께 끝나요. 방송 패널 위쪽의 ‘자리 비움’으로 직접 카드를 띄울 수도 있어요.</string>
+
+    <string name="faq_q_live_blocked_card">시청자에게 이 장면은 방송에 보여 줄 수 없다는 카드가 보여요.</string>
+    <string name="faq_a_live_blocked_card">일부 게임과 콘솔 화면은 원격 표시를 허용하지 않아서 콘솔이 그 화면을 보내지 않아요. 검은 화면이나 멈춘 화면 대신 시청자에게 이 카드가 보이고, 콘솔이 다시 화면을 보내면 게임도 알아서 돌아와요. 이걸 바꾸는 설정은 없고, 게임에 따라 달라요.</string>
+
+    <string name="faq_q_live_recordings">녹화 영상은 어디에 저장되나요?</string>
+    <string name="faq_a_live_recordings">방송 전 마지막 단계에서 ‘이 휴대폰에도 영상 저장’을 켜거나 ‘방송 없이 녹화만’을 고르세요. Android 10 이상에서는 완성된 영상이 Movies/Relaypad에 저장되어 갤러리와 파일 관리자에 나와요. 그보다 낮은 버전에서는 앱 전용 폴더인 Android/data/com.relaypad.remoteplay.app/files/Movies에 남고, 앱을 삭제하면 함께 지워져요. 방송이 끝난 뒤 요약 화면에서 영상을 ‘열기’와 ‘공유’할 수 있어요.</string>
+
+    <!-- 人人都有這一題。關浮水印不收費（live_watermark_paid 關著）時用這一版：任何人都能關，答案不提 Pro -->
+    <string name="faq_q_live_watermark">방송 모서리의 표시를 옮기거나 끌 수 있나요?</string>
+    <string name="faq_a_live_watermark">네. 방송 패널의 ‘장면’ 탭에 있는 ‘워터마크’ 항목에서 ‘워터마크 표시’를 켜고 끄고, 표시할 모서리를 고를 수 있어요.</string>
+    <!-- 關浮水印收費時（live_watermark_paid 預設開）用這一版。早期用戶也看得到，所以不提試用。預設角落照 LiveSettings.watermarkCorner -->
+    <string name="faq_a_live_watermark_pro">옮길 수는 있지만 끄려면 Pro가 필요해요. 첫 방송부터 모든 방송의 모서리에 작은 Relaypad 표시가 나와요. 방송 패널 ‘장면’ 탭의 ‘워터마크’ 항목에서 네 모서리 중 하나를 고를 수 있고, 처음에는 오른쪽 위에 있어요. Pro를 구매한 뒤에는 같은 곳에서 ‘워터마크 표시’를 끄면 돼요.</string>
+
+    <!-- 只給新用戶（進階功能收費）。清單不在這裡重寫，指到購買區 faq_q_pro_contents 的題目原文，兩邊不會講得不一樣 -->
+    <string name="faq_q_live_pro_trial">Pro 체험 방송에는 무엇이 포함되고, 끝나면 어떻게 되나요?</string>
+    <string name="faq_a_live_pro_trial">처음 몇 번의 방송에서는 카메라 창, 세로 9:16, 두 번째 플랫폼, 즉시 다시보기를 쓸 수 있고, 남은 체험 방송 횟수는 방송 패널에 표시돼요. 5분보다 짧은 방송은 횟수에 들어가지 않아요. 체험에는 모서리 워터마크 끄기가 포함되지 않아요. 체험이 끝난 뒤에도 플랫폼 하나에 최대 1080p60으로 시간 제한 없이 무료로 계속 방송하고 녹화할 수 있어요. 나머지는 Pro가 필요하며, 자세한 내용은 ‘Pro는 무엇이 추가되나요?’를 보세요. 카메라, 레이아웃 등 설정은 그대로 남으니 Pro를 구매하면 바로 돌아와요.</string>
+
+    <!-- 只給早期用戶（live_paid_since 有設、這支手機在那之前就裝了，FaqLiveOffer.earlyAccess）。
+         比的是首次安裝時間：換新手機或解除安裝重裝才算新安裝，清除資料不算 -->
+    <string name="faq_q_live_early_access">카메라, 세로, 두 번째 플랫폼에 Pro가 필요한가요?</string>
+    <string name="faq_a_live_early_access">아니요. 이 휴대폰에는 이 기능들에 Pro가 필요해지기 전에 Relaypad가 설치됐기 때문에, 카메라 창, 세로 9:16, 두 번째 플랫폼, 즉시 다시보기를 여기서는 무료로 쓸 수 있고 체험 횟수도 따로 세지 않아요. 새 휴대폰에 설치하거나 삭제한 뒤 다시 설치하면 새 설치로 처리돼요.</string>
+
+    <string name="faq_q_live_console_broadcast">콘솔 자체의 방송 기능도 동시에 쓸 수 있나요?</string>
+    <string name="faq_a_live_console_broadcast">보통은 안 돼요. 리모트 플레이 세션 중에는 콘솔이 대체로 방송을 하지 않고, 이 앱은 그 기능을 건드리지 않아요. 하지만 휴대폰만으로 방송할 수 있고 콘솔보다 더 많은 플랫폼을 지원하니 콘솔 방송 기능은 필요 없어요.</string>
+
+    <!-- ============================== D2. AI 코파일럿 ============================== -->
+    <string name="faq_q_copilot_cost">AI 코파일럿은 유료인가요?</string>
+    <string name="faq_a_copilot_cost">저희는 돈을 받지 않아요. 내 API 키로 작동해서 저희가 키를 다루지 않고 웃돈도 붙이지 않으며, 쓴 만큼 제공업체가 직접 청구해요. 설정 → AI 코파일럿의 ‘공략 검색’에서 고른 제공업체 기준 공략 1개당 대략적인 비용을 볼 수 있고, ‘사용량’에서 웹 검색 횟수를 포함한 이번 달 추정치를 볼 수 있어요.</string>
+
+    <string name="faq_q_copilot_privacy">내 화면은 어디로 가나요?</string>
+    <string name="faq_a_copilot_privacy">요청할 때만 보내요. 공략 주제, 게임 이름, 그리고 첨부했다면 스트리밍 화면을 줄인 한 장면이 설정한 제공업체로 바로 가고, 웹 검색은 제공업체가 해요. 중간에 저희 서버는 없고 기록도 남기지 않아요. 공략은 이 휴대폰에만 저장돼요. 키는 이 휴대폰에만 암호화해서 저장되고, 키가 없으면 아무것도 보내지 않아요.</string>
+
+    <string name="faq_q_copilot_guide">공략은 어디서 가져오나요?</string>
+    <string name="faq_a_copilot_guide">공략을 검색하면 설정한 모델이 직접 웹을 검색해요. Anthropic, Google, OpenAI, DeepSeek 모두 자기 쪽에서 검색을 실행해요. 모델이 결과를 읽고 내 언어로 단계별 공략을 써 주고, 아래에 출처를 붙여요. 공략은 이 휴대폰에만 저장되니 다시 열어도 비용이 들지 않아요.</string>
+
+    <string name="faq_q_copilot_guide_nosearch">공략에 ‘웹 검색 없음’이라고 나오는 이유는 뭔가요?</string>
+    <string name="faq_a_copilot_guide_nosearch">웹을 검색할 수 있는 건 Anthropic, Google, DeepSeek, 그리고 OpenAI 공식 엔드포인트뿐이에요. OpenRouter나 Ollama 같은 자체 호스팅 또는 서드파티 OpenAI 호환 엔드포인트는 모델이 원래 알고 있는 지식으로만 답해서, 최신 게임은 정보가 오래됐을 수 있어요. 검색 기반 공략을 원하면 Anthropic, Google, DeepSeek 카드를 고르거나 ‘OpenAI 호환’ 카드에 OpenAI 공식 엔드포인트를 입력하세요.</string>
+
+    <string name="faq_q_copilot_guide_cost">공략 하나에 비용이 얼마나 드나요?</string>
+    <string name="faq_a_copilot_guide_cost">Anthropic과 OpenAI는 토큰 요금 외에 웹 검색 1회당 약 1센트(미국 달러)를 받아서, 공략 하나에 대략 8~15센트예요. Google은 매달 수천 회의 무료 검색이 포함돼요. DeepSeek은 토큰 요금만 받아서 1센트에 한참 못 미쳐요. 설정의 ‘검색 깊이’로 검색 횟수를 제한할 수 있고, ‘사용량’에서 이번 달 추정치를 볼 수 있어요.</string>
+
+    <string name="faq_q_copilot_get_key">API 키는 어떻게 받나요?</string>
+    <string name="faq_a_copilot_get_key">Anthropic은 Anthropic Console의 ‘API keys’에서 만들어요. Google은 Google AI Studio에서 ‘Get API key’를 누르세요. DeepSeek은 DeepSeek Platform의 ‘API keys’에서 만들면 돼요. ‘OpenAI 호환’은 OpenAI나 OpenRouter 같은 제공업체 대시보드에서 받은 키를 쓰면 돼요. 내 PC에서 돌리는 Ollama라면 그 주소를 ‘Base URL’에 넣고, 키는 아무거나 입력한 뒤 이미지를 읽을 수 있는 모델을 고르세요. 설정 → AI 코파일럿의 Anthropic, Google, DeepSeek 카드에 ‘키 발급받기’ 링크가 있어요.</string>
+
+    <string name="faq_q_copilot_wrong">공략이 왜 틀렸나요?</string>
+    <string name="faq_a_copilot_wrong">출처가 오래됐거나 다른 버전, 다른 플랫폼 이야기일 수 있어요. 출처에 버전이 나와 있으면 공략에도 어떤 버전인지 적어 둬요. 챕터, 보스 이름, 빌드를 덧붙여 추가 질문하면 거기에 맞춰 공략을 다시 써 줘요. 게임 이름이 비어 있거나 틀렸다면 검색 전에 패널에서 고치거나, 설정에서 다른 모델을 써 보세요.</string>
+
+    <string name="faq_q_copilot_voice">음성 명령은 어떻게 바꾸나요?</string>
+    <string name="faq_a_copilot_voice">‘지도 열기’, ‘일시정지’, ‘스크린샷’ 같은 기본 명령이 8개 있어요. 설정 → AI 코파일럿 → 음성 명령을 열고 명령을 누르면 누를 버튼을 바꾸거나 나만의 표현을 추가할 수 있어요. 명령이 아닌 말은 공략 패널로 넘어가 공략 주제나 추가 질문이 돼요. 음성 인식 서비스가 없는 휴대폰이거나 마이크 권한이 없으면 패널에서 입력하세요.</string>
+
+    <string name="faq_q_copilot_region">AI 코파일럿이 제공업체에 연결되지 않나요?</string>
+    <string name="faq_a_copilot_region">AI 요청은 앱의 ‘PSN 연결 프록시’를 거치지 않고 휴대폰 자체 연결로 나가요. 지금 있는 곳에서 Anthropic, Google, DeepSeek에 연결되지 않으면 다른 제공업체나 ‘OpenAI 호환’으로 바꾸고, 연결되는 엔드포인트나 내 PC에서 돌리는 Ollama를 입력하세요. 같은 페이지의 ‘연결 테스트’로 되는지 확인할 수 있어요.</string>
+
+    <string name="faq_q_copilot_off">AI 코파일럿은 어떻게 끄나요?</string>
+    <string name="faq_a_copilot_off">설정 → AI 코파일럿에서 ‘AI 코파일럿 사용’을 끄세요. 그러면 스트리밍 화면을 길게 눌렀을 때 다시 퀵 패널이 열리고, 상단 바에서 AI 버튼이 사라져요. 키도 지우려면 키 옆의 ‘지우기’를 누르세요. 암호화된 사본이 바로 삭제돼요.</string>
+
+    <string name="faq_q_copilot_accessibility">화면이 잘 안 보여도 쓸 수 있나요?</string>
+    <string name="faq_a_copilot_accessibility">네. 퀵 패널의 ‘화면 설명’을 쓰거나 음성 버튼에 대고 ‘읽어 줘’라고 말하면 가장 중요한 것부터 말한 다음 화면의 글자를 읽어 줘요. 패널의 공략은 TalkBack을 지원하고, 단계마다 체크할 수 있어요. TalkBack이 켜져 있으면 자막 바의 화면 설명을 TalkBack이 읽어 주고, 꺼져 있으면 설정에서 ‘답변 소리 내어 읽기’를 켜세요.</string>
+
+    <!-- ============================== E. 결제와 환불 ============================== -->
+    <string name="faq_q_controller_free">휴대폰을 컨트롤러로 쓰려면 돈을 내야 하나요?</string>
+    <string name="faq_a_controller_free">아니요. 게임패드 모드는 전부 무료이고 시간 제한도 광고도 없어요. 화면 패드, 레이아웃 편집기, 물리 컨트롤러, 버튼 매핑, 진동, 모션 센서, 터치패드, 마이크, 콘솔 깨우기와 대기 모드 전환, 그리고 원하는 만큼의 콘솔과 계정까지 모두 포함돼요. 게임패드 모드에서는 어디에서도 결제를 요구하지 않아요.</string>
+
+    <string name="faq_q_pro_not_subscription">Pro는 구독인가요?</string>
+    <string name="faq_a_pro_not_subscription">Pro는 현재 Google 계정에 연결되는 일회성 구매예요. 구매할 때 제공되는 Pro 기능에 대해 한 번만 결제하고, 방송마다 내는 요금은 없어요. 실제로 내는 금액은 Google Play 결제 창에 표시되는 가격이에요. 구매가 환불되면 앱이 다음에 Google Play에 확인할 때 Pro가 해제돼요.</string>
+
+    <string name="faq_q_pro_contents">Pro는 무엇이 추가되나요?</string>
+    <!-- 新用戶（進階功能收費）用這一版；早期用戶用 _watermark。畫質不收費，不在清單裡 -->
+    <string name="faq_a_pro_contents">Pro는 라이브 방송에 이런 기능을 더해요. 카메라 창과 카메라 자리를 잡아 주는 레이아웃, 세로 9:16 레이아웃, 두 플랫폼 동시 송출과 세 번째 플랫폼으로 보내는 다른 방향 버전, 마지막 30초 즉시 다시보기, 모서리 워터마크 끄기예요. 처음 몇 번의 방송에서 워터마크 끄기를 뺀 나머지를 모두 써 볼 수 있어요. 그 밖의 기능은 모두 무료예요. 게임패드 모드 전체, HEVC와 HDR로 최대 1080p·60 fps 스트리밍, 집 네트워크 밖에서 플레이, Android TV, 화면 속 화면, 연결 진단, 그리고 시간 제한 없이 플랫폼 하나에 최대 1080p60으로 방송하기(수동 비트레이트와 녹화 포함)예요.</string>
+    <!-- 早期用戶（進階功能免費、只賣關浮水印）用這一版。不提試用 -->
+    <string name="faq_a_pro_contents_watermark">이 휴대폰에서 Pro로 더해지는 건 방송 모서리 워터마크 끄기 하나예요. 카메라, 세로, 두 플랫폼 동시 송출, 즉시 다시보기를 포함한 모든 라이브 방송 기능이 여기서는 이미 무료이고, 게임패드 모드, 최대 1080p·60 fps 스트리밍, 집 네트워크 밖에서 플레이, Android TV도 무료예요.</string>
+
+    <string name="faq_q_pro_restore">휴대폰을 바꿨더니 Pro가 사라졌어요.</string>
+    <string name="faq_a_pro_restore">구매는 휴대폰이 아니라 Google 계정을 따라가요. 앱이 시작할 때 Google Play에 확인하고, 이 휴대폰의 Google Play가 구매할 때 쓴 계정이면 Pro를 알아서 잠금 해제해요. 해제되지 않으면 설정 → Pro로 업그레이드를 열고 ‘구매 복원’을 누르세요. Google Play에 연결하지 못하면 앱이 바로 알려 주니, 연결과 Google Play 로그인 상태를 확인하고 다시 시도해 주세요.</string>
+
+    <string name="faq_q_purchase_pending_failed">결제했는데 Pro가 아직 잠금 해제되지 않았어요.</string>
+    <string name="faq_a_purchase_pending_failed">매장 현금 결제 같은 일부 결제 수단은 결제가 완료될 때까지 대기 상태로 남아요. Google Play가 확인하는 즉시 Pro가 잠금 해제돼요. 앱이 열려 있으면 바로, 아니면 다음에 앱을 시작할 때예요. 구매가 실패했다면 Google Play에서 결제 수단을 확인하고 나중에 다시 시도해 주세요.</string>
+    <string name="faq_q_legacy_paid_locked">유료 앱이던 시절에 구매했는데, 지금 일부 기능이 잠겨 있어요.</string>
+    <string name="faq_a_legacy_paid_locked">가지고 계셨던 것은 그대로 유지돼요. 보통 앱 데이터를 지우거나 새 휴대폰에 다시 설치한 뒤에 생기는데, 앱이 사용자를 알아보는 데 쓰는 설치 날짜가 초기화되기 때문이에요. 앱 자체의 Google Play 영수증에 있는 주문 번호를 적어서 메일을 보내 주세요. 전부 다시 잠금 해제되는 프로모션 코드를 보내 드려요.</string>
+
+    <string name="faq_q_refund">환불은 어떻게 받나요?</string>
+    <string name="faq_a_refund">구매 후 48시간 안에는 Google Play 주문 내역에서 직접 환불을 요청할 수 있고, 이 방법이 가장 빨라요. 그 이후에는 구매일로부터 7일 안에 메일을 보내 주세요. 이유를 묻지 않고 환불해 드려요. 구매를 찾을 수 있도록 Google Play 영수증의 주문 번호를 함께 적어 주세요.</string>
+    <string name="faq_q_paid_not_subscription">구독인가요?</string>
+    <string name="faq_a_paid_not_subscription">아니에요. Google Play에서 앱을 한 번 구매하면 그걸로 끝이에요. 구독도, 인앱 결제도, 광고도 없고, 나중에 다시 결제를 요구하는 기능도 없어요. 구매는 휴대폰이 아니라 Google 계정에 연결돼요.</string>
+    <string name="faq_q_paid_promo_forever">무료 프로모션 기간에 설치했어요. 나중에 기능이 잠기나요?</string>
+    <string name="faq_a_paid_promo_forever">아니에요. 프로모션 기간에 설치한 것도 그때 가격으로 앱을 구매한 것과 같아서, 모든 기능이 계속 내 것이에요. 프로모션이 끝난 뒤에도 그대로고, 같은 Google 계정이면 새 휴대폰에 다시 설치할 때도 돈이 들지 않아요.</string>
+    <string name="faq_q_paid_reinstall">새 휴대폰에는 어떻게 설치하나요?</string>
+    <string name="faq_a_paid_reinstall">구매할 때 쓴 Google 계정으로 스토어 페이지를 열면 가격이 아니라 ‘설치’가 보여요. 콘솔은 옮겨지지 않으니 새 휴대폰에서 콘솔마다 다시 페어링하세요. 페어링 키는 페어링한 그 휴대폰에만 남아요.</string>
+    <string name="faq_q_paid_included">무엇이 포함되나요?</string>
+    <string name="faq_a_paid_included">처음 실행할 때부터 전부예요. 1080p 60 fps 스트리밍, 비트레이트 직접 설정, HEVC와 HDR, FSR 샤프닝과 성능 오버레이, 집 네트워크 밖에서 플레이하기, Android TV에서 스트리밍, 화면 속 화면, 그리고 게임은 TV에 띄우고 휴대폰을 컨트롤러로 쓰기까지 들어 있어요. 게임패드 모드, 연결 진단, 콘솔 바로가기 위젯, 콘솔과 계정을 원하는 만큼 추가하는 것도 모두 포함이에요.</string>
+    <string name="faq_q_paid_bought_before_sale">할인이 시작되기 직전에 정가로 구매했어요.</string>
+    <string name="faq_a_paid_bought_before_sale">메일을 보내 주세요. 구매 후 48시간 안에는 Google Play 주문 내역에서 직접 환불하고 할인가로 다시 구매하는 게 가장 빨라요. 그 이후에는 Google Play 영수증의 주문 번호를 적어 메일을 보내 주시면 차액을 환불해 드려요.</string>
+
+    <!-- ============================== F. 기타 ============================== -->
+    <string name="faq_q_widget">홈 화면에서 콘솔을 깨울 수 있나요?</string>
+    <string name="faq_a_widget">네. 런처의 위젯 목록에서 ‘콘솔 바로가기’를 추가하고 콘솔을 고르세요. ‘깨우기’는 앱을 열지 않고 깨우기 신호를 보내요. ‘연결’은 위젯이 지난번에 네트워크에서 콘솔을 찾았다면 게임패드 모드를 열고, 그렇지 않으면 앱을 열어요. 둘 다 같은 네트워크에서만 되고, 위젯은 무료예요.</string>
+
+    <string name="faq_q_android_tv">Android TV 버전이 있나요?</string>
+    <string name="faq_a_android_tv">네, 같은 앱을 Android TV와 Google TV에 설치할 수 있어요. TV에서 스트리밍하려면 Pro가 필요하고, 같은 Google 계정으로 휴대폰에서 구매했다면 TV에서도 잠금 해제돼요. TV에서 플레이하려면 블루투스나 USB 컨트롤러가 필요하고, 리모컨은 메뉴를 이동할 때만 써요. 스트리밍 중에는 리모컨의 확인 버튼이나 메뉴 버튼을 누르거나, 컨트롤러에서 L1, R1, L3, R3를 함께 길게 누르면 퀵 패널이 열려요.</string>
+    <string name="faq_a_android_tv_paid">네, 같은 앱을 Android TV와 Google TV에 설치할 수 있어요. 구매할 때 쓴 Google 계정으로 TV에서 스토어를 열면 추가 비용 없이 설치돼요. TV에서 플레이하려면 블루투스나 USB 컨트롤러가 필요하고, 리모컨은 메뉴를 이동할 때만 써요. 스트리밍 중에는 리모컨의 확인 버튼이나 메뉴 버튼을 누르거나, 컨트롤러에서 L1, R1, L3, R3를 함께 길게 누르면 퀵 패널이 열려요.</string>
+    <!-- 免費下載版用（17 D10 起 TV 串流免費）：上面 _paid 那條講「用買的帳號裝」，只對付費下載版成立 -->
+    <string name="faq_a_android_tv_free">네, 같은 앱을 Android TV와 Google TV에 설치할 수 있고, TV에서 스트리밍하는 건 무료예요. TV에서 플레이하려면 블루투스나 USB 컨트롤러가 필요하고, 리모컨은 메뉴를 이동할 때만 써요. 스트리밍 중에는 리모컨의 확인 버튼이나 메뉴 버튼을 누르거나, 컨트롤러에서 L1, R1, L3, R3를 함께 길게 누르면 퀵 패널이 열려요.</string>
+
+    <string name="faq_q_tv_pairing">TV에서 콘솔을 어떻게 페어링하나요?</string>
+    <string name="faq_a_tv_pairing">TV 홈 화면에서 ‘콘솔 추가’를 고르고 콘솔 모델을 선택하세요. 계정 단계가 나오면 휴대폰에서 이 앱을 열고 설정 → 계정으로 가서, 표시된 Account ID를 복사해 TV에 입력하세요. 12자이고 보통 =로 끝나요. 그다음 콘솔을 고르고, 콘솔에 표시된 페어링 코드를 TV 화면의 숫자 패드로 입력하면 돼요. TV에서는 페어링 코드로만 페어링할 수 있어요.</string>
+
+    <string name="faq_q_version_mismatch">콘솔 시스템이 업데이트돼서 기다려야 한다고 나와요.</string>
+    <string name="faq_a_version_mismatch">콘솔 시스템 업데이트로 콘솔이 쓰는 리모트 플레이 프로토콜 버전이 바뀐 거라, 휴대폰 쪽에서 우회할 방법이 없어요. 해결책은 앱 업데이트뿐이고, 저희도 급한 일로 다뤄요. 며칠이 지나도 그대로면 콘솔의 시스템 소프트웨어 버전을 적어서 메일로 알려 주세요.</string>
+
+    <string name="faq_q_language">앱 언어를 바꿀 수 있나요?</string>
+    <string name="faq_a_language">앱은 휴대폰 언어를 따르고 19개 언어를 지원해요. Android 13 이상에서는 시스템 설정의 앱 → Relaypad → 언어에서 이 앱의 언어만 따로 고를 수 있어요. 그보다 이전 버전에서는 휴대폰 언어를 변경하세요.</string>
+
+    <string name="faq_q_privacy_data">이 앱은 어떤 데이터를 수집하나요?</string>
+    <string name="faq_a_privacy_data">어느 화면에서 문제가 생기는지 보기 위한 익명 사용 이벤트와, 기능을 켜고 끄는 원격 설정이에요. 이벤트에는 Account ID, IP 주소, 콘솔 이름이 절대 담기지 않고, 사용자와 콘솔 사이에 저희 서버도 없어요. ‘사용 통계’는 설정 → 개인정보에서 끌 수 있지만, 원격 설정은 계속 받아 와요.</string>
+
+    <string name="faq_q_feedback">문제를 신고하거나 제안을 보내려면 어떻게 하나요?</string>
+    <string name="faq_a_feedback">설정 → 정보의 ‘의견 보내기’, 이 페이지 맨 아래 버튼, 또는 연결 진단의 ‘메일 보내기’를 써 주세요. 메일에는 휴대폰 모델, 시스템과 앱 버전, 언어, 가장 최근 연결 진단 요약, Pro 상태가 미리 채워져요. 신고 내용과 저희가 보는 기록을 맞춰 보려면 이 정보가 필요해요. 무엇을 했고 어떤 일이 일어났는지만 적어 주세요.</string>
+    <string name="faq_a_feedback_paid">설정 → 정보의 ‘의견 보내기’, 이 페이지 맨 아래 버튼, 또는 연결 진단의 ‘메일 보내기’를 써 주세요. 메일에는 휴대폰 모델, 시스템과 앱 버전, 언어, 가장 최근 연결 진단 요약이 미리 채워져요. 신고 내용과 저희가 보는 기록을 맞춰 보려면 이 정보가 필요해요. 무엇을 했고 어떤 일이 일어났는지만 적어 주세요.</string>
+
+</resources>

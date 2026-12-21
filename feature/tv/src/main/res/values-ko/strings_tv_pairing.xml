@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tv_pairing_step_progress">%2$d단계 중 %1$d단계</string>
+    <string name="tv_pairing_method_account_id_title">Account ID 입력</string>
+    <string name="tv_pairing_method_account_id_desc">모든 콘솔에서 쓸 수 있어요. 휴대폰 앱에서 복사해 오세요.</string>
+    <string name="tv_pairing_account_id_where">휴대폰에서 Relaypad를 열고 설정 → 계정으로 가면 Account ID가 보여요. 그 값을 여기에 입력해 주세요.</string>
+    <string name="tv_pairing_account_id_placeholder">12자, 보통 =로 끝나요</string>
+    <string name="tv_pairing_discover_empty_desc">이 TV를 콘솔과 같은 네트워크에 연결하고, 콘솔은 켜 두거나 대기 모드로 두세요. 아래에 주소를 직접 입력할 수도 있어요.</string>
+    <string name="tv_pairing_discover_network_warning">이 TV가 로컬 네트워크에 연결돼 있지 않아요. 로컬 플레이를 하려면 TV와 콘솔이 같은 네트워크에 있어야 해요.</string>
+    <string name="tv_pairing_code_input_hint">입력할 칸을 고른 다음, 화면 숫자 패드나 리모컨 숫자 버튼으로 숫자를 입력하세요.</string>
+    <string name="tv_pairing_pad_delete">삭제</string>
+    <string name="tv_pairing_pad_clear">지우기</string>
+    <string name="tv_pairing_saving">콘솔 저장 중…</string>
+</resources>

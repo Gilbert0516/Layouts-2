@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rp_connect_wait_estimate">Costuma levar de 20 a 40 segundos</string>
+    <string name="rp_connect_wait_details_show">Mostrar detalhes</string>
+    <string name="rp_connect_wait_details_hide">Ocultar detalhes</string>
+    <string name="rp_connect_wait_details_empty">Nada registrado ainda.</string>
+    <string name="rp_connect_wait_tip_label">Dica</string>
+    <string name="rp_connect_wait_tip_setup_once">Essa configuração é feita uma vez só. Depois, é só tocar em “Jogar” na tela inicial.</string>
+    <string name="rp_connect_wait_tip_psn_wait">Quase toda essa espera é a PlayStation Network levando o pedido até o seu console. Nada travou.</string>
+    <string name="rp_connect_wait_tip_same_wifi">No mesmo Wi-Fi do console, “Jogar” conecta em poucos segundos.</string>
+    <string name="rp_connect_wait_tip_wake_settings">Para ligar o console quando estiver fora de casa, ative “Manter conexão com a internet” e “Permitir ligar o console pela rede” nas configurações de energia dele.</string>
+    <string name="rp_connect_wait_tip_5ghz">Wi-Fi de 5 GHz no celular e cabo no console deixam a imagem mais fluida.</string>
+    <string name="rp_connect_wait_tip_mobile_data">Dados móveis também funcionam, com consumo de mais ou menos 2 a 6 GB por hora. Em “Configurações → Dados móveis” dá para baixar a transmissão para 720p.</string>
+</resources>

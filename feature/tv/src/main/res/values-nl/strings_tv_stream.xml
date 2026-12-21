@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tv_stream_pro_title">Streamen op tv ontgrendelen</string>
+    <string name="tv_stream_pro_body">Streamen op Android TV hoort bij Pro. Heb je Pro al op je telefoon gekocht met hetzelfde Google-account, dan wordt het hier ook ontgrendeld.</string>
+    <string name="tv_stream_pro_action">Pro ontgrendelen</string>
+    <string name="tv_stream_back">Terug</string>
+    <string name="tv_stream_gamepad_title">Verbind een controller om te beginnen</string>
+    <string name="tv_stream_gamepad_body">Koppel een controller via bluetooth met deze tv, of sluit er een aan met een USB-kabel. De stream start vanzelf zodra hij verbonden is.</string>
+    <string name="tv_stream_gamepad_lost">Controller losgekoppeld. Verbind hem opnieuw om verder te spelen.</string>
+    <string name="tv_stream_back_again">Druk nogmaals op terug om de sessie te beëindigen</string>
+    <string name="tv_stream_panel_hint">Druk op OK op de afstandsbediening, of houd L1 + R1 + L3 + R3 ingedrukt, om het snelmenu te openen</string>
+    <string name="tv_stream_waking">Console wekken (poging %1$d)</string>
+    <string name="tv_stream_waking_body">De console reageert nog niet. Er is een weksignaal verstuurd en we blijven het ongeveer 30 seconden proberen.</string>
+    <string name="tv_stream_on">Aan</string>
+    <string name="tv_stream_off">Uit</string>
+</resources>

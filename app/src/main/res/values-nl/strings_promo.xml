@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Doorverwijsvraag (nl). De productnaam-keys met translatable="false" staan hier niet in.
+  Relaypad, Gamepad Pro, JoyLink, PS5, PS4, pc, Mac, Android TV, Bluetooth blijven onvertaald (04 §5.1).
+-->
+<resources>
+
+    <!-- Kop -->
+    <string name="promo_welcome_title">Voordat je begint</string>
+    <string name="promo_welcome_subtitle">Eén korte vraag</string>
+    <string name="promo_welcome_body">Relaypad maakt verbinding met een PS5 of PS4 die van jou is. Wat heb je bij de hand?</string>
+    <string name="promo_welcome_section">Kies er één</string>
+
+    <!-- Optie 1 -->
+    <string name="promo_option_console_title">Een PS5- of PS4-console</string>
+    <string name="promo_option_console_body">Je console staat thuis en je kunt hem aanzetten. Stream het beeld naar deze telefoon of gebruik de telefoon als controller.</string>
+    <string name="promo_option_console_action">Doorgaan</string>
+
+    <!-- Optie 2 -->
+    <string name="promo_option_gamepad_title">Een controller, geen console</string>
+    <string name="promo_option_gamepad_body">Gamepad Pro legt de controller die je al hebt op de aanraakbediening, zodat je elk Android-spel speelt met echte knoppen, sticks en triggers. Zonder root.</string>
+
+    <!-- Optie 3 -->
+    <string name="promo_option_joylink_title">Geen van beide</string>
+    <string name="promo_option_joylink_body">JoyLink maakt van deze telefoon een Bluetooth-controller, touchpad en afstandsbediening voor pc, Mac en Android TV. Extra hardware heb je niet nodig.</string>
+
+    <!-- Doorverwijsknoppen -->
+    <string name="promo_action_get">%1$s downloaden</string>
+    <string name="promo_action_open">%1$s openen</string>
+    <string name="promo_from_developer">Van dezelfde ontwikkelaar als Relaypad.</string>
+    <string name="promo_skip">Nu overslaan</string>
+
+    <!-- 首頁空狀態的「我沒有主機」面板（27 B1） -->
+    <string name="promo_no_console_action">Ik heb geen console</string>
+    <string name="promo_no_console_title">Geen console? Deze apps hebben er geen nodig</string>
+    <string name="promo_no_console_body">Relaypad werkt alleen met een PS5 of PS4.</string>
+</resources>

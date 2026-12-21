@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 主機管理清單 -->
+    <string name="hosts_manage_title">主機</string>
+    <string name="hosts_manage_back">返回</string>
+    <string name="hosts_manage_unit">UNIT %1$02d</string>
+    <string name="hosts_manage_status_ready">就緒</string>
+    <string name="hosts_manage_status_rest">待機中</string>
+    <string name="hosts_manage_status_offline">不在這個網路</string>
+    <string name="hosts_manage_wake">喚醒</string>
+    <string name="hosts_manage_dismiss">關閉</string>
+    <string name="hosts_manage_running_now">正在玩：%1$s</string>
+    <string name="hosts_manage_last_connected_at">上次連線 %1$s</string>
+    <string name="hosts_manage_never_connected">尚未連線過</string>
+    <string name="hosts_manage_empty_title">還沒有主機</string>
+    <string name="hosts_manage_empty_desc">設定過一次的主機會一直留在這個清單。</string>
+    <string name="hosts_manage_empty_action">設定主機</string>
+    <string name="hosts_manage_add_another">新增另一台主機</string>
+    <string name="hosts_manage_wake_no_address">這台主機還沒有位址，先掃描找到它。</string>
+
+    <!-- 主機詳情 -->
+    <string name="hosts_manage_detail_untitled">主機</string>
+    <string name="hosts_manage_section_console">主機</string>
+    <string name="hosts_manage_section_account">帳號</string>
+    <string name="hosts_manage_section_actions">操作</string>
+    <string name="hosts_manage_row_name">名稱</string>
+    <string name="hosts_manage_row_generation">世代</string>
+    <string name="hosts_manage_row_system">系統版本</string>
+    <string name="hosts_manage_row_address">位址</string>
+    <string name="hosts_manage_row_paired">配對時間</string>
+    <string name="hosts_manage_row_last_connected">上次連線</string>
+    <string name="hosts_manage_generation_4">第四代</string>
+    <string name="hosts_manage_generation_5">第五代</string>
+    <string name="hosts_manage_value_unknown">未知</string>
+    <string name="hosts_manage_value_never">從未</string>
+    <string name="hosts_manage_cancel">取消</string>
+    <string name="hosts_manage_rename_title">重新命名主機</string>
+    <string name="hosts_manage_rename_desc">這個名稱只在這個 app 內使用。</string>
+    <string name="hosts_manage_rename_label">名稱</string>
+    <string name="hosts_manage_rename_confirm">儲存</string>
+    <string name="hosts_manage_account_none">無</string>
+    <string name="hosts_manage_account_title">主機帳號</string>
+    <string name="hosts_manage_account_desc">選擇這台主機配對時使用的帳號。</string>
+    <string name="hosts_manage_account_empty">到「設定 → 帳號」新增帳號</string>
+    <string name="hosts_manage_account_done">完成</string>
+    <string name="hosts_manage_repair">重新配對</string>
+    <string name="hosts_manage_repair_notice">還原備份後配對金鑰已遺失，請重新配對。</string>
+    <string name="hosts_manage_forget">移除這台主機</string>
+    <string name="hosts_manage_forget_title">要移除這台主機嗎？</string>
+    <string name="hosts_manage_forget_desc">下次連線前需要重新配對。</string>
+    <string name="hosts_manage_forget_confirm">移除</string>
+
+    <!-- 帳號頁 -->
+    <string name="hosts_accounts_title">帳號</string>
+    <string name="hosts_accounts_back">返回</string>
+    <string name="hosts_accounts_empty_title">還沒有帳號</string>
+    <string name="hosts_accounts_empty_desc">配對主機需要帳號，從家用網路以外連線也需要。</string>
+    <string name="hosts_accounts_add">新增帳號</string>
+    <string name="hosts_accounts_cancel">取消</string>
+    <string name="hosts_accounts_signed_in">已登入</string>
+    <string name="hosts_accounts_online_id_only">只有 Online ID</string>
+    <string name="hosts_accounts_expired">%1$s · 登入已過期</string>
+    <string name="hosts_accounts_needs_relogin">%1$s · 遠端連線需重新登入一次</string>
+    <string name="hosts_accounts_remove">移除</string>
+    <string name="hosts_accounts_remove_title">要移除這個帳號嗎？</string>
+    <string name="hosts_accounts_remove_desc">綁定它的主機仍可本地連線，但在你選新帳號前不會有帳號。</string>
+    <string name="hosts_accounts_remove_confirm">移除</string>
+    <string name="hosts_accounts_account_id_copy">複製</string>
+    <string name="hosts_accounts_account_id_copied">已複製 Account ID</string>
+
+    <string name="hosts_psn_match_title">帳號上的主機</string>
+    <string name="hosts_psn_match_back">返回</string>
+    <string name="hosts_psn_match_subtitle">指定帳號下的哪一台主機，就是這支手機已經配對過的那一台。對應結果會記住，之後改主機名稱或再配對一台都不會失效。</string>
+    <plurals name="hosts_psn_match_auto">
+        <item quantity="other">已依名稱自動對應 %1$d 台主機。</item>
+    </plurals>
+    <string name="hosts_psn_match_unbound">尚未對應 · 點一下選擇</string>
+    <string name="hosts_psn_match_bound">已對應到 %1$s</string>
+    <string name="hosts_psn_match_disabled">這台主機自己關掉了遠端遊玩，在主機上開啟之前連線都會失敗。</string>
+    <string name="hosts_psn_match_pick_title">這是哪一台已配對的主機？</string>
+    <string name="hosts_psn_match_pick_desc">選出這支手機上對應的那一台。遠端連線要求主機至少在這裡配對過一次。</string>
+    <string name="hosts_psn_match_pick_empty">這支手機還沒配對過任何主機。先從首頁完成一次配對。</string>
+    <string name="hosts_psn_match_current">目前</string>
+    <string name="hosts_psn_match_choose">選擇</string>
+    <string name="hosts_psn_match_unbind">清除這筆對應</string>
+    <string name="hosts_psn_match_cancel">取消</string>
+    <string name="hosts_psn_match_none_title">找不到主機</string>
+    <string name="hosts_psn_match_none_desc">這個帳號底下沒有可以遠端遊玩的主機。請確認主機上已開啟遠端遊玩。</string>
+    <string name="hosts_psn_match_needs_relogin">要使用遠端連線，請重新登入一次這個帳號。</string>
+    <string name="hosts_psn_match_no_account">請先新增帳號。用 App 內登入或用瀏覽器登入都可以；Online ID 查詢不行，因為遠端連線需要完整登入。</string>
+</resources>

@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 設定與探索 -->
+    <string name="host_state_ready">Siap</string>
+    <string name="console_generation_4">Generasi ke-4</string>
+    <string name="console_generation_5">Generasi ke-5</string>
+
+    <!-- 訊息 -->
+
+    <!-- 會話 -->
+    <string name="action_controller_mode">Kontroler</string>
+    <string name="action_stream_mode">Streaming</string>
+    <string name="action_ok">OK</string>
+
+    <!-- 串流疊層 -->
+
+    <!-- Log 面板 -->
+
+    <!-- 首頁 -->
+    <string name="home_subtitle">// Lobi</string>
+    <string name="home_section_hosts">Konsol</string>
+    <string name="home_notice_dismiss">Tutup</string>
+    <string name="device_warning_body">Ponsel ini mungkin berat untuk streaming: %1$s. Anda tetap bisa mencobanya; 720p / 30 fps adalah setelan paling aman.</string>
+    <string name="device_warning_reason_separator">", "</string>
+    <string name="device_warning_reason_ram">memori kurang dari 4 GB</string>
+    <string name="device_warning_reason_low_ram">mode perangkat memori rendah</string>
+    <string name="device_warning_reason_decoder">tidak ada dekoder video hardware</string>
+    <string name="home_section_modes">Main</string>
+    <string name="home_section_doctor">Koneksi</string>
+    <string name="home_empty_title">Belum ada konsol</string>
+    <string name="home_empty_description">Relaypad memainkan PS5 atau PS4 yang sudah Anda miliki. Relaypad tidak menyertakan game dan bukan layanan cloud gaming.</string>
+    <string name="home_empty_action">Siapkan konsol</string>
+    <string name="home_add_host">Tambah konsol lain</string>
+    <string name="home_manage_hosts">Kelola</string>
+    <string name="home_host_paired">Tersanding</string>
+    <string name="home_host_never_connected">Belum pernah tersambung</string>
+    <string name="home_host_status_lan_ready">Di jaringan ini · Menyala</string>
+    <string name="home_host_status_lan_standby">Di jaringan ini · Mode istirahat</string>
+    <string name="home_host_status_searching">Sedang dicari…</string>
+    <string name="home_host_status_away">Tidak di jaringan ini</string>
+    <string name="home_host_status_offline">Offline</string>
+    <string name="home_host_running_app">Sedang main: %1$s</string>
+    <string name="home_play_searching">Mencari konsol…</string>
+    <string name="home_play_waking">Membangunkan…</string>
+    <string name="home_play_cancel">Batal</string>
+    <string name="home_mode_stream">Streaming</string>
+    <string name="home_mode_remote">Jarak jauh</string>
+    <string name="home_mode_pad">Gamepad</string>
+    <string name="home_start_stream">Mulai streaming</string>
+    <string name="home_start_remote">Main jarak jauh</string>
+    <string name="home_start_pad">Pakai sebagai gamepad</string>
+    <string name="home_hint_stream_ready">Streaming lewat jaringan ini untuk latensi terendah</string>
+    <string name="home_hint_standby_wake">Dalam mode istirahat. Konsol akan dibangunkan dulu.</string>
+    <string name="home_hint_stream_away">Tidak ditemukan di jaringan ini. Sedang di luar rumah? Pilih Jarak jauh.</string>
+    <string name="home_hint_remote_fallback">Tidak ditemukan di jaringan ini, jadi Jarak jauh dipilih. Ketuk untuk terhubung.</string>
+    <string name="home_hint_pad_away">Mode Gamepad perlu ponsel dan konsol berada di jaringan yang sama</string>
+    <string name="home_controller_subtitle">Pakai ponsel ini sebagai gamepad</string>
+    <string name="home_doctor_title">Dokter Koneksi</string>
+    <string name="home_doctor_description">Memeriksa jaringan Anda dan konsol.</string>
+    <string name="home_doctor_action">Jalankan</string>
+    <string name="home_footer_unofficial">Aplikasi tidak resmi. Tidak berafiliasi dengan pembuat konsol.</string>
+    <string name="action_settings">Setelan</string>
+    <string name="action_back">Kembali</string>
+
+    <!-- 設定 -->
+    <string name="settings_title">Setelan</string>
+    <string name="settings_section_consoles">Konsol</string>
+    <string name="settings_row_hosts">Konsol</string>
+    <string name="settings_row_hosts_subtitle">Ganti nama, bangunkan, sandingkan lagi atau lupakan</string>
+    <string name="settings_row_accounts">Akun</string>
+    <string name="settings_row_accounts_subtitle">Akun yang dipakai untuk penyandingan</string>
+    <string name="settings_section_stream">Streaming</string>
+    <string name="settings_section_pad">Kontroler</string>
+    <string name="settings_section_network">Jaringan</string>
+    <string name="settings_section_privacy">Privasi</string>
+    <string name="settings_section_appearance">Tampilan</string>
+    <string name="settings_section_about">Tentang</string>
+    <string name="settings_row_quality">Kualitas video</string>
+    <string name="settings_row_layouts">Tata letak gamepad</string>
+    <string name="settings_row_layouts_subtitle">Ubah, ganti nama, atau hapus tata letak gamepad layar</string>
+    <string name="settings_row_remote">Koneksi jarak jauh</string>
+    <string name="settings_row_doctor">Dokter Koneksi</string>
+    <string name="settings_row_doctor_subtitle">Periksa jaringan dan konsol dengan sekali ketuk</string>
+    <string name="settings_row_port_forward">Penerusan port router</string>
+    <string name="settings_row_port_forward_subtitle">Petakan atau hapus port konsol di router Anda</string>
+    <string name="settings_row_port_guessing">Tebakan port untuk koneksi jarak jauh</string>
+    <string name="settings_row_port_guessing_subtitle">Membantu di hotspot dan jaringan yang ketat. Memakai lebih banyak socket, jadi biarkan nonaktif kecuali koneksi pernah gagal.</string>
+    <string name="settings_row_analytics">Statistik penggunaan</string>
+    <string name="settings_row_analytics_subtitle">Hanya peristiwa anonim. Tanpa detail akun atau jaringan.</string>
+    <string name="settings_row_theme">Tema</string>
+    <string name="settings_row_version">Versi</string>
+    <string name="settings_row_licenses">Lisensi sumber terbuka</string>
+
+    <!-- 外觀 -->
+    <string name="appearance_title">Tampilan</string>
+    <string name="theme_hud_name">Arena HUD</string>
+    <string name="theme_hud_description">Dasar gelap sejuk, panel bersudut miring, cahaya biru.</string>
+    <string name="theme_mecha_name">Mecha Industrial</string>
+    <string name="theme_mecha_description">Panel karbon, tepi tegas, oranye dan kuning peringatan.</string>
+    <string name="theme_sunset_name">Sunset Strip</string>
+    <string name="theme_sunset_description">Dasar ungu gelap, langit senja, neon magenta dan sian.</string>
+    <string name="theme_preview_host">Ruang keluarga</string>
+
+    <!-- Lab -->
+
+    <string name="home_remote_subtitle">Main dari luar jaringan rumah Anda</string>
+    <string name="home_remote_disabled">Sementara tidak tersedia</string>
+    <string name="home_remote_host_off">Remote Play dimatikan di konsol</string>
+    <string name="home_remote_local_auto">Konsol Anda ada di jaringan ini, jadi streaming berjalan lokal</string>
+    <string name="home_remote_local_hint">Konsol Anda ada di jaringan ini. Streaming lebih cepat</string>
+    <string name="home_remote_needs_match">Perlu mencocokkan konsol dulu. Ketuk untuk menyiapkannya.</string>
+    <string name="settings_row_remote_subtitle">Cocokkan konsol lalu sambung dari mana saja</string>
+    <string name="settings_row_remote_prefer_local">Streaming lokal saat di rumah</string>
+    <string name="settings_row_remote_prefer_local_subtitle">Jika konsol ada di jaringan yang sama, koneksi jarak jauh beralih ke streaming lokal. Nonaktifkan agar selalu terhubung lewat PSN.</string>
+
+    <!-- 直播助手（docs/28 §4.3）：設定頁的目的地管理入口。19 語等直播功能做完一次補（docs/28 §15.2） -->
+    <string name="settings_section_live">Siaran langsung</string>
+    <string name="settings_row_live_destinations">Tujuan siaran</string>
+    <string name="settings_row_live_destinations_subtitle">Platform dan stream key yang tersimpan</string>
+    <string name="settings_row_live_scene">Tampilan siaran</string>
+    <string name="settings_row_live_scene_subtitle">Tata letak, kamera, dan watermark</string>
+    <!-- 應用內更新（docs/38 A2）：flexible 更新下載完，畫面底部的重新啟動橫條 -->
+    <string name="update_ready_title">Pembaruan sudah diunduh</string>
+    <string name="update_ready_action">Mulai ulang</string>
+    <!-- 付費牆（docs/38 A4）：Play 在這個地區或裝置不能付款時，價格區與購買失敗提示共用 -->
+    <string name="pro_billing_unavailable">Pembelian tidak tersedia di wilayah Anda atau di perangkat ini.</string>
+</resources>

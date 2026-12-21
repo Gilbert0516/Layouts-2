@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_feedback">Отправить отзыв</string>
+    <string name="settings_feedback_desc">Вопросы, ошибки или идеи — напишите нам письмо.</string>
+    <string name="feedback_subject">Отзыв о Relaypad</string>
+    <string name="feedback_body_hint">Данные ниже помогают разработчику разобраться в проблеме. Пожалуйста, не удаляйте их.</string>
+    <string name="feedback_body_prompt">Опишите ниже вашу проблему или предложение:</string>
+    <string name="feedback_diagnostics_copied">Диагностика скопирована</string>
+    <string name="error_no_app_to_handle">Нет приложения, которое может это открыть.</string>
+</resources>

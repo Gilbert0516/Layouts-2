@@ -1,0 +1,417 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ============================== Sayfa çerçevesi ============================== -->
+    <string name="faq_title">SSS</string>
+    <string name="faq_intro">En çok sorulan sorular ve bunlar için yapabilecekleriniz. Açmak için bir sorunun üzerine dokunun.</string>
+    <string name="faq_footer_title">Hâlâ takıldınız mı?</string>
+    <string name="faq_footer_body">Bize e-posta gönderin ve neler olduğunu anlatın. Telefon modeliniz, uygulama sürümü ve en son bağlantı doktoru özeti otomatik olarak eklenir; böylece durumu hemen inceleyebiliriz.</string>
+
+    <!-- Girişler: ana ekranın üst çubuğu ve Ayarlar → Hakkında -->
+    <string name="home_faq">SSS</string>
+    <string name="settings_faq">SSS</string>
+    <string name="settings_faq_desc">Oynama biçimleri, bağlantı, kurulum, akış, kumandalar ve Pro</string>
+    <string name="settings_faq_desc_paid">Oynama biçimleri, bağlantı, kurulum, akış ve kumandalar</string>
+
+    <!-- Eylem düğmeleri -->
+    <string name="faq_action_settings">Ayarları aç</string>
+    <string name="faq_action_email">Bize e-posta gönderin</string>
+
+    <!-- ============================== Bölümler ============================== -->
+    <string name="faq_section_modes">Oynama biçimleri</string>
+    <string name="faq_section_connection">Bağlantı</string>
+    <string name="faq_section_login">Kurulum ve giriş</string>
+    <string name="faq_section_quality">Akış ve görüntü</string>
+    <string name="faq_section_gamepad">Kumandalar</string>
+    <!-- 與設定頁分區 settings_section_live 同名 -->
+    <string name="faq_section_live">Canlı yayın</string>
+    <string name="faq_section_copilot">AI yardımcı pilot</string>
+    <string name="faq_section_purchase">Pro, satın almalar ve iadeler</string>
+    <string name="faq_section_purchase_paid">Satın alma ve iadeler</string>
+    <string name="faq_section_other">Diğer</string>
+
+    <!-- ============================== 0. Oynama biçimleri ============================== -->
+    <string name="faq_q_home_card_modes">Konsol kartındaki “Akış”, “Uzaktan” ve “Kumanda” arasındaki fark nedir?</string>
+    <string name="faq_a_home_card_modes">“Akış”, konsolu ev ağınız üzerinden bu telefonda oynatır. Ücretsizdir ve konsol dinlenme modundaysa önce onu uyandırır. “Uzaktan” aynı şeyi giriş yaptığınız hesap üzerinden her yerden yapar ve Pro\'ya dahildir. “Kumanda” ise telefonu görüntüsüz bir kumandaya çevirir; oyunu TV\'den izlediğiniz durumlar içindir ve o da ücretsizdir. Kart, her konsol için son seçiminizi hatırlar.</string>
+    <string name="faq_a_home_card_modes_paid">“Akış”, konsolu ev ağınız üzerinden bu telefonda oynatır ve konsol dinlenme modundaysa önce onu uyandırır. “Uzaktan” aynı şeyi giriş yaptığınız hesap üzerinden her yerden yapar. “Kumanda” ise telefonu görüntüsüz bir kumandaya çevirir; oyunu TV\'den izlediğiniz durumlar içindir. Kart, her konsol için son seçiminizi hatırlar.</string>
+
+    <string name="faq_q_pad_mode_what">Kumanda modunda neden görüntü yok?</string>
+    <string name="faq_a_pad_mode_what">Kumanda modu yalnızca girdilerinizi konsola gönderir; oyunu TV\'den izlersiniz. Telefonla konsolun aynı ağda olması gerekir. Konsol dinlenme modundaysa onu uyandırır ve yaklaşık 30 saniye boyunca bağlanmayı denemeye devam eder. Oyunu telefonda görmek için menüyü açıp “Akışa geç” seçeneğine dokunun.</string>
+
+    <string name="faq_q_extra_controller">Telefon, konsola bağlı kumandanın yanında ikinci bir kumanda olabilir mi?</string>
+    <string name="faq_a_extra_controller">Hayır. Telefon, kurulumda kullanılan hesabın Remote Play kumandası olarak bağlanır; yani kumandanızın yanına eklenmez, onun yerini alır. Konsola doğrudan bağlı bir kumanda aynı anda oynayamaz: konsol onu misafir gibi farklı bir kullanıcıya geçirir ve ikisi kontrolü sürekli birbirinden alır. Telefonu ek bir oyuncu olarak değil, elinizin altında kumanda olmadığında kullanın.</string>
+
+    <string name="faq_q_stream_switched_to_remote">“Akışı başlat” düğmesine dokundum, kart “Uzaktan” seçeneğine geçti.</string>
+    <string name="faq_a_stream_switched_to_remote">Uygulama konsolu birkaç saniye boyunca bulunduğunuz ağda arar. Bulamazsa kart bağlanmadan “Uzaktan” seçeneğine geçer; hesabınız üzerinden bağlanıp bağlanmayacağına siz karar verirsiniz. Evdeyken bunun nedeni genellikle bir VPN, misafir ağı ya da tamamen kapatılmış bir konsoldur. Hangisi olduğunu bağlantı doktoru gösterir.</string>
+
+    <string name="faq_q_remote_goes_local">Evde “Uzaktan” seçeneğini seçtim ama yerel akış yapıyor.</string>
+    <string name="faq_a_remote_goes_local">Konsol aynı ağdaysa “Uzaktan” daha hızlı olduğu için bunun yerine yerel akış yapar ve Pro gerektirmez. “Uzaktan” her zaman hesabınız üzerinden bağlansın istiyorsanız, örneğin evden çıkmadan önce denemek için, Ayarlar\'daki “Evdeyken yerel akışa geç” seçeneğini kapatın.</string>
+    <string name="faq_a_remote_goes_local_paid">Konsol aynı ağdaysa “Uzaktan” daha hızlı olduğu için bunun yerine yerel akış yapar. “Uzaktan” her zaman hesabınız üzerinden bağlansın istiyorsanız, örneğin evden çıkmadan önce denemek için, Ayarlar\'daki “Evdeyken yerel akışa geç” seçeneğini kapatın.</string>
+
+    <!-- ============================== A. Bağlantı ============================== -->
+    <string name="faq_q_no_console_found">Tarama hiçbir konsol bulamıyor.</string>
+    <string name="faq_a_no_console_found">Bir konsol iki şekilde görünür: telefonla aynı Wi-Fi ağında bulunur ya da giriş yaptıktan sonra hesabınızdan listelenir. Ağ araması misafir ağından, ikinci bir modemden veya VPN\'den geçemez; önce bunları kontrol edin ve konsolu açık ya da dinlenme modunda tutun. Yine görünmezse “Konsolunuzu seçin” adımında “IP adresi yaz” seçeneğine dokunup konsolun adresini girin. Elle yazılan bir adres kodla eşleştirilmelidir.</string>
+
+    <string name="faq_q_same_network_but_not">“Bu ağda değil” yazıyor ama telefon aynı Wi-Fi ağında.</string>
+    <string name="faq_a_same_network_but_not">Tek bir ağ gibi görünen yerde bunun birkaç nedeni olabilir. Misafir ağı, modem aynı olsa bile ana ağdan yalıtılmıştır. 2.4 GHz ve 5 GHz bantlarına farklı adlar veren bir modem iki cihazı ayrı alt ağlara düşürebilir; bazı modemler de kablosuz cihazların birbirini görmesini engeller. Bir VPN ya da özel DNS uygulaması da yolu devralabilir. Bağlantı doktorunu çalıştırın ve iki adresi de gösteren “Konsolla aynı ağ” satırını okuyun.</string>
+
+    <string name="faq_q_wake_from_rest">Konsol dinlenme modunda ve bağlanmıyor ya da uyandırmak işe yaramıyor.</string>
+    <string name="faq_a_wake_from_rest">“Akışı başlat”, dinlenme modundaki konsolu kendisi uyandırır ve yaklaşık 25 saniyeye kadar bekler; Kumanda modu ise yaklaşık 30 saniye boyunca denemeye devam eder. Konsolu “Ayarlar → Konsollar” altından, Kumanda modu menüsündeki “Konsolu uyandır” ile ya da ana ekran widget\'ıyla elle de uyandırabilirsiniz. Bunlar yalnızca aynı ağda ve konsol izin veriyorsa çalışır: konsolun güç tasarrufu ayarlarında “İnternete bağlı kal” ile “Konsolun ağ üzerinden açılmasını etkinleştir” seçeneklerini açın.</string>
+
+    <string name="faq_q_console_in_use">“Konsol meşgul” yazıyor.</string>
+    <string name="faq_a_console_in_use">Konsol aynı anda tek bir uzak oturum çalıştırır ve başka bir telefon, tablet ya da bilgisayar onu hâlâ kullanıyordur. Başka bir telefondaki Kumanda modu da buna dahildir. Oturumu o cihazdan veya konsolun kendisinden sonlandırın, sonra tekrar deneyin.</string>
+
+    <string name="faq_q_busy_wait_on_switch">Mod ya da kalite değiştirdikten sonra bir süre bağlanma aşamasında kalıyor.</string>
+    <string name="faq_a_busy_wait_on_switch">Konsolun önceki oturumu bırakması birkaç saniye sürer. Bu sırada uygulama arka planda 20 saniyeye kadar her 2 saniyede bir yeniden dener ve konsol hazır olur olmaz bağlanır. Konsol bundan sonra hâlâ doluysa ancak o zaman “Konsol meşgul” yazar.</string>
+
+    <string name="faq_q_remote_play_off">“Konsolda uzaktan bağlantı kapalı” yazıyor.</string>
+    <string name="faq_a_remote_play_off">Konsol açık ama uzaktan bağlantıları reddediyor. Konsolda “Ayarlar → Sistem → Remote Play” bölümünü açın, “Remote Play\'i Etkinleştir” seçeneğini açın ve yeniden bağlanın. Bağlantı doktorundaki “Konsolda Remote Play” satırı bilinen son durumu gösterir.</string>
+
+    <string name="faq_q_reconnect_three">Akış koptuğunda kendiliğinden yeniden bağlanır mı?</string>
+    <string name="faq_a_reconnect_three">Yerel akışta evet. Denemeler arasındaki süreyi artırarak en fazla üç kez dener, yaklaşık 30 saniye sonra vazgeçer ve bağlantı doktorunu önerir. “Uzaktan” bağlantı yeniden denemez; konsol kartından tekrar bağlanın. Konsol meşgulken, kapalıyken, Remote Play kapalıyken ya da uygulama güncellemesi gerektiğinde de yeniden denemez, çünkü tekrar denemek işe yaramaz.</string>
+
+    <string name="faq_q_doctor_what">Bağlantı doktoru neleri kontrol eder?</string>
+    <string name="faq_a_doctor_what">Bu telefonda, konsola giden yolda, internete çıkış yolunda ve konsolun ev ağında on sekiz şey: cihaz kapasitesi, telefon ağı, konsolla aynı ağ, konsol durumu, konsolda Remote Play, gidiş-dönüş süresi ve sapma, bağlantı hızı tahmini, VPN ve filtreleme uygulamaları, Bluetooth paraziti, modem UPnP, ağ adresi dönüşümü, genel IPv4 adresi, PlayStation Network bağlantısı, hesap, harici ekran, konsolun genel adresi, konsol modemi UPnP ve konsolun NAT türü. Kırmızı ve sarı maddelerin yanında bir çözüm vardır; rapor kopyalanabilir, paylaşılabilir ya da bize e-postayla gönderilebilir.</string>
+
+    <string name="faq_q_away_from_home">Evde çalışıyor ama dışarıdayken çalışmıyor.</string>
+    <string name="faq_a_away_from_home">Evden uzaktayken konsol kartında “Uzaktan” seçeneğini seçin ve “Uzaktan oyna” düğmesine dokunun. Bu özellik Pro\'ya dahildir ve hesabınız üzerinden bağlanır; bu yüzden hesabın giriş yapılarak eklenmiş ve konsolun hesaptaki karşılığıyla bir kez eşlenmiş olması gerekir. Bağlantı genellikle 20 ila 40 saniye sürer ve ev modeminizde UPnP\'yi kendiliğinden dener. Başarısız olursa mesaj nedenini söyler; yaygın nedenler sonraki sorularda anlatılıyor, ücretsiz çözüm ise ev VPN\'idir.</string>
+    <string name="faq_a_away_from_home_paid">Evden uzaktayken konsol kartında “Uzaktan” seçeneğini seçin ve “Uzaktan oyna” düğmesine dokunun. Hesabınız üzerinden bağlanır; bu yüzden hesabın giriş yapılarak eklenmiş ve konsolun hesaptaki karşılığıyla bir kez eşlenmiş olması gerekir. Bağlantı genellikle 20 ila 40 saniye sürer ve ev modeminizde UPnP\'yi kendiliğinden dener. Başarısız olursa mesaj nedenini söyler; yaygın nedenler sonraki sorularda anlatılıyor, başka bir çözüm ise ev VPN\'idir.</string>
+
+    <string name="faq_q_remote_needs_match">“Uzaktan” önce konsolun eşlenmesi gerektiğini söylüyor.</string>
+    <string name="faq_a_remote_needs_match">“Uzaktan”, hesabınızdaki konsollardan hangisinin bu telefonda eşleştirilmiş konsol olduğunu bilmelidir. Karta dokunun ya da “Ayarlar → Uzaktan bağlantı” bölümünü açın ve “Hesabınızdaki konsollar” altından bir kez seçin. Konsol bu telefonda zaten eşleştirilmiş olmalı ve hesap Online ID ile değil, giriş yapılarak eklenmiş olmalıdır.</string>
+
+    <string name="faq_q_remote_failed">Uzaktan bağlantı başarısız oluyor. Yaygın nedenler neler?</string>
+    <string name="faq_a_remote_failed">Ekrandaki mesaj nedeni söyler. Konsol yanıt vermedi: konsolu açık ya da dinlenme modunda tutun ve güç tasarrufu ayarlarında “İnternete bağlı kal” ile “Konsolun ağ üzerinden açılmasını etkinleştir” açık olsun. Ağ doğrudan bağlantıya izin vermiyor: başka bir ağ deneyin, Ayarlar\'da “Uzaktan bağlantı için port tahmini” seçeneğini açın ya da bir ev VPN\'i kullanın. Operatörünüz tek bir genel adresi birçok kullanıcıya paylaştırıyor: port yönlendirme işe yaramaz, ağ değiştirin ya da VPN kullanın. Girişin süresi doldu: o hesaba yeniden giriş yapın.</string>
+
+    <string name="faq_q_psn_proxy_drops">PSN bağlanmıyor ya da proxy\'yi açar açmaz bağlantı kopuyor mu?</string>
+    <string name="faq_a_psn_proxy_drops">PSN\'ye ulaşmanın zor olduğu yerlerde uzaktan bağlantı iki ayrı yol ister: oyun akışı doğrudan bağlanmalı, giriş ve PSN bağlantısı ise proxy üzerinden gidebilir. VPN modundaki bir proxy uygulaması oyun akışını da kendi tüneline çeker ve oturum kesilir. Proxy uygulamanızı uygulama bazlı proxy moduna alın ve Relaypad\'i hariç tutma listesine ekleyin. Ardından “Ayarlar → PSN bağlantı proxy\'si” bölümünü açıp “Otomatik” seçeneğini seçin ya da “Elle” seçeneğini seçip proxy uygulamanızın yerel portunu girin (tür HTTP, sunucu 127.0.0.1; Clash genellikle 7890, v2rayNG 10809 kullanır). Çalışıp çalışmadığını bağlantı doktorundaki “PlayStation Network bağlantısı” satırı gösterir.</string>
+
+    <string name="faq_q_port_forward_when">Port yönlendirme ayarlamam gerekiyor mu?</string>
+    <string name="faq_a_port_forward_when">Genellikle hayır. “Uzaktan” UPnP\'yi kendisi dener; port yönlendirme yalnızca bağlantıyı ev modeminiz engellediğinde işe yarar, operatör tek bir adresi birçok kullanıcıya paylaştırdığında yaramaz. Gerekirse “Ayarlar → Modem port yönlendirme” portları otomatik olarak açabilir ya da elle ayarlamanız için listeleyebilir. Yönlendirilen portlar konsolu internete açar; bu yüzden ev VPN\'i daha güvenli bir seçimdir.</string>
+
+    <string name="faq_q_console_cgnat">Konsolun ağı CGNAT ya da çift NAT arkasındaysa ne yapmalıyım?</string>
+    <string name="faq_a_console_cgnat">Bağlantı doktorunu açın ve “Konsolun ev ağı” bölümüne bakın. Bu bölüm, telefonunuz konsolun Wi-Fi ağındayken ya da uzaktan bağlandığınızda ölçülür. Çift NAT, arka arkaya iki yönlendirici demektir; genellikle sağlayıcınızın modemi ile kendi yönlendiricinizdir: modemi köprü moduna alın ya da modemde DMZ\'yi açıp yönlendiricinizin adresini girin. CGNAT, sağlayıcınızın tek bir genel adresi birçok eve paylaştırdığı anlamına gelir ve port yönlendirme işe yaramaz: sağlayıcınızdan genel bir IP adresi isteyin. İki durumda da Tailscale gibi bir ev VPN\'i işe yarar, çünkü dışarıdan doğrudan bağlantıya dayanmaz.</string>
+
+    <string name="faq_q_away_vpn">VPN üzerinden ev ağımın dışından oynayabilir miyim?</string>
+    <string name="faq_a_away_vpn">Evet, bir ev VPN\'iyle. Konsolun ağına sürekli açık bir cihaz koyun ve telefonunuzdan o ağa katılın: NAS, Raspberry Pi ya da bir bilgisayarda Tailscale bunu tek komutla yapar (tailscale up --advertise-routes=ev.alt.aginiz, ardından yönetim panelinden rotayı onaylayın); yerleşik WireGuard veya OpenVPN sunucusu olan bir modem de aynı işi görür. VPN bağlıyken konsol kartında her zamanki gibi “Akışı başlat” düğmesine dokunun: ağ araması VPN üzerinden geçmediği için uygulama konsolun evdeki adresini de dener. Konsolun önce evde eşleştirilmiş olması gerekir ve sınır evinizin yükleme hızı olur.</string>
+
+    <string name="faq_q_multiple_hosts">Birden fazla konsol ya da birden fazla hesap tutabilir miyim?</string>
+    <string name="faq_a_multiple_hosts">İkisi de olur ve ikisi de ücretsizdir. Eşleştirdiğiniz her konsol listede kalır ve her biri “Ayarlar → Konsollar” altında farklı bir hesaba bağlanabilir. Hesapların kendisi “Ayarlar → Hesaplar” altında yönetilir.</string>
+
+    <string name="faq_q_restore_lost_keys">Yeni bir telefona geçtim ve konsollarım kayboldu ya da bağlanmıyor.</string>
+    <string name="faq_a_restore_lost_keys">Konsollar, hesaplar ve eşleştirme anahtarları bulut yedeklerine dahil edilmez; bu yüzden yeni telefonda kurulumu yeniden yaparsınız: hesabınızı ekleyin ve her konsolu bir kez eşleştirin. Telefondan telefona aktarım konsol listesini getirdiyse anahtarlar yine de geride kalır, çünkü eski telefona kilitlidirler: “Ayarlar → Konsollar” bölümünü açın, konsolu seçin ve “Yeniden eşleştir” düğmesine dokunun. Giriş yapılarak eklenen bir hesap da yeniden giriş yapmanızı isteyebilir.</string>
+
+    <!-- ============================== B. Kurulum ve giriş ============================== -->
+    <string name="faq_q_account_id_why">Neden Account ID gerekiyor?</string>
+    <string name="faq_a_account_id_why">Konsol yalnızca hangi hesaba ait olduğunu söyleyen bir cihazla eşleşir; bu yüzden Account ID eşleştirmenin bir parçasıdır. Hesabınıza bağlı 12 karakterlik bir kimliktir, parola değildir. Kurulum önce bunu ister; sonradan “Ayarlar → Hesaplar” altından başka hesaplar da ekleyebilirsiniz. Giriş yapılarak eklenen bir hesap ayrıca hesabınızdaki konsolları listeleyebilir, onları kodsuz kurabilir ve “Uzaktan” seçeneğini kullanabilir.</string>
+
+    <string name="faq_q_login_paths">Hesap eklemenin yolları neler?</string>
+    <string name="faq_a_login_paths">“Account ID\'nizi alın” iki grup sunar. Önerilen giriş grubunda, parolanızı resmi sayfada kullanan “Uygulama içinde giriş yapın” ile geçiş anahtarları ve parola yöneticileriyle çalışan “Tarayıcınızla giriş yapın” bulunur. “Yalnızca yerel kurulum” giriş gerektirmez: “Gelişmiş” bölümünü açıp “Account ID girin” seçeneğini seçin, ardından bu uygulamada zaten giriş yapılmış başka bir telefondaki 12 karakterlik kimliği yazın. Giriş yapmadan da evde eşleştirip oynayabilirsiniz, ancak kodsuz kurulum yapamaz ve “Uzaktan” seçeneğini kullanamazsınız.</string>
+
+    <string name="faq_q_passkey_login">Hesabım geçiş anahtarı kullanıyor. Nasıl giriş yaparım?</string>
+    <string name="faq_a_passkey_login">“Tarayıcınızla giriş yapın” seçeneğini seçin. Geçiş anahtarları uygulama içindeki giriş sayfasında çalışmaz ama tarayıcınızda normal şekilde çalışır; uygulamaya döndüğünüzde adres otomatik olarak alınır.</string>
+
+    <string name="faq_q_browser_paste">Tarayıcıyla giriş yaptıktan sonra ne yapmalıyım?</string>
+    <string name="faq_a_browser_paste">Giriş tamamlandığında tarayıcı boş bir sayfada kalır. Bu beklenen bir durumdur. Adres çubuğundaki adresin tamamını kopyalayıp uygulamaya dönün; adres orada otomatik olarak alınır. Hiçbir şey olmazsa adresi aşağıdaki alana yapıştırın ve kopyaladığınız metnin code= sonrasındaki her şeyi içerdiğinden emin olun.</string>
+
+    <string name="faq_q_embedded_login_blank">Uygulama içindeki giriş sayfası boş kalıyor ya da yüklenmiyor.</string>
+    <string name="faq_a_embedded_login_blank">Bazı ağlar ve telefonlar bu sayfayı uygulamaların içinde engeller. Uygulama sayfanın boş kaldığını ya da açılamadığını fark eder, nedenini söyler ve “Tekrar deneyin” ile “Bunun yerine tarayıcıyı kullan” seçeneklerini sunar. Tarayıcıyla giriş yapmak aynı sonucu verir; tekrar denemek işe yaramazsa ona geçin. İki adımlı doğrulama giriş sayfasının kendisinde yapılır.</string>
+
+    <string name="faq_q_sign_in_code_expired">Giriş kodunun süresinin dolduğu yazıyor.</string>
+    <string name="faq_a_sign_in_code_expired">Adresteki kod yalnızca kısa bir süre geçerlidir. Giriş sayfasını yeniden açın, giriş yapın ve hemen uygulamaya dönün. Tarayıcıyla giriş yapıyorsanız “Giriş sayfasını yeniden aç” düğmesine dokunun ve yeni adresi kopyalayın.</string>
+
+    <string name="faq_q_local_setup_limits">Giriş yapmadan kurabilir miyim?</string>
+    <string name="faq_a_local_setup_limits">Evet, “Yalnızca yerel kurulum” ile. “Gelişmiş” bölümünü açın, “Account ID girin” seçeneğini seçin ve bu uygulamada giriş yapılmış başka bir telefonda “Ayarlar → Hesaplar” altında görünen 12 karakterlik kimliği yazın. Bu, ev ağınızda eşleştirip oynamak için yeterlidir; ancak kodsuz kurulum, hesabınızdaki konsollar ve “Uzaktan” için giriş yapılmış bir hesap gerekir. Giriş yapılmış başka bir telefonunuz yoksa bunun yerine “Uygulama içinde giriş yapın” veya “Tarayıcınızla giriş yapın” seçeneğini kullanın.</string>
+
+    <string name="faq_q_account_relogin">Hesabımda “Girişin süresi doldu” yazıyor.</string>
+    <string name="faq_a_account_relogin">“Ayarlar → Hesaplar” altında hesabın yanındaki “Yeniden giriş yap” düğmesine dokunun; daha önce nasıl giriş yaptıysanız aynı yolla açılır. Giriş yalnızca “Uzaktan”, kodsuz kurulum ve hesabınızdaki konsolları listelemek için kullanılır; bu yüzden daha önce eşleştirdiğiniz konsollar evde her durumda çalışmaya devam eder.</string>
+
+    <string name="faq_q_pin_vs_no_pin">“Kodla eşleştirme” mi yoksa “Kodsuz kurulum” mu seçmeliyim?</string>
+    <string name="faq_a_pin_vs_no_pin">“Kodla eşleştirme” birkaç saniye sürer, ama konsolun başında olmanız ve telefonun aynı ağda olması gerekir. “Kodsuz kurulum” konsol dinlenme modundayken bile her yerden çalışır ve yaklaşık 30 saniye sürer. Bunun için aynı hesapla giriş yapılmış 5. nesil bir konsol, giriş yapılarak eklenmiş bir hesap, açık Remote Play ve en son sistem yazılımı gerekir. Hangisini seçerseniz seçin, konsol sonrasında aynı şekilde çalışır.</string>
+
+    <string name="faq_q_pair_failed">Eşleştirme başarısız oldu veya eşleştirme kodunun süresi doldu.</string>
+    <string name="faq_a_pair_failed">Bir eşleştirme kodu 300 saniye geçerlidir ve yalnızca bir kez kullanılabilir. Konsolda “Ayarlar → Sistem → Remote Play → Cihaz Bağla” ya da 4. nesil bir konsolda “Ayarlar → Remote Play Bağlantı Ayarları → Cihaz Ekle” bölümünden yenisini alın ve hemen girin. “Konsol şifresi (isteğe bağlı)” başka bir sayıdır: konsolda belirlenen dört haneli şifredir ve konsol istemedikçe boş kalır. 5. nesil bir konsolda “Başka bir yöntem seç” düğmesine dokunup “Kodsuz kurulum” seçeneğini de deneyebilirsiniz.</string>
+
+    <string name="faq_q_no_pin_failed">Kodsuz kurulum başarısız oldu.</string>
+    <string name="faq_a_no_pin_failed">Mesaj nedeni söyler: konsol hesabınızda değil ya da hesabın birincil konsolu değil, Remote Play kapalı, konsol yanıt vermedi, iki konsol aynı adı taşıyor, ağ doğrudan bağlantıya izin vermedi ya da girişin süresi doldu. Bunu düzeltip kodsuz kurulumu yeniden deneyin ya da “Başka bir yöntem seç” düğmesine dokunup konsolun başında kodla eşleştirin; bunun için telefonun aynı ağda olması gerekir.</string>
+
+    <string name="faq_q_remove_account">Bir hesabı kaldırırsam ne olur?</string>
+    <string name="faq_a_remove_account">Hesabı, girişiyle birlikte yalnızca bu telefon unutur. Hesaba bağlı konsollar evde çalışmaya devam eder, ancak “Ayarlar → Konsollar → konsol → Konsol hesabı” altından bir hesap seçene kadar hesapsız kalır. Konsolda ya da hesabın kendisinde hiçbir şey değişmez.</string>
+
+    <string name="faq_q_login_privacy">Parolamı görüyor musunuz?</string>
+    <string name="faq_a_login_privacy">Hayır. Parolanızı resmi giriş sayfasına yazarsınız ve bu uygulamanın kendine ait bir sunucusu yoktur; yani orada yazdığınız hiçbir şey bizden geçmez. Uygulama Account ID\'yi, Online ID\'yi ve giriş belirteçlerini bu telefonda tutar; belirteçler ve eşleştirme anahtarları Android anahtar deposuyla şifrelenir. Online ID sorgusu herkese açık bir hizmet üzerinden yapılır.</string>
+
+    <!-- ============================== C. Akış ve görüntü ============================== -->
+    <string name="faq_q_hud_panel_where">Akış sırasında kontroller nerede?</string>
+    <string name="faq_a_hud_panel_where">Üst çubuk birkaç saniye sonra kaybolur. Geri getirmek için görüntüde boş bir yere dokunun: kaydırıcı simgesi hızlı paneli açar, “Çıkmak için basılı tutun” da akışı sonlandırır. Boş bir yere uzun basmak da hızlı paneli açar.</string>
+
+    <string name="faq_q_free_720p">Ücretsiz sürümün sınırı nedir?</string>
+    <string name="faq_a_free_720p">Ev ağınızda H.264 ile en fazla 720p ve 30 fps akış; süre sınırı ve reklam yok. Sınır her oturum başladığında uygulanır. Kumanda modu tümüyle ücretsizdir ve hiçbir sınırı yoktur. Android TV\'de akış için Pro gerekir.</string>
+
+    <string name="faq_q_pro_quality">1080p ve 60 fps nasıl açılır?</string>
+    <string name="faq_a_pro_quality">İkisi de tek seferlik bir satın alma olan Pro\'yu gerektirir. “Ayarlar → Görüntü kalitesi” altından seçin: satın alma sayfası açılır ve geri döndüğünüzde seçiminiz uygulanır. Akış sırasında hızlı paneldeki “Görüntü kalitesi” altından da seçebilirsiniz; oradan satın aldıktan sonra ayarı yeniden seçip “Uygulamak için yeniden bağlan” düğmesine dokunun.</string>
+    <string name="faq_a_pro_quality_paid">“Ayarlar → Görüntü kalitesi” altından seçin. Akış sırasında hızlı paneldeki “Görüntü kalitesi” altından da seçebilir, ardından “Uygulamak için yeniden bağlan” düğmesine dokunabilirsiniz. Telefonunuzun da yetişmesi gerekir; 1080p\'de görüntü takılıyorsa bağlantı doktorunu bir kez çalıştırmaya değer.</string>
+
+    <string name="faq_q_change_quality_mid_stream">Akış sırasında çözünürlüğü ya da kare hızını değiştirebilir miyim?</string>
+    <string name="faq_a_change_quality_mid_stream">Evet. Hızlı paneli açın, “Görüntü kalitesi” altından seçiminizi yapın ve “Uygulamak için yeniden bağlan” düğmesine dokunun; görüntü birkaç saniye duraklar. “Uzaktan” bağlantı akış sırasında geçiş yapamaz, seçiminiz bir sonraki bağlantıda uygulanır. Kodek, bit hızı ve kod çözücü “Ayarlar → Görüntü kalitesi” altındadır.</string>
+
+    <string name="faq_q_aspect_modes">“Ekrana sığdır”, “Uzatarak doldur” ve “Yakınlaştırarak doldur” arasındaki fark nedir?</string>
+    <string name="faq_a_aspect_modes">“Ekrana sığdır” oranları korur ve siyah kenarlar bırakır. “Uzatarak doldur” ekranı doldurur ve görüntüyü hafifçe bozar. “Yakınlaştırarak doldur” kenarları keserek ekranı doldurur; uzun ekranlı telefonlarda genelde tercih edilen budur. “Ayarlar → Ölçekleme” altından ya da hızlı paneldeki “Ölçekleme” bölümünden değiştirin.</string>
+
+    <string name="faq_q_split_layout">Tablette veya katlanabilir telefonda ekran kumandası görüntüyü kapatıyor.</string>
+    <string name="faq_a_split_layout">Hızlı paneli açın ve “Düzen” seçeneğini “Bölünmüş” yapın: görüntü ile ekran kumandası birbirini kapatmayacak şekilde ayrı yerleştirilir. Ekran dik tutulduğunda ya da katlanabilir telefon yarı açıkken “Otomatik” bunu zaten yapar. Bu seçenekler yalnızca tablet ve katlanabilir telefonlarda görünür ve ücretsizdir.</string>
+
+    <string name="faq_q_screen_dim">Görüntü olması gerekenden karanlık görünüyor.</string>
+    <string name="faq_a_screen_dim">Bu, hızlı paneldeki “Ekran karartma” ayarıdır. Ekrandaki tuşlar öne çıksın diye görüntüyü karartır; kapatmak için en düşük seviyeye çekin. Tuşların kendisini soluklaştıran “Bindirme saydamlığı” ayarından ayrıdır.</string>
+
+    <string name="faq_q_stutter">Görüntü takılıyor veya kare düşüyor.</string>
+    <string name="faq_a_stutter">Neredeyse her zaman telefondan değil kablosuz bağlantıdan kaynaklanır. Aynı modemin 5 GHz ağına katılın, modeme yaklaşın ve mümkünse konsolu kabloyla bağlayın. Bağlantı doktorunu çalıştırıp gidiş-dönüş süresine ve bağlantı hızı tahminine bakın: 30 ms üstünde veya 15 Mbps altında görüntü tutmaz. Akış sırasında hızlı panelden çözünürlüğü ya da kare hızını düşürmek hemen işe yarar.</string>
+
+    <string name="faq_q_picture_glitch_fix">Görüntü bozuluyor ya da donuyor ama ses çalmaya devam ediyor.</string>
+    <string name="faq_a_picture_glitch_fix">Hızlı paneli açın ve “Eylemler” altındaki “Görüntüyü düzelt” düğmesine dokunun: konsoldan yeni bir görüntü ister. Sorun sürerse çözünürlüğü düşürün ve bağlantı doktorunu çalıştırın.</string>
+
+    <string name="faq_q_perf_overlay_numbers">Performans bindirmesindeki sayılar ne anlama geliyor?</string>
+    <string name="faq_a_perf_overlay_numbers">Gecikme, gidiş-dönüş süresi ile bu telefonun bir kareyi çözüp çizmek için harcadığı süreyi toplar; yani konsolu ve ekranınızı hesaba katmayan bir tahmindir. 60 ms altında yeşil, 100 ms üstünde kırmızı görünür. Bit hızı ayarladığınızın çok altındaysa ağ onu kısıtlıyordur; bit hızı iyi ama kod çözme uzun sürüyorsa sebep telefondur. Hızlı panelden “Kompakt” ya da “Ayrıntılı” seçin. Bindirme Pro\'ya dahildir.</string>
+    <string name="faq_a_perf_overlay_numbers_paid">Gecikme, gidiş-dönüş süresi ile bu telefonun bir kareyi çözüp çizmek için harcadığı süreyi toplar; yani konsolu ve ekranınızı hesaba katmayan bir tahmindir. 60 ms altında yeşil, 100 ms üstünde kırmızı görünür. Bit hızı ayarladığınızın çok altındaysa ağ onu kısıtlıyordur; bit hızı iyi ama kod çözme uzun sürüyorsa sebep telefondur. Hızlı panelden “Kompakt” ya da “Ayrıntılı” seçin.</string>
+
+    <string name="faq_q_hevc_hdr_unavailable">HEVC veya HDR seçilemiyor ya da akış bunun yerine H.264 kullanıyor.</string>
+    <string name="faq_a_hevc_hdr_unavailable">İkisi de Pro\'ya dahildir. HEVC ayrıca bu telefonda onu çözebilen bir kod çözücü, HDR ise bunu destekleyen bir ekran gerektirir; bir seçeneğin neden kullanılamadığını kalite sayfası söyler. Akış başlarken telefon biçimi çözemezse akış kendiliğinden H.264 ya da SDR\'ye geçer ve size bildirir.</string>
+    <string name="faq_a_hevc_hdr_unavailable_paid">HEVC bu telefonda onu çözebilen bir kod çözücü, HDR ise bunu destekleyen bir ekran gerektirir; bir seçeneğin neden kullanılamadığını kalite sayfası söyler. Akış başlarken telefon biçimi çözemezse akış kendiliğinden H.264 ya da SDR\'ye geçer ve size bildirir.</string>
+
+    <string name="faq_q_ps4_hevc">HEVC veya HDR PS4 ile çalışır mı?</string>
+    <string name="faq_a_ps4_hevc">Hayır. Slim ve Pro dahil her PS4 yalnızca H.264 gönderir; HEVC ve HDR, PS5 özellikleridir. Kodek ayarı tüm konsollarınız için geçerlidir: PS5\'te olduğu gibi kullanılır, PS4\'e yapılan akış ise kendiliğinden H.264\'e geçer ve size bildirir. Yani PS5\'iniz de varsa HEVC\'yi açık bırakabilirsiniz.</string>
+
+    <string name="faq_q_pip">Başka bir uygulamaya geçtiğimde akış oynamaya devam edebilir mi?</string>
+    <string name="faq_a_pip">Evet, Pro ile. Akış sırasında uygulamadan çıkın; görüntü küçük bir pencereye dönüşür ve oynamaya devam eder. Yeniden bağlanmadan tam ekrana dönmek için pencereye dokunun ya da akışı sonlandırmak için kapatın. Görüntü bir TV\'deyken başlamaz; “Ayarlar → Pencere içinde pencere” altından kapatabilirsiniz.</string>
+    <string name="faq_a_pip_paid">Evet. Akış sırasında uygulamadan çıkın; görüntü küçük bir pencereye dönüşür ve oynamaya devam eder. Yeniden bağlanmadan tam ekrana dönmek için pencereye dokunun ya da akışı sonlandırmak için kapatın. Görüntü bir TV\'deyken başlamaz; “Ayarlar → Pencere içinde pencere” altından kapatabilirsiniz.</string>
+
+    <string name="faq_q_mobile_data">Akış ne kadar veri harcar?</string>
+    <string name="faq_a_mobile_data">Çözünürlüğe bağlıdır: saatte en fazla yaklaşık 360p\'de 1 GB, 540p\'de 2,7 GB, 720p\'de 4,5 GB ve 1080p\'de 6,8 GB; bit hızını elle ayarlarsanız daha fazla. Gerçek kullanım çoğu zaman daha düşüktür. Mobil veride uygulama varsayılan olarak 720p ve 30 fps kullanır; bu, VPN üzerinden evdeki konsola akış için de “Uzaktan” için de geçerlidir. Kendi kalite ayarınızı korumak için “Ayarlar → Mobil veri” seçeneğini kapatın.</string>
+
+    <!-- Harici ekran: görüntü televizyona gider, kumanda telefonda kalır -->
+    <string name="faq_q_external_display">Görüntüyü bir TV\'ye verebilir miyim?</string>
+    <string name="faq_a_external_display">Evet. Akış sırasında telefonunuzu USB-C\'den HDMI\'ya kabloyla TV\'ye bağlayın ya da sistem ayarlarından ekran yayınlamayı başlatın. TV o zaman yalnızca oyunu gösterir, telefonunuz da kumandaya dönüşür. Bu Pro\'ya dahildir; Pro olmadan TV yine ekrandaki sanal tuşlar dahil tüm telefon ekranını yansıtır. TV\'ye hiçbir şey kurulmaz ve orada hesap açmanız gerekmez, bu yüzden otel ya da arkadaş TV\'si de sorun olmaz.</string>
+    <string name="faq_a_external_display_paid">Evet. Akış sırasında telefonunuzu USB-C\'den HDMI\'ya kabloyla TV\'ye bağlayın ya da sistem ayarlarından ekran yayınlamayı başlatın. TV o zaman yalnızca oyunu gösterir, telefonunuz da kumandaya dönüşür. TV\'ye hiçbir şey kurulmaz ve orada hesap açmanız gerekmez, bu yüzden otel ya da arkadaş TV\'si de sorun olmaz.</string>
+
+    <string name="faq_q_external_lag">TV\'deki görüntü gecikmeli geliyor</string>
+    <string name="faq_a_external_lag">Önce TV\'yi oyun moduna alın. Normal görüntü modlarında çoğu TV 60 ila 120 ms gecikme ekler; oyun modu bunu 10 ila 30 ms\'ye indirir ve değiştirebileceğiniz başka hiçbir şey buna yaklaşmaz. Sonra kablo ekran yayınlamayı geçer: kablosuz yayınlama görüntüyü ikinci kez kodlamak zorundadır, bu da 100 ms veya daha fazlasını ekler. En sonda akışın kendisi gelir; iyi bir ağda daha hızlıdır, evde ise internet üzerinden bağlanmaya göre çok daha hızlıdır.</string>
+
+    <string name="faq_q_external_not_working">Kabloyu taktım ama hiçbir şey olmuyor</string>
+    <string name="faq_a_external_not_working">Her telefon USB-C bağlantı noktasından video gönderemez. Amiral gemileri genelde gönderebilir, orta seviye telefonlar çoğu zaman gönderemez ve denemeden önce anlamanın bir yolu yoktur. Kablo takılıyken bağlantı doktorunu çalıştırın: “Harici ekran” satırı, sistemin TV\'yi görüp görmediğini söyler. Görmüyorsa sebep telefon ya da adaptördür; sistem ayarlarından kablosuz ekran yayınlama bunun etrafından dolaşmanın yoludur.</string>
+
+    <string name="faq_q_external_power">HDMI kablosu takılıyken şarj edebilir miyim?</string>
+    <string name="faq_a_external_power">Yalnızca kendi güç girişi olan bir adaptörle. USB-C bağlantı noktasını video sinyali kullanır ve akış ile kod çözme bataryayı hızla tüketir; uzun oturumlar için HDMI çıkışı ve geçişli şarjı olan güç beslemeli bir USB-C hub almaya değer.</string>
+
+    <string name="faq_q_external_hotel_tv">Otel odamdaki TV çalışmıyor</string>
+    <string name="faq_a_external_hotel_tv">Bazı otel TV\'lerinin HDMI bağlantı noktaları kapatılmıştır ya da panelin arkasına gizlenmiştir; uygulamanın bu konuda yapabileceği bir şey yoktur. TV\'de ulaşabileceğiniz bir bağlantı noktası varsa kablo diğer TV\'lerdeki gibi çalışır. Yoksa akış her zamanki gibi telefonunuzda oynanmaya devam eder.</string>
+
+    <string name="faq_q_external_hdcp">Kopya koruması görüntüyü karartır mı?</string>
+    <string name="faq_a_external_hdcp">Hayır. Uygulamanın kod çözdüğü şey korumalı içerik değil, sıradan bir video akışıdır; bu yüzden TV onu HDMI üzerinden normal şekilde gösterir. Bazı video uygulamalarının harici ekranda verdiği siyah ekranla karşılaşmazsınız.</string>
+
+    <!-- ============================== D. Kumandalar ============================== -->
+    <string name="faq_q_virtual_pad_layout">Ekrandaki düğmeleri taşıyabilir miyim?</string>
+    <string name="faq_a_virtual_pad_layout">Evet ve ücretsizdir. “Ayarlar → Kumanda yerleşimleri” bölümünü açın: tüm yerleşimleri görebilir, kendi yerleşimlerinizi yeniden adlandırabilir ya da silebilirsiniz; herhangi bir kontrolü sürüklemek, boyutlandırmak, soluklaştırmak ya da gizlemek için bir yerleşime dokunun. “Hazır yerleşimler” başlangıç için Standard, Compact, Remote, Fighting ve Racing sunar; “JSON olarak dışa aktar” ve “JSON içe aktar” bir yerleşimi pano üzerinden başka bir telefona taşır. Telefonlarda yatay yerleşimleri düzenlersiniz; tabletlerde ayrıca “Bölünmüş” görünümde kullanılan yerleşimler için bir “Dikey” sekmesi bulunur.</string>
+
+    <string name="faq_q_custom_layout_in_stream">Akış sırasında kendi yerleşimimi kullanabilir miyim?</string>
+    <string name="faq_a_custom_layout_in_stream">Evet. Hızlı panelde “Düzen” altında “Özel” seçeneğine dokunun ve yatay yerleşimlerinizden birini seçin. “Kompakt” ve “Standart”, görüntünün olabildiğince azını kapatacak şekilde tasarlanmış yerleşik seçeneklerdir. Seçtiğiniz yerleşim silinirse akış “Kompakt” düzene döner. Yerleşik bir yerleşimi düzenlemek sizin sürümünüzü kopya olarak kaydeder, böylece orijinali kullanılabilir kalır.</string>
+
+    <string name="faq_q_pad_in_stream">Akış sırasında ekran kumandası görünmüyor ya da çok soluk.</string>
+    <string name="faq_a_pad_in_stream">Hızlı paneldeki “Oyun kumandası” ayarına bakın: “Otomatik” fiziksel bir kumanda bağlıyken ekran kumandasını gizler, “Gizli” her zaman gizler, “Her zaman” ise ekranda tutar. “Minimal mod” da onu gizler. Akışlar daha küçük ve soluk tuşlar kullanan “Kompakt” düzenle başlar; tuşlar zor görünüyorsa “Düzen” seçeneğini “Standart” yapın ya da “Bindirme saydamlığı” değerini artırın.</string>
+
+    <string name="faq_q_stick_dpad_toggle">“Kompakt” düzende çubuk ile yön tuşları arasında nasıl geçiş yaparım?</string>
+    <string name="faq_a_stick_dpad_toggle">Yuvarlak kontrolün alt kenarındaki küçük sekmeye dokunun. Çubuk ile yön tuşları arasında geçiş yapar; sol ve sağ taraf ayrı ayrı değişir.</string>
+
+    <string name="faq_q_touchpad_onscreen">Ekrandaki dokunmatik yüzey nasıl çalışır?</string>
+    <string name="faq_a_touchpad_onscreen">Dokunma göndermek için üzerinde bir ya da iki parmağınızı kaydırın; dokunmatik yüzey tıklaması için hızlıca dokunun. Tıklamayı basılı tutmak desteklenmez.</string>
+
+    <string name="faq_q_physical_gamepad">Gerçek bir kumanda kullanabilir miyim?</string>
+    <string name="faq_a_physical_gamepad">Evet. Android\'in Bluetooth veya USB üzerinden tanıdığı her kumanda iletilir ve üreticisine göre varsayılan bir eşleme seçilir. Kumanda modunda ekran kumandası onunla birlikte kullanılabilir kalır. Akış sırasında uygulama ekran kumandasının da gösterilip gösterilmeyeceğini bir kez sorar; bunu sonradan hızlı paneldeki “Oyun kumandası” ile değiştirebilirsiniz. Birden fazla kumanda ve ekran kumandası konsolda tek bir kumanda sayılır.</string>
+
+    <string name="faq_q_remap_buttons">Kumandamdaki tuşlar yanlış yerlerde.</string>
+    <string name="faq_a_remap_buttons">Kumanda bağlıyken “Ayarlar → Tuş eşlemesi” bölümünü açın ve kumandayı seçin. Bir eyleme dokunup istediğiniz tuşa basın; çubuklar ters çevrilebilir ve “Canlı test” her tuşun ne gönderdiğini gösterir. Değişiklikleri korumak için “Kaydet” düğmesine dokunun. Eşleme kumanda modeline göre saklanır, yani aynı modeldeki iki kumanda aynı eşlemeyi paylaşır; “Sıfırla” varsayılanı geri getirir.</string>
+
+    <string name="faq_q_missing_ps_button">Kumandamda PS düğmesi ya da dokunmatik yüzey yok veya hiçbir şey yapmıyorlar.</string>
+    <string name="faq_a_missing_ps_button">Çoğu kumanda kombinasyonlarla çalışır: Select ile Start birlikte PS düğmesi, Select ile L3 ise dokunmatik yüzey tıklaması görevi görür. Zaten PS düğmesi olan bir kumandada yalnızca dokunmatik yüzey kombinasyonu vardır. Kombinasyonlar değiştirilemez, ama “Ayarlar → Tuş eşlemesi” altından PS, dokunmatik yüzey ya da MIC işlevini tek bir tuşa atayabilirsiniz. Ekran kumandasının standart yerleşiminde de her tuş vardır.</string>
+
+    <string name="faq_q_console_controller_phone">Konsol için üretilmiş bir kumanda telefonda tam olarak çalışır mı?</string>
+    <string name="faq_a_console_controller_phone">Bluetooth üzerinden tuşları ve çubukları iletilir, ama dokunmatik yüzey kaydırmaları, hareket sensörü ve mikrofonu iletilmez. Akış sırasında USB ile bağlıysa uyarlanabilir tetikleri, ışık çubuğunu ve kumanda titreşimini almak için hızlı paneldeki “İzin ver” düğmesine dokunun; bu herkes için ücretsizdir. “USB erişimi engellendi” yazıyorsa telefondaki başka bir sürücü kumandayı tutuyordur; bunun yerine Bluetooth ile bağlayın.</string>
+
+    <string name="faq_q_vibration">Titreşim ve tuş titreşimi nasıl çalışır?</string>
+    <string name="faq_a_vibration">Oyundan gelen titreşim, motoru varsa fiziksel kumandaya, yoksa telefona gider. Ekrandaki tuşlara bastığınızda hissedilen kısa titreşim, Kumanda modu menüsündeki “Giriş” altında bulunan “Tuş titreşimi” ayarıdır: her dokunuş bir sonraki seviyeye geçer, kapalıdan 3\'e kadar; seçtiğiniz seviye hatırlanır.</string>
+
+    <string name="faq_q_mic_gyro">Mikrofon ve hareket algılama nerede?</string>
+    <string name="faq_a_mic_gyro">Kumanda modunda ikisi de menüdeki “Giriş” altındadır. Hareket algılama telefonun jiroskop ve ivmeölçer verisini gönderir ve her bağlandığınızda kapalı başlar. Mikrofon önce izin ister; sonrasında dokunmak “Açık” ile “Sessiz” arasında geçiş yapar. Akış sırasında hareket algılama yoktur ve mikrofon, ekran kumandasındaki MIC tuşudur. İkisi de ücretsizdir.</string>
+
+    <string name="faq_q_quick_actions">Konsolu nasıl dinlenmeye alırım ya da ana ekranına giderim?</string>
+    <string name="faq_a_quick_actions">Kumanda modunda menüdeki “Eylemler” bölümünde “Konsolu uyandır”, “Konsolu dinlenmeye al”, “Konsol ana ekranı” ve kilidi açılana kadar dokunmaları yok sayan “Ekranı kilitle” bulunur. Ekran kumandasındaki PS düğmesi de işe yarar.</string>
+
+    <string name="faq_q_remote_layout">Konsoldaki video uygulamalarını bununla kontrol edebilir miyim?</string>
+    <string name="faq_a_remote_layout">Evet. Kumanda modunda, medya uygulamaları için tasarlanmış büyük tuşlar için menüdeki “Yerleşim” altında “Uzaktan kumanda yerleşimi” seçeneğini açın. Başka bir yerleşim seçmek için onu yeniden kapatın.</string>
+
+    <!-- ============================== D1. 直播（docs/28 §4.7、L10）============================== -->
+    <string name="faq_q_live_what_needed">Yayına başlamak için neye ihtiyacım var?</string>
+    <string name="faq_a_live_what_needed">Bu uygulamada kurulu kendi konsolunuz ve yayın yapmak istediğiniz platformda bir hesap. Bilgisayar ya da yakalama kartı gerekmez. Konsol kartındaki “Yayına başla” düğmesine dokunun ve adımları izleyin: nasıl oynayacağınız, nerede yayın yapacağınız, platformu bağlama ve son kontrol. Zaten oynuyorsanız hızlı paneli açıp oradaki “Yayına başla” düğmesine dokunun. Yayındayken yayın panelini açmak için köşedeki rozete dokunun.</string>
+
+    <string name="faq_q_live_platforms">Hangi platformlarda yayın yapabilirim?</string>
+    <string name="faq_a_live_platforms">Twitch, YouTube ve Kick, ayrıca TikTok LIVE, Facebook, Instagram, X, Rumble, Telegram, Bilibili, Huya, Douyu, TwitCasting, niconico, SOOP, CHZZK ve VK Video Live. Restream ve Castr gibi çoklu yayın hizmetleri tek bir yayını çok daha fazla platforma aktarır; “Özel sunucu” ise herhangi bir RTMP veya RTMPS adresini kabul eder. “Koşullar” etiketli platformlar yalnızca bazı hesapların yayın yapmasına izin verir; ne istediğini görmek için platformu seçin.</string>
+
+    <string name="faq_q_live_no_pc_quality">Gerçekten bilgisayar ya da yakalama kartı olmadan çalışıyor mu? Görüntü nasıl?</string>
+    <string name="faq_a_live_no_pc_quality">Evet. Telefon iki işi birden yapar: oyunu konsoldan alır, üstüne eklediklerinizi koyar ve sonucu platforma gönderir. Görüntü, Remote Play\'in gönderdiği akıştan gelir; en fazla HDR\'siz 1080p\'dir ve konsol tarafından bir kez sıkıştırılmıştır, bu yüzden yakalama kartı daha net görünür. En iyi sonuç için konsol akışını ev Wi-Fi\'ında 1080p ile yapın. Yayına başladığınızda konsol akışı HDR kullanıyorsa yayındaki renkler soluk görünebilir; “Ayarlar → Görüntü kalitesi” bölümünden HDR\'yi kapatıp yeniden bağlanın.</string>
+
+    <string name="faq_q_live_capture_mode">Yayın modu nedir ve kumandayı nereye bağlarım?</string>
+    <string name="faq_a_live_capture_mode">Telefon bir yakalama kartı gibi yayını yaparken TV\'de oynamak içindir. İlk adımda “TV\'de” seçeneğini seçin. Telefon bu durumda izleyicilerin gördüğünü gösterir; oyunu TV oynattığı için ekran kumandası ve oyun sesi olmaz. Kumandanızı telefona Bluetooth ya da USB ile bağlayın (en kararlısı USB) ve TV\'ye bakarak oynayın. Doğrudan konsola bağlı bir kumanda aynı anda oynayamaz: konsol onu başka bir kullanıcı sayar ve ikisi sürekli kontrolü birbirinden alır. Kulaklık takmak veya telefonu TV hoparlörlerinden uzak tutmak TV sesinin mikrofonunuza karışmasını önler.</string>
+
+    <string name="faq_q_live_stream_key">Sunucu URL\'sini ve yayın anahtarını nereden alırım?</string>
+    <string name="faq_a_live_stream_key">Bir platform seçtikten sonra bağlantı adımında “Yayın anahtarınızı nerede bulursunuz” bölümü vardır: o platformun talimatları için “Adımları göster” düğmesine, sayfasını açmak için altındaki düğmeye dokunun. Yayın anahtarını, platform veriyorsa sunucu URL\'sini de kopyalayın. Panoda bir adres veya anahtar olduğunda uygulama onu kullanmayı önerir ve tam bir adresi iki kutuya ayırır. Twitch ve YouTube için bunun yerine “ile giriş yap” düğmesi sunulabilir; o zaman anahtar sizin için alınır. Anahtarlar bu telefonda şifreli olarak saklanır; “Ayarlar → Hedefler” bölümünden değiştirebilir veya silebilirsiniz.</string>
+
+    <string name="faq_q_live_key_rejected">Platformun yayın anahtarını reddettiği yazıyor.</string>
+    <string name="faq_a_live_key_rejected">Anahtar yanlış yazılmış, süresi dolmuş veya daha yenisiyle değiştirilmiş olabilir ya da hesabın henüz yayın yapmasına izin verilmiyordur. Platformdan yeni bir anahtar kopyalayıp “Ayarlar → Hedefler → Anahtarı değiştir” bölümüne yapıştırın. Anahtar doğruysa platformun koşullarına bakın: Twitch anahtarı yalnızca iki faktörlü kimlik doğrulamayı açtıktan sonra gösterir, YouTube kanalının doğrulanmış olması gerekir ve ilk seferde 24 saati bulabilir, TikTok ve Facebook\'un takipçi sınırları vardır. Platform zaten süren bir yayını kesiyorsa aynı anahtar başka bir yerde yayında olabilir.</string>
+
+    <string name="faq_q_live_tiktok_key">TikTok bana yayın anahtarı vermiyor. Ne yapmalıyım?</string>
+    <string name="faq_a_live_tiktok_key">Hangi hesapların anahtar alacağına TikTok karar verir: 18 yaşından büyük olmanız ve genellikle en az 1.000 takipçinizin olması gerekir; bu durumda bile garanti değildir. Hesabınıza açıldığında anahtar, başlık ve kategori belirledikten sonra bilgisayardaki TikTok LIVE Center\'da bulunur. TikTok genellikle her yayın için yeni anahtar verir, bu yüzden uygulama her yayına başladığınızda yenisini yapıştırmanızı ister; Instagram, Bilibili ve Douyu da aynı şekilde çalışır. Instagram ayrıca herkese açık bir hesapta 1.000 takipçi, Bilibili ise gerçek ad doğrulamasıyla 5.000 takipçi ister.</string>
+
+    <string name="faq_q_live_mic_voice">İzleyiciler mikrofonumu ve takım arkadaşlarımı duyar mı?</string>
+    <string name="faq_a_live_mic_voice">Mikrofonunuz yalnızca siz açtığınızda yayına gider: yayın panelinin üstündeki “Mikrofon” ya da “Ses” sekmesindeki “Mikrofon yayında” ile; başlangıçta kapalıdır. Bu, ekran kumandasındaki MIC tuşuyla yapılan konsol sesli sohbetinden ayrıdır; böylece izleyicilerle, takım arkadaşlarınızla, ikisiyle birden ya da hiçbiriyle konuşabilirsiniz. Takım arkadaşlarınız yalnızca konsol onların seslerini bu telefona gönderdiği oyun sesine karıştırıyorsa yayına çıkar: normal bir akış sırasında telefondan ne duyuyorsanız izleyiciler de onu duyar.</string>
+
+    <string name="faq_q_live_viewers_see">İzleyiciler bildirimlerimi veya ekrandaki düğmeleri görür mü?</string>
+    <string name="faq_a_live_viewers_see">Hayır. Yayın, konsolun gönderdiği oyun görüntüsü ve sesinden, ayrıca açıksa kameranızdan, sahne kartlarından ve köşedeki küçük işaretten oluşur. Ekran kumandası, hızlı panel, yayın paneli ve rozeti, bildirimler ve telefonunuzdaki diğer her şey yayına asla çıkmaz. Oyunu kısa süreliğine kapatmak için, örneğin konsolda şifre girerken, yayın panelinin üstündeki “Gizle” düğmesine dokunun: siz yeniden dokunana kadar oyun görüntüsü ve sesi bir kartla değiştirilir.</string>
+
+    <string name="faq_q_live_camera">Kameramı nasıl eklerim?</string>
+    <string name="faq_a_live_camera">Yayın panelini açın ve “Sahne” sekmesinde “Kamera” altındaki “Kameramı göster” seçeneğini açın. “Köşede kamera” veya “Kenar çubuğu” gibi kameraya yer bırakan bir yerleşim seçin; “Tam ekran” yerleşiminde yer yoktur. Kamerayı taşımak için kutuyu sürükleyin, en yakın köşeye yerleşir; aynı sekmede ön veya arka kamera, ayna, şekil, çerçeve ve boyut ayarları da vardır. Uygulama ilk seferde kamera izni ister; izin vermezseniz geri kalan her şey çalışmaya devam eder.</string>
+
+    <string name="faq_q_live_vertical">Nasıl dikey yayın yaparım?</string>
+    <string name="faq_a_live_vertical">Yayına başlamadan önceki son adımda “Biçim” ayarını “Dikey 9:16” yapın. “Sahne” sekmesindeki dikey yerleşimler şunlardır: oyunun bulanık bir arka planın ortasında durduğu “Ortada”, oyunun üstte, kamera için alanın altta olduğu “Üst üste” ve oyunun ekranı dolduracak şekilde kırpıldığı “Doldur”. TikTok veya Instagram gibi dikey izlenen bir platform seçtiğinizde mümkünse dikey biçime kendiliğinden geçilir.</string>
+
+    <string name="faq_q_live_two_platforms">Aynı anda iki platformda yayın yapabilir miyim?</string>
+    <string name="faq_a_live_two_platforms">Evet. Aynı yayın iki platforma gidebilir; ayrıca diğer biçimde bir kopyayı üçüncü bir platforma gönderebilirsiniz, örneğin yatayı Twitch ve YouTube\'a, dikeyi TikTok\'a. Bunu yayına başlamadan önceki son adımda “Şuraya da yayın yap” bölümünden ayarlayın. Her yayın telefonunuzdan yüklenir, bu yüzden her biri yükleme hızından kendi payını ister; ikinci bir biçim de telefonu daha çok yorar. Bir hedef başarısız olursa diğerleri yayında kalır. Daha fazla platforma ulaşmak için Restream gibi bir çoklu yayın hizmetine tek bir yayın gönderin ve platformlarınızı orada bağlayın.</string>
+
+    <string name="faq_q_live_stutter">Yayın takılıyor veya sürekli kopuyor.</string>
+    <string name="faq_a_live_stutter">Genellikle sebep yükleme hızıdır, çünkü yayın, oyunun geldiği Wi-Fi üzerinden dışarı çıkar. Yükleme zorlandığında uygulama önce bit hızını, sonra kare hızını düşürür ve bağlantı düzelince yeniden yükseltir; yayın sırasında çözünürlüğü değiştirmez. Bağlantı koparsa kendiliğinden yeniden bağlanır ve kayıt sürer. Ev Wi-Fi\'ından, tercihen 5 GHz\'te ve modeme yakın yayın yapın, yayına başlamadan önce daha düşük bir kalite seçin ve neler olduğunu görmek için yayın panelindeki “Durum” sekmesine bakın. Mobil veri ve evden uzakta oynamak da çalışır ama görüntü kötüleşir.</string>
+
+    <string name="faq_q_live_phone_hot">Yayındayken telefon ısınıyor.</string>
+    <string name="faq_a_live_phone_hot">Oyunu almak, yayını oluşturmak ve aynı anda kodlamak bir telefon için ağır bir iştir. Isındıkça uygulama kendiliğinden yükü azaltır: önce kare hızı, sonra kamera 15 fps\'ye, sonra kamera kapanır, varsa ardından ikinci yayın durur; “Durum” sekmesi nedenini söyler. Yayın sırasında çözünürlük aynı kalır; telefon ısınmaya devam ederse bir dahaki sefere 720p30 ile başlayın. Telefonu kılıfından çıkarıp açıkta tutun; Yayın modunda “Ekran karartma” da yardımcı olur.</string>
+
+    <string name="faq_q_live_screen_off">Yayındayken ekranı kapatabilir veya başka uygulamaya geçebilir miyim?</string>
+    <string name="faq_a_live_screen_off">Hayır. Yayın, akış sayfasında çalışır. Ayarlar\'da “Pencere içinde pencere” açıksa uygulamadan çıkınca oyun küçük bir pencereye küçülür ve yayın sürer. Akış sayfası yaklaşık 15 saniyeden uzun süre ekranda olmazsa, örneğin başka bir uygulamanın arkasında kalırsa veya ekran kapanırsa yayın durur; akış sayfasından ayrılmak ise yayını hemen bitirir. Yayın modunda “Ekran karartma”, yayın sürerken ekranı karartır ve kısar; uyandırmak için herhangi bir yere dokunun.</string>
+
+    <string name="faq_q_live_console_drop">Yayındayken konsol bağlantısı kesilirse ne olur?</string>
+    <string name="faq_a_live_console_drop">Yayın sürer ve izleyiciler “Birazdan döneceğim” kartını görür. Konsol bağlantısı geri gelince oyun kendiliğinden döner; yaklaşık 3 dakika bağlantı olmazsa yayın biter. Bu yalnızca bağlantı kendiliğinden koptuğunda geçerlidir: oturumu kendiniz bitirirseniz yayın da biter. Kartı yayın panelinin üstündeki “Mola” ile kendiniz de gösterebilirsiniz.</string>
+
+    <string name="faq_q_live_blocked_card">İzleyiciler bu kısmın yayında gösterilemediğini söyleyen bir kart görüyor.</string>
+    <string name="faq_a_live_blocked_card">Bazı oyunlar ve konsol ekranları uzaktan gösterime izin vermez, bu yüzden konsol onların görüntüsünü göndermeyi bırakır. İzleyiciler siyah ya da donmuş bir görüntü yerine bu kartı görür; konsol görüntüyü yeniden gönderir göndermez oyun kendiliğinden geri gelir. Bunu değiştiren bir ayar yoktur; oyuna bağlıdır.</string>
+
+    <string name="faq_q_live_recordings">Kayıtlarım nereye kaydediliyor?</string>
+    <string name="faq_a_live_recordings">Yayına başlamadan önceki son adımda “Ayrıca bu telefona video kaydet” seçeneğini açın ya da “Sadece kaydet, yayın yapma” seçeneğini seçin. Android 10 ve sonrasında biten video Movies/Relaypad klasörüne gider, böylece galerinizde ve dosya yöneticinizde görünür. Daha eski sürümlerde uygulamanın kendi klasöründe, Android/data/com.relaypad.remoteplay.app/files/Movies içinde kalır ve uygulamayı kaldırdığınızda silinir. Yayından sonraki özet ekranında video için “Aç” ve “Paylaş” düğmeleri vardır.</string>
+
+    <!-- 人人都有這一題。關浮水印不收費（live_watermark_paid 關著）時用這一版：任何人都能關，答案不提 Pro -->
+    <string name="faq_q_live_watermark">Yayının köşesindeki işareti taşıyabilir veya kapatabilir miyim?</string>
+    <string name="faq_a_live_watermark">Evet. Yayın panelinin “Sahne” sekmesindeki “Filigran” bölümünde “Filigranı göster” ve köşe seçimi vardır.</string>
+    <!-- 關浮水印收費時（live_watermark_paid 預設開）用這一版。早期用戶也看得到，所以不提試用。預設角落照 LiveSettings.watermarkCorner -->
+    <string name="faq_a_live_watermark_pro">Taşıyabilirsiniz ama kapatmak için Pro gerekir. İlk yayınınızdan itibaren her yayının köşesinde küçük bir Relaypad işareti bulunur. Yayın panelinin “Sahne” sekmesindeki “Filigran” bölümünden dört köşeden birini seçin; varsayılan köşe “Sağ üst”. Pro aldıktan sonra aynı yerde “Filigranı göster” seçeneğini kapatın.</string>
+
+    <!-- 只給新用戶（進階功能收費）。清單不在這裡重寫，指到購買區 faq_q_pro_contents 的題目原文，兩邊不會講得不一樣 -->
+    <string name="faq_q_live_pro_trial">Pro deneme yayınlarında neler var ve bittikten sonra ne olur?</string>
+    <string name="faq_a_live_pro_trial">İlk birkaç yayınınızda kamera penceresi, dikey 9:16, ikinci platform ve anlık tekrarı kullanabilirsiniz; yayın paneli kaç deneme yayını kaldığını gösterir ve 5 dakikadan kısa bir yayın sayılmaz. Deneme, köşe filigranını kapatmayı kapsamaz. Sonrasında süre sınırı olmadan, tek platformda 1080p60\'a kadar ve kayıtla birlikte ücretsiz yayın yapmaya devam edebilirsiniz; geri kalanı için Pro gerekir, liste “Pro neler katıyor?” altındadır. Kameranız, yerleşiminiz ve diğer ayarlarınız saklanır, bu yüzden Pro alınca hepsi hemen geri gelir.</string>
+
+    <!-- 只給早期用戶（live_paid_since 有設、這支手機在那之前就裝了，FaqLiveOffer.earlyAccess）。
+         比的是首次安裝時間：換新手機或解除安裝重裝才算新安裝，清除資料不算 -->
+    <string name="faq_q_live_early_access">Kamera, dikey yayın veya ikinci platform için Pro gerekir mi?</string>
+    <string name="faq_a_live_early_access">Hayır. Relaypad bu telefona, bu özellikler Pro gerektirmeye başlamadan önce yüklendi; bu yüzden kamera penceresi, dikey 9:16, ikinci platform ve anlık tekrar burada ücretsiz ve harcanacak deneme yayını yok. Yeni bir telefona yüklemek ya da kaldırıp yeniden yüklemek yeni yükleme sayılır.</string>
+
+    <string name="faq_q_live_console_broadcast">Konsolun kendi yayın özelliğini aynı anda kullanabilir miyim?</string>
+    <string name="faq_a_live_console_broadcast">Genellikle hayır: Remote Play oturumu sürerken konsol genelde yayın yapmaz ve bu uygulama o özelliğe hiç dokunmaz. Zaten buna ihtiyacınız yok, çünkü telefon kendi başına ve konsolun sunduğundan daha fazla platforma yayın yapar.</string>
+
+    <!-- ============================== D2. AI yardımcı pilot ============================== -->
+    <string name="faq_q_copilot_cost">AI yardımcı pilot ücretli mi?</string>
+    <string name="faq_a_copilot_cost">Bizden değil. Kendi API anahtarınızla çalışır: anahtarınıza hiç dokunmayız, üstüne bir şey eklemeyiz; kullandığınız kadarını sağlayıcı size doğrudan faturalandırır. “Ayarlar → AI yardımcı pilot” içindeki “Oyun rehberleri” bölümü, seçtiğiniz sağlayıcı için rehber başına yaklaşık maliyeti gösterir; “Kullanım” da kaç web araması yapıldığı dahil bu ay için bir tahmin tutar.</string>
+
+    <string name="faq_q_copilot_privacy">Ekranım nereye gidiyor?</string>
+    <string name="faq_a_copilot_privacy">Yalnızca siz istediğinizde: rehber konunuz, oyun adı ve eklerseniz akışın küçültülmüş bir karesi doğrudan ayarladığınız sağlayıcıya gider; web aramalarını da o yapar. Arada bize ait bir sunucu yoktur ve kayıt tutmayız; rehberler yalnızca bu telefonda saklanır. Anahtarınız bu telefonda şifreli olarak saklanır; anahtar yoksa hiçbir yere bir şey gönderilmez.</string>
+
+    <string name="faq_q_copilot_guide">Oyun rehberleri nereden geliyor?</string>
+    <string name="faq_a_copilot_guide">Bir rehber aradığınızda web aramasını ayarladığınız model kendisi yapar: Anthropic, Google, OpenAI ve DeepSeek aramaları kendi taraflarında yürütür. Model sonuçları okur, sizin dilinizde adım adım bir rehber yazar ve kaynakları altında listeler. Rehberler yalnızca bu telefonda saklanır, bu yüzden birini yeniden açmak ücretsizdir.</string>
+
+    <string name="faq_q_copilot_guide_nosearch">Rehberimde neden “Web araması yok” yazıyor?</string>
+    <string name="faq_a_copilot_guide_nosearch">Web\'de yalnızca Anthropic, Google, DeepSeek ve OpenAI\'ın kendi uç noktası arama yapabilir. OpenRouter ya da Ollama gibi kendi barındırdığınız veya üçüncü taraf bir OpenAI uyumlu uç nokta, yalnızca modelin kendi bilgisiyle yanıt verir; bu bilgi yeni oyunlar için güncel olmayabilir. Arama yapılmış rehberler için Anthropic, Google ya da DeepSeek kartını seçin veya “OpenAI uyumlu” kartına OpenAI\'ın kendi uç noktasını girin.</string>
+
+    <string name="faq_q_copilot_guide_cost">Bir rehber ne kadar tutar?</string>
+    <string name="faq_a_copilot_guide_cost">Anthropic ve OpenAI, token ücretine ek olarak web araması başına yaklaşık bir ABD senti alır; bu yüzden bir rehber kabaca 8 ila 15 sent tutar. Google ayda binlerce ücretsiz arama sunar. DeepSeek yalnızca token ücreti alır, bu da bir sentin çok altındadır. Ayarlar\'daki “Arama derinliği” arama sayısını sınırlar, “Kullanım” da bu ayın tahminini gösterir.</string>
+
+    <string name="faq_q_copilot_get_key">API anahtarını nasıl alırım?</string>
+    <string name="faq_a_copilot_get_key">Anthropic: Anthropic Console\'da “API keys” bölümünden bir tane oluşturun. Google: Google AI Studio\'da “Get API key” düğmesine dokunun. DeepSeek: DeepSeek Platform’daki “API keys” bölümünden bir tane oluşturun. OpenAI uyumlu: OpenAI ya da OpenRouter gibi sağlayıcınızın panelindeki anahtarı kullanın; kendi bilgisayarınızdaki Ollama için adresini “Temel URL” olarak girin, anahtar alanına herhangi bir şey yazın ve görüntü okuyabilen bir model seçin. “Ayarlar → AI yardımcı pilot” içindeki Anthropic, Google ve DeepSeek kartlarında “Anahtar al” bağlantısı vardır.</string>
+
+    <string name="faq_q_copilot_wrong">Rehber neden yanlış?</string>
+    <string name="faq_a_copilot_wrong">Kaynaklar eski olabilir ya da başka bir sürüm veya platformla ilgili olabilir; kaynaklarda sürüm belirtiliyorsa rehber de hangi sürüm olduğunu yazar. Bölümü, boss adını ya da build\'inizi belirterek devam sorusu sorun; rehber size göre yeniden yazılır. Oyun adı eksik ya da yanlışsa aramadan önce panelde düzeltin veya Ayarlar\'dan başka bir model deneyin.</string>
+
+    <string name="faq_q_copilot_voice">Sesli komutları nasıl değiştiririm?</string>
+    <string name="faq_a_copilot_voice">“Haritayı aç”, “Duraklat” ve “Ekran görüntüsü” gibi 8 yerleşik komut vardır. “Ayarlar → AI yardımcı pilot → Sesli komutlar” bölümünü açıp bir komuta dokunun; bastığı tuşu değiştirebilir ya da kendi ifadelerinizi ekleyebilirsiniz. Komut olmayan her şey rehber paneline konu ya da devam sorusu olarak gider. Konuşma tanıma hizmeti olmayan ya da mikrofon izni verilmemiş telefonlarda bunun yerine panele yazın.</string>
+
+    <string name="faq_q_copilot_region">AI yardımcı pilot sağlayıcıya ulaşamıyor mu?</string>
+    <string name="faq_a_copilot_region">AI istekleri uygulamanın “PSN bağlantı proxy\'si” üzerinden geçmez; telefonunuzun kendi bağlantısıyla çıkar. Bulunduğunuz yerde Anthropic, Google ya da DeepSeek\'e ulaşılamıyorsa başka bir sağlayıcıya ya da “OpenAI uyumlu” seçeneğine geçip ulaşabildiğiniz bir uç noktayı ya da kendi bilgisayarınızdaki Ollama\'yı girin. Aynı sayfadaki “Bağlantıyı test et” çalışıp çalışmadığını gösterir.</string>
+
+    <string name="faq_q_copilot_off">AI yardımcı pilotu nasıl kapatırım?</string>
+    <string name="faq_a_copilot_off">“Ayarlar → AI yardımcı pilot” içinde “AI yardımcı pilotu kullan” seçeneğini kapatın. Bundan sonra akışa uzun basmak yeniden hızlı paneli açar ve AI tuşları üst çubuktan kalkar. Anahtarınızı da silmek için yanındaki “Temizle” düğmesine dokunun; şifreli kopya hemen silinir.</string>
+
+    <string name="faq_q_copilot_accessibility">Ekranı iyi göremiyorsam kullanabilir miyim?</string>
+    <string name="faq_a_copilot_accessibility">Evet. Hızlı paneldeki “Ekranı anlat” ya da ses düğmesine “bana oku” demek, önce en önemli şeyi söyler, sonra ekrandaki metni okur. Paneldeki rehberler TalkBack ile çalışır ve her adım işaretlenebilir. TalkBack açıkken altyazı çubuğundaki ekran açıklamalarını TalkBack okur; açık değilse Ayarlar\'da “Yanıtları sesli oku” seçeneğini açın.</string>
+
+    <!-- ============================== E. Satın alma ve iade ============================== -->
+    <string name="faq_q_controller_free">Telefonu kumanda olarak kullanmak için ödeme yapmam gerekiyor mu?</string>
+    <string name="faq_a_controller_free">Hayır. Kumanda modu süre sınırı ve reklam olmadan tümüyle ücretsizdir: ekran kumandası, yerleşim düzenleyici, fiziksel kumandalar, tuş eşlemesi, titreşim, hareket algılama, dokunmatik yüzey, mikrofon, konsolu uyandırma ve dinlenmeye alma, ayrıca istediğiniz kadar konsol ve hesap. Kumanda modunda hiçbir şey satın alma istemez.</string>
+
+    <string name="faq_q_pro_not_subscription">Pro bir abonelik mi?</string>
+    <string name="faq_a_pro_not_subscription">Pro şu anda Google hesabınıza bağlı tek seferlik bir satın almadır. Satın aldığınız anda sunulan Pro özellikleri için bir kez ödersiniz, yayın başına ücret yoktur ve ödediğiniz tutar Google Play ödeme penceresinde gösterilen fiyattır. Bir satın alma iade edilirse Pro, uygulamanın Google Play ile yaptığı bir sonraki kontrolde kaldırılır.</string>
+
+    <string name="faq_q_pro_contents">Pro neler katıyor?</string>
+    <string name="faq_a_pro_contents">Pro canlı yayına şunları ekler: kamera penceresi ve ona yer açan yerleşimler, dikey 9:16 yerleşimler, aynı anda iki platform artı üçüncüsüne diğer biçimde bir kopya, son 30 saniyenin anlık tekrarı ve köşe filigranını kapatma. İlk birkaç yayınınızda filigranı kapatma dışında hepsini deneyebilirsiniz. Geri kalan her şey ücretsizdir: Kumanda modunun tamamı, HEVC ve HDR ile 1080p ve 60 fps\'ye kadar akış, ev ağınızın dışından oynama, Android TV, pencere içinde pencere, bağlantı doktoru ve tek platformda süre sınırı olmadan 1080p60\'a kadar canlı yayın; elle bit hızı ve kayıt da buna dahildir.</string>
+    <!-- 早期用戶（進階功能免費、只賣關浮水印）用這一版。不提試用 -->
+    <string name="faq_a_pro_contents_watermark">Bu telefonda Pro tek bir şey ekler: yayınlarınızdaki köşe filigranını kapatma. Kamera, dikey yayın, aynı anda iki platform ve anlık tekrar dahil tüm canlı yayın özellikleri burada zaten ücretsiz; Kumanda modu, 1080p ve 60 fps\'ye kadar akış, ev ağınızın dışından oynama ve Android TV de öyle.</string>
+
+    <string name="faq_q_pro_restore">Telefon değiştirdim ve Pro kayboldu.</string>
+    <string name="faq_a_pro_restore">Satın almalar telefonu değil Google hesabını izler. Uygulama açılırken Google Play ile kontrol eder ve bu telefondaki Google Play satın aldığınız hesabı kullandığı sürece Pro\'nun kilidini kendiliğinden açar. Açmazsa “Ayarlar → Pro\'ya yükseltin” bölümünü açıp “Satın almayı geri yükle” düğmesine dokunun. Google Play\'e ulaşılamazsa uygulama bunu size bildirir; bağlantıyı ve Google Play\'de giriş yapmış olduğunuzu kontrol edip tekrar deneyin.</string>
+
+    <string name="faq_q_purchase_pending_failed">Ödeme yaptım ama Pro\'nun kilidi henüz açılmadı.</string>
+    <string name="faq_a_purchase_pending_failed">Mağazada nakit ödeme gibi bazı ödeme yöntemleri, ödeme tamamlanana kadar beklemede kalır. Google Play onayladığı anda Pro\'nun kilidi açılır: uygulama açıksa hemen, değilse bir sonraki açılışta. Satın alma başarısız olduysa Google Play\'deki ödeme yöntemini kontrol edip daha sonra tekrar deneyin.</string>
+    <string name="faq_q_legacy_paid_locked">Uygulamayı ücretliyken satın almıştım, şimdi bazı özellikler kilitli.</string>
+    <string name="faq_a_legacy_paid_locked">Sahip olduğunuz her şey sizde kalır. Bu genelde uygulamanın verilerini sildikten veya yeni bir telefona yeniden kurduktan sonra olur; uygulamanın sizi tanımak için kullandığı kurulum tarihi sıfırlanır. Google Play makbuzunda uygulamanın kendisine ait sipariş numarasını yazıp bize e-posta gönderin, biz de her şeyin kilidini yeniden açan bir promosyon kodu gönderelim.</string>
+
+    <string name="faq_q_refund">Nasıl iade alırım?</string>
+    <string name="faq_a_refund">Satın aldıktan sonraki 48 saat içinde iadeyi Google Play sipariş geçmişinizden kendiniz isteyin; en hızlı yol budur. Bundan sonra satın alma tarihinden itibaren 7 gün içinde bize e-posta gönderin, neden diye sormadan iade edelim. Satın almayı bulabilmemiz için Google Play makbuzundaki sipariş numarasını ekleyin.</string>
+    <string name="faq_q_paid_not_subscription">Bu bir abonelik mi?</string>
+    <string name="faq_a_paid_not_subscription">Hayır. Uygulamayı Google Play\'de bir kez satın alırsınız, hepsi bu: abonelik yok, uygulama içi satın alma yok, reklam yok ve sonradan ikinci bir ödeme isteyen hiçbir özellik yok. Satın alma telefona değil, Google hesabınıza bağlıdır.</string>
+    <string name="faq_q_paid_promo_forever">Ücretsiz kampanya sırasında kurdum. Özellikler sonradan kilitlenir mi?</string>
+    <string name="faq_a_paid_promo_forever">Hayır. Kampanya sırasında kurmak, uygulamayı o fiyattan satın almakla aynı şeydir; yani tüm özellikleriyle kalıcı olarak sizin olur. Kampanya bittikten sonra da böyle kalır ve aynı Google hesabı uygulamayı yeni bir telefona ücretsiz olarak yeniden kurabilir.</string>
+    <string name="faq_q_paid_reinstall">Yeni bir telefona nasıl kurarım?</string>
+    <string name="faq_a_paid_reinstall">Satın alırken kullandığınız Google hesabıyla Google Play sayfasını açın; fiyat yerine “Yükle” görünür. Konsollar taşınmaz, bu yüzden her konsolu yeni telefonda yeniden eşleştirin; eşleştirme anahtarları oluşturuldukları telefonda kalır.</string>
+    <string name="faq_q_paid_included">Neler dahil?</string>
+    <string name="faq_a_paid_included">İlk açılıştan itibaren her şey: 1080p ve 60 fps akış, elle bit hızı, HEVC ve HDR, FSR keskinleştirme ve performans bindirmesi, ev ağınızın dışından oynama, Android TV\'de akış, pencere içinde pencere ve telefonunuz kumanda olurken oyunun TV\'de görünmesi. Kumanda modu, bağlantı doktoru, “Konsol kısayolu” widget\'ı ve istediğiniz kadar konsol ile hesap da bunlara dahil.</string>
+    <string name="faq_q_paid_bought_before_sale">İndirim başlamadan hemen önce tam fiyat ödedim.</string>
+    <string name="faq_a_paid_bought_before_sale">Bize yazın. Satın aldıktan sonraki 48 saat içinde en hızlı yol, Google Play sipariş geçmişinizden iadeyi kendiniz almak ve indirimli fiyattan yeniden satın almaktır. Bundan sonra Google Play makbuzundaki sipariş numarasıyla bize e-posta gönderin, farkı iade edelim.</string>
+
+    <!-- ============================== F. Diğer ============================== -->
+    <string name="faq_q_widget">Konsolu ana ekrandan uyandırabilir miyim?</string>
+    <string name="faq_a_widget">Evet. Başlatıcınızın widget listesinden “Konsol kısayolu” widget\'ını ekleyin ve bir konsol seçin. “Uyandır”, uygulamayı açmadan uyandırma sinyalini gönderir. “Bağlan”, widget konsolu son baktığında ağınızda bulduysa Kumanda modunu, bulmadıysa uygulamayı açar. İkisi de yalnızca aynı ağda çalışır ve widget ücretsizdir.</string>
+
+    <string name="faq_q_android_tv">Android TV sürümü var mı?</string>
+    <string name="faq_a_android_tv">Evet, aynı uygulama Android TV ve Google TV\'ye de kurulur. TV\'de akış Pro\'ya dahildir ve telefonunuzda aynı Google hesabıyla yapılan satın alma TV\'de de kilidi açar. TV\'de oynamak için Bluetooth veya USB bir kumanda gerekir; uzaktan kumanda yalnızca menülerde gezinmeye yarar. Akış sırasında hızlı paneli açmak için uzaktan kumandada OK ya da Menü tuşuna basın veya kumandada L1, R1, L3 ve R3\'ü birlikte basılı tutun.</string>
+    <string name="faq_a_android_tv_paid">Evet, aynı uygulama Android TV ve Google TV\'ye de kurulur. TV\'de mağazayı satın alırken kullandığınız Google hesabıyla açın; ek ücret ödemeden kurulur. TV\'de oynamak için Bluetooth veya USB bir kumanda gerekir; uzaktan kumanda yalnızca menülerde gezinmeye yarar. Akış sırasında hızlı paneli açmak için uzaktan kumandada OK ya da Menü tuşuna basın veya kumandada L1, R1, L3 ve R3\'ü birlikte basılı tutun.</string>
+    <!-- 免費下載版用（17 D10 起 TV 串流免費）：上面 _paid 那條講「用買的帳號裝」，只對付費下載版成立 -->
+    <string name="faq_a_android_tv_free">Evet, aynı uygulama Android TV ve Google TV\'ye de kurulur ve TV\'de akış ücretsizdir. TV\'de oynamak için Bluetooth veya USB bir kumanda gerekir; uzaktan kumanda yalnızca menülerde gezinmeye yarar. Akış sırasında hızlı paneli açmak için uzaktan kumandada OK ya da Menü tuşuna basın veya kumandada L1, R1, L3 ve R3\'ü birlikte basılı tutun.</string>
+
+    <string name="faq_q_tv_pairing">TV\'de bir konsolu nasıl eşleştiririm?</string>
+    <string name="faq_a_tv_pairing">TV ana ekranında “Konsol ekle” seçeneğini seçin ve konsol modelinizi belirleyin. Hesap adımında telefonunuzda bu uygulamayı açın, “Ayarlar → Hesaplar” bölümüne gidin, orada gösterilen Account ID\'yi kopyalayıp TV\'ye yazın; 12 karakterdir ve genellikle = ile biter. Ardından konsolu seçin ve konsoldaki eşleştirme kodunu TV ekranındaki tuş takımıyla girin. TV yalnızca kodla eşleştirme yapar.</string>
+
+    <string name="faq_q_version_mismatch">Konsol sisteminin güncellendiği ve beklemem gerektiği yazıyor.</string>
+    <string name="faq_a_version_mismatch">Bir konsol sistem güncellemesi, konsolun konuştuğu Remote Play protokolünün sürümünü değiştirdi ve telefon tarafında bunu aşacak bir yol yok. Çözüm, acil olarak ele aldığımız bir uygulama güncellemesidir. Aradan birkaç günden fazla geçtiyse bize yazın ve konsolun sistem yazılımı sürümünü de ekleyin.</string>
+
+    <string name="faq_q_language">Uygulamanın dilini değiştirebilir miyim?</string>
+    <string name="faq_a_language">Uygulama telefonunuzun dilini izler ve 19 dili destekler. Android 13 ve sonraki sürümlerde, sistem ayarlarındaki “Uygulamalar → Relaypad → Dil” bölümünden yalnızca bu uygulama için dil seçebilirsiniz. Daha eski sürümlerde telefonun dilini değiştirin.</string>
+
+    <string name="faq_q_privacy_data">Bu uygulama hangi verileri topluyor?</string>
+    <string name="faq_a_privacy_data">Hangi ekranların bozulduğunu görebilmemiz için anonim kullanım olayları ve özellikleri açıp kapatan uzaktan ayarlar. Olaylar hiçbir zaman Account ID\'nizi, IP adresinizi veya konsol adınızı taşımaz ve sizinle konsolunuz arasında bize ait bir sunucu yoktur. “Kullanım istatistikleri”, “Ayarlar → Gizlilik” altından kapatılabilir; uzaktan ayarlar yine de alınır.</string>
+
+    <string name="faq_q_feedback">Bir sorunu nasıl bildiririm veya nasıl öneride bulunurum?</string>
+    <string name="faq_a_feedback">“Ayarlar → Hakkında” altındaki “Geri bildirim gönder” seçeneğini, bu sayfanın altındaki düğmeyi ya da bağlantı doktorundaki “Bize e-posta gönderin” düğmesini kullanın. E-posta; telefon modeliniz, sistem ve uygulama sürümleri, dil, en son bağlantı doktoru özeti ve Pro durumunuzla önceden doldurulur; bildiriminizi gördüklerimizle eşleştirmek için ihtiyacımız olan budur. Ne yaptığınızı ve ne olduğunu yazmanız yeterli.</string>
+    <string name="faq_a_feedback_paid">“Ayarlar → Hakkında” altındaki “Geri bildirim gönder” seçeneğini, bu sayfanın altındaki düğmeyi ya da bağlantı doktorundaki “Bize e-posta gönderin” düğmesini kullanın. E-posta; telefon modeliniz, sistem ve uygulama sürümleri, dil ve en son bağlantı doktoru özetiyle önceden doldurulur; bildiriminizi gördüklerimizle eşleştirmek için ihtiyacımız olan budur. Ne yaptığınızı ve ne olduğunu yazmanız yeterli.</string>
+
+</resources>

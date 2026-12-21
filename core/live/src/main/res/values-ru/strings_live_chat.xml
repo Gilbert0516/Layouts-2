@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        直播 alert 的文案（docs/28 §5.1）：畫進直播畫面，觀眾看得到。%1$s 是對方的名字（平台上的顯示名稱）。
+        要短，一行內放得下；畫面上最多兩行，超過會被截斷。
+    -->
+    <string name="live_chat_alert_follow">%1$s — новый фолловер</string>
+    <string name="live_chat_alert_subscribe">Подписка от %1$s</string>
+    <!-- 續訂：%2$d 是累計訂閱了幾個月 -->
+    <plurals name="live_chat_alert_resubscribe">
+        <item quantity="one">%1$s с нами уже %2$d месяц</item>
+        <item quantity="few">%1$s с нами уже %2$d месяца</item>
+        <item quantity="many">%1$s с нами уже %2$d месяцев</item>
+        <item quantity="other">%1$s с нами уже %2$d месяца</item>
+    </plurals>
+    <!-- 贈送訂閱（Twitch 的 gift sub、YouTube 的會員贈送） -->
+    <string name="live_chat_alert_gift">Подарочные подписки от %1$s</string>
+    <!-- Twitch 的小奇點（Bits）：%2$d 是數量 -->
+    <plurals name="live_chat_alert_bits">
+        <item quantity="one">%2$d бит от %1$s</item>
+        <item quantity="few">%2$d бита от %1$s</item>
+        <item quantity="many">%2$d битов от %1$s</item>
+        <item quantity="other">%2$d бита от %1$s</item>
+    </plurals>
+    <!-- 付費留言（YouTube Super Chat 這類）：%2$s 是已經格式化好的金額，例如「$5」「¥500」 -->
+    <string name="live_chat_alert_tip">%2$s от %1$s</string>
+    <!-- 揪團（raid）：別的主播帶著觀眾過來，%2$d 是帶來的人數 -->
+    <plurals name="live_chat_alert_raid">
+        <item quantity="one">Рейд от %1$s: %2$d зритель</item>
+        <item quantity="few">Рейд от %1$s: %2$d зрителя</item>
+        <item quantity="many">Рейд от %1$s: %2$d зрителей</item>
+        <item quantity="other">Рейд от %1$s: %2$d зрителя</item>
+    </plurals>
+    <!-- 匿名送禮、匿名小奇點時代替名字 -->
+    <string name="live_chat_anonymous">Аноним</string>
+
+    <!-- 聊天朗讀（只進主播耳機，不進直播）：%1$s 是作者、%2$s 是訊息內容。各語言用自己的冒號與停頓 -->
+    <string name="live_chat_read_aloud_line">%1$s пишет: %2$s</string>
+</resources>

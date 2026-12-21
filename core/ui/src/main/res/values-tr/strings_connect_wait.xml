@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rp_connect_wait_estimate">Genellikle 20–40 saniye sürer</string>
+    <string name="rp_connect_wait_details_show">Ayrıntıları göster</string>
+    <string name="rp_connect_wait_details_hide">Ayrıntıları gizle</string>
+    <string name="rp_connect_wait_details_empty">Henüz kayıt yok.</string>
+    <string name="rp_connect_wait_tip_label">İpucu</string>
+    <string name="rp_connect_wait_tip_setup_once">Bu kurulum yalnızca bir kez yapılır. Sonrasında ana ekranda “Oyna” düğmesine basmanız yeterli.</string>
+    <string name="rp_connect_wait_tip_psn_wait">Bu beklemenin çoğu, PlayStation Network\'ün isteği konsolunuza iletmesiyle geçer. Takılan bir şey yok.</string>
+    <string name="rp_connect_wait_tip_same_wifi">Konsolla aynı Wi-Fi ağındayken “Oyna” birkaç saniyede bağlanır.</string>
+    <string name="rp_connect_wait_tip_wake_settings">Konsolu evin dışından uyandırmak için güç tasarrufu ayarlarında “İnternete bağlı kal” ile “Konsolun ağ üzerinden açılmasını etkinleştir” seçeneklerini açın.</string>
+    <string name="rp_connect_wait_tip_5ghz">Telefonda 5 GHz Wi-Fi ve konsolda kablo en akıcı görüntüyü verir.</string>
+    <string name="rp_connect_wait_tip_mobile_data">Mobil veriyle de çalışır ve saatte yaklaşık 2–6 GB kullanır. “Ayarlar → Mobil veri” bölümünden akışı 720p\'ye düşürebilirsiniz.</string>
+</resources>

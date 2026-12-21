@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  導流問卷（th）。translatable="false" 的產品名 key 不在此檔。
+  Relaypad、Gamepad Pro、JoyLink、PS5、PS4、PC、Mac、Android TV、Bluetooth 不翻譯。
+-->
+<resources>
+
+    <!-- 頁首 -->
+    <string name="promo_welcome_title">ก่อนเริ่มใช้งาน</string>
+    <string name="promo_welcome_subtitle">คำถามสั้นหนึ่งข้อ</string>
+    <string name="promo_welcome_body">Relaypad เชื่อมต่อกับ PS5 หรือ PS4 ที่คุณเป็นเจ้าของ ตอนนี้คุณมีอะไรอยู่บ้าง</string>
+    <string name="promo_welcome_section">เลือกหนึ่งข้อ</string>
+
+    <!-- 選項一 -->
+    <string name="promo_option_console_title">มีเครื่องเกม PS5 หรือ PS4</string>
+    <string name="promo_option_console_body">เครื่องเกมอยู่ที่บ้านและคุณเปิดเครื่องได้ สตรีมภาพมาที่โทรศัพท์เครื่องนี้ หรือใช้โทรศัพท์เป็นแป้นควบคุมของเครื่องเกม</string>
+    <string name="promo_option_console_action">ไปต่อ</string>
+
+    <!-- 選項二 -->
+    <string name="promo_option_gamepad_title">มีคอนโทรลเลอร์ แต่ไม่มีเครื่องเกม</string>
+    <string name="promo_option_gamepad_body">Gamepad Pro จับคู่ปุ่มบนคอนโทรลเลอร์ที่คุณมีอยู่เข้ากับการสัมผัสหน้าจอ จึงเล่นเกม Android ได้ทุกเกมด้วยปุ่ม ก้านอนาล็อก และทริกเกอร์จริง ไม่ต้อง root</string>
+
+    <!-- 選項三 -->
+    <string name="promo_option_joylink_title">ไม่มีทั้งสองอย่าง</string>
+    <string name="promo_option_joylink_body">JoyLink เปลี่ยนโทรศัพท์เครื่องนี้ให้เป็นคอนโทรลเลอร์ Bluetooth ทัชแพด และรีโมตทีวีสำหรับ PC, Mac และ Android TV โดยไม่ต้องซื้ออุปกรณ์เพิ่ม</string>
+
+    <!-- 導流按鈕 -->
+    <string name="promo_action_get">รับ %1$s</string>
+    <string name="promo_action_open">เปิด %1$s</string>
+    <string name="promo_from_developer">จากผู้พัฒนาคนเดียวกับ Relaypad</string>
+    <string name="promo_skip">ข้ามไปก่อน</string>
+
+    <!-- 首頁空狀態的「我沒有主機」面板（27 B1） -->
+    <string name="promo_no_console_action">ฉันไม่มีเครื่องเกม</string>
+    <string name="promo_no_console_title">ไม่มีเครื่องเกมก็ใช้แอปเหล่านี้ได้</string>
+    <string name="promo_no_console_body">Relaypad ใช้ได้กับ PS5 หรือ PS4 เท่านั้น</string>
+</resources>

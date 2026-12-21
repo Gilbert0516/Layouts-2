@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_quick_wake_title">Riattiva %1$s</string>
+    <string name="home_quick_wake_hint">In modalità riposo. Riattivala prima, poi questo pulsante passa a Streaming.</string>
+    <string name="home_quick_wake_sending">Invio della riattivazione…</string>
+    <string name="home_quick_wake_sent">Riattivazione inviata. Dai alla console qualche secondo.</string>
+    <string name="home_quick_wake_failed">Impossibile inviare la riattivazione. Tocca per riprovare.</string>
+
+    <string name="widget_name">Scorciatoia console</string>
+    <string name="widget_description">Riattiva una console abbinata o entra subito in modalità controller.</string>
+    <string name="widget_action_wake">Riattiva</string>
+    <string name="widget_action_connect">Connetti</string>
+    <string name="widget_status_sending">Invio…</string>
+    <string name="widget_status_sent">Riattivazione inviata</string>
+    <string name="widget_status_failed">Riattivazione non riuscita</string>
+    <string name="widget_status_no_address">Nessun indirizzo noto</string>
+    <string name="widget_host_removed">Console rimossa</string>
+    <string name="widget_host_removed_hint">Tocca per riconfigurare</string>
+    <string name="widget_not_configured">Nessuna console scelta</string>
+    <string name="widget_not_configured_hint">Tocca per sceglierne una</string>
+    <string name="widget_preview_name">Soggiorno</string>
+
+    <string name="widget_config_title">Scegli una console</string>
+    <string name="widget_config_subtitle">Il widget riattiva questa console e si connette a lei.</string>
+    <string name="widget_config_empty_title">Nessuna console ancora abbinata</string>
+    <string name="widget_config_empty_description">Abbina prima una console nell\'app, poi aggiungi di nuovo il widget.</string>
+    <string name="widget_config_open_app">Apri l\'app</string>
+</resources>

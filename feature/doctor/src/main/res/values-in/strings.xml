@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 頁面外框 -->
+    <string name="doctor_title">Dokter Koneksi</string>
+    <string name="doctor_back">Kembali</string>
+    <string name="doctor_status_checking">Memeriksa…</string>
+    <string name="doctor_status_all_good">Semua baik</string>
+    <string name="doctor_status_issue_one">1 masalah</string>
+    <string name="doctor_status_issues">%1$d masalah</string>
+    <string name="doctor_how_to_fix">Cara memperbaiki</string>
+    <string name="doctor_copy_report">Salin laporan</string>
+    <string name="doctor_share">Bagikan</string>
+    <string name="doctor_run_again">Jalankan lagi</string>
+    <string name="doctor_copied">Laporan disalin</string>
+    <string name="doctor_dismiss">Tutup</string>
+    <string name="doctor_share_unavailable">Tidak ada aplikasi yang bisa membagikan teks di perangkat ini</string>
+    <string name="doctor_hint_no_console">Siapkan konsol dulu, maka pemeriksaan yang membutuhkannya ikut berjalan.</string>
+
+    <!-- 報告文字（複製與分享用） -->
+    <string name="doctor_report_console">Konsol</string>
+    <string name="doctor_report_generated">Dibuat</string>
+    <string name="doctor_report_fix">Perbaikan</string>
+
+    <!-- 共用 -->
+    <string name="doctor_detail_pending">Memeriksa…</string>
+    <string name="doctor_value_ms">%1$s ms</string>
+    <string name="doctor_value_mb">%1$d MB</string>
+    <string name="doctor_band_unknown">pita tidak diketahui</string>
+
+    <!-- 01 手機網路類型與頻段 -->
+    <string name="doctor_check_network_title">Jaringan ponsel</string>
+    <string name="doctor_check_network_wifi">Wi-Fi, %1$s</string>
+    <string name="doctor_check_network_ethernet">Jaringan kabel</string>
+    <string name="doctor_check_network_cellular">Data seluler</string>
+    <string name="doctor_check_network_other">Tersambung, tetapi bukan Wi-Fi maupun kabel</string>
+    <string name="doctor_check_network_none">Tidak tersambung ke jaringan mana pun</string>
+    <string name="doctor_check_network_fix_band">Pita 2.4 GHz padat dan menyebabkan frame hilang. Gabung ke jaringan 5 GHz atau 6 GHz dari router yang sama.</string>
+    <string name="doctor_check_network_fix_cellular">Main lokal mengharuskan ponsel dan konsol berada di jaringan yang sama. Matikan data seluler lalu gabung ke Wi-Fi rumah.</string>
+    <string name="doctor_check_network_fix_none">Sambungkan ponsel ke Wi-Fi rumah dulu, lalu jalankan pemeriksaan lagi.</string>
+    <string name="doctor_check_network_fix_other">Gabung ke Wi-Fi rumah supaya ponsel dan konsol bisa saling melihat.</string>
+
+    <!-- 02 與主機同網段 -->
+    <string name="doctor_check_subnet_title">Jaringan sama dengan konsol</string>
+    <string name="doctor_check_subnet_pass">Ponsel %1$s dan konsol %2$s berada di satu subnet</string>
+    <string name="doctor_check_subnet_fail">Ponsel %1$s dan konsol %2$s berada di subnet yang berbeda</string>
+    <string name="doctor_check_subnet_no_local">Ponsel ini tidak punya alamat IPv4 di jaringan saat ini</string>
+    <string name="doctor_check_subnet_skipped">Tidak ada alamat konsol untuk dibandingkan</string>
+    <string name="doctor_check_subnet_fix">Kedua perangkat berada di belakang router yang berbeda, atau salah satunya ada di jaringan tamu. Tempatkan keduanya di router yang sama lalu matikan mode tamu dan isolasi AP.</string>
+
+    <!-- 03 主機狀態 -->
+    <string name="doctor_check_console_title">Status konsol</string>
+    <string name="doctor_check_console_ready">Siap tersambung</string>
+    <string name="doctor_check_console_standby">Dalam mode istirahat</string>
+    <string name="doctor_check_console_missing">Tidak ada jawaban di jaringan ini</string>
+    <string name="doctor_check_console_skipped">Belum ada konsol yang disiapkan</string>
+    <string name="doctor_check_console_fix_standby">Bangunkan konsol dengan mengetuk Bangunkan di Setelan → Konsol, atau cukup ketuk Mulai streaming, yang akan membangunkannya dulu. Pastikan juga konsol diizinkan menyala dari perangkat jaringan.</string>
+    <string name="doctor_check_console_fix_missing">Nyalakan konsol, pastikan Remote Play aktif di sana, dan pastikan konsol berada di jaringan yang sama dengan ponsel ini.</string>
+    <string name="doctor_check_remote_play_title">Remote Play di konsol</string>
+    <string name="doctor_check_remote_play_on">Aktif, menurut akun Anda</string>
+    <string name="doctor_check_remote_play_off">Nonaktif, menurut akun Anda</string>
+    <string name="doctor_check_remote_play_refused">Koneksi terakhir ditolak konsol karena Remote Play mati</string>
+    <string name="doctor_check_remote_play_unknown">Belum bisa dicek dari ponsel ini sekarang</string>
+    <string name="doctor_check_remote_play_fix">Di konsol, buka Setelan → Sistem → Remote Play, nyalakan Aktifkan Remote Play, lalu sambungkan lagi.</string>
+
+    <!-- 04 主機有線或無線 -->
+
+    <!-- 05 到主機 RTT 與抖動 -->
+    <string name="doctor_check_rtt_title">Waktu bolak-balik dan jitter</string>
+    <string name="doctor_check_rtt_detail">Rata-rata %1$s ms, jitter %2$s ms, %3$d dari %4$d hilang</string>
+    <string name="doctor_check_rtt_lost">Tidak ada jawaban dari konsol di TCP 9295</string>
+    <string name="doctor_check_rtt_skipped">Tidak ada alamat konsol untuk diuji</string>
+    <string name="doctor_check_rtt_fix_slow">Di atas 30 ms pada jaringan rumah hampir selalu berarti Wi-Fi lemah. Dekatkan ponsel ke router, pindah ke 5 GHz, atau sambungkan konsol dengan kabel.</string>
+    <string name="doctor_check_rtt_fix_lost">Bangunkan konsol, lalu pastikan tidak ada pengaturan di router yang memblokir lalu lintas antarperangkat.</string>
+
+    <!-- 06 上下行頻寬粗估 -->
+    <string name="doctor_check_bandwidth_title">Perkiraan kecepatan koneksi</string>
+    <string name="doctor_check_bandwidth_detail">Unduh %1$s Mbps, unggah %2$s Mbps (perkiraan yang dilaporkan sistem)</string>
+    <string name="doctor_check_bandwidth_skipped">Sistem tidak melaporkan kecepatan koneksi di jaringan ini</string>
+    <string name="doctor_check_bandwidth_fix">Di bawah 15 Mbps gambar akan tersendat. Turunkan kualitas streaming, atau dekatkan ponsel ke router.</string>
+
+    <!-- 07 VPN 與攔截 app -->
+    <string name="doctor_check_vpn_title">Aplikasi VPN dan penyaring</string>
+    <string name="doctor_check_vpn_pass">Tidak ada VPN di jaringan aktif</string>
+    <string name="doctor_check_vpn_fail">Sebuah aplikasi VPN atau penyaring menguasai jaringan aktif</string>
+    <string name="doctor_check_vpn_tunnel">VPN menyala, tetapi konsol tetap menjawab melaluinya. Itulah cara bermain dari luar jaringan rumah yang didukung.</string>
+    <string name="doctor_check_vpn_fix">Aplikasi VPN, DNS pribadi dan pemblokir iklan bisa mengalihkan lalu lintas lokal dan menyembunyikan konsol. Di rumah, matikan selama bermain. Dengan VPN ke rumah, pastikan VPN itu merutekan jaringan rumah Anda.</string>
+
+    <!-- 08 藍牙干擾 -->
+    <string name="doctor_check_bluetooth_title">Gangguan Bluetooth</string>
+    <string name="doctor_check_bluetooth_off">Bluetooth mati</string>
+    <string name="doctor_check_bluetooth_pad">Bluetooth menyala dengan kontroler tersambung</string>
+    <string name="doctor_check_bluetooth_idle">Bluetooth dan Wi-Fi sama-sama menyala di 2.4 GHz. Keduanya berbagi pita yang sama sehingga bisa menyebabkan tersendat.</string>
+    <string name="doctor_check_bluetooth_5ghz">Bluetooth menyala, tetapi Wi-Fi tidak di 2.4 GHz, jadi ini tidak masalah.</string>
+    <string name="doctor_check_bluetooth_fix">Jika streaming tersendat, alihkan Wi-Fi ke 5 GHz. Gunakan kabel USB untuk kontroler hanya jika Anda ingin menghindari Bluetooth sepenuhnya.</string>
+    <string name="doctor_send_report">Kirim email ke kami</string>
+    <string name="doctor_feedback_subject">Laporan koneksi Relaypad</string>
+
+    <string name="doctor_port_title">Port router</string>
+    <string name="doctor_port_back">Kembali</string>
+    <string name="doctor_port_open">Buka setelan port router</string>
+    <string name="doctor_port_console_section">Konsol</string>
+    <string name="doctor_port_no_console">Belum ada konsol yang disandingkan</string>
+    <string name="doctor_port_generation_5">Generasi ke-5</string>
+    <string name="doctor_port_generation_4">Generasi ke-4</string>
+    <string name="doctor_port_address_label">Alamat konsol di jaringan rumah Anda</string>
+    <string name="doctor_port_address_hint">192.168.1.20</string>
+    <string name="doctor_port_address_invalid">Sepertinya itu belum alamat jaringan lokal.</string>
+    <string name="doctor_port_upnp_section">Otomatis (UPnP)</string>
+    <string name="doctor_port_gateway_found">Router Anda menerima UPnP</string>
+    <string name="doctor_port_gateway_missing">Tidak ada router UPnP yang ditemukan di jaringan ini</string>
+    <string name="doctor_port_gateway_checking">Memeriksa router Anda…</string>
+    <string name="doctor_port_wan">Router melaporkan %1$s sebagai alamat internetnya</string>
+    <string name="doctor_port_map">Teruskan port secara otomatis</string>
+    <string name="doctor_port_renew">Perbarui penerusan port</string>
+    <string name="doctor_port_remove">Hapus penerusan port</string>
+    <string name="doctor_port_mapped">Semua port diteruskan.</string>
+    <string name="doctor_port_removed">Penerusan port dihapus.</string>
+    <string name="doctor_port_failed">Router menolak permintaan itu.</string>
+    <string name="doctor_port_no_gateway">Jaringan ini tidak punya router UPnP, jadi tidak ada yang diubah. Pakai daftar manual di bawah.</string>
+    <string name="doctor_port_not_same_lan">Ponsel Anda tidak berada di jaringan yang sama dengan konsol, jadi tidak ada yang diubah. Sambungkan ke Wi-Fi rumah lalu coba lagi.</string>
+    <string name="doctor_port_partial">Sebagian port ditolak, biasanya karena sudah dipakai hal lain.</string>
+    <string name="doctor_port_upnp_disabled">Pemetaan otomatis sementara tidak tersedia. Atur port secara manual di bawah.</string>
+    <string name="doctor_port_permanent_lease">Router Anda hanya menerima pemetaan permanen. Hapus di sini kalau sudah tidak diperlukan.</string>
+    <string name="doctor_port_entry_ok">Diteruskan</string>
+    <string name="doctor_port_entry_failed">Ditolak</string>
+    <string name="doctor_port_role_wake">Bangunkan</string>
+    <string name="doctor_port_role_control">Kontrol</string>
+    <string name="doctor_port_role_data">Video dan audio</string>
+    <string name="doctor_port_manual_section">Atur secara manual</string>
+    <string name="doctor_port_manual_steps">Buka halaman admin router, cari penerusan port, lalu tambahkan satu aturan untuk setiap baris di bawah. Arahkan setiap aturan ke alamat konsol di atas, dan pakai nomor yang sama untuk port luar dan port dalam.</string>
+    <string name="doctor_port_copy">Salin setelan ini</string>
+    <string name="doctor_port_router_hint">Halaman admin biasanya ada di salah satu alamat ini:</string>
+    <string name="doctor_port_security_note">Meneruskan port membuka konsol ke internet. Sebaiknya pakai VPN yang menempatkan ponsel Anda di jaringan yang sama dengan konsol, dan hapus penerusannya saat sudah tidak diperlukan.</string>
+
+    <string name="doctor_check_upnp_title">UPnP router</string>
+    <string name="doctor_check_upnp_pass">Router Anda menerima penerusan port otomatis</string>
+    <string name="doctor_check_upnp_warn">Tidak ada router dengan UPnP di jaringan ini</string>
+    <string name="doctor_check_upnp_unknown">Tidak bisa memeriksa router</string>
+    <string name="doctor_check_upnp_fix">Penerusan otomatis tidak tersedia, jadi atur port secara manual di Setelan → Penerusan port router. Sisanya tetap berfungsi.</string>
+    <string name="doctor_check_nat_title">Penerjemahan alamat jaringan</string>
+    <string name="doctor_check_nat_pass">Jaringan Anda memungkinkan koneksi langsung</string>
+    <string name="doctor_check_nat_cgnat">Penyedia Anda berbagi satu alamat untuk banyak rumah</string>
+    <string name="doctor_check_nat_symmetric">Jaringan Anda memberi port berbeda untuk setiap tujuan</string>
+    <string name="doctor_check_nat_random_ports">Port diberikan secara acak, jadi perlu ditebak</string>
+    <string name="doctor_check_nat_skipped">Tidak bisa menjangkau server uji</string>
+    <string name="doctor_check_nat_fix">Koneksi langsung biasanya gagal di sini. Coba jaringan lain, atau pakai VPN yang menempatkan ponsel Anda di jaringan yang sama dengan konsol.</string>
+    <string name="doctor_check_public_ip_title">Alamat IPv4 publik</string>
+    <string name="doctor_check_public_ip_pass">Jaringan ini punya alamat IPv4 publik</string>
+    <string name="doctor_check_public_ip_fail">Jaringan ini tidak punya alamat IPv4 publik</string>
+    <string name="doctor_check_public_ip_skipped">Tidak bisa menjangkau server uji</string>
+    <string name="doctor_check_public_ip_fix">Main jarak jauh butuh IPv4. Pindah ke jaringan yang menyediakannya.</string>
+    <string name="doctor_check_account_title">Akun</string>
+    <string name="doctor_check_account_ready">Ponsel ini punya akun yang bisa dipakai untuk main jarak jauh</string>
+    <string name="doctor_check_account_none">Tidak ada akun yang tersimpan di ponsel ini</string>
+    <string name="doctor_check_account_none_fix">Masuk dari penyiapan awal atau dari Setelan → Akun, lalu jalankan pemeriksaan ini lagi.</string>
+    <string name="doctor_check_account_needs_relogin">Sesi masuk yang tersimpan tidak bisa dipakai untuk main jarak jauh</string>
+    <string name="doctor_check_account_needs_relogin_fix">Masuk lagi dengan akun yang sama. Penyandingan lokal tetap berjalan, tetapi main jarak jauh butuh sesi masuk yang baru.</string>
+    <string name="doctor_check_device_title">Kemampuan perangkat</string>
+    <string name="doctor_check_device_ok">Memori %1$s, dengan dekode H.264 hardware</string>
+    <string name="doctor_check_device_warn">Ponsel ini mungkin berat untuk streaming: %1$s</string>
+    <string name="doctor_check_device_fix">Setel gambar ke 720p / 30 fps di Setelan. Streaming tetap berjalan di ponsel ini, tetapi setelan yang lebih tinggi akan tersendat atau terputus.</string>
+    <string name="doctor_check_device_reason_separator">", "</string>
+    <string name="doctor_check_device_reason_ram">memori kurang dari 4 GB</string>
+    <string name="doctor_check_device_reason_low_ram">mode perangkat memori rendah</string>
+    <string name="doctor_check_device_reason_decoder">tidak ada dekoder video hardware</string>
+
+    <!-- 外接顯示（13 §5.4）：回答「線插了但 app 沒反應」 -->
+    <string name="doctor_check_external_display_title">Layar eksternal</string>
+    <string name="doctor_check_external_display_ready">Ada layar yang tersambung, jadi gambarnya bisa dikirim ke sana saat Anda streaming</string>
+    <string name="doctor_check_external_display_none">Tidak ada layar eksternal yang tersambung saat ini</string>
+    <string name="doctor_check_external_display_fix">Kalau kabelnya sudah dicolok, mungkin ponsel ini tidak bisa mengeluarkan video lewat USB-C. Banyak ponsel kelas menengah tidak bisa, dan tidak ada cara memastikannya sebelum dicoba. Transmisi layar nirkabel dari setelan sistem juga bisa dipakai, hanya saja penundaannya lebih besar.</string>
+
+    <!--
+      2026-10 大陸等地區的遠端連線：PSN 連線、VPN 繞過、主機網路三項、分享遠端診斷記錄。
+      「PlayStation Network」「PSN」屬 app 內敘述性使用（04 §5.6 收窄後允許）。
+      「Settings, PSN connection proxy」引用 app 模組 settings_row_psn_proxy 的字面，各語言要跟著那條走。
+      doctor_check_host_detail_measured 的 %2$s 是系統產生的相對時間（「3 hours ago」），本身已在地化。
+    -->
+    <string name="doctor_action_open_settings">Buka Setelan</string>
+    <string name="doctor_share_diagnostics">Bagikan log koneksi jarak jauh</string>
+    <string name="doctor_share_diagnostics_subject">Log koneksi jarak jauh Relaypad</string>
+
+    <string name="doctor_check_vpn_bypass_ok">VPN aktif, tetapi main jarak jauh otomatis mengarahkan stream game agar tidak lewat VPN</string>
+    <string name="doctor_check_vpn_bypass_blocked">Aplikasi VPN atau proxy ini tidak mengizinkan aplikasi lain melewatinya, jadi stream game jarak jauh terblokir</string>
+    <string name="doctor_check_vpn_bypass_fix">Di aplikasi VPN atau proxy Anda, tambahkan Relaypad ke daftar pengecualiannya (proxy per aplikasi), lalu atur Setelan → Proxy koneksi PSN agar lalu lintas PSN tetap lewat proxy Anda.</string>
+
+    <string name="doctor_check_psn_title">Koneksi PlayStation Network</string>
+    <string name="doctor_check_psn_pass">Terjangkau dari ponsel ini</string>
+    <string name="doctor_check_psn_pass_proxy">Terjangkau lewat proxy Anda</string>
+    <string name="doctor_check_psn_slow">Terjangkau, tetapi lambat, jadi proses masuk dan koneksi jarak jauh akan lebih lama</string>
+    <string name="doctor_check_psn_fail">Tidak bisa menjangkau PlayStation Network dari ponsel ini</string>
+    <string name="doctor_check_psn_fail_proxy">Tidak bisa menjangkau PlayStation Network lewat proxy di Setelan</string>
+    <string name="doctor_check_psn_skipped">Pemeriksaan tidak selesai tepat waktu</string>
+    <string name="doctor_check_psn_fix">Jika PlayStation Network diblokir atau lambat di tempat Anda, atur di Setelan → Proxy koneksi PSN. Hanya lalu lintas PSN yang lewat proxy; stream game tetap tersambung langsung.</string>
+    <string name="doctor_check_psn_fix_proxy">Pastikan aplikasi proxy Anda berjalan, dan port di Setelan → Proxy koneksi PSN sama dengan port yang dipakainya.</string>
+
+    <string name="doctor_section_host_network">Jaringan rumah konsol</string>
+    <string name="doctor_section_host_network_hint">Pemeriksaan di atas menyangkut jaringan yang sedang dipakai ponsel Anda. Yang di bawah ini menyangkut jaringan di sisi konsol.</string>
+    <string name="doctor_check_host_detail_measured">%1$s (terakhir diperiksa %2$s)</string>
+    <string name="doctor_check_host_unknown">Belum diperiksa. Jalankan Dokter Koneksi sekali saat ponsel Anda tersambung ke Wi-Fi konsol, atau sambungkan jarak jauh sekali.</string>
+
+    <string name="doctor_check_host_public_title">Alamat publik konsol</string>
+    <string name="doctor_check_host_public_ok">Jaringan konsol punya alamat IP publik sendiri</string>
+    <string name="doctor_check_host_public_cgnat">Penyedia di sisi konsol berbagi satu alamat untuk banyak rumah (CGNAT)</string>
+    <string name="doctor_check_host_public_double_nat">Konsol berada di balik dua router (NAT ganda)</string>
+    <string name="doctor_check_host_public_cgnat_fix">Dengan alamat bersama, koneksi langsung dari luar hampir tidak pernah berhasil, dan penerusan port tidak bisa membantu. Minta alamat IP publik ke penyedia Anda, atau pakai VPN ke rumah seperti Tailscale yang menempatkan ponsel Anda di jaringan rumah.</string>
+    <string name="doctor_check_host_public_double_nat_fix">Biasanya ini modem dari penyedia ditambah router Anda sendiri. Pasang modem ke mode bridge, atau nyalakan DMZ di modem dan arahkan ke router Anda.</string>
+
+    <string name="doctor_check_host_upnp_title">UPnP router konsol</string>
+    <string name="doctor_check_host_upnp_ok">Router di rumah menerima penerusan port otomatis</string>
+    <string name="doctor_check_host_upnp_off">UPnP di router rumah dinonaktifkan</string>
+    <string name="doctor_check_host_upnp_fix">Nyalakan UPnP di setelan router rumah Anda, atau teruskan port secara manual di halaman Port router saat Anda di rumah.</string>
+
+    <string name="doctor_check_host_nat_title">Jenis NAT konsol</string>
+    <string name="doctor_check_host_nat_ok">Router di rumah menjaga port tetap stabil, jadi koneksi langsung berhasil</string>
+    <string name="doctor_check_host_nat_strict">Router di rumah memilih port secara tak terduga, jadi koneksi langsung sering gagal</string>
+    <string name="doctor_check_host_nat_fix">Nyalakan UPnP di router rumah Anda atau teruskan port secara manual. Jika pemeriksaan alamat di atas menunjukkan alamat bersama, cara itu tidak membantu, jadi pakai VPN ke rumah.</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  熄屏與背景直播的常駐通知（docs/28 §7.8、L9）。只在 Remote Config live_background_enabled 與使用者開關都開、
+  而且正在直播時才會出現。通知在鎖定畫面上也看得到：不放平台名稱、頻道名、標題。
+  功能名稱沿用 feature-live 的 live_feature_name（docs/28 §14 #1 命名還沒拍板，名稱只集中在那幾個 key）。
+-->
+<resources>
+
+    <string name="live_service_channel_name">Livestream</string>
+    <string name="live_service_channel_description">Wordt getoond als een livestream doorloopt met het scherm uit of terwijl je andere apps gebruikt.</string>
+
+    <string name="live_service_status_live">Je bent live</string>
+    <string name="live_service_status_live_recording">Je bent live en neemt op</string>
+    <string name="live_service_status_recording">Opnemen</string>
+    <string name="live_service_status_reconnecting">Opnieuw verbinden met het streamingplatform…</string>
+    <string name="live_service_status_host_lost">Console niet verbonden. Kijkers zien je Zo terug-scherm.</string>
+    <string name="live_service_status_starting">Je livestream blijft op de achtergrond doorlopen</string>
+
+    <string name="live_service_action_end">Livestream beëindigen</string>
+    <string name="live_service_action_open">App openen</string>
+</resources>

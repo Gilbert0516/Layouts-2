@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AI 副駕駛：串流頁入口、提問列、字幕條、錯誤文案（docs/23/06 §3.2、§3.3、§3.9）。 -->
+<resources>
+    <!-- HUD 入口（無障礙描述） -->
+    <string name="copilot_hud_voice">AI से बोलकर पूछें</string>
+
+    <!-- 提問列 -->
+    <string name="copilot_prompt_listening">सुन रहा है…</string>
+    <string name="copilot_prompt_mic">बोलने के लिए दबाए रखें</string>
+    <string name="copilot_prompt_no_speech">समझ नहीं आया। फिर से दबाए रखकर बोलें</string>
+    <string name="copilot_prompt_mic_denied">माइक्रोफ़ोन की अनुमति नहीं है। इसके बजाय गेम गाइड पैनल में टाइप करें</string>
+    <string name="copilot_close">बंद करें</string>
+
+    <!-- 字幕條 -->
+    <string name="copilot_bar_thinking">सोच रहा है…</string>
+    <string name="copilot_bar_guess">अनुमान</string>
+    <string name="copilot_bar_expand">पूरा जवाब दिखाएँ</string>
+    <string name="copilot_bar_collapse">छोटा करें</string>
+    <string name="copilot_open_settings">सेटिंग्स पर जाएँ</string>
+
+    <!-- 快捷面板 -->
+    <string name="copilot_panel_title">AI को-पायलट</string>
+    <string name="copilot_panel_enabled">स्क्रीन के बारे में पूछें</string>
+    <string name="copilot_panel_enabled_subtitle">तस्वीर आपके प्रोवाइडर को सिर्फ़ तब भेजी जाती है जब आप पूछते हैं</string>
+    <string name="copilot_panel_describe">स्क्रीन का वर्णन करें</string>
+
+    <!-- 錯誤：每一種 CopilotError 一條 -->
+    <string name="copilot_bar_error_no_key">पहले सेटिंग्स में API key जोड़ें</string>
+    <string name="copilot_bar_error_unauthorized">यह key स्वीकार नहीं हुई। सेटिंग्स में इसे जाँचें</string>
+    <string name="copilot_bar_error_rate_limited">एक साथ बहुत ज़्यादा सवाल। थोड़ा रुककर फिर कोशिश करें</string>
+    <string name="copilot_bar_error_timeout">प्रोवाइडर ने जवाब नहीं दिया</string>
+    <string name="copilot_bar_error_network">प्रोवाइडर तक नहीं पहुँच पा रहे। अपना कनेक्शन जाँचें</string>
+    <string name="copilot_bar_error_refused">मैं इसका जवाब नहीं दूँगा</string>
+    <string name="copilot_bar_error_server">प्रोवाइडर की तरफ़ दिक़्क़त है। थोड़ी देर बाद फिर कोशिश करें</string>
+    <string name="copilot_bar_error_malformed">जवाब गड़बड़ होकर आया। फिर से पूछकर देखें</string>
+    <string name="copilot_bar_error_unknown">कुछ गड़बड़ हो गई। फिर से कोशिश करें</string>
+    <string name="copilot_bar_error_search_disabled">इस key के संगठन ने वेब सर्च बंद कर रखा है।</string>
+
+    <!-- 攻略面板（docs/23/08 §2.2、§2.3） -->
+    <string name="copilot_hud_guide">गेम गाइड</string>
+    <string name="copilot_panel_guide">गेम गाइड पैनल</string>
+    <string name="copilot_guide_title">गाइड</string>
+    <string name="copilot_guide_tab_current">मौजूदा</string>
+    <string name="copilot_guide_tab_recent">हाल के</string>
+    <string name="copilot_guide_game_hint">गेम का नाम (इससे जवाब ज़्यादा सटीक होगा)</string>
+    <string name="copilot_guide_topic_hint">किस चीज़ में मदद चाहिए?</string>
+    <string name="copilot_guide_search">सर्च करें</string>
+    <string name="copilot_guide_cancel">रद्द करें</string>
+    <string name="copilot_guide_quick_boss">बॉस फ़ाइट</string>
+    <string name="copilot_guide_quick_stuck">स्टोरी में अटक गए</string>
+    <string name="copilot_guide_quick_collect">कलेक्टिबल्स</string>
+    <string name="copilot_guide_quick_build">बिल्ड और स्किल</string>
+    <string name="copilot_guide_quick_start">शुरुआत कैसे करें</string>
+    <string name="copilot_guide_suggest_loading">स्क्रीन देखकर गेम पहचाना जा रहा है…</string>
+    <string name="copilot_guide_suggest_refresh">फिर से पहचानें</string>
+    <string name="copilot_guide_searching">सर्च हो रहा है…</string>
+    <string name="copilot_guide_searching_query">सर्च हो रहा है: %1$s</string>
+    <plurals name="copilot_guide_searched_count">
+        <item quantity="one">%1$d सर्च</item>
+        <item quantity="other">%1$d सर्च</item>
+    </plurals>
+    <string name="copilot_guide_elapsed">%1$d से.</string>
+    <string name="copilot_guide_plain_notice">वेब सर्च नहीं: मॉडल की अपनी जानकारी से लिखा गया है, पुराना हो सकता है।</string>
+    <string name="copilot_guide_search_incomplete">कुछ सर्च पूरे नहीं हो पाए।</string>
+    <string name="copilot_guide_sources">स्रोत</string>
+    <string name="copilot_guide_version">v%1$d</string>
+    <string name="copilot_guide_copy">कॉपी करें</string>
+    <string name="copilot_guide_copied">कॉपी हो गया</string>
+    <string name="copilot_guide_followup_hint">आगे पूछें या दोबारा लिखने को कहें…</string>
+    <string name="copilot_guide_attach_frame">मौजूदा स्क्रीन जोड़ें</string>
+    <string name="copilot_guide_send">भेजें</string>
+    <string name="copilot_guide_recent_empty">आप जो गाइड सर्च करेंगे, वे यहाँ सेव होंगे।</string>
+    <string name="copilot_guide_delete">मिटाएँ</string>
+    <string name="copilot_guide_disclaimer">गेम में दिखने वाले निर्देश अलग हों, तो उन्हीं को मानें।</string>
+    <string name="copilot_guide_unknown_game">अनजान गेम</string>
+    <string name="copilot_guide_section_summary">सारांश</string>
+    <string name="copilot_guide_section_prep">तैयारी</string>
+    <string name="copilot_guide_section_steps">स्टेप</string>
+    <string name="copilot_guide_section_pitfalls">आम ग़लतियाँ</string>
+    <string name="copilot_guide_step_done">हो गया</string>
+    <string name="copilot_guide_step_todo">बाक़ी है</string>
+</resources>

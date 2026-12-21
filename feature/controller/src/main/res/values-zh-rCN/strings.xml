@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 控制器页 -->
+    <string name="controller_title">控制器</string>
+    <string name="controller_menu">菜单</string>
+    <string name="controller_hold_to_exit">按住退出</string>
+    <string name="controller_hud_battery">电量 %1$d%%</string>
+    <string name="controller_close_menu">关闭</string>
+    <string name="controller_exit">退出</string>
+    <string name="controller_open_doctor">连接诊断</string>
+    <string name="controller_ok">确定</string>
+    <string name="controller_cancel">取消</string>
+    <string name="controller_retry">重试</string>
+    <string name="controller_unlock">解锁</string>
+
+    <string name="controller_phase_loading">加载中</string>
+    <string name="controller_phase_connecting">连接中</string>
+    <string name="controller_phase_waking">第 %1$d 次唤醒</string>
+    <string name="controller_phase_connected">已连接</string>
+    <string name="controller_phase_ended">已结束</string>
+    <string name="controller_phase_failed">失败</string>
+
+    <string name="controller_section_layout">布局</string>
+    <string name="controller_remote_layout">遥控布局</string>
+    <string name="controller_remote_layout_subtitle">大按键，给影音应用用</string>
+    <string name="controller_layout_current">使用中</string>
+    <string name="controller_layout_remote_note">当前使用遥控布局，关闭后即可选择其他布局。</string>
+    <string name="controller_edit_layout">编辑布局</string>
+
+    <string name="controller_section_input">输入</string>
+    <string name="controller_gyro">体感</string>
+    <string name="controller_gyro_subtitle">发送陀螺仪与加速度计数据</string>
+    <string name="controller_haptics">按键震动</string>
+    <string name="controller_mic">麦克风</string>
+    <string name="controller_mic_muted">静音</string>
+    <string name="controller_mic_live">已开启</string>
+
+    <string name="controller_section_actions">快捷操作</string>
+    <string name="controller_wake">唤醒主机</string>
+    <string name="controller_sleep">让主机休眠</string>
+    <string name="controller_home">主机主界面</string>
+    <string name="controller_lock">锁定屏幕</string>
+    <string name="controller_lock_subtitle">解锁前忽略所有触摸</string>
+    <string name="controller_switch_stream">切换到串流</string>
+
+    <string name="controller_notice_wake_sent">已发出唤醒包，请等主机几秒。</string>
+    <string name="controller_notice_wake_failed">无法发出唤醒包。</string>
+    <string name="controller_notice_sleep_sent">已发出休眠请求。</string>
+
+    <string name="controller_login_pin_title">登录 PIN</string>
+    <string name="controller_login_pin_hint">输入主机画面上的 PIN</string>
+    <string name="controller_login_pin_incorrect">PIN 错误，请再试一次。</string>
+
+    <string name="controller_ended_title">会话已结束</string>
+    <string name="controller_failed_title">无法开始</string>
+    <string name="controller_error_not_found">这台主机已不在列表里。</string>
+    <string name="controller_error_needs_repair">恢复备份后配对密钥已不存在，请重新配对这台主机。</string>
+    <string name="controller_error_no_address">还不知道这台主机的地址，请先扫描。</string>
+    <string name="controller_error_start_failed">无法建立会话。</string>
+
+    <string name="controller_quit_stopped">已停止。</string>
+    <string name="controller_quit_refused">主机拒绝了连接。</string>
+    <string name="controller_quit_in_use">主机的 Remote Play 已被其他设备占用。</string>
+    <string name="controller_quit_crash">主机意外结束了会话。</string>
+    <string name="controller_quit_version">主机系统版本暂不支持，请等待 app 更新。</string>
+    <string name="controller_quit_unreachable">连不上主机。</string>
+    <string name="controller_quit_disconnected">主机已断开连接。</string>
+    <string name="controller_quit_shutdown">主机已关机。</string>
+    <string name="controller_quit_regist_failed">主机没办法用你的账号登录。确认主机已登录账号、已开启远程游玩，而且 app 用的是同一个账号。</string>
+    <string name="controller_quit_remote_play_off">主机关掉了远程游玩。请到主机的“设置 → 系统 → 远程游玩”打开“启用远程游玩”，再试一次。</string>
+    <string name="controller_quit_unknown">原因不明。</string>
+
+    <!-- 布局编辑器 -->
+    <string name="editor_section_control">选中的控件</string>
+    <string name="editor_select_hint">点一下选中控件，拖动即可移动。</string>
+    <string name="editor_size">大小</string>
+    <string name="editor_opacity">不透明度</string>
+    <string name="editor_hide">隐藏这个控件</string>
+    <string name="editor_show">显示这个控件</string>
+    <string name="editor_section_layout">布局</string>
+    <string name="editor_presets">预设布局</string>
+    <string name="editor_presets_text">用一套预设替换当前布局。</string>
+    <string name="editor_export">导出 JSON</string>
+    <string name="editor_export_subtitle">把布局复制到剪贴板</string>
+    <string name="editor_import">导入 JSON</string>
+    <string name="editor_import_subtitle">从剪贴板读取布局</string>
+    <string name="editor_close">关闭</string>
+    <string name="editor_save">保存</string>
+    <string name="editor_unsaved">尚未保存</string>
+    <string name="editor_saved">布局已保存。</string>
+    <string name="editor_import_failed">剪贴板里没有有效的布局。</string>
+    <string name="editor_imported">已导入布局，保存后才会保留。</string>
+    <string name="editor_exported">布局已复制到剪贴板。</string>
+    <string name="editor_panel_expand">显示编辑面板</string>
+    <string name="editor_panel_collapse">隐藏编辑面板</string>
+    <string name="editor_panel_swap_side">将面板移到另一侧</string>
+
+    <!-- 佈局清單頁（19 B2c） -->
+    <string name="layouts_title">手柄布局</string>
+    <string name="layouts_hint">点一套布局就能编辑。编辑内置布局时，改动会另存为一份副本。</string>
+    <string name="layouts_tab_landscape">横屏</string>
+    <string name="layouts_tab_portrait">竖屏</string>
+    <string name="layouts_builtin_tag">内置</string>
+    <string name="layouts_rename">重命名</string>
+    <string name="layouts_rename_title">重命名布局</string>
+    <string name="layouts_rename_hint">这个名称会显示在手柄页面的布局菜单里。</string>
+    <string name="layouts_rename_label">名称</string>
+    <string name="layouts_delete">删除</string>
+    <string name="layouts_delete_title">要删除这套布局吗？</string>
+    <string name="layouts_delete_text">“%1$s”会被删除，删除后无法恢复。</string>
+    <string name="controller_section_gamepad">实体手柄</string>
+    <string name="controller_gamepad_none">没有连接手柄。蓝牙与 USB 手柄会自动转发。</string>
+    <string name="controller_gamepad_active">正在使用 %1$s。打开菜单可以显示屏幕手柄。</string>
+    <string name="controller_virtual_pad">屏幕手柄</string>
+    <string name="controller_virtual_pad_subtitle">“自动”在这一页照常显示屏幕手柄，只有串流时接上手柄才隐藏；“始终显示”则两页都显示。</string>
+    <string name="controller_pad_auto">自动</string>
+    <string name="controller_pad_always">始终显示</string>
+    <string name="controller_pad_hidden">隐藏</string>
+    <string name="controller_gamepad_connected_hint">已连接 %1$s。想在手机上看游戏画面，可以切换到串流。</string>
+    <string name="controller_pad_alpha">屏幕手柄不透明度</string>
+    <string name="controller_confirm_end_title">要结束会话吗？</string>
+    <string name="controller_confirm_end_text">与主机的连接会断开。</string>
+    <string name="controller_mic_off">已关闭，点一下开启</string>
+    <string name="controller_notice_mic_denied">麦克风权限被拒绝。</string>
+    <string name="controller_notice_mic_failed">无法启动麦克风。</string>
+    <string name="controller_notice_mic_not_connected">请先连上主机。</string>
+    <string name="controller_gamepad_mapping">按键映射</string>
+
+    <!-- 手柄映射页 -->
+    <string name="mapping_title">按键映射</string>
+    <string name="mapping_back">返回</string>
+    <string name="mapping_section_devices">手柄</string>
+    <string name="mapping_selected">编辑中</string>
+    <string name="mapping_empty_title">没有连接手柄</string>
+    <string name="mapping_empty_description">用蓝牙或 USB 接上手柄后再回到这里。</string>
+    <string name="mapping_section_test">实时测试</string>
+    <string name="mapping_section_buttons">按键</string>
+    <string name="mapping_unbound">未绑定</string>
+    <string name="mapping_clear">清除</string>
+    <string name="mapping_section_combos">组合键</string>
+    <string name="mapping_combos_note">组合键是固定的。想用单个按键触发 PS、触控板或 MIC，请在上方“按键”里绑定。</string>
+    <string name="mapping_section_axes">摇杆</string>
+    <string name="mapping_invert">反向</string>
+    <string name="mapping_reset">重置</string>
+    <string name="mapping_save">保存</string>
+    <string name="mapping_cancel">取消</string>
+    <string name="mapping_capture_title">绑定 %1$s</string>
+    <string name="mapping_capture_text">请按一下手柄上的按键。</string>
+    <string name="mapping_saved">已保存这只手柄的映射。</string>
+    <string name="mapping_reset_done">已回到默认映射，保存后才会保留。</string>
+</resources>

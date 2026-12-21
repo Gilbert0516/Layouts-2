@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 語音指令關鍵詞（docs/23/06 §3.8）。名稱與順序跟 values/strings_voice.xml 一致。 -->
+<resources>
+    <string-array name="voice_cmd_map">
+        <item>マップを開いて</item>
+        <item>マップ開いて</item>
+        <item>地図を開いて</item>
+        <item>マップを見せて</item>
+        <item>マップ</item>
+        <item>地図</item>
+    </string-array>
+    <string-array name="voice_cmd_pause">
+        <item>ポーズ</item>
+        <item>一時停止</item>
+        <item>ポーズして</item>
+        <item>ゲームを止めて</item>
+        <item>ちょっと止めて</item>
+    </string-array>
+    <string-array name="voice_cmd_screenshot">
+        <item>スクショ</item>
+        <item>スクリーンショット</item>
+        <item>スクショ撮って</item>
+        <item>スクリーンショットを撮って</item>
+        <item>画面を撮って</item>
+    </string-array>
+    <string-array name="voice_cmd_share">
+        <item>共有</item>
+        <item>シェア</item>
+        <item>シェアして</item>
+        <item>クリエイトボタン</item>
+        <item>クリエイト</item>
+    </string-array>
+    <string-array name="voice_cmd_home">
+        <item>ホームに戻って</item>
+        <item>ホーム画面</item>
+        <item>ホーム</item>
+        <item>PSボタン</item>
+        <item>ピーエスボタン</item>
+    </string-array>
+    <string-array name="voice_cmd_touchpad">
+        <item>タッチパッド</item>
+        <item>タッチパッドを押して</item>
+        <item>タッチパッド押して</item>
+        <item>タッチパッドをクリック</item>
+    </string-array>
+    <string-array name="voice_cmd_mic">
+        <item>ミュート</item>
+        <item>ミュート解除</item>
+        <item>マイクオン</item>
+        <item>マイクオフ</item>
+        <item>マイク切り替え</item>
+        <item>マイク</item>
+    </string-array>
+    <string-array name="voice_cmd_describe">
+        <item>画面を読んで</item>
+        <item>画面を読み上げて</item>
+        <item>画面を説明して</item>
+        <item>読み上げて</item>
+        <item>何が映ってる</item>
+    </string-array>
+</resources>

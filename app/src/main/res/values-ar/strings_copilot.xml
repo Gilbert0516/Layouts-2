@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AI 副駕駛：設定頁、語音指令表（docs/23/06 §3.6、§3.8、§3.11）。服務商與產品名不翻譯。 -->
+<resources>
+    <!-- 設定頁入口 -->
+    <string name="copilot_section">مساعد AI</string>
+    <string name="copilot_settings_row">مساعد AI</string>
+    <string name="copilot_settings_row_subtitle">أدلة ألعاب مبنية على البحث في شاشة البث، وأوامر صوتية، ووصف للشاشة</string>
+
+    <!-- 設定頁 -->
+    <string name="copilot_title">مساعد AI</string>
+    <string name="copilot_remote_off">هذه الميزة متوقفة مؤقتًا.</string>
+    <string name="copilot_enable">تفعيل مساعد AI</string>
+    <string name="copilot_enable_subtitle">اضغط مطولًا على البث لتسأل عمّا تراه</string>
+    <string name="copilot_not_set_up">لم يُعدّ بعد. اختر مزوّدًا وأضف مفتاحًا.</string>
+
+    <string name="copilot_section_provider">المزوّد</string>
+    <string name="copilot_provider_anthropic">Anthropic</string>
+    <string name="copilot_provider_anthropic_desc">نماذج Claude، بمفتاح Anthropic الخاص بك</string>
+    <string name="copilot_provider_google">Google</string>
+    <string name="copilot_provider_google_desc">نماذج Gemini، بمفتاح Google AI Studio الخاص بك</string>
+    <string name="copilot_provider_deepseek">DeepSeek</string>
+    <string name="copilot_provider_deepseek_desc">نماذج DeepSeek V4.1 Flash، بمفتاح DeepSeek الخاص بك</string>
+    <string name="copilot_provider_openai">متوافق مع OpenAI</string>
+    <string name="copilot_provider_openai_desc">OpenAI أو OpenRouter أو Ollama أو أي نقطة نهاية متوافقة</string>
+    <string name="copilot_provider_short_anthropic">Anthropic</string>
+    <string name="copilot_provider_short_google">Google</string>
+    <string name="copilot_provider_short_deepseek">DeepSeek</string>
+    <string name="copilot_provider_short_openai">OpenAI</string>
+    <string name="copilot_get_key">احصل على مفتاح</string>
+    <string name="copilot_price_format">حوالي $%1$s للسؤال الواحد</string>
+    <string name="copilot_price_unknown">التكلفة تعتمد على نقطة النهاية</string>
+
+    <string name="copilot_key_saved">المفتاح المحفوظ</string>
+    <string name="copilot_key_stored_note">محفوظ مشفّرًا على هذا الهاتف فقط.</string>
+    <string name="copilot_key_clear">مسح</string>
+    <string name="copilot_key_label">مفتاح API</string>
+    <string name="copilot_key_label_replace">استبدال المفتاح</string>
+    <string name="copilot_key_placeholder">الصق مفتاحك هنا</string>
+    <string name="copilot_key_show">إظهار</string>
+    <string name="copilot_key_hide">إخفاء</string>
+    <string name="copilot_key_paste">لصق</string>
+    <string name="copilot_key_save">حفظ</string>
+    <string name="copilot_key_warning_format">يبدو أن هذا مفتاح %1$s. لا يزال بإمكانك حفظه.</string>
+
+    <string name="copilot_model_label">النموذج</string>
+    <string name="copilot_model_placeholder_empty">أدخل اسم النموذج</string>
+    <string name="copilot_base_url_label">Base URL</string>
+
+    <string name="copilot_probe">اختبار الاتصال</string>
+    <string name="copilot_probe_running">جارٍ الاختبار…</string>
+    <string name="copilot_probe_ok_format">تم الاتصال خلال %1$d مللي ثانية. الرد: %2$s</string>
+    <string name="copilot_probe_missing_base_url">املأ Base URL أولًا.</string>
+    <string name="copilot_probe_missing_model">أدخل اسم النموذج أولًا.</string>
+
+    <string name="copilot_error_no_key">أضف مفتاحًا أولًا.</string>
+    <string name="copilot_error_unauthorized">رُفض المفتاح. تأكد من أنه كامل ومن هذا المزوّد نفسه.</string>
+    <string name="copilot_error_rate_limited">طلبات كثيرة جدًا، أو نفد رصيد الحساب. حاول مرة أخرى لاحقًا.</string>
+    <string name="copilot_error_timeout">لم يصل أي رد في الوقت المناسب. تحقق من اتصالك.</string>
+    <string name="copilot_error_network">تعذّر الوصول إلى المزوّد. تحقق من اتصالك.</string>
+    <string name="copilot_error_refused">رفض النموذج الإجابة.</string>
+    <string name="copilot_error_server_format">واجه المزوّد مشكلة (%1$d). حاول مرة أخرى لاحقًا.</string>
+    <string name="copilot_error_malformed">وصل الرد بتنسيق لا يمكننا قراءته. تحقق من اسم النموذج.</string>
+    <string name="copilot_error_unknown">حدث خطأ ما. حاول مرة أخرى.</string>
+    <string name="copilot_error_search_disabled">أوقفت المؤسسة التي يتبع لها هذا المفتاح البحث على الويب.</string>
+
+    <string name="copilot_section_behavior">السلوك</string>
+    <string name="copilot_long_press">اضغط مطولًا لفتح الأدلة</string>
+    <string name="copilot_long_press_subtitle">اضغط مطولًا على البث لفتح لوحة دليل اللعبة</string>
+    <string name="copilot_tts">قراءة الإجابات بصوت عالٍ</string>
+    <string name="copilot_tts_subtitle">يستخدم صوت تحويل النص إلى كلام في هاتفك</string>
+
+    <string name="copilot_section_guide">أدلة الألعاب</string>
+    <string name="copilot_guide_depth">عمق البحث</string>
+    <string name="copilot_guide_depth_subtitle">عدد عمليات البحث على الويب المسموح بها للدليل الواحد</string>
+    <string name="copilot_guide_depth_low">خفيف (حتى 3)</string>
+    <string name="copilot_guide_depth_medium">قياسي (حتى 5)</string>
+    <string name="copilot_guide_depth_high">شامل (حتى 8)</string>
+    <string name="copilot_guide_english">ابحث بالإنجليزية أيضًا</string>
+    <string name="copilot_guide_english_subtitle">المصادر الإنجليزية هي الأكمل عادةً، ويبقى الدليل مكتوبًا بلغتك</string>
+    <string name="copilot_guide_price">التكلفة التقديرية لكل دليل</string>
+    <string name="copilot_guide_price_value">حوالي $%1$s</string>
+    <string name="copilot_guide_clear">حذف الأدلة المحفوظة</string>
+    <plurals name="copilot_guide_clear_subtitle">
+        <item quantity="zero">%1$d دليل محفوظ على هذا الهاتف</item>
+        <item quantity="one">%1$d دليل محفوظ على هذا الهاتف</item>
+        <item quantity="two">%1$d دليلان محفوظان على هذا الهاتف</item>
+        <item quantity="few">%1$d أدلة محفوظة على هذا الهاتف</item>
+        <item quantity="many">%1$d دليلًا محفوظًا على هذا الهاتف</item>
+        <item quantity="other">%1$d دليل محفوظ على هذا الهاتف</item>
+    </plurals>
+    <string name="copilot_guide_clear_confirm">حذف كل الأدلة المحفوظة؟ لا يمكن التراجع عن ذلك.</string>
+
+    <string name="copilot_section_voice">الأوامر الصوتية</string>
+    <string name="copilot_voice_row">الأوامر الصوتية</string>
+    <string name="copilot_voice_row_subtitle">قل «افتح الخريطة» فيُضغط الزر مباشرة، دون الحاجة إلى نموذج</string>
+
+    <string name="copilot_section_usage">الاستخدام</string>
+    <string name="copilot_usage_title">هذا الشهر</string>
+    <string name="copilot_usage_subtitle">يُحسب على هذا الهاتف فقط ولا يُرفع أبدًا. التكلفة تقديرية.</string>
+    <plurals name="copilot_usage_value">
+        <item quantity="zero">%1$d سؤال · حوالي $%2$s</item>
+        <item quantity="one">%1$d سؤال · حوالي $%2$s</item>
+        <item quantity="two">%1$d سؤالان · حوالي $%2$s</item>
+        <item quantity="few">%1$d أسئلة · حوالي $%2$s</item>
+        <item quantity="many">%1$d سؤالًا · حوالي $%2$s</item>
+        <item quantity="other">%1$d سؤال · حوالي $%2$s</item>
+    </plurals>
+    <plurals name="copilot_usage_searches">
+        <item quantity="zero">%1$d عملية بحث على الويب</item>
+        <item quantity="one">%1$d عملية بحث على الويب</item>
+        <item quantity="two">%1$d عمليتا بحث على الويب</item>
+        <item quantity="few">%1$d عمليات بحث على الويب</item>
+        <item quantity="many">%1$d عملية بحث على الويب</item>
+        <item quantity="other">%1$d عملية بحث على الويب</item>
+    </plurals>
+
+    <string name="copilot_privacy_title">قبل أن تحفظ مفتاحًا</string>
+    <string name="copilot_privacy_body">لا تُرسل الشاشة إلا عندما تطرح سؤالًا، ولا تُرسل إلا إلى المزوّد الذي أعددته هنا. لا يوجد خادم لنا في المنتصف، ولا نرى أسئلتك أو شاشاتك أبدًا، ولا نحتفظ بأي سجلات.</string>
+    <string name="copilot_privacy_ok">فهمت</string>
+    <string name="copilot_action_cancel">إلغاء</string>
+
+    <!-- 語音指令表 -->
+    <string name="copilot_voice_title">الأوامر الصوتية</string>
+    <string name="copilot_voice_intro">يُنفَّذ الأمر المطابق فورًا دون سؤال النموذج. اضغط على أمر لتغيير زرّه أو لإضافة عباراتك الخاصة.</string>
+    <string name="copilot_voice_off">إيقاف</string>
+    <string name="copilot_voice_action_buttons_format">يضغط %1$s</string>
+    <string name="copilot_voice_action_changed_format">%1$s (معدَّل)</string>
+    <string name="copilot_voice_action_screenshot">يحفظ لقطة شاشة على هذا الهاتف</string>
+    <string name="copilot_voice_action_home">ينتقل إلى الشاشة الرئيسية لجهاز الألعاب</string>
+    <string name="copilot_voice_action_mic">يكتم ميكروفون جهاز الألعاب أو يلغي كتمه</string>
+    <string name="copilot_voice_action_describe">يصف ما يظهر على الشاشة</string>
+    <string name="copilot_voice_button">الزر</string>
+    <string name="copilot_voice_button_default">الافتراضي</string>
+    <string name="copilot_voice_button_picker_title">أي زر؟</string>
+    <string name="copilot_voice_button_picker_text">يُضغط مرة واحدة عندما تقول هذا الأمر.</string>
+    <string name="copilot_voice_synonyms">عباراتك</string>
+    <string name="copilot_voice_synonyms_empty">العبارات المدمجة فقط حاليًا.</string>
+    <string name="copilot_voice_synonym_label">أضف عبارة</string>
+    <string name="copilot_voice_synonym_placeholder">مثال: اعرض الخريطة</string>
+    <string name="copilot_voice_synonym_add">إضافة</string>
+    <string name="copilot_voice_synonym_remove">إزالة</string>
+
+    <string name="voice_cmd_name_map">افتح الخريطة</string>
+    <string name="voice_cmd_name_pause">إيقاف مؤقت</string>
+    <string name="voice_cmd_name_screenshot">لقطة شاشة</string>
+    <string name="voice_cmd_name_share">مشاركة</string>
+    <string name="voice_cmd_name_home">الشاشة الرئيسية لجهاز الألعاب</string>
+    <string name="voice_cmd_name_touchpad">لوحة اللمس</string>
+    <string name="voice_cmd_name_mic">ميكروفون جهاز الألعاب</string>
+    <string name="voice_cmd_name_describe">صف الشاشة</string>
+
+    <!-- 改鍵選單的鍵名 -->
+    <string name="copilot_btn_cross">زر ✕</string>
+    <string name="copilot_btn_circle">زر ○</string>
+    <string name="copilot_btn_square">زر □</string>
+    <string name="copilot_btn_triangle">زر △</string>
+    <string name="copilot_btn_dpad_up">زر الاتجاه لأعلى</string>
+    <string name="copilot_btn_dpad_down">زر الاتجاه لأسفل</string>
+    <string name="copilot_btn_dpad_left">زر الاتجاه لليسار</string>
+    <string name="copilot_btn_dpad_right">زر الاتجاه لليمين</string>
+    <string name="copilot_btn_share">Create / Share</string>
+    <string name="copilot_btn_touchpad">لوحة اللمس</string>
+    <string name="copilot_btn_ps">زر PS</string>
+</resources>

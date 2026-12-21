@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="connect_log_token_refreshed">Hesap oturumu yenilendi</string>
+    <string name="connect_log_token_reused">Hesap oturumu hâlâ geçerli, yeniden kullanılıyor</string>
+    <string name="connect_log_nat_ok">Ağ türü doğrudan bağlantıya izin veriyor</string>
+    <string name="connect_log_nat_strict">Ağ türü katı, ikinci bir deneme gerekebilir</string>
+    <string name="connect_log_upnp_searching">Modeme UPnP soruluyor…</string>
+    <string name="connect_log_upnp_found">Modem UPnP destekliyor, port açıldı</string>
+    <string name="connect_log_upnp_not_found">Modemde UPnP yok, atlandı</string>
+    <string name="connect_log_upnp_skipped">Bu ağda daha önce de UPnP yoktu, atlandı</string>
+    <string name="connect_log_public_address">Genel adres: %1$s</string>
+    <string name="connect_log_public_address_found">Genel adres bulundu</string>
+    <string name="connect_log_session_created">PlayStation Network\'te oturum açıldı</string>
+    <string name="connect_log_console_notified">PlayStation Network\'ten konsolu bilgilendirmesi istendi</string>
+    <string name="connect_log_waiting_console">Konsolun yanıtı bekleniyor…</string>
+    <string name="connect_log_console_answered_from">Konsol %1$s adresinden yanıt verdi</string>
+    <string name="connect_log_console_answered">Konsol yanıt verdi</string>
+    <string name="connect_log_connected">Doğrudan bağlantı kuruldu</string>
+    <string name="connect_log_retrying">İlk deneme geçemedi, başka bir yolla yeniden deneniyor</string>
+    <string name="connect_log_registering">Bu telefon konsola kaydediliyor…</string>
+    <string name="connect_log_registered_with">%1$s cihazına kaydedildi</string>
+    <string name="connect_log_registered">Konsola kaydedildi</string>
+    <string name="connect_log_failed">Bu deneme başarılı olmadı</string>
+</resources>

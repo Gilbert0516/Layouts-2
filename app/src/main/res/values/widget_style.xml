@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      桌面小工具的靜態配色，全部集中在這一份（Glance 讀不到 Compose 主題，預覽佈局也只能用資源）。
+      色值取自 core-ui 主題 01 競技 HUD（HudSpec.kt）：
+        background ← HudColors.surface、button ← surfaceElevated、text ← text、
+        textSecondary ← textSecondary、accent ← primary、onAccent ← onPrimary、
+        ready ← ready、error ← error。
+      小工具不跟主題切換：它活在桌面上，要的是在任何桌布上都讀得清楚，而不是跟 app 內一致。
+    -->
+    <color name="widget_background">#FF0E1218</color>
+    <color name="widget_button">#FF151B24</color>
+    <color name="widget_text">#FFE8F4F8</color>
+    <color name="widget_text_secondary">#FFB8C7D2</color>
+    <color name="widget_accent">#FF0070D1</color>
+    <color name="widget_on_accent">#FFFFFFFF</color>
+    <color name="widget_ready">#FFB8FF47</color>
+    <color name="widget_error">#FFFF4D6D</color>
+
+    <!-- 圓角：Android 12 以下的桌面不裁切小工具，給一個接近系統的值；v31 改用系統值 -->
+    <dimen name="widget_corner_radius">16dp</dimen>
+    <dimen name="widget_inner_radius">8dp</dimen>
+</resources>

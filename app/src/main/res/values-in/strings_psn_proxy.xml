@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  設定 → 網路 → PSN 連線代理（大陸等連不上 PSN 的地區用）。key 前綴 settings_psn_proxy_／settings_row_psn_proxy。
+  「PlayStation Network」「PSN」屬敘述性使用（04 §5.6 收窄後允許）；Clash、VPN、HTTP、SOCKS5 不翻譯。
+-->
+<resources>
+    <string name="settings_row_psn_proxy">Proxy koneksi PSN</string>
+    <string name="settings_row_psn_proxy_subtitle">Hanya diperlukan jika PlayStation Network sulit dijangkau dari tempat Anda</string>
+    <string name="settings_psn_proxy_value_auto">Otomatis</string>
+    <string name="settings_psn_proxy_value_off">Nonaktif</string>
+
+    <string name="settings_psn_proxy_dialog_body">Jika PlayStation Network tidak bisa dijangkau dari tempat Anda, arahkan lalu lintas PSN lewat aplikasi proxy di ponsel Anda (misalnya port lokal Clash). Stream game-nya sendiri tetap tersambung langsung.</string>
+    <string name="settings_psn_proxy_vpn_tip">Jika aplikasi proxy Anda berjalan dalam mode VPN, tambahkan Relaypad ke daftar pengecualiannya.</string>
+
+    <string name="settings_psn_proxy_mode_auto">Otomatis (disarankan)</string>
+    <string name="settings_psn_proxy_mode_auto_subtitle">Memakai proxy yang dibagikan sistem atau aplikasi VPN, jika tidak ada akan tersambung langsung</string>
+    <string name="settings_psn_proxy_mode_off">Nonaktif</string>
+    <string name="settings_psn_proxy_mode_off_subtitle">Selalu tersambung langsung ke PlayStation Network</string>
+    <string name="settings_psn_proxy_mode_manual">Manual</string>
+    <string name="settings_psn_proxy_mode_manual_subtitle">Pakai port lokal aplikasi proxy Anda</string>
+
+    <string name="settings_psn_proxy_type">Jenis</string>
+    <string name="settings_psn_proxy_host">Host</string>
+    <string name="settings_psn_proxy_port">Port</string>
+    <string name="settings_psn_proxy_host_error">Masukkan host.</string>
+    <string name="settings_psn_proxy_port_error">Gunakan port dari 1 sampai 65535.</string>
+
+    <string name="settings_psn_proxy_detect">Cari proxy lokal</string>
+    <string name="settings_psn_proxy_detecting">Mencari…</string>
+    <string name="settings_psn_proxy_detect_found">Ditemukan %1$s</string>
+    <string name="settings_psn_proxy_detect_none">Tidak ada aplikasi proxy yang ditemukan di port yang biasa dipakai. Pastikan aplikasinya berjalan, atau masukkan port sendiri.</string>
+
+    <string name="settings_psn_proxy_test">Uji koneksi</string>
+    <string name="settings_psn_proxy_testing">Menguji…</string>
+    <string name="settings_psn_proxy_test_ok">Terjangkau · %1$d ms</string>
+    <string name="settings_psn_proxy_test_slow">Lambat · %1$d ms</string>
+    <string name="settings_psn_proxy_test_fail">Tidak bisa menjangkau PlayStation Network</string>
+
+    <string name="settings_psn_proxy_save">Simpan</string>
+    <string name="settings_psn_proxy_cancel">Batal</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_quick_wake_title">%1$s को जगाएँ</string>
+    <string name="home_quick_wake_hint">रेस्ट मोड में है। पहले जगाएँ, फिर यह बटन स्ट्रीम में बदल जाएगा।</string>
+    <string name="home_quick_wake_sending">वेक-अप भेजा जा रहा है…</string>
+    <string name="home_quick_wake_sent">वेक-अप भेज दिया गया। कंसोल को कुछ सेकंड दें।</string>
+    <string name="home_quick_wake_failed">वेक-अप नहीं भेजा जा सका। दोबारा कोशिश करने के लिए टैप करें।</string>
+
+    <string name="widget_name">कंसोल शॉर्टकट</string>
+    <string name="widget_description">पेयर किए गए कंसोल को जगाएँ या सीधे कंट्रोलर मोड में जाएँ।</string>
+    <string name="widget_action_wake">जगाएँ</string>
+    <string name="widget_action_connect">कनेक्ट</string>
+    <string name="widget_status_sending">भेजा जा रहा है…</string>
+    <string name="widget_status_sent">वेक-अप भेजा गया</string>
+    <string name="widget_status_failed">वेक-अप नहीं हुआ</string>
+    <string name="widget_status_no_address">कोई ज्ञात पता नहीं</string>
+    <string name="widget_host_removed">कंसोल हटाया गया</string>
+    <string name="widget_host_removed_hint">फिर से सेट करने के लिए टैप करें</string>
+    <string name="widget_not_configured">कोई कंसोल नहीं चुना</string>
+    <string name="widget_not_configured_hint">चुनने के लिए टैप करें</string>
+    <string name="widget_preview_name">लिविंग रूम</string>
+
+    <string name="widget_config_title">कंसोल चुनें</string>
+    <string name="widget_config_subtitle">विजेट इसी कंसोल को जगाएगा और इससे कनेक्ट करेगा।</string>
+    <string name="widget_config_empty_title">अभी कोई पेयर किया हुआ कंसोल नहीं</string>
+    <string name="widget_config_empty_description">पहले ऐप में कोई कंसोल पेयर करें, फिर विजेट दोबारा जोड़ें।</string>
+    <string name="widget_config_open_app">ऐप खोलें</string>
+</resources>

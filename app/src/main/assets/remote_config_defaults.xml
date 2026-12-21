@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Remote Config 本地預設值（04 §4.6）。程式碼引用到的每一個 key 都必須在這裡有預設值，
+    Firebase 後台建同名 key 即可覆寫（線上值 > 本地預設 > 程式碼 default）。
+    新增 key 先改 04 §4.6 的表，再加這裡，最後才寫讀取程式碼（04 §8 規則 6）。
+-->
+<defaultsMap>
+    <!-- corekit 自帶：付費牆模式。本專案四個付費點都是動作處攔截，保持 true（04 §4.6） -->
+    <entry>
+        <key>app_pro_soft_paywall</key>
+        <value>true</value>
+    </entry>
+    <!-- corekit 自帶：折扣窗口分鐘數。本專案不用每用戶計時（04 §1.3），保留為 0 -->
+    <entry>
+        <key>app_pro_discount_minutes</key>
+        <value>0</value>
+    </entry>
+    <!-- 免費層畫質上限，core-session 硬約束（02 §9） -->
+    <entry>
+        <key>free_stream_max_profile</key>
+        <value>720p30</value>
+    </entry>
+    <!--
+        付費下載期截止時刻（epoch 秒，17 D9）：安裝時間早於它的人 Pro 恆為 true，現在早於它就是付費期。
+        付費期結束，固定填 1792368000（2026-10-19 00:00:00 UTC）：付費期時這裡是 4102444800（2100-01-01），
+        留著的話抓不到遠端設定的新裝置會被當成付費期裝進來的人，永久拿到 Pro。
+        與 RemoteConfigKeys.PAID_EDITION_UNTIL_DEFAULT、Firebase 後台三處同值（17 §7.1）。0 表示不判定。
+    -->
+    <entry>
+        <key>paid_edition_until</key>
+        <value>1792368000</value>
+    </entry>
+    <!-- 首發價截止時刻（epoch 秒），0 表示不在首發期（01 §4.10、03 §7） -->
+    <entry>
+        <key>pro_launch_price_until</key>
+        <value>0</value>
+    </entry>
+    <!-- 解碼器黑白名單（JSON 陣列） -->
+    <entry>
+        <key>decoder_blocklist</key>
+        <value>[]</value>
+    </entry>
+    <entry>
+        <key>decoder_allowlist</key>
+        <value>[]</value>
+    </entry>
+    <!-- 相容性公告（JSON：level、title、body、firmware；也接受純文字），空字串表示沒有公告；首頁橫幅 -->
+    <entry>
+        <key>compat_notice</key>
+        <value></value>
+    </entry>
+    <!-- 韌體或平台問題時關閉受影響功能（03 §9） -->
+    <entry>
+        <key>feature_remote_psn_enabled</key>
+        <value>true</value>
+    </entry>
+    <entry>
+        <key>feature_remote_upnp_enabled</key>
+        <value>true</value>
+    </entry>
+    <entry>
+        <key>feature_stream_hevc_enabled</key>
+        <value>true</value>
+    </entry>
+    <!--
+        遠端連線的兩道開關（core-session 的 HolepunchOpener）：
+        remote_vpn_bypass_enabled：開著 VPN 時把打洞與串流的 UDP 綁回實體網路；
+        remote_psn_preflight_enabled：打洞前先探 PSN 推播 WebSocket，連不上就直接回「PSN 連不上」。
+        程式碼常數在 RemoteConfigKeys.REMOTE_VPN_BYPASS_ENABLED／REMOTE_PSN_PREFLIGHT_ENABLED。
+    -->
+    <entry>
+        <key>remote_vpn_bypass_enabled</key>
+        <value>true</value>
+    </entry>
+    <entry>
+        <key>remote_psn_preflight_enabled</key>
+        <value>true</value>
+    </entry>
+    <!-- 好評引導總開關（01 §4.9）：false 時首頁完全不請求 Play 評分卡 -->
+    <entry>
+        <key>review_prompt_enabled</key>
+        <value>true</value>
+    </entry>
+    <!-- 應用內更新總開關（docs/38 A2）：false 時冷啟動不向 Play 查更新、不出提示與重新啟動橫條 -->
+    <entry>
+        <key>in_app_update_enabled</key>
+        <value>true</value>
+    </entry>
+    <!--
+        好評引導門檻（27 C3）：單次串流滿幾分鐘、或手柄會話成功幾次算達標。
+        程式碼常數在 RemoteConfigKeys.REVIEW_STREAM_MINUTES／REVIEW_CONTROLLER_SESSIONS。
+    -->
+    <entry>
+        <key>review_stream_minutes</key>
+        <value>5</value>
+    </entry>
+    <entry>
+        <key>review_controller_sessions</key>
+        <value>2</value>
+    </entry>
+    <!--
+        Online ID 查詢登入路徑的開關（27 A2）：靠的第三方服務掛了，預設關；
+        關閉時精靈與帳號管理頁都不畫這張卡，服務恢復後在後台打開。
+    -->
+    <entry>
+        <key>online_id_lookup_enabled</key>
+        <value>false</value>
+    </entry>
+    <!--
+        首次進入首頁的導流問卷（21 §2、04 §4.6）：enabled 是總開關；兩個包名可遠端換目標
+        （對方下架或改包名時不必發版）；max_show 是一生曝光上限，0 等於關掉問卷。
+        程式碼常數在 RemoteConfigKeys.CROSS_PROMO_*、讀取端 CrossPromo（app 模組）。
+    -->
+    <entry>
+        <key>cross_promo_enabled</key>
+        <value>true</value>
+    </entry>
+    <entry>
+        <key>cross_promo_package_gamepad</key>
+        <value>com.dylan.gamepad.pro</value>
+    </entry>
+    <entry>
+        <key>cross_promo_package_joylink</key>
+        <value>com.dylan.dalle3.plus</value>
+    </entry>
+    <entry>
+        <key>cross_promo_max_show</key>
+        <value>2</value>
+    </entry>
+    <!--
+        AI 副駕駛（docs/23/06 §3.10）：enabled 是總開關；models 是四家預設模型名（JSON）；
+        prices 是每次提問估價（JSON，模型名 → 美元微單位，只給設定頁估本月費用）。
+        程式碼常數在 RemoteConfigKeys.COPILOT_*、讀取端在 core-copilot。
+    -->
+    <entry>
+        <key>copilot_enabled</key>
+        <value>true</value>
+    </entry>
+    <entry>
+        <key>copilot_models</key>
+        <value>{"anthropic":"claude-sonnet-5-5","google":"gemini-2.5-flash","deepseek":"deepseek-flash","openai":""}</value>
+    </entry>
+    <entry>
+        <key>copilot_prices</key>
+        <value>{"claude-sonnet-5-5":4500,"claude-haiku-4-5":2300,"gemini-2.5-flash":800,"deepseek-flash":400}</value>
+    </entry>
+    <!--
+        攻略搜尋（docs/23/08 §3.7）：guide_enabled 獨立於 copilot_enabled，可只關攻略；
+        guide_prices 是每份攻略估價（JSON，服務商 id → 美元微單位），只給設定頁估本月費用。
+        程式碼常數在 RemoteConfigKeys.COPILOT_GUIDE_*。
+    -->
+    <entry>
+        <key>copilot_guide_enabled</key>
+        <value>true</value>
+    </entry>
+    <entry>
+        <key>copilot_guide_prices</key>
+        <value>{"anthropic":100000,"google":5000,"deepseek":8000,"openai":100000}</value>
+    </entry>
+    <!--
+        直播助手平台目錄（docs/28 §6.3）：JSON 陣列，格式同 core-live 的 assets/live_platforms.json，
+        非空且解析成功時整份覆蓋內建目錄。空字串表示用內建。程式碼常數在 RemoteConfigKeys.LIVE_PLATFORM_CATALOG。
+    -->
+    <entry>
+        <key>live_platform_catalog</key>
+        <value></value>
+    </entry>
+    <!--
+        直播聊天室（docs/28 L7、§10）：live_chat_enabled 是總開關，出事時遠端關掉（聊天室不連、推流不受影響）；
+        live_youtube_chat_enabled 預設關，YouTube 聊天輪詢很吃配額，配額批下來才開。
+        程式碼常數在 RemoteConfigKeys.LIVE_CHAT_ENABLED／LIVE_YOUTUBE_CHAT_ENABLED。
+    -->
+    <entry>
+        <key>live_chat_enabled</key>
+        <value>true</value>
+    </entry>
+    <entry>
+        <key>live_youtube_chat_enabled</key>
+        <value>false</value>
+    </entry>
+    <!--
+        一鍵登入開播的 client id（docs/28 §6.2）：空字串表示這個平台不出現一鍵登入，退回貼金鑰。
+        Twitch 填開發者後台的公開客戶端 id；YouTube 填 Cloud Console 的 Android OAuth client id（當總開關，OAuth 驗證過才填）。
+        程式碼常數在 RemoteConfigKeys.LIVE_TWITCH_CLIENT_ID／LIVE_YOUTUBE_CLIENT_ID。
+    -->
+    <entry>
+        <key>live_twitch_client_id</key>
+        <value></value>
+    </entry>
+    <entry>
+        <key>live_youtube_client_id</key>
+        <value></value>
+    </entry>
+    <!--
+        熄屏與背景直播（docs/28 §7.8、L9）：前景服務要過 Play 的前景服務宣告，審過之前保持 false。
+        使用者還有自己的開關，兩個都開才生效。程式碼常數在 RemoteConfigKeys.LIVE_BACKGROUND_ENABLED。
+    -->
+    <entry>
+        <key>live_background_enabled</key>
+        <value>false</value>
+    </entry>
+    <!--
+        直播收費（docs/28 §9.7），三個 key 整次啟動只讀一次（core-session 的 LivePricing），後台改了下次冷啟動才生效：
+        live_paid_since：進階功能（同播、直式、疊層、精彩回放）開始收費的時刻（epoch 秒），0 表示沒設、人人免費。
+          預設值 1795004290＝2026-11-18 12:18:10 UTC（2026-11-18 定：進階功能預設就收費），與程式碼常數同值。
+          第一次安裝不早於它的人才收費，之前裝的是早期用戶，一直免費；比的是安裝時間，改時鐘沒用。
+          只能設一次，要改只能往後改：往前改等於把已經免費用著的人改成收費。
+        live_watermark_paid：關浮水印要不要收費，跟 live_paid_since 無關。true 時沒買的人（含早期用戶、試用場）
+          浮水印一定要畫；false 時人人都能自己關。
+        live_trial_streams：每個安裝的試用場數，只蓋進階功能、不含關浮水印，只對 live_paid_since 之後裝的人有意義；
+          滿 5 分鐘才扣一場。
+        畫質（720p30 到 1080p60、手調碼率、1080p 錄影）不收費，沒有對應的 key。
+        程式碼常數在 RemoteConfigKeys.LIVE_PAID_SINCE／LIVE_WATERMARK_PAID／LIVE_TRIAL_STREAMS。
+    -->
+    <entry>
+        <key>live_paid_since</key>
+        <value>1795004290</value>
+    </entry>
+    <entry>
+        <key>live_watermark_paid</key>
+        <value>true</value>
+    </entry>
+    <entry>
+        <key>live_trial_streams</key>
+        <value>3</value>
+    </entry>
+</defaultsMap>

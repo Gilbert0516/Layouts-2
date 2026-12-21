@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tv_stream_pro_title">TV-Streaming freischalten</string>
+    <string name="tv_stream_pro_body">Streaming auf Android TV ist Teil von Pro. Wenn Sie Pro bereits auf Ihrem Telefon mit demselben Google-Konto gekauft haben, wird es auch hier freigeschaltet.</string>
+    <string name="tv_stream_pro_action">Pro freischalten</string>
+    <string name="tv_stream_back">Zurück</string>
+    <string name="tv_stream_gamepad_title">Zum Starten Controller verbinden</string>
+    <string name="tv_stream_gamepad_body">Koppeln Sie einen Controller per Bluetooth mit diesem Fernseher oder schließen Sie ihn mit einem USB-Kabel an. Der Stream startet von selbst, sobald er verbunden ist.</string>
+    <string name="tv_stream_gamepad_lost">Controller getrennt. Verbinden Sie ihn erneut, um weiterzuspielen.</string>
+    <string name="tv_stream_back_again">Zum Beenden der Sitzung erneut Zurück drücken</string>
+    <string name="tv_stream_panel_hint">Drücken Sie OK auf der Fernbedienung oder halten Sie L1 + R1 + L3 + R3, um das Schnellmenü zu öffnen</string>
+    <string name="tv_stream_waking">Konsole wird aufgeweckt (Versuch %1$d)</string>
+    <string name="tv_stream_waking_body">Die Konsole antwortet noch nicht. Ein Aufwecksignal wurde gesendet, und wir versuchen es etwa 30 Sekunden lang weiter.</string>
+    <string name="tv_stream_on">An</string>
+    <string name="tv_stream_off">Aus</string>
+</resources>

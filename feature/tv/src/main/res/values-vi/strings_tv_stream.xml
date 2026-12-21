@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tv_stream_pro_title">Mở khóa stream trên TV</string>
+    <string name="tv_stream_pro_body">Stream trên Android TV là một phần của Pro. Nếu bạn đã mua Pro trên điện thoại bằng cùng tài khoản Google, Pro cũng sẽ mở khóa ở đây.</string>
+    <string name="tv_stream_pro_action">Mở khóa Pro</string>
+    <string name="tv_stream_back">Quay lại</string>
+    <string name="tv_stream_gamepad_title">Kết nối tay cầm để bắt đầu</string>
+    <string name="tv_stream_gamepad_body">Hãy ghép nối tay cầm với TV này qua Bluetooth, hoặc cắm bằng cáp USB. Stream sẽ tự bắt đầu khi tay cầm đã kết nối.</string>
+    <string name="tv_stream_gamepad_lost">Tay cầm đã ngắt kết nối. Hãy kết nối lại để chơi tiếp.</string>
+    <string name="tv_stream_back_again">Nhấn quay lại lần nữa để kết thúc phiên</string>
+    <string name="tv_stream_panel_hint">Nhấn OK trên điều khiển, hoặc giữ L1 + R1 + L3 + R3, để mở bảng điều khiển nhanh</string>
+    <string name="tv_stream_waking">Đang đánh thức máy chơi game (lần %1$d)</string>
+    <string name="tv_stream_waking_body">Máy chơi game chưa phản hồi. Đã gửi tín hiệu đánh thức, và ứng dụng sẽ tiếp tục thử trong khoảng 30 giây.</string>
+    <string name="tv_stream_on">Bật</string>
+    <string name="tv_stream_off">Tắt</string>
+</resources>

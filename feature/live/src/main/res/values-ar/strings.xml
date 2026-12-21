@@ -1,0 +1,582 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  直播助手的畫面字串（docs/28 §4）。英文定稿，19 語等功能做完一次補（docs/28 §15.2）。
+  功能名稱還沒拍板（docs/28 §14 #1）：名稱只寫在 live_feature_name 與 live_capture_mode_name，
+  其他句子需要名稱時用佔位符帶進來，改名只動這兩條。
+  key 前綴避開平台代理的 live_platform_* 與 live_error_*（core-live 的 strings_live_platforms.xml）。
+-->
+<resources>
+    <!-- 名稱（暫定，集中在這兩條） -->
+    <string name="live_feature_name">البث المباشر</string>
+    <string name="live_capture_mode_name">وضع البث</string>
+
+    <!-- 通用動作 -->
+    <string name="live_action_go_live">ابدأ البث المباشر</string>
+    <string name="live_action_start_recording">ابدأ التسجيل</string>
+    <string name="live_action_next">التالي</string>
+    <string name="live_action_back">رجوع</string>
+    <string name="live_action_close">إغلاق</string>
+    <string name="live_action_cancel">إلغاء</string>
+    <string name="live_action_change">تغيير</string>
+    <string name="live_action_save">حفظ</string>
+    <string name="live_action_delete">حذف</string>
+    <string name="live_action_open">فتح</string>
+    <string name="live_action_share">مشاركة</string>
+    <string name="live_action_paste">لصق</string>
+    <string name="live_action_use_it">استخدمه</string>
+    <string name="live_action_no_thanks">لا، شكرًا</string>
+    <string name="live_action_see_pro">عرض Pro</string>
+    <string name="live_action_open_settings">فتح الإعدادات</string>
+    <string name="live_step_back_cd">الخطوة السابقة</string>
+    <string name="live_state_on">مفعّل</string>
+    <string name="live_state_off">متوقف</string>
+
+    <!-- 第 0 步：怎麼玩 -->
+    <string name="live_mode_title">أين ستلعب؟</string>
+    <!-- 兩個選項都會開播，只差在人在哪裡玩；「直播模式」這個名字容易讓人以為另一個不是直播 -->
+    <string name="live_mode_body">ستبث مباشرةً في الحالتين. اضغط على المكان الذي ستلعب فيه، ويمكنك التغيير لاحقًا.</string>
+    <string name="live_mode_phone_title">على هذا الهاتف</string>
+    <string name="live_mode_phone_body">العب على الهاتف كما تفعل دائمًا. يعمل البث المباشر إلى جانب اللعب، وتنزلق لوحة البث المباشر من حافة الشاشة.</string>
+    <string name="live_mode_tv_title">على التلفزيون</string>
+    <string name="live_mode_tv_body">شاهد التلفزيون والعب بيد تحكم موصولة بهذا الهاتف. ويقف الهاتف بجانبه ويتولى البث المباشر فقط، كأنه بطاقة التقاط.</string>
+
+    <!-- 第 1 步：選平台 -->
+    <string name="live_pick_title">أين تريد البث المباشر؟</string>
+    <string name="live_pick_saved">المحفوظة</string>
+    <string name="live_pick_group_one_click">الأكثر شيوعًا</string>
+    <string name="live_pick_group_template">منصات أخرى</string>
+    <string name="live_pick_group_relay">خدمات البث المتعدد</string>
+    <string name="live_pick_group_custom">شيء آخر</string>
+    <string name="live_pick_requirement_tag">شروط</string>
+    <!-- 一鍵登入的平台格子上的小標：不用貼金鑰 -->
+    <string name="live_pick_one_tap_tag">سجّل الدخول فقط</string>
+    <string name="live_pick_requirement_cd">%1$s، لها شروط على الحساب</string>
+    <string name="live_pick_record_only_title">تسجيل فقط، بلا بث مباشر</string>
+    <string name="live_pick_record_only_body">يحفظ فيديو على هذا الهاتف.</string>
+    <string name="live_pick_saved_edit">تعديل</string>
+    <string name="live_pick_loading">جارٍ تحميل المنصات…</string>
+    <string name="live_pick_configured_tag">تم الإعداد</string>
+    <string name="live_pick_missing_note">لا تجد منصتك؟ لا تمنح Douyin وKuaishou الحسابات الشخصية مفتاح بث، لذا لا يستطيع أي تطبيق خارجي البث عليهما. أما أي منصة أخرى تعطيك خادم RTMP ومفتاحًا فتعمل مع «خادم مخصّص».</string>
+    <!-- 目錄裡 custom 那一格的名稱（目錄的 name 是英文寫死的，這格要翻） -->
+    <string name="live_custom_platform_name">خادم مخصّص</string>
+
+    <!-- 第 2 步：位址與金鑰 -->
+    <string name="live_key_title">ربط %1$s</string>
+    <string name="live_key_requirement_label">ما يجب معرفته قبل البث المباشر</string>
+    <string name="live_key_guide_label">أين تجد مفتاح البث</string>
+    <string name="live_key_guide_show">عرض الخطوات</string>
+    <string name="live_key_guide_hide">إخفاء الخطوات</string>
+    <string name="live_key_open_page">فتح صفحة %1$s</string>
+    <string name="live_key_url_label">عنوان الخادم</string>
+    <string name="live_key_url_hint">rtmp://…</string>
+    <string name="live_key_url_fixed">تم ملؤه لك. لا تغيّره إلا إذا أعطتك المنصة عنوانًا مختلفًا.</string>
+    <string name="live_key_key_label">مفتاح البث</string>
+    <string name="live_key_key_hint">الصق مفتاح البث</string>
+    <string name="live_key_key_saved_hint">محفوظ. اتركه فارغًا للإبقاء عليه.</string>
+    <string name="live_key_show_cd">إظهار مفتاح البث</string>
+    <string name="live_key_hide_cd">إخفاء مفتاح البث</string>
+    <string name="live_key_clipboard_offer">يبدو أن الحافظة تحتوي على عنوان بث أو مفتاح بث. هل تستخدمه؟</string>
+    <string name="live_key_paste_none">لا شيء في الحافظة يشبه عنوان بث أو مفتاح بث.</string>
+    <string name="live_key_private">يبقى المفتاح على هذا الهاتف مشفّرًا. ومن يحصل عليه يستطيع البث على قناتك، فلا تُطلع عليه أحدًا.</string>
+    <string name="live_key_err_url_empty">أدخل عنوان الخادم.</string>
+    <string name="live_key_err_url_not_rtmp">يجب أن يبدأ بـ rtmp:// أو rtmps://.</string>
+    <string name="live_key_err_url_needs_rtmps">لا تقبل %1$s إلا العناوين التي تبدأ بـ rtmps://.</string>
+    <string name="live_key_err_url_spaces">أزل المسافات من العنوان.</string>
+    <string name="live_key_err_key">الصق مفتاح البث. لا يمكن أن يحتوي على مسافات.</string>
+    <string name="live_key_save_failed">تعذّر الحفظ. حاول مرة أخرى.</string>
+    <!-- 每場換金鑰的平台（TikTok、Instagram、B站、斗鱼） -->
+    <string name="live_key_fresh_note">تعطيك %1$s مفتاح بث جديدًا في كل مرة تبدأ فيها البث المباشر. الصق مفتاح هذا البث.</string>
+    <string name="live_key_add_another">أضف حسابًا آخر بدلًا من ذلك</string>
+
+    <string name="live_key_note_label_account">الحساب</string>
+    <string name="live_key_note_label_access">الحصول على المفتاح</string>
+    <string name="live_key_note_label_life">مدة الصلاحية</string>
+    <string name="live_key_note_label_cap">حد الجودة</string>
+    <string name="live_key_note_access_app">يمكنك الحصول عليه من تطبيق %1$s.</string>
+    <string name="live_key_note_access_browser">افتح الصفحة في المتصفح للحصول عليه. وإن ظهرت بشكل غير سليم على الهاتف، فانتقل إلى نسخة سطح المكتب.</string>
+    <string name="live_key_note_access_computer">صفحة المفتاح مصممة للكمبيوتر. احصل على المفتاح من الكمبيوتر، ثم انقله إلى هنا عبر «مسح رمز QR» بالأسفل.</string>
+    <string name="live_key_note_access_computer_paste">صفحة المفتاح مصممة للكمبيوتر. احصل على المفتاح من الكمبيوتر، ثم أرسله إلى هذا الهاتف والصقه هنا.</string>
+    <string name="live_key_note_life_long">المفتاح لا يتغير. احفظه مرة واحدة ولن تحتاج إلى لصقه مجددًا.</string>
+    <string name="live_key_note_life_each">تحتاج إلى مفتاح جديد في كل مرة تبدأ فيها البث المباشر.</string>
+    <string name="live_key_note_life_opt_in">يتغير مع كل بث افتراضيًا. فعّل المفتاح الدائم في %1$s ولن تحتاج إلى لصقه في كل مرة.</string>
+    <string name="live_key_note_life_opt_in_saved">تعطيك %1$s مفتاحًا جديدًا في كل بث ما لم تفعّل المفتاح الدائم فيها. فعّله ليبقى المفتاح الذي تحفظه هنا صالحًا.</string>
+    <plurals name="live_key_note_life_window_minutes">
+        <item quantity="zero">تحتاج إلى مفتاح جديد في كل بث، وبعد الحصول عليه لديك %1$d دقيقة للبدء.</item>
+        <item quantity="one">تحتاج إلى مفتاح جديد في كل بث، وبعد الحصول عليه لديك %1$d دقيقة للبدء.</item>
+        <item quantity="two">تحتاج إلى مفتاح جديد في كل بث، وبعد الحصول عليه لديك %1$d دقيقتان للبدء.</item>
+        <item quantity="few">تحتاج إلى مفتاح جديد في كل بث، وبعد الحصول عليه لديك %1$d دقائق للبدء.</item>
+        <item quantity="many">تحتاج إلى مفتاح جديد في كل بث، وبعد الحصول عليه لديك %1$d دقيقة للبدء.</item>
+        <item quantity="other">تحتاج إلى مفتاح جديد في كل بث، وبعد الحصول عليه لديك %1$d دقيقة للبدء.</item>
+    </plurals>
+    <plurals name="live_key_note_life_window_hours">
+        <item quantity="zero">تحتاج إلى مفتاح جديد في كل بث، وبعد الحصول عليه لديك %1$d ساعة للبدء.</item>
+        <item quantity="one">تحتاج إلى مفتاح جديد في كل بث، وبعد الحصول عليه لديك %1$d ساعة للبدء.</item>
+        <item quantity="two">تحتاج إلى مفتاح جديد في كل بث، وبعد الحصول عليه لديك %1$d ساعتان للبدء.</item>
+        <item quantity="few">تحتاج إلى مفتاح جديد في كل بث، وبعد الحصول عليه لديك %1$d ساعات للبدء.</item>
+        <item quantity="many">تحتاج إلى مفتاح جديد في كل بث، وبعد الحصول عليه لديك %1$d ساعة للبدء.</item>
+        <item quantity="other">تحتاج إلى مفتاح جديد في كل بث، وبعد الحصول عليه لديك %1$d ساعة للبدء.</item>
+    </plurals>
+    <string name="live_key_note_cap">حتى %1$s، %2$d kbps</string>
+    <plurals name="live_key_go_live_within_minutes">
+        <item quantity="zero">ابدأ البث خلال %1$d دقيقة، وإلا سيتوقف هذا المفتاح عن العمل.</item>
+        <item quantity="one">ابدأ البث خلال %1$d دقيقة، وإلا سيتوقف هذا المفتاح عن العمل.</item>
+        <item quantity="two">ابدأ البث خلال %1$d دقيقتين، وإلا سيتوقف هذا المفتاح عن العمل.</item>
+        <item quantity="few">ابدأ البث خلال %1$d دقائق، وإلا سيتوقف هذا المفتاح عن العمل.</item>
+        <item quantity="many">ابدأ البث خلال %1$d دقيقة، وإلا سيتوقف هذا المفتاح عن العمل.</item>
+        <item quantity="other">ابدأ البث خلال %1$d دقيقة، وإلا سيتوقف هذا المفتاح عن العمل.</item>
+    </plurals>
+    <plurals name="live_key_go_live_within_hours">
+        <item quantity="zero">ابدأ البث خلال %1$d ساعة، وإلا سيتوقف هذا المفتاح عن العمل.</item>
+        <item quantity="one">ابدأ البث خلال %1$d ساعة، وإلا سيتوقف هذا المفتاح عن العمل.</item>
+        <item quantity="two">ابدأ البث خلال %1$d ساعتين، وإلا سيتوقف هذا المفتاح عن العمل.</item>
+        <item quantity="few">ابدأ البث خلال %1$d ساعات، وإلا سيتوقف هذا المفتاح عن العمل.</item>
+        <item quantity="many">ابدأ البث خلال %1$d ساعة، وإلا سيتوقف هذا المفتاح عن العمل.</item>
+        <item quantity="other">ابدأ البث خلال %1$d ساعة، وإلا سيتوقف هذا المفتاح عن العمل.</item>
+    </plurals>
+
+    <string name="live_key_scan">مسح رمز QR</string>
+    <string name="live_key_computer_scan_note">على الكمبيوتر، افتح dapplebyte.com/key والصق فيها الخادم والمفتاح، ثم امسح رمز QR الظاهر على الشاشة عبر «مسح رمز QR» هنا. يُستخدم المفتاح فقط داخل متصفح الكمبيوتر لرسم رمز QR، ولا يُرفع إلى أي مكان أبدًا.</string>
+    <string name="live_key_scan_unavailable">الماسح غير جاهز بعد. حاول مرة أخرى بعد قليل، أو الصق المفتاح مباشرة.</string>
+    <string name="live_key_scan_unrecognized">رمز QR هذا ليس عنوان بث ولا مفتاح بث.</string>
+
+    <!-- 第 3 步：開播前檢查 -->
+    <string name="live_check_title">جاهز للبث المباشر</string>
+    <string name="live_check_title_record">جاهز للتسجيل</string>
+    <string name="live_check_running">جارٍ فحص اتصالك…</string>
+    <string name="live_check_destination">البث المباشر إلى %1$s</string>
+    <string name="live_check_record_only">التسجيل على هذا الهاتف فقط</string>
+    <string name="live_check_uplink">سرعة الرفع: نحو %1$s Mbps</string>
+    <string name="live_check_uplink_unknown">تعذّر قياس سرعة الرفع. سنضبط الإعدادات أثناء البث المباشر.</string>
+    <string name="live_check_quality_label">الجودة</string>
+    <string name="live_check_quality_recommended">الموصى به لاتصالك: %1$s</string>
+    <string name="live_check_quality_use_recommended">استخدام الموصى به</string>
+    <string name="live_check_orientation_label">الشكل</string>
+    <string name="live_check_landscape">عرضي</string>
+    <string name="live_check_portrait">طولي 9:16</string>
+    <string name="live_scene_settings_label">مظهر البث</string>
+    <string name="live_scene_settings_hint">التخطيط والكاميرا والعلامة المائية. يمكنك أيضًا تغييرها من تبويب «المشهد» أثناء البث المباشر.</string>
+    <string name="live_scene_settings_open">تعديل</string>
+    <string name="live_scene_settings_close">تم</string>
+    <string name="live_scene_orientation_hint">لكلٍّ من البث العرضي والطولي موضع كاميرا خاص به. اختر الاتجاه الذي تريد تعديله.</string>
+    <string name="live_check_record_title">احفظ فيديو على هذا الهاتف أيضًا</string>
+    <string name="live_check_record_subtitle">يُحفظ في مجلد Movies.</string>
+    <string name="live_check_warnings_label">تنبيه</string>
+    <string name="live_check_capture_on">%1$s مفعّل: يصبح الهاتف غرفة التحكم في البث المباشر. العب على التلفزيون.</string>
+    <string name="live_check_probe_label">اختبار الاتصال</string>
+    <string name="live_check_probe_running">جارٍ اختبار الاتصال…</string>
+    <string name="live_check_probe_reachable">الخادم متاح</string>
+    <string name="live_check_probe_reachable_note">لا يمكن التحقق من المفتاح إلا عند بدء البث المباشر.</string>
+    <string name="live_check_probe_key_ok">الخادم متاح والمفتاح يعمل</string>
+    <string name="live_check_probe_failed">تعذّر الاتصال بالخادم.</string>
+    <string name="live_check_probe_fix">إصلاح</string>
+    <string name="live_check_probe_retry">اختبر مجددًا</string>
+    <string name="live_check_probe_named">%1$s: %2$s</string>
+    <string name="live_warn_not_charging">وصّل الشاحن. البث المباشر يستنزف البطارية بسرعة.</string>
+    <string name="live_warn_on_cellular">أنت على بيانات الجوال. البث المباشر يرفع بيانات كثيرة، لذا فإن Wi-Fi أكثر أمانًا.</string>
+    <string name="live_warn_already_hot">الهاتف دافئ بالفعل. انزع الغطاء أو اتركه مكشوفًا، وسنخفض الجودة إذا ارتفعت حرارته.</string>
+    <string name="live_warn_low_battery">البطارية منخفضة. وصّل الشاحن قبل أن تبدأ.</string>
+    <string name="live_warn_uplink_too_low">سرعة الرفع لديك بطيئة لهذه الجودة. اختر جودة أقل، أو اقترب من الراوتر.</string>
+    <string name="live_warn_remote">أنت متصل بجهاز الألعاب عبر الإنترنت. ستكون الصورة والتأخير أسوأ مما في المنزل.</string>
+
+    <!-- 第 1 步：從第 3 步「再加一個平台」走進來時的標題 -->
+    <string name="live_pick_title_second">إضافة منصة ثانية</string>
+    <string name="live_pick_title_dual_vertical">إلى أين تذهب النسخة الطولية؟</string>
+    <string name="live_pick_title_dual_landscape">إلى أين تذهب النسخة العرضية؟</string>
+    <!-- 一鍵目的地的帳號被登出了 -->
+    <string name="live_pick_saved_signin_needed">سجّل الدخول مرة أخرى</string>
+
+    <!-- 第 2 步：一鍵登入（docs/28 §6.2）；%1$s 是平台名 -->
+    <string name="live_login_body">لا يوجد مفتاح بث لتنسخه. سجّل الدخول مرة واحدة وسنتولى الباقي.</string>
+    <string name="live_login_with">تسجيل الدخول عبر %1$s</string>
+    <string name="live_login_continue_as">المتابعة باسم %1$s</string>
+    <string name="live_login_other_account">استخدام حساب آخر</string>
+    <string name="live_login_use_key">استخدام مفتاح بث بدلًا من ذلك</string>
+    <string name="live_login_use_login">تسجيل الدخول عبر %1$s بدلًا من ذلك</string>
+    <string name="live_login_starting">جارٍ فتح %1$s…</string>
+    <string name="live_login_signing_in">جارٍ تسجيل الدخول…</string>
+    <string name="live_login_code_title">الموافقة على %1$s</string>
+    <!-- %2$s 是不含 https:// 的網址，例如 twitch.tv/activate -->
+    <string name="live_login_code_body">فتحنا لك %1$s. تحقّق من أنه يعرض هذا الرمز، ثم اضغط Authorize. على جهاز آخر؟ انتقل إلى %2$s وأدخل الرمز.</string>
+    <!-- 讀給 TalkBack：碼一個字一個字念，%1$s 是用空格隔開的碼 -->
+    <string name="live_login_code_cd">رمز تسجيل الدخول: %1$s</string>
+    <string name="live_login_copy_code">نسخ الرمز</string>
+    <string name="live_login_code_copied">تم النسخ</string>
+    <string name="live_login_open_page">فتح %1$s</string>
+    <!-- %1$s 是剩餘時間，例如 9:52 -->
+    <string name="live_login_expires">تنتهي صلاحية الرمز خلال %1$s</string>
+    <string name="live_login_browser_waiting">أكمل تسجيل الدخول إلى %1$s، ثم عُد إلى هنا.</string>
+    <string name="live_login_browser_reopen">افتح تسجيل الدخول مرة أخرى</string>
+    <string name="live_login_cancelled">أُلغي تسجيل الدخول أو انتهت صلاحية الرمز. حاول مرة أخرى.</string>
+    <string name="live_login_failed">تعذّر تسجيل الدخول. تحقق من اتصالك بالإنترنت وحاول مرة أخرى.</string>
+    <string name="live_login_unavailable">تسجيل الدخول غير متاح الآن. استخدم مفتاح بث بدلًا من ذلك.</string>
+    <string name="live_login_not_eligible_title">لا يستطيع هذا الحساب البث المباشر بعد</string>
+    <string name="live_login_not_eligible_generic">لا تسمح %1$s لهذا الحساب بالبث المباشر بعد. تحقق من إعدادات حسابك على %1$s، ثم سجّل الدخول مرة أخرى.</string>
+    <string name="live_login_try_again">سجّل الدخول مرة أخرى</string>
+    <string name="live_login_relogin_note">تم تسجيل خروجك من %1$s. سجّل الدخول مرة أخرى لمواصلة البث المباشر هناك.</string>
+
+    <!-- 第 3 步：標題與分類（只對一鍵平台） -->
+    <string name="live_broadcast_section">العنوان والفئة</string>
+    <string name="live_broadcast_loading">جارٍ تحميل العنوان الحالي…</string>
+    <string name="live_category_label">الفئة</string>
+    <string name="live_category_hint">ابحث عن لعبة</string>
+    <!-- %1$s 是平台上現在的分類（遊戲名） -->
+    <string name="live_category_current">الفئة: %1$s</string>
+    <string name="live_category_undo">تراجع</string>
+    <string name="live_category_searching">جارٍ البحث…</string>
+    <string name="live_category_none">لا توجد نتائج. جرّب اسمًا أقصر.</string>
+    <string name="live_broadcast_update">تحديث</string>
+    <string name="live_broadcast_updated">تم التحديث</string>
+    <string name="live_broadcast_update_failed">تعذّر التحديث. حاول مرة أخرى بعد قليل.</string>
+    <string name="live_broadcast_failed">تعذّر تحديث عنوان البث المباشر. ما زلت على الهواء؛ غيّره من تبويب «الحالة».</string>
+    <!-- 開播鍵按下後、正在存金鑰與送標題 -->
+    <string name="live_check_going_live">جارٍ التجهيز…</string>
+
+    <!-- 第 3 步：同播與雙格式（Pro） -->
+    <string name="live_extra_section">البث المباشر أيضًا إلى</string>
+    <string name="live_extra_locked">البث المباشر على منصة ثانية</string>
+    <string name="live_extra_hint">تذهب الصورة نفسها إلى منصتين في الوقت نفسه.</string>
+    <string name="live_extra_setup_new">إعداد منصة أخرى</string>
+    <!-- %1$s 是目的地名稱 -->
+    <string name="live_dual_vertical_to">إرسال نسخة طولية أيضًا إلى %1$s</string>
+    <string name="live_dual_landscape_to">إرسال نسخة عرضية أيضًا إلى %1$s</string>
+    <string name="live_dual_locked_vertical">إرسال نسخة طولية أيضًا</string>
+    <string name="live_dual_locked_landscape">إرسال نسخة عرضية أيضًا</string>
+    <string name="live_dual_setup_vertical">إعداد منصة للنسخة الطولية</string>
+    <string name="live_dual_setup_landscape">إعداد منصة للنسخة العرضية</string>
+    <string name="live_dual_hint">يرمّز هذا صورة ثانية، فيعمل الهاتف بجهد أكبر وترتفع حرارته.</string>
+    <string name="live_kick_simulcast_note">لشركاء Kick: البث المباشر إلى منصات أخرى في الوقت نفسه قد يقلّل حصتك من الأرباح على Kick. راجع قواعد Kick أولًا.</string>
+    <plurals name="live_warn_uplink_multi">
+        <item quantity="zero">قد لا تكفي سرعة الرفع لديك لـ %1$d عملية بث مباشر بهذه الجودة. احذف منصة أو اختر جودة أقل.</item>
+        <item quantity="one">قد لا تكفي سرعة الرفع لديك لـ %1$d عملية بث مباشر بهذه الجودة. احذف منصة أو اختر جودة أقل.</item>
+        <item quantity="two">قد لا تكفي سرعة الرفع لديك لـ %1$d عمليتي بث مباشر في وقت واحد. احذف منصة أو اختر جودة أقل.</item>
+        <item quantity="few">قد لا تكفي سرعة الرفع لديك لـ %1$d عمليات بث مباشر في وقت واحد. احذف منصة أو اختر جودة أقل.</item>
+        <item quantity="many">قد لا تكفي سرعة الرفع لديك لـ %1$d عملية بث مباشر في وقت واحد. احذف منصة أو اختر جودة أقل.</item>
+        <item quantity="other">قد لا تكفي سرعة الرفع لديك لـ %1$d عملية بث مباشر في وقت واحد. احذف منصة أو اختر جودة أقل.</item>
+    </plurals>
+
+    <!-- 第 3 步：進階 -->
+    <string name="live_advanced_label">متقدم</string>
+    <string name="live_advanced_show">عرض</string>
+    <string name="live_bitrate_manual">اضبط معدل البت بنفسك</string>
+    <string name="live_bitrate_label">معدل البت (kbps)</string>
+    <!-- %1$s 平台名、%2$d 上限 -->
+    <string name="live_bitrate_limit">تقبل %1$s حتى %2$d kbps.</string>
+    <string name="live_bitrate_limit_generic">حتى %1$d kbps.</string>
+    <string name="live_bitrate_err">أدخل رقمًا من %1$d إلى %2$d.</string>
+
+    <!-- 首頁 -->
+    <string name="live_home_confirm_title">البث المباشر مرة أخرى؟</string>
+    <string name="live_home_confirm_body">كالمرة الماضية: %1$s.</string>
+    <string name="live_home_title_label">عنوان البث المباشر</string>
+    <string name="live_home_title_hint">اتركه فارغًا للإبقاء على العنوان الحالي</string>
+    <string name="live_list_separator">"، "</string>
+    <string name="live_home_fresh_key_label">مفتاح البث لـ %1$s</string>
+    <string name="live_home_fresh_key_note">هذه المنصات تغيّر المفتاح في كل بث مباشر. الصق مفتاح هذا البث لتبدأ.</string>
+    <string name="live_home_server_current">الخادم: %1$s</string>
+    <string name="live_home_server_changed">تم تغيير الخادم إلى %1$s</string>
+    <string name="live_home_server_invalid">عنوان الخادم هذا لا يصلح لهذه المنصة. الصق العنوان الذي تعطيك إياه المنصة.</string>
+    <string name="live_home_card_title">بث مباشر من جهاز الألعاب</string>
+    <string name="live_home_card_body">انقل لعبك إلى Twitch وYouTube وKick وغيرها. بلا حاسوب ولا بطاقة التقاط.</string>
+    <string name="live_home_card_last">المرة الماضية: %1$s</string>
+    <string name="live_home_card_host">جهاز الألعاب: %1$s</string>
+    <!-- 還沒有主機時從首頁進開播精靈，最後一步改成去設定主機（docs/38 B5） -->
+    <string name="live_setup_no_host_note">تم حفظ المنصة ومفتاح البث. اضبط جهاز PS5 أو PS4 الآن، ثم اضغط «ابدأ البث المباشر» في الصفحة الرئيسية.</string>
+    <string name="live_setup_no_host_action">إعداد جهاز ألعاب</string>
+
+    <!-- 目的地管理 -->
+    <string name="live_dest_title">الوجهات</string>
+    <string name="live_dest_empty_title">لا توجد وجهات بعد</string>
+    <string name="live_dest_empty_body">أضف وجهة من الأسفل، أو أعدّها في المرة القادمة التي تبدأ فيها البث المباشر.</string>
+    <string name="live_dest_add">إضافة وجهة</string>
+    <string name="live_dest_add_title">وجهة جديدة</string>
+    <string name="live_dest_key_saved">المفتاح محفوظ</string>
+    <string name="live_dest_key_missing">بلا مفتاح</string>
+    <string name="live_dest_rename">إعادة التسمية</string>
+    <string name="live_dest_change_key">تغيير المفتاح</string>
+    <string name="live_dest_rename_title">إعادة التسمية</string>
+    <string name="live_dest_name_label">الاسم</string>
+    <string name="live_dest_key_title">مفتاح بث جديد لـ %1$s</string>
+    <string name="live_dest_delete_title">حذف %1$s؟</string>
+    <string name="live_dest_delete_body">يُحذف أيضًا مفتاح البث المحفوظ من هذا الهاتف.</string>
+    <string name="live_dest_subtitle">%1$s · %2$s</string>
+    <string name="live_dest_accounts_section">الحسابات المسجَّل دخولها</string>
+    <string name="live_dest_section">الوجهات</string>
+    <!-- %1$s 是平台名 -->
+    <string name="live_dest_account_subtitle">حساب %1$s</string>
+    <string name="live_dest_sign_out">تسجيل الخروج</string>
+    <string name="live_dest_sign_out_title">تسجيل الخروج من %1$s؟</string>
+    <string name="live_dest_sign_out_body">تُحذف أيضًا وجهته المحفوظة من هذا الهاتف. ويمكنك تسجيل الدخول مرة أخرى في أي وقت تبدأ فيه البث المباشر.</string>
+    <string name="live_dest_signed_in">تم تسجيل الدخول</string>
+    <string name="live_dest_signed_out">تم تسجيل الخروج. سجّل الدخول مرة أخرى عند بدء البث المباشر.</string>
+
+    <!-- 膠囊 -->
+    <string name="live_capsule_starting">جارٍ البدء…</string>
+    <string name="live_capsule_cd">على الهواء منذ %1$s. افتح لوحة البث المباشر.</string>
+    <string name="live_capsule_starting_cd">جارٍ بدء البث المباشر. افتح لوحة البث المباشر.</string>
+    <string name="live_capsule_weak">ضعيف</string>
+    <string name="live_capsule_down">منقطع</string>
+    <plurals name="live_viewers_cd">
+        <item quantity="zero">%1$d مشاهد</item>
+        <item quantity="one">%1$d مشاهد</item>
+        <item quantity="two">%1$d مشاهدان</item>
+        <item quantity="few">%1$d مشاهدين</item>
+        <item quantity="many">%1$d مشاهدًا</item>
+        <item quantity="other">%1$d مشاهد</item>
+    </plurals>
+
+    <!-- 面板 -->
+    <string name="live_panel_close_cd">إغلاق لوحة البث المباشر</string>
+    <plurals name="live_panel_trial">
+        <item quantity="zero">تجربة Pro: بقيت %1$d عملية بث مباشر</item>
+        <item quantity="one">تجربة Pro: بقيت %1$d عملية بث مباشر</item>
+        <item quantity="two">تجربة Pro: بقيت %1$d عمليتا بث مباشر</item>
+        <item quantity="few">تجربة Pro: بقيت %1$d عمليات بث مباشر</item>
+        <item quantity="many">تجربة Pro: بقيت %1$d عملية بث مباشر</item>
+        <item quantity="other">تجربة Pro: بقيت %1$d عملية بث مباشر</item>
+    </plurals>
+    <string name="live_panel_starting_title">جارٍ التجهيز…</string>
+    <string name="live_panel_starting_body">يبدأ البث المباشر فور وصول صورة اللعبة.</string>
+    <string name="live_panel_ending">جارٍ إنهاء البث المباشر…</string>
+    <string name="live_quick_mic">الميكروفون</string>
+    <string name="live_quick_camera">الكاميرا</string>
+    <string name="live_quick_privacy">إخفاء</string>
+    <string name="live_quick_brb">سأعود</string>
+    <string name="live_quick_end">إنهاء</string>
+    <!-- 精彩回放：存最近 30 秒 -->
+    <string name="live_quick_clip">مقطع</string>
+    <string name="live_clip_saving">جارٍ حفظ آخر 30 ثانية…</string>
+    <string name="live_clip_saved">تم حفظ المقطع</string>
+    <string name="live_clip_saved_folder">تم حفظ المقطع في مجلد Movies.</string>
+    <string name="live_clip_failed">تعذّر حفظ مقطع. تحتاج الإعادة الفورية إلى بضع ثوانٍ من البث المباشر أولًا.</string>
+    <string name="live_end_confirm_title">إنهاء البث المباشر؟</string>
+    <string name="live_end_confirm_body">سيرى المشاهدون أن البث المباشر انتهى.</string>
+    <string name="live_end_confirm_body_recording">سيرى المشاهدون أن البث المباشر انتهى. ويُحتفظ بتسجيلك.</string>
+    <string name="live_end_confirm_action">إنهاء البث المباشر</string>
+    <string name="live_tab_status">الحالة</string>
+    <string name="live_tab_scene">المشهد</string>
+    <string name="live_tab_audio">الصوت</string>
+    <string name="live_tab_chat">الدردشة</string>
+
+    <!-- 狀態分頁 -->
+    <string name="live_verdict_smooth">كل شيء على ما يرام. البث المباشر يسير بسلاسة.</string>
+    <string name="live_verdict_connecting">جارٍ الاتصال بالمنصة…</string>
+    <string name="live_verdict_reconnecting">انقطع الاتصال. تجري إعادة الاتصال الآن، والتسجيل مستمر.</string>
+    <string name="live_verdict_some_failed">فشلت إحدى الوجهتين. والأخرى ما زالت على الهواء.</string>
+    <string name="live_verdict_only_recording">توقف البث المباشر، لكن التسجيل ما زال مستمرًا.</string>
+    <string name="live_verdict_host_away">انقطع الاتصال بجهاز الألعاب. يرى المشاهدون بطاقة «سأعود حالًا» أثناء إعادة الاتصال.</string>
+    <string name="live_verdict_network_bitrate">سرعة الرفع متعثرة، لذا خفّضنا معدل البت.</string>
+    <string name="live_verdict_network_fps">ما زالت سرعة الرفع متعثرة، لذا خفّضنا معدل الإطارات إلى النصف.</string>
+    <string name="live_verdict_thermal_fps">الهاتف ساخن، لذا خفّضنا معدل الإطارات إلى النصف.</string>
+    <string name="live_verdict_thermal_camera_slow">الهاتف ساخن، لذا تعمل الكاميرا بمعدل 15 fps.</string>
+    <string name="live_verdict_thermal_camera_off">الهاتف ساخن، لذا أوقفنا الكاميرا.</string>
+    <string name="live_verdict_thermal_second_off">الهاتف ساخن، لذا أوقفنا التخطيط الثاني.</string>
+    <string name="live_verdict_overheated">الهاتف ساخن جدًا. فكّر في الإنهاء قريبًا، أو أخرجه من الغطاء.</string>
+    <string name="live_verdict_quality_lowered">اخترنا جودة أقل للحفاظ على ثبات البث المباشر.</string>
+    <string name="live_verdict_encoder_behind">الهاتف لا يستطيع المجاراة، لذا خفّفنا الحمل.</string>
+    <string name="live_status_not_live">لم تبدأ البث المباشر بعد. تُطبَّق التغييرات هنا فور أن تبدأ.</string>
+    <string name="live_status_outputs">الوجهات</string>
+    <string name="live_status_recording">التسجيل على هذا الهاتف</string>
+    <!-- 雙格式那一路；%1$s 是目的地名稱 -->
+    <string name="live_status_output_vertical">%1$s (طولي)</string>
+    <string name="live_status_output_landscape">%1$s (عرضي)</string>
+    <string name="live_settings_section">الإعدادات</string>
+    <string name="live_replay_toggle">الإعادة الفورية</string>
+    <string name="live_replay_subtitle">يحتفظ بآخر 30 ثانية لتتمكن من حفظ مقطع.</string>
+    <!-- 熄屏繼續直播（docs/28 L9）；%1$s 是 live_console_saver（省電黑屏）的名稱 -->
+    <string name="live_background_toggle">مواصلة البث المباشر والشاشة مطفأة</string>
+    <string name="live_background_subtitle">عندما تكون الشاشة مطفأة، تتوقف يد التحكم الموصولة بالهاتف عن العمل. ولتوفير الطاقة مع مواصلة اللعب، استخدم «%1$s» بدلًا من ذلك.</string>
+    <string name="live_background_notify">اسمح بالإشعارات لترى مدة البث المباشر وزر الإنهاء والشاشة مطفأة.</string>
+    <string name="live_background_allow">سماح</string>
+    <string name="live_stat_bitrate">معدل البت</string>
+    <string name="live_stat_fps">معدل الإطارات</string>
+    <string name="live_stat_dropped">المُسقَطة</string>
+    <string name="live_stat_queue">قائمة الانتظار</string>
+    <string name="live_stat_temp">الحرارة</string>
+    <string name="live_stat_quality">الجودة</string>
+    <string name="live_thermal_normal">طبيعي</string>
+    <string name="live_thermal_warm">دافئ</string>
+    <string name="live_thermal_hot">ساخن</string>
+    <string name="live_thermal_critical">ساخن جدًا</string>
+    <string name="live_phase_idle">في الانتظار</string>
+    <string name="live_phase_connecting">جارٍ الاتصال</string>
+    <string name="live_phase_publishing">على الهواء</string>
+    <string name="live_phase_reconnecting">إعادة الاتصال (%1$d)</string>
+    <string name="live_phase_failed">فشل</string>
+    <string name="live_phase_closed">متوقف</string>
+    <string name="live_err_bad_url">عنوان الخادم غير صحيح.</string>
+    <string name="live_err_dns">تعذّر العثور على الخادم. تحقق من اتصالك بالإنترنت.</string>
+    <string name="live_err_timeout">لم يستجب الخادم. تحقق من اتصالك بالإنترنت.</string>
+    <string name="live_err_tls">فشل الاتصال الآمن. تحقق من أن العنوان يبدأ بـ rtmps://.</string>
+    <string name="live_err_handshake">رفض الخادم الاتصال. تحقق من عنوان الخادم.</string>
+    <string name="live_err_rejected">رفضت المنصة مفتاح البث. ربما يكون خاطئًا أو منتهي الصلاحية، أو أن الحساب لا يستطيع البث المباشر بعد.</string>
+    <string name="live_err_network">انقطع الاتصال.</string>
+    <string name="live_err_closed">أنهت المنصة البث المباشر. ربما يكون المفتاح نفسه مستخدمًا في بث مباشر آخر، أو أن على الحساب تحذيرًا.</string>
+    <string name="live_err_missing_key">لا يوجد مفتاح بث محفوظ لهذه الوجهة. الصقه مرة أخرى.</string>
+    <string name="live_err_unknown">حدث خطأ ما. سنواصل المحاولة.</string>
+    <string name="live_fix_new_key">احصل على مفتاح جديد</string>
+    <string name="live_fix_check_url">تحقق من العنوان</string>
+    <string name="live_fix_wifi">إعدادات Wi-Fi</string>
+    <string name="live_fix_requirements">عرض الشروط</string>
+    <string name="live_fix_retry">إعادة المحاولة</string>
+    <string name="live_fix_dialog_title_server">تصحيح خادم %1$s</string>
+    <string name="live_fix_dialog_saving">جارٍ الحفظ…</string>
+
+    <!-- 畫面分頁 -->
+    <string name="live_scene_section">المشهد</string>
+    <string name="live_scene_live">مباشر</string>
+    <string name="live_scene_starting">البداية</string>
+    <string name="live_scene_brb">سأعود</string>
+    <string name="live_scene_ended">النهاية</string>
+    <string name="live_sketch_title">ما يراه المشاهدون (رسم توضيحي)</string>
+    <string name="live_sketch_game">اللعبة</string>
+    <string name="live_sketch_cd">رسم توضيحي لمواضع اللعبة والكاميرا والعلامة المائية في البث</string>
+    <string name="live_layout_section">التخطيط</string>
+    <string name="live_layout_full">ملء الشاشة</string>
+    <string name="live_layout_pip">الكاميرا في الزاوية</string>
+    <string name="live_layout_side">شريط جانبي</string>
+    <string name="live_layout_stack">مكدّس</string>
+    <string name="live_layout_center">في المنتصف</string>
+    <string name="live_layout_fullcrop">ملء</string>
+    <string name="live_camera_section">الكاميرا</string>
+    <string name="live_camera_toggle">إظهار كاميرتي</string>
+    <string name="live_camera_front">الأمامية</string>
+    <string name="live_camera_back">الخلفية</string>
+    <string name="live_camera_mirror">انعكاس</string>
+    <string name="live_camera_shape">الشكل</string>
+    <string name="live_shape_rect">مربع</string>
+    <string name="live_shape_rounded">حواف مستديرة</string>
+    <string name="live_shape_circle">دائرة</string>
+    <string name="live_camera_border">إطار</string>
+    <string name="live_camera_position">الموضع</string>
+    <string name="live_camera_size">الحجم</string>
+    <string name="live_camera_drag_hint">اسحب المربع لتحريك الكاميرا. يستقر في أقرب زاوية.</string>
+    <string name="live_camera_pad_cd">موضع الكاميرا في البث المباشر</string>
+    <string name="live_camera_denied">الوصول إلى الكاميرا متوقف. اسمح به من إعدادات النظام لتظهر في البث المباشر.</string>
+    <string name="live_corner_top_left">أعلى اليسار</string>
+    <string name="live_corner_top_right">أعلى اليمين</string>
+    <string name="live_corner_bottom_left">أسفل اليسار</string>
+    <string name="live_corner_bottom_right">أسفل اليمين</string>
+    <string name="live_watermark_section">العلامة المائية</string>
+    <string name="live_watermark_toggle">إظهار العلامة المائية</string>
+    <!-- 沒買 Pro 時（含試用場、早期用戶）開關鎖著，點了開付費牆 -->
+    <string name="live_watermark_free">تبقى العلامة المائية ظاهرة حتى تحصل على Pro. اختر الزاوية التي تغطي فيها أقل قدر ممكن.</string>
+    <string name="live_cards_section">بطاقات المشهد</string>
+    <string name="live_cards_starting">نص البداية</string>
+    <string name="live_cards_brb">نص «سأعود حالًا»</string>
+    <string name="live_cards_ended">نص النهاية</string>
+    <string name="live_cards_hint">اتركه فارغًا لاستخدام النص الافتراضي.</string>
+    <string name="live_privacy_section">الخصوصية</string>
+    <string name="live_privacy_toggle">إخفاء اللعبة</string>
+    <string name="live_chat_overlay_section">الدردشة على البث المباشر</string>
+    <string name="live_chat_overlay_toggle">إظهار الدردشة على البث المباشر</string>
+    <string name="live_chat_overlay_opacity">الخلفية</string>
+    <string name="live_chat_overlay_pad_cd">موضع الدردشة في البث المباشر</string>
+    <string name="live_chat_overlay_twitch_only">منصة Twitch جزء من هذا البث المباشر، لذا لا تظهر على الشاشة إلا رسائل Twitch (قاعدة Twitch للبث المتعدد). ويظل تبويب الدردشة هنا يعرض الرسائل كلها.</string>
+    <string name="live_alerts_toggle">التنبيهات على البث المباشر</string>
+    <string name="live_alerts_subtitle">تظهر المتابعات والاشتراكات و Bits و Raids على الشاشة.</string>
+    <string name="live_privacy_subtitle">يغطي صورة اللعبة ويكتم صوتها. استخدمه عند كتابة كلمة مرور أو قراءة الرسائل.</string>
+
+    <!-- 聲音分頁 -->
+    <string name="live_audio_game">مستوى صوت اللعبة</string>
+    <string name="live_audio_mic">مستوى صوت الميكروفون</string>
+    <string name="live_audio_mic_to_live">الميكروفون في البث المباشر</string>
+    <string name="live_audio_mic_to_live_subtitle">يسمع المشاهدون ميكروفونك. وهذا منفصل عن الدردشة الصوتية مع جهاز الألعاب.</string>
+    <string name="live_audio_noise">تقليل الضوضاء</string>
+    <string name="live_audio_levels">المستويات</string>
+    <string name="live_audio_level_game">اللعبة</string>
+    <string name="live_audio_level_mic">الميكروفون</string>
+    <string name="live_audio_mic_denied">الوصول إلى الميكروفون متوقف. اسمح به من إعدادات النظام ليسمعك المشاهدون.</string>
+    <string name="live_audio_capture_tip">يصل صوت التلفزيون إلى ميكروفونك أيضًا. تفيد سماعات الرأس، أو إبعاد الهاتف عن السماعات.</string>
+    <string name="live_percent">%1$d%%</string>
+
+    <!-- 聊天分頁（docs/28 L7） -->
+    <string name="live_chat_empty_title">تظهر الدردشة هنا بعد أن تبدأ البث المباشر</string>
+    <string name="live_chat_empty_body">سجّل الدخول إلى Twitch عند إعداد البث المباشر، وستتمكن من قراءة الدردشة والرد عليها هنا.</string>
+    <!-- 第一次開聊天的使用條款（docs/28 §10 UGC）：三句，各自一行 -->
+    <string name="live_chat_terms_title">قبل أن تفتح الدردشة</string>
+    <string name="live_chat_terms_others">يكتب رسائل الدردشة أشخاص آخرون على المنصة، لا نحن.</string>
+    <string name="live_chat_terms_tools">يمكنك من هنا إخفاء أي شخص أو إيقافه مؤقتًا أو حظره أو الإبلاغ عنه.</string>
+    <string name="live_chat_terms_storage">لا نخزّن الدردشة. تبقى الرسائل على هذا الهاتف فقط ما دمت على الهواء.</string>
+    <string name="live_chat_terms_accept">موافقة وفتح الدردشة</string>
+    <string name="live_chat_waiting">لا توجد رسائل بعد.</string>
+    <string name="live_chat_state_disconnected">غير متصل</string>
+    <string name="live_chat_state_connecting">جارٍ الاتصال</string>
+    <string name="live_chat_state_connected">متصل</string>
+    <string name="live_chat_state_unauthorized">تم تسجيل الخروج</string>
+    <string name="live_chat_state_unsupported">غير متاح</string>
+    <string name="live_chat_unsupported">تحتاج الدردشة على هذه المنصة إلى تسجيل الدخول بنقرة واحدة (Twitch حاليًا).</string>
+    <!-- %1$s 是平台名 -->
+    <string name="live_chat_unauthorized">سجّلت %1$s خروجك من الدردشة.</string>
+    <string name="live_chat_relogin">سجّل الدخول مرة أخرى</string>
+    <string name="live_chat_relogin_done">تم تسجيل الدخول مجددًا. تعود الدردشة للاتصال في المرة التالية التي تبدأ فيها البث المباشر.</string>
+    <string name="live_chat_jump_latest">الانتقال إلى الأحدث</string>
+    <!-- 訊息前的小標記：主播本人、版主、訂閱者 -->
+    <string name="live_chat_badge_host">أنت</string>
+    <string name="live_chat_badge_mod">مشرف</string>
+    <string name="live_chat_badge_sub">مشترك</string>
+    <!-- 讀給 TalkBack：%1$s 作者、%2$s 訊息 -->
+    <string name="live_chat_message_cd">%1$s: %2$s. انقر نقرًا مزدوجًا لعرض الإجراءات.</string>
+    <string name="live_chat_input_label">رسالة</string>
+    <string name="live_chat_input_hint">قل شيئًا في الدردشة</string>
+    <string name="live_chat_send">إرسال</string>
+    <string name="live_chat_send_failed">تعذّر الإرسال. حاول مرة أخرى.</string>
+    <string name="live_chat_read_aloud">قراءة الدردشة بصوت عالٍ</string>
+    <string name="live_chat_read_aloud_subtitle">تسمعها أنت وحدك، ولا تذهب إلى البث المباشر. ومن دون سماعات رأس، قد يلتقطها ميكروفونك.</string>
+    <!-- 點一則訊息後的動作；%1$s 是作者 -->
+    <string name="live_chat_actions_title">رسالة من %1$s</string>
+    <string name="live_chat_action_delete">حذف الرسالة</string>
+    <string name="live_chat_action_timeout">إيقاف مؤقت لمدة 10 دقائق</string>
+    <string name="live_chat_action_ban">حظر</string>
+    <string name="live_chat_action_hide">إخفاء هذا الشخص</string>
+    <string name="live_chat_action_hide_subtitle">على هذا الهاتف فقط. تتوقف رسائله عن الظهور وعن القراءة بصوت عالٍ وعن الذهاب إلى البث المباشر.</string>
+    <!-- 平台沒有「檢舉這一則」的網址：開的是對方的頁面，在那裡檢舉 -->
+    <string name="live_chat_action_report">فتح صفحته للإبلاغ عنه</string>
+    <string name="live_chat_ban_confirm_title">حظر %1$s؟</string>
+    <string name="live_chat_ban_confirm_body">لن يتمكن من الدردشة في قناتك حتى تلغي حظره على المنصة.</string>
+    <!-- %1$s 是平台名 -->
+    <string name="live_chat_action_failed">تعذّر تنفيذ ذلك على %1$s. قد تحتاج إلى تسجيل الدخول مرة أخرى.</string>
+
+    <!-- 總結 -->
+    <string name="live_summary_title">انتهى البث المباشر</string>
+    <string name="live_summary_title_record">اكتمل التسجيل</string>
+    <string name="live_summary_duration">المدة</string>
+    <string name="live_summary_bitrate">متوسط معدل البت</string>
+    <string name="live_summary_dropped">المُسقَطة</string>
+    <string name="live_summary_peak">ذروة المشاهدين</string>
+    <string name="live_summary_degrade">مرات خفض الجودة</string>
+    <string name="live_summary_recording">التسجيل</string>
+    <string name="live_summary_recording_missing">تم حفظ الفيديو، لكن لا يمكن فتحه من هنا. ابحث عنه في مجلد Movies.</string>
+    <plurals name="live_summary_trial_left">
+        <item quantity="zero">استخدم هذا البث المباشر إحدى مرات تجربة Pro. بقيت %1$d عملية بث تجريبية.</item>
+        <item quantity="one">استخدم هذا البث المباشر إحدى مرات تجربة Pro. بقيت %1$d عملية بث تجريبية.</item>
+        <item quantity="two">استخدم هذا البث المباشر إحدى مرات تجربة Pro. بقيت %1$d عمليتا بث تجريبيتان.</item>
+        <item quantity="few">استخدم هذا البث المباشر إحدى مرات تجربة Pro. بقيت %1$d عمليات بث تجريبية.</item>
+        <item quantity="many">استخدم هذا البث المباشر إحدى مرات تجربة Pro. بقيت %1$d عملية بث تجريبية.</item>
+        <item quantity="other">استخدم هذا البث المباشر إحدى مرات تجربة Pro. بقيت %1$d عملية بث تجريبية.</item>
+    </plurals>
+    <!-- 試用只蓋進階功能；畫質不收費、浮水印試用場本來就有，兩者都不在這裡講 -->
+    <string name="live_summary_trial_last">كان ذلك آخر بث مباشر تجريبي لـ Pro. بدءًا من البث التالي، تحتاج الكاميرا، والوضع الطولي، والمنصة الثانية، والإعادة الفورية إلى Pro. ويُحتفظ بإعداداتك، لذا تعود كما هي فور حصولك على Pro.</string>
+    <string name="live_summary_trial_after">بعد انتهاء عمليات البث التجريبية، تحتاج الكاميرا، والوضع الطولي، والمنصة الثانية، والإعادة الفورية إلى Pro. ويُحتفظ بإعداداتك.</string>
+    <string name="live_failed_title">تعذّر بدء البث المباشر</string>
+    <string name="live_ended_pipeline">تعذّر على هذا الهاتف تشغيل مرمّز الفيديو. أعد تشغيل التطبيق وحاول مرة أخرى؛ وإذا تكرر ذلك، فجرّب 720p30.</string>
+    <string name="live_ended_all_failed">فشلت كل الوجهات، لذا أوقفنا البث المباشر.</string>
+    <string name="live_ended_destination_missing">الوجهة المحفوظة أو مفتاحها مفقود. أعد إعدادها.</string>
+    <string name="live_ended_no_host">اتصل بجهاز الألعاب أولًا، ثم ابدأ البث المباشر.</string>
+    <string name="live_ended_host_gone">بقي جهاز الألعاب منقطعًا مدة طويلة جدًا، لذا أوقفنا البث المباشر.</string>
+    <string name="live_ended_backgrounded">خرجت صفحة البث من الشاشة، فتوقف البث المباشر. أبقِها مفتوحة، أو في النافذة الصغيرة، ما دمت على الهواء.</string>
+    <string name="live_ended_storage_full">نفدت مساحة التخزين في الهاتف. حرّر بعض المساحة وحاول مرة أخرى.</string>
+    <string name="live_ended_unknown">توقف البث المباشر على نحو غير متوقع.</string>
+
+    <!-- 直播模式的導播台 -->
+    <string name="live_console_to">إلى %1$s</string>
+    <string name="live_console_pad_title">وصّل يد تحكم بهذا الهاتف</string>
+    <string name="live_console_pad_body">في «%1$s» تلعب على التلفزيون بيد تحكم موصولة بالهاتف.</string>
+    <string name="live_console_pad_bt">عبر Bluetooth: اضغط مطولًا زر PS وزر Create (أو Share) حتى يومض الضوء، ثم اختر يد التحكم في إعدادات Bluetooth.</string>
+    <string name="live_console_pad_usb">عبر USB: وصّل يد التحكم بالهاتف بكابل. وهذا الخيار الأكثر ثباتًا.</string>
+    <string name="live_console_pad_bt_action">إعدادات Bluetooth</string>
+    <string name="live_console_saver">إطفاء الشاشة للتوفير</string>
+    <string name="live_console_saver_subtitle">يحجب الشاشة ويعتّمها، ويستمر البث المباشر. اضغط في أي مكان للإيقاظ.</string>
+    <string name="live_console_saver_wake_cd">اضغط لإيقاظ الشاشة</string>
+    <string name="live_console_exit">مغادرة «%1$s»</string>
+    <string name="live_console_exit_subtitle">العودة إلى اللعب على الهاتف.</string>
+</resources>

@@ -1,0 +1,3 @@
+[submodule "native/chiaki-ng"]
+	path = native/chiaki-ng
+	url = https://github.com/streetpea/chiaki-ng.git

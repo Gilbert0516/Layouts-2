@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_feedback">Feedback sturen</string>
+    <string name="settings_feedback_desc">Vragen, bugs of ideeën — stuur ons een mail.</string>
+    <string name="feedback_subject">Relaypad-feedback</string>
+    <string name="feedback_body_hint">De gegevens hieronder helpen de ontwikkelaar het probleem te vinden. Laat ze staan.</string>
+    <string name="feedback_body_prompt">Beschrijf hieronder je probleem of suggestie:</string>
+    <string name="feedback_diagnostics_copied">Diagnose gekopieerd</string>
+    <string name="error_no_app_to_handle">Geen enkele app kan dit openen.</string>
+</resources>

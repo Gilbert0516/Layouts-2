@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Configurações → Rede → Proxy de conexão PSN (para regiões onde é difícil acessar a PSN).
+  "PlayStation Network" e "PSN" são uso descritivo; Clash, VPN, HTTP e SOCKS5 não são traduzidos.
+-->
+<resources>
+    <string name="settings_row_psn_proxy">Proxy de conexão PSN</string>
+    <string name="settings_row_psn_proxy_subtitle">Só é necessário onde é difícil acessar a PlayStation Network</string>
+    <string name="settings_psn_proxy_value_auto">Automático</string>
+    <string name="settings_psn_proxy_value_off">Desligado</string>
+
+    <string name="settings_psn_proxy_dialog_body">Se você não consegue acessar a PlayStation Network onde está, envie o tráfego da PSN pelo app de proxy do seu celular (por exemplo, a porta local do Clash). A transmissão do jogo continua conectando diretamente.</string>
+    <string name="settings_psn_proxy_vpn_tip">Se o seu app de proxy roda no modo VPN, adicione o Relaypad à lista de exceções dele.</string>
+
+    <string name="settings_psn_proxy_mode_auto">Automático (recomendado)</string>
+    <string name="settings_psn_proxy_mode_auto_subtitle">Usa o proxy compartilhado pelo sistema ou pelo app de VPN; se não houver, conecta diretamente</string>
+    <string name="settings_psn_proxy_mode_off">Desligado</string>
+    <string name="settings_psn_proxy_mode_off_subtitle">Sempre conectar diretamente à PlayStation Network</string>
+    <string name="settings_psn_proxy_mode_manual">Manual</string>
+    <string name="settings_psn_proxy_mode_manual_subtitle">Use a porta local do seu app de proxy</string>
+
+    <string name="settings_psn_proxy_type">Tipo</string>
+    <string name="settings_psn_proxy_host">Host</string>
+    <string name="settings_psn_proxy_port">Porta</string>
+    <string name="settings_psn_proxy_host_error">Digite um host.</string>
+    <string name="settings_psn_proxy_port_error">Use uma porta de 1 a 65535.</string>
+
+    <string name="settings_psn_proxy_detect">Procurar proxy local</string>
+    <string name="settings_psn_proxy_detecting">Procurando…</string>
+    <string name="settings_psn_proxy_detect_found">Encontrado: %1$s</string>
+    <string name="settings_psn_proxy_detect_none">Nenhum app de proxy encontrado nas portas de costume. Verifique se ele está aberto ou digite a porta você mesmo.</string>
+
+    <string name="settings_psn_proxy_test">Testar conexão</string>
+    <string name="settings_psn_proxy_testing">Testando…</string>
+    <string name="settings_psn_proxy_test_ok">Acessível · %1$d ms</string>
+    <string name="settings_psn_proxy_test_slow">Lento · %1$d ms</string>
+    <string name="settings_psn_proxy_test_fail">Não foi possível acessar a PlayStation Network</string>
+
+    <string name="settings_psn_proxy_save">Salvar</string>
+    <string name="settings_psn_proxy_cancel">Cancelar</string>
+</resources>

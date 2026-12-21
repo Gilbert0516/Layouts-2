@@ -1,0 +1,426 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ============================== Rama strony ============================== -->
+    <string name="faq_title">FAQ</string>
+    <string name="faq_intro">Pytania, które dostajemy najczęściej, i co z nimi zrobić. Dotknij pytania, aby je rozwinąć.</string>
+    <string name="faq_footer_title">Nadal nie działa?</string>
+    <string name="faq_footer_body">Napisz do nas i opisz, co się stało. Model telefonu, wersja aplikacji i najnowsze podsumowanie diagnostyki połączenia dołączają się automatycznie, więc możemy zająć się tym od razu.</string>
+
+    <!-- Wejścia: górny pasek ekranu głównego oraz Ustawienia → O aplikacji -->
+    <string name="home_faq">FAQ</string>
+    <string name="settings_faq">FAQ</string>
+    <string name="settings_faq_desc">Sposoby gry, łączenie, konfiguracja, strumieniowanie, kontrolery i Pro</string>
+    <string name="settings_faq_desc_paid">Sposoby gry, łączenie, konfiguracja, strumieniowanie i kontrolery</string>
+
+    <!-- Przyciski akcji -->
+    <string name="faq_action_settings">Otwórz ustawienia</string>
+    <string name="faq_action_email">Napisz do nas</string>
+
+    <!-- ============================== Sekcje ============================== -->
+    <string name="faq_section_modes">Sposoby gry</string>
+    <string name="faq_section_connection">Łączenie</string>
+    <string name="faq_section_login">Konfiguracja i logowanie</string>
+    <string name="faq_section_quality">Strumieniowanie i obraz</string>
+    <string name="faq_section_gamepad">Kontrolery</string>
+    <!-- 與設定頁分區 settings_section_live 同名 -->
+    <string name="faq_section_live">Transmisja na żywo</string>
+    <string name="faq_section_copilot">Drugi pilot AI</string>
+    <string name="faq_section_purchase">Pro, zakupy i zwroty</string>
+    <string name="faq_section_purchase_paid">Zakup i zwroty</string>
+    <string name="faq_section_other">Więcej</string>
+
+    <!-- ============================== 0. Sposoby gry ============================== -->
+    <string name="faq_q_home_card_modes">Czym różnią się „Lokalnie”, „Zdalnie” i „Pad” na karcie konsoli?</string>
+    <string name="faq_a_home_card_modes">„Lokalnie” przenosi obraz z konsoli na ten telefon przez sieć domową. Jest darmowe, a konsolę w trybie spoczynku najpierw wybudza. „Zdalnie” robi to samo z dowolnego miejsca przez zalogowane konto i należy do Pro. „Pad” zmienia telefon w kontroler bez obrazu, na wypadek gdy grę oglądasz na telewizorze, i też jest darmowy. Karta zapamiętuje ostatni wybór osobno dla każdej konsoli.</string>
+    <string name="faq_a_home_card_modes_paid">„Lokalnie” przenosi obraz z konsoli na ten telefon przez sieć domową, a konsolę w trybie spoczynku najpierw wybudza. „Zdalnie” robi to samo z dowolnego miejsca przez zalogowane konto. „Pad” zmienia telefon w kontroler bez obrazu, na wypadek gdy grę oglądasz na telewizorze. Karta zapamiętuje ostatni wybór osobno dla każdej konsoli.</string>
+
+    <string name="faq_q_pad_mode_what">Dlaczego w trybie pada nie ma obrazu?</string>
+    <string name="faq_a_pad_mode_what">Tryb pada wysyła do konsoli tylko Twoje sterowanie, a grę oglądasz na telewizorze. Telefon i konsola muszą być w tej samej sieci, a jeśli konsola jest w trybie spoczynku, tryb pada ją wybudza i ponawia próby przez około 30 sekund. Aby zobaczyć grę na telefonie, otwórz menu i dotknij „Przełącz na strumieniowanie”.</string>
+
+    <string name="faq_q_extra_controller">Czy telefon może być drugim kontrolerem obok tego, który jest podłączony do konsoli?</string>
+    <string name="faq_a_extra_controller">Nie. Telefon łączy się jako kontroler Remote Play konta, na którym go skonfigurowano, więc zajmuje miejsce Twojego kontrolera, zamiast dołączyć obok niego. Kontroler podłączony bezpośrednio do konsoli nie może grać w tym samym czasie: konsola przypisuje mu innego użytkownika, na przykład gościa, a potem oba urządzenia odbierają sobie nawzajem sterowanie. Używaj telefonu, gdy nie masz kontrolera pod ręką, a nie jako dodatkowego gracza.</string>
+
+    <string name="faq_q_stream_switched_to_remote">Po dotknięciu „Rozpocznij strumieniowanie” karta przełącza się na „Zdalnie”.</string>
+    <string name="faq_a_stream_switched_to_remote">Aplikacja przez kilka sekund szuka konsoli w bieżącej sieci. Jeśli jej nie znajdzie, karta przełącza się na „Zdalnie”, ale się nie łączy, więc to Ty decydujesz, czy łączyć się przez konto. W domu oznacza to zwykle VPN, sieć dla gości albo całkowicie wyłączoną konsolę. Diagnostyka połączenia pokaże, która to przyczyna.</string>
+
+    <string name="faq_q_remote_goes_local">W domu wybieram „Zdalnie”, a strumień idzie lokalnie.</string>
+    <string name="faq_a_remote_goes_local">Gdy konsola jest w tej samej sieci, „Zdalnie” strumieniuje zamiast tego lokalnie, bo tak jest szybciej, i nie wymaga to Pro. Jeśli chcesz, żeby „Zdalnie” zawsze łączyło się przez konto, na przykład żeby wypróbować to przed wyjściem z domu, wyłącz w Ustawieniach opcję „W domu strumieniuj lokalnie”.</string>
+    <string name="faq_a_remote_goes_local_paid">Gdy konsola jest w tej samej sieci, „Zdalnie” strumieniuje zamiast tego lokalnie, bo tak jest szybciej. Jeśli chcesz, żeby „Zdalnie” zawsze łączyło się przez konto, na przykład żeby wypróbować to przed wyjściem z domu, wyłącz w Ustawieniach opcję „W domu strumieniuj lokalnie”.</string>
+
+    <!-- ============================== A. Łączenie ============================== -->
+    <string name="faq_q_no_console_found">Skanowanie nie znajduje żadnej konsoli.</string>
+    <string name="faq_a_no_console_found">Konsola pojawia się na dwa sposoby: gdy zostanie znaleziona w tej samej sieci Wi-Fi co telefon albo gdy po zalogowaniu wyświetli się na liście z Twojego konta. Wyszukiwanie w sieci nie przechodzi przez sieć dla gości, drugi router ani VPN, więc najpierw to sprawdź i zostaw konsolę włączoną lub w trybie spoczynku. Jeśli nadal jej nie widać, w kroku „Wybierz konsolę” dotknij „Wpisz adres IP” i podaj adres konsoli. Konsolę z wpisanym adresem trzeba sparować kodem.</string>
+
+    <string name="faq_q_same_network_but_not">Aplikacja pokazuje „Poza tą siecią”, a telefon jest w tej samej sieci Wi-Fi.</string>
+    <string name="faq_a_same_network_but_not">W sieci, która wygląda na jedną, może to mieć kilka przyczyn. Sieć dla gości jest odgrodzona od głównej, nawet na tym samym routerze. Router, który nadaje pasmom 2,4 GHz i 5 GHz różne nazwy, może umieścić oba urządzenia w osobnych podsieciach, a niektóre routery nie pozwalają urządzeniom bezprzewodowym widzieć się nawzajem. Trasę może też przejąć VPN albo aplikacja prywatnego DNS. Uruchom diagnostykę połączenia i sprawdź pozycję „Ta sama sieć co konsola”, która pokazuje oba adresy.</string>
+
+    <string name="faq_q_wake_from_rest">Konsola jest w trybie spoczynku i nie chce się połączyć albo wybudzanie nic nie daje.</string>
+    <string name="faq_a_wake_from_rest">„Rozpocznij strumieniowanie” samo wybudza konsolę z trybu spoczynku i czeka do około 25 sekund, a tryb pada ponawia próby przez około 30 sekund. Konsolę możesz też wybudzić ręcznie w „Ustawienia → Konsole”, opcją „Wybudź konsolę” w menu trybu pada albo widżetem na ekranie głównym. Działa to tylko w tej samej sieci i tylko wtedy, gdy konsola na to pozwala: w jej ustawieniach oszczędzania energii włącz „Pozostań połączony z internetem” i „Włącz uruchamianie konsoli z sieci”.</string>
+
+    <string name="faq_q_console_in_use">Pojawia się komunikat „Konsola jest zajęta”.</string>
+    <string name="faq_a_console_in_use">Konsola prowadzi tylko jedną sesję zdalną naraz, a wciąż korzysta z niej inny telefon, tablet albo komputer. Tryb pada na innym telefonie też się liczy. Zakończ sesję na tamtym urządzeniu albo na samej konsoli i spróbuj ponownie.</string>
+
+    <string name="faq_q_busy_wait_on_switch">Po zmianie trybu albo jakości łączenie trwa dłuższą chwilę.</string>
+    <string name="faq_a_busy_wait_on_switch">Konsola potrzebuje kilku sekund, żeby zwolnić poprzednią sesję. W tym czasie aplikacja po cichu ponawia próbę co 2 sekundy przez maksymalnie 20 sekund i łączy się, gdy tylko konsola będzie gotowa. Komunikat „Konsola jest zajęta” pojawia się dopiero wtedy, gdy konsola jest zajęta także po tym czasie.</string>
+
+    <string name="faq_q_remote_play_off">Pojawia się komunikat „Remote Play jest wyłączone w konsoli”.</string>
+    <string name="faq_a_remote_play_off">Konsola jest włączona, ale odrzuca połączenia zdalne. Na konsoli otwórz „Ustawienia → System → Remote Play”, włącz „Włącz Remote Play” i połącz się ponownie. Ostatni znany stan pokazuje pozycja „Remote Play w konsoli” w diagnostyce połączenia.</string>
+
+    <string name="faq_q_reconnect_three">Czy po zerwaniu strumienia połączenie wraca samo?</string>
+    <string name="faq_a_reconnect_three">Przy strumieniu lokalnym tak. Aplikacja ponawia próbę do trzech razy, z coraz dłuższą przerwą, poddaje się po około 30 sekundach i proponuje diagnostykę połączenia. Połączenie zdalne nie ponawia prób, więc połącz się ponownie z karty konsoli. Aplikacja nie ponawia też prób, gdy konsola jest zajęta, wyłączona, ma wyłączone Remote Play albo wymaga aktualizacji aplikacji, bo kolejna próba nic by nie dała.</string>
+
+    <string name="faq_q_doctor_what">Co sprawdza diagnostyka połączenia?</string>
+    <string name="faq_a_doctor_what">Osiemnaście rzeczy na tym telefonie, na drodze do konsoli, na drodze do internetu i w sieci domowej konsoli: możliwości urządzenia, sieć telefonu, ta sama sieć co konsola, stan konsoli, Remote Play w konsoli, czas odpowiedzi i wahania, szacowana prędkość łącza, aplikacje VPN i filtrujące, zakłócenia Bluetooth, UPnP routera, tłumaczenie adresów sieciowych, publiczny adres IPv4, połączenie z PlayStation Network, konto, ekran zewnętrzny oraz publiczny adres konsoli, UPnP routera konsoli i typ NAT konsoli. Czerwone i żółte pozycje mają podpowiedź, jak to naprawić, a raport można skopiować, udostępnić albo wysłać do nas mailem.</string>
+
+    <string name="faq_q_away_from_home">W domu działa, ale poza domem już nie.</string>
+    <string name="faq_a_away_from_home">Poza domem wybierz „Zdalnie” na karcie konsoli i dotknij „Graj zdalnie”. To funkcja Pro, która łączy się przez Twoje konto, więc konto trzeba dodać przez zalogowanie, a konsolę raz dopasować. Połączenie trwa zwykle od 20 do 40 sekund, a aplikacja sama próbuje UPnP na domowym routerze. Jeśli się nie uda, komunikat podaje przyczynę; najczęstsze opisują kolejne pytania, a darmowym obejściem jest VPN do domu.</string>
+    <string name="faq_a_away_from_home_paid">Poza domem wybierz „Zdalnie” na karcie konsoli i dotknij „Graj zdalnie”. Połączenie idzie przez Twoje konto, więc konto trzeba dodać przez zalogowanie, a konsolę raz dopasować. Połączenie trwa zwykle od 20 do 40 sekund, a aplikacja sama próbuje UPnP na domowym routerze. Jeśli się nie uda, komunikat podaje przyczynę; najczęstsze opisują kolejne pytania, a jednym z obejść jest VPN do domu.</string>
+
+    <string name="faq_q_remote_needs_match">„Zdalnie” wymaga najpierw dopasowania konsoli.</string>
+    <string name="faq_a_remote_needs_match">Połączenie zdalne musi wiedzieć, która konsola z Twojego konta to ta sparowana na tym telefonie. Dotknij karty albo otwórz „Ustawienia → Połączenie zdalne” i raz wybierz ją w sekcji „Konsole na Twoim koncie”. Konsola musi być już sparowana na tym telefonie, a konto musi być dodane przez zalogowanie, a nie przez Online ID.</string>
+
+    <string name="faq_q_remote_failed">Połączenie zdalne się nie udaje. Jakie są najczęstsze przyczyny?</string>
+    <string name="faq_a_remote_failed">Przyczynę podaje komunikat na ekranie. Konsola nie odpowiedziała: zostaw ją włączoną lub w trybie spoczynku, z włączonymi opcjami „Pozostań połączony z internetem” i „Włącz uruchamianie konsoli z sieci” w ustawieniach oszczędzania energii. Sieć nie pozwala na bezpośrednie połączenie: spróbuj innej sieci, włącz w Ustawieniach „Zgadywanie portów dla połączenia zdalnego” albo użyj VPN do domu. Operator dzieli jeden publiczny adres między wielu użytkowników: przekierowanie portów nie pomoże, więc zmień sieć albo użyj VPN. Logowanie wygasło: zaloguj się ponownie na to konto.</string>
+
+    <!-- 2026-10 nowe: proxy dla regionów z utrudnionym dostępem do PSN (Ustawienia → Proxy połączenia z PSN). Clash, v2rayNG, HTTP bez tłumaczenia, numery portów bez zmian -->
+    <string name="faq_q_psn_proxy_drops">PSN się nie łączy albo połączenie zrywa się, gdy tylko włączę proxy?</string>
+    <string name="faq_a_psn_proxy_drops">Tam, gdzie trudno połączyć się z PSN, połączenie zdalne potrzebuje dwóch różnych dróg: strumień gry musi łączyć się bezpośrednio, a logowanie i połączenie z PSN mogą iść przez proxy. Aplikacja proxy w trybie VPN wciąga do swojego tunelu także strumień gry i sesja zostaje przerwana. Przełącz aplikację proxy na proxy dla wybranych aplikacji i dodaj Relaypad do jej listy wykluczeń. Potem otwórz „Ustawienia → Proxy połączenia z PSN” i wybierz „Automatycznie” albo wybierz „Ręcznie” i wpisz lokalny port aplikacji proxy (typ HTTP, host 127.0.0.1; Clash zwykle używa 7890, v2rayNG 10809). Pozycja „Połączenie z PlayStation Network” w diagnostyce połączenia pokaże, czy to działa.</string>
+
+    <string name="faq_q_port_forward_when">Czy muszę ustawiać przekierowanie portów?</string>
+    <string name="faq_a_port_forward_when">Zwykle nie. Połączenie zdalne samo próbuje UPnP, a przekierowanie pomaga tylko wtedy, gdy połączenie blokuje domowy router, a nie gdy operator dzieli jeden adres między wielu użytkowników. Jeśli jednak go potrzebujesz, „Ustawienia → Przekierowanie portów routera” może przekierować porty automatycznie albo wypisać je do ręcznej konfiguracji. Przekierowane porty wystawiają konsolę do internetu, więc bezpieczniejszym wyborem jest VPN do domu.</string>
+
+    <!-- 2026-10 nowe: sekcja „Sieć domowa konsoli” w diagnostyce połączenia. CGNAT, NAT, DMZ, Tailscale bez tłumaczenia -->
+    <string name="faq_q_console_cgnat">Co zrobić, gdy sieć konsoli ma CGNAT albo podwójny NAT?</string>
+    <string name="faq_a_console_cgnat">Otwórz diagnostykę połączenia i zajrzyj do sekcji „Sieć domowa konsoli”. Pomiar odbywa się, gdy telefon jest w sieci Wi-Fi konsoli albo gdy łączysz się zdalnie. Podwójny NAT to dwa routery jeden za drugim, zwykle modem operatora plus twój własny router: przełącz modem w tryb mostu albo włącz w modemie strefę DMZ wskazującą na twój router. CGNAT oznacza, że operator dzieli jeden publiczny adres między wiele domów, więc przekierowanie portów nie pomoże: poproś operatora o publiczny adres IP. W obu przypadkach zadziała też VPN do domu, na przykład Tailscale, bo nie wymaga bezpośredniego połączenia z zewnątrz.</string>
+
+    <string name="faq_q_away_vpn">Czy mogę grać spoza sieci domowej przez VPN?</string>
+    <string name="faq_a_away_vpn">Tak, przez VPN do domu. Postaw stale włączone urządzenie w sieci konsoli i połącz telefon z tą siecią: Tailscale na NAS-ie, Raspberry Pi albo komputerze załatwia to jedną komendą (tailscale up --advertise-routes=twoja.siec.domowa, a potem zatwierdź trasę w panelu administracyjnym), a router z wbudowanym serwerem WireGuard albo OpenVPN działa tak samo. Gdy VPN jest połączony, jak zwykle dotknij „Rozpocznij strumieniowanie” na karcie konsoli: wyszukiwanie w sieci nie przechodzi przez VPN, więc aplikacja próbuje też adresu, który konsola miała w domu. Konsola musi być wcześniej sparowana w domu, a ograniczeniem stanie się prędkość wysyłania domowego łącza.</string>
+
+    <string name="faq_q_multiple_hosts">Czy mogę mieć więcej niż jedną konsolę albo więcej niż jedno konto?</string>
+    <string name="faq_a_multiple_hosts">Jedno i drugie, i nic to nie kosztuje. Każda sparowana konsola zostaje na liście, a każdą można powiązać z innym kontem w Ustawienia, Konsole. Samymi kontami zarządza się w Ustawienia, Konta.</string>
+
+    <string name="faq_q_restore_lost_keys">Po przejściu na nowy telefon konsole zniknęły albo się nie łączą.</string>
+    <string name="faq_a_restore_lost_keys">Konsole, konta i klucze parowania nie trafiają do kopii zapasowej w chmurze, więc na nowym telefonie konfigurujesz wszystko od nowa: dodaj konto i raz sparuj każdą konsolę. Jeśli przeniesienie danych z telefonu na telefon zabrało listę konsol, klucze i tak zostają na starym telefonie, bo są z nim związane: otwórz „Ustawienia → Konsole”, wybierz konsolę i dotknij „Sparuj ponownie”. Konto dodane przez zalogowanie może też poprosić o ponowne zalogowanie.</string>
+
+    <!-- ============================== B. Konfiguracja i logowanie ============================== -->
+    <string name="faq_q_account_id_why">Po co aplikacji Account ID?</string>
+    <string name="faq_a_account_id_why">Konsola paruje się tylko z urządzeniem, które podaje, do jakiego konta należy, więc Account ID jest częścią samego parowania. To 12-znakowy identyfikator powiązany z Twoim kontem, a nie hasło. Konfiguracja prosi o niego na początku, a kolejne konta dodasz później w „Ustawienia → Konta”. Konto dodane przez zalogowanie pozwala też wyświetlić konsole na Twoim koncie, skonfigurować je bez kodu i korzystać z połączenia zdalnego.</string>
+
+    <string name="faq_q_login_paths">Jakie są sposoby dodania konta?</string>
+    <string name="faq_a_login_paths">Krok „Pobierz Account ID” ma dwie grupy. Zalecane logowanie obejmuje „Zaloguj się w aplikacji”, gdzie hasło wpisujesz na oficjalnej stronie, oraz „Zaloguj się w przeglądarce”, które działa z kluczami dostępu i menedżerami haseł. „Tylko konfiguracja lokalna” nie wymaga logowania: otwórz „Zaawansowane”, wybierz „Wpisz Account ID” i wpisz 12-znakowy identyfikator z innego telefonu, na którym ta aplikacja jest już zalogowana. Bez logowania nadal sparujesz konsolę i zagrasz w domu, ale nie skonfigurujesz jej bez kodu ani nie użyjesz połączenia zdalnego.</string>
+
+    <string name="faq_q_passkey_login">Moje konto używa klucza dostępu. Jak się zalogować?</string>
+    <string name="faq_a_passkey_login">Wybierz „Zaloguj się w przeglądarce”. Klucze dostępu nie działają na stronie logowania w aplikacji, ale w przeglądarce działają normalnie, a adres zostanie pobrany automatycznie po powrocie do aplikacji.</string>
+
+    <string name="faq_q_browser_paste">Co zrobić po zalogowaniu w przeglądarce?</string>
+    <string name="faq_a_browser_paste">Po zakończeniu logowania przeglądarka trafia na pustą stronę. Tak ma być. Skopiuj cały adres z paska adresu i wróć do aplikacji, gdzie zostanie pobrany automatycznie. Jeśli nic się nie dzieje, wklej go w pole poniżej i upewnij się, że skopiowany adres zawiera wszystko po code=.</string>
+
+    <string name="faq_q_embedded_login_blank">Strona logowania w aplikacji jest pusta albo się nie wczytuje.</string>
+    <string name="faq_a_embedded_login_blank">Niektóre sieci i telefony blokują tę stronę wewnątrz aplikacji. Aplikacja wykrywa, gdy strona pozostaje pusta albo nie działa, podaje przyczynę i proponuje „Spróbuj ponownie” oraz „Użyj zamiast tego przeglądarki”. Logowanie w przeglądarce daje ten sam wynik, więc przejdź na nie, jeśli ponowna próba nie pomaga. Weryfikacja dwuetapowa odbywa się na samej stronie logowania.</string>
+
+    <string name="faq_q_sign_in_code_expired">Pojawia się komunikat, że kod logowania wygasł.</string>
+    <string name="faq_a_sign_in_code_expired">Kod w adresie jest ważny tylko przez krótki czas. Otwórz ponownie stronę logowania, zaloguj się i od razu wróć do aplikacji. W przeglądarce dotknij „Otwórz stronę logowania ponownie” i skopiuj nowy adres.</string>
+
+    <string name="faq_q_local_setup_limits">Czy mogę skonfigurować aplikację bez logowania?</string>
+    <string name="faq_a_local_setup_limits">Tak, przez „Tylko konfiguracja lokalna”. Otwórz „Zaawansowane”, wybierz „Wpisz Account ID” i wpisz 12-znakowy identyfikator widoczny w „Ustawienia → Konta” na innym telefonie, na którym ta aplikacja jest zalogowana. To wystarczy, by sparować konsolę i grać w sieci domowej, ale konfiguracja bez kodu, konsole na Twoim koncie i połączenie zdalne wymagają zalogowanego konta. Jeśli nie masz innego zalogowanego telefonu, użyj zamiast tego „Zaloguj się w aplikacji” lub „Zaloguj się w przeglądarce”.</string>
+
+    <string name="faq_q_account_relogin">Przy moim koncie widnieje „Logowanie wygasło”.</string>
+    <string name="faq_a_account_relogin">Dotknij „Zaloguj się ponownie” obok niego w „Ustawienia → Konta”; logowanie otworzy się w ten sam sposób co poprzednio. Logowanie służy tylko do połączenia zdalnego, konfiguracji bez kodu i wyświetlania konsol na Twoim koncie, więc już sparowane konsole i tak dalej działają w domu.</string>
+
+    <string name="faq_q_pin_vs_no_pin">Wybrać „Parowanie kodem” czy „Konfiguracja bez kodu”?</string>
+    <string name="faq_a_pin_vs_no_pin">„Parowanie kodem” trwa kilka sekund, ale musisz być przy konsoli, a telefon musi być w tej samej sieci. „Konfiguracja bez kodu” działa z dowolnego miejsca, nawet gdy konsola jest w trybie spoczynku, i trwa około 30 sekund. Wymaga konsoli 5. generacji zalogowanej na to samo konto, konta dodanego przez zalogowanie, włączonego Remote Play i najnowszego oprogramowania systemowego. Tak czy inaczej konsola działa potem tak samo.</string>
+
+    <string name="faq_q_pair_failed">Parowanie się nie udało albo kod parowania wygasł.</string>
+    <string name="faq_a_pair_failed">Kod parowania jest ważny 300 sekund i można go użyć tylko raz. Nowy pobierz na konsoli w „Ustawienia → System → Remote Play → Powiąż urządzenie” albo, na konsoli 4. generacji, w „Ustawienia → Ustawienia połączenia Remote Play → Dodaj urządzenie”, i wpisz go od razu. „Kod dostępu konsoli (opcjonalnie)” to inny numer, czterocyfrowy kod ustawiony na samej konsoli, i zostaje pusty, dopóki konsola o niego nie poprosi. Na konsoli 5. generacji możesz też dotknąć „Wybierz inny sposób” i spróbować „Konfiguracja bez kodu”.</string>
+
+    <string name="faq_q_no_pin_failed">„Konfiguracja bez kodu” kończy się niepowodzeniem.</string>
+    <string name="faq_a_no_pin_failed">Komunikat podaje przyczynę: konsoli nie ma na Twoim koncie albo nie jest główną konsolą konta, Remote Play jest wyłączone, konsola nie odpowiedziała, dwie konsole mają tę samą nazwę, sieć nie pozwala na bezpośrednie połączenie albo logowanie wygasło. Usuń przyczynę i spróbuj ponownie bez kodu albo dotknij „Wybierz inny sposób” i sparuj konsolę kodem przy samej konsoli; wtedy telefon musi być w tej samej sieci.</string>
+
+    <string name="faq_q_remove_account">Co się stanie, gdy usunę konto?</string>
+    <string name="faq_a_remove_account">Zapomina je tylko ten telefon, razem z zalogowaniem. Powiązane z nim konsole nadal działają w domu, ale nie mają konta, dopóki nie wybierzesz go w „Ustawienia → Konsole”, wybierając konsolę i „Konto konsoli”. Ani na konsoli, ani na samym koncie nic się nie zmienia.</string>
+
+    <string name="faq_q_login_privacy">Czy widzicie moje hasło?</string>
+    <string name="faq_a_login_privacy">Nie. Hasło wpisujesz na oficjalnej stronie logowania, a ta aplikacja nie ma własnego serwera, więc nic, co tam wpiszesz, nie przechodzi przez nas. Aplikacja przechowuje na tym telefonie Account ID, Online ID i tokeny logowania, a tokeny i klucze parowania są zaszyfrowane magazynem kluczy Androida. Wyszukiwanie Online ID przechodzi przez publiczną usługę.</string>
+
+    <!-- ============================== C. Strumieniowanie i obraz ============================== -->
+    <string name="faq_q_hud_panel_where">Gdzie są elementy sterowania podczas strumieniowania?</string>
+    <string name="faq_a_hud_panel_where">Górny pasek znika po kilku sekundach. Dotknij pustego miejsca na obrazie, aby go przywrócić: ikona suwaków otwiera panel podręczny, a „Przytrzymaj, aby wyjść” kończy strumień. Panel podręczny otworzysz też, przytrzymując puste miejsce na obrazie.</string>
+
+    <string name="faq_q_free_720p">Co obejmuje wersja darmowa?</string>
+    <string name="faq_a_free_720p">Strumieniowanie w sieci domowej w jakości do 720p i 30 fps z H.264, bez limitu czasu i bez reklam. Limit jest nakładany przy każdym rozpoczęciu sesji. Tryb pada jest w całości darmowy, bez żadnych ograniczeń. Strumieniowanie na Android TV wymaga Pro.</string>
+
+    <string name="faq_q_pro_quality">Jak włączyć 1080p i 60 fps?</string>
+    <string name="faq_a_pro_quality">Oba wymagają Pro, czyli jednorazowego zakupu. Wybierz je w „Ustawienia → Jakość obrazu”: otworzy się strona zakupu, a po powrocie wybór zostanie zastosowany. Możesz je też wybrać w sekcji „Jakość obrazu” w panelu podręcznym podczas strumieniowania; po zakupie z tego miejsca wybierz ustawienie jeszcze raz i dotknij „Połącz ponownie, aby zastosować”.</string>
+    <string name="faq_a_pro_quality_paid">Wybierz je w „Ustawienia → Jakość obrazu”. Możesz je też wybrać w sekcji „Jakość obrazu” w panelu podręcznym podczas strumieniowania, a potem dotknąć „Połącz ponownie, aby zastosować”. Telefon musi za tym nadążyć, więc jeśli obraz zacina się przy 1080p, warto uruchomić diagnostykę połączenia.</string>
+
+    <string name="faq_q_change_quality_mid_stream">Czy mogę zmienić rozdzielczość albo liczbę klatek podczas strumieniowania?</string>
+    <string name="faq_a_change_quality_mid_stream">Tak. Otwórz panel podręczny, wybierz ustawienie w sekcji „Jakość obrazu” i dotknij „Połącz ponownie, aby zastosować”; obraz zatrzyma się na kilka sekund. Połączenia zdalnego nie da się przełączyć w trakcie strumienia, więc wybór zadziała przy następnym połączeniu. Kodek, bitrate i dekoder są w „Ustawienia → Jakość obrazu”.</string>
+
+    <string name="faq_q_aspect_modes">Czym różnią się „Dopasuj do ekranu”, „Rozciągnij na cały ekran” i „Powiększ na cały ekran”?</string>
+    <string name="faq_a_aspect_modes">„Dopasuj do ekranu” zachowuje proporcje i zostawia czarne pasy. „Rozciągnij na cały ekran” wypełnia ekran i lekko zniekształca obraz. „Powiększ na cały ekran” wypełnia ekran, ucinając krawędzie, i to zwykły wybór na wysokim ekranie telefonu. Zmienisz to w „Ustawienia → Skalowanie” albo w sekcji „Skalowanie” w panelu podręcznym.</string>
+
+    <string name="faq_q_split_layout">Na tablecie lub składanym telefonie pad ekranowy zasłania obraz.</string>
+    <string name="faq_a_split_layout">Otwórz panel podręczny i ustaw „Układ” na „Podział”: obraz i pad ekranowy zostaną rozmieszczone osobno, więc jedno nie zasłania drugiego. „Auto” robi to już samo, gdy ekran jest w pionie albo składany telefon jest do połowy otwarty. Te opcje pojawiają się tylko na tabletach i składanych telefonach i są darmowe.</string>
+
+    <string name="faq_q_screen_dim">Obraz jest ciemniejszy, niż powinien.</string>
+    <string name="faq_a_screen_dim">To „Przyciemnienie ekranu” w panelu podręcznym. Przyciemnia obraz, żeby przyciski na ekranie były lepiej widoczne; ustaw suwak na minimum, aby je wyłączyć. To coś innego niż „Krycie nakładki”, które przygasza same przyciski.</string>
+
+    <string name="faq_q_stutter">Obraz się zacina albo gubi klatki.</string>
+    <string name="faq_a_stutter">Prawie zawsze winne jest łącze bezprzewodowe, a nie telefon. Połącz się z siecią 5 GHz tego samego routera, podejdź bliżej niego, a konsolę podłącz kablem, jeśli to możliwe. Uruchom diagnostykę połączenia i sprawdź czas odpowiedzi oraz szacowaną prędkość łącza: powyżej 30 ms albo poniżej 15 Mbps obraz się nie utrzyma. Podczas strumieniowania od razu pomaga obniżenie rozdzielczości albo liczby klatek w panelu podręcznym.</string>
+
+    <string name="faq_q_picture_glitch_fix">Obraz się rozsypuje albo zamarza, a dźwięk gra dalej.</string>
+    <string name="faq_a_picture_glitch_fix">Otwórz panel podręczny i w sekcji „Akcje” dotknij „Napraw obraz”: aplikacja poprosi konsolę o nowy obraz. Jeśli to się powtarza, obniż rozdzielczość i uruchom diagnostykę połączenia.</string>
+
+    <string name="faq_q_perf_overlay_numbers">Co oznaczają liczby na nakładce wydajności?</string>
+    <string name="faq_a_perf_overlay_numbers">Opóźnienie to suma czasu odpowiedzi i czasu, jaki ten telefon poświęca na zdekodowanie i wyświetlenie klatki, więc jest to szacunek, który pomija konsolę i Twój ekran. Poniżej 60 ms jest zielone, a powyżej 100 ms czerwone. Jeśli bitrate jest dużo niższy od ustawionego, hamuje go sieć; jeśli bitrate jest w porządku, ale dekodowanie trwa długo, wąskim gardłem jest telefon. Styl „Kompaktowy” albo „Szczegółowy” wybierzesz w panelu podręcznym. Nakładka wydajności należy do Pro.</string>
+    <string name="faq_a_perf_overlay_numbers_paid">Opóźnienie to suma czasu odpowiedzi i czasu, jaki ten telefon poświęca na zdekodowanie i wyświetlenie klatki, więc jest to szacunek, który pomija konsolę i Twój ekran. Poniżej 60 ms jest zielone, a powyżej 100 ms czerwone. Jeśli bitrate jest dużo niższy od ustawionego, hamuje go sieć; jeśli bitrate jest w porządku, ale dekodowanie trwa długo, wąskim gardłem jest telefon. Styl „Kompaktowy” albo „Szczegółowy” wybierzesz w panelu podręcznym.</string>
+
+    <string name="faq_q_hevc_hdr_unavailable">Nie da się wybrać HEVC ani HDR albo strumień używa zamiast nich H.264.</string>
+    <string name="faq_a_hevc_hdr_unavailable">Oba należą do Pro. HEVC wymaga też dekodera tego formatu w telefonie, a HDR ekranu, który go obsługuje; strona jakości podaje, dlaczego dana opcja jest niedostępna. Jeśli przy starcie strumienia telefon nie potrafi zdekodować formatu, strumień sam przełączy się na H.264 albo SDR i Cię o tym poinformuje.</string>
+    <string name="faq_a_hevc_hdr_unavailable_paid">HEVC wymaga dekodera tego formatu w telefonie, a HDR ekranu, który go obsługuje; strona jakości podaje, dlaczego dana opcja jest niedostępna. Jeśli przy starcie strumienia telefon nie potrafi zdekodować formatu, strumień sam przełączy się na H.264 albo SDR i Cię o tym poinformuje.</string>
+
+    <string name="faq_q_ps4_hevc">Czy HEVC lub HDR działa z PS4?</string>
+    <string name="faq_a_ps4_hevc">Nie. Każde PS4, także Slim i Pro, wysyła wyłącznie H.264; HEVC i HDR to funkcje PS5. Ustawienie kodeka dotyczy wszystkich Twoich konsol: na PS5 jest używane bez zmian, a strumień do PS4 sam przełącza się na H.264 i o tym informuje. Możesz więc zostawić HEVC włączone, jeśli masz też PS5.</string>
+
+    <string name="faq_q_pip">Czy strumień może działać dalej, gdy przełączę się do innej aplikacji?</string>
+    <string name="faq_a_pip">Tak, z Pro. Gdy wyjdziesz z aplikacji podczas strumieniowania, obraz zmniejszy się do małego okienka, które nadal działa. Dotknij go, aby wrócić do pełnego ekranu bez ponownego łączenia, albo zamknij je, aby zakończyć strumień. Okienko nie włącza się, gdy obraz jest na telewizorze, a wyłączysz je w „Ustawienia → Obraz w obrazie”.</string>
+    <string name="faq_a_pip_paid">Tak. Gdy wyjdziesz z aplikacji podczas strumieniowania, obraz zmniejszy się do małego okienka, które nadal działa. Dotknij go, aby wrócić do pełnego ekranu bez ponownego łączenia, albo zamknij je, aby zakończyć strumień. Okienko nie włącza się, gdy obraz jest na telewizorze, a wyłączysz je w „Ustawienia → Obraz w obrazie”.</string>
+
+    <string name="faq_q_mobile_data">Ile danych zużywa strumieniowanie?</string>
+    <string name="faq_a_mobile_data">To zależy od rozdzielczości: do około 1 GB na godzinę przy 360p, 2,7 GB przy 540p, 4,5 GB przy 720p i 6,8 GB przy 1080p, a przy ręcznym bitrate więcej. W praktyce zużycie jest często niższe. Na danych komórkowych aplikacja domyślnie używa 720p i 30 fps, zarówno przy strumieniowaniu przez VPN do domu, jak i w trybie „Zdalnie”. Aby zachować własną jakość, wyłącz „Ustawienia → Dane komórkowe”.</string>
+
+    <!-- Ekran zewnętrzny (13): obraz na telewizorze, kontroler na telefonie -->
+    <string name="faq_q_external_display">Czy mogę wyświetlić obraz na telewizorze?</string>
+    <string name="faq_a_external_display">Tak. Podczas strumieniowania podłącz telefon do telewizora kablem USB-C na HDMI albo uruchom przesyłanie obrazu z ustawień systemu. Telewizor pokazuje wtedy samą grę, a telefon staje się kontrolerem. To część Pro; bez niego telewizor nadal powiela cały ekran telefonu, razem z przyciskami ekranowymi. Na telewizorze nic się nie instaluje i nigdzie się tam nie logujesz, więc telewizor w hotelu albo u znajomych nadaje się bez problemu.</string>
+    <string name="faq_a_external_display_paid">Tak. Podczas strumieniowania podłącz telefon do telewizora kablem USB-C na HDMI albo uruchom przesyłanie obrazu z ustawień systemu. Telewizor pokazuje wtedy samą grę, a telefon staje się kontrolerem. Na telewizorze nic się nie instaluje i nigdzie się tam nie logujesz, więc telewizor w hotelu albo u znajomych nadaje się bez problemu.</string>
+
+    <string name="faq_q_external_lag">Obraz na telewizorze wydaje się opóźniony</string>
+    <string name="faq_a_external_lag">Najpierw przełącz telewizor w tryb gry. W zwykłych trybach obrazu większość telewizorów dokłada od 60 do 120 ms opóźnienia; w trybie gry zostaje 10 do 30 ms i nic innego, co możesz zmienić, nawet się do tego nie zbliża. Dalej jest kabel, który wygrywa z przesyłaniem bezprzewodowym, bo bezprzewodowe musi zakodować obraz drugi raz i dokłada kolejne 100 ms lub więcej. Na końcu jest samo strumieniowanie, szybsze w dobrej sieci i znacznie szybsze w domu niż przez internet.</string>
+
+    <string name="faq_q_external_not_working">Kabel jest wpięty, a nic się nie dzieje</string>
+    <string name="faq_a_external_not_working">Nie każdy telefon potrafi wysyłać obraz przez gniazdo USB-C. Modele z najwyższej półki zwykle tak, telefony ze średniej półki często nie, a wcześniej nie da się tego sprawdzić. Uruchom diagnostykę połączenia z wpiętym kablem: pozycja „Ekran zewnętrzny” mówi, czy system w ogóle widzi telewizor. Jeśli nie, powodem jest telefon albo przejściówka, a obejściem jest bezprzewodowe przesyłanie obrazu z ustawień systemu.</string>
+
+    <string name="faq_q_external_power">Czy mogę ładować telefon, gdy kabel HDMI jest podłączony?</string>
+    <string name="faq_a_external_power">Tylko z przejściówką, która ma własne wejście zasilania. Gniazdo USB-C zajmuje sygnał wideo, a strumieniowanie razem z dekodowaniem szybko zjada baterię, więc na dłuższe sesje warto mieć hub USB-C z HDMI i ładowaniem przelotowym.</string>
+
+    <string name="faq_q_external_hotel_tv">Telewizor w moim pokoju hotelowym nie działa</string>
+    <string name="faq_a_external_hotel_tv">W części hotelowych telewizorów gniazda HDMI są wyłączone albo schowane za obudową i aplikacja nic na to nie poradzi. Jeśli telewizor ma gniazdo, do którego da się dostać, kabel działa jak przy każdym innym telewizorze. Jeśli nie, strumieniowanie normalnie leci dalej na telefonie.</string>
+
+    <string name="faq_q_external_hdcp">Czy zabezpieczenie przed kopiowaniem wygasi obraz?</string>
+    <string name="faq_a_external_hdcp">Nie. Aplikacja dekoduje zwykły strumień wideo, a nie chronione treści, więc telewizor pokazuje go przez HDMI normalnie. Nie pojawi się czarny ekran, jaki niektóre aplikacje wideo dają na ekranie zewnętrznym.</string>
+
+    <!-- ============================== D. Kontrolery ============================== -->
+    <string name="faq_q_virtual_pad_layout">Czy mogę przesuwać przyciski na ekranie?</string>
+    <string name="faq_a_virtual_pad_layout">Tak, i jest to darmowe. Otwórz „Ustawienia → Układy pada”, aby zobaczyć wszystkie układy oraz zmienić nazwę własnych albo je usunąć; dotknij układu, aby przeciągać, skalować, przygaszać albo ukrywać dowolny element sterowania. „Gotowe układy” oferują na start Standard, Compact, Remote, Fighting i Racing, a „Eksportuj JSON” i „Importuj JSON” przenoszą układ na inny telefon przez schowek. Na telefonach edytujesz układy poziome; tablety mają dodatkowo kartę „Pionowo” z układami używanymi w widoku podzielonym.</string>
+
+    <string name="faq_q_custom_layout_in_stream">Czy mogę używać własnego układu podczas strumieniowania?</string>
+    <string name="faq_a_custom_layout_in_stream">Tak. W panelu podręcznym, w sekcji „Układ”, dotknij „Własny” i wybierz jeden ze swoich układów poziomych. „Kompaktowy” i „Standardowy” to wbudowane opcje, zaprojektowane tak, żeby jak najmniej zasłaniać obraz. Jeśli wybrany układ zostanie usunięty, strumieniowanie wraca do układu „Kompaktowy”. Edycja wbudowanego układu zapisuje Twoją wersję jako kopię, więc oryginał pozostaje dostępny.</string>
+
+    <string name="faq_q_pad_in_stream">Podczas strumieniowania pada ekranowego nie widać albo jest ledwo widoczny.</string>
+    <string name="faq_a_pad_in_stream">Sprawdź „Pad” w panelu podręcznym: „Auto” ukrywa pad, gdy podłączony jest fizyczny kontroler, „Ukryty” ukrywa go zawsze, a „Zawsze” trzyma go na ekranie. „Tryb minimalny” też go ukrywa. Strumień zaczyna się z układem „Kompaktowy”, który ma mniejsze i bledsze przyciski, więc jeśli trudno je dostrzec, przełącz „Układ” na „Standardowy” albo zwiększ „Krycie nakładki”.</string>
+
+    <string name="faq_q_stick_dpad_toggle">Jak przełączać między drążkiem a krzyżakiem w układzie „Kompaktowy”?</string>
+    <string name="faq_a_stick_dpad_toggle">Dotknij małej zakładki przy dolnej krawędzi okrągłego elementu sterowania. Przełącza ona między drążkiem a krzyżakiem, a lewa i prawa strona przełączają się osobno.</string>
+
+    <string name="faq_q_touchpad_onscreen">Jak działa touchpad na ekranie?</string>
+    <string name="faq_a_touchpad_onscreen">Przesuwaj po nim jednym lub dwoma palcami, aby wysyłać dotknięcia, a szybko go stuknij, aby kliknąć touchpad. Przytrzymywanie kliknięcia nie jest obsługiwane.</string>
+
+    <string name="faq_q_physical_gamepad">Czy można używać fizycznego kontrolera?</string>
+    <string name="faq_a_physical_gamepad">Tak. Każdy kontroler, który Android rozpozna przez Bluetooth lub USB, jest przekazywany dalej, z domyślnym mapowaniem dobranym według producenta. W trybie pada pad ekranowy pozostaje dostępny obok niego. Podczas strumieniowania aplikacja raz zapyta, czy pokazywać też pad ekranowy, a później zmienisz to w sekcji „Pad” w panelu podręcznym. Kilka kontrolerów i pad ekranowy liczą się na konsoli jako jeden kontroler.</string>
+
+    <string name="faq_q_remap_buttons">Przyciski mojego kontrolera są w złych miejscach.</string>
+    <string name="faq_a_remap_buttons">Podłącz kontroler, otwórz „Ustawienia → Mapowanie przycisków” i wybierz go. Dotknij akcji i naciśnij wybrany klawisz; drążki można odwrócić, a „Test na żywo” pokazuje, co wysyła każdy klawisz. Dotknij „Zapisz”, aby zachować zmiany. Mapowanie jest zapisywane dla modelu kontrolera, więc dwa kontrolery tego samego modelu je współdzielą, a „Resetuj” przywraca ustawienia domyślne.</string>
+
+    <string name="faq_q_missing_ps_button">Mój kontroler nie ma przycisku PS ani touchpada albo nic one nie robią.</string>
+    <string name="faq_a_missing_ps_button">Większość kontrolerów dostaje kombinacje: Select i Start razem działają jak przycisk PS, a Select i L3 jak kliknięcie touchpada. Kontroler, który ma już przycisk PS, dostaje tylko kombinację touchpada. Kombinacji nie da się zmienić, ale w „Ustawienia → Mapowanie przycisków” możesz zamiast tego przypisać PS, Touchpad albo MIC do dowolnego pojedynczego klawisza. Pełny zestaw klawiszy ma też standardowy układ ekranowy.</string>
+
+    <string name="faq_q_console_controller_phone">Czy kontroler stworzony do konsoli działa na telefonie w pełni?</string>
+    <string name="faq_a_console_controller_phone">Przez Bluetooth przekazywane są jego przyciski i drążki, ale nie gesty na touchpadzie, czujnik ruchu ani mikrofon. Gdy podłączysz go przez USB podczas strumieniowania, dotknij „Zezwól” w panelu podręcznym, aby dostać adaptacyjne spusty, pasek świetlny i wibracje kontrolera, za darmo dla wszystkich. Jeśli pojawi się „Dostęp przez USB zablokowany”, kontroler zajmuje inny sterownik na telefonie, więc połącz go zamiast tego przez Bluetooth.</string>
+
+    <string name="faq_q_vibration">Jak działają wibracje i „Wibracje przycisków”?</string>
+    <string name="faq_a_vibration">Wibracje z gry trafiają do fizycznego kontrolera, jeśli ma silniczki, a w przeciwnym razie do telefonu. Krótkie drgnięcie przy naciskaniu klawiszy na ekranie to „Wibracje przycisków” w sekcji „Wejście” menu trybu pada: każde dotknięcie przełącza na kolejny poziom, od wyłączonych do 3, a wybrany poziom zostaje zapamiętany.</string>
+
+    <string name="faq_q_mic_gyro">Gdzie są mikrofon i czujniki ruchu?</string>
+    <string name="faq_a_mic_gyro">W trybie pada oba są w sekcji „Wejście” w menu. Czujniki ruchu przesyłają żyroskop i akcelerometr telefonu i przy każdym połączeniu startują wyłączone. Mikrofon najpierw prosi o uprawnienie; potem dotknięcie przełącza go między „Aktywny” a „Wyciszony”. Podczas strumieniowania czujników ruchu nie ma, a mikrofon to klawisz MIC na padzie ekranowym. Oba są darmowe.</string>
+
+    <string name="faq_q_quick_actions">Jak uśpić konsolę albo przejść do jej ekranu głównego?</string>
+    <string name="faq_a_quick_actions">W trybie pada sekcja „Akcje” w menu ma „Wybudź konsolę”, „Uśpij konsolę”, „Ekran główny konsoli” i „Zablokuj ekran”, który ignoruje dotyk, dopóki go nie odblokujesz. Działa też przycisk PS na padzie ekranowym.</string>
+
+    <string name="faq_q_remote_layout">Czy mogę sterować aplikacjami wideo na konsoli?</string>
+    <string name="faq_a_remote_layout">Tak. W trybie pada włącz „Układ pilota” w sekcji „Układ” w menu, aby dostać duże klawisze do aplikacji multimedialnych. Wyłącz go ponownie, aby wybrać inny układ.</string>
+
+    <!-- ============================== D1. 直播（docs/28 §4.7、L10）==============================
+         答案逐題對過程式碼（2026-11-16）：畫面用詞照 feature/live 的 strings.xml（Go live、Live mode、
+         Status／Scene／Audio／Chat 分頁、Show my camera、Mic on stream、Hide、BRB 等），設定路徑照 app 的
+         settings_row_live_destinations。功能名稱暫定（docs/28 §14 #1），答案裡盡量少重複。
+         還沒真機驗證的行為（隊友語音進不進直播、主機內建直播能不能並用）寫成不承諾的說法；熄屏直播這一版沒開放。
+         平台名不翻譯（Twitch、YouTube、Kick、TikTok LIVE、Restream 等）。
+         收費相關三題依 FaqLiveOffer 放（FaqContent.live）：live_watermark 人人都有，關浮水印收費時用 _pro 那一版答案；
+         live_pro_trial 只給新用戶（進階功能收費）；live_early_access 只給 live_paid_since 之前裝的早期用戶。 -->
+    <string name="faq_q_live_what_needed">Czego potrzebuję, żeby nadawać na żywo?</string>
+    <string name="faq_a_live_what_needed">Własnej konsoli, już skonfigurowanej w tej aplikacji, i konta na platformie, na której chcesz nadawać. Bez komputera i bez karty przechwytywania. Dotknij „Nadawaj na żywo” na karcie konsoli i przejdź przez kroki: sposób gry, wybór platformy, połączenie z platformą i ostatnie sprawdzenie. Jeśli już grasz, otwórz panel podręczny i dotknij tam „Nadawaj na żywo”. Podczas transmisji dotknij znaczka w rogu, aby otworzyć panel transmisji.</string>
+
+    <string name="faq_q_live_platforms">Na jakie platformy mogę nadawać?</string>
+    <string name="faq_a_live_platforms">Twitch, YouTube i Kick, a także TikTok LIVE, Facebook, Instagram, X, Rumble, Telegram, Bilibili, Huya, Douyu, TwitCasting, niconico, SOOP, CHZZK i VK Video Live. Usługi multistreamingu, takie jak Restream i Castr, przekazują jedną transmisję na wiele kolejnych platform, a „Własny serwer” przyjmuje dowolny adres RTMP lub RTMPS. Platformy oznaczone jako „Wymagania” pozwalają nadawać tylko niektórym kontom; wybierz jedną, aby zobaczyć, czego wymaga.</string>
+
+    <string name="faq_q_live_no_pc_quality">Czy to naprawdę działa bez komputera i karty przechwytywania? Jak to wygląda?</string>
+    <string name="faq_a_live_no_pc_quality">Tak. Telefon robi obie rzeczy: odbiera grę z konsoli, dodaje to, co nałożysz, i wysyła wynik na platformę. Punktem wyjścia jest obraz z Remote Play, maksymalnie 1080p bez HDR i już raz skompresowany przez konsolę, więc karta przechwytywania da ostrzejszy obraz. Najlepszy efekt uzyskasz, strumieniując konsolę w 1080p przez domowe Wi-Fi. Jeśli strumień z konsoli używa HDR w chwili rozpoczęcia transmisji, kolory w transmisji mogą wyglądać na wyblakłe, więc wyłącz HDR w „Ustawienia → Jakość obrazu” i połącz się ponownie.</string>
+
+    <string name="faq_q_live_capture_mode">Czym jest tryb transmisji i gdzie podłączyć kontroler?</string>
+    <string name="faq_a_live_capture_mode">Służy do gry na telewizorze, podczas gdy telefon prowadzi transmisję, jak karta przechwytywania. W pierwszym kroku wybierz „Na telewizorze”. Telefon pokazuje wtedy to, co widzą widzowie, bez pada ekranowego i bez dźwięku gry, bo ten odtwarza telewizor. Połącz kontroler z telefonem przez Bluetooth lub USB, przy czym USB jest najstabilniejsze, i graj, patrząc na telewizor. Kontroler połączony bezpośrednio z konsolą nie może grać w tym samym czasie: konsola traktuje go jako innego użytkownika i oba ciągle przejmują sterowanie od siebie nawzajem. Słuchawki albo odsunięcie telefonu od głośników telewizora sprawią, że dźwięk z telewizora nie trafi do mikrofonu.</string>
+
+    <string name="faq_q_live_stream_key">Skąd wziąć adres URL serwera i klucz strumienia?</string>
+    <string name="faq_a_live_stream_key">Po wybraniu platformy w kroku połączenia znajdziesz „Gdzie znaleźć klucz strumienia”: dotknij „Pokaż kroki”, aby zobaczyć instrukcję dla tej platformy, albo przycisku pod nimi, aby otworzyć jej stronę. Skopiuj klucz strumienia, a jeśli platforma go podaje, także adres URL serwera. Gdy w schowku jest adres lub klucz, aplikacja zaproponuje jego użycie i rozdzieli pełny adres na dwa pola. W przypadku Twitcha i YouTube może zamiast tego pojawić się przycisk „Zaloguj się przez”, a wtedy klucz zostanie pobrany automatycznie. Klucze są przechowywane w postaci zaszyfrowanej na tym telefonie; zmienisz je lub usuniesz w „Ustawienia → Miejsca docelowe”.</string>
+
+    <string name="faq_q_live_key_rejected">Pojawia się komunikat, że platforma odrzuciła klucz strumienia.</string>
+    <string name="faq_a_live_key_rejected">Klucz może być źle wpisany, nieaktualny albo zastąpiony nowszym, albo konto nie może jeszcze nadawać. Skopiuj świeży klucz z platformy i wklej go w „Ustawienia → Miejsca docelowe → Zmień klucz”. Jeśli klucz jest prawidłowy, sprawdź wymagania platformy: Twitch pokazuje klucz dopiero po włączeniu uwierzytelniania dwuskładnikowego, kanał YouTube musi być zweryfikowany, a za pierwszym razem może to potrwać do 24 godzin, a TikTok i Facebook mają progi liczby obserwujących. Jeśli platforma zakończy transmisję, która już trwała, ten sam klucz może nadawać gdzie indziej.</string>
+
+    <string name="faq_q_live_tiktok_key">TikTok nie chce dać mi klucza strumienia. Co teraz?</string>
+    <string name="faq_a_live_tiktok_key">TikTok decyduje, które konta go dostają: musisz mieć co najmniej 18 lat i zwykle co najmniej 1000 obserwujących, a nawet wtedy nie ma gwarancji. Gdy konto ma już tę możliwość, klucz znajdziesz na komputerze w LIVE Center TikToka po ustawieniu tytułu i kategorii. TikTok zwykle daje nowy klucz do każdej transmisji, więc aplikacja prosi o wklejenie nowego przy każdym rozpoczęciu nadawania; tak samo działają Instagram, Bilibili i Douyu. Instagram wymaga też 1000 obserwujących na koncie publicznym, a Bilibili 5000 obserwujących i weryfikacji tożsamości.</string>
+
+    <string name="faq_q_live_mic_voice">Czy widzowie słyszą mój mikrofon i moich współgraczy?</string>
+    <string name="faq_a_live_mic_voice">Mikrofon trafia do transmisji tylko wtedy, gdy go włączysz, przyciskiem „Mikrofon” u góry panelu transmisji albo opcją „Mikrofon w transmisji” na karcie „Dźwięk”; na starcie jest wyłączony. To coś innego niż czat głosowy z konsolą, czyli klawisz MIC na padzie ekranowym, więc możesz mówić do widzów, do współgraczy, do jednych i drugich albo do nikogo. Współgracze są w transmisji tylko wtedy, gdy konsola miesza ich głosy z dźwiękiem gry, który wysyła do tego telefonu: to, co słyszysz z telefonu podczas zwykłego strumieniowania, słyszą też widzowie.</string>
+
+    <string name="faq_q_live_viewers_see">Czy widzowie zobaczą moje powiadomienia albo przyciski na ekranie?</string>
+    <string name="faq_a_live_viewers_see">Nie. Transmisja składa się z obrazu i dźwięku gry wysyłanych przez konsolę oraz, jeśli są włączone, z Twojej kamery, plansz sceny i małego znaku w rogu. Pad ekranowy, panel podręczny, panel transmisji i jego znaczek, powiadomienia ani nic innego z telefonu nigdy do niej nie trafiają. Aby na chwilę zasłonić grę, na przykład podczas wpisywania hasła na konsoli, dotknij „Ukryj” u góry panelu transmisji: obraz i dźwięk gry zostaną zastąpione planszą, dopóki nie dotkniesz ponownie.</string>
+
+    <string name="faq_q_live_camera">Jak dodać kamerę?</string>
+    <string name="faq_a_live_camera">Otwórz panel transmisji i na karcie „Scena” w sekcji „Kamera” włącz „Pokaż moją kamerę”. Wybierz układ z miejscem na nią, na przykład „Kamera w rogu” albo „Pasek boczny”; „Pełny ekran” go nie ma. Przeciągnij ramkę, aby przesunąć kamerę, a przyciągnie się do najbliższego rogu; na tej samej karcie znajdziesz kamerę przednią lub tylną, lustro, kształt, ramkę i rozmiar. Przy pierwszym użyciu aplikacja poprosi o dostęp do kamery, a jeśli odmówisz, cała reszta nadal działa.</string>
+
+    <string name="faq_q_live_vertical">Jak nadawać w pionie?</string>
+    <string name="faq_a_live_vertical">W ostatnim kroku przed rozpoczęciem transmisji ustaw „Format” na „Pionowo 9:16”. Pionowe układy na karcie „Scena” to „Na środku”, z grą pośrodku na rozmytym tle, „Jeden pod drugim”, z grą u góry i miejscem na kamerę pod spodem, oraz „Wypełnij”, gdzie gra jest przycięta tak, by wypełnić ekran. Gdy wybierzesz platformę oglądaną w pionie, np. TikTok lub Instagram, aplikacja w miarę możliwości sama przełączy się na pion.</string>
+
+    <string name="faq_q_live_two_platforms">Czy mogę nadawać na dwie platformy naraz?</string>
+    <string name="faq_a_live_two_platforms">Tak. Ta sama transmisja może trafić na dwie platformy, a dodatkowo możesz wysłać kopię w drugim formacie na trzecią, na przykład poziomą na Twitchu i YouTubie oraz pionową na TikToku. Skonfigurujesz to w sekcji „Nadawaj też na” w ostatnim kroku przed rozpoczęciem transmisji. Każdy strumień jest wysyłany z telefonu, więc każdy potrzebuje własnej części szybkości wysyłania, a drugi format dodatkowo obciąża telefon. Jeśli jedno miejsce docelowe przestanie działać, pozostałe nadal nadają. Aby dotrzeć na więcej platform, nadawaj raz przez usługę multistreamingu, taką jak Restream, i połącz platformy tam.</string>
+
+    <string name="faq_q_live_stutter">Transmisja się zacina albo ciągle zrywa.</string>
+    <string name="faq_a_live_stutter">Najczęściej winna jest szybkość wysyłania, bo transmisja wychodzi przez to samo Wi-Fi, którym przychodzi gra. Gdy wysyłanie nie nadąża, aplikacja najpierw obniża bitrate, potem liczbę klatek, i podnosi je z powrotem, gdy sytuacja się poprawi; rozdzielczości w trakcie transmisji nie zmienia. Jeśli połączenie zostanie zerwane, aplikacja sama połączy się ponownie, a nagrywanie trwa dalej. Nadawaj przez domowe Wi-Fi, najlepiej 5 GHz i blisko routera, przed rozpoczęciem wybierz niższą jakość i sprawdzaj na karcie „Status” w panelu transmisji, co się dzieje. Dane komórkowe i gra poza domem działają, ale obraz na tym cierpi.</string>
+
+    <string name="faq_q_live_phone_hot">Telefon nagrzewa się podczas transmisji.</string>
+    <string name="faq_a_live_phone_hot">Jednoczesne odbieranie gry, składanie transmisji i jej kodowanie to dla telefonu ciężka praca. Gdy się nagrzewa, aplikacja sama stopniowo odpuszcza: najpierw liczbę klatek, potem kamerę do 15 fps, potem wyłącza kamerę, a następnie drugą transmisję, jeśli jest, a karta „Status” mówi dlaczego. Rozdzielczość w trakcie transmisji się nie zmienia, więc jeśli telefon ciągle się przegrzewa, następnym razem zacznij od 720p30. Wyjmij telefon z etui i połóż go w przewiewnym miejscu; w trybie transmisji pomaga też „Wygaszacz ekranu”.</string>
+
+    <string name="faq_q_live_screen_off">Czy mogę wyłączyć ekran albo przełączyć się na inną aplikację podczas transmisji?</string>
+    <string name="faq_a_live_screen_off">Nie. Transmisja działa na stronie strumienia. Gdy w ustawieniach jest włączony „Obraz w obrazie”, wyjście z aplikacji zmniejsza grę do małego okienka, a transmisja trwa dalej. Jeśli strony strumienia nie ma na ekranie dłużej niż około 15 sekund, na przykład za inną aplikacją albo przy wyłączonym ekranie, transmisja się zatrzymuje, a wyjście ze strony strumienia od razu ją kończy. W trybie transmisji „Wygaszacz ekranu” zaciemnia i przygasza ekran, a transmisja trwa dalej; dotknij w dowolnym miejscu, aby go wybudzić.</string>
+
+    <string name="faq_q_live_console_drop">Co się stanie, gdy konsola rozłączy się podczas transmisji?</string>
+    <string name="faq_a_live_console_drop">Transmisja trwa dalej, a widzowie widzą planszę „Zaraz wracam”. Gdy połączenie z konsolą wróci, gra pojawi się sama; po około 3 minutach bez połączenia transmisja się kończy. Dotyczy to tylko sytuacji, gdy połączenie zerwie się samo: zakończenie sesji samodzielnie kończy też transmisję. Planszę możesz też pokazać samodzielnie przyciskiem „BRB” u góry panelu transmisji.</string>
+
+    <string name="faq_q_live_blocked_card">Widzowie widzą planszę z informacją, że tego fragmentu nie można pokazać na streamie.</string>
+    <string name="faq_a_live_blocked_card">Niektóre gry i ekrany konsoli nie pozwalają na zdalne wyświetlanie, więc konsola przestaje wysyłać ich obraz. Zamiast czarnego lub zamrożonego obrazu widzowie dostają tę planszę, a gra wraca sama, gdy tylko konsola znowu zacznie ją wysyłać. Żadne ustawienie tego nie zmienia; zależy to od gry.</string>
+
+    <string name="faq_q_live_recordings">Gdzie są zapisywane nagrania?</string>
+    <string name="faq_a_live_recordings">W ostatnim kroku przed rozpoczęciem transmisji włącz „Zapisz też wideo na tym telefonie” albo wybierz „Tylko nagrywaj, bez transmisji”. Na Androidzie 10 i nowszym gotowe wideo trafia do Movies/Relaypad, więc pojawia się w galerii i menedżerze plików. W starszych wersjach zostaje we własnym folderze aplikacji, Android/data/com.relaypad.remoteplay.app/files/Movies, i jest usuwane po odinstalowaniu aplikacji. Podsumowanie po transmisji ma przyciski „Otwórz” i „Udostępnij” dla wideo.</string>
+
+    <!-- 人人都有這一題。關浮水印不收費（live_watermark_paid 關著）時用這一版：任何人都能關，答案不提 Pro -->
+    <string name="faq_q_live_watermark">Czy mogę przesunąć albo wyłączyć znak w rogu transmisji?</string>
+    <string name="faq_a_live_watermark">Tak. Na karcie „Scena” w panelu transmisji sekcja „Znak wodny” ma opcję „Pokaż znak wodny” i wybór rogu.</string>
+    <!-- 關浮水印收費時（live_watermark_paid 預設開）用這一版。早期用戶也看得到，所以不提試用。預設角落照 LiveSettings.watermarkCorner -->
+    <string name="faq_a_live_watermark_pro">Przesunąć można, ale wyłączenie wymaga Pro. Każda transmisja, od pierwszej, ma mały znak Relaypad w rogu. Na karcie „Scena” w panelu transmisji, w sekcji „Znak wodny”, wybierzesz dowolny z czterech rogów; domyślnie jest to „Prawy górny”. Z Pro wyłączysz w tym samym miejscu „Pokaż znak wodny”.</string>
+
+    <!-- 只給新用戶（進階功能收費）。清單不在這裡重寫，指到購買區 faq_q_pro_contents 的題目原文，兩邊不會講得不一樣 -->
+    <string name="faq_q_live_pro_trial">Co obejmują próbne transmisje Pro i co dzieje się potem?</string>
+    <string name="faq_a_live_pro_trial">Podczas pierwszych transmisji możesz korzystać z okna kamery, formatu pionowego 9:16, drugiej platformy i natychmiastowej powtórki, a panel transmisji pokazuje, ile próbnych transmisji zostało; transmisja krótsza niż 5 minut się nie liczy. Okres próbny nie obejmuje wyłączenia znaku wodnego w rogu. Potem możesz dalej nadawać za darmo i bez limitu czasu, na jedną platformę do 1080p60, z nagrywaniem; reszta wymaga Pro i jest opisana w pytaniu „Co daje Pro?”. Kamera, układ i inne ustawienia zostają zachowane, więc po zakupie Pro od razu wrócą.</string>
+
+    <!-- 只給早期用戶（live_paid_since 有設、這支手機在那之前就裝了，FaqLiveOffer.earlyAccess）。
+         比的是首次安裝時間：換新手機或解除安裝重裝才算新安裝，清除資料不算 -->
+    <string name="faq_q_live_early_access">Czy potrzebuję Pro do kamery, formatu pionowego albo drugiej platformy?</string>
+    <string name="faq_a_live_early_access">Nie. Relaypad został zainstalowany na tym telefonie, zanim te funkcje zaczęły wymagać Pro, więc okno kamery, format pionowy 9:16, druga platforma i natychmiastowa powtórka są tu darmowe i nie ma próbnych transmisji do wykorzystania. Instalacja na nowym telefonie albo odinstalowanie i ponowna instalacja liczą się jako nowa instalacja.</string>
+
+    <string name="faq_q_live_console_broadcast">Czy mogę jednocześnie używać wbudowanej funkcji transmisji konsoli?</string>
+    <string name="faq_a_live_console_broadcast">Zwykle nie: konsola na ogół nie transmituje, gdy trwa sesja Remote Play, a ta aplikacja nigdy nie korzysta z tej funkcji. Nie jest ona jednak potrzebna, bo telefon nadaje sam, i to na więcej platform, niż oferuje konsola.</string>
+
+    <!-- ============================== D2. AI 副駕駛（docs/23/06 §3.11）============================== -->
+    <string name="faq_q_copilot_cost">Czy drugi pilot AI coś kosztuje?</string>
+    <string name="faq_a_copilot_cost">Nie u nas. Działa na twoim własnym kluczu API: nie mamy do niego dostępu i nic nie doliczamy, a dostawca rozlicza cię bezpośrednio za to, czego używasz. Sekcja „Poradniki do gier” w „Ustawienia → Drugi pilot AI” pokazuje przybliżony koszt jednego poradnika u wybranego dostawcy, a sekcja „Użycie” szacuje wydatki w tym miesiącu, łącznie z liczbą wyszukiwań w sieci.</string>
+
+    <string name="faq_q_copilot_privacy">Dokąd trafia obraz z mojego ekranu?</string>
+    <string name="faq_a_copilot_privacy">Tylko wtedy, gdy o to poprosisz: temat poradnika, nazwa gry i, jeśli ją dołączysz, pomniejszona klatka strumienia trafiają prosto do dostawcy, którego ustawisz, a on wykonuje wyszukiwania w sieci. Po drodze nie ma naszego serwera i nie prowadzimy żadnych logów; poradniki są zapisywane tylko na tym telefonie. Twój klucz jest przechowywany w postaci zaszyfrowanej na tym telefonie, a bez klucza nic nigdzie nie jest wysyłane.</string>
+
+    <string name="faq_q_copilot_guide">Skąd się biorą poradniki do gier?</string>
+    <string name="faq_a_copilot_guide">Gdy szukasz poradnika, ustawiony przez ciebie model sam przeszukuje sieć: Anthropic, Google, OpenAI i DeepSeek wykonują wyszukiwania po swojej stronie. Model czyta wyniki i pisze poradnik krok po kroku w twoim języku, ze źródłami podanymi pod spodem. Poradniki są zapisywane tylko na tym telefonie, więc ponowne otwarcie nic nie kosztuje.</string>
+
+    <string name="faq_q_copilot_guide_nosearch">Dlaczego mój poradnik ma dopisek „Bez wyszukiwania w sieci”?</string>
+    <string name="faq_a_copilot_guide_nosearch">Tylko Anthropic, Google, DeepSeek i oficjalny endpoint OpenAI potrafią szukać w sieci. Własny lub zewnętrzny endpoint zgodny z OpenAI, np. OpenRouter albo Ollama, odpowiada na podstawie wiedzy samego modelu, która w przypadku nowszych gier może być nieaktualna. Jeśli chcesz poradników z wyszukiwaniem, wybierz kartę Anthropic, Google lub DeepSeek albo wpisz oficjalny endpoint OpenAI na karcie „Zgodne z OpenAI”.</string>
+
+    <string name="faq_q_copilot_guide_cost">Ile kosztuje jeden poradnik?</string>
+    <string name="faq_a_copilot_guide_cost">Anthropic i OpenAI doliczają do tokenów około jednego centa amerykańskiego za każde wyszukiwanie w sieci, więc poradnik kosztuje mniej więcej od 8 do 15 centów. Google daje w pakiecie tysiące darmowych wyszukiwań miesięcznie. DeepSeek liczy tylko za tokeny, sporo poniżej centa. „Głębokość wyszukiwania” w ustawieniach ogranicza liczbę wyszukiwań, a „Użycie” pokazuje szacunek na ten miesiąc.</string>
+
+    <string name="faq_q_copilot_get_key">Jak zdobyć klucz API?</string>
+    <string name="faq_a_copilot_get_key">Anthropic: utwórz go w sekcji API keys w Anthropic Console. Google: dotknij Get API key w Google AI Studio. DeepSeek: utwórz go w sekcji API keys na platformie DeepSeek. „Zgodne z OpenAI”: użyj klucza z panelu swojego dostawcy, np. OpenAI lub OpenRouter; dla Ollamy na własnym komputerze wpisz jej adres jako „Bazowy URL”, jako klucz wpisz cokolwiek i wybierz model, który rozumie obrazy. Karty Anthropic, Google i DeepSeek w „Ustawienia → Drugi pilot AI” mają link „Uzyskaj klucz”.</string>
+
+    <string name="faq_q_copilot_wrong">Dlaczego poradnik zawiera błędy?</string>
+    <string name="faq_a_copilot_wrong">Źródła mogą być nieaktualne albo dotyczyć innej wersji lub platformy; jeśli źródła podają wersję, poradnik też ją podaje. Dopytaj, podając rozdział, nazwę bossa albo swój build, a poradnik zostanie napisany od nowa. Jeśli brakuje nazwy gry albo jest błędna, popraw ją w panelu przed wyszukiwaniem albo wypróbuj inny model w ustawieniach.</string>
+
+    <string name="faq_q_copilot_voice">Jak zmienić polecenia głosowe?</string>
+    <string name="faq_a_copilot_voice">Jest 8 wbudowanych poleceń, np. „Otwórz mapę”, „Pauza” i „Zrzut ekranu”. Otwórz „Ustawienia → Drugi pilot AI → Polecenia głosowe” i dotknij polecenia, aby zmienić naciskany przycisk albo dodać własne zwroty; wszystko, co nie jest poleceniem, trafia do panelu poradnika jako temat albo pytanie uzupełniające. Na telefonach bez usługi rozpoznawania mowy albo bez uprawnienia do mikrofonu wpisuj tekst w panelu.</string>
+
+    <string name="faq_q_copilot_region">Drugi pilot AI nie może połączyć się z dostawcą?</string>
+    <string name="faq_a_copilot_region">Zapytania AI nie idą przez „Proxy połączenia z PSN” w aplikacji, tylko przez własne połączenie telefonu. Jeśli tam, gdzie jesteś, nie da się połączyć z Anthropic, Google ani DeepSeek, przełącz na innego dostawcę albo na „Zgodne z OpenAI” i wpisz endpoint, z którym możesz się połączyć, albo Ollamę na własnym komputerze. „Testuj połączenie” na tej samej stronie pokaże, czy to działa.</string>
+
+    <string name="faq_q_copilot_off">Jak wyłączyć drugiego pilota AI?</string>
+    <string name="faq_a_copilot_off">Wyłącz „Używaj drugiego pilota AI” w „Ustawienia → Drugi pilot AI”. Przytrzymanie obrazu strumienia znów otworzy wtedy panel podręczny, a przyciski AI znikną z górnego paska. Aby usunąć też klucz, dotknij „Wyczyść” obok niego; zaszyfrowana kopia zostanie od razu usunięta.</string>
+
+    <string name="faq_q_copilot_accessibility">Czy mogę z tego korzystać, jeśli słabo widzę ekran?</string>
+    <string name="faq_a_copilot_accessibility">Tak. „Opisz ekran” w panelu podręcznym albo powiedzenie „Przeczytaj mi to” do przycisku głosowego najpierw podaje to, co najważniejsze, a potem czyta tekst z ekranu. Poradniki w panelu działają z TalkBack, a każdy krok można odhaczyć. Gdy TalkBack jest włączony, opisy ekranu na pasku napisów czyta TalkBack; bez niego włącz „Czytaj odpowiedzi na głos” w ustawieniach.</string>
+
+    <!-- ============================== E. Zakupy i zwroty ============================== -->
+    <string name="faq_q_controller_free">Czy trzeba płacić za używanie telefonu jako kontrolera?</string>
+    <string name="faq_a_controller_free">Nie. Tryb pada jest w całości darmowy, bez limitu czasu i bez reklam: pad ekranowy, edytor układu, fizyczne kontrolery, mapowanie przycisków, wibracje, czujniki ruchu, touchpad, mikrofon, wybudzanie i usypianie konsoli oraz dowolna liczba konsol i kont. Nic w trybie pada nie prosi o zakup.</string>
+
+    <string name="faq_q_pro_not_subscription">Czy Pro to subskrypcja?</string>
+    <string name="faq_a_pro_not_subscription">Pro to obecnie jednorazowy zakup powiązany z Twoim kontem Google. Płacisz raz za funkcje Pro dostępne w chwili zakupu, bez opłat za każdą transmisję, a kwota to cena widoczna w oknie płatności Google Play. Jeśli zakup zostanie zwrócony, Pro zostanie usunięte przy najbliższym sprawdzeniu w Google Play.</string>
+
+    <string name="faq_q_pro_contents">Co daje Pro?</string>
+    <string name="faq_a_pro_contents">Pro rozszerza nadawanie na żywo o: okno kamery i układy, które robią na nie miejsce, pionowe układy 9:16, dwie platformy naraz plus kopię w drugim formacie na trzecią, natychmiastową powtórkę ostatnich 30 sekund oraz wyłączenie znaku wodnego w rogu. Podczas pierwszych transmisji możesz wypróbować to wszystko poza wyłączeniem znaku wodnego. Cała reszta jest darmowa: pełny tryb pada, strumieniowanie do 1080p i 60 fps z HEVC i HDR, gra spoza sieci domowej, Android TV, obraz w obrazie, diagnostyka połączenia i nadawanie na jedną platformę do 1080p60 bez limitu czasu, razem z ręcznym bitrate i nagrywaniem.</string>
+    <!-- 早期用戶（進階功能免費、只賣關浮水印）用這一版。不提試用 -->
+    <string name="faq_a_pro_contents_watermark">Na tym telefonie Pro dodaje jedno: wyłączenie znaku wodnego w rogu transmisji. Wszystkie funkcje transmisji, w tym kamera, format pionowy, dwie platformy i natychmiastowa powtórka, są tu już darmowe, podobnie jak tryb pada, strumieniowanie do 1080p i 60 fps, gra spoza sieci domowej i Android TV.</string>
+
+    <string name="faq_q_pro_restore">Po zmianie telefonu Pro zniknęło.</string>
+    <string name="faq_a_pro_restore">Zakupy idą za kontem Google, nie za telefonem. Po uruchomieniu aplikacja sprawdza zakup w Google Play i sama odblokowuje Pro, o ile Google Play na tym telefonie korzysta z konta użytego do zakupu. Jeśli tak się nie stanie, otwórz „Ustawienia → Przejdź na Pro” i dotknij „Przywróć zakup”. Jeśli nie da się połączyć z Google Play, aplikacja od razu o tym poinformuje; sprawdź wtedy połączenie i czy Google Play jest zalogowane, a potem spróbuj ponownie.</string>
+
+    <string name="faq_q_purchase_pending_failed">Zakup jest opłacony, a Pro nadal nie jest odblokowane.</string>
+    <string name="faq_a_purchase_pending_failed">Niektóre metody płatności, na przykład gotówką w sklepie, pozostają w toku, dopóki płatność nie zostanie rozliczona. Pro odblokuje się, gdy tylko Google Play to potwierdzi: od razu, jeśli aplikacja jest otwarta, albo przy następnym uruchomieniu. Jeśli zakup się nie udał, sprawdź metodę płatności w Google Play i spróbuj ponownie później.</string>
+    <string name="faq_q_legacy_paid_locked">Aplikacja pochodzi jeszcze z czasów, gdy była płatna, a teraz część funkcji jest zablokowana.</string>
+    <string name="faq_a_legacy_paid_locked">Wszystko, co masz, zostaje Twoje. Zwykle zdarza się to po wyczyszczeniu danych aplikacji albo po ponownej instalacji na nowym telefonie, bo zeruje się wtedy data instalacji, po której aplikacja Cię rozpoznaje. Napisz do nas i dołącz numer zamówienia z potwierdzenia Google Play za samą aplikację, a odeślemy kod promocyjny, który znowu wszystko odblokuje.</string>
+
+    <string name="faq_q_refund">Jak uzyskać zwrot pieniędzy?</string>
+    <string name="faq_a_refund">W ciągu 48 godzin od zakupu poproś o zwrot samodzielnie w historii zamówień w Google Play; to najszybsza droga. Później napisz do nas w ciągu 7 dni od zakupu, a zwrócimy pieniądze bez pytania o powód. Dołącz numer zamówienia z potwierdzenia Google Play, żebyśmy mogli znaleźć zakup.</string>
+    <string name="faq_q_paid_not_subscription">Czy to subskrypcja?</string>
+    <string name="faq_a_paid_not_subscription">Nie. Kupujesz aplikację raz w Google Play i to wszystko: bez subskrypcji, bez zakupów w aplikacji, bez reklam i bez funkcji, która później poprosi o drugą płatność. Zakup jest przypisany do konta Google, nie do telefonu.</string>
+    <string name="faq_q_paid_promo_forever">Mam aplikację z darmowej promocji. Czy funkcje zostaną później zablokowane?</string>
+    <string name="faq_a_paid_promo_forever">Nie. Instalacja w czasie promocji liczy się jako zakup aplikacji w tej cenie, więc zostaje Twoja na stałe, ze wszystkimi funkcjami. Nie zmienia się to po zakończeniu promocji, a na tym samym koncie Google możesz ją bezpłatnie zainstalować ponownie na nowym telefonie.</string>
+    <string name="faq_q_paid_reinstall">Jak zainstalować ją na nowym telefonie?</string>
+    <string name="faq_a_paid_reinstall">Otwórz stronę aplikacji w Google Play na tym samym koncie Google, z którego pochodzi zakup — zamiast ceny zobaczysz „Zainstaluj”. Konsole nie przenoszą się, więc sparuj każdą z nich na nowym telefonie od nowa; klucze parowania zostają na telefonie, na którym powstały.</string>
+    <string name="faq_q_paid_included">Co obejmuje zakup?</string>
+    <string name="faq_a_paid_included">Wszystko, od pierwszego uruchomienia: strumieniowanie 1080p i 60 fps, ręczny bitrate, HEVC i HDR, wyostrzanie FSR i nakładka wydajności, gra spoza sieci domowej, strumieniowanie na Android TV, obraz w obrazie oraz gra na telewizorze z telefonem jako kontrolerem. Tryb pada, diagnostyka połączenia, widżet „Skrót do konsoli” i dowolna liczba konsol oraz kont też są na miejscu.</string>
+    <string name="faq_q_paid_bought_before_sale">Cena spadła zaraz po moim zakupie.</string>
+    <string name="faq_a_paid_bought_before_sale">Napisz do nas. W ciągu 48 godzin od zakupu najszybciej będzie poprosić o zwrot samodzielnie w historii zamówień w Google Play i kupić ponownie w cenie promocyjnej. Później napisz do nas z numerem zamówienia z potwierdzenia Google Play, a zwrócimy różnicę.</string>
+
+    <!-- ============================== F. Więcej ============================== -->
+    <string name="faq_q_widget">Czy mogę wybudzić konsolę z ekranu głównego?</string>
+    <string name="faq_a_widget">Tak. Dodaj widżet „Skrót do konsoli” z listy widżetów launchera i wybierz konsolę. „Wybudź” wysyła sygnał wybudzający bez otwierania aplikacji. „Połącz” otwiera tryb pada, jeśli widżet ostatnio znalazł konsolę w Twojej sieci, a w przeciwnym razie otwiera aplikację. Oba działają tylko w tej samej sieci, a widżet jest darmowy.</string>
+
+    <string name="faq_q_android_tv">Czy jest wersja na Android TV?</string>
+    <string name="faq_a_android_tv">Tak, tę samą aplikację można zainstalować na Android TV i Google TV. Strumieniowanie na telewizorze jest częścią Pro, a zakup zrobiony na telefonie na tym samym koncie Google odblokowuje je także na telewizorze. Do gry telewizor potrzebuje kontrolera Bluetooth lub USB; pilot służy tylko do poruszania się po menu. Podczas strumieniowania naciśnij OK albo Menu na pilocie lub przytrzymaj jednocześnie L1, R1, L3 i R3 na kontrolerze, aby otworzyć panel podręczny.</string>
+    <string name="faq_a_android_tv_paid">Tak, tę samą aplikację można zainstalować na Android TV i Google TV. Otwórz Google Play na telewizorze na tym samym koncie Google, z którego pochodzi zakup, a zainstaluje się bez dodatkowych opłat. Do gry telewizor potrzebuje kontrolera Bluetooth lub USB; pilot służy tylko do poruszania się po menu. Podczas strumieniowania naciśnij OK albo Menu na pilocie lub przytrzymaj jednocześnie L1, R1, L3 i R3 na kontrolerze, aby otworzyć panel podręczny.</string>
+    <!-- 免費下載版用（17 D10 起 TV 串流免費）：上面 _paid 那條講「用買的帳號裝」，只對付費下載版成立 -->
+    <string name="faq_a_android_tv_free">Tak, tę samą aplikację można zainstalować na Android TV i Google TV, a strumieniowanie na telewizorze jest darmowe. Do gry telewizor potrzebuje kontrolera Bluetooth lub USB; pilot służy tylko do poruszania się po menu. Podczas strumieniowania naciśnij OK albo Menu na pilocie lub przytrzymaj jednocześnie L1, R1, L3 i R3 na kontrolerze, aby otworzyć panel podręczny.</string>
+
+    <string name="faq_q_tv_pairing">Jak sparować konsolę na telewizorze?</string>
+    <string name="faq_a_tv_pairing">Wybierz „Dodaj konsolę” na ekranie głównym telewizora i wskaż model konsoli. W kroku konta otwórz tę aplikację na telefonie, przejdź do „Ustawienia → Konta”, skopiuj widoczne tam Account ID i wpisz je na telewizorze; ma 12 znaków i zwykle kończy się na =. Następnie wybierz konsolę i wpisz kod parowania z konsoli za pomocą klawiatury na ekranie telewizora. Na telewizorze konsolę można sparować tylko kodem.</string>
+
+    <string name="faq_q_version_mismatch">Pojawia się komunikat, że system konsoli został zaktualizowany i trzeba czekać.</string>
+    <string name="faq_a_version_mismatch">Aktualizacja systemu konsoli zmieniła wersję protokołu Remote Play, którym konsola się posługuje, i po stronie telefonu nie da się tego obejść. Rozwiązaniem jest aktualizacja aplikacji, którą traktujemy jako pilną. Jeśli minęło już kilka dni, napisz do nas i podaj wersję oprogramowania systemowego konsoli.</string>
+
+    <string name="faq_q_language">Czy mogę zmienić język aplikacji?</string>
+    <string name="faq_a_language">Aplikacja używa języka telefonu i obsługuje 19 języków. Na Androidzie 13 i nowszym możesz wybrać język tylko dla tej aplikacji w ustawieniach systemu, w „Aplikacje → Relaypad → Język”. W starszych wersjach zmień język telefonu.</string>
+
+    <string name="faq_q_privacy_data">Jakie dane zbiera ta aplikacja?</string>
+    <string name="faq_a_privacy_data">Anonimowe zdarzenia użycia, dzięki którym widzimy, które ekrany się psują, oraz ustawienia zdalne, które włączają lub wyłączają funkcje. Zdarzenia nigdy nie niosą Twojego Account ID, adresu IP ani nazwy konsoli, a między Tobą a konsolą nie ma żadnego naszego serwera. „Statystyki użycia” wyłączysz w „Ustawienia → Prywatność”; ustawienia zdalne są pobierane nadal.</string>
+
+    <string name="faq_q_feedback">Jak zgłosić problem albo coś zaproponować?</string>
+    <string name="faq_a_feedback">Użyj „Wyślij opinię” w „Ustawienia → O aplikacji”, przycisku na dole tej strony albo „Napisz do nas” w diagnostyce połączenia. Wiadomość ma z góry wypełniony model telefonu, wersje systemu i aplikacji, język, najnowsze podsumowanie diagnostyki połączenia i stan Pro, czyli to, czego potrzebujemy, żeby zestawić zgłoszenie z tym, co widzimy. Opisz tylko swoje kroki i to, co się stało.</string>
+    <string name="faq_a_feedback_paid">Użyj „Wyślij opinię” w „Ustawienia → O aplikacji”, przycisku na dole tej strony albo „Napisz do nas” w diagnostyce połączenia. Wiadomość ma z góry wypełniony model telefonu, wersje systemu i aplikacji, język i najnowsze podsumowanie diagnostyki połączenia, czyli to, czego potrzebujemy, żeby zestawić zgłoszenie z tym, co widzimy. Opisz tylko swoje kroki i to, co się stało.</string>
+
+</resources>

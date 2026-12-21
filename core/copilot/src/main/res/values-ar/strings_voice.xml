@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 語音指令關鍵詞（docs/23/06 §3.8）。名稱與順序跟 values/strings_voice.xml 一致。不加變音符號；常見的有無 hamza 寫法都列。 -->
+<resources>
+    <string-array name="voice_cmd_map">
+        <item>افتح الخريطة</item>
+        <item>اعرض الخريطة</item>
+        <item>وريني الخريطة</item>
+        <item>الخريطة</item>
+        <item>خريطة</item>
+    </string-array>
+    <string-array name="voice_cmd_pause">
+        <item>إيقاف مؤقت</item>
+        <item>ايقاف مؤقت</item>
+        <item>أوقف اللعبة</item>
+        <item>وقف اللعبة</item>
+        <item>توقف</item>
+        <item>وقف</item>
+    </string-array>
+    <string-array name="voice_cmd_screenshot">
+        <item>لقطة شاشة</item>
+        <item>خذ لقطة شاشة</item>
+        <item>صور الشاشة</item>
+        <item>سكرين شوت</item>
+        <item>لقطة</item>
+    </string-array>
+    <string-array name="voice_cmd_share">
+        <item>مشاركة</item>
+        <item>شارك</item>
+        <item>شارك هذا</item>
+        <item>زر الإنشاء</item>
+        <item>زر create</item>
+    </string-array>
+    <string-array name="voice_cmd_home">
+        <item>الشاشة الرئيسية</item>
+        <item>ارجع للرئيسية</item>
+        <item>الرئيسية</item>
+        <item>زر ps</item>
+        <item>زر بي اس</item>
+        <item>زر بلايستيشن</item>
+    </string-array>
+    <string-array name="voice_cmd_touchpad">
+        <item>لوحة اللمس</item>
+        <item>اضغط لوحة اللمس</item>
+        <item>اضغط على لوحة اللمس</item>
+        <item>انقر على لوحة اللمس</item>
+        <item>تاتش باد</item>
+    </string-array>
+    <string-array name="voice_cmd_mic">
+        <item>كتم الصوت</item>
+        <item>كتم</item>
+        <item>إلغاء الكتم</item>
+        <item>الغاء الكتم</item>
+        <item>الميكروفون</item>
+        <item>المايك</item>
+    </string-array>
+    <string-array name="voice_cmd_describe">
+        <item>صف الشاشة</item>
+        <item>اقرأ الشاشة</item>
+        <item>ماذا على الشاشة</item>
+        <item>شو في الشاشة</item>
+        <item>اقرأ لي</item>
+        <item>صف</item>
+    </string-array>
+</resources>

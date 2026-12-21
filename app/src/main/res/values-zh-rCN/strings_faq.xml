@@ -1,0 +1,430 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  FAQ 页（简体中文）。原文见 values/strings_faq.xml，key 顺序必须与原文一致。
+  答案里的功能名与设置路径一律沿用本 locale 既有 UI 字符串的写法
+  （settings_row_*、hosts_wizard_*、doctor_check_*、controller_*、stream_*）。
+-->
+<resources>
+
+    <!-- ============================== 页面框架 ============================== -->
+    <string name="faq_title">常见问题</string>
+    <string name="faq_intro">最常被问到的问题，以及对应的处理办法。点一题展开。</string>
+    <string name="faq_footer_title">还是没解决？</string>
+    <string name="faq_footer_body">给我们写信，说明一下发生了什么。邮件会自动附上机型、app 版本与最近一次连接诊断摘要，我们可以直接着手排查。</string>
+
+    <!-- 入口：首页顶栏与设置 → 关于 -->
+    <string name="home_faq">常见问题</string>
+    <string name="settings_faq">常见问题</string>
+    <string name="settings_faq_desc">玩法、连接、设置、串流、手柄与 Pro</string>
+    <string name="settings_faq_desc_paid">玩法、连接、设置、串流与手柄</string>
+
+    <!-- 行动按钮 -->
+    <string name="faq_action_settings">打开设置</string>
+    <string name="faq_action_email">给我们写信</string>
+
+    <!-- ============================== 分区 ============================== -->
+    <string name="faq_section_modes">玩法</string>
+    <string name="faq_section_connection">连接</string>
+    <string name="faq_section_login">设置与登录</string>
+    <string name="faq_section_quality">串流与画面</string>
+    <string name="faq_section_gamepad">手柄</string>
+    <!-- 與設定頁分區 settings_section_live 同名 -->
+    <string name="faq_section_live">直播</string>
+    <string name="faq_section_copilot">AI 副驾驶</string>
+    <string name="faq_section_purchase">付费与退款</string>
+    <string name="faq_section_purchase_paid">购买与退款</string>
+    <string name="faq_section_other">其他</string>
+
+    <!-- ============================== 0. 玩法 ============================== -->
+    <string name="faq_q_home_card_modes">主机卡片上的“串流”“远程”“手柄”有什么区别？</string>
+    <string name="faq_a_home_card_modes">“串流”通过家里的网络把主机画面搬到这部手机上，免费；主机在待机的话会先把它唤醒。“远程”做的是同一件事，但通过已登录的账号从任何地方连回去，属于 Pro。“手柄”把手机变成没有画面的手柄，适合看着电视玩，同样免费。主机卡片会记住每台主机上次选的玩法。</string>
+    <string name="faq_a_home_card_modes_paid">“串流”通过家里的网络把主机画面搬到这部手机上，主机在待机的话会先把它唤醒。“远程”做的是同一件事，但通过已登录的账号从任何地方连回去。“手柄”把手机变成没有画面的手柄，适合看着电视玩。主机卡片会记住每台主机上次选的玩法。</string>
+
+    <string name="faq_q_pad_mode_what">为什么手柄模式没有画面？</string>
+    <string name="faq_a_pad_mode_what">手柄模式只把操作发给主机，游戏画面看电视。手机和主机要在同一个网络上；主机在待机的话会先唤醒，并持续重试约 30 秒。想在手机上看画面，打开菜单点“切换到串流”。</string>
+
+    <string name="faq_q_extra_controller">手机能不能当第二个手柄，和接在主机上的手柄一起用？</string>
+    <string name="faq_a_extra_controller">不能。手机是以设置时那个账号的 Remote Play 手柄身份连上主机的，它会取代你手上的手柄，而不是多加一个。直接连在主机上的手柄无法同时操作：主机会让它换成另一个用户（比如访客），两个手柄接着就会互相抢控制权。手机适合在手边没有手柄时顶上，而不是用来多加一位玩家。</string>
+
+    <string name="faq_q_stream_switched_to_remote">点了“开始串流”，主机卡片却切到了“远程”。</string>
+    <string name="faq_a_stream_switched_to_remote">app 会先在当前网络上找几秒主机。找不到时，主机卡片会切到“远程”但不会自动连接，由你决定要不要通过账号连接。人在家里还遇到这种情况，通常是开着 VPN、连的是访客网络，或者主机完全关机了。跑一次连接诊断就能看出是哪一种。</string>
+
+    <string name="faq_q_remote_goes_local">在家选了“远程”，怎么变成局域网串流了？</string>
+    <string name="faq_a_remote_goes_local">主机就在同一个网络上时，“远程”会直接改用局域网串流，这样更快，也不需要 Pro。想让远程一律通过账号连接（比如出门前先试一次），到设置里关掉“在家自动改走局域网”。</string>
+    <string name="faq_a_remote_goes_local_paid">主机就在同一个网络上时，“远程”会直接改用局域网串流，这样更快。想让远程一律通过账号连接（比如出门前先试一次），到设置里关掉“在家自动改走局域网”。</string>
+
+    <!-- ============================== A. 连接 ============================== -->
+    <string name="faq_q_no_console_found">扫描找不到主机。</string>
+    <string name="faq_a_no_console_found">主机会以两种方式出现：在和手机同一个 Wi-Fi 网络上被找到，或者登录后从账号下列出来。网络搜索穿不过访客网络、第二台路由器或 VPN，先排除这些，并让主机保持开机或待机。还是找不到的话，在“选择你的主机”这一步点“输入 IP 地址”，填入主机的地址；手动输入的地址只能用配对码配对。</string>
+
+    <string name="faq_q_same_network_but_not">明明连的是同一个 Wi-Fi，却显示“不在这个网络”。</string>
+    <string name="faq_a_same_network_but_not">看着是同一个网络，实际上有几种常见情况。访客网络即使用的是同一台路由器，也和主网络相互隔离。路由器把 2.4 GHz 与 5 GHz 设成不同名称时，两台设备可能落在不同子网；有些路由器还会让无线设备彼此看不到。VPN 或私人 DNS 应用也可能接管网络路由。跑一次连接诊断，看“与主机在同一个网络”这一项，它会把两边的地址都显示出来。</string>
+
+    <string name="faq_q_wake_from_rest">主机在待机时连不上，或者唤醒没有反应。</string>
+    <string name="faq_a_wake_from_rest">“开始串流”遇到待机的主机会自己唤醒，最多等 25 秒左右；手柄模式则会持续重试约 30 秒。也可以手动唤醒：在“设置 → 主机”里、用手柄模式菜单里的“唤醒主机”，或者用桌面小组件。这些方式都只在同一个网络上有效，而且主机要允许：在主机的节能设置里打开“保持连接互联网”和“可从网络启动主机”。</string>
+
+    <string name="faq_q_console_in_use">显示“主机正忙”。</string>
+    <string name="faq_a_console_in_use">主机一次只能有一个远程会话，说明另一部手机、平板或电脑还占着它，另一部手机开着手柄模式也算。到那台设备上结束会话，或者直接在主机端结束，再试一次。</string>
+
+    <string name="faq_q_busy_wait_on_switch">切换玩法或者换画质之后，一直停在连接中。</string>
+    <string name="faq_a_busy_wait_on_switch">主机要几秒才会释放上一个会话。这段时间 app 会每 2 秒悄悄重试一次，最多 20 秒，主机一准备好就连上。20 秒后主机还被占着，才会显示“主机正忙”。</string>
+
+    <string name="faq_q_remote_play_off">显示“主机没开远程游玩”。</string>
+    <string name="faq_a_remote_play_off">主机是开着的，但拒绝了远程连接。到主机的“设置 → 系统 → 远程游玩”打开“启用远程游玩”，再连接一次。连接诊断的“主机的 Remote Play”这一项会显示最近一次获知的状态。</string>
+
+    <string name="faq_q_reconnect_three">串流断了会自动重连吗？</string>
+    <string name="faq_a_reconnect_three">局域网串流会。最多重试三次，间隔逐次拉长，总共约 30 秒后放弃，并给出连接诊断的入口。远程连接不会自动重试，需要从主机卡片再连一次。另外，主机正忙、主机关机、主机没开远程游玩或者需要更新 app 时也不会重试，因为重试也没用。</string>
+
+    <string name="faq_q_doctor_what">连接诊断会检查什么？</string>
+    <string name="faq_a_doctor_what">十八个项目，覆盖手机本身、到主机的这段路、连到互联网的那一段，以及主机那一端的网络：设备能力、手机网络、与主机在同一个网络、主机状态、主机的 Remote Play、往返时间与抖动、连接速度估算、VPN 与过滤类应用、蓝牙干扰、路由器 UPnP、网络地址转换、公网 IPv4 地址、PlayStation Network 连接、账号、外接屏幕，以及主机的公网地址、主机路由器 UPnP、主机的 NAT 类型。亮红灯和黄灯的项目都附“怎么修”，整份报告可以复制、分享，或者发邮件给我们。</string>
+
+    <string name="faq_q_away_from_home">在家能用，出门就不行。</string>
+    <string name="faq_a_away_from_home">不在家时，在主机卡片上选“远程”，再点“远程游玩”。它属于 Pro，通过你的账号连回主机，所以账号必须是登录添加的，主机也要先对应一次。一次连接通常要 20 到 40 秒，过程中会自己尝试家里路由器的 UPnP。连不上时界面会说明原因，常见原因见接下来几题；家庭 VPN 则是免费的替代办法。</string>
+    <string name="faq_a_away_from_home_paid">不在家时，在主机卡片上选“远程”，再点“远程游玩”。它通过你的账号连回主机，所以账号必须是登录添加的，主机也要先对应一次。一次连接通常要 20 到 40 秒，过程中会自己尝试家里路由器的 UPnP。连不上时界面会说明原因，常见原因见接下来几题；家庭 VPN 则是另一条路。</string>
+
+    <string name="faq_q_remote_needs_match">“远程”提示需要先对应主机。</string>
+    <string name="faq_a_remote_needs_match">远程连接需要知道账号上的哪一台主机就是这部手机配对过的那台。点主机卡片，或者到“设置 → 远程连接”，在“账号上的主机”里指定一次就好。这台主机必须已经在这部手机上配对过，账号也必须是登录添加的，用 Online ID 添加的不行。</string>
+
+    <string name="faq_q_remote_failed">远程连接失败，常见原因有哪些？</string>
+    <string name="faq_a_remote_failed">界面上的提示会说明原因。主机没有响应：让主机保持开机或待机，并在节能设置里打开“保持连接互联网”和“可从网络启动主机”。当前网络不允许直连：换一个网络、在设置里打开“远程连接的端口猜测”，或者改用家庭 VPN。运营商让很多用户共用一个公网地址：端口转发没用，请换个网络或改用 VPN。登录已过期：把那个账号重新登录一次。</string>
+
+    <string name="faq_q_psn_proxy_drops">PSN 连不上，或者一开代理就断线？</string>
+    <string name="faq_a_psn_proxy_drops">在 PSN 不稳的地区，远程连接要分两条路走：游戏串流必须直连，登录和 PSN 连接可以走代理。代理软件开成 VPN 模式时，会把游戏串流也拉进它的隧道，连接就断了。做法：把代理软件改成分应用代理，将 Relaypad 加进绕过列表；再到“设置 → PSN 连接代理”选“自动”，或者选“手动”填代理软件的本地端口（类型 HTTP、地址 127.0.0.1；Clash 一般是 7890，v2rayNG 一般是 10809）。连接诊断里的“PlayStation Network 连接”一项可以确认通没通。</string>
+
+    <string name="faq_q_port_forward_when">需要设置端口转发吗？</string>
+    <string name="faq_a_port_forward_when">通常不用。远程连接会自己尝试 UPnP，而且只有家里的路由器挡住连接时，端口转发才有帮助；运营商让很多用户共用一个地址时就没用。确实需要的话，“设置 → 路由器端口转发”可以自动映射，也会列出端口供你手动设置。转发出去的端口等于把主机暴露在互联网上，家庭 VPN 是更安全的选择。</string>
+
+    <string name="faq_q_console_cgnat">主机的网络是 CGNAT 或双层 NAT 怎么办？</string>
+    <string name="faq_a_console_cgnat">打开连接诊断，看“主机网络”这一栏：手机连上主机所在的 Wi-Fi 时，或者远程连接过一次，就能测到。双层 NAT 是家里有两层路由，通常是运营商的光猫加上自己的路由器：把光猫改成桥接模式，或者在光猫上开 DMZ 指向你的路由器。CGNAT 是运营商让很多户共用同一个公网地址（也就是运营商共享地址），端口转发没用：找运营商申请公网 IP。两种情况也都可以改用 Tailscale 这类家庭 VPN，它不依赖从外面直连。</string>
+
+    <string name="faq_q_away_vpn">能通过 VPN 在家庭网络以外玩吗？</string>
+    <string name="faq_a_away_vpn">可以，靠家庭 VPN。在主机所在的网络里放一台常开的设备，手机再连进那个网络：在 NAS、树莓派或一直开着的电脑上装 Tailscale，一行命令就够（tailscale up --advertise-routes=你家的网段，再到管理后台批准这条路由）；路由器内置 WireGuard 或 OpenVPN 服务器的话做法一样。VPN 连上后，照常在主机卡片上点“开始串流”：网络搜索穿不过 VPN，所以 app 会同时直接尝试主机在家里的地址。前提是主机已经在家配对过，带宽上限则会变成家里的上传速度。</string>
+
+    <string name="faq_q_multiple_hosts">可以同时管理多台主机或多个账号吗？</string>
+    <string name="faq_a_multiple_hosts">都可以，而且都免费。配对过的主机会一直留在列表里，每一台都可以在“设置 → 主机”里绑不同的账号；账号本身在“设置 → 账号”里管理。</string>
+
+    <string name="faq_q_restore_lost_keys">换了新手机，主机不见了或者连不上。</string>
+    <string name="faq_a_restore_lost_keys">主机、账号和配对密钥都不会进云备份，所以新手机要重新设置：添加账号，每台主机配对一次。如果用手机换机迁移把主机列表带过来了，密钥还是会留在旧手机上，因为它锁定在那部手机里：到“设置 → 主机”，选那台主机，再点“重新配对”。登录添加的账号也可能要重新登录一次。</string>
+
+    <!-- ============================== B. 设置与登录 ============================== -->
+    <string name="faq_q_account_id_why">为什么需要 Account ID？</string>
+    <string name="faq_a_account_id_why">主机只和说得出自己属于哪个账号的设备配对，Account ID 本身就是配对的一部分。它是绑定账号的 12 位字符 ID，不是密码。设置流程第一步就会要它，之后也可以在“设置 → 账号”里添加更多账号。登录添加的账号还能列出账号上的主机、免配对码设置，以及使用远程连接。</string>
+
+    <string name="faq_q_login_paths">添加账号有哪几种方式？</string>
+    <string name="faq_a_login_paths">“获取你的 Account ID”分成两组。推荐的登录组有“在 app 内登录”，在官方页面用密码登录；以及“用浏览器登录”，passkey 和密码管理器都能用。“只做本地设置”不用登录：打开“高级”选“输入 Account ID”，把另一部已在这个 app 里登录的手机上那串 12 个字符的 ID 输进来。不登录一样能在家配对和玩，但不能免配对码设置，也不能用远程连接。</string>
+
+    <string name="faq_q_passkey_login">我的账号用 passkey 登录，该怎么登录？</string>
+    <string name="faq_a_passkey_login">选“用浏览器登录”。app 内的登录页用不了 passkey，但在浏览器里一切正常，回到 app 时网址也会被自动读入。</string>
+
+    <string name="faq_q_browser_paste">用浏览器登录之后要做什么？</string>
+    <string name="faq_a_browser_paste">登录完成后，浏览器会停在一个空白页，这是正常的。从地址栏复制完整网址，回到 app，网址会被自动读入。没有反应的话，把网址粘贴到下方的输入框里，并确认 code= 后面的内容也复制全了。</string>
+
+    <string name="faq_q_embedded_login_blank">app 内的登录页一片空白或者加载不出来。</string>
+    <string name="faq_a_embedded_login_blank">有些网络和手机会拦截 app 里的登录页。app 发现页面一直空白或加载失败时，会说明原因，并提供“再试一次”和“改用浏览器”。用浏览器登录的结果完全一样，重试没用就直接换过去。两步验证会在登录页里完成。</string>
+
+    <string name="faq_q_sign_in_code_expired">提示登录码已过期。</string>
+    <string name="faq_a_sign_in_code_expired">网址里的登录码只在很短时间内有效。点“重新打开登录页”，登录后马上回到 app。用浏览器登录的话，再点一次“打开登录页”，重新复制新的网址。</string>
+
+    <string name="faq_q_local_setup_limits">可以不登录就完成设置吗？</string>
+    <string name="faq_a_local_setup_limits">可以，选“只做本地设置”。打开“高级”选“输入 Account ID”，输入另一部已登录这个 app 的手机上“设置 → 账号”里显示的那串 12 个字符的 ID。这样就能在家庭网络上配对和玩，但免配对码设置、账号上的主机列表和远程连接都需要已登录的账号。没有另一部已登录的手机，就改用“在 app 内登录”或“用浏览器登录”。</string>
+
+    <string name="faq_q_account_relogin">账号显示“登录已过期”。</string>
+    <string name="faq_a_account_relogin">到“设置 → 账号”，点那个账号旁边的“重新登录”，它会用你上次登录的方式打开。登录只用于远程连接、免配对码设置和列出账号上的主机，已经配对好的主机在家照样能用。</string>
+
+    <string name="faq_q_pin_vs_no_pin">该选“用配对码配对”还是“免配对码设置”？</string>
+    <string name="faq_a_pin_vs_no_pin">“用配对码配对”几秒就能完成，但人要在主机旁边，手机也要和主机在同一个网络上。“免配对码设置”在哪里都能做，主机待机也可以，大约 30 秒。它要求第 5 代主机登录同一个账号、账号是登录添加的、主机已开启 Remote Play，并且系统软件是最新版。设置好之后，两种方式用起来都一样。</string>
+
+    <string name="faq_q_pair_failed">配对失败，或者配对码过期。</string>
+    <string name="faq_a_pair_failed">配对码只有 300 秒有效，而且一组只能用一次。到主机上重新获取一组（第 5 代：设置 → 系统 → Remote Play → 关联设备；第 4 代：设置 → Remote Play 连接设置 → 添加设备），拿到后立刻输入。“主机密码（选填）”是另一个号码，指你在主机上设置的 4 位数字密码，主机没有要求就留空。第 5 代主机也可以点“换一种方式”，改用“免配对码设置”。</string>
+
+    <string name="faq_q_no_pin_failed">“免配对码设置”失败了。</string>
+    <string name="faq_a_no_pin_failed">提示会说明原因：账号上没有这台主机或它不是主要主机、主机没开 Remote Play、主机没有响应、有两台同名主机、网络不允许直连，或者登录已过期。解决之后再试一次免配对码设置，或者点“换一种方式”，到主机旁边用配对码配对，这需要手机和主机在同一个网络上。</string>
+
+    <string name="faq_q_remove_account">移除账号会怎样？</string>
+    <string name="faq_a_remove_account">只有这部手机会忘掉它，连同登录状态一起。绑定它的主机在家照样能用，但在你到“设置 → 主机 → 那台主机 → 主机账号”选一个账号之前，不会有账号。主机和账号本身都不会有任何变化。</string>
+
+    <string name="faq_q_login_privacy">你们能看到我的密码吗？</string>
+    <string name="faq_a_login_privacy">看不到。密码是在官方登录页上输入的，这个 app 没有自己的服务器，你在那里输入的任何内容都不会经过我们。app 只在这部手机上保存 Account ID、Online ID 和登录凭证，其中登录凭证和配对密钥用 Android Keystore 加密。查询 Online ID 会经过一个公开服务。</string>
+
+    <!-- ============================== C. 串流与画面 ============================== -->
+    <string name="faq_q_hud_panel_where">串流时的按钮去哪了？</string>
+    <string name="faq_a_hud_panel_where">顶栏几秒后会自动淡出。点一下画面空白处就会回来：滑块图标打开快捷面板，“按住退出”结束串流。长按画面空白处也能直接打开快捷面板。</string>
+
+    <string name="faq_q_free_720p">免费版的串流有什么限制？</string>
+    <string name="faq_a_free_720p">在家庭网络上串流，最高 720p、30 fps、H.264，不限时长也没有广告。这个上限在每次建立会话时生效。手柄模式则是完整免费，没有任何上限。在 Android TV 上串流需要 Pro。</string>
+
+    <string name="faq_q_pro_quality">1080p 和 60 fps 怎么开？</string>
+    <string name="faq_a_pro_quality">两者都需要 Pro，也就是一次性买断。在“设置 → 画质”里选择时会打开购买页，买完回来就会应用你的选择。串流中也可以在快捷面板的“画质”里选；从那里购买的话，回来后要再选一次，然后点“重新连接以应用”。</string>
+    <string name="faq_a_pro_quality_paid">到“设置 → 画质”直接选。串流中也可以在快捷面板的“画质”里选，再点“重新连接以应用”。手机本身要跟得上，1080p 会卡的话值得跑一次连接诊断。</string>
+
+    <string name="faq_q_change_quality_mid_stream">串流中可以改分辨率或帧率吗？</string>
+    <string name="faq_a_change_quality_mid_stream">可以。打开快捷面板，在“画质”里选好后点“重新连接以应用”，画面会暂停几秒。远程连接无法中途切换，会在下次连接时生效。编码、码率和解码器在“设置 → 画质”里。</string>
+
+    <string name="faq_q_aspect_modes">“完整显示”“拉伸铺满”“放大铺满”有什么区别？</string>
+    <string name="faq_a_aspect_modes">“完整显示”保留原始比例，留出黑边。“拉伸铺满”铺满整块屏幕，画面会略微变形。“放大铺满”铺满屏幕但会裁掉边缘，长屏手机通常选这个。可以在“设置 → 画面比例”里切换，也可以在快捷面板的“画面比例”里改。</string>
+
+    <string name="faq_q_split_layout">在平板或折叠屏手机上，屏幕手柄挡住了画面。</string>
+    <string name="faq_a_split_layout">打开快捷面板，把“布局”改成“分屏”，画面和屏幕手柄就会分开摆放，不会互相遮挡。“自动”在屏幕竖放或折叠屏半开时已经会这样做。这组选项只在平板和折叠屏上出现，而且免费。</string>
+
+    <string name="faq_q_screen_dim">画面看起来比正常的暗。</string>
+    <string name="faq_a_screen_dim">那是快捷面板里的“画面遮罩”。它把画面压暗，让屏幕上的按键更醒目；拉到最低就是关闭。它和“叠加层不透明度”是两回事，后者调的是按键本身的深浅。</string>
+
+    <string name="faq_q_stutter">画面卡顿或者掉帧。</string>
+    <string name="faq_a_stutter">几乎都是无线连接的问题，而不是手机的问题。改连同一台路由器的 5 GHz、靠近路由器，主机能接网线最好。跑一次连接诊断，看往返时间与连接速度估算：高于 30 ms 或低于 15 Mbps，画面就稳不住。串流中在快捷面板降低分辨率或帧率，也能马上改善。</string>
+
+    <string name="faq_q_picture_glitch_fix">画面花屏或卡住，但声音还在。</string>
+    <string name="faq_a_picture_glitch_fix">打开快捷面板，点“快捷操作”里的“修复画面”，它会让主机重新发一帧完整画面。如果反复出现，降低分辨率并跑一次连接诊断。</string>
+
+    <string name="faq_q_perf_overlay_numbers">性能叠加层上的数字是什么意思？</string>
+    <string name="faq_a_perf_overlay_numbers">延迟是往返时间加上这部手机解码和绘制一帧画面的时间，不包括主机和屏幕本身，所以是估算值。低于 60 ms 显示绿色，高于 100 ms 显示红色。码率远低于你设置的值，说明是网络拖了后腿；码率正常但解码很慢，说明是手机跟不上。可以在快捷面板里选“精简”或“详细”。性能叠加层属于 Pro。</string>
+    <string name="faq_a_perf_overlay_numbers_paid">延迟是往返时间加上这部手机解码和绘制一帧画面的时间，不包括主机和屏幕本身，所以是估算值。低于 60 ms 显示绿色，高于 100 ms 显示红色。码率远低于你设置的值，说明是网络拖了后腿；码率正常但解码很慢，说明是手机跟不上。可以在快捷面板里选“精简”或“详细”。</string>
+
+    <string name="faq_q_hevc_hdr_unavailable">HEVC 或 HDR 选不了，或者串流改用了 H.264。</string>
+    <string name="faq_a_hevc_hdr_unavailable">两者都属于 Pro。HEVC 还需要这部手机有对应的解码器，HDR 则需要屏幕支持；选不了的原因会写在画质页上。开始串流时如果手机解不了该格式，串流会自动改用 H.264 或 SDR，并提示你。</string>
+    <string name="faq_a_hevc_hdr_unavailable_paid">HEVC 需要这部手机有对应的解码器，HDR 则需要屏幕支持；选不了的原因会写在画质页上。开始串流时如果手机解不了该格式，串流会自动改用 H.264 或 SDR，并提示你。</string>
+
+    <string name="faq_q_ps4_hevc">PS4 能用 HEVC 或 HDR 吗？</string>
+    <string name="faq_a_ps4_hevc">不能。所有 PS4（包括 Slim 和 Pro）都只发送 H.264，HEVC 和 HDR 是 PS5 才有的功能。编码设置对你的所有主机通用：连 PS5 时照设置使用，连 PS4 时串流会自动改用 H.264 并提示你，所以如果你也有 PS5，可以一直开着 HEVC。</string>
+
+    <string name="faq_q_pip">切到其他 app 时，串流能继续播放吗？</string>
+    <string name="faq_a_pip">可以，需要 Pro。串流中离开 app，画面会缩成小窗口继续播放；点一下回到全屏，不用重新连接，关掉小窗口就结束串流。画面正在电视上显示时不会缩成小窗口；不想要的话到“设置 → 画中画”里关闭。</string>
+    <string name="faq_a_pip_paid">可以。串流中离开 app，画面会缩成小窗口继续播放；点一下回到全屏，不用重新连接，关掉小窗口就结束串流。画面正在电视上显示时不会缩成小窗口；不想要的话到“设置 → 画中画”里关闭。</string>
+
+    <string name="faq_q_mobile_data">串流会用掉多少流量？</string>
+    <string name="faq_a_mobile_data">取决于分辨率，每小时最多大约：360p 1 GB、540p 2.7 GB、720p 4.5 GB、1080p 6.8 GB，手动设置码率会更多。实际用量通常更低。使用移动数据时，app 默认改用 720p、30 fps，通过 VPN 回家串流和远程连接都一样；想保持自己设置的画质，到“设置 → 移动数据”里关掉。</string>
+
+    <!-- 外接显示（13）：手机接电视，画面过去、手柄留下 -->
+    <string name="faq_q_external_display">可以把画面投到电视上吗？</string>
+    <string name="faq_a_external_display">可以。串流时用 USB-C 转 HDMI 的线把手机接到电视上，或者从系统设置开始投屏，电视上就只显示游戏画面，手机变成手柄。这是 Pro 功能；没有 Pro 时电视仍然会镜像整个手机画面，连屏幕上的手柄一起过去。电视上什么都不用装、也不用登录，所以酒店或朋友家的电视都能放心用。</string>
+    <string name="faq_a_external_display_paid">可以。串流时用 USB-C 转 HDMI 的线把手机接到电视上，或者从系统设置开始投屏，电视上就只显示游戏画面，手机变成手柄。电视上什么都不用装、也不用登录，所以酒店或朋友家的电视都能放心用。</string>
+
+    <string name="faq_q_external_lag">电视上的画面感觉有延迟</string>
+    <string name="faq_a_external_lag">先把电视切到游戏模式。多数电视在普通画面模式下会多出 60 到 120 毫秒延迟，游戏模式只剩 10 到 30 毫秒，没有别的调整比得上这一项。其次是接线优于无线投屏：无线投屏要把画面重新编码一遍，会再多 100 毫秒以上。最后才是串流本身，网络好就更快，在家里又比从外面连快得多。</string>
+
+    <string name="faq_q_external_not_working">线插上去却没反应</string>
+    <string name="faq_a_external_not_working">不是每部手机的 USB-C 口都能输出视频。旗舰机大多可以，中端机常常不行，而且只有试过才知道。把线插着跑一次连接诊断，“外接屏幕”那一项会告诉你系统有没有看到那台电视。如果没有，问题出在手机或转接头上，改用系统设置里的无线投屏是可行的替代办法。</string>
+
+    <string name="faq_q_external_power">接着 HDMI 线的时候能充电吗？</string>
+    <string name="faq_a_external_power">要用带独立供电口的转接头才行。USB-C 口已经被视频信号占住，而串流加解码本身就很耗电，长时间玩的话值得备一个带 HDMI 和供电直通的 USB-C 扩展坞。</string>
+
+    <string name="faq_q_external_hotel_tv">酒店房间的电视用不了</string>
+    <string name="faq_a_external_hotel_tv">有些酒店电视把 HDMI 口停用了，或者藏在面板后面够不着，这一点 app 无能为力。只要电视有够得到的 HDMI 口，接线的效果和别的电视一样。够不着的话，串流照样可以在手机上玩。</string>
+
+    <string name="faq_q_external_hdcp">版权保护会让画面变黑吗？</string>
+    <string name="faq_a_external_hdcp">不会。app 解码出来的是普通视频流，不是受保护的内容，通过 HDMI 在电视上会正常显示，不会出现某些视频 app 接外接屏幕时的黑屏。</string>
+
+    <!-- ============================== D. 手柄 ============================== -->
+    <string name="faq_q_virtual_pad_layout">屏幕上的按键可以挪位置吗？</string>
+    <string name="faq_a_virtual_pad_layout">可以，而且免费。打开“设置 → 手柄布局”可以看到所有布局，给自己的布局重命名或删除，点开一套就能拖动、缩放、调淡或隐藏任何控件。“预设布局”提供 Standard、Compact、Remote、Fighting、Racing 作为起点，“导出 JSON”和“导入 JSON”可以通过剪贴板把布局搬到另一部手机上。手机上编辑的是横屏布局；平板多一个“竖屏”标签页，用来编辑分屏时用的布局。</string>
+
+    <string name="faq_q_custom_layout_in_stream">串流时可以用自己的布局吗？</string>
+    <string name="faq_a_custom_layout_in_stream">可以。在快捷面板的“布局”里点“自定义”，再挑一套你的横屏布局。“精简”和“标准”是内置的两套，设计成尽量少挡画面。选用的布局被删掉后，串流会退回“精简”。修改内置布局时会另存一份副本，原来那套仍然保留。</string>
+
+    <string name="faq_q_pad_in_stream">串流时屏幕手柄不见了，或者很淡。</string>
+    <string name="faq_a_pad_in_stream">看一下快捷面板里的“手柄”：“自动”会在接上实体手柄时把它隐藏，“隐藏”一律不显示，“始终显示”则一直留在屏幕上。“精简模式”也会把它隐藏。串流默认用“精简”布局，按键更小、更淡；看不清的话，把“布局”切到“标准”，或者调高“叠加层不透明度”。</string>
+
+    <string name="faq_q_stick_dpad_toggle">精简布局上的摇杆和十字键怎么切换？</string>
+    <string name="faq_a_stick_dpad_toggle">点圆形控件下边缘的小标签，就会在摇杆和十字键之间切换，左右两边各自独立。</string>
+
+    <string name="faq_q_touchpad_onscreen">屏幕上的触控板怎么用？</string>
+    <string name="faq_a_touchpad_onscreen">用一根或两根手指在上面滑动就会发送触控，快速点一下是触控板按下。不支持按住不放。</string>
+
+    <string name="faq_q_physical_gamepad">可以接实体手柄吗？</string>
+    <string name="faq_a_physical_gamepad">可以。只要 Android 认得的蓝牙或 USB 手柄都会被转发，并按手柄厂商套用一套默认映射。手柄模式下屏幕手柄照样可以一起用。串流时，app 会问一次要不要同时显示屏幕手柄，之后可以在快捷面板的“手柄”里修改。多个手柄加上屏幕手柄，在主机上都算作同一个手柄。</string>
+
+    <string name="faq_q_remap_buttons">手柄上的按键位置对不上。</string>
+    <string name="faq_a_remap_buttons">连着手柄打开“设置 → 按键映射”并选中它。点一个动作，再按手柄上想绑的键；摇杆可以设成反向，“实时测试”会显示每个键发出的是什么。改完点“保存”才会保留。映射按手柄型号保存，同型号的两个手柄共用一份；点“重置”可以恢复默认。</string>
+
+    <string name="faq_q_missing_ps_button">我的手柄没有 PS 键或触控板，或者按了没反应。</string>
+    <string name="faq_a_missing_ps_button">大多数手柄可以用组合键：Select 加 Start 等于 PS 键，Select 加 L3 等于触控板按下。本身就有 PS 键的手柄只有触控板那一组。组合键不能修改，但可以在“设置 → 按键映射”里把 PS、触控板或 MIC 绑到任意一个单键上。屏幕手柄的“标准”布局也有全部按键。</string>
+
+    <string name="faq_q_console_controller_phone">主机原装手柄接到手机上，功能都能用吗？</string>
+    <string name="faq_a_console_controller_phone">用蓝牙连接时，按键和摇杆都会转发，但触控板滑动、体感和麦克风不会。串流时改用 USB 连接，在快捷面板里点“允许”，就能用上自适应扳机、灯条和手柄震动，所有人都免费。如果显示“USB 访问被阻止”，说明手机上有其他驱动占用了手柄，请改用蓝牙连接。</string>
+
+    <string name="faq_q_vibration">震动和按键震动是怎么工作的？</string>
+    <string name="faq_a_vibration">游戏发来的震动，实体手柄有马达就交给手柄，没有才用手机震动。按屏幕按键时那一下短震，是手柄模式菜单“输入”里的“按键震动”：每点一下切到下一档，从关闭到 3 档，选好的档位会被记住。</string>
+
+    <string name="faq_q_mic_gyro">麦克风和体感在哪里？</string>
+    <string name="faq_a_mic_gyro">手柄模式下，两个都在菜单的“输入”里。体感会发送手机的陀螺仪与加速度计数据，每次连接时默认关闭。麦克风第一次会申请权限，之后点一下就在“已开启”和“静音”之间切换。串流时没有体感，麦克风则是屏幕手柄上的 MIC 键。两者都免费。</string>
+
+    <string name="faq_q_quick_actions">怎么让主机休眠或回到主机主界面？</string>
+    <string name="faq_a_quick_actions">手柄模式下，菜单的“快捷操作”里有“唤醒主机”“让主机休眠”“主机主界面”，以及在解锁前忽略所有触摸的“锁定屏幕”。屏幕手柄上的 PS 键也可以用。</string>
+
+    <string name="faq_q_remote_layout">能用来操作主机上的视频 app 吗？</string>
+    <string name="faq_a_remote_layout">可以。手柄模式下，在菜单的“布局”里打开“遥控布局”，就是专为影音 app 设计的大按键。关掉之后才能选其他布局。</string>
+
+    <!-- ============================== D1. 直播（docs/28 §4.7、L10）==============================
+         答案逐題對過程式碼（2026-11-16）：畫面用詞照 feature/live 的 strings.xml（Go live、Live mode、
+         Status／Scene／Audio／Chat 分頁、Show my camera、Mic on stream、Hide、BRB 等），設定路徑照 app 的
+         settings_row_live_destinations。功能名稱暫定（docs/28 §14 #1），答案裡盡量少重複。
+         還沒真機驗證的行為（隊友語音進不進直播、主機內建直播能不能並用）寫成不承諾的說法；熄屏直播這一版沒開放。
+         平台名不翻譯（Twitch、YouTube、Kick、TikTok LIVE、Restream 等）。
+         收費相關三題依 FaqLiveOffer 放（FaqContent.live）：live_watermark 人人都有，關浮水印收費時用 _pro 那一版答案；
+         live_pro_trial 只給新用戶（進階功能收費）；live_early_access 只給 live_paid_since 之前裝的早期用戶。 -->
+    <string name="faq_q_live_what_needed">开播需要准备什么？</string>
+    <string name="faq_a_live_what_needed">你自己的主机（已经在这个 app 里设置好），以及要直播的平台账号就够了，不需要电脑，也不需要采集卡。在主机卡片上点“开播”，按步骤走：怎么玩、播到哪里、连接平台、最后检查。如果已经在玩了，打开快捷面板点“开播”即可。直播时点角落的小标签就能打开直播面板。</string>
+
+    <string name="faq_q_live_platforms">能直播到哪些平台？</string>
+    <string name="faq_a_live_platforms">Twitch、YouTube、Kick，以及 TikTok LIVE、Facebook、Instagram、X、Rumble、Telegram、Bilibili、虎牙、斗鱼、TwitCasting、niconico、SOOP、CHZZK 和 VK Video Live。Restream、Castr 这类多平台转推服务可以把一路直播转推到更多平台，“自定义服务器”则能填任何 RTMP 或 RTMPS 地址。标着“有门槛”的平台只允许部分账号开播，点进去就能看到具体要求。</string>
+
+    <string name="faq_q_live_no_pc_quality">真的不用电脑和采集卡就能播吗？画质怎么样？</string>
+    <string name="faq_a_live_no_pc_quality">真的可以。手机一个人干两份活：从主机接收游戏画面，叠上你加的内容，再推给平台。画面的源头是 Remote Play 传过来的串流，最高 1080p、不带 HDR，而且已经被主机压缩过一次，所以采集卡的画面会更清晰。想要效果最好，就在家里的 Wi-Fi 下用 1080p 串流主机。如果开播时主机串流开着 HDR，直播画面的颜色可能会发灰，请到“设置 → 画质”关闭 HDR 后重新连接。</string>
+
+    <string name="faq_q_live_capture_mode">直播模式是什么？手柄要连到哪里？</string>
+    <string name="faq_a_live_capture_mode">直播模式是给你在电视上玩、让手机像采集卡一样负责推流用的。在第一步选“在电视上玩”。之后手机上显示的是观众看到的画面，没有屏幕手柄，也没有游戏声音，因为声音由电视播放。把手柄用蓝牙或 USB 连到手机上（USB 最稳定），看着电视玩就行。直接连在主机上的手柄不能同时用：主机会把它当成另一个用户，两个手柄会不停抢操作权。戴耳机，或者让手机离电视音箱远一点，电视的声音就不会进麦克风。</string>
+
+    <string name="faq_q_live_stream_key">推流地址和推流码去哪里拿？</string>
+    <string name="faq_a_live_stream_key">选好平台后，连接那一步有“去哪里找推流码”：点“查看步骤”就能看到这个平台的说明，下面的按钮可以直接打开平台页面。复制推流码，如果平台给了推流地址，也一起复制。剪贴板里有地址或推流码时，app 会问你要不要用，并且会把完整地址拆进两个栏里。Twitch 和 YouTube 可能会改为显示“用…登录”按钮，这时推流码会自动获取。推流码加密保存在这部手机上，可以在“设置 → 推流目标”里更换或删除。</string>
+
+    <string name="faq_q_live_key_rejected">提示平台拒绝了推流码。</string>
+    <string name="faq_a_live_key_rejected">可能是推流码输错了、过期了、被新的替换了，或者账号还没获准直播。从平台复制一个新的推流码，在“设置 → 推流目标 → 更换推流码”里粘贴。如果推流码没问题，就看看平台的开播门槛：Twitch 要开启两步验证才会显示推流码，YouTube 频道需要验证、第一次最长要等 24 小时，TikTok 和 Facebook 有粉丝数要求。如果是已经在播的直播被平台结束了，可能是同一个推流码正在别处直播。</string>
+
+    <string name="faq_q_live_tiktok_key">TikTok 不给我推流码，怎么办？</string>
+    <string name="faq_a_live_tiktok_key">哪些账号能拿到推流码由 TikTok 决定：需要年满 18 岁，通常还要至少 1,000 名粉丝，就算满足了也不一定有。账号开通后，在电脑上打开 TikTok 的 LIVE Center，设好标题和分类就能看到推流码。TikTok 通常每场直播都会给新的推流码，所以每次开播时 app 都会请你粘贴新的；Instagram、Bilibili 和斗鱼也是这样。Instagram 还要求公开账号、1,000 名粉丝，Bilibili 要求 5,000 名粉丝并完成实名认证。</string>
+
+    <string name="faq_q_live_mic_voice">观众能听到我的麦克风和队友的声音吗？</string>
+    <string name="faq_a_live_mic_voice">只有你打开后，麦克风才会进直播：直播面板顶部的“麦克风”，或者“声音”页里的“麦克风进直播”，默认是关的。这和跟主机的语音聊天（屏幕手柄上的 MIC 键）是分开的，所以你可以只对观众说、只对队友说、两边都说，或者都不说。队友的声音只有在主机把它混进发给这部手机的游戏声音里时才会进直播：平时串流时你从手机里听到的，就是观众听到的。</string>
+
+    <string name="faq_q_live_viewers_see">观众会看到我的通知或屏幕上的按钮吗？</string>
+    <string name="faq_a_live_viewers_see">不会。直播画面只由主机传来的游戏画面和声音组成，再加上你打开的摄像头、场景卡片和角落的小标记。屏幕手柄、快捷面板、直播面板和它的小标签、通知，以及手机上的其他任何内容都不会进直播。想临时挡住游戏画面，比如在主机上输入密码时，点直播面板顶部的“遮挡”：在你再点一次之前，游戏画面和声音会换成一张卡片。</string>
+
+    <string name="faq_q_live_camera">怎么加上我的摄像头？</string>
+    <string name="faq_a_live_camera">打开直播面板，在“场景”页的“摄像头”下打开“显示我的摄像头”。选一个有摄像头位置的布局，比如“角落摄像头”或“侧边栏”，“全屏”没有位置。拖动方框可以移动摄像头，松手后会吸附到最近的角落；同一页还能切换前置或后置摄像头，设置镜像、形状、边框和大小。第一次会请求摄像头权限，拒绝了其他功能也照常能用。</string>
+
+    <string name="faq_q_live_vertical">怎么竖屏直播？</string>
+    <string name="faq_a_live_vertical">在开播前的最后一步，把“画面方向”设为“竖屏 9:16”。“场景”页里的竖屏布局有三种：“居中”是游戏放在中间、背景模糊；“上下排列”是游戏在上、下面留给摄像头；“铺满”是把游戏裁切后铺满整个画面。选 TikTok、Instagram 这类竖着看的平台时，能自动切换的话会帮你切到竖屏。</string>
+
+    <string name="faq_q_live_two_platforms">能同时直播到两个平台吗？</string>
+    <string name="faq_a_live_two_platforms">可以。同一路直播可以推到两个平台，另外还能把另一个方向的画面推到第三个平台，比如横屏推 Twitch 和 YouTube、竖屏推 TikTok。在开播前最后一步的“同时推流到”里设置。每一路都是从你的手机上传的，各自要占一份上传带宽；多推一个方向，手机的负担也更重。如果一个推流目标失败，其他的会继续直播。想覆盖更多平台，就只推一路到 Restream 这类多平台转推服务，再在那里连接各个平台。</string>
+
+    <string name="faq_q_live_stutter">直播卡顿，或者老是断。</string>
+    <string name="faq_a_live_stutter">通常是上传速度的问题，因为直播和游戏画面走的是同一个 Wi-Fi。上传吃紧时，app 会先降码率、再降帧率，恢复后再调回来；直播中不会改分辨率。连接断了会自动重连，录制也不会中断。尽量在家里的 Wi-Fi 下开播，最好是 5 GHz、离路由器近一点，开播前选低一点的画质，并到直播面板的“状态”页看看发生了什么。用移动数据或在外面玩也能播，但画面会差一些。</string>
+
+    <string name="faq_q_live_phone_hot">直播时手机发烫。</string>
+    <string name="faq_a_live_phone_hot">一边接收游戏、一边合成直播画面、一边编码，对手机来说负担很重。手机变热时，app 会自动逐级降低：先降帧率，再把摄像头降到 15 fps，然后关闭摄像头，如果有第二路直播就停掉它，“状态”页会告诉你原因。直播中分辨率不会变，所以如果手机一直很烫，下次就用 720p30 开播。把手机壳拿掉，放在通风的地方；在直播模式下，“熄屏省电”也有帮助。</string>
+
+    <string name="faq_q_live_screen_off">直播时能熄屏或切到别的 app 吗？</string>
+    <string name="faq_a_live_screen_off">不能。直播跑在串流页面上。如果在设置里开了画中画，离开 app 时游戏会缩成小窗口，直播继续。如果串流页面离开屏幕超过约 15 秒，比如被别的 app 挡住或熄屏，直播就会停止；离开串流页面则会立刻结束直播。在直播模式下，“熄屏省电”能让屏幕变黑并调暗、直播照常进行，点任意位置就能唤醒。</string>
+
+    <string name="faq_q_live_console_drop">直播时主机断开了会怎样？</string>
+    <string name="faq_a_live_console_drop">直播会继续，观众看到的是“暂离”卡片。和主机的连接恢复后，游戏画面会自动回来；大约 3 分钟还没恢复，直播就会结束。这只适用于连接自己断掉的情况：你自己结束串流的话，直播也会一起结束。你也可以随时点直播面板顶部的“暂离”，自己把卡片放出来。</string>
+
+    <string name="faq_q_live_blocked_card">观众看到一张卡片，说这段画面不能在直播中显示。</string>
+    <string name="faq_a_live_blocked_card">有些游戏和主机界面不允许远程显示，主机会停止发送这些画面。为了不让观众看到黑屏或卡住的画面，会改为显示这张卡片；主机重新发送画面后，游戏会自动回来。这个没有设置可以改，取决于游戏本身。</string>
+
+    <string name="faq_q_live_recordings">录像保存在哪里？</string>
+    <string name="faq_a_live_recordings">在开播前的最后一步打开“同时在这部手机上保存一份视频”，或者选“只录制，不直播”。Android 10 及以上版本，录好的视频会存到 Movies/Relaypad，相册和文件管理器里都能找到。更早的版本会留在 app 自己的文件夹 Android/data/com.relaypad.remoteplay.app/files/Movies 里，卸载 app 时会被删除。直播结束后的总结页可以直接“打开”或“分享”视频。</string>
+
+    <!-- 人人都有這一題。關浮水印不收費（live_watermark_paid 關著）時用這一版：任何人都能關，答案不提 Pro -->
+    <string name="faq_q_live_watermark">直播画面角落的标记能移走或关掉吗？</string>
+    <string name="faq_a_live_watermark">可以。在直播面板的“场景”页，“水印”一栏里有“显示水印”开关，还能选择放在哪个角落。</string>
+    <!-- 關浮水印收費時（live_watermark_paid 預設開）用這一版。早期用戶也看得到，所以不提試用。預設角落照 LiveSettings.watermarkCorner -->
+    <string name="faq_a_live_watermark_pro">可以移动，但要关掉需要 Pro。从第一场开始，每场直播的角落都会有一个小小的 Relaypad 标记。在直播面板“场景”页的“水印”一栏，四个角都能选，默认在右上角。开通 Pro 后，在同一个地方关掉“显示水印”就行。</string>
+
+    <!-- 只給新用戶（進階功能收費）。清單不在這裡重寫，指到購買區 faq_q_pro_contents 的題目原文，兩邊不會講得不一樣 -->
+    <string name="faq_q_live_pro_trial">Pro 试用场包含什么？用完之后会怎样？</string>
+    <string name="faq_a_live_pro_trial">你的前几场直播可以用摄像头窗口、竖屏 9:16、第二个平台和即时回放，直播面板会显示还剩几场试用；不到 5 分钟的直播不算次数。试用不包含关闭角落水印。试用用完后，你仍然可以免费直播、不限时长，在一个平台最高 1080p60，也能录制；其他功能需要 Pro，详见“Pro 多了什么？”。你的摄像头、布局和其他设置都会保留，购买 Pro 后马上就能恢复。</string>
+
+    <!-- 只給早期用戶（live_paid_since 有設、這支手機在那之前就裝了，FaqLiveOffer.earlyAccess）。
+         比的是首次安裝時間：換新手機或解除安裝重裝才算新安裝，清除資料不算 -->
+    <string name="faq_q_live_early_access">摄像头、竖屏和第二个平台需要 Pro 吗？</string>
+    <string name="faq_a_live_early_access">不需要。这部手机上的 Relaypad 是在这些功能开始收费之前安装的，所以摄像头窗口、竖屏 9:16、第二个平台和即时回放在这里都免费，也没有试用场次要算。在新手机上安装，或者卸载后重新安装，都会算作新安装。</string>
+
+    <string name="faq_q_live_console_broadcast">能同时用主机自带的直播功能吗？</string>
+    <string name="faq_a_live_console_broadcast">通常不行：Remote Play 串流进行时，主机一般不会进行直播，而且这个 app 完全不碰那个功能。不过你也用不上它，因为手机自己就能直播，支持的平台还比主机多。</string>
+
+    <!-- ============================== D2. AI 副驾驶 ============================== -->
+    <string name="faq_q_copilot_cost">AI 副驾驶要花钱吗？</string>
+    <string name="faq_a_copilot_cost">我们不收费。它用的是你自己的 API 密钥，我们不经手，也不加价，费用由服务商直接向你收取。“设置 → AI 副驾驶 → 攻略搜索”会显示你选的服务商每份攻略的估计费用，“用量”也会帮你估算本月大概花了多少，包括联网搜索了几次。</string>
+
+    <string name="faq_q_copilot_privacy">画面会被发送到哪里？</string>
+    <string name="faq_a_copilot_privacy">只有在你发起请求时才会发送：攻略主题、游戏名，以及你选择附上的串流画面缩略图，会直接发给你自己设置的服务商，由它去联网搜索。中间没有我们的服务器，我们也不留任何记录；攻略只保存在这部手机上。密钥只加密保存在这部手机上；没填密钥的话，什么都不会发出去。</string>
+
+    <string name="faq_q_copilot_guide">攻略是从哪里来的？</string>
+    <string name="faq_a_copilot_guide">搜索攻略时，是你设置的模型自己去联网搜索：Anthropic、Google、OpenAI 和 DeepSeek 都在各自那一端执行搜索。模型读完结果，用你的语言写成一步一步的攻略，下面附上来源。攻略只保存在这部手机上，重新打开不用再花钱。</string>
+
+    <string name="faq_q_copilot_guide_nosearch">为什么攻略上写着“未联网搜索”？</string>
+    <string name="faq_a_copilot_guide_nosearch">只有 Anthropic、Google、DeepSeek 和 OpenAI 官方端点能联网搜索。自建或第三方的 OpenAI 兼容端点，比如 OpenRouter、Ollama，只能靠模型自身的知识回答，较新的游戏可能已经过时。想要联网搜索的攻略，就选 Anthropic、Google 或 DeepSeek 的卡片，或者在“OpenAI 兼容”卡片里填 OpenAI 官方端点。</string>
+
+    <string name="faq_q_copilot_guide_cost">一份攻略要花多少钱？</string>
+    <string name="faq_a_copilot_guide_cost">Anthropic 和 OpenAI 除了 token 费用，每次联网搜索另收约 1 美分，所以一份攻略大约 8 到 15 美分。Google 每月包含数千次免费搜索。DeepSeek 只收 token 费用，一份远不到 1 美分。设置里的“搜索深度”可以限制搜索次数，“用量”会显示本月的估计费用。</string>
+
+    <string name="faq_q_copilot_get_key">API 密钥去哪里申请？</string>
+    <string name="faq_a_copilot_get_key">Anthropic 在 Anthropic Console 的 API keys 页面创建；Google 在 Google AI Studio 点“Get API key”。 DeepSeek 在 DeepSeek Platform 的 API keys 页面创建。选“OpenAI 兼容”的话，填 OpenAI、OpenRouter 这类服务商后台给的密钥；用自己电脑上的 Ollama，就把它的地址填进“Base URL”，密钥随便填，模型要选能看懂图片的。“设置 → AI 副驾驶”的 Anthropic、Google 和 DeepSeek 卡片上都有“申请密钥”链接。</string>
+
+    <string name="faq_q_copilot_wrong">为什么攻略写错了？</string>
+    <string name="faq_a_copilot_wrong">来源可能过时，或者讲的是别的版本、别的平台；来源写了版本的话，攻略会注明是哪一版。追问时补上第几章、Boss 名称或你的配装，攻略就会照着重写。游戏名没填或填错的话，搜索前先在面板里改好，或者到设置里换个模型试试。</string>
+
+    <string name="faq_q_copilot_voice">语音指令怎么改？</string>
+    <string name="faq_a_copilot_voice">默认有 8 条，比如“打开地图”“暂停”“截图”。到“设置 → AI 副驾驶 → 语音指令”点一条，就能改它要按的键，或者加上你自己习惯的说法；说的话不是指令，就会交给攻略面板，当成攻略主题或追问。手机没有语音识别服务，或者没给麦克风权限时，改在面板里打字。</string>
+
+    <string name="faq_q_copilot_region">AI 副驾驶连不上服务商？</string>
+    <string name="faq_a_copilot_region">AI 请求不走 app 的“PSN 连接代理”，而是直接从手机的网络连出去。所在地区连不上 Anthropic、Google 或 DeepSeek 的话，改选其他服务商或“OpenAI 兼容”，填一个你能连上的端点，或者自己电脑上的 Ollama。同一页的“测试连接”可以确认通没通。</string>
+
+    <string name="faq_q_copilot_off">怎么关掉 AI 副驾驶？</string>
+    <string name="faq_a_copilot_off">到“设置 → AI 副驾驶”关掉“开启 AI 副驾驶”。关掉之后，长按画面会恢复成打开快捷面板，顶栏上也不会再有 AI 的按钮。想连密钥一起删掉，点密钥旁边的“清除”，加密的副本会立即删除。</string>
+
+    <string name="faq_q_copilot_accessibility">看不清画面也能用吗？</string>
+    <string name="faq_a_copilot_accessibility">可以。快捷面板的“口述画面”，或者对着语音键说“念给我听”，会先说画面上最重要的事，再把画面上的文字念出来。面板里的攻略支持 TalkBack，每个步骤都能打勾。开着 TalkBack 时，字幕条上的画面描述会由 TalkBack 读出；没开的话，在设置里打开“朗读回答”也会读。</string>
+
+    <!-- ============================== E. 付费与退款 ============================== -->
+    <string name="faq_q_controller_free">把手机当手柄用要付费吗？</string>
+    <string name="faq_a_controller_free">不用。手柄模式完整免费，不限时长也没有广告：屏幕手柄、布局编辑器、实体手柄、按键映射、震动、体感、触控板、麦克风、唤醒与休眠主机，以及不限数量的主机和账号。手柄模式里的任何地方都不会要你付费。</string>
+
+    <string name="faq_q_pro_not_subscription">Pro 是订阅制吗？</string>
+    <string name="faq_a_pro_not_subscription">Pro 目前是一次性购买，跟着你的 Google 账号。你为购买时已推出的 Pro 功能付一次钱，不按场次收费，实际支付的金额以 Google Play 付款窗口显示的为准。如果购买被退款，app 下次向 Google Play 核实时就会收回 Pro。</string>
+
+    <string name="faq_q_pro_contents">Pro 多了什么？</string>
+    <!-- 新用戶（進階功能收費）用這一版；早期用戶用 _watermark。畫質不收費，不在清單裡 -->
+    <string name="faq_a_pro_contents">Pro 为直播增加这些功能：摄像头窗口和给摄像头留位置的布局、竖屏 9:16 布局、同时推流到两个平台并可再推一路另一方向的画面到第三个平台、最近 30 秒即时回放，以及关闭角落水印。前几场直播可以试用，只有关闭水印不在试用范围内。其他都是免费的：完整的手柄模式、最高 1080p 与 60 fps 并支持 HEVC 与 HDR 的串流、不在家也能连上来玩、Android TV、画中画、连接诊断，以及不限时长、最高 1080p60 的单平台直播，手动码率和录制也包含在内。</string>
+    <!-- 早期用戶（進階功能免費、只賣關浮水印）用這一版。不提試用 -->
+    <string name="faq_a_pro_contents_watermark">在这部手机上，Pro 只多一项：关闭直播画面角落的水印。所有直播功能，包括摄像头、竖屏、双平台同时直播和即时回放，在这里都已经免费；手柄模式、最高 1080p 与 60 fps 的串流、不在家也能连上来玩和 Android TV 也同样免费。</string>
+
+    <string name="faq_q_pro_restore">换了手机，Pro 不见了。</string>
+    <string name="faq_a_pro_restore">购买记录跟着 Google 账号走，不是跟着手机走。app 启动时会向 Google Play 核实，只要这部手机上的 Google Play 用的是当初购买的账号，就会自动解锁。没有解锁的话，打开“设置 → 升级到 Pro”，点“恢复购买”。连不上 Google Play 时 app 会直接提示，检查网络并确认 Google Play 已登录后再试一次。</string>
+
+    <string name="faq_q_purchase_pending_failed">付了钱，Pro 却还没解锁。</string>
+    <string name="faq_a_purchase_pending_failed">有些付款方式（比如到店现金付款）要等款项到账才算完成。Google Play 一确认，Pro 就会解锁：app 开着的话立即生效，否则下次打开时生效。如果购买失败了，到 Google Play 检查付款方式，稍后再试。</string>
+    <string name="faq_q_legacy_paid_locked">我买的时候这个 app 还是付费的，现在有些功能被锁上了。</string>
+    <string name="faq_a_legacy_paid_locked">你买到的东西都还是你的。这种情况通常出现在清除 app 数据或换新手机重装之后，app 用来认出你的安装日期被重置了。给我们写信，附上 Google Play 收据上这个 app 本身的订单编号，我们会给你一个兑换码，把全部功能重新打开。</string>
+
+    <string name="faq_q_refund">怎么退款？</string>
+    <string name="faq_a_refund">购买后 48 小时内，直接到 Google Play 的订单记录里自助申请退款，这是最快的方式。超过 48 小时的话，在购买后 7 天内给我们写信，无条件退款、不问理由。信里附上 Google Play 收据上的订单编号，我们才能找到那一笔。</string>
+    <string name="faq_q_paid_not_subscription">这是订阅制吗？</string>
+    <string name="faq_a_paid_not_subscription">不是。在 Google Play 买一次 app 就是全部了：没有订阅、没有内购、没有广告，也没有任何功能会事后再跟你收一次钱。购买跟着你的 Google 账号，不是跟着手机。</string>
+    <string name="faq_q_paid_promo_forever">我是在限时免费期间安装的，以后功能会被锁掉吗？</string>
+    <string name="faq_a_paid_promo_forever">不会。活动期间安装就等于用当时的价格买下这个 app，所有功能永久是你的。活动结束后照样如此，同一个 Google 账号换新手机重装也不再收费。</string>
+    <string name="faq_q_paid_reinstall">换了新手机要怎么安装？</string>
+    <string name="faq_a_paid_reinstall">用当初购买的同一个 Google 账号打开商店页，显示的会是“安装”而不是价格。主机不会跟着转移，要在新手机上把每台主机重新配对一次；配对密钥只留在当初配对的那部手机上。</string>
+    <string name="faq_q_paid_included">包含哪些功能？</string>
+    <string name="faq_a_paid_included">全部，从第一次打开就有：1080p 与 60 fps 串流、手动码率、HEVC 与 HDR、FSR 锐化与性能叠加层、在家以外的地方远程游玩、在 Android TV 上串流、画中画，以及把游戏画面送到电视、手机当手柄。手柄模式、连接诊断、主机快捷方式小组件，还有不限数量的主机与账号也都在里面。</string>
+    <string name="faq_q_paid_bought_before_sale">我刚用原价买完，特价就开始了。</string>
+    <string name="faq_a_paid_bought_before_sale">给我们写信。购买后 48 小时内，最快的做法是自己到 Google Play 的订单记录里退款，再用特价重新购买。超过 48 小时的话，写信附上 Google Play 收据上的订单编号，我们退还差额。</string>
+
+    <!-- ============================== F. 其他 ============================== -->
+    <string name="faq_q_widget">可以在手机桌面上唤醒主机吗？</string>
+    <string name="faq_a_widget">可以。从桌面的小组件列表里添加“主机快捷方式”并选一台主机。“唤醒”不用打开 app 就会发送唤醒。“连接”在小组件上次在网络上找到主机时会直接进入手柄模式，否则只打开 app。两者都只在同一个网络上有效，小组件是免费的。</string>
+
+    <string name="faq_q_android_tv">有 Android TV 版吗？</string>
+    <string name="faq_a_android_tv">有，同一个 app 可以装在 Android TV 和 Google TV 上。在电视上串流属于 Pro，用同一个 Google 账号在手机上买过，电视上也会一并解锁。电视要接蓝牙或 USB 手柄才能玩，遥控器只用来操作菜单。串流中按遥控器的确认键或菜单键，或者在手柄上同时按住 L1、R1、L3、R3，就能叫出快捷面板。</string>
+    <string name="faq_a_android_tv_paid">有，同一个 app 可以装在 Android TV 和 Google TV 上。在电视上用当初购买的同一个 Google 账号打开商店，就能直接安装、不额外收费。电视要接蓝牙或 USB 手柄才能玩，遥控器只用来操作菜单。串流中按遥控器的确认键或菜单键，或者在手柄上同时按住 L1、R1、L3、R3，就能叫出快捷面板。</string>
+    <!-- 免費下載版用（17 D10 起 TV 串流免費）：上面 _paid 那條講「用買的帳號裝」，只對付費下載版成立 -->
+    <string name="faq_a_android_tv_free">有，同一个 app 可以装在 Android TV 和 Google TV 上，在电视上串流是免费的。电视要接蓝牙或 USB 手柄才能玩，遥控器只用来操作菜单。串流中按遥控器的确认键或菜单键，或者在手柄上同时按住 L1、R1、L3、R3，就能叫出快捷面板。</string>
+
+    <string name="faq_q_tv_pairing">怎么在电视上配对主机？</string>
+    <string name="faq_a_tv_pairing">在电视首页选“添加主机”，再选主机型号。到账号那一步时，打开手机上的这个 app，进入“设置 → 账号”，复制那里显示的 Account ID，照着输入到电视上；它有 12 个字符，通常以 = 结尾。接着选主机，再用电视屏幕上的数字键盘输入主机上显示的配对码。电视只能用配对码配对。</string>
+
+    <string name="faq_q_version_mismatch">提示主机系统已更新，要等 app 更新。</string>
+    <string name="faq_a_version_mismatch">主机的系统更新换掉了 Remote Play 的协议版本，手机这一侧没有绕过去的办法。解决办法是等 app 更新，这类更新我们会优先处理。如果已经过了几天还没好，写信告诉我们主机的系统软件版本。</string>
+
+    <string name="faq_q_language">可以更改 app 的语言吗？</string>
+    <string name="faq_a_language">app 会跟随手机的语言，目前支持 19 种语言。Android 13 及以上可以只给这个 app 换语言：系统设置 → 应用 → Relaypad → 语言；更早的版本请修改手机语言。</string>
+
+    <string name="faq_q_privacy_data">这个 app 会收集哪些数据？</string>
+    <string name="faq_a_privacy_data">匿名的使用事件，用来看哪些页面会出错；以及远程配置，用来开关功能。事件不会带上你的 Account ID、IP 地址或主机名称，你和主机之间也没有我们的服务器。“使用统计”可以在“设置 → 隐私”里关掉，远程配置则仍会照常获取。</string>
+
+    <string name="faq_q_feedback">怎么反馈问题或提建议？</string>
+    <string name="faq_a_feedback">用“设置 → 关于”里的“意见反馈”、这一页最下面的按钮，或者连接诊断里的“给我们写信”。邮件会自动附上机型、系统与 app 版本、语言、最近一次连接诊断摘要和 Pro 状态，我们才能对上你遇到的情况。正文写清楚你做了什么、结果是什么就好。</string>
+    <string name="faq_a_feedback_paid">用“设置 → 关于”里的“意见反馈”、这一页最下面的按钮，或者连接诊断里的“给我们写信”。邮件会自动附上机型、系统与 app 版本、语言和最近一次连接诊断摘要，我们才能对上你遇到的情况。正文写清楚你做了什么、结果是什么就好。</string>
+
+</resources>

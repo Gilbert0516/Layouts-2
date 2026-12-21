@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        一鍵登入開播（docs/28 §6.2）：LoginResult.NotEligible.detailKey 指到這裡的 key，
+        畫面拿到 key 後用一張 key → R.string 的表對照，不要用 getIdentifier（release 開了資源縮減，只靠名字查的字串會被刪）。
+        寫給第一次開播的人看：講清楚是平台那邊的帳號狀態，不是 app 壞了，以及去哪裡處理。
+    -->
+    <string name="live_auth_twitch_not_eligible">Twitch 暂时不给这个账号发推流码。通常是没开启两步验证，或者账号目前不能直播。请到 Twitch 的安全设置里处理好，再重新登录。</string>
+    <string name="live_auth_youtube_not_enabled">这个 YouTube 频道还没开通直播功能。请在 YouTube 工作室里开通，第一次最长可能要等 24 小时，之后再重新登录。</string>
+    <string name="live_auth_youtube_blocked">YouTube 已暂停这个频道的直播功能。请到 YouTube 工作室查看频道状态。</string>
+    <string name="live_auth_youtube_no_channel">这个 Google 账号还没有 YouTube 频道。请先在 YouTube 上创建频道，再重新登录。</string>
+    <!-- 新建 YouTube 直播時的預設標題（使用者還沒改過標題時），觀眾會看到；%1$s 是頻道名稱 -->
+    <string name="live_auth_youtube_default_title">%1$s 正在直播</string>
+</resources>

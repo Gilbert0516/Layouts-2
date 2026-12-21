@@ -1,0 +1,60 @@
+*.iml
+.gradle
+/local.properties
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+.kotlin
+local.properties
+
+# 建構產物
+build/
+bin/
+out/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# 簽名與金鑰（絕不進版控）
+*.jks
+*.keystore
+keystore.properties
+
+# Firebase / Play 配置
+google-services*.json
+!app/google-services.json.example
+play-service-account.json
+
+# Claude 工作階段檔
+.claude/*.lock
+
+# DSH 工作階段與暫存目錄（工具產生，不進版控）
+.dsh/
+.dsh-tmp/
+
+# fastlane 執行產物（metadata 樹要進版控，這幾個不要）
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/test_output/
+*service-account*.json
+
+# Play 商店素材：可重生的成品圖只留本地，不進版控
+# 提交的是「重生所需的來源」：store/copy.json、store/redraw/、store/art/*.py、store/variants.py、fastlane 的文案 txt
+/fastlane/metadata/android/*/images/
+/store/out/
+/store/out-*/
+/store/palettes/
+# 截圖的 app 畫面是 HTML 重畫的（store/redraw/）：底圖、組裝出來的 HTML、插圖成品、備用風格的設定都可重生
+/store/shots/
+/store/redraw/screens*.html
+/store/redraw/__pycache__/
+/store/art/tv-scene*.png
+/store/copy-b.json
+/store/copy-c.json
+
+# Play 大量報表 bucket 名（funnel.py 用）
+.play-reports-bucket

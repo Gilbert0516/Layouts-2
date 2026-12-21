@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rp_connect_wait_estimate">Обычно занимает 20–40 секунд</string>
+    <string name="rp_connect_wait_details_show">Показать подробности</string>
+    <string name="rp_connect_wait_details_hide">Скрыть подробности</string>
+    <string name="rp_connect_wait_details_empty">Пока ничего не записано.</string>
+    <string name="rp_connect_wait_tip_label">Совет</string>
+    <string name="rp_connect_wait_tip_setup_once">Эта настройка нужна только один раз. Дальше достаточно нажать «Играть» на главном экране.</string>
+    <string name="rp_connect_wait_tip_psn_wait">Большую часть этого времени PlayStation Network передаёт запрос на вашу консоль. Ничего не зависло.</string>
+    <string name="rp_connect_wait_tip_same_wifi">В одной сети Wi-Fi с консолью «Играть» подключается за несколько секунд.</string>
+    <string name="rp_connect_wait_tip_wake_settings">Чтобы будить консоль вне дома, включите в её настройках энергосбережения «Оставаться подключённым к Интернету» и «Включение консоли по сети».</string>
+    <string name="rp_connect_wait_tip_5ghz">Самая плавная картинка — при Wi-Fi 5 ГГц на телефоне и кабеле на консоли.</string>
+    <string name="rp_connect_wait_tip_mobile_data">Мобильный интернет тоже подходит, расход примерно 2–6 ГБ в час. В разделе «Настройки → Мобильный интернет» можно снизить качество до 720p.</string>
+</resources>

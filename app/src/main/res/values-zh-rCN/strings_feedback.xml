@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_feedback">意见反馈</string>
+    <string name="settings_feedback_desc">有问题、有 bug、有想法，给我们写信。</string>
+    <string name="feedback_subject">Relaypad 意见反馈</string>
+    <string name="feedback_body_hint">以下信息能帮助开发者定位问题，请不要删除。</string>
+    <string name="feedback_body_prompt">请在下方描述你遇到的问题或建议：</string>
+    <string name="feedback_diagnostics_copied">已复制诊断信息</string>
+    <string name="error_no_app_to_handle">没有可以处理的应用。</string>
+</resources>

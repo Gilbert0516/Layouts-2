@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AI 副駕駛：串流頁入口、提問列、字幕條、錯誤文案（docs/23/06 §3.2、§3.3、§3.9）。 -->
+<resources>
+    <!-- HUD 入口（無障礙描述） -->
+    <string name="copilot_hud_voice">음성으로 AI에게 질문</string>
+
+    <!-- 提問列 -->
+    <string name="copilot_prompt_listening">듣는 중…</string>
+    <string name="copilot_prompt_mic">길게 눌러 말하기</string>
+    <string name="copilot_prompt_no_speech">잘 못 들었어요. 다시 길게 눌러 말하세요</string>
+    <string name="copilot_prompt_mic_denied">마이크 권한이 없어요. 대신 공략 패널에서 입력하세요</string>
+    <string name="copilot_close">닫기</string>
+
+    <!-- 字幕條 -->
+    <string name="copilot_bar_thinking">생각 중…</string>
+    <string name="copilot_bar_guess">추측</string>
+    <string name="copilot_bar_expand">답변 전체 보기</string>
+    <string name="copilot_bar_collapse">접기</string>
+    <string name="copilot_open_settings">설정으로 이동</string>
+
+    <!-- 快捷面板 -->
+    <string name="copilot_panel_title">AI 코파일럿</string>
+    <string name="copilot_panel_enabled">화면에 대해 질문</string>
+    <string name="copilot_panel_enabled_subtitle">질문할 때만 화면을 제공업체로 보내요</string>
+    <string name="copilot_panel_describe">화면 설명</string>
+
+    <!-- 錯誤：每一種 CopilotError 一條 -->
+    <string name="copilot_bar_error_no_key">먼저 설정에서 API 키를 추가하세요</string>
+    <string name="copilot_bar_error_unauthorized">이 키는 받아들여지지 않았어요. 설정에서 확인하세요</string>
+    <string name="copilot_bar_error_rate_limited">한꺼번에 질문이 너무 많아요. 잠시 후 다시 시도하세요</string>
+    <string name="copilot_bar_error_timeout">제공업체가 응답하지 않아요</string>
+    <string name="copilot_bar_error_network">제공업체에 연결할 수 없어요. 연결을 확인하세요</string>
+    <string name="copilot_bar_error_refused">그 질문에는 답하지 않을게요</string>
+    <string name="copilot_bar_error_server">제공업체 쪽에 문제가 있어요. 나중에 다시 시도하세요</string>
+    <string name="copilot_bar_error_malformed">응답이 깨져서 왔어요. 다시 물어보세요</string>
+    <string name="copilot_bar_error_unknown">문제가 생겼어요. 다시 시도하세요</string>
+    <string name="copilot_bar_error_search_disabled">이 키가 속한 조직에서 웹 검색을 꺼 두었어요.</string>
+
+    <!-- 攻略面板（docs/23/08 §2.2、§2.3） -->
+    <string name="copilot_hud_guide">공략</string>
+    <string name="copilot_panel_guide">공략 패널</string>
+    <string name="copilot_guide_title">공략</string>
+    <string name="copilot_guide_tab_current">현재</string>
+    <string name="copilot_guide_tab_recent">최근</string>
+    <string name="copilot_guide_game_hint">게임 이름 (입력하면 더 정확해요)</string>
+    <string name="copilot_guide_topic_hint">어디서 막혔나요?</string>
+    <string name="copilot_guide_search">검색</string>
+    <string name="copilot_guide_cancel">취소</string>
+    <string name="copilot_guide_quick_boss">보스 공략</string>
+    <string name="copilot_guide_quick_stuck">스토리 진행 막힘</string>
+    <string name="copilot_guide_quick_collect">수집 요소</string>
+    <string name="copilot_guide_quick_build">빌드·스킬</string>
+    <string name="copilot_guide_quick_start">초반 공략</string>
+    <string name="copilot_guide_suggest_loading">화면을 보고 게임을 확인하는 중…</string>
+    <string name="copilot_guide_suggest_refresh">다시 확인</string>
+    <string name="copilot_guide_searching">검색 중…</string>
+    <string name="copilot_guide_searching_query">검색 중: %1$s</string>
+    <plurals name="copilot_guide_searched_count">
+        <item quantity="other">검색 %1$d회</item>
+    </plurals>
+    <string name="copilot_guide_elapsed">%1$d초</string>
+    <string name="copilot_guide_plain_notice">웹 검색 없음: 모델이 원래 알고 있는 지식으로 작성해서 정보가 오래됐을 수 있어요.</string>
+    <string name="copilot_guide_search_incomplete">일부 검색이 완료되지 않았어요.</string>
+    <string name="copilot_guide_sources">출처</string>
+    <string name="copilot_guide_version">v%1$d</string>
+    <string name="copilot_guide_copy">복사</string>
+    <string name="copilot_guide_copied">복사됨</string>
+    <string name="copilot_guide_followup_hint">추가 질문이나 다시 써 달라는 요청…</string>
+    <string name="copilot_guide_attach_frame">현재 화면 첨부</string>
+    <string name="copilot_guide_send">보내기</string>
+    <string name="copilot_guide_recent_empty">검색한 공략은 여기에 저장돼요.</string>
+    <string name="copilot_guide_delete">삭제</string>
+    <string name="copilot_guide_disclaimer">게임 내 안내와 다르면 게임 내 안내를 따르세요.</string>
+    <string name="copilot_guide_unknown_game">알 수 없는 게임</string>
+    <string name="copilot_guide_section_summary">요약</string>
+    <string name="copilot_guide_section_prep">준비</string>
+    <string name="copilot_guide_section_steps">단계</string>
+    <string name="copilot_guide_section_pitfalls">자주 하는 실수</string>
+    <string name="copilot_guide_step_done">완료</string>
+    <string name="copilot_guide_step_todo">미완료</string>
+</resources>

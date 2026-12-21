@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AI 副駕駛：設定頁、語音指令表（docs/23/06 §3.6、§3.8、§3.11）。服務商與產品名不翻譯。 -->
+<resources>
+    <!-- 設定頁入口 -->
+    <string name="copilot_section">AI-copiloot</string>
+    <string name="copilot_settings_row">AI-copiloot</string>
+    <string name="copilot_settings_row_subtitle">Opgezochte gameguides op het streamscherm, spraakopdrachten, schermbeschrijvingen</string>
+
+    <!-- 設定頁 -->
+    <string name="copilot_title">AI-copiloot</string>
+    <string name="copilot_remote_off">Deze functie staat voorlopig uit.</string>
+    <string name="copilot_enable">AI-copiloot gebruiken</string>
+    <string name="copilot_enable_subtitle">Druk lang op de stream om te vragen wat je ziet</string>
+    <string name="copilot_not_set_up">Nog niet ingesteld. Kies een aanbieder en voeg een sleutel toe.</string>
+
+    <string name="copilot_section_provider">Aanbieder</string>
+    <string name="copilot_provider_anthropic">Anthropic</string>
+    <string name="copilot_provider_anthropic_desc">Claude-modellen, met je eigen Anthropic-sleutel</string>
+    <string name="copilot_provider_google">Google</string>
+    <string name="copilot_provider_google_desc">Gemini-modellen, met je eigen Google AI Studio-sleutel</string>
+    <string name="copilot_provider_deepseek">DeepSeek</string>
+    <string name="copilot_provider_deepseek_desc">DeepSeek V4.1 Flash-modellen, met je eigen DeepSeek-sleutel</string>
+    <string name="copilot_provider_openai">OpenAI-compatibel</string>
+    <string name="copilot_provider_openai_desc">OpenAI, OpenRouter, Ollama of elk ander compatibel endpoint</string>
+    <string name="copilot_provider_short_anthropic">Anthropic</string>
+    <string name="copilot_provider_short_google">Google</string>
+    <string name="copilot_provider_short_deepseek">DeepSeek</string>
+    <string name="copilot_provider_short_openai">OpenAI</string>
+    <string name="copilot_get_key">Sleutel aanvragen</string>
+    <string name="copilot_price_format">Ongeveer $%1$s per vraag</string>
+    <string name="copilot_price_unknown">De kosten hangen af van het endpoint</string>
+
+    <string name="copilot_key_saved">Opgeslagen sleutel</string>
+    <string name="copilot_key_stored_note">Versleuteld opgeslagen, alleen op deze telefoon.</string>
+    <string name="copilot_key_clear">Wissen</string>
+    <string name="copilot_key_label">API-sleutel</string>
+    <string name="copilot_key_label_replace">Sleutel vervangen</string>
+    <string name="copilot_key_placeholder">Plak je sleutel hier</string>
+    <string name="copilot_key_show">Tonen</string>
+    <string name="copilot_key_hide">Verbergen</string>
+    <string name="copilot_key_paste">Plakken</string>
+    <string name="copilot_key_save">Opslaan</string>
+    <string name="copilot_key_warning_format">Dit lijkt een sleutel van %1$s. Je kunt hem toch opslaan.</string>
+
+    <string name="copilot_model_label">Model</string>
+    <string name="copilot_model_placeholder_empty">Vul een modelnaam in</string>
+    <string name="copilot_base_url_label">Basis-URL</string>
+
+    <string name="copilot_probe">Verbinding testen</string>
+    <string name="copilot_probe_running">Testen…</string>
+    <string name="copilot_probe_ok_format">Verbonden in %1$d ms. Antwoord: %2$s</string>
+    <string name="copilot_probe_missing_base_url">Vul eerst de basis-URL in.</string>
+    <string name="copilot_probe_missing_model">Vul eerst een modelnaam in.</string>
+
+    <string name="copilot_error_no_key">Voeg eerst een sleutel toe.</string>
+    <string name="copilot_error_unauthorized">De sleutel is geweigerd. Controleer of hij volledig is en bij deze aanbieder hoort.</string>
+    <string name="copilot_error_rate_limited">Te veel verzoeken, of het tegoed van het account is op. Probeer het later opnieuw.</string>
+    <string name="copilot_error_timeout">Geen antwoord op tijd. Controleer je verbinding.</string>
+    <string name="copilot_error_network">Kan de aanbieder niet bereiken. Controleer je verbinding.</string>
+    <string name="copilot_error_refused">Het model weigerde te antwoorden.</string>
+    <string name="copilot_error_server_format">Er ging iets mis bij de aanbieder (%1$d). Probeer het later opnieuw.</string>
+    <string name="copilot_error_malformed">Het antwoord kwam terug in een vorm die we niet kunnen lezen. Controleer de modelnaam.</string>
+    <string name="copilot_error_unknown">Er ging iets mis. Probeer het opnieuw.</string>
+    <string name="copilot_error_search_disabled">De organisatie van deze sleutel heeft zoeken op het web uitgezet.</string>
+
+    <string name="copilot_section_behavior">Gedrag</string>
+    <string name="copilot_long_press">Lang drukken voor guides</string>
+    <string name="copilot_long_press_subtitle">Druk lang op de stream om het gameguidepaneel te openen</string>
+    <string name="copilot_tts">Antwoorden voorlezen</string>
+    <string name="copilot_tts_subtitle">Gebruikt de voorleesstem van je telefoon</string>
+
+    <string name="copilot_section_guide">Gameguides</string>
+    <string name="copilot_guide_depth">Zoekdiepte</string>
+    <string name="copilot_guide_depth_subtitle">Hoeveel webzoekopdrachten één guide mag gebruiken</string>
+    <string name="copilot_guide_depth_low">Licht (max. 3)</string>
+    <string name="copilot_guide_depth_medium">Standaard (max. 5)</string>
+    <string name="copilot_guide_depth_high">Grondig (max. 8)</string>
+    <string name="copilot_guide_english">Ook in het Engels zoeken</string>
+    <string name="copilot_guide_english_subtitle">Engelse bronnen zijn meestal het meest volledig; de guide wordt nog steeds in jouw taal geschreven</string>
+    <string name="copilot_guide_price">Geschatte kosten per guide</string>
+    <string name="copilot_guide_price_value">Ongeveer $%1$s</string>
+    <string name="copilot_guide_clear">Opgeslagen guides verwijderen</string>
+    <plurals name="copilot_guide_clear_subtitle">
+        <item quantity="one">%1$d guide opgeslagen op deze telefoon</item>
+        <item quantity="other">%1$d guides opgeslagen op deze telefoon</item>
+    </plurals>
+    <string name="copilot_guide_clear_confirm">Alle opgeslagen guides verwijderen? Dit kan niet ongedaan worden gemaakt.</string>
+
+    <string name="copilot_section_voice">Spraakopdrachten</string>
+    <string name="copilot_voice_row">Spraakopdrachten</string>
+    <string name="copilot_voice_row_subtitle">Zeg ‘kaart openen’ en de knop wordt ingedrukt, zonder model</string>
+
+    <string name="copilot_section_usage">Gebruik</string>
+    <string name="copilot_usage_title">Deze maand</string>
+    <string name="copilot_usage_subtitle">Alleen op deze telefoon geteld en nooit geüpload. De kosten zijn een schatting.</string>
+    <plurals name="copilot_usage_value">
+        <item quantity="one">%1$d vraag · ongeveer $%2$s</item>
+        <item quantity="other">%1$d vragen · ongeveer $%2$s</item>
+    </plurals>
+    <plurals name="copilot_usage_searches">
+        <item quantity="one">%1$d webzoekopdracht</item>
+        <item quantity="other">%1$d webzoekopdrachten</item>
+    </plurals>
+
+    <string name="copilot_privacy_title">Voordat je een sleutel opslaat</string>
+    <string name="copilot_privacy_body">Het beeld wordt alleen verstuurd als je een vraag stelt, en alleen naar de aanbieder die je hier instelt. Er zit geen server van ons tussen, we zien je vragen en beelden nooit en we houden geen logboeken bij.</string>
+    <string name="copilot_privacy_ok">Begrepen</string>
+    <string name="copilot_action_cancel">Annuleren</string>
+
+    <!-- 語音指令表 -->
+    <string name="copilot_voice_title">Spraakopdrachten</string>
+    <string name="copilot_voice_intro">Een herkende opdracht wordt meteen uitgevoerd, zonder het model te vragen. Tik op een opdracht om de knop te wijzigen of eigen zinnen toe te voegen.</string>
+    <string name="copilot_voice_off">Uit</string>
+    <string name="copilot_voice_action_buttons_format">Drukt op %1$s</string>
+    <string name="copilot_voice_action_changed_format">%1$s (gewijzigd)</string>
+    <string name="copilot_voice_action_screenshot">Slaat een schermafbeelding op deze telefoon op</string>
+    <string name="copilot_voice_action_home">Gaat naar het beginscherm van de console</string>
+    <string name="copilot_voice_action_mic">Dempt de consolemicrofoon of zet hem weer aan</string>
+    <string name="copilot_voice_action_describe">Beschrijft wat er op het scherm staat</string>
+    <string name="copilot_voice_button">Knop</string>
+    <string name="copilot_voice_button_default">Standaard</string>
+    <string name="copilot_voice_button_picker_title">Welke knop?</string>
+    <string name="copilot_voice_button_picker_text">Wordt één keer ingedrukt als je deze opdracht zegt.</string>
+    <string name="copilot_voice_synonyms">Jouw zinnen</string>
+    <string name="copilot_voice_synonyms_empty">Voorlopig alleen de ingebouwde zinnen.</string>
+    <string name="copilot_voice_synonym_label">Zin toevoegen</string>
+    <string name="copilot_voice_synonym_placeholder">bijv. laat de kaart zien</string>
+    <string name="copilot_voice_synonym_add">Toevoegen</string>
+    <string name="copilot_voice_synonym_remove">Verwijderen</string>
+
+    <string name="voice_cmd_name_map">Kaart openen</string>
+    <string name="voice_cmd_name_pause">Pauze</string>
+    <string name="voice_cmd_name_screenshot">Schermafbeelding</string>
+    <string name="voice_cmd_name_share">Delen</string>
+    <string name="voice_cmd_name_home">Beginscherm van de console</string>
+    <string name="voice_cmd_name_touchpad">Touchpad</string>
+    <string name="voice_cmd_name_mic">Consolemicrofoon</string>
+    <string name="voice_cmd_name_describe">Scherm beschrijven</string>
+
+    <!-- 改鍵選單的鍵名 -->
+    <string name="copilot_btn_cross">Kruisje</string>
+    <string name="copilot_btn_circle">Rondje</string>
+    <string name="copilot_btn_square">Vierkantje</string>
+    <string name="copilot_btn_triangle">Driehoekje</string>
+    <string name="copilot_btn_dpad_up">D-pad omhoog</string>
+    <string name="copilot_btn_dpad_down">D-pad omlaag</string>
+    <string name="copilot_btn_dpad_left">D-pad links</string>
+    <string name="copilot_btn_dpad_right">D-pad rechts</string>
+    <string name="copilot_btn_share">Create / Share</string>
+    <string name="copilot_btn_touchpad">Touchpad</string>
+    <string name="copilot_btn_ps">PS-knop</string>
+</resources>

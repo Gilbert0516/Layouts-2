@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_feedback">ご意見を送る</string>
+    <string name="settings_feedback_desc">ご質問、不具合、ご要望はメールでお寄せください。</string>
+    <string name="feedback_subject">Relaypad へのご意見</string>
+    <string name="feedback_body_hint">以下の情報は開発者が問題を特定するのに役立ちます。削除しないでください。</string>
+    <string name="feedback_body_prompt">お困りの内容やご要望を、この下にお書きください：</string>
+    <string name="feedback_diagnostics_copied">診断情報をコピーしました</string>
+    <string name="error_no_app_to_handle">処理できるアプリがありません。</string>
+</resources>

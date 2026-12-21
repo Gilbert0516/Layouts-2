@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 標題區 -->
+    <string name="pro_title">Mở khóa Pro</string>
+    <string name="pro_subtitle">Mua một lần, mở khóa mọi thứ vĩnh viễn. Không thuê bao, không quảng cáo.</string>
+    <string name="pro_close">Đóng</string>
+
+    <!-- 免費與 Pro 對照表 -->
+    <string name="pro_column_free">Miễn phí</string>
+    <string name="pro_row_controller">Chế độ tay cầm, trọn vẹn</string>
+    <string name="pro_row_stream_local">Stream nội bộ ở 720p / 30 fps</string>
+    <string name="pro_row_doctor">Chẩn đoán kết nối</string>
+    <string name="pro_row_hosts">Nhiều máy chơi game và nhiều tài khoản</string>
+    <string name="pro_row_resolution">1080p và 60 fps</string>
+    <string name="pro_row_bitrate">Bitrate thủ công</string>
+    <string name="pro_row_hevc">HEVC và HDR</string>
+    <string name="pro_row_enhance">Làm nét FSR và lớp phủ hiệu năng</string>
+    <string name="pro_row_remote">Chơi từ bên ngoài mạng nhà bạn</string>
+    <string name="pro_row_tv">Android TV</string>
+    <string name="pro_row_pip">Cửa sổ nổi</string>
+    <string name="pro_row_external_display">Game lên TV, tay cầm ở điện thoại</string>
+    <string name="pro_row_haptics">Phản hồi rung qua USB và cò thích ứng</string>
+    <string name="pro_row_soon">Sẽ có trong bản cập nhật sau</string>
+    <string name="pro_section_roadmap">Trong bản cập nhật sau (mua bây giờ không mở khóa sớm hơn)</string>
+
+    <!-- 價格卡 -->
+    <string name="pro_discount_label">Giá ra mắt</string>
+    <string name="pro_discount_countdown">Kết thúc sau %1$s</string>
+    <string name="pro_countdown_days">%1$d ngày %2$02d:%3$02d</string>
+    <string name="pro_price_original_label">Giá gốc</string>
+
+    <!-- 購買區 -->
+    <string name="pro_buy_now">Mở khóa ngay</string>
+    <string name="pro_one_time_note">Thanh toán một lần. Dùng được trên mọi thiết bị đăng nhập cùng một tài khoản Google.</string>
+    <string name="pro_restore">Khôi phục giao dịch mua</string>
+    <string name="pro_privacy_policy">Quyền riêng tư</string>
+    <string name="pro_pending_note">Khoản thanh toán của bạn vẫn đang chờ Google Play xử lý. Pro sẽ tự mở khóa khi thanh toán hoàn tất, bạn không cần mua lại.</string>
+    <string name="pro_refund_note">Hoàn tiền: trong vòng 48 giờ sau khi mua, hãy yêu cầu hoàn tiền trên Google Play. Sau thời gian đó, hãy gửi email cho chúng tôi trong vòng 7 ngày kể từ ngày mua và chúng tôi sẽ hoàn tiền, không hỏi lý do.</string>
+
+    <!-- 已解鎖狀態 -->
+    <string name="pro_unlocked_title">Đã mở khóa Pro</string>
+    <string name="pro_unlocked_desc">Mọi tính năng Pro đều đã sẵn sàng trên thiết bị này.</string>
+
+    <!-- 提示條 -->
+    <string name="pro_purchase_success">Mua thành công, đã mở khóa Pro.</string>
+    <string name="pro_purchase_failed">Mua thất bại, vui lòng thử lại sau.</string>
+    <string name="pro_purchase_canceled">Đã hủy giao dịch mua.</string>
+    <string name="pro_restore_success">Đã khôi phục giao dịch mua, Pro đã mở khóa.</string>
+    <string name="pro_restore_none">Không tìm thấy giao dịch mua nào cho tài khoản Google đang đăng nhập Google Play.</string>
+    <string name="pro_price_not_ready">Đang kết nối tới Google Play, vui lòng thử lại sau giây lát.</string>
+    <string name="pro_purchase_pending">Thanh toán đang chờ xử lý. Pro sẽ tự động mở khóa khi Google Play xác nhận.</string>
+    <string name="pro_restore_error">Không kết nối được Google Play. Hãy kiểm tra kết nối và chắc chắn bạn đã đăng nhập Google Play, rồi thử lại.</string>
+    <string name="pro_restore_pending">Giao dịch mua của bạn vẫn đang chờ Google Play xử lý thanh toán. Pro sẽ mở khóa khi thanh toán hoàn tất.</string>
+
+</resources>

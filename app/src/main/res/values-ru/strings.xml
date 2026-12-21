@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="host_state_ready">Готова</string>
+    <string name="console_generation_4">4-е поколение</string>
+    <string name="console_generation_5">5-е поколение</string>
+
+
+    <string name="action_controller_mode">Контроллер</string>
+    <string name="action_stream_mode">Трансляция</string>
+    <string name="action_ok">ОК</string>
+
+
+
+    <!-- Главная -->
+    <string name="home_subtitle">// Lobby</string>
+    <string name="home_section_hosts">Консоли</string>
+    <string name="home_notice_dismiss">Скрыть</string>
+    <string name="device_warning_body">Этот телефон может не справиться с трансляцией: %1$s. Попробовать всё равно можно; самая надёжная настройка — 720p / 30 fps.</string>
+    <string name="device_warning_reason_separator">", "</string>
+    <string name="device_warning_reason_ram">меньше 4 ГБ памяти</string>
+    <string name="device_warning_reason_low_ram">режим устройства с малым объёмом памяти</string>
+    <string name="device_warning_reason_decoder">нет аппаратного видеодекодера</string>
+    <string name="home_section_modes">Играть</string>
+    <string name="home_section_doctor">Подключение</string>
+    <string name="home_empty_title">Консолей пока нет</string>
+    <string name="home_empty_description">Relaypad нужен, чтобы играть на PS5 или PS4, которая у вас уже есть. Собственных игр и облачного гейминга в нём нет.</string>
+    <string name="home_empty_action">Настроить консоль</string>
+    <string name="home_add_host">Добавить ещё консоль</string>
+    <string name="home_manage_hosts">Управление</string>
+    <string name="home_host_paired">Сопряжена</string>
+    <string name="home_host_never_connected">Подключений ещё не было</string>
+    <string name="home_host_status_lan_ready">В этой сети · Включена</string>
+    <string name="home_host_status_lan_standby">В этой сети · Режим ожидания</string>
+    <string name="home_host_status_searching">Идёт поиск…</string>
+    <string name="home_host_status_away">Не в этой сети</string>
+    <string name="home_host_status_offline">Офлайн</string>
+    <string name="home_host_running_app">В игре: %1$s</string>
+    <string name="home_play_searching">Поиск консоли…</string>
+    <string name="home_play_waking">Пробуждение консоли…</string>
+    <string name="home_play_cancel">Отмена</string>
+    <string name="home_mode_stream">Трансляция</string>
+    <string name="home_mode_remote">Удалённо</string>
+    <string name="home_mode_pad">Геймпад</string>
+    <string name="home_start_stream">Начать трансляцию</string>
+    <string name="home_start_remote">Играть удалённо</string>
+    <string name="home_start_pad">Использовать как геймпад</string>
+    <string name="home_hint_stream_ready">Трансляция через эту сеть с минимальной задержкой</string>
+    <string name="home_hint_standby_wake">В режиме ожидания. Сначала консоль будет разбужена.</string>
+    <string name="home_hint_stream_away">Не найдена в этой сети. Вы не дома? Выберите «Удалённо».</string>
+    <string name="home_hint_remote_fallback">Консоль не найдена в этой сети, поэтому выбран режим «Удалённо». Нажмите, чтобы подключиться.</string>
+    <string name="home_hint_pad_away">Для режима геймпада телефон и консоль должны быть в одной сети</string>
+    <string name="home_controller_subtitle">Телефон вместо геймпада</string>
+    <string name="home_doctor_title">Диагностика подключения</string>
+    <string name="home_doctor_description">Проверяет вашу сеть и консоль.</string>
+    <string name="home_doctor_action">Запустить</string>
+    <string name="home_footer_unofficial">Неофициальное приложение. Не связано с производителем консоли.</string>
+    <string name="action_settings">Настройки</string>
+    <string name="action_back">Назад</string>
+
+    <!-- Настройки -->
+    <string name="settings_title">Настройки</string>
+    <string name="settings_section_consoles">Консоли</string>
+    <string name="settings_row_hosts">Консоли</string>
+    <string name="settings_row_hosts_subtitle">Переименовать, разбудить, сопрячь заново или удалить</string>
+    <string name="settings_row_accounts">Аккаунты</string>
+    <string name="settings_row_accounts_subtitle">Учётные записи для сопряжения</string>
+    <string name="settings_section_stream">Трансляция</string>
+    <string name="settings_section_pad">Контроллер</string>
+    <string name="settings_section_network">Сеть</string>
+    <string name="settings_section_privacy">Конфиденциальность</string>
+    <string name="settings_section_appearance">Оформление</string>
+    <string name="settings_section_about">О приложении</string>
+    <string name="settings_row_quality">Качество видео</string>
+    <string name="settings_row_layouts">Раскладки геймпада</string>
+    <string name="settings_row_layouts_subtitle">Изменить, переименовать или удалить раскладки экранного геймпада</string>
+    <string name="settings_row_remote">Удалённое подключение</string>
+    <string name="settings_row_doctor">Диагностика подключения</string>
+    <string name="settings_row_doctor_subtitle">Проверка сети и консоли в одно касание</string>
+    <string name="settings_row_port_forward">Проброс портов роутера</string>
+    <string name="settings_row_port_forward_subtitle">Пробросьте или удалите порты консоли на роутере</string>
+    <string name="settings_row_port_guessing">Перебор портов для удалённого подключения</string>
+    <string name="settings_row_port_guessing_subtitle">Помогает на мобильных точках доступа и в строгих сетях. Открывает больше сокетов, поэтому оставьте выключенным, если подключение ещё ни разу не срывалось.</string>
+    <string name="settings_row_analytics">Статистика использования</string>
+    <string name="settings_row_analytics_subtitle">Только анонимные события. Без данных аккаунта и сети.</string>
+    <string name="settings_row_theme">Тема</string>
+    <string name="settings_row_version">Версия</string>
+    <string name="settings_row_licenses">Лицензии открытого ПО</string>
+
+    <!-- Оформление -->
+    <string name="appearance_title">Оформление</string>
+    <string name="theme_hud_name">Арена HUD</string>
+    <string name="theme_hud_description">Холодная тёмная основа, панели со скосами, синее свечение.</string>
+    <string name="theme_mecha_name">Меха-индустрия</string>
+    <string name="theme_mecha_description">Карбоновые панели, сплошные грани, оранжевый и сигнальный жёлтый.</string>
+    <string name="theme_sunset_name">Сансет-Стрип</string>
+    <string name="theme_sunset_description">Тёмно-фиолетовая основа, закатное небо, пурпурный и голубой неон.</string>
+    <string name="theme_preview_host">Гостиная</string>
+
+    <!-- Lab -->
+
+    <string name="home_remote_subtitle">Играйте вне домашней сети</string>
+    <string name="home_remote_disabled">Временно недоступно</string>
+    <string name="home_remote_host_off">Удалённое подключение выключено на консоли</string>
+    <string name="home_remote_local_auto">Консоль в этой сети, поэтому трансляция пойдёт напрямую</string>
+    <string name="home_remote_local_hint">Консоль в этой сети. В режиме «Трансляция» быстрее</string>
+    <string name="home_remote_needs_match">Сначала нужно сопоставить консоль. Нажмите, чтобы настроить.</string>
+    <string name="settings_row_remote_subtitle">Сопоставьте консоль и подключайтесь откуда угодно</string>
+    <string name="settings_row_remote_prefer_local">Дома транслировать напрямую</string>
+    <string name="settings_row_remote_prefer_local_subtitle">Если консоль в той же сети, удалённое подключение переключится на локальную трансляцию. Выключите, чтобы всегда подключаться через PSN.</string>
+    <!-- 直播助手（docs/28 §4.3）：設定頁的目的地管理入口。19 語等直播功能做完一次補（docs/28 §15.2） -->
+    <string name="settings_section_live">Стримы</string>
+    <string name="settings_row_live_destinations">Площадки</string>
+    <string name="settings_row_live_destinations_subtitle">Сохранённые платформы и ключи стрима</string>
+    <string name="settings_row_live_scene">Вид стрима</string>
+    <string name="settings_row_live_scene_subtitle">Раскладка, камера и водяной знак</string>
+    <!-- 應用內更新（docs/38 A2）：flexible 更新下載完，畫面底部的重新啟動橫條 -->
+    <string name="update_ready_title">Обновление загружено</string>
+    <string name="update_ready_action">Перезапустить</string>
+    <!-- 付費牆（docs/38 A4）：Play 在這個地區或裝置不能付款時，價格區與購買失敗提示共用 -->
+    <string name="pro_billing_unavailable">Покупки недоступны в вашем регионе или на этом устройстве.</string>
+</resources>

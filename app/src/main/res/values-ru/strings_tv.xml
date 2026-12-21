@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tv_home_subtitle">Выберите консоль для игры</string>
+    <string name="tv_home_add_host">Добавить консоль</string>
+    <string name="tv_home_add_host_subtitle">Сопряжение по PIN-коду с экрана консоли</string>
+    <string name="tv_home_empty_description">Выполните сопряжение с консолью в той же домашней сети, затем подключите контроллер, чтобы начать трансляцию.</string>
+    <string name="tv_home_need_gamepad">Для трансляции подключите контроллер — по Bluetooth или USB.</string>
+    <string name="tv_host_status_standby">Режим ожидания</string>
+    <string name="tv_host_status_offline">Не в сети</string>
+    <string name="tv_host_status_searching">Поиск…</string>
+    <string name="tv_host_playing">Играет: %1$s</string>
+    <string name="tv_paywall_same_account">Купили Pro на телефоне с тем же аккаунтом Google? Здесь он откроется автоматически. Если нет, нажмите «Восстановить покупку».</string>
+    <string name="tv_settings_restore_subtitle">Купили на телефоне? Восстановите покупку на этом телевизоре.</string>
+</resources>

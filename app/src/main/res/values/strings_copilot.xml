@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  AI 副駕駛：設定頁、語音指令表（docs/23/06 §3.6、§3.8、§3.11）。
+  key 前綴 copilot_；語音指令名稱 voice_cmd_name_<id>，id 同 VoiceCommandId（上線後不能改）。
+  服務商與產品名（Anthropic、Claude、Google、Gemini、OpenAI、OpenRouter、Ollama）不翻譯。
+-->
+<resources>
+    <!-- 設定頁入口 -->
+    <string name="copilot_section">AI copilot</string>
+    <string name="copilot_settings_row">AI copilot</string>
+    <string name="copilot_settings_row_subtitle">Searched game guides on the stream screen, voice commands, screen descriptions</string>
+
+    <!-- 設定頁 -->
+    <string name="copilot_title">AI copilot</string>
+    <string name="copilot_remote_off">This feature is turned off for now.</string>
+    <string name="copilot_enable">Use AI copilot</string>
+    <string name="copilot_enable_subtitle">Long-press the stream to ask about what you see</string>
+    <string name="copilot_not_set_up">Not set up yet. Pick a provider and add a key.</string>
+
+    <string name="copilot_section_provider">Provider</string>
+    <string name="copilot_provider_anthropic">Anthropic</string>
+    <string name="copilot_provider_anthropic_desc">Claude models, with your own Anthropic key</string>
+    <string name="copilot_provider_google">Google</string>
+    <string name="copilot_provider_google_desc">Gemini models, with your own Google AI Studio key</string>
+    <string name="copilot_provider_deepseek">DeepSeek</string>
+    <string name="copilot_provider_deepseek_desc">DeepSeek V4.1 Flash, with your own DeepSeek key</string>
+    <string name="copilot_provider_openai">OpenAI compatible</string>
+    <string name="copilot_provider_openai_desc">OpenAI, OpenRouter, Ollama or any compatible endpoint</string>
+    <string name="copilot_provider_short_anthropic">Anthropic</string>
+    <string name="copilot_provider_short_google">Google</string>
+    <string name="copilot_provider_short_deepseek">DeepSeek</string>
+    <string name="copilot_provider_short_openai">OpenAI</string>
+    <string name="copilot_get_key">Get a key</string>
+    <string name="copilot_price_format">About $%1$s per question</string>
+    <string name="copilot_price_unknown">Cost depends on the endpoint</string>
+
+    <string name="copilot_key_saved">Saved key</string>
+    <string name="copilot_key_stored_note">Stored encrypted on this phone only.</string>
+    <string name="copilot_key_clear">Clear</string>
+    <string name="copilot_key_label">API key</string>
+    <string name="copilot_key_label_replace">Replace key</string>
+    <string name="copilot_key_placeholder">Paste your key here</string>
+    <string name="copilot_key_show">Show</string>
+    <string name="copilot_key_hide">Hide</string>
+    <string name="copilot_key_paste">Paste</string>
+    <string name="copilot_key_save">Save</string>
+    <string name="copilot_key_warning_format">This looks like a %1$s key. You can still save it.</string>
+
+    <string name="copilot_model_label">Model</string>
+    <string name="copilot_model_placeholder_empty">Enter a model name</string>
+    <string name="copilot_base_url_label">Base URL</string>
+    <string name="copilot_base_url_placeholder" translatable="false">https://api.openai.com/v1/</string>
+
+    <string name="copilot_probe">Test connection</string>
+    <string name="copilot_probe_running">Testing…</string>
+    <string name="copilot_probe_ok_format">Connected in %1$d ms. Reply: %2$s</string>
+    <string name="copilot_probe_missing_base_url">Fill in the base URL first.</string>
+    <string name="copilot_probe_missing_model">Fill in a model name first.</string>
+
+    <string name="copilot_error_no_key">Add a key first.</string>
+    <string name="copilot_error_unauthorized">The key was rejected. Check that it\'s complete and from this provider.</string>
+    <string name="copilot_error_rate_limited">Too many requests, or the account is out of credit. Try again later.</string>
+    <string name="copilot_error_timeout">No reply in time. Check your connection.</string>
+    <string name="copilot_error_network">Can\'t reach the provider. Check your connection.</string>
+    <string name="copilot_error_refused">The model declined to answer.</string>
+    <string name="copilot_error_server_format">The provider had a problem (%1$d). Try again later.</string>
+    <string name="copilot_error_malformed">The reply came back in a format we can\'t read. Check the model name.</string>
+    <string name="copilot_error_unknown">Something went wrong. Try again.</string>
+    <string name="copilot_error_search_disabled">This key\'s organization has web search turned off.</string>
+
+    <string name="copilot_section_behavior">Behavior</string>
+    <string name="copilot_long_press">Long-press for guides</string>
+    <string name="copilot_long_press_subtitle">Long-press the stream to open the game guide panel</string>
+    <string name="copilot_tts">Read answers aloud</string>
+    <string name="copilot_tts_subtitle">Uses your phone\'s text-to-speech voice</string>
+
+    <string name="copilot_section_guide">Game guides</string>
+    <string name="copilot_guide_depth">Search depth</string>
+    <string name="copilot_guide_depth_subtitle">How many web searches one guide may use</string>
+    <string name="copilot_guide_depth_low">Light (up to 3)</string>
+    <string name="copilot_guide_depth_medium">Standard (up to 5)</string>
+    <string name="copilot_guide_depth_high">Thorough (up to 8)</string>
+    <string name="copilot_guide_english">Also search in English</string>
+    <string name="copilot_guide_english_subtitle">English sources are usually the most complete; the guide is still written in your language</string>
+    <string name="copilot_guide_price">Estimated cost per guide</string>
+    <string name="copilot_guide_price_value">About $%1$s</string>
+    <string name="copilot_guide_clear">Delete saved guides</string>
+    <plurals name="copilot_guide_clear_subtitle">
+        <item quantity="one">%1$d guide saved on this phone</item>
+        <item quantity="other">%1$d guides saved on this phone</item>
+    </plurals>
+    <string name="copilot_guide_clear_confirm">Delete all saved guides? This can\'t be undone.</string>
+
+    <string name="copilot_section_voice">Voice commands</string>
+    <string name="copilot_voice_row">Voice commands</string>
+    <string name="copilot_voice_row_subtitle">Say \"open map\" and it presses the button, no model needed</string>
+
+    <string name="copilot_section_usage">Usage</string>
+    <string name="copilot_usage_title">This month</string>
+    <string name="copilot_usage_subtitle">Counted on this phone only, never uploaded. Cost is an estimate.</string>
+    <plurals name="copilot_usage_value">
+        <item quantity="one">%1$d question · about $%2$s</item>
+        <item quantity="other">%1$d questions · about $%2$s</item>
+    </plurals>
+    <plurals name="copilot_usage_searches">
+        <item quantity="one">%1$d web search</item>
+        <item quantity="other">%1$d web searches</item>
+    </plurals>
+
+    <string name="copilot_privacy_title">Before you save a key</string>
+    <string name="copilot_privacy_body">The screen is only sent when you ask a question, and only to the provider you set up here. We have no server in between, never see your questions or screens, and keep no logs.</string>
+    <string name="copilot_privacy_ok">Got it</string>
+    <string name="copilot_action_cancel">Cancel</string>
+
+    <!-- 語音指令表 -->
+    <string name="copilot_voice_title">Voice commands</string>
+    <string name="copilot_voice_intro">A matched command runs right away without asking the model. Tap one to change its button or add your own phrases.</string>
+    <string name="copilot_voice_off">Off</string>
+    <string name="copilot_voice_action_buttons_format">Presses %1$s</string>
+    <string name="copilot_voice_action_changed_format">%1$s (changed)</string>
+    <string name="copilot_voice_action_screenshot">Saves a screenshot on this phone</string>
+    <string name="copilot_voice_action_home">Goes to the console home screen</string>
+    <string name="copilot_voice_action_mic">Mutes or unmutes the console mic</string>
+    <string name="copilot_voice_action_describe">Describes what\'s on screen</string>
+    <string name="copilot_voice_button">Button</string>
+    <string name="copilot_voice_button_default">Default</string>
+    <string name="copilot_voice_button_picker_title">Which button?</string>
+    <string name="copilot_voice_button_picker_text">Pressed once when you say this command.</string>
+    <string name="copilot_voice_synonyms">Your phrases</string>
+    <string name="copilot_voice_synonyms_empty">Only the built-in phrases for now.</string>
+    <string name="copilot_voice_synonym_label">Add a phrase</string>
+    <string name="copilot_voice_synonym_placeholder">e.g. show map</string>
+    <string name="copilot_voice_synonym_add">Add</string>
+    <string name="copilot_voice_synonym_remove">Remove</string>
+
+    <string name="voice_cmd_name_map">Open map</string>
+    <string name="voice_cmd_name_pause">Pause</string>
+    <string name="voice_cmd_name_screenshot">Screenshot</string>
+    <string name="voice_cmd_name_share">Share</string>
+    <string name="voice_cmd_name_home">Console home</string>
+    <string name="voice_cmd_name_touchpad">Touchpad</string>
+    <string name="voice_cmd_name_mic">Console mic</string>
+    <string name="voice_cmd_name_describe">Describe the screen</string>
+
+    <!-- 改鍵選單的鍵名（ControllerButton 的 16 個常數） -->
+    <string name="copilot_btn_cross">Cross</string>
+    <string name="copilot_btn_circle">Circle</string>
+    <string name="copilot_btn_square">Square</string>
+    <string name="copilot_btn_triangle">Triangle</string>
+    <string name="copilot_btn_dpad_up">D-pad up</string>
+    <string name="copilot_btn_dpad_down">D-pad down</string>
+    <string name="copilot_btn_dpad_left">D-pad left</string>
+    <string name="copilot_btn_dpad_right">D-pad right</string>
+    <string name="copilot_btn_l1" translatable="false">L1</string>
+    <string name="copilot_btn_r1" translatable="false">R1</string>
+    <string name="copilot_btn_l3" translatable="false">L3</string>
+    <string name="copilot_btn_r3" translatable="false">R3</string>
+    <string name="copilot_btn_options" translatable="false">Options</string>
+    <string name="copilot_btn_share">Create / Share</string>
+    <string name="copilot_btn_touchpad">Touchpad</string>
+    <string name="copilot_btn_ps">PS button</string>
+</resources>

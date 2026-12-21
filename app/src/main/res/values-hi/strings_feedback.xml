@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_feedback">फ़ीडबैक भेजें</string>
+    <string name="settings_feedback_desc">सवाल, ख़राबी या सुझाव — हमें ईमेल करें।</string>
+    <string name="feedback_subject">Relaypad फ़ीडबैक</string>
+    <string name="feedback_body_hint">नीचे दी गई जानकारी डेवलपर को समस्या पहचानने में मदद करती है। कृपया इसे रहने दें।</string>
+    <string name="feedback_body_prompt">कृपया अपनी समस्या या सुझाव नीचे लिखें:</string>
+    <string name="feedback_diagnostics_copied">डायग्नोस्टिक्स कॉपी हो गए</string>
+    <string name="error_no_app_to_handle">इसे संभालने वाला कोई ऐप नहीं है।</string>
+</resources>

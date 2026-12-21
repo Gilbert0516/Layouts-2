@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Gemeinsame Aktionen -->
+    <string name="hosts_wizard_next">Weiter</string>
+    <string name="hosts_wizard_back">Zurück</string>
+    <string name="hosts_wizard_skip">Später einrichten</string>
+
+    <!-- Willkommen -->
+    <string name="hosts_wizard_welcome_title">Konsole einrichten</string>
+    <string name="hosts_wizard_welcome_steps_title">In drei Schritten spielen</string>
+    <string name="hosts_wizard_welcome_steps_desc">Melden Sie sich an, wählen Sie Ihre Konsole und verbinden Sie dieses Telefon. Das ist nur einmal nötig.</string>
+    <string name="hosts_wizard_welcome_need_title">Sie brauchen eine eigene PS5 oder PS4</string>
+    <string name="hosts_wizard_welcome_need_desc">Relaypad verbindet sich mit einer Konsole bei Ihnen zu Hause. Spiele sind nicht enthalten.</string>
+    <string name="hosts_wizard_welcome_ads_title">Keine Werbung, kein Abo</string>
+    <string name="hosts_wizard_welcome_ads_desc">Beim Spielen erscheint keine Werbung, und es gibt keine monatlichen Kosten.</string>
+    <string name="hosts_wizard_welcome_action">Los geht es</string>
+    <string name="hosts_wizard_welcome_prepare_title">Zuerst Remote Play einschalten</string>
+    <string name="hosts_wizard_welcome_prepare_desc">Schalten Sie auf der Konsole Einstellungen → System → Remote Play → Remote Play aktivieren ein. Lassen Sie die Konsole danach eingeschaltet oder im Ruhemodus.</string>
+
+    <!-- Schritt 1: Konsolentyp -->
+    <string name="hosts_wizard_console_title">Welche Konsole haben Sie?</string>
+    <string name="hosts_wizard_console_gen5_title">5. Generation</string>
+    <string name="hosts_wizard_console_gen5_desc">Die aktuelle Generation, auch die Digital- und Slim-Modelle.</string>
+    <string name="hosts_wizard_console_gen4_title">4. Generation</string>
+    <string name="hosts_wizard_console_gen4_desc">Die vorherige Generation, auch die Slim- und High-End-Modelle.</string>
+    <string name="hosts_wizard_console_firmware_label">Version der Systemsoftware</string>
+    <string name="hosts_wizard_console_firmware_hint">Auf der Konsole unter Einstellungen, System, Systemsoftware nachsehen.</string>
+    <string name="hosts_wizard_console_firmware_modern_title">8.0 oder neuer</string>
+    <string name="hosts_wizard_console_firmware_modern_desc">Für die Account ID ist eine Anmeldung nötig.</string>
+    <string name="hosts_wizard_console_firmware_legacy_title">7.x</string>
+    <string name="hosts_wizard_console_firmware_legacy_desc">Die Kopplung erfolgt mit Ihrem Konto und dem Code auf der Konsole.</string>
+    <string name="hosts_wizard_console_firmware_ancient_title">Älter als 7.0</string>
+    <string name="hosts_wizard_console_firmware_ancient_desc">Die Kopplung erfolgt mit Ihrem Konto und dem Code auf der Konsole.</string>
+
+    <!-- Schritt 2: Account ID -->
+    <string name="hosts_wizard_account_title">Account ID abrufen</string>
+    <string name="hosts_wizard_account_selected">%1$s wird verwendet</string>
+    <string name="hosts_wizard_account_online_id_blocked">Ihre Konsole braucht eine Account ID aus einer Anmeldung, deshalb ist die Option „Online ID verwenden“ aus.</string>
+
+    <!-- Schritt 3: Konsole finden -->
+    <string name="hosts_wizard_discover_title">Konsole finden</string>
+    <string name="hosts_wizard_discover_scanning">Dieses Netzwerk wird durchsucht…</string>
+    <string name="hosts_wizard_discover_found_label">Konsolen in diesem Netzwerk</string>
+    <string name="hosts_wizard_discover_empty_title">Keine Konsole gefunden</string>
+    <string name="hosts_wizard_discover_empty_desc">Bringen Sie das Telefon ins selbe Wi-Fi wie die Konsole und lassen Sie die Konsole eingeschaltet oder im Ruhemodus. Sie können ihre Adresse auch unten eintragen.</string>
+    <string name="hosts_wizard_discover_vpn_warning">Ein VPN ist aktiv, deshalb findet die Suche im Netzwerk die Konsole nicht. Zu Hause schalten Sie das VPN aus und suchen erneut. Mit einem VPN nach Hause wählen Sie die Konsole aus Ihrem Konto oder geben ihre IP-Adresse ein.</string>
+    <string name="hosts_wizard_discover_vpn_action">VPN-Einstellungen öffnen</string>
+    <string name="hosts_wizard_discover_network_warning">Dieses Telefon ist nicht im Wi-Fi. Für das Spielen im eigenen Netzwerk müssen Telefon und Konsole im selben Netzwerk sein.</string>
+    <string name="hosts_wizard_discover_network_action">Wi-Fi-Einstellungen öffnen</string>
+    <string name="hosts_wizard_discover_manual_label">Adresse eingeben</string>
+    <string name="hosts_wizard_discover_manual_field">Konsolen-IP</string>
+    <string name="hosts_wizard_discover_manual_hint">192.168.1.24</string>
+    <string name="hosts_wizard_discover_manual_error">Geben Sie eine Adresse wie 192.168.1.24 ein.</string>
+    <string name="hosts_wizard_discover_manual_action">Diese Adresse verwenden</string>
+    <string name="hosts_wizard_discover_wake">Konsole aufwecken</string>
+    <string name="hosts_wizard_discover_waking">Wird aufgeweckt…</string>
+    <string name="hosts_wizard_host_ready">Bereit</string>
+    <string name="hosts_wizard_host_standby">Ruhemodus</string>
+    <string name="hosts_wizard_host_unknown">Antwortet nicht</string>
+    <string name="hosts_wizard_consoles_title">Konsole auswählen</string>
+    <string name="hosts_wizard_consoles_found_label">Ihre Konsolen</string>
+    <string name="hosts_wizard_consoles_empty_desc">Noch nichts gefunden. Bringen Sie das Telefon ins selbe Wi-Fi wie die Konsole und lassen Sie die Konsole eingeschaltet oder im Ruhemodus – oder melden Sie sich an, um die Konsolen Ihres Kontos zu sehen.</string>
+    <string name="hosts_wizard_consoles_presence_both">Netzwerk + Konto</string>
+    <string name="hosts_wizard_consoles_presence_lan">In diesem Netzwerk</string>
+    <string name="hosts_wizard_consoles_presence_psn">Nur im Konto</string>
+    <string name="hosts_wizard_consoles_paired">Bereits eingerichtet</string>
+    <string name="hosts_wizard_consoles_remote_off">Remote Play ist auf dieser Konsole aus</string>
+    <string name="hosts_wizard_consoles_same_name">Gleicher Name wie eine andere Konsole, daher keine automatische Zuordnung</string>
+    <string name="hosts_wizard_consoles_needs_account">Melden Sie sich in Ihrem Konto an oder gehen Sie ins selbe Netzwerk wie diese Konsole.</string>
+    <string name="hosts_wizard_consoles_rescan">Erneut suchen</string>
+    <string name="hosts_wizard_consoles_manual">IP-Adresse eingeben</string>
+    <string name="hosts_wizard_consoles_manual_generation_hint">Einer eingetippten Adresse sieht man die Konsole nicht an, wählen Sie das Modell deshalb selbst.</string>
+    <string name="hosts_wizard_consoles_manual_needs_generation">Wählen Sie das Konsolenmodell, bevor Sie diese Adresse verwenden.</string>
+    <string name="hosts_wizard_consoles_psn_loading">Konsolen Ihres Kontos werden geladen…</string>
+    <string name="hosts_wizard_consoles_psn_relogin">Ihre Anmeldung bei PlayStation Network ist abgelaufen, deshalb werden die Konsolen Ihres Kontos nicht aufgeführt. Melden Sie sich erneut an, um sie zurückzuholen.</string>
+    <string name="hosts_wizard_consoles_psn_unreachable">PlayStation Network war nicht erreichbar, deshalb werden nur Konsolen in diesem Netzwerk aufgeführt.</string>
+
+    <!-- Schritt 4: Kopplung per PIN -->
+    <string name="hosts_wizard_pair_title">Mit der Konsole koppeln</string>
+    <string name="hosts_wizard_pair_intro">Öffnen Sie auf der Konsole:</string>
+    <string name="hosts_wizard_pair_path_gen5">Einstellungen → System → Remote Play → Gerät verknüpfen</string>
+    <string name="hosts_wizard_pair_path_gen4">Einstellungen → Remote Play-Verbindungseinstellungen → Gerät hinzufügen</string>
+    <string name="hosts_wizard_pair_code_label">Kopplungscode</string>
+    <string name="hosts_wizard_pair_code_hint">8 Ziffern</string>
+    <string name="hosts_wizard_pair_paste">Einfügen</string>
+    <string name="hosts_wizard_pair_console_pin_label">Konsolen-Passcode (optional)</string>
+    <string name="hosts_wizard_pair_console_pin_hint">4 Ziffern</string>
+    <string name="hosts_wizard_pair_console_pin_desc">Nur nötig, wenn die Konsole beim Hinzufügen eines neuen Geräts nach einem Passcode fragt.</string>
+    <string name="hosts_wizard_pair_diagram_console">Auf dem Konsolenbildschirm</string>
+    <string name="hosts_wizard_pair_hint">Die Konsole zeigt einen 8-stelligen Code. Geben Sie ihn innerhalb von 5 Minuten unten ein.</string>
+    <string name="hosts_wizard_remote_play_hint">Schalten Sie auf der Konsole Einstellungen → System → Remote Play → Remote Play aktivieren ein. Ohne das ist die Konsole gar nicht erreichbar.</string>
+    <string name="hosts_wizard_pair_countdown_label">Code läuft ab in</string>
+    <string name="hosts_wizard_pair_expired">Der Code ist abgelaufen. Holen Sie einen neuen auf der Konsole.</string>
+    <string name="hosts_wizard_pair_retry">Erneut versuchen</string>
+    <string name="hosts_wizard_pair_cancel">Kopplung abbrechen</string>
+    <string name="hosts_wizard_pair_action">Koppeln</string>
+    <string name="hosts_wizard_pair_running">Kopplung läuft…</string>
+    <string name="hosts_wizard_register_title">Diese Konsole einrichten</string>
+    <string name="hosts_wizard_register_method_intro">Wählen Sie, wie dieses Telefon zur Konsole hinzugefügt wird. Danach funktioniert beides gleich.</string>
+    <string name="hosts_wizard_register_method_pin_title">Mit Code koppeln</string>
+    <string name="hosts_wizard_register_method_pin_desc">Am schnellsten, wenn die Konsole schon läuft: Die Kopplung dauert nur wenige Sekunden. Öffnen Sie an der Konsole den Bildschirm zum Verknüpfen eines Geräts und geben Sie den angezeigten 8-stelligen Code ein. Telefon und Konsole müssen im selben Netzwerk sein.</string>
+    <string name="hosts_wizard_register_method_pin_unavailable">Funktioniert nur, wenn das Telefon im selben Netzwerk wie die Konsole ist. Diese Konsole wurde nur über Ihr Konto gefunden.</string>
+    <string name="hosts_wizard_register_method_psn_title">Einrichtung ohne Code</string>
+    <string name="hosts_wizard_register_method_psn_desc">Sie müssen nicht zur Konsole und der Ruhemodus reicht, es dauert aber etwa 30 Sekunden. Auf der Konsole muss Remote Play aktiviert sein und eine Internetverbindung bestehen.</string>
+    <string name="hosts_wizard_register_change_method">Andere Methode wählen</string>
+    <string name="hosts_wizard_register_limits">Die Konsole muss eingeschaltet oder im Ruhemodus sein, Remote Play aktiviert haben, auf der neuesten Systemsoftware laufen und das Internet erreichen können.</string>
+    <string name="hosts_wizard_register_step_token">Konto wird aufgefrischt</string>
+    <string name="hosts_wizard_register_step_session">Sitzung wird geöffnet</string>
+    <string name="hosts_wizard_register_step_addresses">Adressen werden ausgetauscht</string>
+    <string name="hosts_wizard_register_step_register">Registrierung bei der Konsole</string>
+    <string name="hosts_wizard_register_cancel">Einrichtung abbrechen</string>
+    <string name="hosts_wizard_register_cancelled">Die Einrichtung ohne Code wurde abgebrochen. Sie können weiterhin mit einem Code von der Konsole koppeln.</string>
+    <string name="hosts_wizard_register_retry_psn">Erneut ohne Code versuchen</string>
+    <string name="hosts_wizard_register_failed_disabled">Die Einrichtung ohne Code ist derzeit abgeschaltet. Koppeln Sie stattdessen mit einem Code von der Konsole.</string>
+    <string name="hosts_wizard_register_failed_account">Die Einrichtung ohne Code braucht ein angemeldetes PlayStation Network-Konto. Koppeln Sie stattdessen mit einem Code von der Konsole.</string>
+    <string name="hosts_wizard_register_failed_relogin">Ihre Anmeldung bei PlayStation Network ist abgelaufen. Melden Sie sich erneut an oder koppeln Sie mit einem Code von der Konsole.</string>
+    <string name="hosts_wizard_register_failed_psn">PlayStation Network war nicht erreichbar. Prüfen Sie die Verbindung oder koppeln Sie mit einem Code von der Konsole.</string>
+    <string name="hosts_wizard_register_failed_offline">Die Konsole hat nicht geantwortet. Schalten Sie sie ein oder lassen Sie sie im Ruhemodus, versuchen Sie es dann erneut oder koppeln Sie mit einem Code.</string>
+    <string name="hosts_wizard_register_failed_punch">Es konnte keine direkte Verbindung zur Konsole aufgebaut werden. Manche Netzwerke blockieren das, darunter Mobilfunkanbieter, die eine Adresse unter vielen Nutzern aufteilen. Koppeln Sie stattdessen mit einem Code von der Konsole.</string>
+    <string name="hosts_wizard_register_failed_rejected">Die Konsole hat die Anfrage abgelehnt. Koppeln Sie stattdessen mit einem Code von der Konsole.</string>
+    <string name="hosts_wizard_register_failed_not_primary">Diese Konsole ist nicht die primäre Konsole Ihres Kontos und lässt sich deshalb nicht ohne Code einrichten. Koppeln Sie stattdessen mit einem Code von der Konsole.</string>
+    <string name="hosts_wizard_register_failed_timeout">Die Einrichtung ohne Code hat zu lange gedauert. Koppeln Sie stattdessen mit einem Code von der Konsole.</string>
+    <string name="hosts_wizard_register_needs_address">Diese Konsole wurde nur über Ihr Konto gefunden, es gibt also keine Adresse für die Kopplung mit Code. Bringen Sie das Telefon ins selbe Netzwerk wie die Konsole und suchen Sie erneut.</string>
+    <string name="hosts_wizard_register_failed_unknown">Die Einrichtung ohne Code hat nicht geklappt. Koppeln Sie stattdessen mit einem Code von der Konsole.</string>
+    <string name="hosts_wizard_register_pin_manual">Die Einrichtung ohne Code funktioniert nur mit einer Konsole aus der Liste. Bei einer eingegebenen Adresse koppeln Sie mit einem Code von der Konsole.</string>
+    <string name="hosts_wizard_register_pin_not_signed_in">Dieses Konto wurde ohne Anmeldung hinzugefügt, daher ist die Einrichtung ohne Code nicht möglich. Koppeln Sie mit einem Code von der Konsole oder melden Sie sich an, um den Code beim nächsten Mal zu überspringen.</string>
+    <string name="hosts_wizard_register_pin_gen4">Konsolen der 4. Generation lassen sich nur mit einem Code von der Konsole einrichten.</string>
+    <string name="hosts_wizard_register_pin_ambiguous">Ihr Konto hat mehrere Konsolen mit diesem Namen, daher ließ sich diese nicht zuordnen. Gehen Sie zurück und wählen Sie die mit „Einrichtung ohne Code“, oder koppeln Sie mit einem Code von der Konsole.</string>
+    <string name="hosts_wizard_register_pin_not_on_account">Diese Konsole wurde in Ihrem PlayStation Network-Konto nicht gefunden und lässt sich deshalb nicht ohne Code einrichten. Prüfen Sie, ob die Konsole mit demselben Konto angemeldet ist, oder koppeln Sie mit einem Code von der Konsole.</string>
+    <string name="hosts_wizard_register_pin_remote_off">Remote Play ist auf dieser Konsole aus, daher ist keine Einrichtung ohne Code möglich. Schalten Sie es unter Einstellungen → System → Remote Play ein oder koppeln Sie mit einem Code von der Konsole.</string>
+
+    <!-- Schritt 5: Kurzer Check -->
+    <string name="hosts_wizard_check_title">Kurzer Check</string>
+    <string name="hosts_wizard_check_all_good">Alles in Ordnung</string>
+    <string name="hosts_wizard_check_issue_one">1 Problem</string>
+    <string name="hosts_wizard_check_issues">%1$d Probleme</string>
+    <string name="hosts_wizard_check_network_title">Lokales Netzwerk</string>
+    <string name="hosts_wizard_check_network_pass">Das Telefon ist im Wi-Fi oder in einem Kabelnetzwerk.</string>
+    <string name="hosts_wizard_check_network_fail">Das Telefon ist in keinem lokalen Netzwerk.</string>
+    <string name="hosts_wizard_check_network_fix">Verbinden Sie das Telefon mit demselben Wi-Fi wie die Konsole. Über mobile Daten ist eine Konsole zu Hause nicht erreichbar.</string>
+    <string name="hosts_wizard_check_vpn_title">VPN und Filter</string>
+    <string name="hosts_wizard_check_vpn_pass">Nichts fängt den lokalen Verkehr ab.</string>
+    <string name="hosts_wizard_check_vpn_fail">Ein VPN oder eine Filter-App ist aktiv, und die Konsole hat nicht geantwortet.</string>
+    <string name="hosts_wizard_check_vpn_fix">Schalten Sie zu Hause VPN, privates DNS oder Werbeblocker aus und öffnen Sie diese Prüfung dann erneut. Mit einem VPN nach Hause stellen Sie sicher, dass es Ihr Heimnetzwerk routet.</string>
+    <string name="hosts_wizard_check_vpn_tunnel">Ein VPN ist aktiv, aber die Konsole antwortet trotzdem darüber.</string>
+    <string name="hosts_wizard_check_console_title">Konsole</string>
+    <string name="hosts_wizard_check_console_pass">Die Konsole hat in diesem Netzwerk geantwortet.</string>
+    <string name="hosts_wizard_check_console_standby">Die Konsole ist im Ruhemodus.</string>
+    <string name="hosts_wizard_check_console_standby_fix">Tippen Sie auf „Konsole aufwecken“ oder drücken Sie die Ein-Aus-Taste der Konsole.</string>
+    <string name="hosts_wizard_check_console_pending">In diesem Netzwerk noch nicht gesehen.</string>
+    <string name="hosts_wizard_check_console_pending_fix">Schalten Sie die Konsole ein und lassen Sie sie im selben Netzwerk wie das Telefon.</string>
+    <string name="hosts_wizard_check_pairing_title">Kopplung</string>
+    <string name="hosts_wizard_check_pairing_pass">Dieses Telefon ist mit der Konsole gekoppelt.</string>
+    <string name="hosts_wizard_check_pairing_fail">Dieses Telefon ist noch nicht gekoppelt.</string>
+    <string name="hosts_wizard_check_pairing_fix">Gehen Sie zurück zum Kopplungsschritt und geben Sie einen frischen Code von der Konsole ein.</string>
+    <string name="hosts_wizard_check_via_psn">Ohne Kopplungscode eingerichtet.</string>
+    <string name="hosts_wizard_check_via_pin">Mit einem Kopplungscode von der Konsole eingerichtet.</string>
+    <string name="hosts_wizard_check_controller">Controller verwenden</string>
+    <string name="hosts_wizard_check_stream">Streaming starten</string>
+    <string name="hosts_wizard_check_home">Startseite</string>
+</resources>

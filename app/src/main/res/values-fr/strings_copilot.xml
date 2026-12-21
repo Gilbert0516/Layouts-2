@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AI 副駕駛：設定頁、語音指令表（docs/23/06 §3.6、§3.8、§3.11）。服務商與產品名不翻譯。 -->
+<resources>
+    <!-- 設定頁入口 -->
+    <string name="copilot_section">Copilote IA</string>
+    <string name="copilot_settings_row">Copilote IA</string>
+    <string name="copilot_settings_row_subtitle">Guides de jeu recherchés depuis l\'écran de streaming, commandes vocales, description de l\'écran</string>
+
+    <!-- 設定頁 -->
+    <string name="copilot_title">Copilote IA</string>
+    <string name="copilot_remote_off">Cette fonction est désactivée pour le moment.</string>
+    <string name="copilot_enable">Utiliser le Copilote IA</string>
+    <string name="copilot_enable_subtitle">Appui long sur l\'image du streaming pour poser une question sur ce que vous voyez</string>
+    <string name="copilot_not_set_up">Pas encore configuré. Choisissez un fournisseur et ajoutez une clé.</string>
+
+    <string name="copilot_section_provider">Fournisseur</string>
+    <string name="copilot_provider_anthropic">Anthropic</string>
+    <string name="copilot_provider_anthropic_desc">Modèles Claude, avec votre propre clé Anthropic</string>
+    <string name="copilot_provider_google">Google</string>
+    <string name="copilot_provider_google_desc">Modèles Gemini, avec votre propre clé Google AI Studio</string>
+    <string name="copilot_provider_deepseek">DeepSeek</string>
+    <string name="copilot_provider_deepseek_desc">Modèles DeepSeek V4.1 Flash, avec votre propre clé DeepSeek</string>
+    <string name="copilot_provider_openai">Compatible OpenAI</string>
+    <string name="copilot_provider_openai_desc">OpenAI, OpenRouter, Ollama ou tout autre endpoint compatible</string>
+    <string name="copilot_provider_short_anthropic">Anthropic</string>
+    <string name="copilot_provider_short_google">Google</string>
+    <string name="copilot_provider_short_deepseek">DeepSeek</string>
+    <string name="copilot_provider_short_openai">OpenAI</string>
+    <string name="copilot_get_key">Obtenir une clé</string>
+    <string name="copilot_price_format">Environ %1$s $ par question</string>
+    <string name="copilot_price_unknown">Le coût dépend de l\'endpoint</string>
+
+    <string name="copilot_key_saved">Clé enregistrée</string>
+    <string name="copilot_key_stored_note">Stockée chiffrée, uniquement sur ce téléphone.</string>
+    <string name="copilot_key_clear">Effacer</string>
+    <string name="copilot_key_label">Clé API</string>
+    <string name="copilot_key_label_replace">Remplacer la clé</string>
+    <string name="copilot_key_placeholder">Collez votre clé ici</string>
+    <string name="copilot_key_show">Afficher</string>
+    <string name="copilot_key_hide">Masquer</string>
+    <string name="copilot_key_paste">Coller</string>
+    <string name="copilot_key_save">Enregistrer</string>
+    <string name="copilot_key_warning_format">On dirait une clé %1$s. Vous pouvez quand même l\'enregistrer.</string>
+
+    <string name="copilot_model_label">Modèle</string>
+    <string name="copilot_model_placeholder_empty">Saisissez un nom de modèle</string>
+    <string name="copilot_base_url_label">URL de base</string>
+
+    <string name="copilot_probe">Tester la connexion</string>
+    <string name="copilot_probe_running">Test en cours…</string>
+    <string name="copilot_probe_ok_format">Connecté en %1$d ms. Réponse : %2$s</string>
+    <string name="copilot_probe_missing_base_url">Renseignez d\'abord l\'URL de base.</string>
+    <string name="copilot_probe_missing_model">Renseignez d\'abord un nom de modèle.</string>
+
+    <string name="copilot_error_no_key">Ajoutez d\'abord une clé.</string>
+    <string name="copilot_error_unauthorized">La clé a été refusée. Vérifiez qu\'elle est complète et qu\'elle vient bien de ce fournisseur.</string>
+    <string name="copilot_error_rate_limited">Trop de requêtes, ou le compte n\'a plus de crédit. Réessayez plus tard.</string>
+    <string name="copilot_error_timeout">Pas de réponse à temps. Vérifiez votre connexion.</string>
+    <string name="copilot_error_network">Impossible de joindre le fournisseur. Vérifiez votre connexion.</string>
+    <string name="copilot_error_refused">Le modèle a refusé de répondre.</string>
+    <string name="copilot_error_server_format">Le fournisseur a rencontré un problème (%1$d). Réessayez plus tard.</string>
+    <string name="copilot_error_malformed">La réponse est arrivée dans un format illisible. Vérifiez le nom du modèle.</string>
+    <string name="copilot_error_unknown">Un problème est survenu. Réessayez.</string>
+    <string name="copilot_error_search_disabled">L\'organisation de cette clé a désactivé la recherche web.</string>
+
+    <string name="copilot_section_behavior">Comportement</string>
+    <string name="copilot_long_press">Appui long pour les guides</string>
+    <string name="copilot_long_press_subtitle">Appui long sur l\'image du streaming pour ouvrir le panneau des guides</string>
+    <string name="copilot_tts">Lire les réponses à voix haute</string>
+    <string name="copilot_tts_subtitle">Utilise la synthèse vocale de votre téléphone</string>
+
+    <string name="copilot_section_guide">Guides de jeu</string>
+    <string name="copilot_guide_depth">Profondeur de recherche</string>
+    <string name="copilot_guide_depth_subtitle">Nombre maximal de recherches web pour un guide</string>
+    <string name="copilot_guide_depth_low">Légère (jusqu\'à 3)</string>
+    <string name="copilot_guide_depth_medium">Standard (jusqu\'à 5)</string>
+    <string name="copilot_guide_depth_high">Approfondie (jusqu\'à 8)</string>
+    <string name="copilot_guide_english">Rechercher aussi en anglais</string>
+    <string name="copilot_guide_english_subtitle">Les sources en anglais sont souvent les plus complètes ; le guide reste rédigé dans votre langue</string>
+    <string name="copilot_guide_price">Coût estimé par guide</string>
+    <string name="copilot_guide_price_value">Environ %1$s $</string>
+    <string name="copilot_guide_clear">Supprimer les guides enregistrés</string>
+    <plurals name="copilot_guide_clear_subtitle">
+        <item quantity="one">%1$d guide enregistré sur ce téléphone</item>
+        <item quantity="many">%1$d guides enregistrés sur ce téléphone</item>
+        <item quantity="other">%1$d guides enregistrés sur ce téléphone</item>
+    </plurals>
+    <string name="copilot_guide_clear_confirm">Supprimer tous les guides enregistrés ? Cette action est irréversible.</string>
+
+    <string name="copilot_section_voice">Commandes vocales</string>
+    <string name="copilot_voice_row">Commandes vocales</string>
+    <string name="copilot_voice_row_subtitle">Dites « ouvre la carte » et le bouton est pressé, sans passer par le modèle</string>
+
+    <string name="copilot_section_usage">Utilisation</string>
+    <string name="copilot_usage_title">Ce mois-ci</string>
+    <string name="copilot_usage_subtitle">Compté uniquement sur ce téléphone, jamais envoyé. Le coût est une estimation.</string>
+    <plurals name="copilot_usage_value">
+        <item quantity="one">%1$d question · environ %2$s $</item>
+        <item quantity="many">%1$d questions · environ %2$s $</item>
+        <item quantity="other">%1$d questions · environ %2$s $</item>
+    </plurals>
+    <plurals name="copilot_usage_searches">
+        <item quantity="one">%1$d recherche web</item>
+        <item quantity="many">%1$d recherches web</item>
+        <item quantity="other">%1$d recherches web</item>
+    </plurals>
+
+    <string name="copilot_privacy_title">Avant d\'enregistrer une clé</string>
+    <string name="copilot_privacy_body">L\'écran n\'est envoyé que lorsque vous posez une question, et uniquement au fournisseur que vous configurez ici. Nous n\'avons aucun serveur entre les deux, ne voyons jamais vos questions ni votre écran, et ne gardons aucun journal.</string>
+    <string name="copilot_privacy_ok">Compris</string>
+    <string name="copilot_action_cancel">Annuler</string>
+
+    <!-- 語音指令表 -->
+    <string name="copilot_voice_title">Commandes vocales</string>
+    <string name="copilot_voice_intro">Une commande reconnue s\'exécute tout de suite, sans interroger le modèle. Touchez-en une pour changer son bouton ou ajouter vos propres formulations.</string>
+    <string name="copilot_voice_off">Désactivée</string>
+    <string name="copilot_voice_action_buttons_format">Appuie sur %1$s</string>
+    <string name="copilot_voice_action_changed_format">%1$s (modifié)</string>
+    <string name="copilot_voice_action_screenshot">Enregistre une capture d\'écran sur ce téléphone</string>
+    <string name="copilot_voice_action_home">Revient à l\'écran d\'accueil de la console</string>
+    <string name="copilot_voice_action_mic">Coupe ou réactive le microphone de la console</string>
+    <string name="copilot_voice_action_describe">Décrit ce qui est à l\'écran</string>
+    <string name="copilot_voice_button">Bouton</string>
+    <string name="copilot_voice_button_default">Par défaut</string>
+    <string name="copilot_voice_button_picker_title">Quel bouton ?</string>
+    <string name="copilot_voice_button_picker_text">Pressé une fois quand vous dites cette commande.</string>
+    <string name="copilot_voice_synonyms">Vos formulations</string>
+    <string name="copilot_voice_synonyms_empty">Seulement les formulations intégrées pour l\'instant.</string>
+    <string name="copilot_voice_synonym_label">Ajouter une formulation</string>
+    <string name="copilot_voice_synonym_placeholder">par ex. montre la carte</string>
+    <string name="copilot_voice_synonym_add">Ajouter</string>
+    <string name="copilot_voice_synonym_remove">Supprimer</string>
+
+    <string name="voice_cmd_name_map">Ouvrir la carte</string>
+    <string name="voice_cmd_name_pause">Pause</string>
+    <string name="voice_cmd_name_screenshot">Capture d\'écran</string>
+    <string name="voice_cmd_name_share">Partager</string>
+    <string name="voice_cmd_name_home">Accueil de la console</string>
+    <string name="voice_cmd_name_touchpad">Pavé tactile</string>
+    <string name="voice_cmd_name_mic">Microphone de la console</string>
+    <string name="voice_cmd_name_describe">Décrire l\'écran</string>
+
+    <!-- 改鍵選單的鍵名（ControllerButton 的 16 個常數） -->
+    <string name="copilot_btn_cross">Croix</string>
+    <string name="copilot_btn_circle">Rond</string>
+    <string name="copilot_btn_square">Carré</string>
+    <string name="copilot_btn_triangle">Triangle</string>
+    <string name="copilot_btn_dpad_up">Croix directionnelle haut</string>
+    <string name="copilot_btn_dpad_down">Croix directionnelle bas</string>
+    <string name="copilot_btn_dpad_left">Croix directionnelle gauche</string>
+    <string name="copilot_btn_dpad_right">Croix directionnelle droite</string>
+    <string name="copilot_btn_share">Create / Share</string>
+    <string name="copilot_btn_touchpad">Pavé tactile</string>
+    <string name="copilot_btn_ps">Bouton PS</string>
+</resources>

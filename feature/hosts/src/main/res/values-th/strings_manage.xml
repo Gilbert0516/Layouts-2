@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 主機管理清單 -->
+    <string name="hosts_manage_title">เครื่องเกม</string>
+    <string name="hosts_manage_back">ย้อนกลับ</string>
+    <string name="hosts_manage_unit">UNIT %1$02d</string>
+    <string name="hosts_manage_status_ready">พร้อมใช้งาน</string>
+    <string name="hosts_manage_status_rest">โหมดพัก</string>
+    <string name="hosts_manage_status_offline">ไม่อยู่บนเครือข่ายนี้</string>
+    <string name="hosts_manage_wake">ปลุก</string>
+    <string name="hosts_manage_dismiss">ปิด</string>
+    <string name="hosts_manage_running_now">กำลังเล่น: %1$s</string>
+    <string name="hosts_manage_last_connected_at">เชื่อมต่อล่าสุด %1$s</string>
+    <string name="hosts_manage_never_connected">ไม่เคยเชื่อมต่อ</string>
+    <string name="hosts_manage_empty_title">ยังไม่มีเครื่องเกม</string>
+    <string name="hosts_manage_empty_desc">ตั้งค่าเครื่องเกมครั้งเดียว แล้วมันจะอยู่ในรายการนี้ตลอด</string>
+    <string name="hosts_manage_empty_action">ตั้งค่าเครื่องเกม</string>
+    <string name="hosts_manage_add_another">เพิ่มเครื่องเกมอีกเครื่อง</string>
+    <string name="hosts_manage_wake_no_address">ยังไม่มีที่อยู่ของเครื่องเกมนี้ ค้นหาก่อน</string>
+
+    <!-- 主機詳情 -->
+    <string name="hosts_manage_detail_untitled">เครื่องเกม</string>
+    <string name="hosts_manage_section_console">เครื่องเกม</string>
+    <string name="hosts_manage_section_account">บัญชี</string>
+    <string name="hosts_manage_section_actions">การกระทำ</string>
+    <string name="hosts_manage_row_name">ชื่อ</string>
+    <string name="hosts_manage_row_generation">รุ่น</string>
+    <string name="hosts_manage_row_system">เวอร์ชันระบบ</string>
+    <string name="hosts_manage_row_address">ที่อยู่</string>
+    <string name="hosts_manage_row_paired">จับคู่แล้ว</string>
+    <string name="hosts_manage_row_last_connected">เชื่อมต่อล่าสุด</string>
+    <string name="hosts_manage_generation_4">รุ่นที่ 4</string>
+    <string name="hosts_manage_generation_5">รุ่นที่ 5</string>
+    <string name="hosts_manage_value_unknown">ไม่ทราบ</string>
+    <string name="hosts_manage_value_never">ไม่เคย</string>
+    <string name="hosts_manage_cancel">ยกเลิก</string>
+    <string name="hosts_manage_rename_title">เปลี่ยนชื่อเครื่องเกม</string>
+    <string name="hosts_manage_rename_desc">ชื่อนี้ใช้ภายในแอปนี้เท่านั้น</string>
+    <string name="hosts_manage_rename_label">ชื่อ</string>
+    <string name="hosts_manage_rename_confirm">บันทึก</string>
+    <string name="hosts_manage_account_none">ไม่มี</string>
+    <string name="hosts_manage_account_title">บัญชีของเครื่องเกม</string>
+    <string name="hosts_manage_account_desc">เลือกบัญชีที่ใช้จับคู่กับเครื่องเกมนี้</string>
+    <string name="hosts_manage_account_empty">เพิ่มบัญชีได้ที่ การตั้งค่า → บัญชี</string>
+    <string name="hosts_manage_account_done">เสร็จสิ้น</string>
+    <string name="hosts_manage_repair">จับคู่ใหม่</string>
+    <string name="hosts_manage_repair_notice">คีย์การจับคู่หายไปหลังการกู้คืนข้อมูล ให้จับคู่ใหม่อีกครั้ง</string>
+    <string name="hosts_manage_forget">ลืมเครื่องเกมนี้</string>
+    <string name="hosts_manage_forget_title">ลืมเครื่องเกมนี้ไหม</string>
+    <string name="hosts_manage_forget_desc">คุณจะต้องจับคู่ใหม่ก่อนเริ่มเซสชันครั้งถัดไป</string>
+    <string name="hosts_manage_forget_confirm">ลืม</string>
+
+    <!-- 帳號頁 -->
+    <string name="hosts_accounts_title">บัญชี</string>
+    <string name="hosts_accounts_back">ย้อนกลับ</string>
+    <string name="hosts_accounts_empty_title">ยังไม่มีบัญชี</string>
+    <string name="hosts_accounts_empty_desc">ต้องมีบัญชีเพื่อจับคู่เครื่องเกม และเพื่อเชื่อมต่อจากนอกเครือข่ายที่บ้าน</string>
+    <string name="hosts_accounts_add">เพิ่มบัญชี</string>
+    <string name="hosts_accounts_cancel">ยกเลิก</string>
+    <string name="hosts_accounts_signed_in">เข้าสู่ระบบแล้ว</string>
+    <string name="hosts_accounts_online_id_only">ใช้ Online ID เท่านั้น</string>
+    <string name="hosts_accounts_expired">%1$s · การเข้าสู่ระบบหมดอายุ</string>
+    <string name="hosts_accounts_needs_relogin">%1$s · เข้าสู่ระบบอีกครั้งเพื่อใช้การเชื่อมต่อระยะไกล</string>
+    <string name="hosts_accounts_remove">นำออก</string>
+    <string name="hosts_accounts_remove_title">นำบัญชีนี้ออกไหม</string>
+    <string name="hosts_accounts_remove_desc">เครื่องเกมที่ผูกกับบัญชีนี้ยังใช้งานภายในเครือข่ายได้ แต่จะไม่มีบัญชีจนกว่าคุณจะเลือกบัญชีใหม่</string>
+    <string name="hosts_accounts_remove_confirm">นำออก</string>
+    <string name="hosts_accounts_account_id_copy">คัดลอก</string>
+    <string name="hosts_accounts_account_id_copied">คัดลอก Account ID แล้ว</string>
+    <string name="hosts_psn_match_title">เครื่องเกมในบัญชีของคุณ</string>
+    <string name="hosts_psn_match_back">ย้อนกลับ</string>
+    <string name="hosts_psn_match_subtitle">เลือกว่าเครื่องเกมเครื่องไหนในบัญชีของคุณคือเครื่องที่จับคู่ไว้บนโทรศัพท์นี้แล้ว การผูกนี้จะถูกจำไว้ การเปลี่ยนชื่อเครื่องเกมหรือจับคู่เครื่องที่สองภายหลังจึงไม่ทำให้หลุด</string>
+    <plurals name="hosts_psn_match_auto">
+        <item quantity="other">ผูกเครื่องเกมอัตโนมัติตามชื่อแล้ว %1$d เครื่อง</item>
+    </plurals>
+    <string name="hosts_psn_match_unbound">ยังไม่ได้ผูก · แตะเพื่อเลือก</string>
+    <string name="hosts_psn_match_bound">ผูกกับ %1$s แล้ว</string>
+    <string name="hosts_psn_match_disabled">เครื่องเกมเครื่องนี้ปิดการเล่นระยะไกลไว้เอง การเชื่อมต่อจะล้มเหลวจนกว่าจะเปิดบนเครื่อง</string>
+    <string name="hosts_psn_match_pick_title">นี่คือเครื่องเกมที่จับคู่ไว้เครื่องไหน</string>
+    <string name="hosts_psn_match_pick_desc">เลือกเครื่องเกมบนโทรศัพท์เครื่องนี้ที่ตรงกับมัน การเชื่อมต่อระยะไกลต้องให้เครื่องเกมถูกจับคู่ที่นี่อย่างน้อยหนึ่งครั้ง</string>
+    <string name="hosts_psn_match_pick_empty">ยังไม่มีการจับคู่เครื่องเกมบนโทรศัพท์เครื่องนี้ จับคู่สักเครื่องจากหน้าหลักก่อน</string>
+    <string name="hosts_psn_match_current">ที่ใช้อยู่</string>
+    <string name="hosts_psn_match_choose">เลือก</string>
+    <string name="hosts_psn_match_unbind">ล้างการผูกนี้</string>
+    <string name="hosts_psn_match_cancel">ยกเลิก</string>
+    <string name="hosts_psn_match_none_title">ไม่พบเครื่องเกม</string>
+    <string name="hosts_psn_match_none_desc">บัญชีนี้ไม่มีเครื่องเกมที่ใช้เล่นระยะไกลได้ ตรวจสอบว่าเปิดการเล่นระยะไกลไว้บนเครื่องแล้ว</string>
+    <string name="hosts_psn_match_needs_relogin">เข้าสู่ระบบบัญชีของคุณอีกครั้งเพื่อใช้กับการเชื่อมต่อระยะไกล</string>
+    <string name="hosts_psn_match_no_account">เพิ่มบัญชีก่อน การเข้าสู่ระบบในแอปหรือผ่านเบราว์เซอร์ใช้ได้ทั้งคู่ แต่การค้นหาด้วย Online ID ใช้ไม่ได้ เพราะการเชื่อมต่อระยะไกลต้องเข้าสู่ระบบเต็มรูปแบบ</string>
+</resources>

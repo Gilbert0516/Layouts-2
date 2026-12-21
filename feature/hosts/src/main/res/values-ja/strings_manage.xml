@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ゲーム機の管理ページ、詳細ページ、アカウントページ -->
+
+    <!-- ゲーム機の一覧 -->
+    <string name="hosts_manage_title">ゲーム機</string>
+    <string name="hosts_manage_back">戻る</string>
+    <string name="hosts_manage_unit">UNIT %1$02d</string>
+    <string name="hosts_manage_status_ready">準備完了</string>
+    <string name="hosts_manage_status_rest">スタンバイモード</string>
+    <string name="hosts_manage_status_offline">このネットワークにいません</string>
+    <string name="hosts_manage_wake">起動</string>
+    <string name="hosts_manage_dismiss">閉じる</string>
+    <string name="hosts_manage_running_now">プレイ中：%1$s</string>
+    <string name="hosts_manage_last_connected_at">最後の接続 %1$s</string>
+    <string name="hosts_manage_never_connected">接続履歴なし</string>
+    <string name="hosts_manage_empty_title">ゲーム機がありません</string>
+    <string name="hosts_manage_empty_desc">一度設定したゲーム機は、この一覧に残り続けます。</string>
+    <string name="hosts_manage_empty_action">ゲーム機を設定</string>
+    <string name="hosts_manage_add_another">別のゲーム機を追加</string>
+    <string name="hosts_manage_wake_no_address">このゲーム機のアドレスがまだありません。先に検索してください。</string>
+
+    <!-- ゲーム機の詳細 -->
+    <string name="hosts_manage_detail_untitled">ゲーム機</string>
+    <string name="hosts_manage_section_console">ゲーム機</string>
+    <string name="hosts_manage_section_account">アカウント</string>
+    <string name="hosts_manage_section_actions">操作</string>
+    <string name="hosts_manage_row_name">名前</string>
+    <string name="hosts_manage_row_generation">世代</string>
+    <string name="hosts_manage_row_system">システムバージョン</string>
+    <string name="hosts_manage_row_address">アドレス</string>
+    <string name="hosts_manage_row_paired">ペアリング日時</string>
+    <string name="hosts_manage_row_last_connected">最後の接続</string>
+    <string name="hosts_manage_generation_4">第4世代</string>
+    <string name="hosts_manage_generation_5">第5世代</string>
+    <string name="hosts_manage_value_unknown">不明</string>
+    <string name="hosts_manage_value_never">なし</string>
+    <string name="hosts_manage_cancel">キャンセル</string>
+    <string name="hosts_manage_rename_title">ゲーム機の名前を変更</string>
+    <string name="hosts_manage_rename_desc">この名前はこのアプリの中だけで使われます。</string>
+    <string name="hosts_manage_rename_label">名前</string>
+    <string name="hosts_manage_rename_confirm">保存</string>
+    <string name="hosts_manage_account_none">なし</string>
+    <string name="hosts_manage_account_title">ゲーム機のアカウント</string>
+    <string name="hosts_manage_account_desc">このゲーム機とペアリングするアカウントを選んでください。</string>
+    <string name="hosts_manage_account_empty">「設定 → アカウント」でアカウントを追加してください</string>
+    <string name="hosts_manage_account_done">完了</string>
+    <string name="hosts_manage_repair">再ペアリング</string>
+    <string name="hosts_manage_repair_notice">バックアップの復元後、ペアリングキーが失われています。再度ペアリングしてください。</string>
+    <string name="hosts_manage_forget">このゲーム機を削除</string>
+    <string name="hosts_manage_forget_title">このゲーム機を削除しますか</string>
+    <string name="hosts_manage_forget_desc">次に使うときは、あらためてペアリングが必要になります。</string>
+    <string name="hosts_manage_forget_confirm">削除</string>
+
+    <!-- アカウントページ -->
+    <string name="hosts_accounts_title">アカウント</string>
+    <string name="hosts_accounts_back">戻る</string>
+    <string name="hosts_accounts_empty_title">アカウントがありません</string>
+    <string name="hosts_accounts_empty_desc">ゲーム機とのペアリング、および自宅の外からの接続にはアカウントが必要です。</string>
+    <string name="hosts_accounts_add">アカウントを追加</string>
+    <string name="hosts_accounts_cancel">キャンセル</string>
+    <string name="hosts_accounts_signed_in">ログイン済み</string>
+    <string name="hosts_accounts_online_id_only">Online ID のみ</string>
+    <string name="hosts_accounts_expired">%1$s · ログインの有効期限切れ</string>
+
+    <string name="hosts_accounts_needs_relogin">%1$s · リモート接続には再ログインが必要</string>
+    <string name="hosts_accounts_remove">削除</string>
+    <string name="hosts_accounts_remove_title">このアカウントを削除しますか</string>
+    <string name="hosts_accounts_remove_desc">紐づいているゲーム機はローカルでは引き続き使えますが、新しいアカウントを選ぶまでアカウントなしの状態になります。</string>
+    <string name="hosts_accounts_remove_confirm">削除</string>
+    <string name="hosts_accounts_account_id_copy">コピー</string>
+    <string name="hosts_accounts_account_id_copied">Account ID をコピーしました</string>
+
+    <string name="hosts_psn_match_title">アカウント上のゲーム機</string>
+    <string name="hosts_psn_match_back">戻る</string>
+    <string name="hosts_psn_match_subtitle">アカウント上にあるゲーム機のうち、このスマートフォンでペアリング済みなのはどれかを指定します。対応付けは記憶されるので、あとでゲーム機の名前を変えたり 2 台目をペアリングしたりしても崩れません。</string>
+    <plurals name="hosts_psn_match_auto">
+        <item quantity="other">名前から %1$d 台のゲーム機を自動で対応付けました。</item>
+    </plurals>
+    <string name="hosts_psn_match_unbound">まだ対応付けしていません · タップして選択</string>
+    <string name="hosts_psn_match_bound">%1$s に対応付け済み</string>
+    <string name="hosts_psn_match_disabled">このゲーム機ではリモートプレイがオフになっているため、ゲーム機側でオンにするまで接続に失敗します。</string>
+    <string name="hosts_psn_match_pick_title">これはどのペアリング済みのゲーム機ですか</string>
+    <string name="hosts_psn_match_pick_desc">このスマートフォン上で対応するゲーム機を選んでください。リモート接続には、そのゲーム機がここで一度ペアリングされている必要があります。</string>
+    <string name="hosts_psn_match_pick_empty">このスマートフォンではまだゲーム機をペアリングしていません。先にホーム画面から 1 台ペアリングしてください。</string>
+    <string name="hosts_psn_match_current">現在</string>
+    <string name="hosts_psn_match_choose">選択</string>
+    <string name="hosts_psn_match_unbind">この対応付けを解除</string>
+    <string name="hosts_psn_match_cancel">キャンセル</string>
+    <string name="hosts_psn_match_none_title">ゲーム機が見つかりません</string>
+    <string name="hosts_psn_match_none_desc">このアカウントにはリモートプレイに使えるゲーム機がありません。ゲーム機でリモートプレイが有効になっているか確認してください。</string>
+    <string name="hosts_psn_match_needs_relogin">リモート接続に使うには、このアカウントにもう一度ログインしてください。</string>
+    <string name="hosts_psn_match_no_account">先にアカウントを追加してください。アプリ内でのログインもブラウザでのログインも使えますが、Online ID の参照は使えません。リモート接続には正式なログインが必要です。</string>
+</resources>

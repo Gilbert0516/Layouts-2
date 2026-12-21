@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Szybkie połączenie na ekranie głównym -->
+    <string name="home_quick_wake_title">Wybudź %1$s</string>
+    <string name="home_quick_wake_hint">Tryb spoczynku. Najpierw wybudź konsolę, potem ten przycisk zmieni się na Strumieniowanie.</string>
+    <string name="home_quick_wake_sending">Wysyłanie sygnału wybudzenia…</string>
+    <string name="home_quick_wake_sent">Wysłano sygnał wybudzenia. Daj konsoli kilka sekund.</string>
+    <string name="home_quick_wake_failed">Nie udało się wysłać sygnału wybudzenia. Dotknij, aby spróbować ponownie.</string>
+
+    <!-- Widżet -->
+    <string name="widget_name">Skrót do konsoli</string>
+    <string name="widget_description">Wybudź sparowaną konsolę albo przejdź od razu do trybu kontrolera.</string>
+    <string name="widget_action_wake">Wybudź</string>
+    <string name="widget_action_connect">Połącz</string>
+    <string name="widget_status_sending">Wysyłanie…</string>
+    <string name="widget_status_sent">Wysłano wybudzenie</string>
+    <string name="widget_status_failed">Wybudzenie nieudane</string>
+    <string name="widget_status_no_address">Brak znanego adresu</string>
+    <string name="widget_host_removed">Konsola usunięta</string>
+    <string name="widget_host_removed_hint">Dotknij, aby skonfigurować ponownie</string>
+    <string name="widget_not_configured">Nie wybrano konsoli</string>
+    <string name="widget_not_configured_hint">Dotknij, aby wybrać</string>
+    <string name="widget_preview_name">Salon</string>
+
+    <!-- Ustawienia widżetu -->
+    <string name="widget_config_title">Wybierz konsolę</string>
+    <string name="widget_config_subtitle">Widżet będzie wybudzać tę konsolę i łączyć się z nią.</string>
+    <string name="widget_config_empty_title">Brak sparowanej konsoli</string>
+    <string name="widget_config_empty_description">Najpierw sparuj konsolę w aplikacji, a potem dodaj widżet ponownie.</string>
+    <string name="widget_config_open_app">Otwórz aplikację</string>
+</resources>

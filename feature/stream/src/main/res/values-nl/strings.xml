@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 連線與重連 -->
+    <string name="stream_connecting">Verbinden…</string>
+    <string name="stream_reconnecting">Opnieuw verbinden (%1$d/%2$d)</string>
+
+    <!-- 快捷面板 -->
+    <string name="stream_panel_title">Snelmenu</string>
+    <string name="stream_panel_quality">Beeldkwaliteit</string>
+    <string name="stream_quality_value">%1$dp · %2$d fps · %3$s</string>
+    <string name="stream_quality_live">%1$d fps · %2$dp</string>
+    <string name="stream_quality_unknown">Nog niet gestart</string>
+    <string name="stream_quality_resolution">Resolutie</string>
+    <string name="stream_quality_fps">Framerate</string>
+    <string name="stream_quality_fps_format">%1$d fps</string>
+    <string name="stream_quality_apply">Opnieuw verbinden om toe te passen</string>
+    <string name="stream_quality_apply_note">Het beeld staat een paar seconden stil tijdens het opnieuw verbinden.</string>
+    <string name="stream_quality_remote_note">Bij een externe verbinding kun je dit niet tijdens de sessie wijzigen. Je keuze geldt vanaf de volgende verbinding.</string>
+    <string name="stream_quality_more_note">1080p en 60 fps zijn Pro-functies. Codec, bitrate en decoder vind je onder Instellingen.</string>
+    <string name="stream_quality_more_note_free">Codec, bitrate en decoder vind je onder Instellingen.</string>
+    <string name="stream_panel_scaling">Schaling</string>
+    <string name="stream_scaling_fit">Volledig beeld</string>
+    <string name="stream_scaling_stretch">Uitgerekt vullen</string>
+    <string name="stream_scaling_crop">Ingezoomd vullen</string>
+    <string name="stream_panel_layout">Indeling</string>
+    <string name="stream_layout_auto">Auto</string>
+    <string name="stream_layout_overlay">Overlay</string>
+    <string name="stream_layout_split">Gesplitst</string>
+    <string name="stream_layout_subtitle">Met Gesplitst blijven het beeld en de schermcontroller gescheiden, zodat ze elkaar niet afdekken. Met Auto wordt gesplitst als het scherm rechtop staat of een vouwbare telefoon half open is.</string>
+    <string name="stream_pad_preset_compact">Compact</string>
+    <string name="stream_pad_preset_standard">Standaard</string>
+    <string name="stream_pad_preset_subtitle">Met Compact zijn de knoppen kleiner en vager, zodat er minder van het beeld wordt afgedekt. Met Standaard krijg je de schermcontroller op volledige grootte. Met Aangepast gebruik je een indeling die je zelf hebt gemaakt.</string>
+    <string name="stream_pad_preset_custom">Aangepast</string>
+    <string name="stream_pad_preset_custom_empty">Nog geen eigen indelingen. Maak er een aan onder Instellingen, Controllerindelingen.</string>
+    <string name="stream_panel_pad">Controller</string>
+    <string name="stream_pad_visible_subtitle">Met Auto wordt de schermcontroller verborgen zolang er een fysieke controller is verbonden. Met Altijd blijven ze allebei tegelijk bruikbaar.</string>
+    <string name="stream_pad_auto">Auto</string>
+    <string name="stream_pad_always">Altijd</string>
+    <string name="stream_pad_hidden">Verborgen</string>
+    <string name="stream_pad_alpha">Doorzichtigheid van de overlay</string>
+    <string name="stream_pad_scrim">Schermverduistering</string>
+    <string name="stream_pad_scrim_subtitle">Maakt het beeld donkerder, zodat de knoppen op het scherm beter opvallen. Op 0% staat het uit.</string>
+    <string name="stream_pad_coexist_hint">Er is een controller verbonden. Schermcontroller ook tonen?</string>
+    <string name="stream_pad_coexist_action">Allebei tonen</string>
+    <string name="stream_pad_coexist_dismiss">Niet nu</string>
+    <string name="stream_panel_actions">Acties</string>
+    <string name="stream_screenshot">Schermafbeelding</string>
+    <string name="stream_screenshot_saved">Schermafbeelding opgeslagen bij je foto\'s.</string>
+    <string name="stream_screenshot_failed">De schermafbeelding kon niet worden opgeslagen.</string>
+    <string name="stream_key_frame">Beeld herstellen</string>
+    <string name="stream_key_frame_requested">De console is om een nieuw beeld gevraagd.</string>
+    <string name="stream_switch_controller">Overschakelen naar controllermodus</string>
+    <string name="stream_close_panel">Sluiten</string>
+    <string name="stream_end_session">Sessie beëindigen</string>
+    <string name="stream_hold_to_exit">Houd ingedrukt om af te sluiten</string>
+
+    <!-- 共用按鈕 -->
+    <string name="stream_ok">OK</string>
+    <string name="stream_cancel">Annuleren</string>
+    <string name="stream_back_home">Terug naar het startscherm</string>
+    <string name="stream_open_doctor">Verbindingsdokter</string>
+
+    <!-- 結束確認 -->
+    <string name="stream_confirm_end_title">Sessie beëindigen?</string>
+    <string name="stream_confirm_end_text">Het spel blijft draaien op de console.</string>
+
+    <!-- 登入 PIN -->
+    <string name="stream_login_pin_title">Inlog-PIN</string>
+    <string name="stream_login_pin_text">De console vraagt om de PIN die je voor toegang op afstand hebt ingesteld.</string>
+    <string name="stream_login_pin_hint">PIN van 4 cijfers</string>
+    <string name="stream_login_pin_incorrect">Die PIN werkte niet. Probeer het opnieuw.</string>
+
+    <!-- 主機要求輸入文字（19 B1） -->
+
+    <!-- 結束原因 -->
+    <string name="stream_end_stopped_title">Sessie beëindigd</string>
+    <string name="stream_end_stopped_body">Je hebt de sessie beëindigd.</string>
+    <string name="stream_end_in_use_title">Console is bezet</string>
+    <string name="stream_end_in_use_body">Iemand streamt al vanaf deze console. Beëindig die sessie en probeer het opnieuw.</string>
+    <string name="stream_end_shutdown_title">Console uitgeschakeld</string>
+    <string name="stream_end_shutdown_body">De console is uitgeschakeld. Wek hem en begin opnieuw.</string>
+    <string name="stream_end_version_title">App-update nodig</string>
+    <string name="stream_end_version_body">Het systeem van de console is bijgewerkt. Wacht op een update van de app die dat ondersteunt.</string>
+    <string name="stream_end_unreachable_title">Console niet bereikbaar</string>
+    <string name="stream_end_unreachable_body">Controleer of de telefoon en de console op hetzelfde Wi-Fi-netwerk zitten en of Remote Play aanstaat.</string>
+    <string name="stream_end_unreachable_remote_body">Het datakanaal naar de console kwam niet tot stand. Staat er een VPN- of proxy-app aan, voeg Relaypad dan toe aan de uitzonderingslijst ervan. Je kunt het netwerk van de console ook controleren in de verbindingsdokter.</string>
+    <string name="stream_end_vpn_hint">Tijdens deze verbinding stond er een VPN aan. Is het een VPN- of proxy-app, voeg Relaypad dan toe aan de uitzonderingslijst ervan en probeer het opnieuw.</string>
+    <string name="stream_end_setup_failed_title">Console heeft de sessie niet gestart</string>
+    <string name="stream_end_setup_failed_body">De verbinding met de console kwam tot stand, maar de console stopte terwijl de sessie werd gestart. Wacht even en probeer het opnieuw. Blijft het gebeuren, tik dan op Diagnose delen en stuur het naar ons.</string>
+    <string name="stream_share_diagnostics">Diagnose delen</string>
+    <string name="stream_end_disconnected_title">Verbinding verbroken</string>
+    <string name="stream_end_disconnected_body">De console heeft de verbinding verbroken. Meestal komt dat door een zwak Wi-Fi-signaal.</string>
+    <string name="stream_end_unknown_title">Sessie beëindigd</string>
+    <string name="stream_end_unknown_body">De sessie is om een onbekende reden beëindigd.</string>
+    <string name="stream_end_regist_title">Console heeft de verbinding geweigerd</string>
+    <string name="stream_end_regist_body">De console kon zich niet aanmelden bij je account. Controleer of de console is aangemeld, of Remote Play is ingeschakeld en of de app hetzelfde account gebruikt.</string>
+    <string name="stream_end_remote_play_off_title">Remote Play staat uit op de console</string>
+    <string name="stream_end_remote_play_off_body">De console staat aan, maar accepteert geen Remote Play-verbindingen. Ga op de console naar Instellingen → Systeem → Remote Play, zet Remote Play inschakelen aan en probeer het opnieuw.</string>
+    <string name="stream_end_not_found_title">Console niet opgeslagen</string>
+    <string name="stream_end_not_found_body">Deze console staat niet meer in je lijst. Voeg hem opnieuw toe om te streamen.</string>
+    <string name="stream_end_repair_title">Koppeling moet worden hersteld</string>
+    <string name="stream_end_repair_body">De opgeslagen sleutels voor deze console kunnen niet worden gelezen. Koppel er opnieuw mee.</string>
+    <string name="stream_end_no_address_title">Geen adres opgeslagen</string>
+    <string name="stream_end_no_address_body">Zoek de console eerst op je netwerk en start dan het streamen.</string>
+
+    <!-- 遠端連線（07 §9.1、§9.3、§10） -->
+    <string name="stream_share">Delen</string>
+
+    <string name="stream_usb_pad_title">Controller via USB</string>
+    <string name="stream_usb_pad_permission">USB-toegang toestaan voor adaptieve triggers en trillingen</string>
+    <string name="stream_usb_pad_grant">Toestaan</string>
+    <string name="stream_usb_pad_busy_title">USB-toegang geblokkeerd</string>
+    <string name="stream_usb_pad_busy_body">Een ander stuurprogramma op deze telefoon gebruikt de controller, dus er kunnen geen effecten worden verstuurd. Verbind hem in plaats daarvan via Bluetooth.</string>
+
+    <string name="stream_minimal_mode">Minimale modus</string>
+    <string name="stream_minimal_mode_subtitle">Verbergt de schermcontroller en laat alleen het beeld staan</string>
+
+    <string name="stream_perf_overlay">Prestatie-overlay</string>
+    <string name="stream_perf_overlay_subtitle">Toont live cijfers over video en netwerk boven op het beeld</string>
+    <string name="stream_perf_style_compact">Compact</string>
+    <string name="stream_perf_style_detailed">Uitgebreid</string>
+    <string name="stream_stats_video">Video</string>
+    <string name="stream_stats_fps">Frames</string>
+    <string name="stream_stats_bitrate">Bitrate</string>
+    <string name="stream_stats_rtt">Roundtrip</string>
+    <string name="stream_stats_loss">Pakketverlies</string>
+    <string name="stream_stats_decode">Decoderen</string>
+    <string name="stream_stats_render">Renderen</string>
+    <string name="stream_stats_total">Totaal ≈ Roundtrip + Decoderen + Renderen</string>
+    <string name="stream_stats_latency_short">Vertraging</string>
+    <string name="stream_stats_loss_short">Verlies</string>
+
+    <string name="stream_notice_hevc_unavailable">Dit apparaat kan HEVC niet decoderen, daarom gebruikt de stream H.264.</string>
+    <string name="stream_notice_hdr_unavailable">Dit apparaat of dit scherm kan geen HDR weergeven, daarom gebruikt de stream SDR.</string>
+    <string name="stream_notice_codec_ps4_h264">Een PS4 streamt alleen in H.264, daarom staat HEVC uit voor deze console.</string>
+    <string name="stream_notice_fsr_unavailable">Dit apparaat kan geen FSR draaien, daarom wordt het beeld direct doorgegeven.</string>
+    <string name="stream_notice_mic_denied">Toestemming voor de microfoon is geweigerd.</string>
+    <string name="stream_notice_mic_failed">De microfoon kon niet worden gestart.</string>
+    <string name="stream_notice_mic_not_connected">Maak eerst verbinding met de console.</string>
+    <string name="stream_cant_display">De console toont iets wat niet gestreamd kan worden. Het beeld komt terug zodra je dat scherm op de console verlaat.</string>
+
+    <string name="stream_remote_title">Verbinding van buitenaf</string>
+    <string name="stream_remote_back">Terug</string>
+    <string name="stream_remote_cancel">Annuleren</string>
+    <string name="stream_remote_retry">Opnieuw proberen</string>
+    <string name="stream_remote_open_doctor">Verbindingsdokter openen</string>
+    <string name="stream_remote_failed_section">Verbinden mislukt</string>
+    <string name="stream_remote_retrying">De eerste poging kwam er niet door. Nieuwe poging met breder zoeken naar poorten.</string>
+    <string name="stream_remote_step_token">Aanmelden bij je account</string>
+    <string name="stream_remote_step_session">Sessie op afstand openen</string>
+    <string name="stream_remote_step_addresses">Netwerkadressen uitwisselen</string>
+    <string name="stream_remote_step_direct">Directe verbinding opbouwen</string>
+    <string name="stream_remote_fail_no_account">Voeg eerst een account toe. Aanmelden in de app en aanmelden via je browser werken allebei, het opzoeken van de Online ID niet.</string>
+    <string name="stream_remote_fail_needs_relogin">De aanmelding voor dit account is verlopen, of hij is gemaakt voordat verbinding van buitenaf bestond. Meld je nog één keer aan en probeer het opnieuw.</string>
+    <string name="stream_remote_fail_needs_match">Deze console is nog niet gematcht met een console op je account. Open Consoles op je account en kies hem één keer.</string>
+    <string name="stream_remote_fail_needs_pairing">Deze console heeft geen koppelsleutels op deze telefoon. Koppel hem eerst één keer thuis.</string>
+    <string name="stream_remote_fail_host_remote_off">Verbinding van buitenaf staat op de console zelf uit. Zet hem daar aan onder Instellingen → Systeem → Remote Play → Remote Play inschakelen.</string>
+    <string name="stream_remote_fail_check_remote_play">Controleer ook of Remote Play op de console nog aanstaat: Instellingen → Systeem → Remote Play → Remote Play inschakelen.</string>
+    <string name="stream_remote_fail_psn">De accountservice gaf geen antwoord. Controleer je verbinding en probeer het zo meteen opnieuw. Is PlayStation Network moeilijk bereikbaar waar je bent, ga dan naar Instellingen, PSN-verbindingsproxy om PSN-verkeer via de proxy-app op je telefoon te sturen.</string>
+    <string name="stream_remote_fail_host_offline">De console gaf geen antwoord. Controleer of hij aanstaat of in de slaapstand staat, en of Verbonden blijven met internet en Inschakelen van console via netwerk aanstaan bij de energie-instellingen van de console.</string>
+    <string name="stream_remote_fail_nat_symmetric">Je huidige netwerk staat geen directe verbinding toe. Probeer een ander netwerk, zet in de instellingen het zoeken naar poorten aan, of gebruik een VPN die jou op hetzelfde netwerk als de console zet.</string>
+    <string name="stream_remote_fail_cgnat">Je provider deelt één openbaar adres met veel gebruikers, dus de console kan jou niet rechtstreeks bereiken. Poorten handmatig doorsturen helpt hier niet: probeer een ander netwerk of een VPN.</string>
+    <string name="stream_remote_fail_signaling_timeout">De console kreeg het verzoek, maar het antwoord kwam te traag terug via PlayStation Network. Probeer het opnieuw. Is PSN traag of onstabiel waar je bent, stel dan Instellingen, PSN-verbindingsproxy in. Controleer ook of Verbonden blijven met internet aanstaat bij de energie-instellingen van de console.</string>
+    <string name="stream_remote_fail_host_network_strict">Aan de kant van je telefoon is alles in orde, maar de console zit achter meer dan één laag NAT (het modem staat niet in bridgemodus, of de provider gebruikt CGNAT), dus een directe verbinding komt zelden door. Zet het modem in bridgemodus of zet UPnP aan op de router, vraag de provider om een openbaar IP-adres, of gebruik een VPN naar huis zoals Tailscale.</string>
+    <string name="stream_remote_fail_vpn_blocking">Een VPN- of proxy-app op deze telefoon onderschept de gamestream. Voeg Relaypad toe aan de uitzonderingslijst ervan (proxy per app) en vul daarna de lokale poort van die app in onder Instellingen, PSN-verbindingsproxy, bijvoorbeeld 127.0.0.1:7890.</string>
+    <string name="stream_remote_fail_punch">De console was niet rechtstreeks bereikbaar. Meestal blokkeert het netwerk hem: probeer een ander netwerk, of een VPN die jou op hetzelfde netwerk als de console zet.</string>
+    <string name="stream_remote_fail_cancelled">Geannuleerd.</string>
+    <string name="stream_remote_fail_unknown">Verbinden mislukt. De verbindingsdokter kan je vertellen welk deel van het netwerk er misgaat.</string>
+    <string name="stream_remote_fail_disabled">Verbinding van buitenaf is tijdelijk niet beschikbaar. Werk de app bij of probeer het later opnieuw.</string>
+    <string name="stream_remote_open_accounts">Naar accounts</string>
+    <string name="stream_remote_open_match">Console matchen</string>
+    <string name="stream_remote_open_pairing">Console koppelen</string>
+    <string name="stream_remote_open_psn_proxy">PSN-verbindingsproxy instellen</string>
+
+    <!-- Extern scherm (13): telefoon aan de tv, het beeld gaat erheen, de controller blijft hier -->
+    <string name="stream_external_stage_title">Het beeld staat op de tv</string>
+    <string name="stream_external_stage_body">Dit scherm is je controller. Haal de kabel eruit of stop met casten om het beeld weer hierheen te halen.</string>
+    <string name="stream_external_locked">Er is een scherm aangesloten. Met Pro gaat alleen het spel daarheen en blijft de controller hier op je telefoon.</string>
+    <string name="stream_external_locked_action">Ontgrendelen</string>
+    <string name="stream_external_hint_title">Zet de gamemodus van je tv aan</string>
+    <string name="stream_external_hint_body">In hun normale beeldmodi voegen de meeste tv\'s 60 tot 120 ms vertraging toe. In de gamemodus is dat nog 10 tot 30 ms, en dat is verreweg de grootste verbetering die je kunt halen. Een kabel is ook sneller dan casten, want casten kost nog eens 100 ms of meer.</string>
+    <string name="stream_external_hint_dismiss">Duidelijk</string>
+
+    <!-- 直播助手（docs/28 §4.1、§7.2）：QuickPanel 入口、HDR 提示、返回確認多的一句 -->
+    <string name="stream_live_entry">Live gaan</string>
+    <string name="stream_live_entry_subtitle">Deze game live naar je kanaal streamen</string>
+    <string name="stream_live_entry_active">Je bent live. Tik voor de bediening van de livestream.</string>
+    <string name="stream_live_hdr_notice">HDR staat aan, dus de kleuren in je livestream kunnen flets lijken. Voor juiste kleuren zet je HDR uit in de instellingen en verbind je opnieuw.</string>
+    <string name="stream_confirm_end_live">Je bent live. Als je dit scherm verlaat, stopt je livestream.</string>
+</resources>

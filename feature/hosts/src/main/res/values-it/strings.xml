@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="hosts_account_existing">Account salvati</string>
+    <string name="hosts_account_in_use">In uso</string>
+    <string name="hosts_account_masked">%1$s••••••••</string>
+    <string name="hosts_account_paths">Ottieni il tuo Account ID</string>
+    <string name="hosts_account_recommended">Consigliato</string>
+    <string name="hosts_account_path_embedded_title">Accedi dentro l\'app</string>
+    <string name="hosts_account_path_embedded_desc">Accedi con la tua password sulla pagina ufficiale, senza uscire dall\'app. Qui le passkey non funzionano: per quelle scegli il browser.</string>
+    <string name="hosts_account_path_browser_title">Accedi con il browser</string>
+    <string name="hosts_account_path_browser_desc">Apre il tuo browser, così funzionano le passkey e i gestori di password. L\'indirizzo viene rilevato da solo quando torni.</string>
+    <string name="hosts_account_path_online_id_title">Usa il tuo Online ID</string>
+    <string name="hosts_account_path_online_id_desc">Nessun accesso. Solo abbinamento locale; per la connessione remota servirà accedere più avanti.</string>
+    <string name="hosts_account_login_notice">La pagina di accesso appartiene al produttore della console. Questa app non ha un server e non vede mai la tua password.</string>
+    <string name="hosts_account_try_other_path">Prova un altro modo qui sotto.</string>
+    <string name="hosts_account_reopen_login">Riapri la pagina di accesso</string>
+    <string name="hosts_account_relogin_notice">L\'accesso di questo account è scaduto. Accedi di nuovo per continuare a usarlo.</string>
+    <string name="hosts_account_back_to_paths">Scegli un altro modo</string>
+    <string name="hosts_account_browser_steps">1. Tocca il pulsante qui sotto per aprire la pagina di accesso.\n2. Accedi. Poi il browser si ferma su una pagina bianca: è normale.\n3. Copia tutto l\'indirizzo dalla barra degli indirizzi.\n4. Torna qui. L\'indirizzo viene rilevato da solo.</string>
+    <string name="hosts_account_redirect_label">L\'indirizzo è fatto così</string>
+    <string name="hosts_account_redirect_hint">Copialo tutto, compresa la parte dopo code=. Quella pagina non mostra nulla, quindi la barra degli indirizzi è l\'unico posto da cui prenderlo.</string>
+    <string name="hosts_account_paste_manual">Se non viene rilevato, incollalo qui</string>
+    <string name="hosts_account_open_browser">Apri la pagina di accesso</string>
+    <string name="hosts_account_paste_label">Indirizzo di reindirizzamento</string>
+    <string name="hosts_account_paste_hint">https://…/redirect?code=…</string>
+    <string name="hosts_account_paste_from_clipboard">Incolla dagli appunti</string>
+    <string name="hosts_account_online_id_steps">Inserisci l\'Online ID mostrato sulla console. Viene cercato tramite un servizio pubblico.</string>
+    <string name="hosts_account_online_id_label">Online ID</string>
+    <string name="hosts_account_lookup">Cerca</string>
+    <string name="hosts_account_online_id_limit">L\'Online ID funziona solo per l\'abbinamento locale sulle console di 4ª generazione con versione inferiore alla 8.0.</string>
+    <string name="hosts_account_error_no_code">Quell\'indirizzo non contiene il codice di accesso. Copia l\'indirizzo di reindirizzamento completo.</string>
+    <string name="hosts_account_error_login_page">Non è stato possibile caricare la pagina di accesso.</string>
+    <string name="hosts_account_error_network">Nessuna rete. Controlla la connessione e riprova.</string>
+    <string name="hosts_account_error_service">Il servizio account non ha risposto come previsto.</string>
+    <string name="hosts_account_error_expired">Quel codice di accesso è scaduto. Apri di nuovo la pagina di accesso per averne uno nuovo.</string>
+    <string name="hosts_account_error_not_found">Nessun account trovato con quell\'Online ID.</string>
+    <string name="hosts_account_error_online_id_service">La ricerca per Online ID non risponde in questo momento. Accedi invece a PlayStation Network.</string>
+    <string name="hosts_account_error_account_id_format">Questo non è un Account ID valido. È di 12 caratteri e di solito finisce con =.</string>
+    <string name="hosts_account_group_sign_in_title">Accedi a PlayStation Network</string>
+    <string name="hosts_account_group_sign_in_desc">Ottiene il tuo Account ID e ti tiene connesso, così puoi collegarti anche da fuori della tua rete di casa.</string>
+    <string name="hosts_account_group_local_title">Solo configurazione locale</string>
+    <string name="hosts_account_group_local_desc">Nessun accesso. Basta per abbinare sulla tua rete; per collegarti da fuori servirà accedere più avanti.</string>
+    <string name="hosts_account_advanced_show">Avanzate</string>
+    <string name="hosts_account_advanced_hide">Nascondi avanzate</string>
+    <string name="hosts_account_path_account_id_title">Inserisci un Account ID</string>
+    <string name="hosts_account_path_account_id_desc">Digita l\'ID di 12 caratteri preso da un dispositivo su cui hai già eseguito l\'accesso. Non viene inviato da nessuna parte.</string>
+    <string name="hosts_account_account_id_steps">Apri questa app su un dispositivo su cui hai già eseguito l\'accesso, copia l\'Account ID dal suo elenco di account e digitalo qui.</string>
+    <string name="hosts_account_account_id_label">Account ID</string>
+    <string name="hosts_account_account_id_hint">12 caratteri, di solito finiscono con =</string>
+    <string name="hosts_account_account_id_use">Usa questo ID</string>
+    <!-- Account ID 欄打進 Online ID 或 email 時的即時提示（docs/38 B1） -->
+    <string name="hosts_account_account_id_looks_online_id">Sembra un Online ID, il tuo nome su PlayStation. L\'Account ID è un altro codice, di 12 caratteri. Se non ce l\'hai, accedi invece a PlayStation Network.</string>
+    <string name="hosts_account_account_id_looks_email">Sembra un indirizzo email. Accedi invece a PlayStation Network.</string>
+    <string name="hosts_account_account_id_sign_in_instead">Accedi invece</string>
+    <!-- 帳號步選擇器底下的出口：回首頁並打開「沒有主機」面板（docs/38 B2） -->
+    <string name="hosts_account_no_account_exit">Non ho un account PlayStation né una console</string>
+    <string name="hosts_account_web_error_http">La pagina di accesso ha restituito un errore (HTTP %1$d).</string>
+    <string name="hosts_account_web_error_ssl">La pagina di accesso ha un certificato di sicurezza di cui questo dispositivo non si fida, quindi non è stata aperta.</string>
+    <string name="hosts_account_web_error_blank">La pagina di accesso si è caricata ma è rimasta vuota. Alcune reti e alcuni dispositivi la bloccano qui.</string>
+    <string name="hosts_account_web_error_network">Non è stato possibile raggiungere la pagina di accesso. Controlla la connessione.</string>
+    <string name="hosts_account_web_error_renderer">La pagina di accesso ha smesso di rispondere ed è stata ricaricata.</string>
+    <string name="hosts_account_web_retry">Riprova</string>
+    <string name="hosts_account_web_use_browser">Usa il browser</string>
+    <string name="hosts_accounts_relogin">Accedi di nuovo</string>
+
+    <string name="hosts_discovery_failed">Scansione non riuscita. Verifica che il Wi‑Fi sia attivo.</string>
+    <string name="hosts_wake_sent">Riattivazione inviata. Dai alla console qualche secondo.</string>
+    <string name="hosts_wake_failed">Impossibile inviare il pacchetto di riattivazione.</string>
+    <string name="hosts_pair_error_account">Aggiungi un account prima di abbinare.</string>
+    <string name="hosts_pair_error_failed">Abbinamento non riuscito. Controlla il codice di abbinamento e riprova.</string>
+</resources>

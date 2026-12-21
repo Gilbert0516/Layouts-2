@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="pro_title">Sblocca Pro</string>
+    <string name="pro_subtitle">Un solo acquisto, tutto sbloccato per sempre. Nessun abbonamento, nessuna pubblicità.</string>
+    <string name="pro_close">Chiudi</string>
+
+    <string name="pro_column_free">Gratis</string>
+    <string name="pro_row_controller">Modalità controller, tutta</string>
+    <string name="pro_row_stream_local">Streaming locale a 720p / 30 fps</string>
+    <string name="pro_row_doctor">Diagnostica connessione</string>
+    <string name="pro_row_hosts">Più console e più account</string>
+    <string name="pro_row_resolution">1080p e 60 fps</string>
+    <string name="pro_row_bitrate">Bitrate manuale</string>
+    <string name="pro_row_hevc">HEVC e HDR</string>
+    <string name="pro_row_enhance">Nitidezza FSR e overlay prestazioni</string>
+    <string name="pro_row_remote">Gioca fuori dalla rete di casa</string>
+    <string name="pro_row_tv">Android TV</string>
+    <string name="pro_row_pip">Picture-in-picture</string>
+    <string name="pro_row_external_display">Il gioco sulla TV, il controller sul telefono</string>
+    <string name="pro_row_haptics">Vibrazione via USB e grilletti adattivi</string>
+    <string name="pro_row_soon">In arrivo in un aggiornamento futuro</string>
+    <string name="pro_section_roadmap">In arrivo in un aggiornamento futuro (comprare ora non sblocca niente in anticipo)</string>
+
+    <string name="pro_discount_label">Prezzo di lancio</string>
+    <string name="pro_discount_countdown">Finisce tra %1$s</string>
+    <string name="pro_countdown_days">%1$dg %2$02d:%3$02d</string>
+    <string name="pro_price_original_label">Prezzo di listino</string>
+
+    <string name="pro_buy_now">Sblocca ora</string>
+    <string name="pro_one_time_note">Pagamento una tantum. Tuo su ogni dispositivo collegato allo stesso account Google.</string>
+    <string name="pro_restore">Ripristina acquisto</string>
+    <string name="pro_privacy_policy">Privacy</string>
+    <string name="pro_pending_note">Il tuo pagamento è ancora in sospeso su Google Play. Pro si sblocca da solo appena va a buon fine, quindi non serve acquistarlo di nuovo.</string>
+    <string name="pro_refund_note">Rimborsi: entro 48 ore dall\'acquisto fai richiesta a Google Play. Dopo, scrivici entro 7 giorni dall\'acquisto e ti rimborsiamo senza chiederti il motivo.</string>
+
+    <string name="pro_unlocked_title">Pro sbloccato</string>
+    <string name="pro_unlocked_desc">Tutte le funzioni Pro sono disponibili su questo dispositivo.</string>
+
+    <string name="pro_purchase_success">Acquisto completato, Pro sbloccato.</string>
+    <string name="pro_purchase_failed">Acquisto non riuscito, riprova più tardi.</string>
+    <string name="pro_purchase_canceled">Acquisto annullato.</string>
+    <string name="pro_restore_success">Acquisto ripristinato, Pro sbloccato.</string>
+    <string name="pro_restore_none">Nessun acquisto trovato per l\'account Google con cui hai eseguito l\'accesso a Google Play.</string>
+    <string name="pro_price_not_ready">Connessione a Google Play in corso, riprova tra poco.</string>
+    <string name="pro_purchase_pending">Pagamento in sospeso. Pro si sblocca automaticamente appena Google Play lo conferma.</string>
+    <string name="pro_restore_error">Impossibile raggiungere Google Play. Controlla la connessione e di aver eseguito l\'accesso a Google Play, poi riprova.</string>
+    <string name="pro_restore_pending">Il tuo acquisto è ancora in attesa di pagamento su Google Play. Pro si sblocca appena il pagamento va a buon fine.</string>
+
+</resources>

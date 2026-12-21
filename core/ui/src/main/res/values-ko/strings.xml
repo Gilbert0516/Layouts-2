@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 컴포넌트 내장 접근성 설명 -->
+    <string name="rp_expand">펼치기</string>
+    <string name="rp_collapse">접기</string>
+    <string name="rp_close">닫기</string>
+    <string name="rp_check_passed">통과</string>
+    <string name="rp_check_failed">실패</string>
+    <string name="rp_step_of">%2$d단계 중 %1$d단계</string>
+</resources>

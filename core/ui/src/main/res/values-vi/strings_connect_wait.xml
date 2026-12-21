@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rp_connect_wait_estimate">Thường mất 20–40 giây</string>
+    <string name="rp_connect_wait_details_show">Xem chi tiết</string>
+    <string name="rp_connect_wait_details_hide">Ẩn chi tiết</string>
+    <string name="rp_connect_wait_details_empty">Chưa có gì được ghi lại.</string>
+    <string name="rp_connect_wait_tip_label">Mẹo</string>
+    <string name="rp_connect_wait_tip_setup_once">Bước thiết lập này chỉ cần làm một lần. Sau đó bạn chỉ việc nhấn “Chơi” trên màn hình chính.</string>
+    <string name="rp_connect_wait_tip_psn_wait">Phần lớn thời gian chờ là PlayStation Network đang chuyển yêu cầu tới máy chơi game của bạn. Không có gì bị treo.</string>
+    <string name="rp_connect_wait_tip_same_wifi">Khi dùng chung Wi-Fi với máy chơi game, “Chơi” sẽ kết nối trong vài giây.</string>
+    <string name="rp_connect_wait_tip_wake_settings">Để bật máy chơi game khi đang ở ngoài, hãy bật “Duy trì kết nối với Internet” và “Cho phép bật máy chơi game từ mạng” trong phần cài đặt nguồn của máy.</string>
+    <string name="rp_connect_wait_tip_5ghz">Wi-Fi 5 GHz trên điện thoại và cắm dây mạng cho máy chơi game sẽ cho hình ảnh mượt nhất.</string>
+    <string name="rp_connect_wait_tip_mobile_data">Dữ liệu di động cũng dùng được, tốn khoảng 2 đến 6 GB mỗi giờ. Vào “Cài đặt → Dữ liệu di động” để hạ stream xuống 720p.</string>
+</resources>

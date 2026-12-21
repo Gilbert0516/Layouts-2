@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Configuration et recherche -->
+    <string name="host_state_ready">Prête</string>
+    <string name="console_generation_4">4e génération</string>
+    <string name="console_generation_5">5e génération</string>
+
+    <!-- Messages -->
+
+    <!-- Session -->
+    <string name="action_controller_mode">Manette</string>
+    <string name="action_stream_mode">Streaming</string>
+    <string name="action_ok">OK</string>
+
+    <!-- Superposition du streaming -->
+
+    <!-- Panneau de journal -->
+
+    <!-- Accueil -->
+    <string name="home_subtitle">// Lobby</string>
+    <string name="home_section_hosts">Consoles</string>
+    <string name="home_notice_dismiss">Masquer</string>
+    <string name="device_warning_body">Ce téléphone risque d\'avoir du mal à faire du streaming : %1$s. Vous pouvez quand même essayer ; 720p / 30 fps est le réglage le plus sûr.</string>
+    <string name="device_warning_reason_separator">", "</string>
+    <string name="device_warning_reason_ram">moins de 4 Go de mémoire</string>
+    <string name="device_warning_reason_low_ram">mode appareil à faible mémoire</string>
+    <string name="device_warning_reason_decoder">pas de décodeur vidéo matériel</string>
+    <string name="home_section_modes">Jouer</string>
+    <string name="home_section_doctor">Connexion</string>
+    <string name="home_empty_title">Aucune console</string>
+    <string name="home_empty_description">Relaypad sert à jouer sur la PS5 ou la PS4 que vous possédez déjà. Il ne contient aucun jeu et ne propose pas de jeu dans le cloud.</string>
+    <string name="home_empty_action">Configurer une console</string>
+    <string name="home_add_host">Ajouter une autre console</string>
+    <string name="home_manage_hosts">Gérer</string>
+    <string name="home_host_paired">Appairée</string>
+    <string name="home_host_never_connected">Jamais connectée</string>
+    <string name="home_host_status_lan_ready">Sur ce réseau · Allumée</string>
+    <string name="home_host_status_lan_standby">Sur ce réseau · Mode repos</string>
+    <string name="home_host_status_searching">Recherche en cours…</string>
+    <string name="home_host_status_away">Pas sur ce réseau</string>
+    <string name="home_host_status_offline">Hors ligne</string>
+    <string name="home_host_running_app">En jeu : %1$s</string>
+    <string name="home_play_searching">Recherche de la console…</string>
+    <string name="home_play_waking">Réveil en cours…</string>
+    <string name="home_play_cancel">Annuler</string>
+    <string name="home_mode_stream">Streaming</string>
+    <string name="home_mode_remote">À distance</string>
+    <string name="home_mode_pad">Manette</string>
+    <string name="home_start_stream">Lancer le streaming</string>
+    <string name="home_start_remote">Jouer à distance</string>
+    <string name="home_start_pad">Utiliser comme manette</string>
+    <string name="home_hint_stream_ready">Streaming via ce réseau, pour une latence minimale</string>
+    <string name="home_hint_standby_wake">En mode repos. La console sera d\'abord réveillée.</string>
+    <string name="home_hint_stream_away">Introuvable sur ce réseau. Pas chez vous ? Choisissez À distance.</string>
+    <string name="home_hint_remote_fallback">Introuvable sur ce réseau, À distance est donc sélectionné. Touchez pour vous connecter.</string>
+    <string name="home_hint_pad_away">Le mode manette nécessite que le téléphone et la console soient sur le même réseau</string>
+    <string name="home_controller_subtitle">Utilisez ce téléphone comme manette</string>
+    <string name="home_doctor_title">Diagnostic de connexion</string>
+    <string name="home_doctor_description">Vérifie votre réseau et la console.</string>
+    <string name="home_doctor_action">Lancer</string>
+    <string name="home_footer_unofficial">Application non officielle. Sans lien avec le fabricant de la console.</string>
+    <string name="action_settings">Paramètres</string>
+    <string name="action_back">Retour</string>
+
+    <!-- Paramètres -->
+    <string name="settings_title">Paramètres</string>
+    <string name="settings_section_consoles">Consoles</string>
+    <string name="settings_row_hosts">Consoles</string>
+    <string name="settings_row_hosts_subtitle">Renommer, réveiller, appairer à nouveau ou oublier</string>
+    <string name="settings_row_accounts">Comptes</string>
+    <string name="settings_row_accounts_subtitle">Connexions utilisées pour l\'appairage</string>
+    <string name="settings_section_stream">Streaming</string>
+    <string name="settings_section_pad">Manette</string>
+    <string name="settings_section_network">Réseau</string>
+    <string name="settings_section_privacy">Confidentialité</string>
+    <string name="settings_section_appearance">Apparence</string>
+    <string name="settings_section_about">À propos</string>
+    <string name="settings_row_quality">Qualité vidéo</string>
+    <string name="settings_row_layouts">Dispositions de la manette</string>
+    <string name="settings_row_layouts_subtitle">Modifier, renommer ou supprimer les dispositions de la manette à l\'écran</string>
+    <string name="settings_row_remote">Connexion à distance</string>
+    <string name="settings_row_doctor">Diagnostic de connexion</string>
+    <string name="settings_row_doctor_subtitle">Vérifiez le réseau et la console en une touche</string>
+    <string name="settings_row_port_forward">Redirection de ports de la box</string>
+    <string name="settings_row_port_forward_subtitle">Rediriger ou supprimer les ports de la console sur votre box</string>
+    <string name="settings_row_port_guessing">Prédiction de ports pour la connexion à distance</string>
+    <string name="settings_row_port_guessing_subtitle">Utile sur les partages de connexion et les réseaux restrictifs. Ouvre plus de sockets : laissez cette option désactivée tant qu\'aucune connexion n\'a échoué.</string>
+    <string name="settings_row_analytics">Statistiques d\'utilisation</string>
+    <string name="settings_row_analytics_subtitle">Événements anonymes uniquement. Aucune information de compte ni de réseau.</string>
+    <string name="settings_row_theme">Thème</string>
+    <string name="settings_row_version">Version</string>
+    <string name="settings_row_licenses">Licences open source</string>
+
+    <!-- Apparence -->
+    <string name="appearance_title">Apparence</string>
+    <string name="theme_hud_name">HUD Arena</string>
+    <string name="theme_hud_description">Fond sombre et froid, panneaux chanfreinés, lueur bleue.</string>
+    <string name="theme_mecha_name">Mecha industriel</string>
+    <string name="theme_mecha_description">Panneaux carbone, bords massifs, orange et jaune de signalisation.</string>
+    <string name="theme_sunset_name">Sunset Strip</string>
+    <string name="theme_sunset_description">Base violet profond, ciel de couchant, néons magenta et cyan.</string>
+    <string name="theme_preview_host">Salon</string>
+
+    <!-- Labo -->
+
+    <string name="home_remote_subtitle">Jouez depuis l\'extérieur de votre réseau domestique</string>
+    <string name="home_remote_disabled">Momentanément indisponible</string>
+    <string name="home_remote_host_off">La connexion à distance est désactivée sur la console</string>
+    <string name="home_remote_local_auto">Votre console est sur ce réseau : le streaming passe en local</string>
+    <string name="home_remote_local_hint">Votre console est sur ce réseau. Le mode Streaming est plus rapide</string>
+    <string name="home_remote_needs_match">Il faut d\'abord associer une console. Appuyez pour la configurer.</string>
+    <string name="settings_row_remote_subtitle">Associez une console et connectez-vous de partout</string>
+    <string name="settings_row_remote_prefer_local">Streaming local à la maison</string>
+    <string name="settings_row_remote_prefer_local_subtitle">Quand la console est sur le même réseau, la connexion à distance passe en streaming local. Désactivez pour toujours passer par le PSN.</string>
+    <!-- 直播助手（docs/28 §4.3）：設定頁的目的地管理入口。19 語等直播功能做完一次補（docs/28 §15.2） -->
+    <string name="settings_section_live">Diffusion en live</string>
+    <string name="settings_row_live_destinations">Destinations</string>
+    <string name="settings_row_live_destinations_subtitle">Plateformes et clés de stream enregistrées</string>
+    <string name="settings_row_live_scene">Apparence du live</string>
+    <string name="settings_row_live_scene_subtitle">Disposition, caméra et filigrane</string>
+    <!-- 應用內更新（docs/38 A2）：flexible 更新下載完，畫面底部的重新啟動橫條 -->
+    <string name="update_ready_title">Mise à jour téléchargée</string>
+    <string name="update_ready_action">Redémarrer</string>
+    <!-- 付費牆（docs/38 A4）：Play 在這個地區或裝置不能付款時，價格區與購買失敗提示共用 -->
+    <string name="pro_billing_unavailable">Les achats ne sont pas disponibles dans votre région ou sur cet appareil.</string>
+</resources>

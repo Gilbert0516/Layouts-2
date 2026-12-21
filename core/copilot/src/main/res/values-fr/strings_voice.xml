@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 語音指令關鍵詞（docs/23/06 §3.8）。名稱與順序跟 values/strings_voice.xml 一致。 -->
+<resources>
+    <string-array name="voice_cmd_map">
+        <item>ouvre la carte</item>
+        <item>ouvrir la carte</item>
+        <item>affiche la carte</item>
+        <item>montre la carte</item>
+        <item>carte</item>
+    </string-array>
+    <string-array name="voice_cmd_pause">
+        <item>pause</item>
+        <item>mets pause</item>
+        <item>mets en pause</item>
+        <item>mets le jeu en pause</item>
+        <item>menu pause</item>
+    </string-array>
+    <string-array name="voice_cmd_screenshot">
+        <item>capture d\'écran</item>
+        <item>fais une capture d\'écran</item>
+        <item>prends une capture</item>
+        <item>capture</item>
+        <item>screenshot</item>
+    </string-array>
+    <string-array name="voice_cmd_share">
+        <item>partager</item>
+        <item>partage</item>
+        <item>partage ça</item>
+        <item>bouton create</item>
+        <item>ouvre le menu create</item>
+    </string-array>
+    <string-array name="voice_cmd_home">
+        <item>accueil</item>
+        <item>écran d\'accueil</item>
+        <item>retour à l\'accueil</item>
+        <item>va à l\'accueil</item>
+        <item>bouton ps</item>
+        <item>bouton playstation</item>
+    </string-array>
+    <string-array name="voice_cmd_touchpad">
+        <item>pavé tactile</item>
+        <item>appuie sur le pavé tactile</item>
+        <item>clique sur le pavé tactile</item>
+        <item>touchpad</item>
+        <item>appuie sur le touchpad</item>
+    </string-array>
+    <string-array name="voice_cmd_mic">
+        <item>coupe le micro</item>
+        <item>active le micro</item>
+        <item>rallume le micro</item>
+        <item>désactive le micro</item>
+        <item>micro</item>
+        <item>microphone</item>
+    </string-array>
+    <string-array name="voice_cmd_describe">
+        <item>décris l\'écran</item>
+        <item>lis l\'écran</item>
+        <item>qu\'est-ce qu\'il y a à l\'écran</item>
+        <item>lis-moi ça</item>
+        <item>décris</item>
+    </string-array>
+</resources>

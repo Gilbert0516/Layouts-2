@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 設定頁新增列 -->
+    <string name="settings_section_pro">Pro</string>
+    <string name="settings_row_pro">อัปเกรดเป็น Pro</string>
+    <string name="settings_row_pro_subtitle">1080p · 60 fps · การเชื่อมต่อระยะไกล · TV</string>
+    <string name="settings_row_pro_unlocked">ปลดล็อก Pro แล้ว</string>
+    <string name="settings_row_pro_unlocked_subtitle">ใช้ฟีเจอร์ Pro ได้ครบทุกอย่างบนอุปกรณ์เครื่องนี้</string>
+    <string name="settings_row_scaling">การปรับขนาดภาพ</string>
+    <string name="settings_row_scaling_subtitle">แตะเพื่อสลับวิธีที่ภาพเติมเต็มหน้าจอ</string>
+    <string name="settings_row_mobile_data">อินเทอร์เน็ตมือถือ</string>
+    <string name="settings_row_mobile_data_subtitle">ใช้ 720p ที่ 30 fps เมื่อใช้อินเทอร์เน็ตมือถือ</string>
+    <string name="settings_row_pip">ภาพซ้อนภาพ</string>
+    <string name="settings_row_pip_subtitle">สตรีมต่อในหน้าต่างเล็กเมื่อออกจากแอป</string>
+    <string name="settings_row_gamepads">การแมปปุ่ม</string>
+    <string name="settings_row_gamepads_subtitle">คอนโทรลเลอร์จริง</string>
+    <string name="settings_row_privacy">ความเป็นส่วนตัว</string>
+    <string name="settings_row_privacy_subtitle">สิ่งที่เราเก็บและสิ่งที่เราไม่เก็บ</string>
+    <string name="settings_row_about">เกี่ยวกับ</string>
+
+    <!-- 畫質頁 -->
+    <string name="quality_title">คุณภาพวิดีโอ</string>
+    <string name="quality_section_resolution">ความละเอียด</string>
+    <string name="quality_section_fps">อัตราเฟรม</string>
+    <string name="quality_section_codec">โคเดก</string>
+    <string name="quality_section_scaling">การปรับขนาดภาพ</string>
+    <string name="quality_scaling_fit">พอดีหน้าจอ</string>
+    <string name="quality_scaling_fit_subtitle">แสดงภาพครบทั้งหมด จะมีแถบดำเมื่อสัดส่วนไม่ตรงกัน</string>
+    <string name="quality_scaling_stretch">ยืดให้เต็ม</string>
+    <string name="quality_scaling_stretch_subtitle">เต็มหน้าจอแต่ภาพจะผิดสัดส่วน</string>
+    <string name="quality_scaling_crop">ซูมให้เต็ม</string>
+    <string name="quality_scaling_crop_subtitle">เต็มหน้าจอแต่ขอบภาพจะถูกตัด</string>
+    <string name="quality_section_bitrate">บิตเรต</string>
+    <string name="quality_summary_format">%1$s · %2$d fps</string>
+    <string name="quality_fps_format">%1$d fps</string>
+    <string name="quality_bitrate_auto">อัตโนมัติ</string>
+    <string name="quality_bitrate_auto_subtitle">ใช้บิตเรตที่แนะนำตามความละเอียด</string>
+    <string name="quality_bitrate_manual">กำหนดเอง</string>
+    <string name="quality_codec_unsupported_device">อุปกรณ์นี้ไม่รองรับ</string>
+    <string name="quality_codec_unsupported_screen">หน้าจอนี้ไม่รองรับ HDR</string>
+    <string name="quality_codec_unavailable">ใช้งานไม่ได้ชั่วคราว</string>
+    <string name="quality_codec_ps5_only">เฉพาะ PS5 เท่านั้น PS4 จะสตรีมด้วย H.264 เสมอ</string>
+    <string name="quality_section_decoder">ตัวถอดรหัส</string>
+    <string name="quality_decoder_auto">อัตโนมัติ</string>
+    <string name="quality_decoder_auto_desc">เลือกตัวถอดรหัสแบบฮาร์ดแวร์ที่มีความหน่วงต่ำเมื่อมีให้ใช้</string>
+    <string name="quality_decoder_hardware">ฮาร์ดแวร์เท่านั้น</string>
+    <string name="quality_decoder_hardware_desc">จะไม่ถอยกลับไปใช้ตัวถอดรหัสแบบซอฟต์แวร์</string>
+    <string name="quality_decoder_hw">ฮาร์ดแวร์</string>
+    <string name="quality_decoder_sw">ซอฟต์แวร์</string>
+    <string name="quality_decoder_low_latency">ความหน่วงต่ำ</string>
+
+    <!-- FSR（Pro，02 §4）：設定改了要下一場串流才生效，因為 GL 路徑是另一條管線 -->
+    <string name="quality_section_enhance">ปรับปรุงภาพ</string>
+    <string name="quality_fsr">อัปสเกลด้วย FSR</string>
+    <string name="quality_fsr_subtitle">อัปสเกลสตรีมให้เต็มหน้าจอและเพิ่มความคมชัด</string>
+    <string name="quality_fsr_sharpening_format">ความคมชัด: %1$s</string>
+    <string name="quality_fsr_restart">มีผลเมื่อเริ่มสตรีมครั้งถัดไป</string>
+    <string name="quality_hint">เวอร์ชันฟรีสตรีมได้สูงสุด 720p · 30 fps ค่าที่สูงกว่านี้ต้องใช้ Pro</string>
+
+    <!-- 隱私頁 -->
+    <string name="privacy_title">ความเป็นส่วนตัว</string>
+    <string name="privacy_collect_title">สิ่งที่เราเก็บ</string>
+    <string name="privacy_collect_body">เหตุการณ์การใช้งานแบบไม่ระบุตัวตนและการตั้งค่าจากระยะไกล เพื่อให้เรารู้ว่าหน้าจอไหนมีปัญหา และปิดฟีเจอร์ได้เมื่อการอัปเดตของเครื่องเกมทำให้ใช้ไม่ได้ คุณปิดสถิติได้ที่ด้านล่าง เหตุการณ์เหล่านี้ไม่เคยพ่วง Account ID ที่อยู่ IP หรือชื่อเครื่องเกมของคุณ</string>
+    <string name="privacy_no_collect_title">สิ่งที่เราไม่เก็บ</string>
+    <string name="privacy_no_collect_body">แอปนี้ไม่มีระบบบัญชี และไม่มีเซิร์ฟเวอร์ของเราคั่นระหว่างคุณกับเครื่องเกม คีย์การจับคู่และโทเคนการเข้าสู่ระบบถูกเข้ารหัสด้วย Android Keystore และอยู่บนอุปกรณ์เครื่องนี้เท่านั้น สิ่งที่คุณป้อนจะไม่ถูกส่งมาถึงเรา ยกเว้นกรณีเดียวคือการค้นหาด้วย Online ID ซึ่งชื่อที่คุณพิมพ์จะถูกส่งไปยังบริการสาธารณะของบุคคลที่สาม (psn.flipscreen.games) เพื่อหา Account ID ของคุณ</string>
+    <string name="privacy_signin_title">ทำไมต้องเข้าสู่ระบบ</string>
+    <string name="privacy_signin_body">หน้าเข้าสู่ระบบเป็นของผู้ผลิตเครื่องเกม ไม่ใช่ของเรา โทเคนการเข้าสู่ระบบจะอยู่บนอุปกรณ์เครื่องนี้ และส่งไปยังบริการของผู้ผลิตเครื่องเกมเท่านั้น เพื่ออ่านค่า Account ID ของคุณกลับมา แสดงรายการเครื่องเกมในบัญชีของคุณ ตั้งค่าเครื่องเกมแบบไม่ใช้รหัส เชื่อมต่อจากนอกเครือข่ายที่บ้าน และให้ตัวตรวจสอบการเชื่อมต่อตรวจว่าเปิด Remote Play อยู่หรือไม่</string>
+
+    <!-- 關於頁 -->
+    <string name="about_title">เกี่ยวกับ</string>
+    <string name="about_row_source">ซอร์สโค้ด</string>
+    <string name="about_section_help">ความช่วยเหลือ</string>
+    <string name="about_section_app">ข้อมูลแอป</string>
+    <string name="about_trademark_title">ประกาศเครื่องหมายการค้า</string>
+    <string name="about_trademark_notice">PlayStation®, PS4® และ PS5® เป็นเครื่องหมายการค้าของ Sony Interactive Entertainment Inc. Relaypad เป็นแอป Remote Play อิสระสำหรับเครื่องเกมเหล่านี้ ไม่มีส่วนเกี่ยวข้องกับ Sony และไม่ได้รับอนุญาตหรือการรับรองจาก Sony แอปนี้มีไว้ให้ใช้กับเครื่องที่คุณเป็นเจ้าของ ด้วยบัญชีของคุณเอง และกับเนื้อหาที่คุณเป็นเจ้าของหรือได้รับสิทธิ์ให้ใช้งาน Relaypad ไม่หลบเลี่ยงการป้องกันการทำสำเนา ไม่ข้ามการตรวจสอบบัญชีหรือสิทธิ์การใช้งานใด ๆ และไม่สนับสนุนการละเมิดลิขสิทธิ์</string>
+
+    <!-- 開源授權二級頁 -->
+    <string name="licenses_title">สัญญาอนุญาตโอเพนซอร์ส</string>
+    <string name="licenses_summary">แอปนี้เป็นซอฟต์แวร์เสรีภายใต้สัญญาอนุญาต AGPL-3.0</string>
+    <string name="licenses_summary_with_source">แอปนี้เป็นซอฟต์แวร์เสรีภายใต้สัญญาอนุญาต AGPL-3.0 ซอร์ส: %1$s</string>
+    <string name="licenses_section_third_party">ส่วนประกอบจากบุคคลที่สาม</string>
+    <string name="licenses_section_license">สัญญาอนุญาต</string>
+    <string name="licenses_loading">กำลังโหลด…</string>
+
+</resources>

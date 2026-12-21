@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  استبيان التوجيه (ar). مفاتيح أسماء المنتجات ذات translatable="false" ليست في هذا الملف.
+  لا تُترجم: Relaypad وGamepad Pro وJoyLink وPS5 وPS4 وPC وMac وAndroid TV وBluetooth.
+-->
+<resources>
+
+    <!-- الترويسة -->
+    <string name="promo_welcome_title">قبل أن تبدأ</string>
+    <string name="promo_welcome_subtitle">سؤال واحد سريع</string>
+    <string name="promo_welcome_body">يتصل Relaypad بجهاز PS5 أو PS4 تملكه. ما الذي لديك الآن؟</string>
+    <string name="promo_welcome_section">اختر واحدًا</string>
+
+    <!-- الخيار الأول -->
+    <string name="promo_option_console_title">جهاز ألعاب PS5 أو PS4</string>
+    <string name="promo_option_console_body">جهاز الألعاب في المنزل ويمكنك تشغيله. ابثّه إلى هذا الهاتف، أو استخدم الهاتف كيد تحكم له.</string>
+    <string name="promo_option_console_action">متابعة</string>
+
+    <!-- الخيار الثاني -->
+    <string name="promo_option_gamepad_title">يد تحكم بلا جهاز ألعاب</string>
+    <string name="promo_option_gamepad_body">يحوّل Gamepad Pro ضغطات يد التحكم التي تملكها إلى لمسات على الشاشة، فتلعب أي لعبة Android بأزرار وعصي وزنادات حقيقية. بلا حاجة إلى root.</string>
+
+    <!-- الخيار الثالث -->
+    <string name="promo_option_joylink_title">لا هذا ولا ذاك</string>
+    <string name="promo_option_joylink_body">يحوّل JoyLink هذا الهاتف إلى يد تحكم Bluetooth ولوحة لمس وريموت تلفزيون لأجهزة PC وMac وAndroid TV. بلا أجهزة إضافية.</string>
+
+    <!-- أزرار التوجيه -->
+    <string name="promo_action_get">احصل على %1$s</string>
+    <string name="promo_action_open">افتح %1$s</string>
+    <string name="promo_from_developer">من مطوّر Relaypad نفسه.</string>
+    <string name="promo_skip">تخطّي الآن</string>
+
+    <!-- 首頁空狀態的「我沒有主機」面板（27 B1） -->
+    <string name="promo_no_console_action">ليس لدي جهاز ألعاب</string>
+    <string name="promo_no_console_title">لا تملك جهاز ألعاب؟ هذه لا تحتاج إليه</string>
+    <string name="promo_no_console_body">يعمل Relaypad مع PS5 أو PS4 فقط.</string>
+</resources>

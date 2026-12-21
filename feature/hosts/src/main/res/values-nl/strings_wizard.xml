@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 共用動作 -->
+    <string name="hosts_wizard_next">Volgende</string>
+    <string name="hosts_wizard_back">Terug</string>
+    <string name="hosts_wizard_skip">Later instellen</string>
+
+    <!-- 歡迎頁 -->
+    <string name="hosts_wizard_welcome_title">Je console instellen</string>
+    <string name="hosts_wizard_welcome_steps_title">In drie stappen spelen</string>
+    <string name="hosts_wizard_welcome_steps_desc">Meld je aan bij je account, kies je console en koppel deze telefoon. Dit hoef je maar één keer te doen.</string>
+    <string name="hosts_wizard_welcome_need_title">Je hebt een eigen PS5 of PS4 nodig</string>
+    <string name="hosts_wizard_welcome_need_desc">Relaypad maakt verbinding met een console bij je thuis. Er zitten geen games bij.</string>
+    <string name="hosts_wizard_welcome_ads_title">Geen advertenties, geen abonnement</string>
+    <string name="hosts_wizard_welcome_ads_desc">Geen advertenties tijdens het spelen, en geen maandelijkse kosten.</string>
+    <string name="hosts_wizard_welcome_action">Aan de slag</string>
+    <string name="hosts_wizard_welcome_prepare_title">Zet eerst Remote Play aan</string>
+    <string name="hosts_wizard_welcome_prepare_desc">Zet op de console Instellingen → Systeem → Remote Play → Remote Play inschakelen aan. Laat de console daarna aan staan of in de slaapstand.</string>
+
+    <!-- 步 1 主機類型 -->
+    <string name="hosts_wizard_console_title">Welke console heb je?</string>
+    <string name="hosts_wizard_console_gen5_title">5e generatie</string>
+    <string name="hosts_wizard_console_gen5_desc">De huidige generatie, inclusief de digital- en slim-modellen.</string>
+    <string name="hosts_wizard_console_gen4_title">4e generatie</string>
+    <string name="hosts_wizard_console_gen4_desc">De vorige generatie, inclusief de slim- en topmodellen.</string>
+    <string name="hosts_wizard_console_firmware_label">Versie van de systeemsoftware</string>
+    <string name="hosts_wizard_console_firmware_hint">Kijk op de console onder Instellingen, Systeem, Systeemsoftware.</string>
+    <string name="hosts_wizard_console_firmware_modern_title">8.0 of nieuwer</string>
+    <string name="hosts_wizard_console_firmware_modern_desc">Aanmelden is nodig om een Account ID te krijgen.</string>
+    <string name="hosts_wizard_console_firmware_legacy_title">7.x</string>
+    <string name="hosts_wizard_console_firmware_legacy_desc">Je koppelt met je account en de code op de console.</string>
+    <string name="hosts_wizard_console_firmware_ancient_title">Ouder dan 7.0</string>
+    <string name="hosts_wizard_console_firmware_ancient_desc">Je koppelt met je account en de code op de console.</string>
+
+    <!-- 步 2 Account ID -->
+    <string name="hosts_wizard_account_title">Je Account ID ophalen</string>
+    <string name="hosts_wizard_account_selected">%1$s in gebruik</string>
+    <string name="hosts_wizard_account_online_id_blocked">Je console heeft een Account ID uit een aanmelding nodig, dus de optie Online ID staat uit.</string>
+
+    <!-- 步 3 發現主機 -->
+    <string name="hosts_wizard_discover_title">Je console vinden</string>
+    <string name="hosts_wizard_discover_scanning">Dit netwerk scannen…</string>
+    <string name="hosts_wizard_discover_found_label">Consoles op dit netwerk</string>
+    <string name="hosts_wizard_discover_empty_title">Geen console gevonden</string>
+    <string name="hosts_wizard_discover_empty_desc">Zet de telefoon op hetzelfde Wi-Fi als de console en laat de console aan of in de slaapstand staan. Je kunt het adres hieronder ook zelf invoeren.</string>
+    <string name="hosts_wizard_discover_vpn_warning">Er staat een VPN aan, dus het zoeken op het netwerk kan de console niet vinden. Ben je thuis, zet de VPN dan uit en scan opnieuw. Gebruik je een VPN naar huis, kies de console dan uit je account of voer het IP-adres in.</string>
+    <string name="hosts_wizard_discover_vpn_action">VPN-instellingen openen</string>
+    <string name="hosts_wizard_discover_network_warning">Deze telefoon zit niet op Wi-Fi. Voor lokaal spelen moeten de telefoon en de console op hetzelfde netwerk zitten.</string>
+    <string name="hosts_wizard_discover_network_action">Wi-Fi-instellingen openen</string>
+    <string name="hosts_wizard_discover_manual_label">Adres invoeren</string>
+    <string name="hosts_wizard_discover_manual_field">IP van de console</string>
+    <string name="hosts_wizard_discover_manual_hint">192.168.1.24</string>
+    <string name="hosts_wizard_discover_manual_error">Voer een adres in zoals 192.168.1.24.</string>
+    <string name="hosts_wizard_discover_manual_action">Dit adres gebruiken</string>
+    <string name="hosts_wizard_discover_wake">Console wekken</string>
+    <string name="hosts_wizard_discover_waking">Wekken…</string>
+    <string name="hosts_wizard_host_ready">Klaar</string>
+    <string name="hosts_wizard_host_standby">Slaapstand</string>
+    <string name="hosts_wizard_host_unknown">Geeft geen antwoord</string>
+    <string name="hosts_wizard_consoles_title">Kies je console</string>
+    <string name="hosts_wizard_consoles_found_label">Jouw consoles</string>
+    <string name="hosts_wizard_consoles_empty_desc">Nog niets gevonden. Zet de telefoon op hetzelfde Wi-Fi als de console en laat de console aan of in de slaapstand staan, of meld je aan om de consoles van je account te zien.</string>
+    <string name="hosts_wizard_consoles_presence_both">Netwerk + account</string>
+    <string name="hosts_wizard_consoles_presence_lan">Op dit netwerk</string>
+    <string name="hosts_wizard_consoles_presence_psn">Alleen account</string>
+    <string name="hosts_wizard_consoles_paired">Al ingesteld</string>
+    <string name="hosts_wizard_consoles_remote_off">Remote Play staat uit op deze console</string>
+    <string name="hosts_wizard_consoles_same_name">Zelfde naam als een andere console, dus niet automatisch herkend</string>
+    <string name="hosts_wizard_consoles_needs_account">Meld je aan bij je account, of ga op hetzelfde netwerk als deze console.</string>
+    <string name="hosts_wizard_consoles_rescan">Opnieuw scannen</string>
+    <string name="hosts_wizard_consoles_manual">Een IP-adres invoeren</string>
+    <string name="hosts_wizard_consoles_manual_generation_hint">Aan een ingevoerd adres is niet te zien welke console het is, dus kies zelf het model.</string>
+    <string name="hosts_wizard_consoles_manual_needs_generation">Kies het consolemodel voordat je dit adres gebruikt.</string>
+    <string name="hosts_wizard_consoles_psn_loading">Consoles van je account laden…</string>
+    <string name="hosts_wizard_consoles_psn_relogin">Je aanmelding bij PlayStation Network is verlopen, dus de consoles van je account staan er niet bij. Meld je opnieuw aan om ze terug te krijgen.</string>
+    <string name="hosts_wizard_consoles_psn_unreachable">PlayStation Network was niet bereikbaar, dus alleen consoles op dit netwerk staan in de lijst.</string>
+
+    <!-- 步 4 PIN 配對 -->
+    <string name="hosts_wizard_pair_title">Koppelen met de console</string>
+    <string name="hosts_wizard_pair_intro">Open op de console:</string>
+    <string name="hosts_wizard_pair_path_gen5">Instellingen → Systeem → Remote Play → Apparaat koppelen</string>
+    <string name="hosts_wizard_pair_path_gen4">Instellingen → Verbindingsinstellingen voor Remote Play → Apparaat toevoegen</string>
+    <string name="hosts_wizard_pair_code_label">Koppelcode</string>
+    <string name="hosts_wizard_pair_code_hint">8 cijfers</string>
+    <string name="hosts_wizard_pair_paste">Plakken</string>
+    <string name="hosts_wizard_pair_console_pin_label">Toegangscode van de console (optioneel)</string>
+    <string name="hosts_wizard_pair_console_pin_hint">4 cijfers</string>
+    <string name="hosts_wizard_pair_console_pin_desc">Alleen nodig als de console om een toegangscode vraagt wanneer er een nieuw apparaat wordt toegevoegd.</string>
+    <string name="hosts_wizard_pair_diagram_console">Op het scherm van de console</string>
+    <string name="hosts_wizard_pair_hint">De console toont een code van 8 cijfers. Voer die hieronder binnen 5 minuten in.</string>
+    <string name="hosts_wizard_remote_play_hint">Zet op de console Instellingen → Systeem → Remote Play → Remote Play inschakelen aan. Zonder dat is de console helemaal niet bereikbaar.</string>
+    <string name="hosts_wizard_pair_countdown_label">Code verloopt over</string>
+    <string name="hosts_wizard_pair_expired">De code is verlopen. Haal een nieuwe op de console op.</string>
+    <string name="hosts_wizard_pair_retry">Opnieuw proberen</string>
+    <string name="hosts_wizard_pair_cancel">Koppelen annuleren</string>
+    <string name="hosts_wizard_pair_action">Koppelen</string>
+    <string name="hosts_wizard_pair_running">Koppelen…</string>
+    <string name="hosts_wizard_register_title">Deze console instellen</string>
+    <string name="hosts_wizard_register_method_intro">Kies hoe je deze telefoon aan de console toevoegt. Daarna werkt het in beide gevallen hetzelfde.</string>
+    <string name="hosts_wizard_register_method_pin_title">Koppelen met een code</string>
+    <string name="hosts_wizard_register_method_pin_desc">Het snelst als de console al aan staat: koppelen duurt maar een paar seconden. Ga naar de console, open het scherm om een apparaat te koppelen en voer de code van 8 cijfers in die daar verschijnt. De telefoon en de console moeten op hetzelfde netwerk zitten.</string>
+    <string name="hosts_wizard_register_method_pin_unavailable">Werkt alleen als de telefoon op hetzelfde netwerk zit als de console. Deze console is alleen via je account gevonden.</string>
+    <string name="hosts_wizard_register_method_psn_title">Instellen zonder code</string>
+    <string name="hosts_wizard_register_method_psn_desc">Je hoeft niet naar de console en de slaapstand is prima, maar het duurt ongeveer 30 seconden. Op de console moet Remote Play aan staan en er moet internet zijn.</string>
+    <string name="hosts_wizard_register_change_method">Andere manier kiezen</string>
+    <string name="hosts_wizard_register_limits">De console moet aan of in de slaapstand staan, Remote Play aan hebben, de nieuwste systeemsoftware draaien en het internet kunnen bereiken.</string>
+    <string name="hosts_wizard_register_step_token">Je account vernieuwen</string>
+    <string name="hosts_wizard_register_step_session">Een sessie openen</string>
+    <string name="hosts_wizard_register_step_addresses">Adressen uitwisselen</string>
+    <string name="hosts_wizard_register_step_register">Registreren bij de console</string>
+    <string name="hosts_wizard_register_cancel">Instellen annuleren</string>
+    <string name="hosts_wizard_register_cancelled">Instellen zonder code is geannuleerd. Je kunt nog steeds koppelen met een code van de console.</string>
+    <string name="hosts_wizard_register_retry_psn">Opnieuw zonder code proberen</string>
+    <string name="hosts_wizard_register_failed_disabled">Instellen zonder code staat nu uit. Koppel in plaats daarvan met een code van de console.</string>
+    <string name="hosts_wizard_register_failed_account">Instellen zonder code vereist een aangemeld PlayStation Network-account. Koppel in plaats daarvan met een code van de console.</string>
+    <string name="hosts_wizard_register_failed_relogin">Je aanmelding bij PlayStation Network is verlopen. Meld je opnieuw aan, of koppel met een code van de console.</string>
+    <string name="hosts_wizard_register_failed_psn">PlayStation Network was niet bereikbaar. Controleer de verbinding, of koppel met een code van de console.</string>
+    <string name="hosts_wizard_register_failed_offline">De console gaf geen antwoord. Zet hem aan of laat hem in de slaapstand staan en probeer het opnieuw, of koppel met een code.</string>
+    <string name="hosts_wizard_register_failed_punch">Er kon geen directe verbinding met de console worden opgezet. Sommige netwerken blokkeren dat, waaronder mobiele providers die één adres over veel gebruikers verdelen. Koppel in plaats daarvan met een code van de console.</string>
+    <string name="hosts_wizard_register_failed_rejected">De console heeft het verzoek geweigerd. Koppel in plaats daarvan met een code van de console.</string>
+    <string name="hosts_wizard_register_failed_not_primary">Deze console is niet de primaire console van je account, dus kan hij niet zonder code worden ingesteld. Koppel in plaats daarvan met een code van de console.</string>
+    <string name="hosts_wizard_register_failed_timeout">Instellen zonder code duurde te lang. Koppel in plaats daarvan met een code van de console.</string>
+    <string name="hosts_wizard_register_needs_address">Deze console is alleen via je account gevonden, dus er is geen adres om met een code te koppelen. Zet de telefoon op hetzelfde netwerk als de console en scan opnieuw.</string>
+    <string name="hosts_wizard_register_failed_unknown">Instellen zonder code is niet gelukt. Koppel in plaats daarvan met een code van de console.</string>
+    <string name="hosts_wizard_register_pin_manual">Instellen zonder code werkt alleen met een console uit de lijst. Heb je een adres ingetypt, koppel dan met een code van de console.</string>
+    <string name="hosts_wizard_register_pin_not_signed_in">Dit account is toegevoegd zonder aan te melden, dus instellen zonder code is niet beschikbaar. Koppel met een code van de console, of meld je aan bij je account om de code de volgende keer over te slaan.</string>
+    <string name="hosts_wizard_register_pin_gen4">Consoles van de 4e generatie kunnen alleen met een code van de console worden ingesteld.</string>
+    <string name="hosts_wizard_register_pin_ambiguous">Je account heeft meerdere consoles met deze naam, dus deze kon niet worden herkend. Ga terug en kies de console met ‘Instellen zonder code’, of koppel met een code van de console.</string>
+    <string name="hosts_wizard_register_pin_not_on_account">Deze console is niet gevonden op je PlayStation Network-account, dus kan hij niet zonder code worden ingesteld. Controleer of de console op hetzelfde account is aangemeld, of koppel met een code van de console.</string>
+    <string name="hosts_wizard_register_pin_remote_off">Remote Play staat uit op deze console, dus kan hij niet zonder code worden ingesteld. Zet het aan via Instellingen → Systeem → Remote Play, of koppel met een code van de console.</string>
+
+    <!-- 步 5 精簡體檢 -->
+    <string name="hosts_wizard_check_title">Snelle controle</string>
+    <string name="hosts_wizard_check_all_good">Alles in orde</string>
+    <string name="hosts_wizard_check_issue_one">1 probleem</string>
+    <string name="hosts_wizard_check_issues">%1$d problemen</string>
+    <string name="hosts_wizard_check_network_title">Lokaal netwerk</string>
+    <string name="hosts_wizard_check_network_pass">De telefoon zit op Wi-Fi of een bedraad netwerk.</string>
+    <string name="hosts_wizard_check_network_fail">De telefoon zit niet op een lokaal netwerk.</string>
+    <string name="hosts_wizard_check_network_fix">Verbind de telefoon met hetzelfde Wi-Fi als de console. Met mobiele data bereik je geen console die thuis staat.</string>
+    <string name="hosts_wizard_check_vpn_title">VPN en filters</string>
+    <string name="hosts_wizard_check_vpn_pass">Niets onderschept het lokale verkeer.</string>
+    <string name="hosts_wizard_check_vpn_fail">Er staat een VPN- of filter-app aan en de console gaf geen antwoord.</string>
+    <string name="hosts_wizard_check_vpn_fix">Zet thuis VPN-apps, privé-DNS of advertentieblokkers uit en open deze controle daarna opnieuw. Gebruik je een VPN naar huis, zorg dan dat die je thuisnetwerk routeert.</string>
+    <string name="hosts_wizard_check_vpn_tunnel">Er staat een VPN aan, maar de console antwoordt er nog steeds doorheen.</string>
+    <string name="hosts_wizard_check_console_title">Console</string>
+    <string name="hosts_wizard_check_console_pass">De console heeft op dit netwerk geantwoord.</string>
+    <string name="hosts_wizard_check_console_standby">De console staat in de slaapstand.</string>
+    <string name="hosts_wizard_check_console_standby_fix">Tik op Console wekken, of druk op de aan-uitknop van de console.</string>
+    <string name="hosts_wizard_check_console_pending">Nog niet gezien op dit netwerk.</string>
+    <string name="hosts_wizard_check_console_pending_fix">Zet de console aan en houd hem op hetzelfde netwerk als de telefoon.</string>
+    <string name="hosts_wizard_check_pairing_title">Koppeling</string>
+    <string name="hosts_wizard_check_pairing_pass">Deze telefoon is gekoppeld met de console.</string>
+    <string name="hosts_wizard_check_pairing_fail">Deze telefoon is nog niet gekoppeld.</string>
+    <string name="hosts_wizard_check_pairing_fix">Ga terug naar de koppelstap en voer een nieuwe code van de console in.</string>
+    <string name="hosts_wizard_check_via_psn">Ingesteld zonder koppelcode.</string>
+    <string name="hosts_wizard_check_via_pin">Ingesteld met een koppelcode van de console.</string>
+    <string name="hosts_wizard_check_controller">De controller gebruiken</string>
+    <string name="hosts_wizard_check_stream">Streamen starten</string>
+    <string name="hosts_wizard_check_home">Startscherm</string>
+</resources>

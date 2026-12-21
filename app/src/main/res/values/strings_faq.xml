@@ -1,0 +1,469 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  FAQ 頁（01 §4.9，依 android-faq-page skill）。分區：玩法、連線、設定與登入、串流與畫面、手柄、直播、AI 副駕駛、付費與退款、其他。
+  2026-11-16（docs/28 L10）：既有功能的題目一律用 _paid 那一版答案（不提 Pro 的那版，名字是 17 §4.3 留下的），
+  不再依「有沒有在賣 Pro」切換：既有功能 17 D10 起全部免費，直播 Pro 開賣後也不能說它們要買 Pro。
+  因此不再被引用的 key（faq_a_home_card_modes、faq_a_remote_goes_local、faq_a_away_from_home、faq_a_pro_quality、
+  faq_a_perf_overlay_numbers、faq_a_hevc_hdr_unavailable、faq_a_pip、faq_a_external_display、faq_a_android_tv、
+  faq_a_feedback、faq_q_free_720p、faq_a_free_720p）暫時留著，19 語檔裡都有，之後一次刪。
+  key 命名：頁面框架 faq_*、分區 faq_section_*、題目 faq_q_<id> 與 faq_a_<id>；
+  <id> 同時是 FaqEntry.id 與 faq_expand 的參數值，上線後不改名。
+  題庫來源：App 內的每個錯誤字串與卡點（串流結束原因、遠端失敗原因、免配對碼失敗、精靈與帳號頁、連線醫生十八項）、
+  03 §4 痛點表、03 §7 定價與退款政策，以及非英語市場一二星評論分析。
+  2026-09-17 對照程式碼整體回歸一次（docs/08 §八）：題目依現況改寫，新增「玩法」分區與 33 題，刪除 online_id_blocked。
+  文字不得含商標字樣（04 §5.6）：主機一律以 console 代稱，帳號服務不點名，按鍵名 PS 可用。
+  不翻譯詞（04 §5.1）：Remote Play、Account ID、Online ID、HEVC、HDR、FSR、UPnP、Wi-Fi、PS、JSON、Tailscale、WireGuard、OpenVPN。
+  翻譯註：答案裡引用的功能名與設定路徑必須逐字沿用各 locale 既有的 UI 字串；
+  主機端的設定名（Enable Remote Play 等）沿用各 locale 串流與連線醫生字串裡的既有寫法；
+  法語的家用路由器慣稱 box（router 一律譯成 box）。
+-->
+<resources>
+
+    <!-- ============================== 頁面框架 ============================== -->
+    <string name="faq_title">FAQ</string>
+    <string name="faq_intro">The questions we get asked most, and what to do about them. Tap a question to expand it.</string>
+    <string name="faq_footer_title">Still stuck?</string>
+    <string name="faq_footer_body">Email us and describe what happened. Your phone model, the app version and the latest connection doctor summary are attached automatically, so we can look into it right away.</string>
+
+    <!-- 入口：首頁頂欄與設定 → 關於 -->
+    <string name="home_faq">FAQ</string>
+    <string name="settings_faq">FAQ</string>
+    <string name="settings_faq_desc">Ways to play, connecting, setup, streaming, controllers and Pro</string>
+    <!-- 付費下載版用（17 §4.3）：那一版沒有 Pro 分區，結尾的「and Pro」去掉 -->
+    <string name="settings_faq_desc_paid">Ways to play, connecting, setup, streaming and controllers</string>
+
+    <!-- 行動按鈕：其餘沿用既有動作字串，只有這兩條是 FAQ 專用的 -->
+    <string name="faq_action_settings">Open settings</string>
+    <string name="faq_action_email">Email us</string>
+
+    <!-- ============================== 分區 ============================== -->
+    <string name="faq_section_modes">Ways to play</string>
+    <string name="faq_section_connection">Connecting</string>
+    <string name="faq_section_login">Setup and sign-in</string>
+    <string name="faq_section_quality">Streaming and picture</string>
+    <string name="faq_section_gamepad">Controllers</string>
+    <!-- 與設定頁分區 settings_section_live 同名 -->
+    <string name="faq_section_live">Live streaming</string>
+    <string name="faq_section_copilot">AI copilot</string>
+    <string name="faq_section_purchase">Pro, purchases and refunds</string>
+    <!-- 付費下載版的購買區標題（17 §4.3）：買的是 app 本身，沒有 Pro 這個商品 -->
+    <string name="faq_section_purchase_paid">Purchase and refunds</string>
+    <string name="faq_section_other">More</string>
+
+    <!-- ============================== 0. 玩法 ============================== -->
+    <string name="faq_q_home_card_modes">What is the difference between Stream, Remote and Pad on the console card?</string>
+    <string name="faq_a_home_card_modes">Stream plays the console on this phone over your home network. It is free, and it wakes the console first if it is in rest mode. Remote does the same from anywhere through your signed-in account and is part of Pro. Pad turns the phone into a controller with no picture, for when you watch the game on the TV, and it is free too. The card remembers the last choice for each console.</string>
+    <!-- 付費版（17 §4.3）：同一題，答案不提 Pro／免費 -->
+    <string name="faq_a_home_card_modes_paid">Stream plays the console on this phone over your home network, and it wakes the console first if it is in rest mode. Remote does the same from anywhere through your signed-in account. Pad turns the phone into a controller with no picture, for when you watch the game on the TV. The card remembers the last choice for each console.</string>
+
+    <string name="faq_q_pad_mode_what">Why is there no picture in Pad mode?</string>
+    <string name="faq_a_pad_mode_what">Pad mode only sends your input to the console, so you watch the game on the TV. It needs the phone and the console on the same network, and if the console is in rest mode it wakes it and keeps retrying for about 30 seconds. To see the game on the phone, open the menu and tap Switch to streaming.</string>
+
+    <string name="faq_q_extra_controller">Can the phone be a second controller next to the one connected to the console?</string>
+    <string name="faq_a_extra_controller">No. The phone connects as the Remote Play controller of the account it was set up with, so it takes the place of your controller instead of joining alongside it. A controller connected directly to the console cannot play at the same time: the console makes it use a different user, such as a guest, and the two then keep taking control from each other. Use the phone when there is no controller at hand, not as an extra player.</string>
+
+    <string name="faq_q_stream_switched_to_remote">I tapped Start streaming and the card switched to Remote.</string>
+    <string name="faq_a_stream_switched_to_remote">The app looks for the console on your current network for a few seconds. When it is not found, the card switches to Remote without connecting, so you decide whether to go through your account. At home this usually means a VPN, a guest network, or a console that is switched off completely. The connection doctor shows which one.</string>
+
+    <string name="faq_q_remote_goes_local">I picked Remote at home, but it streams locally.</string>
+    <string name="faq_a_remote_goes_local">When the console is on the same network, Remote streams locally instead, because that is faster, and it does not need Pro. Turn off Stream locally at home in Settings if you want Remote to always go through your account, for example to try it before you leave the house.</string>
+    <!-- 付費版（17 §4.3） -->
+    <string name="faq_a_remote_goes_local_paid">When the console is on the same network, Remote streams locally instead, because that is faster. Turn off Stream locally at home in Settings if you want Remote to always go through your account, for example to try it before you leave the house.</string>
+
+    <!-- ============================== A. 連線 ============================== -->
+    <string name="faq_q_no_console_found">The scan finds no console.</string>
+    <string name="faq_a_no_console_found">A console shows up in two ways: found on the same Wi-Fi network as the phone, or listed from your account once you are signed in. The network search does not get through a guest network, a second router or a VPN, so check those first and keep the console on or in rest mode. If it still does not show up, tap Type an IP address on the Pick your console step and enter the console\'s address. A typed address has to be paired with a code.</string>
+
+    <string name="faq_q_same_network_but_not">It says Not on this network, but the phone is on the same Wi-Fi.</string>
+    <string name="faq_a_same_network_but_not">A few things cause this on what looks like one network. A guest network is walled off from the main one even on the same router. A router that gives its 2.4 GHz and 5 GHz bands different names can put the two devices on separate subnets, and some routers keep wireless devices from seeing each other. A VPN or private DNS app can also take over the route. Run the connection doctor and read the Same network as the console line, which prints both addresses.</string>
+
+    <string name="faq_q_wake_from_rest">The console is in rest mode and will not connect, or waking it does nothing.</string>
+    <string name="faq_a_wake_from_rest">Start streaming wakes a console in rest mode by itself and waits up to about 25 seconds, and Pad mode keeps retrying for about 30 seconds. You can also wake it by hand under Settings, Consoles, with Wake console in the Pad mode menu, or with the home screen widget. These only work on the same network, and only if the console allows it: in its power settings, turn on Stay connected to the internet and Enable turning on the console from the network.</string>
+
+    <string name="faq_q_console_in_use">It says Console is busy.</string>
+    <string name="faq_a_console_in_use">The console runs one remote session at a time, and another phone, tablet or computer is still using it. Pad mode on another phone counts too. End the session on that device, or from the console itself, then try again.</string>
+
+    <string name="faq_q_busy_wait_on_switch">After switching modes or changing the quality, it stays on connecting for a while.</string>
+    <string name="faq_a_busy_wait_on_switch">The console takes a few seconds to let go of the previous session. Meanwhile the app quietly retries every 2 seconds for up to 20 seconds and connects as soon as the console is ready. Only if the console is still taken after that does it say Console is busy.</string>
+
+    <string name="faq_q_remote_play_off">It says Remote play is off on the console.</string>
+    <string name="faq_a_remote_play_off">The console is on, but it refuses remote connections. On the console, open Settings, System, Remote Play, turn on Enable Remote Play, and connect again. The Remote Play on the console line in the connection doctor shows the last known state.</string>
+
+    <string name="faq_q_reconnect_three">Does it reconnect on its own when the stream drops?</string>
+    <string name="faq_a_reconnect_three">A local stream does. It retries up to three times with a growing gap and gives up after about 30 seconds, then offers the connection doctor. A Remote connection does not retry, so connect again from the console card. It also does not retry when the console is busy, switched off, has Remote Play turned off or needs an app update, because trying again would not help.</string>
+
+    <string name="faq_q_doctor_what">What does the connection doctor check?</string>
+    <string name="faq_a_doctor_what">Eighteen things on this phone, on the way to the console, on the way out to the internet and on the console\'s home network: device capability, phone network, same network as the console, console status, Remote Play on the console, round trip time and jitter, link speed estimate, VPN and filtering apps, Bluetooth interference, router UPnP, network address translation, public IPv4 address, PlayStation Network connection, account, external screen, and the console\'s public address, router UPnP and NAT type. Red and yellow items come with a fix, and the report can be copied, shared or emailed to us.</string>
+
+    <string name="faq_q_away_from_home">It works at home but not when I am out.</string>
+    <string name="faq_a_away_from_home">Away from home, pick Remote on the console card and tap Play remotely. It is part of Pro and connects through your account, so the account has to be added by signing in and the console has to be matched once. A connection usually takes 20 to 40 seconds, and it tries UPnP on your home router by itself. If it fails, the message says why; the next questions cover the common causes, and a home VPN is the free way around it.</string>
+    <!-- 付費下載版用（17 §4.3）：拿掉「part of Pro」，其餘與上一條逐字相同 -->
+    <string name="faq_a_away_from_home_paid">Away from home, pick Remote on the console card and tap Play remotely. It connects through your account, so the account has to be added by signing in and the console has to be matched once. A connection usually takes 20 to 40 seconds, and it tries UPnP on your home router by itself. If it fails, the message says why; the next questions cover the common causes, and a home VPN is another way around it.</string>
+
+    <string name="faq_q_remote_needs_match">Remote says it needs a console match first.</string>
+    <string name="faq_a_remote_needs_match">Remote has to know which console on your account is the one paired on this phone. Tap the card, or open Settings, Remote connection, and pick it once under Consoles on your account. The console must already be paired on this phone, and the account must have been added by signing in, not with an Online ID.</string>
+
+    <string name="faq_q_remote_failed">Remote connection fails. What are the usual causes?</string>
+    <string name="faq_a_remote_failed">The message on screen names the cause. The console did not answer: keep it on or in rest mode, with Stay connected to the internet and Enable turning on the console from the network on in its power settings. The network does not allow a direct connection: try another network, turn on Port guessing for remote connection in Settings, or use a home VPN. Your carrier shares one public address between many users: port forwarding will not help, so switch networks or use a VPN. The sign-in expired: sign in to that account again.</string>
+
+    <!-- 2026-10 新增：PSN 不穩地區的代理設定（設定 → PSN 連線代理）。Clash、v2rayNG、HTTP 不翻譯，埠號照抄 -->
+    <string name="faq_q_psn_proxy_drops">PSN won\'t connect, or the connection drops as soon as my proxy is on?</string>
+    <string name="faq_a_psn_proxy_drops">Where PSN is hard to reach, a remote connection needs two different routes: the game stream has to connect directly, while sign-in and the PSN connection can go through a proxy. A proxy app in VPN mode pulls the game stream into its tunnel as well, and the session gets cut. Switch your proxy app to per-app proxy and add Relaypad to its bypass list. Then open Settings, PSN connection proxy and pick Auto, or pick Manual and enter your proxy app\'s local port (type HTTP, host 127.0.0.1; Clash usually uses 7890, v2rayNG 10809). The PlayStation Network connection row in the connection doctor tells you whether it works.</string>
+
+    <string name="faq_q_port_forward_when">Do I need to set up port forwarding?</string>
+    <string name="faq_a_port_forward_when">Usually not. Remote tries UPnP on its own, and forwarding only helps when your home router is what blocks the connection, not when a carrier shares one address between many users. If you do need it, Settings, Router port forwarding can map the ports automatically or list them for setting up by hand. Forwarded ports open the console to the internet, so a home VPN is the safer choice.</string>
+
+    <!-- 2026-10 新增：連線醫生「主機網路」區的三種狀況與解法。CGNAT、NAT、DMZ、Tailscale 不翻譯 -->
+    <string name="faq_q_console_cgnat">What if the console\'s network is CGNAT or double NAT?</string>
+    <string name="faq_a_console_cgnat">Open the connection doctor and look at the Console\'s home network section. It gets measured when your phone is on the console\'s Wi-Fi, or when you connect remotely. Double NAT means two routers in a row, usually your provider\'s modem plus your own router: set the modem to bridge mode, or turn on DMZ in the modem and point it at your router. CGNAT means your provider shares one public address between many homes, so port forwarding can\'t help: ask your provider for a public IP address. In both cases a home VPN such as Tailscale works too, since it doesn\'t rely on a direct connection from outside.</string>
+
+    <string name="faq_q_away_vpn">Can I play from outside my home network through a VPN?</string>
+    <string name="faq_a_away_vpn">Yes, with a home VPN. Put an always-on device on the console\'s network and join that network from your phone: Tailscale on a NAS, a Raspberry Pi or a PC does it with one command (tailscale up --advertise-routes=your.home.subnet, then approve the route in the admin console), and a router with a built-in WireGuard or OpenVPN server works the same way. With the VPN connected, tap Start streaming on the console card as usual: the network search does not cross a VPN, so the app also tries the address the console had at home. The console must have been paired at home first, and your home upload speed becomes the limit.</string>
+
+    <string name="faq_q_multiple_hosts">Can I keep more than one console, or more than one account?</string>
+    <string name="faq_a_multiple_hosts">Both, and neither costs anything. Every console you pair stays on the list, and each one can be linked to a different account under Settings, Consoles. Accounts themselves are managed under Settings, Accounts.</string>
+
+    <string name="faq_q_restore_lost_keys">I moved to a new phone and my consoles are gone or will not connect.</string>
+    <string name="faq_a_restore_lost_keys">Consoles, accounts and pairing keys are not included in cloud backups, so on a new phone you set up again: add your account and pair each console once. If a phone-to-phone transfer brought the console list along, the keys still stay behind, because they are locked to the old phone: open Settings, Consoles, pick the console and tap Pair again. An account added by signing in may ask you to sign in again as well.</string>
+
+    <!-- ============================== B. 設定與登入 ============================== -->
+    <string name="faq_q_account_id_why">Why does it need an Account ID?</string>
+    <string name="faq_a_account_id_why">The console only pairs with a device that says which account it belongs to, so the Account ID is part of pairing itself. It is a 12-character ID tied to your account, not a password. Setup asks for it first, and you can add more accounts later under Settings, Accounts. An account added by signing in can also list the consoles on your account, set them up without a code and use Remote.</string>
+
+    <string name="faq_q_login_paths">What are the ways to add an account?</string>
+    <string name="faq_a_login_paths">Get your Account ID offers two groups. Signing in, the recommended one, has Sign in inside the app, which uses your password on the official page, and Sign in with your browser, which works with passkeys and password managers. Local setup only needs no sign-in: open Advanced and pick Enter an Account ID, then type the 12-character ID from another phone where this app is already signed in. Without signing in you can still pair and play at home, but not set up without a code or use Remote.</string>
+
+    <string name="faq_q_passkey_login">My account uses a passkey. How do I sign in?</string>
+    <string name="faq_a_passkey_login">Pick Sign in with your browser. Passkeys do not work on the sign-in page inside the app, but they work normally in your browser, and the address is picked up automatically when you come back to the app.</string>
+
+    <string name="faq_q_browser_paste">What do I do after signing in with the browser?</string>
+    <string name="faq_a_browser_paste">When the sign-in finishes, the browser lands on a blank page. That is expected. Copy the whole address from the address bar and come back to the app, where it is picked up automatically. If nothing happens, paste it into the field below and make sure the copy includes everything after code=.</string>
+
+    <string name="faq_q_embedded_login_blank">The sign-in page inside the app stays blank or will not load.</string>
+    <string name="faq_a_embedded_login_blank">Some networks and phones block that page inside apps. The app notices when it stays empty or fails, says why, and offers Try again and Use the browser instead. Signing in with the browser gives the same result, so switch to it if trying again does not help. Two-step verification is handled on the sign-in page itself.</string>
+
+    <string name="faq_q_sign_in_code_expired">It says the sign-in code has expired.</string>
+    <string name="faq_a_sign_in_code_expired">The code in the address only lasts a short time. Open the sign-in page again, sign in, and come straight back to the app. With the browser, tap Open sign-in page again and copy the new address.</string>
+
+    <string name="faq_q_local_setup_limits">Can I set it up without signing in?</string>
+    <string name="faq_a_local_setup_limits">Yes, with Local setup only. Open Advanced, pick Enter an Account ID and type the 12-character ID shown under Settings, Accounts on another phone where this app is signed in. That is enough to pair and play on your home network, but setup without a code, the consoles on your account and Remote all need a signed-in account. With no other signed-in phone, use Sign in inside the app or Sign in with your browser instead.</string>
+
+    <string name="faq_q_account_relogin">My account says Sign-in expired.</string>
+    <string name="faq_a_account_relogin">Tap Sign in again next to it under Settings, Accounts; it opens the same way you signed in before. The sign-in is only used for Remote, setup without a code and listing the consoles on your account, so consoles you already paired keep working at home either way.</string>
+
+    <string name="faq_q_pin_vs_no_pin">Should I pick Pair with a code or Set up without a code?</string>
+    <string name="faq_a_pin_vs_no_pin">Pair with a code takes a few seconds, but you have to be at the console and the phone has to be on the same network. Set up without a code works from anywhere, even with the console in rest mode, and takes about 30 seconds. It needs a 5th gen console signed in to the same account, an account added by signing in, Remote Play turned on and the latest system software. Either way, the console works the same afterward.</string>
+
+    <string name="faq_q_pair_failed">Pairing failed, or the pairing code expired.</string>
+    <string name="faq_a_pair_failed">A pairing code works for 300 seconds and only once. Get a fresh one on the console under Settings, System, Remote Play, Link Device, or Settings, Remote Play Connection Settings, Add Device on a 4th gen console, and enter it right away. Console passcode (optional) is a different number, the four-digit passcode set on the console, and stays empty unless the console asks for one. On a 5th gen console you can also tap Choose another way and try Set up without a code.</string>
+
+    <string name="faq_q_no_pin_failed">Set up without a code failed.</string>
+    <string name="faq_a_no_pin_failed">The message names the cause: the console is not on your account or not its primary console, Remote Play is off, the console did not answer, two consoles share the name, the network would not allow a direct connection, or the sign-in expired. Fix that and try without a code again, or tap Choose another way and pair with a code at the console, which needs the phone on the same network.</string>
+
+    <string name="faq_q_remove_account">What happens if I remove an account?</string>
+    <string name="faq_a_remove_account">Only this phone forgets it, along with its sign-in. Consoles linked to it keep working at home, but have no account until you pick one under Settings, Consoles, the console, Console account. Nothing changes on the console or on the account itself.</string>
+
+    <string name="faq_q_login_privacy">Do you see my password?</string>
+    <string name="faq_a_login_privacy">No. You type your password on the official sign-in page, and this app has no server of its own, so nothing you type there passes through us. The app keeps the Account ID, the Online ID and the sign-in tokens on this phone, and the tokens and pairing keys are encrypted with the Android keystore. Looking up an Online ID goes through a public service.</string>
+
+    <!-- ============================== C. 串流與畫面 ============================== -->
+    <string name="faq_q_hud_panel_where">Where are the controls during a stream?</string>
+    <string name="faq_a_hud_panel_where">The top bar fades out after a few seconds. Tap an empty spot on the picture to bring it back: the sliders icon opens the quick panel, and Hold to exit ends the stream. A long press on an empty spot also opens the quick panel.</string>
+
+    <string name="faq_q_free_720p">What is the free tier limited to?</string>
+    <string name="faq_a_free_720p">Streaming on your home network at up to 720p and 30 fps with H.264, with no time limit and no ads. The cap is applied every time a session starts. Pad mode is free in full with no cap. Streaming on Android TV needs Pro.</string>
+
+    <string name="faq_q_pro_quality">How do I turn on 1080p and 60 fps?</string>
+    <string name="faq_a_pro_quality">Both need Pro, which is a one-time purchase. Pick them under Settings, Video quality: the purchase page opens, and your choice is applied when you come back. You can also pick them under Video quality in the quick panel during a stream; after buying from there, pick the setting again and tap Reconnect to apply.</string>
+    <!-- 付費下載版用（17 §4.3）：沒有購買這一步，直接說去哪裡選 -->
+    <string name="faq_a_pro_quality_paid">Pick them under Settings, Video quality. You can also pick them under Video quality in the quick panel during a stream, then tap Reconnect to apply. Your phone has to be able to keep up, so the connection doctor is worth a run if the picture stutters at 1080p.</string>
+
+    <string name="faq_q_change_quality_mid_stream">Can I change the resolution or frame rate during a stream?</string>
+    <string name="faq_a_change_quality_mid_stream">Yes. Open the quick panel, choose under Video quality and tap Reconnect to apply; the picture pauses for a few seconds. A Remote connection cannot switch mid-stream, so your choice applies the next time you connect. Codec, bitrate and decoder are under Settings, Video quality.</string>
+
+    <string name="faq_q_aspect_modes">What is the difference between Fit the screen, Stretch to fill and Zoom to fill?</string>
+    <string name="faq_a_aspect_modes">Fit the screen keeps the proportions and leaves black bars. Stretch to fill fills the screen and slightly distorts the picture. Zoom to fill fills the screen by cutting off the edges, which is the usual choice on a tall phone. Change it under Settings, Scaling, or under Scaling in the quick panel.</string>
+
+    <string name="faq_q_split_layout">On a tablet or foldable, the on-screen pad covers the picture.</string>
+    <string name="faq_a_split_layout">Open the quick panel and set Layout to Split: the picture and the on-screen gamepad are placed apart so neither covers the other. Auto already does this when the screen is upright or a foldable is half open. These options appear only on tablets and foldables, and they are free.</string>
+
+    <string name="faq_q_screen_dim">The picture looks darker than it should.</string>
+    <string name="faq_a_screen_dim">That is Screen dim in the quick panel. It darkens the picture so the on-screen buttons stand out; slide it all the way down to turn it off. It is separate from Overlay opacity, which fades the buttons themselves.</string>
+
+    <string name="faq_q_stutter">The picture stutters or drops frames.</string>
+    <string name="faq_a_stutter">Almost always the wireless link rather than the phone. Join the 5 GHz network of the same router, move closer to it, and wire the console if you can. Run the connection doctor and look at the round trip time and the link speed estimate: above 30 ms or below 15 Mbps the picture will not hold. During a stream, lowering the resolution or frame rate in the quick panel helps right away.</string>
+
+    <string name="faq_q_picture_glitch_fix">The picture breaks up or freezes, but the sound keeps playing.</string>
+    <string name="faq_a_picture_glitch_fix">Open the quick panel and tap Fix picture under Actions: it asks the console for a fresh picture. If it keeps happening, lower the resolution and run the connection doctor.</string>
+
+    <string name="faq_q_perf_overlay_numbers">What do the numbers on the performance overlay mean?</string>
+    <string name="faq_a_perf_overlay_numbers">Latency adds up the round trip time and the time this phone spends decoding and drawing a frame, so it is an estimate that leaves out the console and your screen. It shows green under 60 ms and red over 100 ms. If the bitrate is far below what you set, the network is holding it back; if the bitrate is fine but decoding takes long, the phone is. Pick Compact or Detailed in the quick panel. The overlay is part of Pro.</string>
+    <!-- 付費版（17 §4.3） -->
+    <string name="faq_a_perf_overlay_numbers_paid">Latency adds up the round trip time and the time this phone spends decoding and drawing a frame, so it is an estimate that leaves out the console and your screen. It shows green under 60 ms and red over 100 ms. If the bitrate is far below what you set, the network is holding it back; if the bitrate is fine but decoding takes long, the phone is. Pick Compact or Detailed in the quick panel.</string>
+
+    <string name="faq_q_hevc_hdr_unavailable">HEVC or HDR cannot be selected, or the stream uses H.264 instead.</string>
+    <string name="faq_a_hevc_hdr_unavailable">Both are part of Pro. HEVC also needs a decoder for it on this phone, and HDR needs a screen that supports it; the quality page says why an option is unavailable. If the phone cannot decode the format when a stream starts, the stream switches to H.264 or SDR by itself and tells you.</string>
+    <!-- 付費版（17 §4.3） -->
+    <string name="faq_a_hevc_hdr_unavailable_paid">HEVC needs a decoder for it on this phone, and HDR needs a screen that supports it; the quality page says why an option is unavailable. If the phone cannot decode the format when a stream starts, the stream switches to H.264 or SDR by itself and tells you.</string>
+
+    <string name="faq_q_ps4_hevc">Does HEVC or HDR work with a PS4?</string>
+    <string name="faq_a_ps4_hevc">No. Every PS4, including the Slim and the Pro, only sends H.264; HEVC and HDR are PS5 features. The codec setting applies to all your consoles: it is used as is on a PS5, and a stream to a PS4 switches to H.264 by itself and tells you, so you can leave HEVC on if you also have a PS5.</string>
+
+    <string name="faq_q_pip">Can the stream keep playing when I switch to another app?</string>
+    <string name="faq_a_pip">Yes, with Pro. Leave the app during a stream and the picture shrinks into a small window that keeps playing. Tap it to go back to full screen without reconnecting, or close it to end the stream. It does not start while the picture is on a TV, and you can turn it off under Settings, Picture-in-picture.</string>
+    <!-- 付費下載版用（17 §4.3）：拿掉「with Pro」 -->
+    <string name="faq_a_pip_paid">Yes. Leave the app during a stream and the picture shrinks into a small window that keeps playing. Tap it to go back to full screen without reconnecting, or close it to end the stream. It does not start while the picture is on a TV, and you can turn it off under Settings, Picture-in-picture.</string>
+
+    <string name="faq_q_mobile_data">How much data does streaming use?</string>
+    <string name="faq_a_mobile_data">It depends on the resolution: up to about 1 GB per hour at 360p, 2.7 GB at 540p, 4.5 GB at 720p and 6.8 GB at 1080p, and more with a manual bitrate. Actual use is often lower. On mobile data the app uses 720p at 30 fps by default, for streaming at home over a VPN and for Remote alike. To keep your own quality, turn off Settings, Mobile data.</string>
+
+    <!-- 外接顯示（13）：手機接電視，畫面過去、手柄留下 -->
+    <string name="faq_q_external_display">Can I put the picture on a TV?</string>
+    <string name="faq_a_external_display">Yes. While you are streaming, connect your phone to the TV with a USB-C to HDMI cable, or start screen casting from your system settings. The TV then shows only the game and your phone becomes the controller. This is part of Pro; without it the TV still mirrors your whole phone screen, virtual buttons included. Nothing is installed on the TV and you never sign in there, so a hotel or a friend\'s TV is fine.</string>
+    <!-- 付費下載版用（17 §4.3）：拿掉「part of Pro」與免費層退回鏡像那一句 -->
+    <string name="faq_a_external_display_paid">Yes. While you are streaming, connect your phone to the TV with a USB-C to HDMI cable, or start screen casting from your system settings. The TV then shows only the game and your phone becomes the controller. Nothing is installed on the TV and you never sign in there, so a hotel or a friend\'s TV is fine.</string>
+
+    <string name="faq_q_external_lag">The picture on the TV feels delayed</string>
+    <string name="faq_a_external_lag">Switch the TV to its game mode first. In their normal picture modes most TVs add 60 to 120 ms of delay; game mode brings that down to 10 to 30 ms, and nothing else you can change comes close. After that, a cable beats casting: wireless casting has to encode the picture a second time, which adds another 100 ms or more. Last comes the stream itself, which is faster on a good network and much faster at home than over the internet.</string>
+
+    <string name="faq_q_external_not_working">I plugged in the cable and nothing happens</string>
+    <string name="faq_a_external_not_working">Not every phone can send video out of its USB-C port. Flagships usually can, mid-range phones often cannot, and there is no way to check before you try. Run the connection doctor with the cable plugged in: the external screen line tells you whether the system sees the TV at all. If it does not, the phone or the adapter is the reason, and wireless casting from your system settings is the way around it.</string>
+
+    <string name="faq_q_external_power">Can I charge while the HDMI cable is connected?</string>
+    <string name="faq_a_external_power">Only with an adapter that has its own power input. The USB-C port is taken by the video signal, and streaming plus decoding drains the battery quickly, so a powered USB-C hub with HDMI and pass-through charging is worth having for long sessions.</string>
+
+    <string name="faq_q_external_hotel_tv">The TV in my hotel room does not work</string>
+    <string name="faq_a_external_hotel_tv">Some hotel TVs have their HDMI ports disabled or hidden behind the panel, and the app cannot do anything about that. If the TV has a port you can reach, the cable behaves like any other TV. Otherwise the stream still plays on your phone as usual.</string>
+
+    <string name="faq_q_external_hdcp">Will copy protection black out the picture?</string>
+    <string name="faq_a_external_hdcp">No. What the app decodes is an ordinary video stream, not protected content, so the TV shows it normally over HDMI. You will not get the black screen that some video apps give you on an external display.</string>
+
+    <!-- ============================== D. 手柄 ============================== -->
+    <string name="faq_q_virtual_pad_layout">Can I move the on-screen buttons?</string>
+    <string name="faq_a_virtual_pad_layout">Yes, and it is free. Open Settings, Pad layouts to see every layout, rename or delete your own, and tap one to drag, resize, fade or hide any control. Presets offers Standard, Compact, Remote, Fighting and Racing to start from, and Export JSON and Import JSON move a layout to another phone through the clipboard. On phones you edit landscape layouts; tablets also get a Portrait tab for the layouts used in split view.</string>
+
+    <string name="faq_q_custom_layout_in_stream">Can I use my own layout while streaming?</string>
+    <string name="faq_a_custom_layout_in_stream">Yes. In the quick panel, under Layout, tap Custom and pick one of your landscape layouts. Compact and Standard are the built-in choices, made to cover as little of the picture as possible. If the layout you picked is deleted, streaming goes back to Compact. Editing a built-in layout saves your version as a copy, so the original stays available.</string>
+
+    <string name="faq_q_pad_in_stream">The on-screen pad is missing or faint while streaming.</string>
+    <string name="faq_a_pad_in_stream">Check Gamepad in the quick panel: Auto hides the pad while a physical controller is connected, Hidden always hides it, and Always keeps it on screen. Minimal mode hides it too. Streams start with the Compact layout, which uses smaller, fainter keys, so switch Layout to Standard or raise Overlay opacity if they are hard to see.</string>
+
+    <string name="faq_q_stick_dpad_toggle">How do I switch between a stick and a D-pad on the Compact layout?</string>
+    <string name="faq_a_stick_dpad_toggle">Tap the small tab at the bottom edge of the round control. It switches between stick and D-pad, and the left and right sides switch separately.</string>
+
+    <string name="faq_q_touchpad_onscreen">How does the on-screen touchpad work?</string>
+    <string name="faq_a_touchpad_onscreen">Slide one or two fingers on it to send touches, and tap it quickly for a touchpad click. Holding a click down is not supported.</string>
+
+    <string name="faq_q_physical_gamepad">Can I use a real controller with it?</string>
+    <string name="faq_a_physical_gamepad">Yes. Any controller Android recognises over Bluetooth or USB is forwarded, with a default mapping chosen from its maker. In Pad mode the on-screen pad stays usable next to it. While streaming, the app asks once whether to show the on-screen pad as well, and Gamepad in the quick panel changes that later. Several controllers and the on-screen pad all count as one controller on the console.</string>
+
+    <string name="faq_q_remap_buttons">The buttons on my controller are in the wrong places.</string>
+    <string name="faq_a_remap_buttons">Open Settings, Button mapping with the controller connected and pick it. Tap an action and press the key you want; sticks can be inverted, and Live test shows what each key sends. Tap Save to keep the changes. The mapping is stored per controller model, so two controllers of the same model share it, and Reset brings back the default.</string>
+
+    <string name="faq_q_missing_ps_button">My controller has no PS button or touchpad, or they do nothing.</string>
+    <string name="faq_a_missing_ps_button">Most controllers get combos: Select and Start together act as the PS button, and Select and L3 as a touchpad click. A controller that already has a PS button only gets the touchpad combo. The combos cannot be changed, but under Settings, Button mapping you can bind PS, Touchpad or MIC to any single key instead. The Standard on-screen layout has every key as well.</string>
+
+    <string name="faq_q_console_controller_phone">Does a controller made for the console work fully on the phone?</string>
+    <string name="faq_a_console_controller_phone">Over Bluetooth, its buttons and sticks are forwarded, but its touchpad swipes, motion sensor and microphone are not. Connected over USB while streaming, tap Allow in the quick panel to get adaptive triggers, the light bar and controller haptics, free for everyone. If it says USB access blocked, another driver on the phone holds the controller, so connect it over Bluetooth instead.</string>
+
+    <string name="faq_q_vibration">How do vibration and button haptics work?</string>
+    <string name="faq_a_vibration">Vibration from the game goes to the physical controller when it has motors, and to the phone otherwise. The short buzz when you press on-screen keys is Button haptics under Input in the Pad mode menu: each tap moves to the next level, from off up to 3, and the level you pick is remembered.</string>
+
+    <string name="faq_q_mic_gyro">Where are the microphone and motion sensing?</string>
+    <string name="faq_a_mic_gyro">In Pad mode, both are under Input in the menu. Motion sensing sends the phone\'s gyroscope and accelerometer, and it starts off each time you connect. The microphone asks for permission first; after that, tapping it switches between Live and Muted. While streaming there is no motion sensing, and the microphone is the MIC key on the on-screen pad. Both are free.</string>
+
+    <string name="faq_q_quick_actions">How do I put the console to rest or go to its home screen?</string>
+    <string name="faq_a_quick_actions">In Pad mode, Actions in the menu has Wake console, Put console to rest, Console home, and Lock screen, which ignores touches until you unlock it. The PS button on the on-screen pad works too.</string>
+
+    <string name="faq_q_remote_layout">Can I use it to control video apps on the console?</string>
+    <string name="faq_a_remote_layout">Yes. In Pad mode, turn on Remote layout under Layout in the menu for big keys made for media apps. Turn it off again to pick another layout.</string>
+
+    <!-- ============================== D1. 直播（docs/28 §4.7、L10）==============================
+         答案逐題對過程式碼（2026-11-16）：畫面用詞照 feature/live 的 strings.xml（Go live、Live mode、
+         Status／Scene／Audio／Chat 分頁、Show my camera、Mic on stream、Hide、BRB 等），設定路徑照 app 的
+         settings_row_live_destinations。功能名稱暫定（docs/28 §14 #1），答案裡盡量少重複。
+         還沒真機驗證的行為（隊友語音進不進直播、主機內建直播能不能並用）寫成不承諾的說法；熄屏直播這一版沒開放。
+         平台名不翻譯（Twitch、YouTube、Kick、TikTok LIVE、Restream 等）。
+         收費相關三題依 FaqLiveOffer 放（FaqContent.live）：live_watermark 人人都有，關浮水印收費時用 _pro 那一版答案；
+         live_pro_trial 只給新用戶（進階功能收費）；live_early_access 只給 live_paid_since 之前裝的早期用戶。 -->
+    <string name="faq_q_live_what_needed">What do I need to go live?</string>
+    <string name="faq_a_live_what_needed">Your own console, already set up in this app, and an account on the platform you want to stream to. No computer and no capture card. Tap Go live on the console card and follow the steps: how you play, where you stream, connecting the platform and a final check. If you are already playing, open the quick panel and tap Go live there. While you are live, tap the badge in the corner to open the live panel.</string>
+
+    <string name="faq_q_live_platforms">Which platforms can I stream to?</string>
+    <string name="faq_a_live_platforms">Twitch, YouTube and Kick, plus TikTok LIVE, Facebook, Instagram, X, Rumble, Telegram, Bilibili, Huya, Douyu, TwitCasting, niconico, SOOP, CHZZK and VK Video Live. Multistream services such as Restream and Castr pass one stream on to many more platforms, and Custom server takes any RTMP or RTMPS address. Platforms tagged Requirements only let some accounts stream; pick one to see what it asks for.</string>
+
+    <string name="faq_q_live_no_pc_quality">Does it really work without a computer or capture card? How does it look?</string>
+    <string name="faq_a_live_no_pc_quality">Yes. The phone does both jobs: it receives the game from the console, adds what you put on top and sends the result to the platform. The picture starts from what Remote Play sends, at most 1080p without HDR and already compressed once by the console, so a capture card will look sharper. For the best result, stream the console at 1080p over home Wi-Fi. If the console stream uses HDR when you go live, the colors on stream can look washed out, so turn off HDR under Settings, Video quality and reconnect.</string>
+
+    <string name="faq_q_live_capture_mode">What is Live mode, and where do I connect the controller?</string>
+    <string name="faq_a_live_capture_mode">It is for playing on the TV while the phone does the streaming, like a capture card. Pick On the TV in the first step. The phone then shows what viewers see, with no on-screen pad and no game sound, since the TV plays it. Connect your controller to the phone over Bluetooth or USB, USB being the most stable, and play while you watch the TV. A controller connected straight to the console cannot play at the same time: the console treats it as a different user, and the two keep taking control from each other. Headphones, or keeping the phone away from the TV speakers, keep the TV sound out of your mic.</string>
+
+    <string name="faq_q_live_stream_key">Where do I get the server URL and stream key?</string>
+    <string name="faq_a_live_stream_key">After you pick a platform, the connect step has Where to find your stream key: tap Show steps for that platform\'s instructions, or the button below them to open its page. Copy the stream key, and the server URL too if the platform gives you one. When your clipboard holds an address or a key, the app offers to use it and splits a full address into the two boxes. For Twitch and YouTube, a Sign in with button may be offered instead, and then the key is fetched for you. Keys are stored encrypted on this phone; change or delete them under Settings, Destinations.</string>
+
+    <string name="faq_q_live_key_rejected">It says the platform rejected the stream key.</string>
+    <string name="faq_a_live_key_rejected">The key may be mistyped, expired or replaced by a newer one, or the account is not allowed to stream yet. Copy a fresh key from the platform and paste it under Settings, Destinations, Change key. If the key is right, check the platform\'s requirements: Twitch only shows a key after you turn on two-factor authentication, a YouTube channel has to be verified and the first time can take up to 24 hours, and TikTok and Facebook have follower limits. If the platform ends a stream that was already running, the same key may be live somewhere else.</string>
+
+    <string name="faq_q_live_tiktok_key">TikTok will not give me a stream key. What now?</string>
+    <string name="faq_a_live_tiktok_key">TikTok decides which accounts get one: you need to be 18 or older and usually have at least 1,000 followers, and even then it is not guaranteed. Once your account has it, the key is in TikTok\'s LIVE Center on a computer, after you set a title and category. TikTok usually gives a new key for every stream, so the app asks you to paste the new one each time you go live; Instagram, Bilibili and Douyu work the same way. Instagram also needs 1,000 followers on a public account, and Bilibili 5,000 followers with real-name verification.</string>
+
+    <string name="faq_q_live_mic_voice">Can viewers hear my mic and my teammates?</string>
+    <string name="faq_a_live_mic_voice">Your mic goes on stream only when you turn it on, with Mic at the top of the live panel or Mic on stream on the Audio tab; it starts off. That is separate from voice chat with the console, which is the MIC key on the on-screen pad, so you can talk to viewers, to teammates, to both or to neither. Teammates are on stream only if the console mixes their voices into the game sound it sends to this phone: whatever you hear from the phone during a normal stream is what viewers hear.</string>
+
+    <string name="faq_q_live_viewers_see">Will viewers see my notifications or on-screen buttons?</string>
+    <string name="faq_a_live_viewers_see">No. The stream is built from the game picture and sound the console sends, plus your camera, the scene cards and the small corner mark when they are on. The on-screen pad, the quick panel, the live panel and its badge, notifications and everything else on your phone never reach it. To cover the game for a moment, for example while you type a password on the console, tap Hide at the top of the live panel: the game picture and sound are replaced by a card until you tap it again.</string>
+
+    <string name="faq_q_live_camera">How do I add my camera?</string>
+    <string name="faq_a_live_camera">Open the live panel and, on the Scene tab, turn on Show my camera under Camera. Pick a layout with room for it, such as Camera corner or Sidebar; Full screen has none. Drag the box to move the camera and it snaps to the nearest corner, and the same tab has front or back camera, mirror, shape, border and size. The app asks for camera access the first time, and everything else keeps working if you say no.</string>
+
+    <string name="faq_q_live_vertical">How do I stream vertically?</string>
+    <string name="faq_a_live_vertical">In the last step before going live, set Shape to Portrait 9:16. The vertical layouts on the Scene tab are Centered, with the game in the middle on a blurred background, Stacked, with the game on top and room for the camera below, and Fill, with the game cropped to fill the screen. Picking a platform watched upright, such as TikTok or Instagram, switches to portrait for you when it can.</string>
+
+    <string name="faq_q_live_two_platforms">Can I stream to two platforms at once?</string>
+    <string name="faq_a_live_two_platforms">Yes. The same stream can go to two platforms, and you can also send a copy in the other shape to a third, for example landscape to Twitch and YouTube plus vertical to TikTok. Set it up under Also stream to in the last step before going live. Every stream goes up from your phone, so each one needs its own share of upload speed, and a second shape also works the phone harder. If one destination fails, the others stay live. To reach more platforms, stream once to a multistream service such as Restream and connect your platforms there.</string>
+
+    <string name="faq_q_live_stutter">The stream stutters or keeps dropping.</string>
+    <string name="faq_a_live_stutter">Upload speed is the usual cause, because the stream goes out over the same Wi-Fi the game comes in on. When the upload struggles, the app lowers the bitrate first and then the frame rate, and raises them again once it recovers; it does not change the resolution during a stream. If the connection drops, it reconnects by itself and a recording keeps going. Stream from home Wi-Fi, preferably 5 GHz and close to the router, pick a lower quality before you go live, and check the Status tab in the live panel to see what is happening. Mobile data and playing away from home work, but the picture suffers.</string>
+
+    <string name="faq_q_live_phone_hot">The phone gets hot while I am live.</string>
+    <string name="faq_a_live_phone_hot">Receiving the game, building the stream and encoding it at the same time is hard work for a phone. As it heats up, the app steps down by itself: first the frame rate, then the camera to 15 fps, then the camera off, then the second stream if there is one, and the Status tab says why. The resolution stays the same during a stream, so if the phone keeps running hot, start at 720p30 next time. Take the phone out of its case and keep it in the open; in Live mode, Screen-off saver also helps.</string>
+
+    <string name="faq_q_live_screen_off">Can I turn the screen off or switch apps while I am live?</string>
+    <string name="faq_a_live_screen_off">No. The stream runs on the stream page. With Picture-in-picture on in Settings, leaving the app shrinks the game into a small window and the stream keeps going. If the stream page is off the screen for more than about 15 seconds, for example behind another app or with the screen off, the stream stops, and leaving the stream page ends it right away. In Live mode, Screen-off saver blacks out and dims the screen while the stream keeps going; tap anywhere to wake it.</string>
+
+    <string name="faq_q_live_console_drop">What happens if the console disconnects while I am live?</string>
+    <string name="faq_a_live_console_drop">The stream keeps going and viewers see the Be right back card. When the connection to the console comes back, the game returns by itself; after about 3 minutes without it, the stream ends. This only applies when the connection drops on its own: ending the session yourself ends the stream too. You can also show the card yourself with BRB at the top of the live panel.</string>
+
+    <string name="faq_q_live_blocked_card">Viewers see a card saying this part cannot be shown on stream.</string>
+    <string name="faq_a_live_blocked_card">Some games and console screens do not allow remote display, so the console stops sending their picture. Instead of a black or frozen picture, viewers get that card, and the game comes back by itself as soon as the console sends it again. No setting changes this; it is up to the game.</string>
+
+    <string name="faq_q_live_recordings">Where are my recordings saved?</string>
+    <string name="faq_a_live_recordings">Turn on Also save a video on this phone in the last step before going live, or pick Just record, don\'t stream. On Android 10 and later the finished video goes into Movies/Relaypad, so it shows up in your gallery and file manager. On older versions it stays in the app\'s own folder, Android/data/com.relaypad.remoteplay.app/files/Movies, and is removed when you uninstall the app. The summary after the stream has Open and Share for the video.</string>
+
+    <!-- 人人都有這一題。關浮水印不收費（live_watermark_paid 關著）時用這一版：任何人都能關，答案不提 Pro -->
+    <string name="faq_q_live_watermark">Can I move or turn off the mark in the corner of the stream?</string>
+    <string name="faq_a_live_watermark">Yes. On the Scene tab of the live panel, the Watermark section has Show watermark and a choice of corner.</string>
+    <!-- 關浮水印收費時（live_watermark_paid 預設開）用這一版。早期用戶也看得到，所以不提試用。預設角落照 LiveSettings.watermarkCorner -->
+    <string name="faq_a_live_watermark_pro">You can move it, but turning it off takes Pro. Every stream shows a small Relaypad mark in a corner, starting with your first one. Pick any of the four corners under Watermark on the Scene tab of the live panel; it starts at the top right. With Pro, turn off Show watermark in the same place.</string>
+
+    <!-- 只給新用戶（進階功能收費）。清單不在這裡重寫，指到購買區 faq_q_pro_contents 的題目原文，兩邊不會講得不一樣 -->
+    <string name="faq_q_live_pro_trial">What do the Pro trial streams include, and what happens after them?</string>
+    <string name="faq_a_live_pro_trial">Your first few streams can use the camera window, vertical 9:16, a second platform and instant replay, and the live panel shows how many trial streams are left; a stream shorter than 5 minutes does not count. The trial does not turn off the corner watermark. After it you can keep streaming for free with no time limit, on one platform at up to 1080p60, with recording; the rest needs Pro, listed under What does Pro add?. Your camera, layout and other settings are kept, so buying Pro brings them straight back.</string>
+
+    <!-- 只給早期用戶（live_paid_since 有設、這支手機在那之前就裝了，FaqLiveOffer.earlyAccess）。
+         比的是首次安裝時間：換新手機或解除安裝重裝才算新安裝，清除資料不算 -->
+    <string name="faq_q_live_early_access">Do I need Pro for the camera, vertical or a second platform?</string>
+    <string name="faq_a_live_early_access">No. Relaypad was installed on this phone before those features started needing Pro, so the camera window, vertical 9:16, a second platform and instant replay are free here, with no trial to use up. Installing on a new phone, or uninstalling and installing again, counts as a new install.</string>
+
+    <string name="faq_q_live_console_broadcast">Can I use the console\'s own broadcasting at the same time?</string>
+    <string name="faq_a_live_console_broadcast">Usually not: the console generally does not broadcast while a Remote Play session is running, and this app never touches that feature. You do not need it, though, because the phone streams on its own and to more platforms than the console offers.</string>
+
+    <!-- ============================== D2. AI 副駕駛（docs/23/06 §3.11）==============================
+         整區只在 Remote Config copilot_enabled 為 true 時出現。功能名與設定路徑沿用 strings_copilot.xml
+         （app 的設定頁與語音指令表、feature/stream 的提問列與快捷面板）；服務商與產品名不翻譯。 -->
+    <string name="faq_q_copilot_cost">Does AI copilot cost anything?</string>
+    <string name="faq_a_copilot_cost">Not from us. It runs on your own API key: we never handle it and add nothing on top, and the provider bills you directly for what you use. The Game guides section in Settings, AI copilot shows a rough cost per guide for the provider you picked, and Usage keeps an estimate for this month, including how many web searches were made.</string>
+
+    <string name="faq_q_copilot_privacy">Where does my screen go?</string>
+    <string name="faq_a_copilot_privacy">Only when you ask: your guide topic, the game name and, if you attach it, a downsized frame of the stream go straight to the provider you set up, which runs the web searches. There is no server of ours in between, and we keep no logs; guides are saved on this phone only. Your key is stored encrypted on this phone, and without a key nothing is sent anywhere.</string>
+
+    <string name="faq_q_copilot_guide">Where do the game guides come from?</string>
+    <string name="faq_a_copilot_guide">When you search for a guide, the model you set up searches the web itself: Anthropic, Google, OpenAI and DeepSeek all run the searches on their side. It reads the results and writes a step-by-step guide in your language, with the sources listed underneath. Guides are saved on this phone only, so reopening one costs nothing.</string>
+
+    <string name="faq_q_copilot_guide_nosearch">Why does my guide say No web search?</string>
+    <string name="faq_a_copilot_guide_nosearch">Only Anthropic, Google, DeepSeek and OpenAI\'s own endpoint can search the web. A self-hosted or third-party OpenAI-compatible endpoint, such as OpenRouter or Ollama, answers from the model\'s own knowledge, which may be out of date for newer games. For searched guides, pick the Anthropic, Google or DeepSeek card, or enter OpenAI\'s own endpoint on the OpenAI compatible card.</string>
+
+    <string name="faq_q_copilot_guide_cost">How much does one guide cost?</string>
+    <string name="faq_a_copilot_guide_cost">Anthropic and OpenAI charge about one US cent per web search on top of tokens, so a guide is roughly 8 to 15 cents. Google includes thousands of free searches a month. DeepSeek charges only for tokens, well under a cent. Search depth in Settings caps the number of searches, and Usage shows this month\'s estimate.</string>
+
+    <string name="faq_q_copilot_get_key">How do I get an API key?</string>
+    <string name="faq_a_copilot_get_key">Anthropic: create one under API keys in the Anthropic Console. Google: tap Get API key in Google AI Studio. DeepSeek: create one under API keys on the DeepSeek Platform. OpenAI compatible: use the key from your provider\'s dashboard, such as OpenAI or OpenRouter; for Ollama on your own computer, enter its address as the Base URL, type anything as the key and pick a model that can read images. The Anthropic, Google and DeepSeek cards in Settings, AI copilot have a Get a key link.</string>
+
+    <string name="faq_q_copilot_wrong">Why is the guide wrong?</string>
+    <string name="faq_a_copilot_wrong">Sources can be outdated or about another version or platform; the guide names the version when the sources do. Ask a follow-up with the chapter, the boss name or your build, and the guide is rewritten for you. If the game name is missing or wrong, fix it in the panel before searching, or try another model in Settings.</string>
+
+    <string name="faq_q_copilot_voice">How do I change the voice commands?</string>
+    <string name="faq_a_copilot_voice">There are 8 built-in commands, such as Open map, Pause and Screenshot. Open Settings, AI copilot, Voice commands and tap one to change the button it presses or add your own phrases; anything that isn\'t a command goes to the game guide panel, as a topic or as a follow-up. On phones without a speech recognition service, or without the microphone permission, type in the panel instead.</string>
+
+    <string name="faq_q_copilot_region">AI copilot can\'t reach the provider?</string>
+    <string name="faq_a_copilot_region">AI requests don\'t go through the app\'s PSN connection proxy; they go out over your phone\'s own connection. If Anthropic, Google or DeepSeek can\'t be reached where you are, switch to another provider card, or to OpenAI compatible and enter an endpoint you can reach, or Ollama on your own computer. Test connection on the same page tells you whether it works.</string>
+
+    <string name="faq_q_copilot_off">How do I turn AI copilot off?</string>
+    <string name="faq_a_copilot_off">Turn off Use AI copilot in Settings, AI copilot. A long press on the stream then opens the quick panel again, and the AI keys are gone from the top bar. To remove your key too, tap Clear next to it; the encrypted copy is deleted right away.</string>
+
+    <string name="faq_q_copilot_accessibility">Can I use it if I can\'t see the screen well?</string>
+    <string name="faq_a_copilot_accessibility">Yes. Describe the screen in the quick panel, or saying Read it to me into the voice button, says the most important thing first and then reads out the text on screen. Guides in the panel work with TalkBack, and each step can be ticked off. With TalkBack on, screen descriptions in the caption bar are read out by TalkBack; without it, turn on Read answers aloud in Settings.</string>
+
+    <!-- ============================== E. 付費與退款 ============================== -->
+    <string name="faq_q_controller_free">Do I have to pay to use the phone as a controller?</string>
+    <string name="faq_a_controller_free">No. Pad mode is free in full, with no time limit and no ads: on-screen pad, layout editor, physical controllers, button mapping, haptics, motion sensing, touchpad, microphone, waking and resting the console, and as many consoles and accounts as you like. Nothing in Pad mode asks for a purchase.</string>
+
+    <string name="faq_q_pro_not_subscription">Is Pro a subscription?</string>
+    <string name="faq_a_pro_not_subscription">Pro is currently a one-time purchase tied to your Google account. You pay once for the Pro features available when you buy, with no per-stream charge, and what you pay is the price shown in the Google Play payment window. If a purchase is refunded, Pro is removed the next time the app checks with Google Play.</string>
+
+    <string name="faq_q_pro_contents">What does Pro add?</string>
+    <!-- 新用戶（進階功能收費）用這一版；早期用戶用 _watermark。畫質不收費，不在清單裡 -->
+    <string name="faq_a_pro_contents">Pro adds to going live: the camera window and the layouts that make room for it, vertical 9:16 layouts, two platforms at once plus a copy in the other shape for a third, instant replay of the last 30 seconds, and turning off the corner watermark. Your first few streams let you try all of it except turning off the watermark. Everything else is free: Pad mode in full, streaming at up to 1080p and 60 fps with HEVC and HDR, playing from outside your home network, Android TV, picture-in-picture, the connection doctor, and going live on one platform at up to 1080p60 with no time limit, including manual bitrate and recording.</string>
+    <!-- 早期用戶（進階功能免費、只賣關浮水印）用這一版。不提試用 -->
+    <string name="faq_a_pro_contents_watermark">On this phone, Pro adds one thing: turning off the corner watermark on your streams. Every live feature, including the camera, vertical, two platforms and instant replay, is already free here, and so are Pad mode, streaming at up to 1080p and 60 fps, playing from outside your home network and Android TV.</string>
+
+    <string name="faq_q_pro_restore">I changed phone and Pro is gone.</string>
+    <string name="faq_a_pro_restore">Purchases follow the Google account, not the phone. When the app starts it checks with Google Play and unlocks Pro by itself, as long as Google Play on this phone uses the account you bought with. If it does not, open Settings, Upgrade to Pro and tap Restore purchase. If Google Play cannot be reached, the app tells you so; check the connection and that Google Play is signed in, then try again.</string>
+
+    <string name="faq_q_purchase_pending_failed">I paid, but Pro is not unlocked yet.</string>
+    <string name="faq_a_purchase_pending_failed">Some payment methods, such as paying cash at a store, stay pending until the payment clears. Pro unlocks as soon as Google Play confirms it: right away if the app is open, or the next time you start it. If the purchase failed, check the payment method in Google Play and try again later.</string>
+    <!-- 免費期專用（17 D9）：付費期買進來、重裝後安裝時間被重置的人，寄信換促銷碼 -->
+    <string name="faq_q_legacy_paid_locked">I bought the app back when it was paid, and now some features are locked.</string>
+    <string name="faq_a_legacy_paid_locked">Everything you had stays yours. This usually happens after clearing the app\'s data or reinstalling on a new phone, which resets the install date the app uses to recognise you. Email us with the order number from your Google Play receipt for the app itself, and we send you a code that unlocks everything again.</string>
+
+    <string name="faq_q_refund">How do I get a refund?</string>
+    <string name="faq_a_refund">Within 48 hours of buying, request a refund yourself from your order history in Google Play, which is the fastest route. After that, email us within 7 days of the purchase and we refund it, no questions asked. Include the order number from the Google Play receipt so we can find the purchase.</string>
+
+    <!-- ================= E2. 付費下載版的購買區（17 §4.3） =================
+      只有 relaypad.edition=paid 的版本會顯示這一組；上面 E 區的題目留給 free 版本。
+      退款題（faq_q_refund／faq_a_refund）兩版共用，不重複一份。
+      文案語氣與 E 區一致：短句、直接、不賣東西——東西已經買了，這一區只負責消掉疑慮。 -->
+    <string name="faq_q_paid_not_subscription">Is this a subscription?</string>
+    <string name="faq_a_paid_not_subscription">No. You buy the app once on Google Play and that is all: no subscription, no in-app purchases, no ads, and no feature that asks for a second payment later. The purchase is tied to your Google account, not to the phone.</string>
+
+    <string name="faq_q_paid_promo_forever">I installed it during a free promotion. Will features get locked later?</string>
+    <string name="faq_a_paid_promo_forever">No. Installing during a promotion counts as buying the app at that price, so it is yours for good with every feature. It stays that way after the promotion ends, and the same Google account can install it again on a new phone at no charge.</string>
+
+    <string name="faq_q_paid_reinstall">How do I install it on a new phone?</string>
+    <string name="faq_a_paid_reinstall">Open the store page with the same Google account you bought with and it shows Install instead of a price. Consoles are not carried over, so pair each console again on the new phone; the pairing keys stay on the phone they were made on.</string>
+
+    <string name="faq_q_paid_included">What\'s included?</string>
+    <string name="faq_a_paid_included">Everything, from the first launch: streaming at 1080p and 60 fps, manual bitrate, HEVC and HDR, FSR sharpening and the performance overlay, playing from outside your home network, streaming on Android TV, picture-in-picture, and the game on a TV with your phone as the controller. Pad mode, the connection doctor, the console shortcut widget and as many consoles and accounts as you like are all there too.</string>
+
+    <string name="faq_q_paid_bought_before_sale">I paid full price right before a sale started.</string>
+    <string name="faq_a_paid_bought_before_sale">Write to us. Within 48 hours of buying, the fastest route is to refund the purchase yourself from your order history in Google Play and buy again at the sale price. After that, email us with the order number from the Google Play receipt and we refund the difference.</string>
+
+    <!-- ============================== F. 其他 ============================== -->
+    <string name="faq_q_widget">Can I wake the console from the home screen?</string>
+    <string name="faq_a_widget">Yes. Add the Console shortcut widget from your launcher\'s widget list and pick a console. Wake sends the wake-up without opening the app. Connect opens Pad mode when the widget last found the console on your network, and opens the app otherwise. Both work only on the same network, and the widget is free.</string>
+
+    <string name="faq_q_android_tv">Is there an Android TV version?</string>
+    <string name="faq_a_android_tv">Yes, the same app installs on Android TV and Google TV. Streaming on a TV is part of Pro, and a purchase made on your phone with the same Google account unlocks it on the TV too. The TV needs a Bluetooth or USB controller to play; the remote only moves around the menus. During a stream, press OK or Menu on the remote, or hold L1, R1, L3 and R3 together on the controller, to open the quick panel.</string>
+    <!-- 付費下載版用（17 §4.3）：TV 串流不再是 Pro 權益，改成「同一個帳號在電視上直接安裝」 -->
+    <string name="faq_a_android_tv_paid">Yes, the same app installs on Android TV and Google TV. Open the store on the TV with the same Google account you bought with and it installs at no extra charge. The TV needs a Bluetooth or USB controller to play; the remote only moves around the menus. During a stream, press OK or Menu on the remote, or hold L1, R1, L3 and R3 together on the controller, to open the quick panel.</string>
+    <!-- 免費下載版用（17 D10 起 TV 串流免費）：上面 _paid 那條講「用買的帳號裝」，只對付費下載版成立 -->
+    <string name="faq_a_android_tv_free">Yes, the same app installs on Android TV and Google TV, and streaming on the TV is free. The TV needs a Bluetooth or USB controller to play; the remote only moves around the menus. During a stream, press OK or Menu on the remote, or hold L1, R1, L3 and R3 together on the controller, to open the quick panel.</string>
+
+    <string name="faq_q_tv_pairing">How do I pair a console on the TV?</string>
+    <string name="faq_a_tv_pairing">Choose Add a console on the TV home screen and pick your console model. At the account step, open this app on your phone, go to Settings, Accounts, copy the Account ID shown there and type it on the TV; it is 12 characters and usually ends with =. Then pick the console and enter the pairing code from the console with the keypad on the TV screen. The TV only pairs with a code.</string>
+
+    <string name="faq_q_version_mismatch">It says the console system has been updated and I have to wait.</string>
+    <string name="faq_a_version_mismatch">A console system update changed the version of the Remote Play protocol it speaks, and nothing on the phone side can work around that. The fix is an app update, which we treat as urgent. If it has been more than a few days, write to us and include the system software version of the console.</string>
+
+    <string name="faq_q_language">Can I change the app language?</string>
+    <string name="faq_a_language">The app follows the language of your phone and supports 19 languages. On Android 13 and later you can pick a language for this app alone in the system settings, under Apps, Relaypad, Language. On older versions, change the phone language.</string>
+
+    <string name="faq_q_privacy_data">What data does this app collect?</string>
+    <string name="faq_a_privacy_data">Anonymous usage events, so we can see which screens break, and remote settings, which switch features on or off. Events never carry your Account ID, your IP address or your console name, and there is no server of ours between you and your console. Usage statistics can be turned off under Settings, Privacy; remote settings are still fetched.</string>
+
+    <string name="faq_q_feedback">How do I report a problem or suggest something?</string>
+    <string name="faq_a_feedback">Use Send feedback under Settings, About, the button at the bottom of this page, or Email us in the connection doctor. The email is prefilled with your phone model, the system and app versions, the language, the latest connection doctor summary and your Pro status, which is what we need to match your report against what we see. Just write what you did and what happened.</string>
+    <!-- 付費版（17 §4.3）：反饋信不附 Pro 狀態 -->
+    <string name="faq_a_feedback_paid">Use Send feedback under Settings, About, the button at the bottom of this page, or Email us in the connection doctor. The email is prefilled with your phone model, the system and app versions, the language and the latest connection doctor summary, which is what we need to match your report against what we see. Just write what you did and what happened.</string>
+
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="connect_log_token_refreshed">Inicio de sesión de la cuenta actualizado</string>
+    <string name="connect_log_token_reused">El inicio de sesión sigue siendo válido, se reutiliza</string>
+    <string name="connect_log_nat_ok">El tipo de red permite una conexión directa</string>
+    <string name="connect_log_nat_strict">Tipo de red estricto, puede hacer falta un segundo intento</string>
+    <string name="connect_log_upnp_searching">Preguntando al router por UPnP…</string>
+    <string name="connect_log_upnp_found">El router admite UPnP, puerto abierto</string>
+    <string name="connect_log_upnp_not_found">El router no tiene UPnP, se omite</string>
+    <string name="connect_log_upnp_skipped">Esta red ya no tenía UPnP antes, se omite</string>
+    <string name="connect_log_public_address">Dirección pública: %1$s</string>
+    <string name="connect_log_public_address_found">Dirección pública encontrada</string>
+    <string name="connect_log_session_created">Sesión abierta en PlayStation Network</string>
+    <string name="connect_log_console_notified">Se ha pedido a PlayStation Network que avise a la consola</string>
+    <string name="connect_log_waiting_console">Esperando respuesta de la consola…</string>
+    <string name="connect_log_console_answered_from">La consola ha respondido desde %1$s</string>
+    <string name="connect_log_console_answered">La consola ha respondido</string>
+    <string name="connect_log_connected">Conexión directa establecida</string>
+    <string name="connect_log_retrying">El primer intento no ha pasado, se prueba de otra forma</string>
+    <string name="connect_log_registering">Registrando este móvil en la consola…</string>
+    <string name="connect_log_registered_with">Registrado en %1$s</string>
+    <string name="connect_log_registered">Registrado en la consola</string>
+    <string name="connect_log_failed">Este intento no ha salido bien</string>
+</resources>

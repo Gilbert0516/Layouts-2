@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 主機管理清單 -->
+    <string name="hosts_manage_title">Consoles</string>
+    <string name="hosts_manage_back">Terug</string>
+    <string name="hosts_manage_unit">UNIT %1$02d</string>
+    <string name="hosts_manage_status_ready">Klaar</string>
+    <string name="hosts_manage_status_rest">Slaapstand</string>
+    <string name="hosts_manage_status_offline">Niet op dit netwerk</string>
+    <string name="hosts_manage_wake">Wekken</string>
+    <string name="hosts_manage_dismiss">Sluiten</string>
+    <string name="hosts_manage_running_now">Speelt nu: %1$s</string>
+    <string name="hosts_manage_last_connected_at">Laatst verbonden %1$s</string>
+    <string name="hosts_manage_never_connected">Nooit verbonden</string>
+    <string name="hosts_manage_empty_title">Nog geen console</string>
+    <string name="hosts_manage_empty_desc">Stel een console één keer in en hij blijft in deze lijst staan.</string>
+    <string name="hosts_manage_empty_action">Console instellen</string>
+    <string name="hosts_manage_add_another">Nog een console toevoegen</string>
+    <string name="hosts_manage_wake_no_address">Nog geen adres voor deze console. Scan er eerst naar.</string>
+
+    <!-- 主機詳情 -->
+    <string name="hosts_manage_detail_untitled">Console</string>
+    <string name="hosts_manage_section_console">Console</string>
+    <string name="hosts_manage_section_account">Account</string>
+    <string name="hosts_manage_section_actions">Acties</string>
+    <string name="hosts_manage_row_name">Naam</string>
+    <string name="hosts_manage_row_generation">Generatie</string>
+    <string name="hosts_manage_row_system">Systeemversie</string>
+    <string name="hosts_manage_row_address">Adres</string>
+    <string name="hosts_manage_row_paired">Gekoppeld</string>
+    <string name="hosts_manage_row_last_connected">Laatst verbonden</string>
+    <string name="hosts_manage_generation_4">4e generatie</string>
+    <string name="hosts_manage_generation_5">5e generatie</string>
+    <string name="hosts_manage_value_unknown">Onbekend</string>
+    <string name="hosts_manage_value_never">Nooit</string>
+    <string name="hosts_manage_cancel">Annuleren</string>
+    <string name="hosts_manage_rename_title">Console hernoemen</string>
+    <string name="hosts_manage_rename_desc">Deze naam wordt alleen binnen deze app gebruikt.</string>
+    <string name="hosts_manage_rename_label">Naam</string>
+    <string name="hosts_manage_rename_confirm">Opslaan</string>
+    <string name="hosts_manage_account_none">Geen</string>
+    <string name="hosts_manage_account_title">Account van de console</string>
+    <string name="hosts_manage_account_desc">Kies het account waarmee deze console is gekoppeld.</string>
+    <string name="hosts_manage_account_empty">Voeg een account toe in Instellingen → Accounts</string>
+    <string name="hosts_manage_account_done">Klaar</string>
+    <string name="hosts_manage_repair">Opnieuw koppelen</string>
+    <string name="hosts_manage_repair_notice">De koppelsleutels ontbreken na een herstel. Koppel opnieuw.</string>
+    <string name="hosts_manage_forget">Deze console vergeten</string>
+    <string name="hosts_manage_forget_title">Deze console vergeten?</string>
+    <string name="hosts_manage_forget_desc">Voor de volgende sessie moet je opnieuw koppelen.</string>
+    <string name="hosts_manage_forget_confirm">Vergeten</string>
+
+    <!-- 帳號頁 -->
+    <string name="hosts_accounts_title">Accounts</string>
+    <string name="hosts_accounts_back">Terug</string>
+    <string name="hosts_accounts_empty_title">Nog geen account</string>
+    <string name="hosts_accounts_empty_desc">Een account is nodig om een console te koppelen en om van buiten je thuisnetwerk te verbinden.</string>
+    <string name="hosts_accounts_add">Account toevoegen</string>
+    <string name="hosts_accounts_cancel">Annuleren</string>
+    <string name="hosts_accounts_signed_in">Aangemeld</string>
+    <string name="hosts_accounts_online_id_only">Alleen Online ID</string>
+    <string name="hosts_accounts_expired">%1$s · Aanmelding verlopen</string>
+
+    <string name="hosts_accounts_needs_relogin">%1$s · Meld opnieuw aan voor verbinding van buitenaf</string>
+    <string name="hosts_accounts_remove">Verwijderen</string>
+    <string name="hosts_accounts_remove_title">Dit account verwijderen?</string>
+    <string name="hosts_accounts_remove_desc">Consoles die eraan gekoppeld zijn blijven lokaal werken, maar hebben geen account meer tot je een nieuw account kiest.</string>
+    <string name="hosts_accounts_remove_confirm">Verwijderen</string>
+    <string name="hosts_accounts_account_id_copy">Kopiëren</string>
+    <string name="hosts_accounts_account_id_copied">Account ID gekopieerd</string>
+
+    <!-- 主機對應（07 §3.5）：線上服務只給暱稱，本地主鍵是探索回來的 host id，兩邊要對一次 -->
+    <string name="hosts_psn_match_title">Consoles op je account</string>
+    <string name="hosts_psn_match_back">Terug</string>
+    <string name="hosts_psn_match_subtitle">Kies welke console op je account de console is die al met deze telefoon is gekoppeld. De match wordt onthouden, dus een console hernoemen of later een tweede koppelen maakt hem niet stuk.</string>
+    <plurals name="hosts_psn_match_auto">
+        <item quantity="one">%1$d console automatisch op naam gematcht.</item>
+        <item quantity="other">%1$d consoles automatisch op naam gematcht.</item>
+    </plurals>
+    <string name="hosts_psn_match_unbound">Nog niet gematcht · tik om te kiezen</string>
+    <string name="hosts_psn_match_bound">Gematcht met %1$s</string>
+    <string name="hosts_psn_match_disabled">Verbinding van buitenaf staat op deze console zelf uit, dus verbinden mislukt tot je het daar aanzet.</string>
+    <string name="hosts_psn_match_pick_title">Welke gekoppelde console is dit?</string>
+    <string name="hosts_psn_match_pick_desc">Kies de console op deze telefoon die erbij hoort. Voor verbinding van buitenaf moet de console hier minstens één keer zijn gekoppeld.</string>
+    <string name="hosts_psn_match_pick_empty">Op deze telefoon is nog geen console gekoppeld. Koppel er eerst een, vanaf het startscherm.</string>
+    <string name="hosts_psn_match_current">Huidig</string>
+    <string name="hosts_psn_match_choose">Kiezen</string>
+    <string name="hosts_psn_match_unbind">Deze match wissen</string>
+    <string name="hosts_psn_match_cancel">Annuleren</string>
+    <string name="hosts_psn_match_none_title">Geen console gevonden</string>
+    <string name="hosts_psn_match_none_desc">Dit account heeft geen console die voor verbinding van buitenaf te gebruiken is. Controleer of verbinding van buitenaf op de console staat ingeschakeld.</string>
+    <string name="hosts_psn_match_needs_relogin">Meld je opnieuw aan bij je account om het voor verbinding van buitenaf te gebruiken.</string>
+    <string name="hosts_psn_match_no_account">Voeg eerst een account toe. Aanmelden in de app en aanmelden via je browser werken allebei, het opzoeken van de Online ID niet, want verbinding van buitenaf vereist een volledige aanmelding.</string>
+</resources>

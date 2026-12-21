@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  直播 Pro 的付費牆內容（docs/28 §9.2、§9.3、§9.7）。key 前綴 live_pro_。
+  文案規則（docs/28 §9.3 第 1、2 點）：不寫「沒有訂閱」「永久」「一次付清就是全部」「以後所有功能」，
+  寫的是買斷「目前的」Pro 功能。不得含主機商標字樣（04 §5.6）。
+  這一輪只寫 en，19 語在 docs/28 第四輪統一走 android-strings-sync。
+-->
+<resources>
+
+    <!-- 付費牆標題下的一句 -->
+    <string name="live_pro_subtitle">ซื้อครั้งเดียว ปลดล็อกฟีเจอร์ไลฟ์ของ Pro ที่มีอยู่ในตอนนี้</string>
+    <!-- 早期用戶（live_paid_since 之前裝的，進階功能免費）：取代上一句，對照表只剩關浮水印那一列。不提試用 -->
+    <string name="live_pro_subtitle_early">คุณมีฟีเจอร์ไลฟ์ครบทุกอย่างแล้ว ตอนนี้ Pro เพิ่มแค่อย่างเดียว คือปิดลายน้ำที่มุม</string>
+
+    <!-- 對照表：免費也有的列 -->
+    <string name="live_pro_row_free_live">ไลฟ์บนแพลตฟอร์มเดียว สูงสุด 1080p60 ไม่จำกัดเวลา</string>
+    <string name="live_pro_row_free_tools">การ์ดฉากและบันทึกวิดีโอ</string>
+
+    <!-- 對照表：Pro 列，順序與 ProFeature 的五個 LIVE_* 對應。圖片與文字圖層還沒有介面，不列 -->
+    <string name="live_pro_row_overlays">หน้าต่างกล้องและเลย์เอาต์ที่เว้นที่ไว้ให้กล้อง</string>
+    <string name="live_pro_row_vertical">เลย์เอาต์แนวตั้ง 9:16</string>
+    <string name="live_pro_row_simulcast">สองแพลตฟอร์มพร้อมกัน และส่งเพิ่มอีกชุดในแนวตรงข้าม</string>
+    <string name="live_pro_row_replay">รีเพลย์ทันที 30 วินาทีล่าสุด</string>
+    <string name="live_pro_row_watermark">ปิดลายน้ำที่มุม</string>
+
+    <!-- 對照表下的一行：既有的串流功能本來就免費，Pro 只多直播這一組 -->
+    <string name="live_pro_existing_free">การเล่นเครื่องเกมสูงสุด 1080p และ 60 fps โหมดคอนโทรลเลอร์ การเล่นนอกบ้าน และ Android TV ใช้ได้ฟรีอยู่แล้ว Pro แค่เพิ่มฟีเจอร์ไลฟ์ด้านบน</string>
+
+    <!-- 從試用結束的總結頁進來時（PaywallSource.LIVE_TRIAL_END） -->
+    <string name="live_pro_trial_end_note">คุณใช้ไลฟ์ทดลอง Pro ครบแล้ว กล้อง เลย์เอาต์ และการตั้งค่าอื่น ๆ ของคุณบันทึกไว้แล้ว และจะกลับมาทันทีที่ปลดล็อก Pro</string>
+
+    <!-- 已解鎖 -->
+    <string name="live_pro_unlocked_desc">ปลดล็อกฟีเจอร์ไลฟ์ของ Pro ด้านบนแล้ว</string>
+    <!-- 早期用戶買完：表上只有浮水印，直接說去哪裡關 -->
+    <string name="live_pro_unlocked_desc_early">ตอนนี้ปิดลายน้ำได้แล้วที่ส่วน ลายน้ำ ในแท็บ ฉาก ของแผงไลฟ์</string>
+
+    <!--
+      設定頁 Pro 入口的副標，給設定頁換掉 settings_row_pro_subtitle（那一句列的是 17 D10 起已經免費的功能）。
+      設定頁由另一批維護，這裡只先備好字串。
+    -->
+    <string name="live_pro_settings_subtitle">กล้อง · แนวตั้ง · สองแพลตฟอร์ม · ไม่มีลายน้ำ</string>
+    <string name="live_pro_settings_subtitle_early">ปิดลายน้ำที่มุม</string>
+
+</resources>

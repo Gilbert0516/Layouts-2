@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rp_connect_wait_estimate">Zwykle trwa to 20–40 sekund</string>
+    <string name="rp_connect_wait_details_show">Pokaż szczegóły</string>
+    <string name="rp_connect_wait_details_hide">Ukryj szczegóły</string>
+    <string name="rp_connect_wait_details_empty">Na razie nic nie zapisano.</string>
+    <string name="rp_connect_wait_tip_label">Wskazówka</string>
+    <string name="rp_connect_wait_tip_setup_once">To ustawiasz tylko raz. Potem wystarczy nacisnąć „Graj” na ekranie głównym.</string>
+    <string name="rp_connect_wait_tip_psn_wait">Większość tego czekania to PlayStation Network przekazujący żądanie do Twojej konsoli. Nic się nie zawiesiło.</string>
+    <string name="rp_connect_wait_tip_same_wifi">W tej samej sieci Wi-Fi co konsola „Graj” łączy się w kilka sekund.</string>
+    <string name="rp_connect_wait_tip_wake_settings">Aby budzić konsolę poza domem, włącz w jej ustawieniach oszczędzania energii opcje „Pozostań połączony z internetem” i „Włącz uruchamianie konsoli z sieci”.</string>
+    <string name="rp_connect_wait_tip_5ghz">Najpłynniejszy obraz daje Wi-Fi 5 GHz w telefonie i kabel w konsoli.</string>
+    <string name="rp_connect_wait_tip_mobile_data">Dane komórkowe też działają, zużywając około 2 do 6 GB na godzinę. W „Ustawienia → Dane komórkowe” możesz obniżyć strumień do 720p.</string>
+</resources>

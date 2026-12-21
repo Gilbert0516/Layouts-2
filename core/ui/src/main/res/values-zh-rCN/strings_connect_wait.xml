@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rp_connect_wait_estimate">通常需要 20–40 秒</string>
+    <string name="rp_connect_wait_details_show">显示详细信息</string>
+    <string name="rp_connect_wait_details_hide">隐藏详细信息</string>
+    <string name="rp_connect_wait_details_empty">暂时还没有记录。</string>
+    <string name="rp_connect_wait_tip_label">小提示</string>
+    <string name="rp_connect_wait_tip_setup_once">这一步只需设置一次，以后在首页点“Play”就行。</string>
+    <string name="rp_connect_wait_tip_psn_wait">这段等待大多是 PlayStation Network 在把请求转给主机，并没有卡住。</string>
+    <string name="rp_connect_wait_tip_same_wifi">和主机连同一个 Wi-Fi 时，点“Play”几秒内就能连上。</string>
+    <string name="rp_connect_wait_tip_wake_settings">想在外面唤醒主机，请在主机的节能设置里打开“保持连接互联网”和“可从网络启动主机”。</string>
+    <string name="rp_connect_wait_tip_5ghz">手机连 5 GHz Wi-Fi、主机插网线，画面最流畅。</string>
+    <string name="rp_connect_wait_tip_mobile_data">移动数据也能用，每小时大约 2 到 6 GB。在“设置 → 移动数据”里可以让串流降到 720p。</string>
+</resources>

@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 控制器頁 -->
+    <string name="controller_title">คอนโทรลเลอร์</string>
+    <string name="controller_menu">เมนู</string>
+    <string name="controller_hold_to_exit">กดค้างเพื่อออก</string>
+    <string name="controller_hud_battery">แบตเตอรี่ %1$d%%</string>
+    <string name="controller_close_menu">ปิด</string>
+    <string name="controller_exit">ออก</string>
+    <string name="controller_open_doctor">ตัวตรวจสอบการเชื่อมต่อ</string>
+    <string name="controller_ok">ตกลง</string>
+    <string name="controller_cancel">ยกเลิก</string>
+    <string name="controller_retry">ลองใหม่</string>
+    <string name="controller_unlock">ปลดล็อก</string>
+
+    <string name="controller_phase_loading">กำลังโหลด</string>
+    <string name="controller_phase_connecting">กำลังเชื่อมต่อ</string>
+    <string name="controller_phase_waking">ปลุกครั้งที่ %1$d</string>
+    <string name="controller_phase_connected">เชื่อมต่อแล้ว</string>
+    <string name="controller_phase_ended">สิ้นสุดแล้ว</string>
+    <string name="controller_phase_failed">ล้มเหลว</string>
+
+    <string name="controller_section_layout">ผังปุ่ม</string>
+    <string name="controller_remote_layout">ผังปุ่มรีโมต</string>
+    <string name="controller_remote_layout_subtitle">ปุ่มใหญ่สำหรับแอปดูสื่อ</string>
+    <string name="controller_layout_current">ที่ใช้อยู่</string>
+    <string name="controller_layout_remote_note">กำลังใช้ผังปุ่มรีโมต ปิดเพื่อเลือกผังปุ่มอื่น</string>
+    <string name="controller_edit_layout">แก้ไขผังปุ่ม</string>
+
+    <string name="controller_section_input">อินพุต</string>
+    <string name="controller_gyro">การตรวจจับการเคลื่อนไหว</string>
+    <string name="controller_gyro_subtitle">ส่งค่าไจโรสโคปและมาตรวัดความเร่ง</string>
+    <string name="controller_haptics">การสั่นเมื่อกดปุ่ม</string>
+    <string name="controller_mic">ไมโครโฟน</string>
+    <string name="controller_mic_muted">ปิดเสียง</string>
+    <string name="controller_mic_live">กำลังส่งเสียง</string>
+
+    <string name="controller_section_actions">การกระทำ</string>
+    <string name="controller_wake">ปลุกเครื่องเกม</string>
+    <string name="controller_sleep">ให้เครื่องเกมเข้าโหมดพัก</string>
+    <string name="controller_home">หน้าหลักของเครื่องเกม</string>
+    <string name="controller_lock">ล็อกหน้าจอ</string>
+    <string name="controller_lock_subtitle">ไม่รับการสัมผัสจนกว่าจะปลดล็อก</string>
+    <string name="controller_switch_stream">สลับไปโหมดสตรีม</string>
+
+    <string name="controller_notice_wake_sent">ส่งแพ็กเก็ตปลุกแล้ว รอเครื่องเกมสักครู่</string>
+    <string name="controller_notice_wake_failed">ส่งแพ็กเก็ตปลุกไม่สำเร็จ</string>
+    <string name="controller_notice_sleep_sent">ส่งคำสั่งให้เข้าโหมดพักแล้ว</string>
+
+    <string name="controller_login_pin_title">PIN เข้าสู่ระบบ</string>
+    <string name="controller_login_pin_hint">ป้อน PIN ที่แสดงบนเครื่องเกม</string>
+    <string name="controller_login_pin_incorrect">PIN ไม่ถูกต้อง ลองอีกครั้ง</string>
+
+    <string name="controller_ended_title">เซสชันสิ้นสุดแล้ว</string>
+    <string name="controller_failed_title">เริ่มไม่ได้</string>
+    <string name="controller_error_not_found">ไม่มีเครื่องเกมนี้บันทึกไว้แล้ว</string>
+    <string name="controller_error_needs_repair">คีย์การจับคู่หายไปหลังการกู้คืนข้อมูล จับคู่เครื่องเกมอีกครั้ง</string>
+    <string name="controller_error_no_address">ยังไม่ทราบที่อยู่ของเครื่องเกมนี้ ค้นหาก่อน</string>
+    <string name="controller_error_start_failed">เริ่มเซสชันไม่สำเร็จ</string>
+
+    <string name="controller_quit_stopped">หยุดแล้ว</string>
+    <string name="controller_quit_refused">เครื่องเกมปฏิเสธการเชื่อมต่อ</string>
+    <string name="controller_quit_in_use">Remote Play บนเครื่องเกมถูกใช้งานอยู่แล้ว</string>
+    <string name="controller_quit_crash">เครื่องเกมจบเซสชันโดยไม่คาดคิด</string>
+    <string name="controller_quit_version">ยังไม่รองรับเวอร์ชันระบบของเครื่องเกมนี้ โปรดรออัปเดตแอป</string>
+    <string name="controller_quit_unreachable">เชื่อมต่อกับเครื่องเกมไม่ได้</string>
+    <string name="controller_quit_disconnected">เครื่องเกมตัดการเชื่อมต่อ</string>
+    <string name="controller_quit_shutdown">เครื่องเกมปิดเครื่องแล้ว</string>
+    <string name="controller_quit_regist_failed">เครื่องเกมเข้าสู่ระบบบัญชีของคุณไม่ได้ ตรวจสอบว่าเครื่องเกมเข้าสู่ระบบอยู่ เปิด Remote Play ไว้ และแอปใช้บัญชีเดียวกัน</string>
+    <string name="controller_quit_remote_play_off">การเล่นระยะไกลถูกปิดไว้ที่เครื่องเกม ที่เครื่องเกม ไปที่ การตั้งค่า → ระบบ → การเล่นระยะไกล แล้วเปิด เปิดใช้การเล่นระยะไกล จากนั้นลองอีกครั้ง</string>
+    <string name="controller_quit_unknown">ไม่ทราบสาเหตุ</string>
+
+    <!-- 佈局編輯器 -->
+    <string name="editor_section_control">ปุ่มที่เลือก</string>
+    <string name="editor_select_hint">แตะที่ปุ่มเพื่อเลือก ลากเพื่อย้าย</string>
+    <string name="editor_size">ขนาด</string>
+    <string name="editor_opacity">ความทึบ</string>
+    <string name="editor_hide">ซ่อนปุ่มนี้</string>
+    <string name="editor_show">แสดงปุ่มนี้</string>
+    <string name="editor_section_layout">ผังปุ่ม</string>
+    <string name="editor_presets">ผังสำเร็จรูป</string>
+    <string name="editor_presets_text">แทนที่ผังปุ่มปัจจุบันด้วยผังสำเร็จรูป</string>
+    <string name="editor_export">ส่งออก JSON</string>
+    <string name="editor_export_subtitle">คัดลอกผังปุ่มไปยังคลิปบอร์ด</string>
+    <string name="editor_import">นำเข้า JSON</string>
+    <string name="editor_import_subtitle">อ่านผังปุ่มจากคลิปบอร์ด</string>
+    <string name="editor_close">ปิด</string>
+    <string name="editor_save">บันทึก</string>
+    <string name="editor_unsaved">มีการเปลี่ยนแปลงที่ยังไม่บันทึก</string>
+    <string name="editor_saved">บันทึกผังปุ่มแล้ว</string>
+    <string name="editor_import_failed">คลิปบอร์ดไม่มีผังปุ่มที่ใช้ได้</string>
+    <string name="editor_imported">นำเข้าผังปุ่มแล้ว บันทึกเพื่อเก็บไว้</string>
+    <string name="editor_exported">คัดลอกผังปุ่มไปยังคลิปบอร์ดแล้ว</string>
+    <string name="editor_panel_expand">แสดงแผงแก้ไข</string>
+    <string name="editor_panel_collapse">ซ่อนแผงแก้ไข</string>
+    <string name="editor_panel_swap_side">ย้ายแผงไปอีกด้าน</string>
+
+    <!-- 佈局清單頁（19 B2c） -->
+    <string name="layouts_title">ผังปุ่ม</string>
+    <string name="layouts_hint">แตะผังปุ่มเพื่อแก้ไข การแก้ไขผังในตัวจะบันทึกการเปลี่ยนแปลงเป็นสำเนา</string>
+    <string name="layouts_tab_landscape">แนวนอน</string>
+    <string name="layouts_tab_portrait">แนวตั้ง</string>
+    <string name="layouts_builtin_tag">ในตัว</string>
+    <string name="layouts_rename">เปลี่ยนชื่อ</string>
+    <string name="layouts_rename_title">เปลี่ยนชื่อผังปุ่ม</string>
+    <string name="layouts_rename_hint">ชื่อนี้จะแสดงในเมนูผังปุ่มบนหน้าจอแป้นควบคุม</string>
+    <string name="layouts_rename_label">ชื่อ</string>
+    <string name="layouts_delete">ลบ</string>
+    <string name="layouts_delete_title">ลบผังปุ่มนี้ไหม</string>
+    <string name="layouts_delete_text">“%1$s” จะถูกลบ และย้อนกลับไม่ได้</string>
+    <string name="controller_section_gamepad">คอนโทรลเลอร์จริง</string>
+    <string name="controller_gamepad_none">ไม่มีคอนโทรลเลอร์เชื่อมต่ออยู่ คอนโทรลเลอร์บลูทูธและ USB จะถูกส่งต่อให้อัตโนมัติ</string>
+    <string name="controller_gamepad_active">กำลังใช้ %1$s เปิดเมนูเพื่อแสดงแป้นบนหน้าจอ</string>
+    <string name="controller_virtual_pad">แป้นบนหน้าจอ</string>
+    <string name="controller_virtual_pad_subtitle">อัตโนมัติ จะแสดงแป้นบนหน้าจอในหน้านี้ตามปกติ และซ่อนเฉพาะตอนสตรีมขณะมีคอนโทรลเลอร์เชื่อมต่ออยู่ ส่วน แสดงเสมอ จะแสดงทั้งสองหน้า</string>
+    <string name="controller_pad_auto">อัตโนมัติ</string>
+    <string name="controller_pad_always">แสดงเสมอ</string>
+    <string name="controller_pad_hidden">ซ่อน</string>
+    <string name="controller_gamepad_connected_hint">เชื่อมต่อ %1$s แล้ว หากต้องการดูเกมบนมือถือเครื่องนี้ ให้สลับไปโหมดสตรีม</string>
+    <string name="controller_pad_alpha">ความทึบของแป้นบนหน้าจอ</string>
+    <string name="controller_confirm_end_title">จบการเชื่อมต่อไหม</string>
+    <string name="controller_confirm_end_text">การเชื่อมต่อกับเครื่องเกมจะถูกตัด</string>
+    <string name="controller_mic_off">ปิดอยู่ แตะเพื่อเปิด</string>
+    <string name="controller_notice_mic_denied">ไม่ได้รับสิทธิ์ใช้ไมโครโฟน</string>
+    <string name="controller_notice_mic_failed">เริ่มใช้ไมโครโฟนไม่สำเร็จ</string>
+    <string name="controller_notice_mic_not_connected">เชื่อมต่อกับเครื่องเกมก่อน</string>
+    <string name="controller_gamepad_mapping">การแมปปุ่ม</string>
+
+    <!-- 手柄映射頁 -->
+    <string name="mapping_title">การแมปปุ่ม</string>
+    <string name="mapping_back">ย้อนกลับ</string>
+    <string name="mapping_section_devices">คอนโทรลเลอร์</string>
+    <string name="mapping_selected">กำลังแก้ไข</string>
+    <string name="mapping_empty_title">ไม่มีคอนโทรลเลอร์เชื่อมต่ออยู่</string>
+    <string name="mapping_empty_description">เชื่อมต่อคอนโทรลเลอร์ผ่านบลูทูธหรือ USB แล้วกลับมาที่หน้านี้</string>
+    <string name="mapping_section_test">ทดสอบสด</string>
+    <string name="mapping_section_buttons">ปุ่ม</string>
+    <string name="mapping_unbound">ยังไม่ผูก</string>
+    <string name="mapping_clear">ล้าง</string>
+    <string name="mapping_section_combos">ปุ่มผสม</string>
+    <string name="mapping_combos_note">ปุ่มผสมเปลี่ยนไม่ได้ ถ้าต้องการใช้ PS ทัชแพด หรือ MIC ด้วยปุ่มเดียว ให้แมปไว้ที่หมวด ปุ่ม ด้านบน</string>
+    <string name="mapping_section_axes">อนาล็อก</string>
+    <string name="mapping_invert">กลับทิศ</string>
+    <string name="mapping_reset">รีเซ็ต</string>
+    <string name="mapping_save">บันทึก</string>
+    <string name="mapping_cancel">ยกเลิก</string>
+    <string name="mapping_capture_title">ผูกปุ่ม %1$s</string>
+    <string name="mapping_capture_text">กดปุ่มบนคอนโทรลเลอร์</string>
+    <string name="mapping_saved">บันทึกการแมปสำหรับคอนโทรลเลอร์นี้แล้ว</string>
+    <string name="mapping_reset_done">รีเซ็ตเป็นการแมปเริ่มต้นแล้ว บันทึกเพื่อเก็บไว้</string>
+</resources>

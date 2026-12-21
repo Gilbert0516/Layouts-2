@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="connect_log_token_refreshed">帳號登入已更新</string>
+    <string name="connect_log_token_reused">帳號登入仍有效，直接沿用</string>
+    <string name="connect_log_nat_ok">網路類型可以直連</string>
+    <string name="connect_log_nat_strict">網路類型較嚴格，可能要多試一次</string>
+    <string name="connect_log_upnp_searching">正在詢問路由器有沒有 UPnP…</string>
+    <string name="connect_log_upnp_found">路由器支援 UPnP，已設好埠轉發</string>
+    <string name="connect_log_upnp_not_found">路由器沒有 UPnP，略過</string>
+    <string name="connect_log_upnp_skipped">這個網路之前確認過沒有 UPnP，略過</string>
+    <string name="connect_log_public_address">對外位址：%1$s</string>
+    <string name="connect_log_public_address_found">已找到對外位址</string>
+    <string name="connect_log_session_created">已在 PlayStation Network 建立連線階段</string>
+    <string name="connect_log_console_notified">已請 PlayStation Network 通知主機</string>
+    <string name="connect_log_waiting_console">正在等主機回應…</string>
+    <string name="connect_log_console_answered_from">主機從 %1$s 回應了</string>
+    <string name="connect_log_console_answered">主機回應了</string>
+    <string name="connect_log_connected">直連已打通</string>
+    <string name="connect_log_retrying">第一次沒打通，換個方式再試一次</string>
+    <string name="connect_log_registering">正在向主機註冊這支手機…</string>
+    <string name="connect_log_registered_with">已向 %1$s 完成註冊</string>
+    <string name="connect_log_registered">已向主機完成註冊</string>
+    <string name="connect_log_failed">這一輪沒有連上</string>
+</resources>

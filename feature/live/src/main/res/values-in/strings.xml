@@ -1,0 +1,539 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  直播助手的畫面字串（docs/28 §4）。英文定稿，19 語等功能做完一次補（docs/28 §15.2）。
+  功能名稱還沒拍板（docs/28 §14 #1）：名稱只寫在 live_feature_name 與 live_capture_mode_name，
+  其他句子需要名稱時用佔位符帶進來，改名只動這兩條。
+  key 前綴避開平台代理的 live_platform_* 與 live_error_*（core-live 的 strings_live_platforms.xml）。
+-->
+<resources>
+    <!-- 名稱（暫定，集中在這兩條） -->
+    <string name="live_feature_name">Siaran Langsung</string>
+    <string name="live_capture_mode_name">Mode Live</string>
+
+    <!-- 通用動作 -->
+    <string name="live_action_go_live">Mulai live</string>
+    <string name="live_action_start_recording">Mulai merekam</string>
+    <string name="live_action_next">Lanjut</string>
+    <string name="live_action_back">Kembali</string>
+    <string name="live_action_close">Tutup</string>
+    <string name="live_action_cancel">Batal</string>
+    <string name="live_action_change">Ubah</string>
+    <string name="live_action_save">Simpan</string>
+    <string name="live_action_delete">Hapus</string>
+    <string name="live_action_open">Buka</string>
+    <string name="live_action_share">Bagikan</string>
+    <string name="live_action_paste">Tempel</string>
+    <string name="live_action_use_it">Pakai</string>
+    <string name="live_action_no_thanks">Tidak, terima kasih</string>
+    <string name="live_action_see_pro">Lihat Pro</string>
+    <string name="live_action_open_settings">Buka setelan</string>
+    <string name="live_step_back_cd">Langkah sebelumnya</string>
+    <string name="live_state_on">Aktif</string>
+    <string name="live_state_off">Nonaktif</string>
+
+    <!-- 第 0 步：怎麼玩 -->
+    <string name="live_mode_title">Anda mau main di mana?</string>
+    <string name="live_mode_body">Pilih yang mana pun, Anda tetap live. Ketuk tempat Anda akan bermain; bisa diganti nanti.</string>
+    <string name="live_mode_phone_title">Di ponsel ini</string>
+    <string name="live_mode_phone_body">Main di ponsel seperti biasa. Siaran berjalan bersamaan, dan panel live muncul dari kanan.</string>
+    <string name="live_mode_tv_title">Di TV</string>
+    <string name="live_mode_tv_body">Lihat TV dan main dengan kontroler yang tersambung ke ponsel ini. Ponsel diletakkan di sampingnya dan hanya mengurus siaran, seperti capture card.</string>
+
+    <!-- 第 1 步：選平台 -->
+    <string name="live_pick_title">Mau live di mana?</string>
+    <string name="live_pick_saved">Tersimpan</string>
+    <string name="live_pick_group_one_click">Populer</string>
+    <string name="live_pick_group_template">Platform lainnya</string>
+    <string name="live_pick_group_relay">Layanan multistream</string>
+    <string name="live_pick_group_custom">Yang lain</string>
+    <string name="live_pick_requirement_tag">Ada syarat</string>
+    <!-- 一鍵登入的平台格子上的小標：不用貼金鑰 -->
+    <string name="live_pick_one_tap_tag">Cukup masuk akun</string>
+    <string name="live_pick_requirement_cd">%1$s, ada syarat akun</string>
+    <string name="live_pick_record_only_title">Rekam saja, tanpa live</string>
+    <string name="live_pick_record_only_body">Menyimpan video di ponsel ini.</string>
+    <string name="live_pick_saved_edit">Ubah</string>
+    <string name="live_pick_loading">Memuat platform…</string>
+    <string name="live_pick_configured_tag">Sudah diatur</string>
+    <string name="live_pick_missing_note">Platform Anda tidak ada? Douyin dan Kuaishou tidak memberi stream key untuk akun pribadi, jadi tidak ada aplikasi pihak ketiga yang bisa live di sana. Platform lain yang memberi Anda server RTMP dan key bisa dipakai lewat “Server kustom”.</string>
+    <!-- 目錄裡 custom 那一格的名稱（目錄的 name 是英文寫死的，這格要翻） -->
+    <string name="live_custom_platform_name">Server kustom</string>
+
+    <!-- 第 2 步：位址與金鑰 -->
+    <string name="live_key_title">Hubungkan %1$s</string>
+    <string name="live_key_requirement_label">Perlu diketahui sebelum live</string>
+    <string name="live_key_guide_label">Cara menemukan stream key</string>
+    <string name="live_key_guide_show">Lihat langkahnya</string>
+    <string name="live_key_guide_hide">Sembunyikan langkah</string>
+    <string name="live_key_open_page">Buka halaman %1$s</string>
+    <string name="live_key_url_label">URL server</string>
+    <string name="live_key_url_hint">rtmp://…</string>
+    <string name="live_key_url_fixed">Sudah diisi. Ganti hanya jika platform memberi alamat yang berbeda.</string>
+    <string name="live_key_key_label">Stream key</string>
+    <string name="live_key_key_hint">Tempel stream key Anda</string>
+    <string name="live_key_key_saved_hint">Tersimpan. Biarkan kosong untuk tetap memakainya.</string>
+    <string name="live_key_show_cd">Tampilkan stream key</string>
+    <string name="live_key_hide_cd">Sembunyikan stream key</string>
+    <string name="live_key_clipboard_offer">Isi papan klip Anda sepertinya alamat siaran atau stream key. Pakai?</string>
+    <string name="live_key_paste_none">Tidak ada isi papan klip yang mirip alamat siaran atau stream key.</string>
+    <string name="live_key_private">Key disimpan terenkripsi di ponsel ini. Siapa pun yang memegangnya bisa live di channel Anda, jadi jangan dibagikan.</string>
+    <string name="live_key_err_url_empty">Masukkan URL server.</string>
+    <string name="live_key_err_url_not_rtmp">Alamatnya harus diawali rtmp:// atau rtmps://.</string>
+    <string name="live_key_err_url_needs_rtmps">%1$s hanya menerima alamat yang diawali rtmps://.</string>
+    <string name="live_key_err_url_spaces">Hapus spasi dari alamatnya.</string>
+    <string name="live_key_err_key">Tempel stream key. Key tidak boleh berisi spasi.</string>
+    <string name="live_key_save_failed">Tidak bisa menyimpan. Coba lagi.</string>
+    <!-- 每場換金鑰的平台（TikTok、Instagram、B站、斗鱼） -->
+    <string name="live_key_fresh_note">%1$s memberi stream key baru setiap kali Anda live. Tempel key untuk siaran ini.</string>
+    <string name="live_key_add_another">Tambah akun lain saja</string>
+
+    <string name="live_key_note_label_account">Akun</string>
+    <string name="live_key_note_label_access">Cara dapat key</string>
+    <string name="live_key_note_label_life">Masa berlaku</string>
+    <string name="live_key_note_label_cap">Batas kualitas</string>
+    <string name="live_key_note_access_app">Anda bisa mendapatkannya di aplikasi %1$s.</string>
+    <string name="live_key_note_access_browser">Buka halamannya di browser untuk mendapatkannya. Kalau tampilannya berantakan di ponsel, ganti ke versi desktop.</string>
+    <string name="live_key_note_access_computer">Halaman key dibuat untuk komputer. Ambil key di komputer, lalu kirim ke sini lewat “Pindai QR” di bawah.</string>
+    <string name="live_key_note_access_computer_paste">Halaman key dibuat untuk komputer. Ambil key di komputer, kirim ke ponsel ini, lalu tempel di sini.</string>
+    <string name="live_key_note_life_long">Key-nya tidak berubah. Simpan sekali, lalu Anda tidak perlu menempelnya lagi.</string>
+    <string name="live_key_note_life_each">Anda perlu key baru setiap kali live.</string>
+    <string name="live_key_note_life_opt_in">Secara default, key berganti setiap siaran. Aktifkan key permanen di %1$s supaya tidak perlu menempelnya setiap kali.</string>
+    <string name="live_key_note_life_opt_in_saved">%1$s memberi key baru setiap siaran, kecuali Anda mengaktifkan key permanennya. Aktifkan supaya key yang Anda simpan di sini tetap berfungsi.</string>
+    <plurals name="live_key_note_life_window_minutes">
+        <item quantity="other">Anda perlu key baru setiap kali live, dan setelah mendapatkannya Anda punya waktu %1$d menit untuk mulai.</item>
+    </plurals>
+    <plurals name="live_key_note_life_window_hours">
+        <item quantity="other">Anda perlu key baru setiap kali live, dan setelah mendapatkannya Anda punya waktu %1$d jam untuk mulai.</item>
+    </plurals>
+    <string name="live_key_note_cap">Hingga %1$s, %2$d kbps</string>
+    <plurals name="live_key_go_live_within_minutes">
+        <item quantity="other">Mulai live dalam %1$d menit, atau key ini tidak berlaku lagi.</item>
+    </plurals>
+    <plurals name="live_key_go_live_within_hours">
+        <item quantity="other">Mulai live dalam %1$d jam, atau key ini tidak berlaku lagi.</item>
+    </plurals>
+
+    <string name="live_key_scan">Pindai QR</string>
+    <string name="live_key_computer_scan_note">Di komputer, buka dapplebyte.com/key dan tempel server serta key di sana, lalu pindai QR di layar dengan “Pindai QR” di sini. Key hanya dipakai di browser komputer Anda untuk membuat QR. Key tidak pernah diunggah.</string>
+    <string name="live_key_scan_unavailable">Pemindai belum siap. Coba lagi sebentar lagi, atau langsung tempel saja.</string>
+    <string name="live_key_scan_unrecognized">Kode QR itu bukan alamat siaran atau stream key.</string>
+
+    <!-- 第 3 步：開播前檢查 -->
+    <string name="live_check_title">Siap live</string>
+    <string name="live_check_title_record">Siap merekam</string>
+    <string name="live_check_running">Memeriksa koneksi Anda…</string>
+    <string name="live_check_destination">Live ke %1$s</string>
+    <string name="live_check_record_only">Hanya merekam di ponsel ini</string>
+    <string name="live_check_uplink">Kecepatan unggah: sekitar %1$s Mbps</string>
+    <string name="live_check_uplink_unknown">Kecepatan unggah tidak bisa diukur. Kami akan menyesuaikan selama siaran.</string>
+    <string name="live_check_quality_label">Kualitas</string>
+    <string name="live_check_quality_recommended">Disarankan untuk koneksi Anda: %1$s</string>
+    <string name="live_check_quality_use_recommended">Pakai yang disarankan</string>
+    <string name="live_check_orientation_label">Bentuk</string>
+    <string name="live_check_landscape">Lanskap</string>
+    <string name="live_check_portrait">Potret 9:16</string>
+    <string name="live_scene_settings_label">Tampilan siaran</string>
+    <string name="live_scene_settings_hint">Tata letak, kamera, dan watermark. Anda juga bisa mengubahnya di tab Adegan saat live.</string>
+    <string name="live_scene_settings_open">Atur</string>
+    <string name="live_scene_settings_close">Tutup</string>
+    <string name="live_scene_orientation_hint">Siaran lanskap dan potret masing-masing menyimpan posisi kamera sendiri. Pilih yang ingin Anda atur.</string>
+    <string name="live_check_record_title">Simpan juga video di ponsel ini</string>
+    <string name="live_check_record_subtitle">Masuk ke folder Movies.</string>
+    <string name="live_check_warnings_label">Perhatian</string>
+    <string name="live_check_capture_on">%1$s aktif: ponsel menjadi ruang kendali siaran. Main di TV.</string>
+    <string name="live_check_probe_label">Tes koneksi</string>
+    <string name="live_check_probe_running">Menguji koneksi…</string>
+    <string name="live_check_probe_reachable">Server bisa dijangkau</string>
+    <string name="live_check_probe_reachable_note">Key baru bisa dicek saat Anda live.</string>
+    <string name="live_check_probe_key_ok">Server bisa dijangkau, key berfungsi</string>
+    <string name="live_check_probe_failed">Tidak bisa terhubung ke server.</string>
+    <string name="live_check_probe_fix">Perbaiki</string>
+    <string name="live_check_probe_retry">Tes lagi</string>
+    <string name="live_check_probe_named">%1$s: %2$s</string>
+    <string name="live_warn_not_charging">Pasang charger. Live menguras baterai dengan cepat.</string>
+    <string name="live_warn_on_cellular">Anda memakai data seluler. Live mengunggah banyak data, jadi Wi-Fi lebih aman.</string>
+    <string name="live_warn_already_hot">Ponsel sudah hangat. Lepas casingnya atau letakkan di tempat terbuka; kami akan menurunkan kualitas jika ponsel jadi panas.</string>
+    <string name="live_warn_low_battery">Baterai lemah. Pasang charger sebelum mulai.</string>
+    <string name="live_warn_uplink_too_low">Unggahan Anda lambat untuk kualitas ini. Pilih yang lebih rendah, atau mendekat ke router.</string>
+    <string name="live_warn_remote">Anda tersambung ke konsol lewat internet. Gambar dan penundaannya akan lebih buruk daripada di rumah.</string>
+
+    <!-- 第 1 步：從第 3 步「再加一個平台」走進來時的標題 -->
+    <string name="live_pick_title_second">Tambah platform kedua</string>
+    <string name="live_pick_title_dual_vertical">Versi vertikal dikirim ke mana?</string>
+    <string name="live_pick_title_dual_landscape">Versi lanskap dikirim ke mana?</string>
+    <!-- 一鍵目的地的帳號被登出了 -->
+    <string name="live_pick_saved_signin_needed">Masuk lagi</string>
+
+    <!-- 第 2 步：一鍵登入（docs/28 §6.2）；%1$s 是平台名 -->
+    <string name="live_login_body">Tidak perlu menyalin stream key. Masuk sekali dan sisanya kami siapkan.</string>
+    <string name="live_login_with">Masuk dengan %1$s</string>
+    <string name="live_login_continue_as">Lanjut sebagai %1$s</string>
+    <string name="live_login_other_account">Pakai akun lain</string>
+    <string name="live_login_use_key">Pakai stream key saja</string>
+    <string name="live_login_use_login">Masuk dengan %1$s saja</string>
+    <string name="live_login_starting">Membuka %1$s…</string>
+    <string name="live_login_signing_in">Sedang masuk…</string>
+    <string name="live_login_code_title">Setujui di %1$s</string>
+    <!-- %2$s 是不含 https:// 的網址，例如 twitch.tv/activate -->
+    <string name="live_login_code_body">Kami sudah membuka %1$s untuk Anda. Pastikan kode ini yang tampil, lalu ketuk Authorize. Pakai perangkat lain? Buka %2$s dan masukkan kodenya.</string>
+    <!-- 讀給 TalkBack：碼一個字一個字念，%1$s 是用空格隔開的碼 -->
+    <string name="live_login_code_cd">Kode masuk: %1$s</string>
+    <string name="live_login_copy_code">Salin kode</string>
+    <string name="live_login_code_copied">Tersalin</string>
+    <string name="live_login_open_page">Buka %1$s</string>
+    <!-- %1$s 是剩餘時間，例如 9:52 -->
+    <string name="live_login_expires">Kode kedaluwarsa dalam %1$s</string>
+    <string name="live_login_browser_waiting">Selesaikan proses masuk ke %1$s, lalu kembali ke sini.</string>
+    <string name="live_login_browser_reopen">Buka lagi halaman masuk</string>
+    <string name="live_login_cancelled">Proses masuk dibatalkan atau kodenya kedaluwarsa. Coba lagi.</string>
+    <string name="live_login_failed">Tidak bisa masuk. Periksa koneksi internet Anda lalu coba lagi.</string>
+    <string name="live_login_unavailable">Masuk akun sedang tidak tersedia. Pakai stream key saja.</string>
+    <string name="live_login_not_eligible_title">Akun ini belum bisa live</string>
+    <string name="live_login_not_eligible_generic">%1$s belum mengizinkan akun ini live. Periksa setelan akun Anda di %1$s, lalu masuk lagi.</string>
+    <string name="live_login_try_again">Masuk lagi</string>
+    <string name="live_login_relogin_note">Anda sudah keluar dari %1$s. Masuk lagi supaya bisa terus live di sana.</string>
+
+    <!-- 第 3 步：標題與分類（只對一鍵平台） -->
+    <string name="live_broadcast_section">Judul dan kategori</string>
+    <string name="live_broadcast_loading">Memuat judul saat ini…</string>
+    <string name="live_category_label">Kategori</string>
+    <string name="live_category_hint">Cari game</string>
+    <!-- %1$s 是平台上現在的分類（遊戲名） -->
+    <string name="live_category_current">Kategori: %1$s</string>
+    <string name="live_category_undo">Urungkan</string>
+    <string name="live_category_searching">Mencari…</string>
+    <string name="live_category_none">Tidak ada yang cocok. Coba nama yang lebih pendek.</string>
+    <string name="live_broadcast_update">Perbarui</string>
+    <string name="live_broadcast_updated">Diperbarui</string>
+    <string name="live_broadcast_update_failed">Tidak bisa memperbarui. Coba lagi sebentar lagi.</string>
+    <string name="live_broadcast_failed">Judul siaran tidak bisa diperbarui. Anda tetap live; ubah judulnya dari tab Status.</string>
+    <!-- 開播鍵按下後、正在存金鑰與送標題 -->
+    <string name="live_check_going_live">Bersiap…</string>
+
+    <!-- 第 3 步：同播與雙格式（Pro） -->
+    <string name="live_extra_section">Live juga ke</string>
+    <string name="live_extra_locked">Live ke platform kedua</string>
+    <string name="live_extra_hint">Gambar yang sama dikirim ke dua platform sekaligus.</string>
+    <string name="live_extra_setup_new">Siapkan platform lain</string>
+    <!-- %1$s 是目的地名稱 -->
+    <string name="live_dual_vertical_to">Kirim juga versi vertikal ke %1$s</string>
+    <string name="live_dual_landscape_to">Kirim juga versi lanskap ke %1$s</string>
+    <string name="live_dual_locked_vertical">Kirim juga versi vertikal</string>
+    <string name="live_dual_locked_landscape">Kirim juga versi lanskap</string>
+    <string name="live_dual_setup_vertical">Siapkan platform untuk versi vertikal</string>
+    <string name="live_dual_setup_landscape">Siapkan platform untuk versi lanskap</string>
+    <string name="live_dual_hint">Ini mengenkode gambar kedua, jadi ponsel bekerja lebih berat dan lebih hangat.</string>
+    <string name="live_kick_simulcast_note">Kick Partner: live ke platform lain secara bersamaan bisa menurunkan bagi hasil Anda di Kick. Periksa aturan Kick dulu.</string>
+    <plurals name="live_warn_uplink_multi">
+        <item quantity="other">Unggahan Anda mungkin tidak cukup untuk %1$d siaran sekaligus. Kurangi satu platform atau pilih kualitas yang lebih rendah.</item>
+    </plurals>
+
+    <!-- 第 3 步：進階 -->
+    <string name="live_advanced_label">Lanjutan</string>
+    <string name="live_advanced_show">Tampilkan</string>
+    <string name="live_bitrate_manual">Atur bitrate sendiri</string>
+    <string name="live_bitrate_label">Bitrate (kbps)</string>
+    <!-- %1$s 平台名、%2$d 上限 -->
+    <string name="live_bitrate_limit">%1$s menerima hingga %2$d kbps.</string>
+    <string name="live_bitrate_limit_generic">Hingga %1$d kbps.</string>
+    <string name="live_bitrate_err">Masukkan angka dari %1$d sampai %2$d.</string>
+
+    <!-- 首頁 -->
+    <string name="live_home_confirm_title">Live lagi?</string>
+    <string name="live_home_confirm_body">Sama seperti terakhir kali: %1$s.</string>
+    <string name="live_home_title_label">Judul siaran</string>
+    <string name="live_home_title_hint">Biarkan kosong untuk memakai judul saat ini</string>
+    <string name="live_list_separator">,</string>
+    <string name="live_home_fresh_key_label">Stream key %1$s</string>
+    <string name="live_home_fresh_key_note">Platform ini mengganti key setiap siaran. Tempel key siaran ini untuk mulai live.</string>
+    <string name="live_home_server_current">Server: %1$s</string>
+    <string name="live_home_server_changed">Server diganti ke %1$s</string>
+    <string name="live_home_server_invalid">Alamat server itu tidak cocok untuk platform ini. Tempel alamat yang diberikan platform.</string>
+    <string name="live_home_card_title">Siarkan konsol Anda secara live</string>
+    <string name="live_home_card_body">Kirim gameplay Anda ke Twitch, YouTube, Kick, dan lainnya. Tanpa PC atau capture card.</string>
+    <string name="live_home_card_last">Terakhir kali: %1$s</string>
+    <string name="live_home_card_host">Konsol: %1$s</string>
+    <!-- 還沒有主機時從首頁進開播精靈，最後一步改成去設定主機（docs/38 B5） -->
+    <string name="live_setup_no_host_note">Platform dan stream key Anda sudah disimpan. Selanjutnya, siapkan PS5 atau PS4 Anda, lalu ketuk Mulai live di layar beranda.</string>
+    <string name="live_setup_no_host_action">Siapkan konsol</string>
+
+    <!-- 目的地管理 -->
+    <string name="live_dest_title">Tujuan siaran</string>
+    <string name="live_dest_empty_title">Belum ada tujuan siaran</string>
+    <string name="live_dest_empty_body">Tambahkan di bawah, atau siapkan saat Anda live berikutnya.</string>
+    <string name="live_dest_add">Tambah tujuan siaran</string>
+    <string name="live_dest_add_title">Tujuan siaran baru</string>
+    <string name="live_dest_key_saved">Key tersimpan</string>
+    <string name="live_dest_key_missing">Belum ada key</string>
+    <string name="live_dest_rename">Ganti nama</string>
+    <string name="live_dest_change_key">Ganti key</string>
+    <string name="live_dest_rename_title">Ganti nama</string>
+    <string name="live_dest_name_label">Nama</string>
+    <string name="live_dest_key_title">Stream key baru untuk %1$s</string>
+    <string name="live_dest_delete_title">Hapus %1$s?</string>
+    <string name="live_dest_delete_body">Stream key yang tersimpan juga dihapus dari ponsel ini.</string>
+    <string name="live_dest_subtitle">%1$s · %2$s</string>
+    <string name="live_dest_accounts_section">Akun yang sudah masuk</string>
+    <string name="live_dest_section">Tujuan siaran</string>
+    <!-- %1$s 是平台名 -->
+    <string name="live_dest_account_subtitle">Akun %1$s</string>
+    <string name="live_dest_sign_out">Keluar</string>
+    <string name="live_dest_sign_out_title">Keluar dari %1$s?</string>
+    <string name="live_dest_sign_out_body">Tujuan siaran yang tersimpan untuk akun ini juga dihapus dari ponsel ini. Anda bisa masuk lagi kapan saja saat live.</string>
+    <string name="live_dest_signed_in">Sudah masuk</string>
+    <string name="live_dest_signed_out">Sudah keluar. Masuk lagi saat Anda live.</string>
+
+    <!-- 膠囊 -->
+    <string name="live_capsule_starting">Memulai…</string>
+    <string name="live_capsule_cd">Live selama %1$s. Buka panel live.</string>
+    <string name="live_capsule_starting_cd">Memulai siaran. Buka panel live.</string>
+    <string name="live_capsule_weak">Lemah</string>
+    <string name="live_capsule_down">Putus</string>
+    <plurals name="live_viewers_cd">
+        <item quantity="other">%1$d penonton</item>
+    </plurals>
+
+    <!-- 面板 -->
+    <string name="live_panel_close_cd">Tutup panel live</string>
+    <plurals name="live_panel_trial">
+        <item quantity="other">Uji coba Pro: sisa %1$d siaran</item>
+    </plurals>
+    <string name="live_panel_starting_title">Bersiap…</string>
+    <string name="live_panel_starting_body">Siaran dimulai begitu gambar game masuk.</string>
+    <string name="live_panel_ending">Mengakhiri siaran…</string>
+    <string name="live_quick_mic">Mik</string>
+    <string name="live_quick_camera">Kamera</string>
+    <string name="live_quick_privacy">Tutupi</string>
+    <string name="live_quick_brb">BRB</string>
+    <string name="live_quick_end">Akhiri</string>
+    <!-- 精彩回放：存最近 30 秒 -->
+    <string name="live_quick_clip">Klip</string>
+    <string name="live_clip_saving">Menyimpan 30 detik terakhir…</string>
+    <string name="live_clip_saved">Klip tersimpan</string>
+    <string name="live_clip_saved_folder">Klip tersimpan di folder Movies.</string>
+    <string name="live_clip_failed">Tidak bisa menyimpan klip. Putar ulang instan butuh siaran berjalan beberapa detik dulu.</string>
+    <string name="live_end_confirm_title">Akhiri siaran?</string>
+    <string name="live_end_confirm_body">Penonton akan melihat siaran berakhir.</string>
+    <string name="live_end_confirm_body_recording">Penonton akan melihat siaran berakhir. Rekaman Anda tetap disimpan.</string>
+    <string name="live_end_confirm_action">Akhiri siaran</string>
+    <string name="live_tab_status">Status</string>
+    <string name="live_tab_scene">Adegan</string>
+    <string name="live_tab_audio">Audio</string>
+    <string name="live_tab_chat">Chat</string>
+
+    <!-- 狀態分頁 -->
+    <string name="live_verdict_smooth">Semua aman. Siaran berjalan lancar.</string>
+    <string name="live_verdict_connecting">Menyambung ke platform…</string>
+    <string name="live_verdict_reconnecting">Koneksi terputus. Sedang menyambung ulang; rekaman tetap berjalan.</string>
+    <string name="live_verdict_some_failed">Satu tujuan siaran gagal. Yang lain masih live.</string>
+    <string name="live_verdict_only_recording">Siaran berhenti, tapi rekaman masih berjalan.</string>
+    <string name="live_verdict_host_away">Koneksi ke konsol hilang. Penonton melihat kartu Segera kembali selama kami menyambung ulang.</string>
+    <string name="live_verdict_network_bitrate">Unggahan sedang tersendat, jadi bitrate kami turunkan.</string>
+    <string name="live_verdict_network_fps">Unggahan masih tersendat, jadi kecepatan frame kami jadikan setengah.</string>
+    <string name="live_verdict_thermal_fps">Ponsel panas, jadi kecepatan frame kami jadikan setengah.</string>
+    <string name="live_verdict_thermal_camera_slow">Ponsel panas, jadi kamera berjalan di 15 fps.</string>
+    <string name="live_verdict_thermal_camera_off">Ponsel panas, jadi kamera kami matikan.</string>
+    <string name="live_verdict_thermal_second_off">Ponsel panas, jadi tata letak kedua kami hentikan.</string>
+    <string name="live_verdict_overheated">Ponsel sangat panas. Pertimbangkan untuk segera mengakhiri, atau lepas casingnya.</string>
+    <string name="live_verdict_quality_lowered">Kami memilih kualitas yang lebih rendah agar siaran tetap stabil.</string>
+    <string name="live_verdict_encoder_behind">Ponsel tidak bisa mengejar, jadi bebannya kami kurangi.</string>
+    <string name="live_status_not_live">Anda belum live. Perubahan di sini berlaku begitu Anda mulai.</string>
+    <string name="live_status_outputs">Tujuan siaran</string>
+    <string name="live_status_recording">Merekam ke ponsel ini</string>
+    <!-- 雙格式那一路；%1$s 是目的地名稱 -->
+    <string name="live_status_output_vertical">%1$s (vertikal)</string>
+    <string name="live_status_output_landscape">%1$s (lanskap)</string>
+    <string name="live_settings_section">Setelan</string>
+    <string name="live_replay_toggle">Putar ulang instan</string>
+    <string name="live_replay_subtitle">Menyimpan 30 detik terakhir supaya Anda bisa menyimpan klip.</string>
+    <!-- 熄屏繼續直播（docs/28 L9）；%1$s 是 live_console_saver（省電黑屏）的名稱 -->
+    <string name="live_background_toggle">Tetap live saat layar mati</string>
+    <string name="live_background_subtitle">Saat layar mati, kontroler yang tersambung ke ponsel berhenti berfungsi. Untuk menghemat daya sambil tetap main, pakai %1$s.</string>
+    <string name="live_background_notify">Izinkan notifikasi untuk melihat durasi siaran dan tombol Akhiri saat layar mati.</string>
+    <string name="live_background_allow">Izinkan</string>
+    <string name="live_stat_bitrate">Bitrate</string>
+    <string name="live_stat_fps">Kecepatan frame</string>
+    <string name="live_stat_dropped">Terbuang</string>
+    <string name="live_stat_queue">Antrean</string>
+    <string name="live_stat_temp">Suhu</string>
+    <string name="live_stat_quality">Kualitas</string>
+    <string name="live_thermal_normal">Normal</string>
+    <string name="live_thermal_warm">Hangat</string>
+    <string name="live_thermal_hot">Panas</string>
+    <string name="live_thermal_critical">Sangat panas</string>
+    <string name="live_phase_idle">Menunggu</string>
+    <string name="live_phase_connecting">Menyambung</string>
+    <string name="live_phase_publishing">Live</string>
+    <string name="live_phase_reconnecting">Menyambung ulang (%1$d)</string>
+    <string name="live_phase_failed">Gagal</string>
+    <string name="live_phase_closed">Berhenti</string>
+    <string name="live_err_bad_url">Alamat server tidak benar.</string>
+    <string name="live_err_dns">Server tidak ditemukan. Periksa koneksi internet Anda.</string>
+    <string name="live_err_timeout">Server tidak menjawab. Periksa koneksi internet Anda.</string>
+    <string name="live_err_tls">Koneksi aman gagal. Pastikan alamatnya diawali rtmps://.</string>
+    <string name="live_err_handshake">Server menolak koneksi. Periksa alamat server.</string>
+    <string name="live_err_rejected">Platform menolak stream key. Key mungkin salah atau kedaluwarsa, atau akunnya belum bisa live.</string>
+    <string name="live_err_network">Koneksi terputus.</string>
+    <string name="live_err_closed">Platform mengakhiri siaran. Key yang sama mungkin sedang live di tempat lain, atau akunnya sedang kena peringatan.</string>
+    <string name="live_err_missing_key">Tidak ada stream key yang tersimpan untuk tujuan siaran ini. Tempel lagi.</string>
+    <string name="live_err_unknown">Terjadi kesalahan. Kami akan terus mencoba.</string>
+    <string name="live_fix_new_key">Ambil key baru</string>
+    <string name="live_fix_check_url">Periksa alamat</string>
+    <string name="live_fix_wifi">Setelan Wi-Fi</string>
+    <string name="live_fix_requirements">Lihat syarat</string>
+    <string name="live_fix_retry">Coba lagi</string>
+    <string name="live_fix_dialog_title_server">Perbaiki server untuk %1$s</string>
+    <string name="live_fix_dialog_saving">Menyimpan…</string>
+
+    <!-- 畫面分頁 -->
+    <string name="live_scene_section">Adegan</string>
+    <string name="live_scene_live">Live</string>
+    <string name="live_scene_starting">Mulai</string>
+    <string name="live_scene_brb">BRB</string>
+    <string name="live_scene_ended">Selesai</string>
+    <string name="live_sketch_title">Yang dilihat penonton (sketsa)</string>
+    <string name="live_sketch_game">Game</string>
+    <string name="live_sketch_cd">Sketsa posisi game, kamera, dan watermark di siaran</string>
+    <string name="live_layout_section">Tata letak</string>
+    <string name="live_layout_full">Layar penuh</string>
+    <string name="live_layout_pip">Kamera di sudut</string>
+    <string name="live_layout_side">Bilah samping</string>
+    <string name="live_layout_stack">Bertumpuk</string>
+    <string name="live_layout_center">Di tengah</string>
+    <string name="live_layout_fullcrop">Penuh</string>
+    <string name="live_camera_section">Kamera</string>
+    <string name="live_camera_toggle">Tampilkan kamera saya</string>
+    <string name="live_camera_front">Depan</string>
+    <string name="live_camera_back">Belakang</string>
+    <string name="live_camera_mirror">Cermin</string>
+    <string name="live_camera_shape">Bentuk</string>
+    <string name="live_shape_rect">Kotak</string>
+    <string name="live_shape_rounded">Membulat</string>
+    <string name="live_shape_circle">Lingkaran</string>
+    <string name="live_camera_border">Bingkai</string>
+    <string name="live_camera_position">Posisi</string>
+    <string name="live_camera_size">Ukuran</string>
+    <string name="live_camera_drag_hint">Seret kotaknya untuk memindahkan kamera. Kotak akan menempel ke sudut terdekat.</string>
+    <string name="live_camera_pad_cd">Posisi kamera di siaran</string>
+    <string name="live_camera_denied">Akses kamera nonaktif. Izinkan di setelan sistem untuk menampilkan diri Anda di siaran.</string>
+    <string name="live_corner_top_left">Kiri atas</string>
+    <string name="live_corner_top_right">Kanan atas</string>
+    <string name="live_corner_bottom_left">Kiri bawah</string>
+    <string name="live_corner_bottom_right">Kanan bawah</string>
+    <string name="live_watermark_section">Watermark</string>
+    <string name="live_watermark_toggle">Tampilkan watermark</string>
+    <string name="live_watermark_free">Watermark tetap tampil sampai Anda punya Pro. Pilih sudut yang paling sedikit menutupi.</string>
+    <string name="live_cards_section">Kartu adegan</string>
+    <string name="live_cards_starting">Teks mulai</string>
+    <string name="live_cards_brb">Teks Segera kembali</string>
+    <string name="live_cards_ended">Teks selesai</string>
+    <string name="live_cards_hint">Biarkan kosong untuk teks bawaan.</string>
+    <string name="live_privacy_section">Privasi</string>
+    <string name="live_privacy_toggle">Tutupi game</string>
+    <string name="live_chat_overlay_section">Chat di siaran</string>
+    <string name="live_chat_overlay_toggle">Tampilkan chat di siaran</string>
+    <string name="live_chat_overlay_opacity">Latar</string>
+    <string name="live_chat_overlay_pad_cd">Posisi chat di siaran</string>
+    <string name="live_chat_overlay_twitch_only">Siaran ini termasuk Twitch, jadi hanya pesan Twitch yang tampil di layar (aturan multistream Twitch). Tab Chat di sini tetap menampilkan semuanya.</string>
+    <string name="live_alerts_toggle">Alert di siaran</string>
+    <string name="live_alerts_subtitle">Follow, sub, bit, dan raid muncul di layar.</string>
+    <string name="live_privacy_subtitle">Menutupi gambar game dan membisukan suaranya. Pakai saat mengetik kata sandi atau membaca pesan.</string>
+
+    <!-- 聲音分頁 -->
+    <string name="live_audio_game">Volume game</string>
+    <string name="live_audio_mic">Volume mikrofon</string>
+    <string name="live_audio_mic_to_live">Mikrofon di siaran</string>
+    <string name="live_audio_mic_to_live_subtitle">Penonton mendengar mikrofon Anda. Ini terpisah dari obrolan suara dengan konsol.</string>
+    <string name="live_audio_noise">Peredam bising</string>
+    <string name="live_audio_levels">Level</string>
+    <string name="live_audio_level_game">Game</string>
+    <string name="live_audio_level_mic">Mik</string>
+    <string name="live_audio_mic_denied">Akses mikrofon nonaktif. Izinkan di setelan sistem supaya penonton bisa mendengar Anda.</string>
+    <string name="live_audio_capture_tip">Suara TV juga masuk ke mikrofon. Pakai headphone, atau jauhkan ponsel dari speaker, supaya lebih baik.</string>
+    <string name="live_percent">%1$d%%</string>
+
+    <!-- 聊天分頁（docs/28 L7） -->
+    <string name="live_chat_empty_title">Chat muncul di sini setelah Anda live</string>
+    <string name="live_chat_empty_body">Masuk ke Twitch saat menyiapkan siaran, lalu Anda bisa membaca dan membalas chat langsung di sini.</string>
+    <!-- 第一次開聊天的使用條款（docs/28 §10 UGC）：三句，各自一行 -->
+    <string name="live_chat_terms_title">Sebelum membuka chat</string>
+    <string name="live_chat_terms_others">Pesan chat ditulis oleh orang lain di platform, bukan oleh kami.</string>
+    <string name="live_chat_terms_tools">Anda bisa menyembunyikan, memberi timeout, mem-ban, atau melaporkan siapa pun dari sini.</string>
+    <string name="live_chat_terms_storage">Kami tidak menyimpan chat. Pesan hanya ada di ponsel ini selama Anda live.</string>
+    <string name="live_chat_terms_accept">Setuju dan buka chat</string>
+    <string name="live_chat_waiting">Belum ada pesan.</string>
+    <string name="live_chat_state_disconnected">Tidak tersambung</string>
+    <string name="live_chat_state_connecting">Menyambung</string>
+    <string name="live_chat_state_connected">Tersambung</string>
+    <string name="live_chat_state_unauthorized">Sudah keluar</string>
+    <string name="live_chat_state_unsupported">Tidak tersedia</string>
+    <string name="live_chat_unsupported">Chat di platform ini butuh masuk sekali ketuk (untuk sekarang Twitch).</string>
+    <!-- %1$s 是平台名 -->
+    <string name="live_chat_unauthorized">%1$s mengeluarkan Anda dari chat.</string>
+    <string name="live_chat_relogin">Masuk lagi</string>
+    <string name="live_chat_relogin_done">Sudah masuk lagi. Chat tersambung lagi saat Anda live berikutnya.</string>
+    <string name="live_chat_jump_latest">Ke pesan terbaru</string>
+    <!-- 訊息前的小標記：主播本人、版主、訂閱者 -->
+    <string name="live_chat_badge_host">Anda</string>
+    <string name="live_chat_badge_mod">Mod</string>
+    <string name="live_chat_badge_sub">Sub</string>
+    <!-- 讀給 TalkBack：%1$s 作者、%2$s 訊息 -->
+    <string name="live_chat_message_cd">%1$s: %2$s. Ketuk dua kali untuk aksi.</string>
+    <string name="live_chat_input_label">Pesan</string>
+    <string name="live_chat_input_hint">Sapa chat</string>
+    <string name="live_chat_send">Kirim</string>
+    <string name="live_chat_send_failed">Tidak bisa mengirim. Coba lagi.</string>
+    <string name="live_chat_read_aloud">Bacakan chat</string>
+    <string name="live_chat_read_aloud_subtitle">Hanya Anda yang mendengar, tidak masuk ke siaran. Tanpa headphone, mikrofon Anda bisa menangkapnya.</string>
+    <!-- 點一則訊息後的動作；%1$s 是作者 -->
+    <string name="live_chat_actions_title">Pesan dari %1$s</string>
+    <string name="live_chat_action_delete">Hapus pesan</string>
+    <string name="live_chat_action_timeout">Timeout 10 menit</string>
+    <string name="live_chat_action_ban">Ban</string>
+    <string name="live_chat_action_hide">Sembunyikan orang ini</string>
+    <string name="live_chat_action_hide_subtitle">Hanya di ponsel ini. Pesannya tidak lagi tampil, tidak dibacakan, dan tidak masuk ke siaran.</string>
+    <!-- 平台沒有「檢舉這一則」的網址：開的是對方的頁面，在那裡檢舉 -->
+    <string name="live_chat_action_report">Buka halamannya untuk melapor</string>
+    <string name="live_chat_ban_confirm_title">Ban %1$s?</string>
+    <string name="live_chat_ban_confirm_body">Orang ini tidak bisa chat di channel Anda sampai Anda membatalkan ban-nya di platform.</string>
+    <!-- %1$s 是平台名 -->
+    <string name="live_chat_action_failed">Tidak bisa melakukannya di %1$s. Anda mungkin perlu masuk lagi.</string>
+
+    <!-- 總結 -->
+    <string name="live_summary_title">Siaran berakhir</string>
+    <string name="live_summary_title_record">Rekaman selesai</string>
+    <string name="live_summary_duration">Durasi</string>
+    <string name="live_summary_bitrate">Rata-rata bitrate</string>
+    <string name="live_summary_dropped">Terbuang</string>
+    <string name="live_summary_peak">Penonton terbanyak</string>
+    <string name="live_summary_degrade">Penurunan kualitas</string>
+    <string name="live_summary_recording">Rekaman</string>
+    <string name="live_summary_recording_missing">Videonya sudah tersimpan, tapi tidak bisa dibuka dari sini. Cari di folder Movies.</string>
+    <plurals name="live_summary_trial_left">
+        <item quantity="other">Siaran ini memakai uji coba Pro. Sisa %1$d siaran uji coba.</item>
+    </plurals>
+    <string name="live_summary_trial_last">Itu siaran uji coba Pro terakhir Anda. Mulai siaran berikutnya, kamera, vertikal, platform kedua, serta putar ulang instan butuh Pro. Setelan Anda tetap disimpan, jadi begitu punya Pro semuanya langsung kembali.</string>
+    <string name="live_summary_trial_after">Setelah siaran uji coba habis, kamera, vertikal, platform kedua, serta putar ulang instan butuh Pro. Setelan Anda tetap disimpan.</string>
+    <string name="live_failed_title">Tidak bisa live</string>
+    <string name="live_ended_pipeline">Ponsel ini tidak bisa menjalankan encoder video. Mulai ulang aplikasi lalu coba lagi; jika terus terjadi, coba 720p30.</string>
+    <string name="live_ended_all_failed">Semua tujuan siaran gagal, jadi kami hentikan.</string>
+    <string name="live_ended_destination_missing">Tujuan siaran yang tersimpan atau key-nya hilang. Siapkan lagi.</string>
+    <string name="live_ended_no_host">Sambungkan ke konsol dulu, lalu mulai live.</string>
+    <string name="live_ended_host_gone">Konsol terputus terlalu lama, jadi kami hentikan.</string>
+    <string name="live_ended_backgrounded">Halaman streaming hilang dari layar, jadi siaran berhenti. Biarkan tetap terbuka, atau di jendela kecil, selama Anda live.</string>
+    <string name="live_ended_storage_full">Penyimpanan ponsel penuh. Kosongkan ruang lalu coba lagi.</string>
+    <string name="live_ended_unknown">Siaran berhenti tanpa diduga.</string>
+
+    <!-- 純淨模式的導播台 -->
+    <string name="live_console_to">Ke %1$s</string>
+    <string name="live_console_pad_title">Sambungkan kontroler ke ponsel ini</string>
+    <string name="live_console_pad_body">Di %1$s, Anda main di TV dengan kontroler yang tersambung ke ponsel.</string>
+    <string name="live_console_pad_bt">Bluetooth: tahan tombol PS dan tombol Create (atau Share) sampai lampunya berkedip, lalu pilih kontroler di setelan Bluetooth.</string>
+    <string name="live_console_pad_usb">USB: colokkan kontroler ke ponsel dengan kabel. Ini pilihan yang paling stabil.</string>
+    <string name="live_console_pad_bt_action">Setelan Bluetooth</string>
+    <string name="live_console_saver">Hemat daya layar gelap</string>
+    <string name="live_console_saver_subtitle">Menghitamkan dan meredupkan layar. Siaran tetap berjalan. Ketuk di mana saja untuk membangunkan.</string>
+    <string name="live_console_saver_wake_cd">Ketuk untuk menyalakan layar</string>
+    <string name="live_console_exit">Keluar dari %1$s</string>
+    <string name="live_console_exit_subtitle">Kembali main di ponsel.</string>
+</resources>

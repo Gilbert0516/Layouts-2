@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="tv_home_subtitle">Chọn máy chơi game để chơi</string>
+    <string name="tv_home_add_host">Thêm máy chơi game</string>
+    <string name="tv_home_add_host_subtitle">Ghép nối bằng mã PIN hiện trên máy chơi game</string>
+    <string name="tv_home_empty_description">Hãy ghép nối một máy chơi game trong cùng mạng gia đình, rồi kết nối tay cầm để bắt đầu stream.</string>
+    <string name="tv_home_need_gamepad">Hãy kết nối tay cầm để stream. Bluetooth hay USB đều được.</string>
+
+    <string name="tv_host_status_standby">Chế độ nghỉ</string>
+    <string name="tv_host_status_offline">Ngoại tuyến</string>
+    <string name="tv_host_status_searching">Đang tìm…</string>
+    <string name="tv_host_playing">Đang chơi %1$s</string>
+
+    <string name="tv_paywall_same_account">Đã mua Pro trên điện thoại bằng cùng tài khoản Google? Pro sẽ tự mở khóa ở đây. Nếu chưa, hãy nhấn Khôi phục giao dịch mua.</string>
+    <string name="tv_settings_restore_subtitle">Đã mua trên điện thoại? Khôi phục trên TV này.</string>
+
+</resources>

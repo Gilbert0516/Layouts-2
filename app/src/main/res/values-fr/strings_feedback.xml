@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_feedback">Envoyer un commentaire</string>
+    <string name="settings_feedback_desc">Une question, un bug ou une idée : écrivez-nous.</string>
+    <string name="feedback_subject">Commentaire Relaypad</string>
+    <string name="feedback_body_hint">Les informations ci-dessous aident le développeur à diagnostiquer le problème. Merci de les conserver.</string>
+    <string name="feedback_body_prompt">Décrivez votre problème ou votre suggestion ci-dessous :</string>
+    <string name="feedback_diagnostics_copied">Diagnostic copié</string>
+    <string name="error_no_app_to_handle">Aucune application ne peut ouvrir ce contenu.</string>
+</resources>

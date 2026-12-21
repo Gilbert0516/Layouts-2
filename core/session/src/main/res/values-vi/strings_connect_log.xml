@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="connect_log_token_refreshed">Đã làm mới đăng nhập tài khoản</string>
+    <string name="connect_log_token_reused">Đăng nhập tài khoản vẫn còn hiệu lực, dùng lại</string>
+    <string name="connect_log_nat_ok">Loại mạng cho phép kết nối trực tiếp</string>
+    <string name="connect_log_nat_strict">Loại mạng nghiêm ngặt, có thể cần thử lại lần nữa</string>
+    <string name="connect_log_upnp_searching">Đang hỏi router về UPnP…</string>
+    <string name="connect_log_upnp_found">Router hỗ trợ UPnP, đã mở cổng</string>
+    <string name="connect_log_upnp_not_found">Router không có UPnP, bỏ qua</string>
+    <string name="connect_log_upnp_skipped">Mạng này trước đó không có UPnP, bỏ qua</string>
+    <string name="connect_log_public_address">Địa chỉ công khai: %1$s</string>
+    <string name="connect_log_public_address_found">Đã tìm thấy địa chỉ công khai</string>
+    <string name="connect_log_session_created">Đã mở phiên trên PlayStation Network</string>
+    <string name="connect_log_console_notified">Đã nhờ PlayStation Network báo cho máy chơi game</string>
+    <string name="connect_log_waiting_console">Đang chờ máy chơi game phản hồi…</string>
+    <string name="connect_log_console_answered_from">Máy chơi game đã phản hồi từ %1$s</string>
+    <string name="connect_log_console_answered">Máy chơi game đã phản hồi</string>
+    <string name="connect_log_connected">Đã kết nối trực tiếp</string>
+    <string name="connect_log_retrying">Lần thử đầu không qua được, đang thử cách khác</string>
+    <string name="connect_log_registering">Đang đăng ký điện thoại này với máy chơi game…</string>
+    <string name="connect_log_registered_with">Đã đăng ký với %1$s</string>
+    <string name="connect_log_registered">Đã đăng ký với máy chơi game</string>
+    <string name="connect_log_failed">Lần thử này không thành công</string>
+</resources>

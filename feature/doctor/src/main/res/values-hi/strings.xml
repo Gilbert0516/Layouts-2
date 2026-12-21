@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- पेज का ढाँचा -->
+    <string name="doctor_title">कनेक्शन डॉक्टर</string>
+    <string name="doctor_back">वापस</string>
+    <string name="doctor_status_checking">जाँच हो रही है…</string>
+    <string name="doctor_status_all_good">सब ठीक है</string>
+    <string name="doctor_status_issue_one">1 समस्या</string>
+    <string name="doctor_status_issues">%1$d समस्याएँ</string>
+    <string name="doctor_how_to_fix">कैसे ठीक करें</string>
+    <string name="doctor_copy_report">रिपोर्ट कॉपी करें</string>
+    <string name="doctor_share">शेयर करें</string>
+    <string name="doctor_run_again">दोबारा चलाएँ</string>
+    <string name="doctor_copied">रिपोर्ट कॉपी हो गई</string>
+    <string name="doctor_dismiss">बंद करें</string>
+    <string name="doctor_share_unavailable">इस डिवाइस पर टेक्स्ट शेयर करने वाला कोई ऐप नहीं है</string>
+    <string name="doctor_hint_no_console">पहले कोई कंसोल सेट करें, फिर उससे जुड़ी जाँचें भी चलेंगी।</string>
+
+    <!-- रिपोर्ट का टेक्स्ट -->
+    <string name="doctor_report_console">कंसोल</string>
+    <string name="doctor_report_generated">बनाया गया</string>
+    <string name="doctor_report_fix">हल</string>
+
+    <!-- साझा -->
+    <string name="doctor_detail_pending">जाँच हो रही है…</string>
+    <string name="doctor_value_ms">%1$s ms</string>
+    <string name="doctor_value_mb">%1$d MB</string>
+    <string name="doctor_band_unknown">अज्ञात बैंड</string>
+
+    <!-- 01 फ़ोन का नेटवर्क प्रकार और बैंड -->
+    <string name="doctor_check_network_title">फ़ोन का नेटवर्क</string>
+    <string name="doctor_check_network_wifi">Wi-Fi, %1$s</string>
+    <string name="doctor_check_network_ethernet">वायर्ड नेटवर्क</string>
+    <string name="doctor_check_network_cellular">मोबाइल डेटा</string>
+    <string name="doctor_check_network_other">कनेक्ट है, पर न Wi-Fi पर न वायर्ड नेटवर्क पर</string>
+    <string name="doctor_check_network_none">किसी नेटवर्क से कनेक्ट नहीं है</string>
+    <string name="doctor_check_network_fix_band">2.4 GHz पर भीड़ रहती है और फ़्रेम गिरते हैं। उसी राउटर के 5 GHz या 6 GHz नेटवर्क से जुड़ें।</string>
+    <string name="doctor_check_network_fix_cellular">लोकल खेलने के लिए फ़ोन और कंसोल का एक ही नेटवर्क पर होना ज़रूरी है। मोबाइल डेटा बंद करें और घर के Wi-Fi से जुड़ें।</string>
+    <string name="doctor_check_network_fix_none">पहले फ़ोन को घर के Wi-Fi से जोड़ें, फिर जाँच दोबारा चलाएँ।</string>
+    <string name="doctor_check_network_fix_other">घर के Wi-Fi से जुड़ें, ताकि फ़ोन और कंसोल एक-दूसरे को देख सकें।</string>
+
+    <!-- 02 कंसोल के समान नेटवर्क पर -->
+    <string name="doctor_check_subnet_title">कंसोल के समान नेटवर्क पर</string>
+    <string name="doctor_check_subnet_pass">फ़ोन %1$s और कंसोल %2$s एक ही सबनेट पर हैं</string>
+    <string name="doctor_check_subnet_fail">फ़ोन %1$s और कंसोल %2$s अलग-अलग सबनेट पर हैं</string>
+    <string name="doctor_check_subnet_no_local">मौजूदा नेटवर्क पर इस फ़ोन का कोई IPv4 पता नहीं है</string>
+    <string name="doctor_check_subnet_skipped">तुलना करने के लिए कंसोल का कोई पता नहीं है</string>
+    <string name="doctor_check_subnet_fix">दोनों डिवाइस अलग-अलग राउटर के पीछे हैं, या उनमें से एक गेस्ट नेटवर्क पर है। दोनों को एक ही राउटर पर रखें और गेस्ट मोड तथा AP आइसोलेशन बंद करें।</string>
+
+    <!-- 03 कंसोल की स्थिति -->
+    <string name="doctor_check_console_title">कंसोल की स्थिति</string>
+    <string name="doctor_check_console_ready">कनेक्ट होने के लिए तैयार</string>
+    <string name="doctor_check_console_standby">रेस्ट मोड में</string>
+    <string name="doctor_check_console_missing">इस नेटवर्क पर कोई जवाब नहीं</string>
+    <string name="doctor_check_console_skipped">अभी कोई कंसोल सेट नहीं है</string>
+    <string name="doctor_check_console_fix_standby">सेटिंग्स → कंसोल में “जगाएँ” पर टैप करके कंसोल को जगाएँ, या सीधे “स्ट्रीम शुरू करें” पर टैप करें, जो पहले उसे जगा देता है। यह भी देख लें कि कंसोल को किसी नेटवर्क डिवाइस से चालू होने की अनुमति है।</string>
+    <string name="doctor_check_console_fix_missing">कंसोल चालू करें, उस पर Remote Play चालू है या नहीं जाँचें, और देखें कि वह इसी फ़ोन वाले नेटवर्क पर है।</string>
+    <string name="doctor_check_remote_play_title">कंसोल पर Remote Play</string>
+    <string name="doctor_check_remote_play_on">चालू है (आपके अकाउंट के हिसाब से)</string>
+    <string name="doctor_check_remote_play_off">बंद है (आपके अकाउंट के हिसाब से)</string>
+    <string name="doctor_check_remote_play_refused">पिछला कनेक्शन कंसोल ने अस्वीकार कर दिया, क्योंकि Remote Play बंद था</string>
+    <string name="doctor_check_remote_play_unknown">अभी इस फ़ोन से जाँचा नहीं जा सकता</string>
+    <string name="doctor_check_remote_play_fix">कंसोल पर सेटिंग्स → सिस्टम → रिमोट प्ले में जाकर रिमोट प्ले चालू करें, फिर दोबारा कनेक्ट करें।</string>
+
+    <!-- 04 कंसोल वायर्ड है या वायरलेस -->
+
+    <!-- 05 कंसोल तक RTT और जिटर -->
+    <string name="doctor_check_rtt_title">राउंड ट्रिप टाइम और जिटर</string>
+    <string name="doctor_check_rtt_detail">औसत %1$s ms, जिटर %2$s ms, %4$d में से %3$d छूटे</string>
+    <string name="doctor_check_rtt_lost">TCP 9295 पर कंसोल से कोई जवाब नहीं</string>
+    <string name="doctor_check_rtt_skipped">जाँचने के लिए कंसोल का कोई पता नहीं है</string>
+    <string name="doctor_check_rtt_fix_slow">घर के नेटवर्क पर 30 ms से ऊपर का मतलब लगभग हमेशा कमज़ोर Wi-Fi होता है। राउटर के पास जाएँ, 5 GHz पर चले जाएँ, या कंसोल को केबल से जोड़ें।</string>
+    <string name="doctor_check_rtt_fix_lost">कंसोल को जगाएँ, फिर देखें कि राउटर पर डिवाइस के बीच का ट्रैफ़िक कोई सेटिंग रोक तो नहीं रही।</string>
+
+    <!-- 06 लिंक स्पीड का मोटा अनुमान -->
+    <string name="doctor_check_bandwidth_title">लिंक स्पीड का अनुमान</string>
+    <string name="doctor_check_bandwidth_detail">डाउन %1$s Mbps, अप %2$s Mbps (सिस्टम का बताया अनुमान)</string>
+    <string name="doctor_check_bandwidth_skipped">इस नेटवर्क पर सिस्टम कोई लिंक स्पीड नहीं बताता</string>
+    <string name="doctor_check_bandwidth_fix">15 Mbps से नीचे तस्वीर अटकेगी। स्ट्रीम की क्वालिटी घटाएँ, या राउटर के पास जाएँ।</string>
+
+    <!-- 07 VPN और फ़िल्टर करने वाले ऐप -->
+    <string name="doctor_check_vpn_title">VPN और फ़िल्टर करने वाले ऐप</string>
+    <string name="doctor_check_vpn_pass">चालू नेटवर्क पर कोई VPN नहीं है</string>
+    <string name="doctor_check_vpn_fail">कोई VPN या फ़िल्टर करने वाला ऐप चालू नेटवर्क को पकड़े हुए है</string>
+    <string name="doctor_check_vpn_tunnel">VPN चालू है, पर कंसोल उसी के रास्ते जवाब देता है। घर के नेटवर्क से बाहर खेलने का समर्थित तरीका यही है।</string>
+    <string name="doctor_check_vpn_fix">VPN, प्राइवेट DNS और विज्ञापन रोकने वाले ऐप लोकल ट्रैफ़िक का रास्ता बदलकर कंसोल को छिपा सकते हैं। घर पर हों तो खेलते समय उन्हें बंद रखें। होम VPN हो तो देख लें कि वह आपके घर के नेटवर्क तक रूट करता हो।</string>
+
+    <!-- 08 ब्लूटूथ का इंटरफ़ेरेंस -->
+    <string name="doctor_check_bluetooth_title">ब्लूटूथ का इंटरफ़ेरेंस</string>
+    <string name="doctor_check_bluetooth_off">ब्लूटूथ बंद है</string>
+    <string name="doctor_check_bluetooth_pad">ब्लूटूथ चालू है और कोई कंट्रोलर जुड़ा है</string>
+    <string name="doctor_check_bluetooth_idle">ब्लूटूथ और Wi-Fi दोनों 2.4 GHz पर चालू हैं। दोनों एक ही बैंड साझा करते हैं, जिससे रुक-रुक कर चलने की समस्या हो सकती है।</string>
+    <string name="doctor_check_bluetooth_5ghz">ब्लूटूथ चालू है, लेकिन Wi-Fi 2.4 GHz पर नहीं है, इसलिए यह ठीक है।</string>
+    <string name="doctor_check_bluetooth_fix">अगर स्ट्रीम अटके तो Wi-Fi को 5 GHz पर ले जाएँ। कंट्रोलर के लिए USB केबल सिर्फ़ तभी इस्तेमाल करें जब आप ब्लूटूथ से पूरी तरह बचना चाहते हों।</string>
+    <string name="doctor_send_report">हमें ईमेल करें</string>
+    <string name="doctor_feedback_subject">Relaypad कनेक्शन रिपोर्ट</string>
+    <string name="doctor_port_title">राउटर पोर्ट</string>
+    <string name="doctor_port_back">वापस</string>
+    <string name="doctor_port_open">राउटर पोर्ट सेटिंग्स खोलें</string>
+    <string name="doctor_port_console_section">कंसोल</string>
+    <string name="doctor_port_no_console">अभी कोई कंसोल पेयर नहीं हुआ</string>
+    <string name="doctor_port_generation_5">पाँचवीं पीढ़ी</string>
+    <string name="doctor_port_generation_4">चौथी पीढ़ी</string>
+    <string name="doctor_port_address_label">घर के नेटवर्क पर कंसोल का पता</string>
+    <string name="doctor_port_address_hint">192.168.1.20</string>
+    <string name="doctor_port_address_invalid">यह अभी लोकल पते जैसा नहीं लगता।</string>
+    <string name="doctor_port_upnp_section">अपने आप (UPnP)</string>
+    <string name="doctor_port_gateway_found">आपका राउटर UPnP स्वीकार करता है</string>
+    <string name="doctor_port_gateway_missing">इस नेटवर्क पर UPnP वाला कोई राउटर नहीं मिला</string>
+    <string name="doctor_port_gateway_checking">आपका राउटर जाँचा जा रहा है…</string>
+    <string name="doctor_port_wan">राउटर अपना इंटरनेट पता %1$s बताता है</string>
+    <string name="doctor_port_map">पोर्ट अपने आप फ़ॉरवर्ड करें</string>
+    <string name="doctor_port_renew">पोर्ट फ़ॉरवर्डिंग फिर से करें</string>
+    <string name="doctor_port_remove">पोर्ट फ़ॉरवर्डिंग हटाएँ</string>
+    <string name="doctor_port_mapped">सभी पोर्ट फ़ॉरवर्ड हो गए।</string>
+    <string name="doctor_port_removed">पोर्ट फ़ॉरवर्डिंग हटा दी गई।</string>
+    <string name="doctor_port_failed">राउटर ने अनुरोध ठुकरा दिया।</string>
+    <string name="doctor_port_no_gateway">इस नेटवर्क पर UPnP वाला राउटर नहीं है, इसलिए कुछ नहीं बदला गया। नीचे दी मैनुअल सूची इस्तेमाल करें।</string>
+    <string name="doctor_port_not_same_lan">आपका फ़ोन कंसोल वाले नेटवर्क पर नहीं है, इसलिए कुछ नहीं बदला गया। घर के Wi-Fi से जुड़कर दोबारा कोशिश करें।</string>
+    <string name="doctor_port_partial">कुछ पोर्ट ठुकरा दिए गए, आम तौर पर इसलिए कि कोई और उन्हें पहले से इस्तेमाल कर रहा है।</string>
+    <string name="doctor_port_upnp_disabled">अपने आप मैपिंग फ़िलहाल उपलब्ध नहीं है। नीचे पोर्ट ख़ुद सेट करें।</string>
+    <string name="doctor_port_permanent_lease">आपका राउटर सिर्फ़ स्थायी मैपिंग ही स्वीकार करता है। ज़रूरत ख़त्म होने पर उन्हें यहीं से हटा दें।</string>
+    <string name="doctor_port_entry_ok">फ़ॉरवर्ड हुआ</string>
+    <string name="doctor_port_entry_failed">ठुकराया गया</string>
+    <string name="doctor_port_role_wake">जगाना</string>
+    <string name="doctor_port_role_control">कंट्रोल</string>
+    <string name="doctor_port_role_data">वीडियो और ऑडियो</string>
+    <string name="doctor_port_manual_section">ख़ुद सेट करें</string>
+    <string name="doctor_port_manual_steps">अपने राउटर का एडमिन पेज खोलें, पोर्ट फ़ॉरवर्डिंग ढूँढें, और नीचे की हर पंक्ति के लिए एक नियम जोड़ें। हर नियम को ऊपर बताए कंसोल पते पर भेजें, और बाहरी तथा भीतरी पोर्ट के लिए वही नंबर रखें।</string>
+    <string name="doctor_port_copy">ये सेटिंग्स कॉपी करें</string>
+    <string name="doctor_port_router_hint">एडमिन पेज आम तौर पर इनमें से किसी एक पते पर होता है:</string>
+    <string name="doctor_port_security_note">पोर्ट फ़ॉरवर्ड करने से कंसोल इंटरनेट पर खुल जाता है। बेहतर है कि ऐसा VPN इस्तेमाल करें जो आपके फ़ोन को कंसोल वाले नेटवर्क पर ले आए, और ज़रूरत न रहने पर फ़ॉरवर्ड हटा दें।</string>
+    <string name="doctor_check_upnp_title">राउटर UPnP</string>
+    <string name="doctor_check_upnp_pass">आपका राउटर अपने आप पोर्ट फ़ॉरवर्डिंग स्वीकार करता है</string>
+    <string name="doctor_check_upnp_warn">इस नेटवर्क पर UPnP वाला कोई राउटर नहीं</string>
+    <string name="doctor_check_upnp_unknown">राउटर की जाँच नहीं हो सकी</string>
+    <string name="doctor_check_upnp_fix">अपने आप फ़ॉरवर्डिंग उपलब्ध नहीं है, इसलिए सेटिंग्स → राउटर पोर्ट फ़ॉरवर्डिंग में पोर्ट ख़ुद सेट करें। बाक़ी सब चलता रहेगा।</string>
+    <string name="doctor_check_nat_title">नेटवर्क एड्रेस ट्रांसलेशन</string>
+    <string name="doctor_check_nat_pass">आपका नेटवर्क सीधा कनेक्शन देता है</string>
+    <string name="doctor_check_nat_cgnat">आपका प्रोवाइडर कई घरों के बीच एक ही पता बाँटता है</string>
+    <string name="doctor_check_nat_symmetric">आपका नेटवर्क हर गंतव्य के लिए अलग पोर्ट देता है</string>
+    <string name="doctor_check_nat_random_ports">पोर्ट बेतरतीब ढंग से बाँटे जाते हैं, इसलिए अंदाज़ा लगाना पड़ता है</string>
+    <string name="doctor_check_nat_skipped">टेस्ट सर्वर तक नहीं पहुँच सके</string>
+    <string name="doctor_check_nat_fix">यहाँ सीधे कनेक्शन आम तौर पर फ़ेल होते हैं। दूसरा नेटवर्क आज़माएँ, या ऐसा VPN इस्तेमाल करें जो आपके फ़ोन को कंसोल वाले नेटवर्क पर ले आए।</string>
+    <string name="doctor_check_public_ip_title">पब्लिक IPv4 पता</string>
+    <string name="doctor_check_public_ip_pass">इस नेटवर्क पर पब्लिक IPv4 पता है</string>
+    <string name="doctor_check_public_ip_fail">इस नेटवर्क पर पब्लिक IPv4 पता नहीं है</string>
+    <string name="doctor_check_public_ip_skipped">टेस्ट सर्वर तक नहीं पहुँच सके</string>
+    <string name="doctor_check_public_ip_fix">रिमोट प्ले के लिए IPv4 चाहिए। ऐसे नेटवर्क पर जाएँ जो यह देता हो।</string>
+    <string name="doctor_check_account_title">अकाउंट</string>
+    <string name="doctor_check_account_ready">इस फ़ोन में रिमोट प्ले के लिए काम करने वाला अकाउंट है</string>
+    <string name="doctor_check_account_none">इस फ़ोन में कोई अकाउंट सहेजा नहीं गया है</string>
+    <string name="doctor_check_account_none_fix">सेटअप विज़ार्ड या सेटिंग्स से साइन इन करें, फिर यह जाँच दोबारा चलाएँ।</string>
+    <string name="doctor_check_account_needs_relogin">सहेजा गया साइन-इन रिमोट प्ले के लिए काम नहीं करता</string>
+    <string name="doctor_check_account_needs_relogin_fix">उसी अकाउंट से फिर से साइन इन करें। लोकल पेयरिंग चलती रहेगी, पर रिमोट प्ले के लिए नया साइन-इन चाहिए।</string>
+    <string name="doctor_check_device_title">डिवाइस क्षमता</string>
+    <string name="doctor_check_device_ok">%1$s मेमोरी, हार्डवेयर H.264 डिकोडिंग के साथ</string>
+    <string name="doctor_check_device_warn">इस फ़ोन को स्ट्रीमिंग में दिक़्क़त हो सकती है: %1$s</string>
+    <string name="doctor_check_device_fix">सेटिंग्स में तस्वीर 720p / 30 fps पर सेट करें। इस फ़ोन पर स्ट्रीमिंग चलती रहेगी, पर इससे ऊँची सेटिंग्स पर तस्वीर अटकेगी या कनेक्शन टूटेगा।</string>
+    <string name="doctor_check_device_reason_separator">", "</string>
+    <string name="doctor_check_device_reason_ram">4 GB से कम मेमोरी</string>
+    <string name="doctor_check_device_reason_low_ram">लो-मेमोरी डिवाइस मोड</string>
+    <string name="doctor_check_device_reason_decoder">हार्डवेयर वीडियो डिकोडर नहीं</string>
+
+    <!-- 外接顯示（13 §5.4）：回答「線插了但 app 沒反應」 -->
+    <string name="doctor_check_external_display_title">बाहरी स्क्रीन</string>
+    <string name="doctor_check_external_display_ready">एक स्क्रीन जुड़ी है, इसलिए स्ट्रीम के दौरान तस्वीर उस पर भेजी जा सकती है</string>
+    <string name="doctor_check_external_display_none">अभी कोई बाहरी स्क्रीन जुड़ी नहीं है</string>
+    <string name="doctor_check_external_display_fix">अगर केबल पहले से लगी है, तो हो सकता है आपका फ़ोन USB-C से वीडियो बाहर न भेज पाता हो। कई मिड-रेंज फ़ोन ऐसा नहीं कर पाते, और आज़माए बिना यह पता नहीं चलता। सिस्टम सेटिंग्स से वायरलेस कास्टिंग भी चलती है, बस देरी ज़्यादा होती है।</string>
+
+    <!--
+      2026-10 大陸等地區的遠端連線：PSN 連線、VPN 繞過、主機網路三項、分享遠端診斷記錄。
+      「PlayStation Network」「PSN」屬 app 內敘述性使用（04 §5.6 收窄後允許）。
+      「Settings, PSN connection proxy」引用 app 模組 settings_row_psn_proxy 的字面，各語言要跟著那條走。
+      doctor_check_host_detail_measured 的 %2$s 是系統產生的相對時間（「3 hours ago」），本身已在地化。
+    -->
+    <string name="doctor_action_open_settings">सेटिंग्स खोलें</string>
+    <string name="doctor_share_diagnostics">रिमोट कनेक्शन लॉग शेयर करें</string>
+    <string name="doctor_share_diagnostics_subject">Relaypad रिमोट कनेक्शन लॉग</string>
+
+    <string name="doctor_check_vpn_bypass_ok">VPN चालू है, पर रिमोट प्ले गेम स्ट्रीम को अपने आप उससे बाहर रखता है</string>
+    <string name="doctor_check_vpn_bypass_blocked">यह VPN या प्रॉक्सी ऐप दूसरे ऐप को अपने से बाहर जाने नहीं देता, इसलिए रिमोट गेम स्ट्रीम रुक जाती है</string>
+    <string name="doctor_check_vpn_bypass_fix">अपने VPN या प्रॉक्सी ऐप में Relaypad को बायपास सूची में जोड़ें (प्रति-ऐप प्रॉक्सी), फिर सेटिंग्स → PSN कनेक्शन प्रॉक्सी सेट करें, ताकि PSN ट्रैफ़िक फिर भी आपकी प्रॉक्सी से होकर जाए।</string>
+
+    <string name="doctor_check_psn_title">PlayStation Network कनेक्शन</string>
+    <string name="doctor_check_psn_pass">इस फ़ोन से पहुँच रहा है</string>
+    <string name="doctor_check_psn_pass_proxy">आपकी प्रॉक्सी से होकर पहुँच रहा है</string>
+    <string name="doctor_check_psn_slow">पहुँच रहा है, पर धीमा है, इसलिए साइन-इन और रिमोट कनेक्शन में ज़्यादा समय लगेगा</string>
+    <string name="doctor_check_psn_fail">इस फ़ोन से PlayStation Network तक नहीं पहुँच सके</string>
+    <string name="doctor_check_psn_fail_proxy">सेटिंग्स में दी गई प्रॉक्सी से PlayStation Network तक नहीं पहुँच सके</string>
+    <string name="doctor_check_psn_skipped">जाँच समय पर पूरी नहीं हुई</string>
+    <string name="doctor_check_psn_fix">अगर आपकी जगह PlayStation Network ब्लॉक है या धीमा है, तो सेटिंग्स → PSN कनेक्शन प्रॉक्सी में इसे सेट करें। सिर्फ़ PSN ट्रैफ़िक प्रॉक्सी से होकर जाता है; गेम स्ट्रीम अब भी सीधे कनेक्ट होती है।</string>
+    <string name="doctor_check_psn_fix_proxy">देख लें कि आपका प्रॉक्सी ऐप चल रहा है, और सेटिंग्स → PSN कनेक्शन प्रॉक्सी में डाला गया पोर्ट वही है जो वह इस्तेमाल करता है।</string>
+
+    <string name="doctor_section_host_network">कंसोल का होम नेटवर्क</string>
+    <string name="doctor_section_host_network_hint">ऊपर की जाँचें उस नेटवर्क की हैं जिस पर आपका फ़ोन अभी है। ये जाँचें कंसोल की तरफ़ वाले नेटवर्क की हैं।</string>
+    <string name="doctor_check_host_detail_measured">%1$s (पिछली जाँच %2$s)</string>
+    <string name="doctor_check_host_unknown">अभी जाँचा नहीं गया। जब आपका फ़ोन कंसोल वाले Wi-Fi पर हो, तब एक बार डॉक्टर चलाएँ, या एक बार रिमोट से कनेक्ट करें।</string>
+
+    <string name="doctor_check_host_public_title">कंसोल का पब्लिक पता</string>
+    <string name="doctor_check_host_public_ok">कंसोल के नेटवर्क का अपना पब्लिक IP पता है</string>
+    <string name="doctor_check_host_public_cgnat">कंसोल का प्रोवाइडर कई घरों के बीच एक ही पता बाँटता है (CGNAT)</string>
+    <string name="doctor_check_host_public_double_nat">कंसोल दो राउटर के पीछे है (डबल NAT)</string>
+    <string name="doctor_check_host_public_cgnat_fix">साझा पते पर बाहर से सीधा कनेक्शन लगभग कभी नहीं बनता, और पोर्ट फ़ॉरवर्डिंग से भी फ़ायदा नहीं होता। अपने प्रोवाइडर से पब्लिक IP पता माँगें, या Tailscale जैसा होम VPN इस्तेमाल करें जो आपके फ़ोन को घर के नेटवर्क पर ले आए।</string>
+    <string name="doctor_check_host_public_double_nat_fix">आम तौर पर यह प्रोवाइडर का मॉडेम और आपका अपना राउटर होता है। मॉडेम को ब्रिज मोड में डालें, या मॉडेम में DMZ चालू करके उसे अपने राउटर की ओर पॉइंट करें।</string>
+
+    <string name="doctor_check_host_upnp_title">कंसोल के राउटर का UPnP</string>
+    <string name="doctor_check_host_upnp_ok">घर का राउटर अपने आप पोर्ट फ़ॉरवर्डिंग स्वीकार करता है</string>
+    <string name="doctor_check_host_upnp_off">घर के राउटर पर UPnP बंद है</string>
+    <string name="doctor_check_host_upnp_fix">घर के राउटर की सेटिंग्स में UPnP चालू करें, या घर पर रहते हुए “राउटर पोर्ट” पेज पर पोर्ट ख़ुद फ़ॉरवर्ड करें।</string>
+
+    <string name="doctor_check_host_nat_title">कंसोल का NAT टाइप</string>
+    <string name="doctor_check_host_nat_ok">घर का राउटर पोर्ट स्थिर रखता है, इसलिए सीधे कनेक्शन चलते हैं</string>
+    <string name="doctor_check_host_nat_strict">घर का राउटर पोर्ट बेतरतीब ढंग से चुनता है, इसलिए सीधे कनेक्शन अक्सर फ़ेल होते हैं</string>
+    <string name="doctor_check_host_nat_fix">घर के राउटर पर UPnP चालू करें या पोर्ट ख़ुद फ़ॉरवर्ड करें। अगर ऊपर की पते वाली जाँच साझा पता दिखाती है, तो इससे फ़ायदा नहीं होगा, इसलिए होम VPN इस्तेमाल करें।</string>
+</resources>

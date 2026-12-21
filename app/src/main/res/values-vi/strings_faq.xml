@@ -1,0 +1,417 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ============================== 頁面框架 ============================== -->
+    <string name="faq_title">Câu hỏi thường gặp</string>
+    <string name="faq_intro">Những câu hỏi chúng tôi nhận được nhiều nhất, và cách xử lý. Chạm vào một câu hỏi để mở rộng.</string>
+    <string name="faq_footer_title">Vẫn chưa xong?</string>
+    <string name="faq_footer_body">Hãy gửi email cho chúng tôi và mô tả chuyện đã xảy ra. Kiểu máy điện thoại, phiên bản ứng dụng và bản tóm tắt chẩn đoán kết nối gần nhất sẽ được đính kèm tự động, nhờ đó chúng tôi xem xét được ngay.</string>
+
+    <!-- 入口：首頁頂欄與設定 → 關於 -->
+    <string name="home_faq">Câu hỏi thường gặp</string>
+    <string name="settings_faq">Câu hỏi thường gặp</string>
+    <string name="settings_faq_desc">Cách chơi, kết nối, thiết lập, stream, tay cầm và Pro</string>
+    <string name="settings_faq_desc_paid">Cách chơi, kết nối, thiết lập, stream và tay cầm</string>
+
+    <!-- 行動按鈕 -->
+    <string name="faq_action_settings">Mở cài đặt</string>
+    <string name="faq_action_email">Gửi email cho chúng tôi</string>
+
+    <!-- ============================== 分區 ============================== -->
+    <string name="faq_section_modes">Cách chơi</string>
+    <string name="faq_section_connection">Kết nối</string>
+    <string name="faq_section_login">Thiết lập và đăng nhập</string>
+    <string name="faq_section_quality">Stream và hình ảnh</string>
+    <string name="faq_section_gamepad">Tay cầm</string>
+    <string name="faq_section_live">Phát trực tiếp</string>
+    <string name="faq_section_copilot">Trợ lý AI</string>
+    <string name="faq_section_purchase">Pro, giao dịch mua và hoàn tiền</string>
+    <string name="faq_section_purchase_paid">Giao dịch mua và hoàn tiền</string>
+    <string name="faq_section_other">Khác</string>
+
+    <!-- ============================== 0. 玩法 ============================== -->
+    <string name="faq_q_home_card_modes">“Stream”, “Từ xa” và “Tay cầm” trên thẻ máy chơi game khác nhau thế nào?</string>
+    <string name="faq_a_home_card_modes">“Stream” phát máy chơi game lên điện thoại này qua mạng nhà bạn. Chế độ này miễn phí và sẽ đánh thức máy trước nếu máy đang ở chế độ nghỉ. “Từ xa” làm điều tương tự từ bất cứ đâu thông qua tài khoản bạn đã đăng nhập, và thuộc Pro. “Tay cầm” biến điện thoại thành tay cầm không có hình, dành cho lúc bạn xem game trên TV, và cũng miễn phí. Thẻ ghi nhớ lựa chọn gần nhất cho từng máy chơi game.</string>
+    <string name="faq_a_home_card_modes_paid">“Stream” phát máy chơi game lên điện thoại này qua mạng nhà bạn, và sẽ đánh thức máy trước nếu máy đang ở chế độ nghỉ. “Từ xa” làm điều tương tự từ bất cứ đâu thông qua tài khoản bạn đã đăng nhập. “Tay cầm” biến điện thoại thành tay cầm không có hình, dành cho lúc bạn xem game trên TV. Thẻ ghi nhớ lựa chọn gần nhất cho từng máy chơi game.</string>
+
+    <string name="faq_q_pad_mode_what">Vì sao chế độ Tay cầm không có hình?</string>
+    <string name="faq_a_pad_mode_what">Chế độ Tay cầm chỉ gửi thao tác của bạn tới máy chơi game, còn hình game thì bạn xem trên TV. Chế độ này cần điện thoại và máy chơi game ở cùng một mạng; nếu máy đang ở chế độ nghỉ, ứng dụng sẽ đánh thức máy và tiếp tục thử lại trong khoảng 30 giây. Muốn xem game trên điện thoại, hãy mở menu và chạm “Chuyển sang stream”.</string>
+
+    <string name="faq_q_extra_controller">Điện thoại có làm tay cầm thứ hai, chơi cùng tay cầm đang nối với máy chơi game được không?</string>
+    <string name="faq_a_extra_controller">Không. Điện thoại kết nối với vai trò tay cầm Remote Play của tài khoản đã dùng khi thiết lập, nên nó thay chỗ tay cầm của bạn chứ không chơi song song. Tay cầm nối trực tiếp với máy chơi game không thể chơi cùng lúc: máy sẽ bắt tay cầm đó dùng một người dùng khác, chẳng hạn tài khoản khách, rồi hai bên cứ giành quyền điều khiển của nhau. Hãy dùng điện thoại khi không có sẵn tay cầm, chứ không phải để thêm người chơi.</string>
+
+    <string name="faq_q_stream_switched_to_remote">Tôi chạm “Bắt đầu stream” thì thẻ lại chuyển sang “Từ xa”.</string>
+    <string name="faq_a_stream_switched_to_remote">Ứng dụng tìm máy chơi game trên mạng hiện tại trong vài giây. Nếu không thấy, thẻ chuyển sang “Từ xa” nhưng không tự kết nối, để bạn quyết định có đi qua tài khoản hay không. Nếu bạn đang ở nhà, nguyên nhân thường là VPN, mạng khách, hoặc máy chơi game đã tắt hẳn. Chẩn đoán kết nối sẽ cho biết là trường hợp nào.</string>
+
+    <string name="faq_q_remote_goes_local">Ở nhà tôi chọn “Từ xa”, nhưng ứng dụng lại stream qua mạng nội bộ.</string>
+    <string name="faq_a_remote_goes_local">Khi máy chơi game ở cùng mạng, “Từ xa” sẽ stream qua mạng nội bộ vì cách này nhanh hơn, và không cần Pro. Nếu muốn “Từ xa” luôn đi qua tài khoản, chẳng hạn để thử trước khi ra khỏi nhà, hãy tắt “Ở nhà thì stream qua mạng nội bộ” trong Cài đặt.</string>
+    <string name="faq_a_remote_goes_local_paid">Khi máy chơi game ở cùng mạng, “Từ xa” sẽ stream qua mạng nội bộ vì cách này nhanh hơn. Nếu muốn “Từ xa” luôn đi qua tài khoản, chẳng hạn để thử trước khi ra khỏi nhà, hãy tắt “Ở nhà thì stream qua mạng nội bộ” trong Cài đặt.</string>
+
+    <!-- ============================== A. 連線 ============================== -->
+    <string name="faq_q_no_console_found">Quét mãi không thấy máy chơi game nào.</string>
+    <string name="faq_a_no_console_found">Máy chơi game xuất hiện theo hai cách: được tìm thấy trong cùng mạng Wi-Fi với điện thoại, hoặc được liệt kê từ tài khoản của bạn sau khi đăng nhập. Việc tìm trong mạng không đi qua được mạng khách, router thứ hai hay VPN, nên hãy kiểm tra những thứ đó trước và giữ máy chơi game bật hoặc ở chế độ nghỉ. Nếu vẫn không thấy, hãy chạm “Nhập địa chỉ IP” ở bước “Chọn máy chơi game của bạn” rồi điền địa chỉ của máy. Địa chỉ nhập tay chỉ ghép nối được bằng mã.</string>
+
+    <string name="faq_q_same_network_but_not">Ứng dụng báo “Không ở trên mạng này”, nhưng điện thoại vẫn đang dùng đúng Wi-Fi đó.</string>
+    <string name="faq_a_same_network_but_not">Có vài nguyên nhân khiến một mạng trông như một mà thật ra không phải. Mạng khách bị tách khỏi mạng chính dù dùng chung router. Router đặt tên khác nhau cho băng tần 2.4 GHz và 5 GHz có thể đẩy hai thiết bị sang hai mạng con riêng, và một số router không cho các thiết bị không dây nhìn thấy nhau. Ứng dụng VPN hoặc DNS riêng tư cũng có thể chiếm lấy đường đi. Hãy chạy chẩn đoán kết nối và đọc dòng “Cùng mạng với máy chơi game”, nơi in ra cả hai địa chỉ.</string>
+
+    <string name="faq_q_wake_from_rest">Máy chơi game đang ở chế độ nghỉ nên không kết nối được, hoặc đánh thức mà không có gì xảy ra.</string>
+    <string name="faq_a_wake_from_rest">“Bắt đầu stream” tự đánh thức máy chơi game đang ở chế độ nghỉ và chờ tối đa khoảng 25 giây, còn chế độ Tay cầm tiếp tục thử lại trong khoảng 30 giây. Bạn cũng có thể đánh thức bằng tay tại Cài đặt → Máy chơi game, bằng “Đánh thức máy chơi game” trong menu của chế độ Tay cầm, hoặc bằng tiện ích trên màn hình chính. Các cách này chỉ dùng được trong cùng mạng, và chỉ khi máy chơi game cho phép: trong phần cài đặt nguồn của máy, hãy bật “Duy trì kết nối với Internet” và “Cho phép bật máy chơi game từ mạng”.</string>
+
+    <string name="faq_q_console_in_use">Ứng dụng báo “Máy chơi game đang bận”.</string>
+    <string name="faq_a_console_in_use">Máy chơi game chỉ chạy một phiên từ xa tại một thời điểm, và một điện thoại, máy tính bảng hay máy tính khác vẫn đang dùng phiên đó. Chế độ Tay cầm trên một điện thoại khác cũng tính. Hãy kết thúc phiên trên thiết bị kia, hoặc ngay trên máy chơi game, rồi thử lại.</string>
+
+    <string name="faq_q_busy_wait_on_switch">Sau khi đổi chế độ hoặc đổi chất lượng, ứng dụng đứng ở bước kết nối khá lâu.</string>
+    <string name="faq_a_busy_wait_on_switch">Máy chơi game cần vài giây để nhả phiên trước đó. Trong lúc đó ứng dụng lặng lẽ thử lại mỗi 2 giây, tối đa 20 giây, và kết nối ngay khi máy sẵn sàng. Chỉ khi sau đó máy vẫn bị chiếm, ứng dụng mới báo “Máy chơi game đang bận”.</string>
+
+    <string name="faq_q_remote_play_off">Ứng dụng báo “Remote Play đang tắt trên máy chơi game”.</string>
+    <string name="faq_a_remote_play_off">Máy chơi game đang bật nhưng từ chối kết nối từ xa. Trên máy, vào Cài đặt → Hệ thống → Remote Play, bật “Bật Remote Play” rồi kết nối lại. Dòng “Remote Play trên máy chơi game” trong chẩn đoán kết nối cho biết trạng thái gần nhất đã ghi nhận.</string>
+
+    <string name="faq_q_reconnect_three">Khi stream bị rớt, ứng dụng có tự kết nối lại không?</string>
+    <string name="faq_a_reconnect_three">Stream qua mạng nội bộ thì có. Ứng dụng thử lại tối đa ba lần với khoảng cách tăng dần, bỏ cuộc sau khoảng 30 giây rồi mở lối vào chẩn đoán kết nối. Kết nối “Từ xa” thì không thử lại, nên hãy kết nối lại từ thẻ máy chơi game. Ứng dụng cũng không thử lại khi máy chơi game đang bận, đã tắt, đang tắt Remote Play hoặc cần cập nhật ứng dụng, vì thử lại cũng không giúp được gì.</string>
+
+    <string name="faq_q_doctor_what">Chẩn đoán kết nối kiểm tra những gì?</string>
+    <string name="faq_a_doctor_what">Mười tám mục trên chính điện thoại này, trên đường tới máy chơi game, cả đoạn ra Internet và trên mạng nhà của máy chơi game: khả năng của thiết bị, mạng của điện thoại, cùng mạng với máy chơi game, trạng thái máy chơi game, Remote Play trên máy chơi game, thời gian phản hồi và độ dao động, ước tính tốc độ đường truyền, VPN và ứng dụng lọc lưu lượng, nhiễu Bluetooth, UPnP của router, chuyển đổi địa chỉ mạng, địa chỉ IPv4 công khai, kết nối PlayStation Network, tài khoản, màn hình ngoài, cùng với địa chỉ công khai của máy chơi game, UPnP của router phía máy chơi game và loại NAT của máy chơi game. Các mục màu đỏ và vàng đều kèm “Cách khắc phục”, và bạn có thể sao chép, chia sẻ hoặc gửi báo cáo qua email cho chúng tôi.</string>
+
+    <string name="faq_q_away_from_home">Ở nhà thì chạy tốt, ra ngoài thì không.</string>
+    <string name="faq_a_away_from_home">Khi ở ngoài nhà, hãy chọn “Từ xa” trên thẻ máy chơi game rồi chạm “Chơi từ xa”. Tính năng này thuộc Pro và kết nối qua tài khoản của bạn, nên tài khoản phải được thêm bằng cách đăng nhập và máy chơi game phải được khớp một lần. Mỗi lần kết nối thường mất 20 đến 40 giây, và ứng dụng tự thử UPnP trên router ở nhà. Nếu thất bại, thông báo sẽ cho biết lý do; các câu hỏi tiếp theo nói về những nguyên nhân thường gặp, còn VPN về mạng nhà là cách miễn phí để vượt qua.</string>
+    <string name="faq_a_away_from_home_paid">Khi ở ngoài nhà, hãy chọn “Từ xa” trên thẻ máy chơi game rồi chạm “Chơi từ xa”. Tính năng này kết nối qua tài khoản của bạn, nên tài khoản phải được thêm bằng cách đăng nhập và máy chơi game phải được khớp một lần. Mỗi lần kết nối thường mất 20 đến 40 giây, và ứng dụng tự thử UPnP trên router ở nhà. Nếu thất bại, thông báo sẽ cho biết lý do; các câu hỏi tiếp theo nói về những nguyên nhân thường gặp, còn VPN về mạng nhà là một cách khác để vượt qua.</string>
+
+    <string name="faq_q_remote_needs_match">“Từ xa” báo cần khớp máy chơi game trước.</string>
+    <string name="faq_a_remote_needs_match">“Từ xa” cần biết máy nào trên tài khoản của bạn chính là máy đã ghép nối trên điện thoại này. Hãy chạm vào thẻ, hoặc mở Cài đặt → Kết nối từ xa, rồi chọn một lần trong “Máy chơi game trên tài khoản của bạn”. Máy chơi game phải được ghép nối trên điện thoại này từ trước, và tài khoản phải được thêm bằng cách đăng nhập chứ không phải bằng Online ID.</string>
+
+    <string name="faq_q_remote_failed">Kết nối từ xa thất bại. Nguyên nhân thường gặp là gì?</string>
+    <string name="faq_a_remote_failed">Thông báo trên màn hình sẽ nêu nguyên nhân. Máy chơi game không phản hồi: giữ máy bật hoặc ở chế độ nghỉ, và bật “Duy trì kết nối với Internet” cùng “Cho phép bật máy chơi game từ mạng” trong phần cài đặt nguồn của máy. Mạng không cho phép kết nối trực tiếp: thử mạng khác, bật “Đoán cổng cho kết nối từ xa” trong Cài đặt, hoặc dùng VPN về mạng nhà. Nhà mạng dùng chung một địa chỉ công khai cho nhiều người dùng: chuyển tiếp cổng không giúp được, hãy đổi mạng hoặc dùng VPN. Phiên đăng nhập đã hết hạn: hãy đăng nhập lại tài khoản đó.</string>
+
+    <!-- 2026-10 新增：PSN 不穩地區的代理設定（設定 → PSN 連線代理）。Clash、v2rayNG、HTTP 不翻譯，埠號照抄 -->
+    <string name="faq_q_psn_proxy_drops">Không kết nối được PSN, hoặc vừa bật proxy là mất kết nối?</string>
+    <string name="faq_a_psn_proxy_drops">Ở nơi khó kết nối tới PSN, kết nối từ xa cần hai đường đi khác nhau: luồng game phải kết nối trực tiếp, còn đăng nhập và kết nối PSN thì có thể đi qua proxy. Ứng dụng proxy ở chế độ VPN sẽ kéo cả luồng game vào đường hầm của nó, và phiên chơi bị cắt. Hãy chuyển ứng dụng proxy sang chế độ proxy theo ứng dụng và thêm Relaypad vào danh sách bỏ qua của nó. Sau đó mở Cài đặt → Proxy kết nối PSN và chọn “Tự động”, hoặc chọn “Thủ công” rồi nhập cổng cục bộ của ứng dụng proxy (loại HTTP, máy chủ 127.0.0.1; Clash thường dùng 7890, v2rayNG dùng 10809). Dòng “Kết nối PlayStation Network” trong chẩn đoán kết nối sẽ cho biết cách này có hiệu quả hay không.</string>
+
+    <string name="faq_q_port_forward_when">Tôi có cần thiết lập chuyển tiếp cổng không?</string>
+    <string name="faq_a_port_forward_when">Thường là không. “Từ xa” tự thử UPnP, và chuyển tiếp cổng chỉ giúp khi chính router ở nhà chặn kết nối, không giúp được khi nhà mạng dùng chung một địa chỉ cho nhiều người dùng. Nếu thật sự cần, Cài đặt → Chuyển tiếp cổng trên router có thể tự ánh xạ cổng hoặc liệt kê các cổng để bạn đặt bằng tay. Cổng đã chuyển tiếp sẽ mở máy chơi game ra Internet, nên VPN về mạng nhà là lựa chọn an toàn hơn.</string>
+
+    <!-- 2026-10 新增：連線醫生「主機網路」區的三種狀況與解法。CGNAT、NAT、DMZ、Tailscale 不翻譯 -->
+    <string name="faq_q_console_cgnat">Nếu mạng của máy chơi game bị CGNAT hoặc NAT kép thì sao?</string>
+    <string name="faq_a_console_cgnat">Hãy mở chẩn đoán kết nối và xem mục “Mạng nhà của máy chơi game”. Mục này được đo khi điện thoại đang dùng Wi-Fi của máy chơi game, hoặc khi bạn kết nối từ xa. NAT kép nghĩa là có hai router nối tiếp nhau, thường là modem của nhà mạng cộng với router của riêng bạn: hãy chuyển modem sang chế độ bridge, hoặc bật DMZ trên modem và trỏ nó tới router của bạn. CGNAT nghĩa là nhà mạng dùng chung một địa chỉ công khai cho nhiều hộ gia đình, nên chuyển tiếp cổng không giúp được: hãy xin nhà mạng cấp địa chỉ IP công khai. Trong cả hai trường hợp, VPN về mạng nhà như Tailscale cũng dùng được, vì nó không cần kết nối trực tiếp từ bên ngoài.</string>
+
+    <string name="faq_q_away_vpn">Tôi có chơi được từ bên ngoài mạng nhà qua VPN không?</string>
+    <string name="faq_a_away_vpn">Được, bằng VPN về mạng nhà. Hãy đặt một thiết bị luôn bật trong mạng của máy chơi game rồi cho điện thoại tham gia mạng đó: Tailscale trên NAS, Raspberry Pi hoặc máy tính làm được việc này chỉ với một lệnh (tailscale up --advertise-routes=mạng.nhà.bạn, sau đó duyệt tuyến đường trong trang quản trị), và một router có sẵn máy chủ WireGuard hoặc OpenVPN cũng làm được tương tự. Khi VPN đã kết nối, cứ chạm “Bắt đầu stream” trên thẻ máy chơi game như bình thường: việc tìm máy trong mạng không đi qua VPN, nên ứng dụng sẽ thử luôn địa chỉ mà máy chơi game có ở nhà. Máy chơi game phải được ghép nối ở nhà trước, và tốc độ tải lên của mạng nhà sẽ là giới hạn.</string>
+
+    <string name="faq_q_multiple_hosts">Tôi lưu được nhiều máy chơi game hoặc nhiều tài khoản không?</string>
+    <string name="faq_a_multiple_hosts">Được cả hai, và đều miễn phí. Mọi máy chơi game bạn ghép nối đều ở lại danh sách, và mỗi máy có thể gắn với một tài khoản khác nhau tại Cài đặt → Máy chơi game. Bản thân các tài khoản được quản lý tại Cài đặt → Tài khoản.</string>
+
+    <string name="faq_q_restore_lost_keys">Tôi chuyển sang điện thoại mới và các máy chơi game biến mất hoặc không kết nối được.</string>
+    <string name="faq_a_restore_lost_keys">Máy chơi game, tài khoản và khóa ghép nối không nằm trong bản sao lưu đám mây, nên trên điện thoại mới bạn cần thiết lập lại: thêm tài khoản và ghép nối từng máy chơi game một lần. Nếu việc chuyển dữ liệu trực tiếp giữa hai điện thoại đã mang theo danh sách máy chơi game, khóa vẫn ở lại máy cũ vì chúng gắn chặt với điện thoại cũ: hãy mở Cài đặt → Máy chơi game, chọn máy rồi chạm “Ghép nối lại”. Tài khoản được thêm bằng cách đăng nhập cũng có thể yêu cầu bạn đăng nhập lại.</string>
+
+    <!-- ============================== B. 設定與登入 ============================== -->
+    <string name="faq_q_account_id_why">Vì sao ứng dụng cần Account ID?</string>
+    <string name="faq_a_account_id_why">Máy chơi game chỉ ghép nối với thiết bị cho biết nó thuộc tài khoản nào, nên Account ID là một phần của chính việc ghép nối. Đó là một ID gồm 12 ký tự gắn với tài khoản của bạn, không phải mật khẩu. Quá trình thiết lập hỏi nó đầu tiên, và sau này bạn có thể thêm tài khoản khác tại Cài đặt → Tài khoản. Tài khoản được thêm bằng cách đăng nhập còn liệt kê được các máy chơi game trên tài khoản, thiết lập không cần mã ghép nối và dùng “Từ xa”.</string>
+
+    <string name="faq_q_login_paths">Có những cách nào để thêm tài khoản?</string>
+    <string name="faq_a_login_paths">“Lấy Account ID của bạn” có hai nhóm. Nhóm đăng nhập, được khuyên dùng, gồm “Đăng nhập ngay trong ứng dụng”, dùng mật khẩu trên trang chính thức, và “Đăng nhập bằng trình duyệt”, dùng được passkey và trình quản lý mật khẩu. “Chỉ thiết lập nội bộ” không cần đăng nhập: mở “Nâng cao”, chọn “Nhập Account ID”, rồi nhập ID 12 ký tự lấy từ một điện thoại khác đã đăng nhập ứng dụng này. Không đăng nhập thì bạn vẫn ghép nối và chơi ở nhà được, nhưng không thể thiết lập không cần mã ghép nối hay dùng “Từ xa”.</string>
+
+    <string name="faq_q_passkey_login">Tài khoản của tôi dùng passkey. Tôi đăng nhập thế nào?</string>
+    <string name="faq_a_passkey_login">Hãy chọn “Đăng nhập bằng trình duyệt”. Passkey không dùng được trên trang đăng nhập trong ứng dụng, nhưng hoạt động bình thường trong trình duyệt, và địa chỉ sẽ được lấy tự động khi bạn quay lại ứng dụng.</string>
+
+    <string name="faq_q_browser_paste">Đăng nhập bằng trình duyệt xong thì làm gì tiếp?</string>
+    <string name="faq_a_browser_paste">Khi đăng nhập xong, trình duyệt dừng ở một trang trống. Điều đó là bình thường. Hãy sao chép toàn bộ địa chỉ trên thanh địa chỉ rồi quay lại ứng dụng, địa chỉ sẽ được lấy tự động. Nếu không có gì xảy ra, hãy dán địa chỉ vào ô bên dưới và kiểm tra chắc rằng bạn đã sao chép cả phần sau code=.</string>
+
+    <string name="faq_q_embedded_login_blank">Trang đăng nhập trong ứng dụng cứ trống trơn hoặc không tải được.</string>
+    <string name="faq_a_embedded_login_blank">Một số mạng và điện thoại chặn trang đó bên trong ứng dụng. Ứng dụng nhận ra khi trang cứ trống hoặc tải lỗi, cho biết lý do và đưa ra “Thử lại” cùng “Chuyển sang dùng trình duyệt”. Đăng nhập bằng trình duyệt cho kết quả y hệt, nên nếu thử lại không được thì hãy chuyển sang đó. Xác minh hai bước được xử lý ngay trên trang đăng nhập.</string>
+
+    <string name="faq_q_sign_in_code_expired">Ứng dụng báo mã đăng nhập đã hết hạn.</string>
+    <string name="faq_a_sign_in_code_expired">Mã trong địa chỉ chỉ có hiệu lực trong thời gian ngắn. Hãy chạm “Mở lại trang đăng nhập”, đăng nhập, rồi quay lại ứng dụng ngay. Nếu dùng trình duyệt, hãy chạm “Mở trang đăng nhập” lần nữa và sao chép địa chỉ mới.</string>
+
+    <string name="faq_q_local_setup_limits">Tôi có thiết lập được mà không cần đăng nhập không?</string>
+    <string name="faq_a_local_setup_limits">Được, với “Chỉ thiết lập nội bộ”. Mở “Nâng cao”, chọn “Nhập Account ID” rồi nhập ID 12 ký tự hiển thị trong Cài đặt → Tài khoản trên một điện thoại khác đã đăng nhập ứng dụng này. Như vậy là đủ để ghép nối và chơi trong mạng nhà, nhưng thiết lập không cần mã ghép nối, danh sách máy chơi game trên tài khoản và “Từ xa” đều cần một tài khoản đã đăng nhập. Nếu không có điện thoại nào khác đã đăng nhập, hãy dùng “Đăng nhập ngay trong ứng dụng” hoặc “Đăng nhập bằng trình duyệt”.</string>
+
+    <string name="faq_q_account_relogin">Tài khoản của tôi báo “Phiên đăng nhập đã hết hạn”.</string>
+    <string name="faq_a_account_relogin">Hãy chạm “Đăng nhập lại” bên cạnh tài khoản đó tại Cài đặt → Tài khoản; nó mở theo đúng cách bạn đã đăng nhập lần trước. Việc đăng nhập chỉ dùng cho “Từ xa”, thiết lập không cần mã ghép nối và liệt kê máy chơi game trên tài khoản, nên các máy đã ghép nối vẫn chơi ở nhà bình thường.</string>
+
+    <string name="faq_q_pin_vs_no_pin">Tôi nên chọn “Ghép nối bằng mã” hay “Thiết lập không cần mã ghép nối”?</string>
+    <string name="faq_a_pin_vs_no_pin">“Ghép nối bằng mã” chỉ mất vài giây, nhưng bạn phải ở cạnh máy chơi game và điện thoại phải cùng mạng với máy. “Thiết lập không cần mã ghép nối” làm được từ bất cứ đâu, kể cả khi máy đang ở chế độ nghỉ, và mất khoảng 30 giây. Cách này cần máy thế hệ 5 đăng nhập cùng tài khoản, tài khoản được thêm bằng cách đăng nhập, Remote Play đang bật và phần mềm hệ thống mới nhất. Dù chọn cách nào, sau đó máy chơi game đều hoạt động như nhau.</string>
+
+    <string name="faq_q_pair_failed">Ghép nối thất bại, hoặc mã ghép nối đã hết hạn.</string>
+    <string name="faq_a_pair_failed">Mã ghép nối chỉ có hiệu lực 300 giây và chỉ dùng được một lần. Hãy lấy mã mới trên máy chơi game tại Cài đặt → Hệ thống → Remote Play → Liên kết thiết bị, hoặc Cài đặt → Cài đặt kết nối Remote Play → Thêm thiết bị trên máy thế hệ 4, rồi nhập ngay. “Mật mã máy chơi game (tùy chọn)” là một số khác, tức mật mã 4 chữ số đặt trên máy chơi game, và cứ để trống trừ khi máy hỏi đến. Với máy thế hệ 5, bạn cũng có thể chạm “Chọn cách khác” và thử “Thiết lập không cần mã ghép nối”.</string>
+
+    <string name="faq_q_no_pin_failed">“Thiết lập không cần mã ghép nối” thất bại.</string>
+    <string name="faq_a_no_pin_failed">Thông báo sẽ nêu nguyên nhân: máy chơi game không có trên tài khoản của bạn hoặc không phải máy chính, Remote Play đang tắt, máy không phản hồi, có hai máy trùng tên, mạng không cho phép kết nối trực tiếp, hoặc phiên đăng nhập đã hết hạn. Hãy khắc phục rồi thử lại cách không cần mã, hoặc chạm “Chọn cách khác” và ghép nối bằng mã ngay tại máy chơi game, cách này cần điện thoại ở cùng mạng.</string>
+
+    <string name="faq_q_remove_account">Nếu tôi xóa một tài khoản thì sao?</string>
+    <string name="faq_a_remove_account">Chỉ điện thoại này quên tài khoản đó, cùng với phiên đăng nhập của nó. Các máy chơi game gắn với tài khoản vẫn chơi ở nhà được, nhưng sẽ không có tài khoản cho tới khi bạn chọn một tài khoản tại Cài đặt → Máy chơi game → máy đó → Tài khoản của máy chơi game. Không có gì thay đổi trên máy chơi game hay trên chính tài khoản.</string>
+
+    <string name="faq_q_login_privacy">Ứng dụng có thấy mật khẩu của tôi không?</string>
+    <string name="faq_a_login_privacy">Không. Bạn nhập mật khẩu trên trang đăng nhập chính thức, còn ứng dụng này không có máy chủ riêng, nên không có gì bạn gõ ở đó đi qua chúng tôi. Ứng dụng lưu Account ID, Online ID và token đăng nhập trên điện thoại này, trong đó token và khóa ghép nối được mã hóa bằng Android keystore. Việc tra cứu Online ID đi qua một dịch vụ công khai.</string>
+
+    <!-- ============================== C. 串流與畫面 ============================== -->
+    <string name="faq_q_hud_panel_where">Các nút điều khiển nằm ở đâu khi đang stream?</string>
+    <string name="faq_a_hud_panel_where">Thanh trên cùng sẽ mờ dần sau vài giây. Chạm vào chỗ trống trên hình để hiện lại: biểu tượng thanh trượt mở bảng điều khiển nhanh, còn “Giữ để thoát” kết thúc stream. Nhấn giữ vào chỗ trống cũng mở bảng điều khiển nhanh.</string>
+
+    <string name="faq_q_free_720p">Bản miễn phí bị giới hạn tới đâu?</string>
+    <string name="faq_a_free_720p">Stream trong mạng nhà ở mức tối đa 720p và 30 fps với H.264, không giới hạn thời gian và không quảng cáo. Giới hạn được áp mỗi khi một phiên bắt đầu. Chế độ Tay cầm miễn phí trọn vẹn và không bị giới hạn. Stream trên Android TV cần Pro.</string>
+
+    <string name="faq_q_pro_quality">Bật 1080p và 60 fps bằng cách nào?</string>
+    <string name="faq_a_pro_quality">Cả hai đều cần Pro, là giao dịch mua một lần. Hãy chọn tại Cài đặt → Chất lượng hình ảnh: trang mua sẽ mở ra, và lựa chọn của bạn được áp dụng khi bạn quay lại. Bạn cũng có thể chọn trong mục “Chất lượng hình ảnh” của bảng điều khiển nhanh khi đang stream; nếu mua từ đó, hãy chọn lại mức mong muốn rồi chạm “Kết nối lại để áp dụng”.</string>
+    <string name="faq_a_pro_quality_paid">Hãy chọn tại Cài đặt → Chất lượng hình ảnh. Bạn cũng có thể chọn trong mục “Chất lượng hình ảnh” của bảng điều khiển nhanh khi đang stream, rồi chạm “Kết nối lại để áp dụng”. Điện thoại của bạn cũng phải theo được, nên nếu hình bị giật ở 1080p thì đáng để chạy Chẩn đoán kết nối một lần.</string>
+
+    <string name="faq_q_change_quality_mid_stream">Tôi có đổi độ phân giải hoặc tốc độ khung hình khi đang stream được không?</string>
+    <string name="faq_a_change_quality_mid_stream">Được. Mở bảng điều khiển nhanh, chọn trong mục “Chất lượng hình ảnh” rồi chạm “Kết nối lại để áp dụng”; hình sẽ dừng vài giây. Kết nối “Từ xa” không đổi được giữa chừng, nên lựa chọn của bạn sẽ áp dụng từ lần kết nối sau. Codec, bitrate và bộ giải mã nằm tại Cài đặt → Chất lượng hình ảnh.</string>
+
+    <string name="faq_q_aspect_modes">“Vừa màn hình”, “Kéo giãn cho đầy” và “Phóng to cho đầy” khác nhau thế nào?</string>
+    <string name="faq_a_aspect_modes">“Vừa màn hình” giữ nguyên tỷ lệ và để lại viền đen. “Kéo giãn cho đầy” lấp đầy màn hình và làm hình méo đi một chút. “Phóng to cho đầy” lấp đầy màn hình bằng cách cắt bớt các cạnh, thường là lựa chọn hợp lý trên điện thoại màn hình dài. Đổi tại Cài đặt → Tỷ lệ hiển thị, hoặc trong mục “Tỷ lệ hiển thị” của bảng điều khiển nhanh.</string>
+
+    <string name="faq_q_split_layout">Trên máy tính bảng hoặc điện thoại gập, tay cầm ảo che mất hình.</string>
+    <string name="faq_a_split_layout">Mở bảng điều khiển nhanh rồi đặt “Bố cục” thành “Chia đôi”: hình và tay cầm ảo được đặt tách nhau nên không cái nào che cái nào. “Tự động” đã làm vậy sẵn khi màn hình dựng dọc hoặc điện thoại gập đang mở một nửa. Các lựa chọn này chỉ xuất hiện trên máy tính bảng và điện thoại gập, và đều miễn phí.</string>
+
+    <string name="faq_q_screen_dim">Hình trông tối hơn bình thường.</string>
+    <string name="faq_a_screen_dim">Đó là “Làm tối màn hình” trong bảng điều khiển nhanh. Tùy chọn này làm tối hình để các nút trên màn hình nổi bật hơn; kéo xuống mức thấp nhất để tắt. Nó khác với “Độ mờ lớp phủ”, vốn làm mờ chính các nút.</string>
+
+    <string name="faq_q_stutter">Hình bị giật hoặc rớt khung.</string>
+    <string name="faq_a_stutter">Gần như luôn là do đường truyền không dây chứ không phải điện thoại. Hãy vào mạng 5 GHz của cùng router, lại gần router hơn, và nối dây cho máy chơi game nếu có thể. Hãy chạy chẩn đoán kết nối rồi xem thời gian phản hồi và ước tính tốc độ đường truyền: trên 30 ms hoặc dưới 15 Mbps thì hình sẽ không trụ nổi. Khi đang stream, hạ độ phân giải hoặc tốc độ khung hình trong bảng điều khiển nhanh sẽ đỡ ngay.</string>
+
+    <string name="faq_q_picture_glitch_fix">Hình bị vỡ hoặc đứng, nhưng âm thanh vẫn chạy.</string>
+    <string name="faq_a_picture_glitch_fix">Mở bảng điều khiển nhanh và chạm “Sửa hình” trong mục “Thao tác”: ứng dụng sẽ yêu cầu máy chơi game gửi hình mới. Nếu tình trạng cứ lặp lại, hãy hạ độ phân giải và chạy chẩn đoán kết nối.</string>
+
+    <string name="faq_q_perf_overlay_numbers">Các con số trên lớp phủ hiệu năng có nghĩa là gì?</string>
+    <string name="faq_a_perf_overlay_numbers">Độ trễ là tổng của thời gian phản hồi và thời gian điện thoại này giải mã và vẽ một khung hình, nên đây là con số ước tính, chưa tính máy chơi game và màn hình của bạn. Con số hiện màu xanh khi dưới 60 ms và màu đỏ khi trên 100 ms. Nếu bitrate thấp hơn nhiều so với mức bạn đặt, mạng đang kìm nó lại; nếu bitrate ổn mà giải mã lâu, điện thoại là nguyên nhân. Chọn “Gọn” hoặc “Chi tiết” trong bảng điều khiển nhanh. Lớp phủ này thuộc Pro.</string>
+    <string name="faq_a_perf_overlay_numbers_paid">Độ trễ là tổng của thời gian phản hồi và thời gian điện thoại này giải mã và vẽ một khung hình, nên đây là con số ước tính, chưa tính máy chơi game và màn hình của bạn. Con số hiện màu xanh khi dưới 60 ms và màu đỏ khi trên 100 ms. Nếu bitrate thấp hơn nhiều so với mức bạn đặt, mạng đang kìm nó lại; nếu bitrate ổn mà giải mã lâu, điện thoại là nguyên nhân. Chọn “Gọn” hoặc “Chi tiết” trong bảng điều khiển nhanh.</string>
+
+    <string name="faq_q_hevc_hdr_unavailable">Không chọn được HEVC hoặc HDR, hoặc stream lại dùng H.264.</string>
+    <string name="faq_a_hevc_hdr_unavailable">Cả hai đều thuộc Pro. HEVC còn cần điện thoại có bộ giải mã tương ứng, và HDR cần màn hình hỗ trợ; trang chất lượng hình ảnh sẽ ghi lý do một tùy chọn không dùng được. Nếu điện thoại không giải mã được định dạng đó khi stream bắt đầu, stream sẽ tự chuyển sang H.264 hoặc SDR và báo cho bạn.</string>
+    <string name="faq_a_hevc_hdr_unavailable_paid">HEVC cần điện thoại có bộ giải mã tương ứng, và HDR cần màn hình hỗ trợ; trang chất lượng hình ảnh sẽ ghi lý do một tùy chọn không dùng được. Nếu điện thoại không giải mã được định dạng đó khi stream bắt đầu, stream sẽ tự chuyển sang H.264 hoặc SDR và báo cho bạn.</string>
+
+    <string name="faq_q_ps4_hevc">HEVC hoặc HDR có dùng được với PS4 không?</string>
+    <string name="faq_a_ps4_hevc">Không. Mọi PS4, kể cả Slim và Pro, chỉ gửi H.264; HEVC và HDR là tính năng của PS5. Cài đặt codec áp dụng cho tất cả máy chơi game của bạn: trên PS5 dùng nguyên như vậy, còn phiên stream tới PS4 sẽ tự chuyển sang H.264 và báo cho bạn biết, nên nếu bạn cũng có PS5 thì cứ để HEVC bật.</string>
+
+    <string name="faq_q_pip">Stream có tiếp tục chạy khi tôi chuyển sang ứng dụng khác không?</string>
+    <string name="faq_a_pip">Có, với Pro. Khi rời ứng dụng trong lúc đang stream, hình sẽ thu nhỏ thành một cửa sổ nhỏ và vẫn tiếp tục chạy. Chạm vào cửa sổ để quay lại toàn màn hình mà không phải kết nối lại, hoặc đóng nó để kết thúc stream. Cửa sổ nổi không bật khi hình đang hiển thị trên TV, và bạn có thể tắt tính năng này tại Cài đặt → Cửa sổ nổi.</string>
+    <string name="faq_a_pip_paid">Có. Khi rời ứng dụng trong lúc đang stream, hình sẽ thu nhỏ thành một cửa sổ nhỏ và vẫn tiếp tục chạy. Chạm vào cửa sổ để quay lại toàn màn hình mà không phải kết nối lại, hoặc đóng nó để kết thúc stream. Cửa sổ nổi không bật khi hình đang hiển thị trên TV, và bạn có thể tắt tính năng này tại Cài đặt → Cửa sổ nổi.</string>
+
+    <string name="faq_q_mobile_data">Stream tốn bao nhiêu dữ liệu?</string>
+    <string name="faq_a_mobile_data">Tùy độ phân giải: mỗi giờ tối đa khoảng 1 GB ở 360p, 2.7 GB ở 540p, 4.5 GB ở 720p và 6.8 GB ở 1080p, và nhiều hơn nếu đặt bitrate thủ công. Mức dùng thực tế thường thấp hơn. Khi dùng dữ liệu di động, ứng dụng mặc định dùng 720p ở 30 fps, cho cả stream về nhà qua VPN lẫn “Từ xa”. Muốn giữ chất lượng của riêng bạn, hãy tắt Cài đặt → Dữ liệu di động.</string>
+
+    <!-- 外接顯示（13）：手機接電視，畫面過去、手柄留下 -->
+    <string name="faq_q_external_display">Có thể đưa hình lên TV không?</string>
+    <string name="faq_a_external_display">Được. Khi đang stream, hãy nối điện thoại với TV bằng cáp USB-C sang HDMI, hoặc bật truyền màn hình từ cài đặt hệ thống. Khi đó TV chỉ hiển thị game, còn điện thoại trở thành tay cầm. Đây là một phần của Pro; không có Pro thì TV vẫn phản chiếu toàn bộ màn hình điện thoại, kể cả các nút ảo. Không phải cài gì lên TV và cũng không phải đăng nhập ở đó, nên TV khách sạn hay TV nhà bạn bè đều dùng thoải mái.</string>
+    <string name="faq_a_external_display_paid">Được. Khi đang stream, hãy nối điện thoại với TV bằng cáp USB-C sang HDMI, hoặc bật truyền màn hình từ cài đặt hệ thống. Khi đó TV chỉ hiển thị game, còn điện thoại trở thành tay cầm. Không phải cài gì lên TV và cũng không phải đăng nhập ở đó, nên TV khách sạn hay TV nhà bạn bè đều dùng thoải mái.</string>
+
+    <string name="faq_q_external_lag">Hình trên TV có cảm giác bị trễ</string>
+    <string name="faq_a_external_lag">Trước hết hãy chuyển TV sang chế độ chơi game. Ở các chế độ hình ảnh thông thường, phần lớn TV làm tăng thêm 60 đến 120 ms độ trễ; chế độ chơi game kéo xuống còn 10 đến 30 ms, và không có thay đổi nào khác sánh được. Tiếp theo, cáp hơn hẳn truyền màn hình không dây: truyền không dây phải mã hóa lại hình thêm một lần nữa, cộng thêm hơn 100 ms. Cuối cùng mới tới bản thân luồng stream, mạng tốt thì nhanh hơn, và ở nhà nhanh hơn nhiều so với kết nối qua Internet.</string>
+
+    <string name="faq_q_external_not_working">Cắm cáp rồi mà không có gì xảy ra</string>
+    <string name="faq_a_external_not_working">Không phải điện thoại nào cũng xuất được hình qua cổng USB-C. Máy đầu bảng thường làm được, máy tầm trung thì hay không, và cắm thử mới biết. Hãy cắm cáp rồi chạy Chẩn đoán kết nối: mục “Màn hình ngoài” sẽ cho biết hệ thống có nhận ra TV hay không. Nếu không nhận, nguyên nhân nằm ở điện thoại hoặc bộ chuyển đổi, và cách vòng qua là dùng truyền màn hình không dây từ cài đặt hệ thống.</string>
+
+    <string name="faq_q_external_power">Cắm cáp HDMI rồi thì có sạc được không?</string>
+    <string name="faq_a_external_power">Chỉ được nếu dùng bộ chuyển đổi có cổng cấp nguồn riêng. Cổng USB-C đã bị tín hiệu hình chiếm, mà stream cộng với giải mã lại rất hao pin, nên nếu chơi lâu thì nên sắm một hub USB-C có HDMI và cổng sạc xuyên qua.</string>
+
+    <string name="faq_q_external_hotel_tv">TV trong phòng khách sạn không dùng được</string>
+    <string name="faq_a_external_hotel_tv">Một số TV khách sạn bị vô hiệu hóa cổng HDMI hoặc giấu cổng sau lưng màn hình, và ứng dụng không làm gì được với chuyện đó. Nếu TV có cổng mà bạn với tới được thì cáp hoạt động y như với TV bình thường. Nếu không, luồng stream vẫn chơi được trên điện thoại như thường lệ.</string>
+
+    <string name="faq_q_external_hdcp">Bảo vệ bản quyền có làm hình bị đen không?</string>
+    <string name="faq_a_external_hdcp">Không. Thứ ứng dụng giải mã là một luồng video thông thường, không phải nội dung được bảo vệ, nên TV hiển thị bình thường qua HDMI. Bạn sẽ không gặp cảnh màn hình đen như ở một số ứng dụng xem phim khi cắm màn hình ngoài.</string>
+
+    <!-- ============================== D. 手柄 ============================== -->
+    <string name="faq_q_virtual_pad_layout">Tôi di chuyển được các nút trên màn hình không?</string>
+    <string name="faq_a_virtual_pad_layout">Được, và miễn phí. Mở Cài đặt → Bố cục tay cầm để xem mọi bố cục, đổi tên hoặc xóa bố cục của riêng bạn, và chạm vào một bố cục để kéo, đổi kích thước, làm mờ hoặc ẩn bất kỳ nút nào. “Bố cục dựng sẵn” có Standard, Compact, Remote, Fighting và Racing để bắt đầu, còn “Xuất JSON” và “Nhập JSON” chuyển một bố cục sang điện thoại khác qua khay nhớ tạm. Trên điện thoại, bạn chỉnh bố cục ngang; máy tính bảng có thêm thẻ “Dọc” cho các bố cục dùng khi chia đôi màn hình.</string>
+
+    <string name="faq_q_custom_layout_in_stream">Có dùng được bố cục của riêng tôi khi stream không?</string>
+    <string name="faq_a_custom_layout_in_stream">Được. Trong bảng điều khiển nhanh, ở mục “Bố cục”, chạm “Tùy chỉnh” rồi chọn một trong các bố cục ngang của bạn. “Gọn” và “Tiêu chuẩn” là hai lựa chọn dựng sẵn, được thiết kế để che hình ít nhất có thể. Nếu bố cục bạn đã chọn bị xóa, stream sẽ quay về “Gọn”. Khi chỉnh một bố cục dựng sẵn, phiên bản của bạn được lưu thành bản sao, nên bản gốc vẫn còn.</string>
+
+    <string name="faq_q_pad_in_stream">Tay cầm ảo biến mất hoặc mờ nhạt khi đang stream.</string>
+    <string name="faq_a_pad_in_stream">Hãy xem mục “Tay cầm” trong bảng điều khiển nhanh: “Tự động” ẩn tay cầm ảo khi có tay cầm thật được kết nối, “Ẩn” luôn ẩn, còn “Luôn hiện” giữ nó trên màn hình. “Chế độ tối giản” cũng ẩn nó. Stream bắt đầu với bố cục “Gọn”, có các phím nhỏ và mờ hơn, nên nếu khó nhìn, hãy chuyển “Bố cục” sang “Tiêu chuẩn” hoặc tăng “Độ mờ lớp phủ”.</string>
+
+    <string name="faq_q_stick_dpad_toggle">Làm sao chuyển giữa cần analog và D-pad trên bố cục Gọn?</string>
+    <string name="faq_a_stick_dpad_toggle">Chạm vào thẻ nhỏ ở mép dưới của nút tròn. Nút sẽ chuyển giữa cần analog và D-pad, và bên trái, bên phải chuyển riêng với nhau.</string>
+
+    <string name="faq_q_touchpad_onscreen">Touchpad trên màn hình dùng thế nào?</string>
+    <string name="faq_a_touchpad_onscreen">Trượt một hoặc hai ngón tay trên đó để gửi thao tác chạm, và chạm nhanh để nhấn touchpad. Chưa hỗ trợ nhấn giữ.</string>
+
+    <string name="faq_q_physical_gamepad">Tôi dùng tay cầm thật với ứng dụng được không?</string>
+    <string name="faq_a_physical_gamepad">Được. Mọi tay cầm mà Android nhận qua Bluetooth hoặc USB đều được chuyển tiếp, với sơ đồ phím mặc định chọn theo hãng sản xuất. Ở chế độ Tay cầm, tay cầm ảo vẫn dùng được song song. Khi đang stream, ứng dụng hỏi một lần có hiện thêm tay cầm ảo không, và sau này bạn đổi lại trong mục “Tay cầm” của bảng điều khiển nhanh. Nhiều tay cầm cộng với tay cầm ảo đều được máy chơi game tính là một tay cầm.</string>
+
+    <string name="faq_q_remap_buttons">Các nút trên tay cầm của tôi nằm sai chỗ.</string>
+    <string name="faq_a_remap_buttons">Kết nối tay cầm, mở Cài đặt → Gán phím rồi chọn tay cầm đó. Chạm vào một thao tác và bấm phím bạn muốn; cần analog có thể đảo chiều, và “Thử trực tiếp” cho thấy mỗi phím gửi đi gì. Chạm “Lưu” để giữ thay đổi. Sơ đồ phím được lưu theo mẫu tay cầm, nên hai tay cầm cùng mẫu dùng chung, và “Đặt lại” sẽ trả về mặc định.</string>
+
+    <string name="faq_q_missing_ps_button">Tay cầm của tôi không có nút PS hay touchpad, hoặc bấm vào thì không có tác dụng.</string>
+    <string name="faq_a_missing_ps_button">Hầu hết tay cầm có tổ hợp phím: Select và Start cùng lúc đóng vai trò nút PS, Select và L3 đóng vai trò nhấn touchpad. Tay cầm vốn đã có nút PS thì chỉ có tổ hợp touchpad. Không đổi được các tổ hợp này, nhưng tại Cài đặt → Gán phím bạn có thể gán PS, Touchpad hoặc MIC cho bất kỳ phím đơn nào. Bố cục “Tiêu chuẩn” trên màn hình cũng có đủ mọi phím.</string>
+
+    <string name="faq_q_console_controller_phone">Tay cầm dành cho máy chơi game có dùng đầy đủ tính năng trên điện thoại không?</string>
+    <string name="faq_a_console_controller_phone">Qua Bluetooth, các nút và cần analog được chuyển tiếp, nhưng thao tác vuốt touchpad, cảm biến chuyển động và micrô thì không. Khi nối qua USB lúc đang stream, hãy chạm “Cho phép” trong bảng điều khiển nhanh để dùng cò thích ứng, thanh đèn và rung phản hồi của tay cầm, miễn phí cho mọi người. Nếu hiện “Truy cập USB bị chặn”, một trình điều khiển khác trên điện thoại đang giữ tay cầm, nên hãy kết nối bằng Bluetooth.</string>
+
+    <string name="faq_q_vibration">Rung và “Rung phản hồi khi bấm” hoạt động thế nào?</string>
+    <string name="faq_a_vibration">Rung từ game được gửi tới tay cầm thật nếu nó có mô-tơ, nếu không thì tới điện thoại. Cú rung ngắn khi bạn bấm phím trên màn hình là “Rung phản hồi khi bấm” trong mục “Nhập liệu” của menu chế độ Tay cầm: mỗi lần chạm chuyển sang mức tiếp theo, từ tắt lên 3, và mức bạn chọn sẽ được ghi nhớ.</string>
+
+    <string name="faq_q_mic_gyro">Micrô và cảm biến chuyển động nằm ở đâu?</string>
+    <string name="faq_a_mic_gyro">Ở chế độ Tay cầm, cả hai đều nằm trong mục “Nhập liệu” của menu. Cảm biến chuyển động gửi dữ liệu con quay hồi chuyển và gia tốc kế của điện thoại, và luôn tắt khi bắt đầu mỗi lần kết nối. Micrô sẽ hỏi quyền trước; sau đó, chạm vào để chuyển giữa “Đang bật” và “Đã tắt tiếng”. Khi đang stream thì không có cảm biến chuyển động, còn micrô là phím MIC trên tay cầm ảo. Cả hai đều miễn phí.</string>
+
+    <string name="faq_q_quick_actions">Làm sao cho máy chơi game nghỉ hoặc về màn hình chính của máy?</string>
+    <string name="faq_a_quick_actions">Ở chế độ Tay cầm, mục “Thao tác” trong menu có “Đánh thức máy chơi game”, “Cho máy chơi game nghỉ”, “Màn hình chính của máy” và “Khóa màn hình”, tùy chọn bỏ qua mọi thao tác chạm cho tới khi bạn mở khóa. Nút PS trên tay cầm ảo cũng dùng được.</string>
+
+    <string name="faq_q_remote_layout">Tôi có dùng nó để điều khiển ứng dụng xem video trên máy chơi game được không?</string>
+    <string name="faq_a_remote_layout">Được. Ở chế độ Tay cầm, hãy bật “Bố cục kiểu remote” trong mục “Bố cục” của menu để có các phím lớn dành cho ứng dụng đa phương tiện. Tắt nó đi để chọn bố cục khác.</string>
+
+    <!-- ============================== D1. 直播（docs/28 §4.7、L10）============================== -->
+    <string name="faq_q_live_what_needed">Tôi cần gì để phát trực tiếp?</string>
+    <string name="faq_a_live_what_needed">Máy chơi game của chính bạn, đã được thiết lập trong ứng dụng này, và một tài khoản trên nền tảng bạn muốn phát lên. Không cần máy tính, cũng không cần card capture. Chạm “Phát trực tiếp” trên thẻ máy chơi game rồi làm theo các bước: cách chơi, nơi phát, kết nối nền tảng và kiểm tra lần cuối. Nếu đang chơi, hãy mở bảng điều khiển nhanh và chạm “Phát trực tiếp” ở đó. Trong lúc phát trực tiếp, chạm vào nhãn ở góc để mở bảng phát trực tiếp.</string>
+
+    <string name="faq_q_live_platforms">Tôi phát trực tiếp được lên những nền tảng nào?</string>
+    <string name="faq_a_live_platforms">Twitch, YouTube và Kick, cùng TikTok LIVE, Facebook, Instagram, X, Rumble, Telegram, Bilibili, Huya, Douyu, TwitCasting, niconico, SOOP, CHZZK và VK Video Live. Các dịch vụ phát đa nền tảng như Restream và Castr chuyển một luồng tới nhiều nền tảng hơn nữa, còn “Máy chủ tùy chỉnh” nhận mọi địa chỉ RTMP hoặc RTMPS. Nền tảng có nhãn “Có điều kiện” chỉ cho một số tài khoản phát; hãy chọn nền tảng đó để xem yêu cầu cụ thể.</string>
+
+    <string name="faq_q_live_no_pc_quality">Không có máy tính hay card capture thì có thật sự dùng được không? Chất lượng ra sao?</string>
+    <string name="faq_a_live_no_pc_quality">Được. Điện thoại làm cả hai việc: nhận game từ máy chơi game, thêm những gì bạn đặt lên trên và gửi kết quả tới nền tảng. Hình bắt nguồn từ những gì Remote Play gửi, tối đa 1080p không có HDR và đã bị máy chơi game nén một lần, nên card capture sẽ cho hình nét hơn. Để có kết quả tốt nhất, hãy stream máy chơi game ở 1080p qua Wi-Fi nhà. Nếu luồng stream từ máy chơi game đang dùng HDR khi bạn phát trực tiếp, màu trên livestream có thể bị nhạt, nên hãy tắt HDR tại Cài đặt → Chất lượng hình ảnh rồi kết nối lại.</string>
+
+    <string name="faq_q_live_capture_mode">“Chế độ Live” là gì, và tôi kết nối tay cầm vào đâu?</string>
+    <string name="faq_a_live_capture_mode">Chế độ này dành cho lúc bạn chơi trên TV còn điện thoại lo phần phát trực tiếp, như một card capture. Hãy chọn “Trên TV” ở bước đầu tiên. Khi đó điện thoại hiện những gì người xem thấy, không có tay cầm ảo và không có tiếng game, vì TV đã phát tiếng. Kết nối tay cầm với điện thoại qua Bluetooth hoặc USB, trong đó USB ổn định nhất, rồi vừa chơi vừa nhìn TV. Tay cầm nối thẳng với máy chơi game không thể chơi cùng lúc: máy coi đó là một người dùng khác, và hai bên cứ giành quyền điều khiển của nhau. Đeo tai nghe, hoặc để điện thoại xa loa TV, sẽ giữ tiếng TV không lọt vào micrô.</string>
+
+    <string name="faq_q_live_stream_key">Tôi lấy URL máy chủ và khóa luồng ở đâu?</string>
+    <string name="faq_a_live_stream_key">Sau khi chọn nền tảng, bước kết nối có mục “Tìm khóa luồng ở đâu”: chạm “Xem các bước” để xem hướng dẫn của nền tảng đó, hoặc nút bên dưới để mở trang của nó. Hãy sao chép khóa luồng, và cả URL máy chủ nếu nền tảng có cung cấp. Khi khay nhớ tạm có địa chỉ hoặc khóa, ứng dụng sẽ đề nghị dùng luôn và tách một địa chỉ đầy đủ ra hai ô. Với Twitch và YouTube, bạn có thể thấy nút “Đăng nhập bằng” thay thế, khi đó khóa sẽ được lấy giúp bạn. Khóa được lưu mã hóa trên điện thoại này; đổi hoặc xóa tại Cài đặt → Nơi phát.</string>
+
+    <string name="faq_q_live_key_rejected">Ứng dụng báo nền tảng đã từ chối khóa luồng.</string>
+    <string name="faq_a_live_key_rejected">Khóa có thể bị gõ sai, đã hết hạn hoặc đã bị thay bằng khóa mới hơn, hoặc tài khoản chưa được phép phát trực tiếp. Hãy sao chép khóa mới từ nền tảng và dán tại Cài đặt → Nơi phát → “Đổi khóa”. Nếu khóa đúng, hãy kiểm tra điều kiện của nền tảng: Twitch chỉ hiện khóa sau khi bạn bật xác thực hai yếu tố, kênh YouTube phải được xác minh và lần đầu có thể mất tới 24 giờ, còn TikTok và Facebook có ngưỡng người theo dõi. Nếu nền tảng kết thúc một livestream đang chạy, có thể cùng khóa đó đang phát ở nơi khác.</string>
+
+    <string name="faq_q_live_tiktok_key">TikTok không cấp khóa luồng cho tôi. Giờ làm sao?</string>
+    <string name="faq_a_live_tiktok_key">TikTok tự quyết tài khoản nào được cấp: bạn cần đủ 18 tuổi trở lên và thường phải có ít nhất 1.000 người theo dõi, mà kể cả vậy cũng chưa chắc. Khi tài khoản đã được cấp, khóa nằm trong LIVE Center của TikTok trên máy tính, sau khi bạn đặt tiêu đề và danh mục. TikTok thường cấp khóa mới cho mỗi buổi, nên ứng dụng sẽ nhắc bạn dán khóa mới mỗi lần phát trực tiếp; Instagram, Bilibili và Douyu cũng vậy. Instagram còn cần 1.000 người theo dõi trên tài khoản công khai, và Bilibili cần 5.000 người theo dõi cùng xác minh danh tính thật.</string>
+
+    <string name="faq_q_live_mic_voice">Người xem có nghe được micrô của tôi và đồng đội không?</string>
+    <string name="faq_a_live_mic_voice">Micrô của bạn chỉ lên livestream khi bạn bật, bằng “Micrô” ở đầu bảng phát trực tiếp hoặc “Micrô lên livestream” trong tab “Âm thanh”; mặc định là tắt. Việc này tách biệt với trò chuyện thoại qua máy chơi game, tức phím MIC trên tay cầm ảo, nên bạn có thể nói với người xem, với đồng đội, với cả hai hoặc không với ai cả. Đồng đội chỉ lên livestream nếu máy chơi game trộn giọng họ vào tiếng game gửi tới điện thoại này: những gì bạn nghe từ điện thoại khi stream bình thường cũng là những gì người xem nghe.</string>
+
+    <string name="faq_q_live_viewers_see">Người xem có thấy thông báo hay các nút trên màn hình của tôi không?</string>
+    <string name="faq_a_live_viewers_see">Không. Livestream được dựng từ hình và tiếng game mà máy chơi game gửi, cộng với camera, thẻ cảnh và dấu nhỏ ở góc khi chúng đang bật. Tay cầm ảo, bảng điều khiển nhanh, bảng phát trực tiếp cùng nhãn của nó, thông báo và mọi thứ khác trên điện thoại đều không bao giờ lọt vào. Muốn che game trong chốc lát, chẳng hạn khi gõ mật khẩu trên máy chơi game, hãy chạm “Che” ở đầu bảng phát trực tiếp: hình và tiếng game sẽ được thay bằng một thẻ cho tới khi bạn chạm lại.</string>
+
+    <string name="faq_q_live_camera">Làm sao để thêm camera của tôi?</string>
+    <string name="faq_a_live_camera">Mở bảng phát trực tiếp và, trong tab “Cảnh”, bật “Hiện camera của tôi” ở mục “Camera”. Hãy chọn bố cục có chỗ cho camera, như “Camera ở góc” hoặc “Thanh bên”; “Toàn màn hình” thì không có. Kéo khung để di chuyển camera, khung sẽ tự bám vào góc gần nhất, và cùng tab đó có camera trước hoặc sau, lật gương, hình dạng, viền và kích thước. Lần đầu ứng dụng sẽ xin quyền camera, và nếu bạn từ chối thì mọi thứ khác vẫn hoạt động.</string>
+
+    <string name="faq_q_live_vertical">Làm sao để phát trực tiếp khung dọc?</string>
+    <string name="faq_a_live_vertical">Ở bước cuối trước khi phát trực tiếp, đặt “Khung hình” thành “Dọc 9:16”. Các bố cục dọc trong tab “Cảnh” gồm “Ở giữa”, với game ở chính giữa trên nền làm mờ, “Xếp chồng”, với game ở trên và chỗ cho camera bên dưới, và “Lấp đầy”, với game được cắt cho đầy màn hình. Khi bạn chọn nền tảng thường được xem theo chiều dọc, như TikTok hoặc Instagram, ứng dụng sẽ tự chuyển sang khung dọc nếu được.</string>
+
+    <string name="faq_q_live_two_platforms">Tôi có phát lên hai nền tảng cùng lúc được không?</string>
+    <string name="faq_a_live_two_platforms">Được. Cùng một livestream có thể phát lên hai nền tảng, và bạn còn có thể gửi thêm một bản ở khung hình còn lại lên nền tảng thứ ba, ví dụ bản ngang lên Twitch và YouTube, cộng bản dọc lên TikTok. Hãy thiết lập ở “Phát thêm lên” trong bước cuối trước khi phát trực tiếp. Mọi luồng đều được tải lên từ điện thoại, nên mỗi luồng cần một phần tốc độ tải lên riêng, và thêm một khung hình nữa cũng khiến điện thoại làm việc nặng hơn. Nếu một nơi phát bị lỗi, các nơi còn lại vẫn tiếp tục phát. Muốn tới được nhiều nền tảng hơn, hãy phát một lần lên dịch vụ phát đa nền tảng như Restream rồi kết nối các nền tảng của bạn ở đó.</string>
+
+    <string name="faq_q_live_stutter">Livestream bị giật hoặc cứ rớt.</string>
+    <string name="faq_a_live_stutter">Nguyên nhân thường là tốc độ tải lên, vì livestream đi ra qua chính mạng Wi-Fi mà game đi vào. Khi tải lên chật vật, ứng dụng hạ bitrate trước rồi tới tốc độ khung hình, và nâng lại khi mạng hồi phục; ứng dụng không đổi độ phân giải trong lúc phát. Nếu mất kết nối, ứng dụng tự kết nối lại và việc ghi hình vẫn tiếp tục. Hãy phát từ Wi-Fi nhà, tốt nhất là 5 GHz và gần router, chọn chất lượng thấp hơn trước khi phát trực tiếp, và xem tab “Trạng thái” trong bảng phát trực tiếp để biết chuyện gì đang xảy ra. Dữ liệu di động và chơi từ bên ngoài mạng nhà vẫn dùng được, nhưng hình sẽ kém hơn.</string>
+
+    <string name="faq_q_live_phone_hot">Điện thoại bị nóng khi phát trực tiếp.</string>
+    <string name="faq_a_live_phone_hot">Vừa nhận game, vừa dựng livestream và mã hóa nó cùng lúc là việc nặng với điện thoại. Khi máy nóng lên, ứng dụng tự hạ dần: trước là tốc độ khung hình, rồi camera xuống 15 fps, rồi tắt camera, rồi tới luồng thứ hai nếu có, và tab “Trạng thái” sẽ cho biết lý do. Độ phân giải giữ nguyên trong lúc phát, nên nếu điện thoại cứ nóng, lần sau hãy bắt đầu ở 720p30. Hãy tháo ốp và để điện thoại ở chỗ thoáng; trong “Chế độ Live”, “Màn hình đen tiết kiệm pin” cũng giúp ích.</string>
+
+    <string name="faq_q_live_screen_off">Tôi có tắt màn hình hoặc chuyển ứng dụng khi đang phát trực tiếp được không?</string>
+    <string name="faq_a_live_screen_off">Không. Livestream chạy trên trang stream. Khi bật “Cửa sổ nổi” trong Cài đặt, rời ứng dụng sẽ thu game vào một cửa sổ nhỏ và livestream vẫn tiếp tục. Nếu trang stream rời khỏi màn hình quá khoảng 15 giây, chẳng hạn bị ứng dụng khác che hoặc màn hình tắt, livestream sẽ dừng, còn thoát khỏi trang stream sẽ kết thúc livestream ngay. Trong “Chế độ Live”, “Màn hình đen tiết kiệm pin” làm đen và giảm độ sáng màn hình trong khi livestream vẫn tiếp tục; chạm vào bất cứ đâu để bật lại.</string>
+
+    <string name="faq_q_live_console_drop">Nếu máy chơi game mất kết nối khi đang phát trực tiếp thì sao?</string>
+    <string name="faq_a_live_console_drop">Livestream vẫn tiếp tục và người xem thấy thẻ “Quay lại ngay”. Khi kết nối tới máy chơi game trở lại, game sẽ tự hiện lại; sau khoảng 3 phút không có kết nối, livestream sẽ kết thúc. Điều này chỉ áp dụng khi kết nối tự rớt: nếu bạn tự kết thúc phiên thì livestream cũng kết thúc. Bạn cũng có thể tự hiện thẻ này bằng “BRB” ở đầu bảng phát trực tiếp.</string>
+
+    <string name="faq_q_live_blocked_card">Người xem thấy một thẻ báo phần này không được hiện trên livestream.</string>
+    <string name="faq_a_live_blocked_card">Một số game và màn hình của máy chơi game không cho hiển thị từ xa, nên máy chơi game ngừng gửi hình của chúng. Thay vì hình đen hoặc đứng hình, người xem sẽ thấy thẻ đó, và game sẽ tự hiện lại ngay khi máy chơi game gửi hình trở lại. Không có cài đặt nào thay đổi được điều này; nó tùy vào game.</string>
+
+    <string name="faq_q_live_recordings">Bản ghi hình của tôi được lưu ở đâu?</string>
+    <string name="faq_a_live_recordings">Hãy bật “Đồng thời lưu video trên điện thoại này” ở bước cuối trước khi phát trực tiếp, hoặc chọn “Chỉ ghi hình, không phát”. Trên Android 10 trở lên, video hoàn chỉnh được lưu vào Movies/Relaypad, nên sẽ hiện trong thư viện ảnh và trình quản lý tệp. Trên các phiên bản cũ hơn, video nằm trong thư mục riêng của ứng dụng, Android/data/com.relaypad.remoteplay.app/files/Movies, và sẽ bị xóa khi bạn gỡ ứng dụng. Trang tóm tắt sau livestream có “Mở” và “Chia sẻ” cho video.</string>
+
+    <!-- 人人都有這一題。關浮水印不收費（live_watermark_paid 關著）時用這一版：任何人都能關，答案不提 Pro -->
+    <string name="faq_q_live_watermark">Tôi có di chuyển hoặc tắt được dấu ở góc livestream không?</string>
+    <string name="faq_a_live_watermark">Được. Trong tab “Cảnh” của bảng phát trực tiếp, mục “Hình mờ” có “Hiện hình mờ” và lựa chọn góc.</string>
+    <!-- 關浮水印收費時（live_watermark_paid 預設開）用這一版。早期用戶也看得到，所以不提試用。預設角落照 LiveSettings.watermarkCorner -->
+    <string name="faq_a_live_watermark_pro">Bạn di chuyển được, nhưng muốn tắt thì cần Pro. Mọi buổi phát đều có một dấu Relaypad nhỏ ở góc, ngay từ buổi đầu tiên. Bạn chọn được bất kỳ góc nào trong bốn góc ở mục “Hình mờ” trong tab “Cảnh” của bảng phát trực tiếp; mặc định là góc trên phải. Khi có Pro, hãy tắt “Hiện hình mờ” ở cùng chỗ đó.</string>
+
+    <!-- 只給新用戶（進階功能收費）。清單不在這裡重寫，指到購買區 faq_q_pro_contents 的題目原文，兩邊不會講得不一樣 -->
+    <string name="faq_q_live_pro_trial">Các buổi dùng thử Pro gồm những gì, và hết dùng thử thì sao?</string>
+    <string name="faq_a_live_pro_trial">Vài buổi phát đầu tiên của bạn được dùng khung camera, khung dọc 9:16, nền tảng thứ hai và phát lại tức thì; bảng phát trực tiếp hiện số buổi dùng thử còn lại, và buổi phát ngắn hơn 5 phút không được tính. Dùng thử không gồm việc tắt hình mờ ở góc. Sau đó bạn vẫn phát trực tiếp miễn phí được, không giới hạn thời gian, lên một nền tảng ở tối đa 1080p60, có cả ghi hình; phần còn lại cần Pro, được liệt kê trong “Pro thêm những gì?”. Camera, bố cục và các cài đặt khác của bạn vẫn được giữ, nên mua Pro là mọi thứ trở lại ngay.</string>
+
+    <!-- 只給早期用戶（live_paid_since 有設、這支手機在那之前就裝了，FaqLiveOffer.earlyAccess）。
+         比的是首次安裝時間：換新手機或解除安裝重裝才算新安裝，清除資料不算 -->
+    <string name="faq_q_live_early_access">Tôi có cần Pro cho camera, khung dọc hay nền tảng thứ hai không?</string>
+    <string name="faq_a_live_early_access">Không. Relaypad được cài trên điện thoại này trước khi các tính năng đó bắt đầu cần Pro, nên khung camera, khung dọc 9:16, nền tảng thứ hai và phát lại tức thì đều miễn phí ở đây, không có lượt dùng thử nào phải tính. Cài trên điện thoại mới, hoặc gỡ cài đặt rồi cài lại, sẽ được tính là một lần cài mới.</string>
+
+    <string name="faq_q_live_console_broadcast">Tôi có dùng tính năng phát sóng có sẵn của máy chơi game cùng lúc được không?</string>
+    <string name="faq_a_live_console_broadcast">Thường là không: máy chơi game thường không phát sóng trong lúc đang chạy phiên Remote Play, và ứng dụng này không bao giờ đụng tới tính năng đó. Dù vậy bạn cũng không cần đến nó, vì điện thoại tự phát trực tiếp được, và lên nhiều nền tảng hơn những gì máy chơi game hỗ trợ.</string>
+
+    <!-- ============================== D2. AI 副駕駛 ============================== -->
+    <string name="faq_q_copilot_cost">Trợ lý AI có tốn phí không?</string>
+    <string name="faq_a_copilot_cost">Chúng tôi không thu phí. Tính năng này chạy bằng API key của riêng bạn: chúng tôi không bao giờ đụng tới key và không cộng thêm khoản nào, nhà cung cấp sẽ tính phí trực tiếp với bạn theo mức bạn dùng. Mục “Hướng dẫn game” trong Cài đặt → Trợ lý AI ghi chi phí ước tính cho mỗi bản hướng dẫn với nhà cung cấp bạn đã chọn, và mục “Mức sử dụng” lưu lại ước tính của tháng này, kể cả số lượt tìm kiếm web đã dùng.</string>
+
+    <string name="faq_q_copilot_privacy">Màn hình của tôi được gửi đi đâu?</string>
+    <string name="faq_a_copilot_privacy">Chỉ khi bạn hỏi: chủ đề hướng dẫn, tên game và, nếu bạn đính kèm, một khung hình đã thu nhỏ của luồng stream sẽ được gửi thẳng tới nhà cung cấp bạn đã thiết lập, và chính nhà cung cấp đó thực hiện việc tìm kiếm web. Không có máy chủ nào của chúng tôi ở giữa, và chúng tôi không lưu nhật ký; các bản hướng dẫn chỉ được lưu trên điện thoại này. Key của bạn được lưu dạng mã hóa trên điện thoại này, và khi chưa có key thì không có gì được gửi đi cả.</string>
+
+    <string name="faq_q_copilot_guide">Hướng dẫn game lấy từ đâu?</string>
+    <string name="faq_a_copilot_guide">Khi bạn tìm hướng dẫn, mô hình bạn đã thiết lập sẽ tự tìm trên web: Anthropic, Google, OpenAI và DeepSeek đều chạy việc tìm kiếm ở phía họ. Mô hình đọc kết quả rồi viết hướng dẫn từng bước bằng ngôn ngữ của bạn, kèm danh sách nguồn bên dưới. Các bản hướng dẫn chỉ được lưu trên điện thoại này, nên mở lại không tốn phí.</string>
+
+    <string name="faq_q_copilot_guide_nosearch">Sao hướng dẫn của tôi ghi “Không tìm trên web”?</string>
+    <string name="faq_a_copilot_guide_nosearch">Chỉ Anthropic, Google, DeepSeek và endpoint chính thức của OpenAI mới tìm được trên web. Endpoint tương thích OpenAI tự host hoặc của bên thứ ba, như OpenRouter hay Ollama, sẽ trả lời bằng kiến thức sẵn có của mô hình, có thể đã lỗi thời với các game mới. Muốn có hướng dẫn được tìm trên web, hãy chọn thẻ Anthropic, Google hoặc DeepSeek, hoặc nhập endpoint chính thức của OpenAI vào thẻ “Tương thích OpenAI”.</string>
+
+    <string name="faq_q_copilot_guide_cost">Mỗi bản hướng dẫn tốn bao nhiêu?</string>
+    <string name="faq_a_copilot_guide_cost">Anthropic và OpenAI tính khoảng một cent Mỹ cho mỗi lượt tìm kiếm web, chưa kể phí token, nên mỗi bản hướng dẫn khoảng 8 đến 15 cent. Google cho miễn phí hàng nghìn lượt tìm kiếm mỗi tháng. DeepSeek chỉ tính phí token, chưa tới một cent. “Độ sâu tìm kiếm” trong Cài đặt giới hạn số lượt tìm kiếm, và “Mức sử dụng” hiển thị ước tính của tháng này.</string>
+
+    <string name="faq_q_copilot_get_key">Làm sao để lấy API key?</string>
+    <string name="faq_a_copilot_get_key">Anthropic: tạo key trong mục API keys của Anthropic Console. Google: chạm “Get API key” trong Google AI Studio. DeepSeek: tạo key trong mục API keys trên nền tảng DeepSeek. “Tương thích OpenAI”: dùng key lấy từ trang quản lý của nhà cung cấp, chẳng hạn OpenAI hoặc OpenRouter; với Ollama chạy trên máy tính của bạn, hãy nhập địa chỉ của nó vào “Base URL”, ô key nhập gì cũng được, và chọn mô hình đọc được hình ảnh. Thẻ Anthropic, Google và DeepSeek trong Cài đặt → Trợ lý AI đều có liên kết “Lấy key”.</string>
+
+    <string name="faq_q_copilot_wrong">Sao hướng dẫn lại sai?</string>
+    <string name="faq_a_copilot_wrong">Nguồn có thể đã cũ, hoặc nói về phiên bản hay nền tảng khác; khi nguồn có ghi phiên bản, hướng dẫn sẽ nêu rõ phiên bản đó. Hãy hỏi thêm kèm tên chương, tên boss hoặc build của bạn, hướng dẫn sẽ được viết lại cho bạn. Nếu tên game bị thiếu hoặc sai, hãy sửa trong bảng trước khi tìm, hoặc thử mô hình khác trong Cài đặt.</string>
+
+    <string name="faq_q_copilot_voice">Làm sao để đổi lệnh giọng nói?</string>
+    <string name="faq_a_copilot_voice">Có sẵn 8 lệnh, như “Mở bản đồ”, “Tạm dừng” và “Chụp màn hình”. Mở Cài đặt → Trợ lý AI → Lệnh giọng nói rồi chạm vào một lệnh để đổi nút mà lệnh đó bấm, hoặc thêm câu nói của riêng bạn; câu nào không phải lệnh sẽ được đưa vào bảng hướng dẫn game, làm chủ đề hoặc câu hỏi thêm. Trên điện thoại không có dịch vụ nhận dạng giọng nói, hoặc chưa cấp quyền micrô, hãy gõ chữ trong bảng.</string>
+
+    <string name="faq_q_copilot_region">Trợ lý AI không kết nối được tới nhà cung cấp?</string>
+    <string name="faq_a_copilot_region">Yêu cầu AI không đi qua “Proxy kết nối PSN” của ứng dụng; chúng đi ra bằng chính kết nối mạng của điện thoại. Nếu nơi bạn ở không kết nối được tới Anthropic, Google hoặc DeepSeek, hãy chuyển sang nhà cung cấp khác hoặc “Tương thích OpenAI” và nhập một endpoint bạn kết nối được, hoặc Ollama trên máy tính của bạn. “Kiểm tra kết nối” ngay trên trang đó sẽ cho bạn biết đã dùng được chưa.</string>
+
+    <string name="faq_q_copilot_off">Làm sao để tắt Trợ lý AI?</string>
+    <string name="faq_a_copilot_off">Tắt “Dùng Trợ lý AI” trong Cài đặt → Trợ lý AI. Khi đó, nhấn giữ hình stream sẽ lại mở bảng điều khiển nhanh, và các phím AI cũng biến mất khỏi thanh trên cùng. Muốn xóa luôn key, hãy chạm “Xóa” bên cạnh key; bản sao đã mã hóa sẽ bị xóa ngay lập tức.</string>
+
+    <string name="faq_q_copilot_accessibility">Nếu nhìn màn hình không rõ thì tôi có dùng được không?</string>
+    <string name="faq_a_copilot_accessibility">Được. “Mô tả màn hình” trong bảng điều khiển nhanh, hoặc nói “Đọc cho tôi nghe” vào nút giọng nói, sẽ nói điều quan trọng nhất trước rồi đọc to chữ trên màn hình. Hướng dẫn trong bảng dùng được với TalkBack, và có thể đánh dấu từng bước đã xong. Khi bật TalkBack, phần mô tả màn hình trên thanh phụ đề sẽ được TalkBack đọc; nếu không dùng TalkBack, hãy bật “Đọc to câu trả lời” trong Cài đặt.</string>
+
+    <!-- ============================== E. 付費與退款 ============================== -->
+    <string name="faq_q_controller_free">Tôi có phải trả tiền để dùng điện thoại làm tay cầm không?</string>
+    <string name="faq_a_controller_free">Không. Chế độ Tay cầm miễn phí trọn vẹn, không giới hạn thời gian và không quảng cáo: tay cầm ảo, trình chỉnh sửa bố cục, tay cầm thật, gán phím, phản hồi rung, cảm biến chuyển động, touchpad, micrô, đánh thức và cho máy chơi game nghỉ, cùng số lượng máy chơi game và tài khoản tùy thích. Không có gì trong chế độ Tay cầm đòi bạn phải mua.</string>
+
+    <string name="faq_q_pro_not_subscription">Pro có phải là gói thuê bao không?</string>
+    <string name="faq_a_pro_not_subscription">Pro hiện là giao dịch mua một lần gắn với tài khoản Google của bạn. Bạn trả một lần cho các tính năng Pro có sẵn tại thời điểm mua, không bị tính phí theo từng buổi phát, và số tiền bạn trả là giá hiển thị trong cửa sổ thanh toán của Google Play. Nếu một giao dịch mua được hoàn tiền, Pro sẽ bị gỡ vào lần tiếp theo ứng dụng kiểm tra với Google Play.</string>
+
+    <string name="faq_q_pro_contents">Pro thêm những gì?</string>
+    <string name="faq_a_pro_contents">Pro bổ sung cho việc phát trực tiếp: khung camera và các bố cục chừa chỗ cho nó, bố cục dọc 9:16, hai nền tảng cùng lúc cộng thêm một bản ở khung hình còn lại lên nền tảng thứ ba, phát lại tức thì 30 giây gần nhất, và tắt hình mờ ở góc. Bạn có thể dùng thử tất cả trong vài buổi phát đầu tiên, trừ việc tắt hình mờ. Mọi thứ khác đều miễn phí: chế độ Tay cầm trọn vẹn, stream tối đa 1080p và 60 fps với HEVC và HDR, chơi từ bên ngoài mạng nhà, Android TV, cửa sổ nổi, chẩn đoán kết nối, và phát trực tiếp lên một nền tảng ở tối đa 1080p60 không giới hạn thời gian, gồm cả bitrate thủ công và ghi hình.</string>
+    <!-- 早期用戶（進階功能免費、只賣關浮水印）用這一版。不提試用 -->
+    <string name="faq_a_pro_contents_watermark">Trên điện thoại này, Pro chỉ thêm một thứ: tắt hình mờ ở góc các buổi phát của bạn. Mọi tính năng phát trực tiếp, gồm camera, khung dọc, hai nền tảng và phát lại tức thì, đều đã miễn phí ở đây, cũng như chế độ Tay cầm, stream tối đa 1080p và 60 fps, chơi từ bên ngoài mạng nhà và Android TV.</string>
+
+    <string name="faq_q_pro_restore">Tôi đổi điện thoại và Pro biến mất.</string>
+    <string name="faq_a_pro_restore">Giao dịch mua đi theo tài khoản Google chứ không theo điện thoại. Khi khởi động, ứng dụng kiểm tra với Google Play và tự mở khóa Pro, miễn là Google Play trên điện thoại này dùng đúng tài khoản đã mua. Nếu không, hãy mở Cài đặt → Nâng cấp lên Pro và chạm “Khôi phục giao dịch mua”. Nếu không kết nối được Google Play, ứng dụng sẽ báo ngay cho bạn; hãy kiểm tra kết nối và chắc chắn Google Play đã được đăng nhập, rồi thử lại.</string>
+
+    <string name="faq_q_purchase_pending_failed">Tôi đã thanh toán nhưng Pro vẫn chưa được mở khóa.</string>
+    <string name="faq_a_purchase_pending_failed">Một số phương thức thanh toán, như trả tiền mặt tại cửa hàng, sẽ ở trạng thái chờ cho tới khi thanh toán hoàn tất. Pro được mở khóa ngay khi Google Play xác nhận: tức thì nếu ứng dụng đang mở, hoặc vào lần tiếp theo bạn mở ứng dụng. Nếu giao dịch thất bại, hãy kiểm tra phương thức thanh toán trong Google Play rồi thử lại sau.</string>
+    <string name="faq_q_legacy_paid_locked">Tôi mua ứng dụng này hồi nó còn là bản trả phí, giờ một số tính năng lại bị khóa.</string>
+    <string name="faq_a_legacy_paid_locked">Những gì bạn đã có vẫn là của bạn. Chuyện này thường xảy ra sau khi xóa dữ liệu ứng dụng hoặc cài lại trên điện thoại mới, vì ngày cài đặt mà ứng dụng dùng để nhận ra bạn bị đặt lại. Hãy gửi email cho chúng tôi kèm mã đơn hàng trên biên nhận Google Play của chính ứng dụng, và chúng tôi sẽ gửi bạn một mã khuyến mãi để mở lại toàn bộ.</string>
+
+    <string name="faq_q_refund">Tôi xin hoàn tiền bằng cách nào?</string>
+    <string name="faq_a_refund">Trong vòng 48 giờ sau khi mua, bạn tự yêu cầu hoàn tiền được từ lịch sử đơn hàng trong Google Play, và đó là cách nhanh nhất. Sau thời gian đó, hãy gửi email cho chúng tôi trong vòng 7 ngày kể từ ngày mua và chúng tôi sẽ hoàn tiền, không hỏi lý do. Hãy kèm theo mã đơn hàng trên biên nhận của Google Play để chúng tôi tìm được giao dịch.</string>
+    <string name="faq_q_paid_not_subscription">Đây có phải là gói đăng ký không?</string>
+    <string name="faq_a_paid_not_subscription">Không. Bạn mua ứng dụng một lần trên Google Play và chỉ vậy thôi: không có gói đăng ký, không mua trong ứng dụng, không quảng cáo, và không có tính năng nào đòi trả tiền lần thứ hai về sau. Giao dịch mua gắn với tài khoản Google của bạn, không gắn với điện thoại.</string>
+    <string name="faq_q_paid_promo_forever">Tôi đã cài trong một đợt phát miễn phí. Sau này các tính năng có bị khóa lại không?</string>
+    <string name="faq_a_paid_promo_forever">Không. Cài trong đợt khuyến mãi được tính là bạn đã mua ứng dụng ở mức giá đó, nên ứng dụng thuộc về bạn vĩnh viễn cùng mọi tính năng. Sau khi đợt khuyến mãi kết thúc thì vẫn vậy, và cùng tài khoản Google đó cài lại được trên điện thoại mới mà không phải trả tiền.</string>
+    <string name="faq_q_paid_reinstall">Tôi cài ứng dụng lên điện thoại mới bằng cách nào?</string>
+    <string name="faq_a_paid_reinstall">Hãy mở trang ứng dụng trên cửa hàng bằng cùng tài khoản Google bạn đã mua, nút sẽ hiện “Cài đặt” thay vì giá tiền. Máy chơi game không chuyển theo, nên hãy ghép nối lại từng máy trên điện thoại mới; khóa ghép nối ở lại trên chính điện thoại đã tạo ra chúng.</string>
+    <string name="faq_q_paid_included">Bản này gồm những gì?</string>
+    <string name="faq_a_paid_included">Tất cả, ngay từ lần mở đầu tiên: stream ở 1080p và 60 fps, bitrate thủ công, HEVC và HDR, làm nét FSR và lớp phủ hiệu năng, chơi từ bên ngoài mạng nhà bạn, stream trên Android TV, cửa sổ nổi, và game lên TV với điện thoại làm tay cầm. Chế độ tay cầm, chẩn đoán kết nối, widget lối tắt máy chơi game và số lượng máy chơi game cùng tài khoản không hạn chế cũng đều có sẵn.</string>
+    <string name="faq_q_paid_bought_before_sale">Tôi mua đúng giá ngay trước khi một đợt giảm giá bắt đầu.</string>
+    <string name="faq_a_paid_bought_before_sale">Hãy viết cho chúng tôi. Trong vòng 48 giờ sau khi mua, cách nhanh nhất là bạn tự hoàn tiền giao dịch từ lịch sử đơn hàng trong Google Play rồi mua lại theo giá giảm. Sau thời gian đó, hãy gửi email cho chúng tôi kèm mã đơn hàng trên biên nhận của Google Play và chúng tôi sẽ hoàn lại phần chênh lệch.</string>
+
+    <!-- ============================== F. 其他 ============================== -->
+    <string name="faq_q_widget">Tôi đánh thức máy chơi game từ màn hình chính được không?</string>
+    <string name="faq_a_widget">Được. Hãy thêm tiện ích “Lối tắt máy chơi game” từ danh sách tiện ích của trình khởi chạy rồi chọn một máy chơi game. “Đánh thức” gửi lệnh đánh thức mà không cần mở ứng dụng. “Kết nối” mở chế độ Tay cầm nếu lần gần nhất tiện ích tìm thấy máy trên mạng của bạn, còn không thì chỉ mở ứng dụng. Cả hai chỉ dùng được trong cùng mạng, và tiện ích này miễn phí.</string>
+
+    <string name="faq_q_android_tv">Có phiên bản Android TV không?</string>
+    <string name="faq_a_android_tv">Có, cùng ứng dụng này cài được trên Android TV và Google TV. Stream trên TV là một phần của Pro, và giao dịch mua trên điện thoại bằng cùng tài khoản Google cũng mở khóa trên TV. Để chơi, TV cần một tay cầm Bluetooth hoặc USB; điều khiển từ xa chỉ dùng để di chuyển trong menu. Khi đang stream, nhấn OK hoặc Menu trên điều khiển, hoặc giữ cùng lúc L1, R1, L3 và R3 trên tay cầm, để mở bảng điều khiển nhanh.</string>
+    <string name="faq_a_android_tv_paid">Có, cùng ứng dụng này cài được trên Android TV và Google TV. Hãy mở cửa hàng trên TV bằng cùng tài khoản Google bạn đã mua và ứng dụng sẽ cài mà không phải trả thêm. Để chơi, TV cần một tay cầm Bluetooth hoặc USB; điều khiển từ xa chỉ dùng để di chuyển trong menu. Khi đang stream, nhấn OK hoặc Menu trên điều khiển, hoặc giữ cùng lúc L1, R1, L3 và R3 trên tay cầm, để mở bảng điều khiển nhanh.</string>
+    <string name="faq_a_android_tv_free">Có, cùng ứng dụng này cài được trên Android TV và Google TV, và stream trên TV là miễn phí. Để chơi, TV cần một tay cầm Bluetooth hoặc USB; điều khiển từ xa chỉ dùng để di chuyển trong menu. Khi đang stream, nhấn OK hoặc Menu trên điều khiển, hoặc giữ cùng lúc L1, R1, L3 và R3 trên tay cầm, để mở bảng điều khiển nhanh.</string>
+
+    <string name="faq_q_tv_pairing">Ghép nối máy chơi game trên TV bằng cách nào?</string>
+    <string name="faq_a_tv_pairing">Chọn “Thêm máy chơi game” trên màn hình chính của TV rồi chọn dòng máy của bạn. Ở bước tài khoản, hãy mở ứng dụng này trên điện thoại, vào Cài đặt → Tài khoản, chép lại Account ID hiển thị ở đó rồi nhập lên TV; Account ID gồm 12 ký tự và thường kết thúc bằng =. Sau đó chọn máy chơi game và nhập mã ghép nối từ máy chơi game bằng bàn phím số trên màn hình TV. TV chỉ ghép nối được bằng mã.</string>
+
+    <string name="faq_q_version_mismatch">Ứng dụng báo hệ thống của máy chơi game đã được cập nhật và tôi phải chờ.</string>
+    <string name="faq_a_version_mismatch">Một bản cập nhật hệ thống của máy chơi game đã đổi phiên bản giao thức Remote Play mà máy dùng, và phía điện thoại không có cách nào lách qua được. Cách khắc phục là một bản cập nhật ứng dụng, và chúng tôi coi việc đó là khẩn cấp. Nếu chuyện này kéo dài hơn vài ngày, hãy viết cho chúng tôi và cho biết phiên bản phần mềm hệ thống của máy chơi game.</string>
+
+    <string name="faq_q_language">Tôi có đổi được ngôn ngữ của ứng dụng không?</string>
+    <string name="faq_a_language">Ứng dụng dùng theo ngôn ngữ của điện thoại và hỗ trợ 19 ngôn ngữ. Từ Android 13 trở lên, bạn có thể chọn ngôn ngữ riêng cho ứng dụng này trong cài đặt hệ thống, tại Ứng dụng → Relaypad → Ngôn ngữ. Trên các phiên bản cũ hơn, hãy đổi ngôn ngữ của điện thoại.</string>
+
+    <string name="faq_q_privacy_data">Ứng dụng này thu thập dữ liệu gì?</string>
+    <string name="faq_a_privacy_data">Các sự kiện sử dụng ẩn danh, để chúng tôi biết màn hình nào đang lỗi, và cài đặt từ xa, dùng để bật hoặc tắt tính năng. Sự kiện không bao giờ mang theo Account ID, địa chỉ IP hay tên máy chơi game của bạn, và giữa bạn với máy chơi game không có máy chủ nào của chúng tôi. Bạn tắt được “Thống kê sử dụng” tại Cài đặt → Quyền riêng tư; cài đặt từ xa thì vẫn được tải về.</string>
+
+    <string name="faq_q_feedback">Tôi báo lỗi hoặc góp ý bằng cách nào?</string>
+    <string name="faq_a_feedback">Hãy dùng “Gửi phản hồi” tại Cài đặt → Giới thiệu, nút ở cuối trang này, hoặc “Gửi email cho chúng tôi” trong chẩn đoán kết nối. Email được điền sẵn kiểu máy điện thoại, phiên bản hệ thống và ứng dụng, ngôn ngữ, bản tóm tắt chẩn đoán kết nối gần nhất và trạng thái Pro, đó là những gì chúng tôi cần để đối chiếu báo cáo của bạn với những gì chúng tôi thấy. Bạn chỉ cần viết mình đã làm gì và chuyện gì đã xảy ra.</string>
+    <string name="faq_a_feedback_paid">Hãy dùng “Gửi phản hồi” tại Cài đặt → Giới thiệu, nút ở cuối trang này, hoặc “Gửi email cho chúng tôi” trong chẩn đoán kết nối. Email được điền sẵn kiểu máy điện thoại, phiên bản hệ thống và ứng dụng, ngôn ngữ và bản tóm tắt chẩn đoán kết nối gần nhất, đó là những gì chúng tôi cần để đối chiếu báo cáo của bạn với những gì chúng tôi thấy. Bạn chỉ cần viết mình đã làm gì và chuyện gì đã xảy ra.</string>
+
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_quick_wake_title">Ativar %1$s</string>
+    <string name="home_quick_wake_hint">Em repouso. Ative primeiro e depois este botão muda para Transmissão.</string>
+    <string name="home_quick_wake_sending">Enviando a ativação…</string>
+    <string name="home_quick_wake_sent">Ativação enviada. Dê alguns segundos ao console.</string>
+    <string name="home_quick_wake_failed">Não foi possível enviar a ativação. Toque para tentar de novo.</string>
+
+    <string name="widget_name">Atalho do console</string>
+    <string name="widget_description">Ative um console pareado ou entre direto no modo controle.</string>
+    <string name="widget_action_wake">Ativar</string>
+    <string name="widget_action_connect">Conectar</string>
+    <string name="widget_status_sending">Enviando…</string>
+    <string name="widget_status_sent">Ativação enviada</string>
+    <string name="widget_status_failed">Falha ao ativar</string>
+    <string name="widget_status_no_address">Sem endereço conhecido</string>
+    <string name="widget_host_removed">Console removido</string>
+    <string name="widget_host_removed_hint">Toque para configurar</string>
+    <string name="widget_not_configured">Nenhum console escolhido</string>
+    <string name="widget_not_configured_hint">Toque para escolher</string>
+    <string name="widget_preview_name">Sala de estar</string>
+
+    <string name="widget_config_title">Escolha um console</string>
+    <string name="widget_config_subtitle">O widget ativa este console e se conecta a ele.</string>
+    <string name="widget_config_empty_title">Nenhum console pareado ainda</string>
+    <string name="widget_config_empty_description">Pareie um console no app primeiro e depois adicione o widget de novo.</string>
+    <string name="widget_config_open_app">Abrir o app</string>
+</resources>

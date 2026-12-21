@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 語音指令關鍵詞（docs/23/06 §3.8）。名稱與順序跟 values/strings_voice.xml 一致。 -->
+<resources>
+    <string-array name="voice_cmd_map">
+        <item>apri la mappa</item>
+        <item>apri mappa</item>
+        <item>mostra la mappa</item>
+        <item>fammi vedere la mappa</item>
+        <item>mappa</item>
+    </string-array>
+    <string-array name="voice_cmd_pause">
+        <item>pausa</item>
+        <item>metti in pausa</item>
+        <item>metti in pausa il gioco</item>
+        <item>pausa gioco</item>
+        <item>menu di gioco</item>
+    </string-array>
+    <string-array name="voice_cmd_screenshot">
+        <item>screenshot</item>
+        <item>fai uno screenshot</item>
+        <item>cattura lo schermo</item>
+        <item>cattura schermo</item>
+        <item>salva lo schermo</item>
+    </string-array>
+    <string-array name="voice_cmd_share">
+        <item>condividi</item>
+        <item>condividi questo</item>
+        <item>tasto create</item>
+        <item>tasto crea</item>
+        <item>apri il menu crea</item>
+    </string-array>
+    <string-array name="voice_cmd_home">
+        <item>vai alla home</item>
+        <item>torna alla home</item>
+        <item>home</item>
+        <item>schermata home</item>
+        <item>tasto ps</item>
+        <item>tasto playstation</item>
+    </string-array>
+    <string-array name="voice_cmd_touchpad">
+        <item>touchpad</item>
+        <item>premi il touchpad</item>
+        <item>tocca il touchpad</item>
+        <item>clicca il touchpad</item>
+    </string-array>
+    <string-array name="voice_cmd_mic">
+        <item>muto</item>
+        <item>togli il muto</item>
+        <item>attiva il microfono</item>
+        <item>disattiva il microfono</item>
+        <item>silenzia il microfono</item>
+        <item>microfono</item>
+    </string-array>
+    <string-array name="voice_cmd_describe">
+        <item>descrivi lo schermo</item>
+        <item>leggi lo schermo</item>
+        <item>cosa c\'è sullo schermo</item>
+        <item>leggimelo</item>
+        <item>descrivi</item>
+    </string-array>
+</resources>

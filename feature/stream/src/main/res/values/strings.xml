@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 串流頁（01 §4.3、§5.3、§5.5）。畫質檔位、HEVC 等不翻譯（04 §5.1）。 -->
+<resources>
+    <!-- 連線與重連 -->
+    <string name="stream_connecting">Connecting…</string>
+    <string name="stream_reconnecting">Reconnecting (%1$d/%2$d)</string>
+
+    <!-- 快捷面板 -->
+    <string name="stream_panel_title">Quick panel</string>
+    <string name="stream_panel_quality">Video quality</string>
+    <string name="stream_quality_value">%1$dp · %2$d fps · %3$s</string>
+    <string name="stream_quality_live">%1$d fps · %2$dp</string>
+    <string name="stream_quality_unknown">Not started yet</string>
+    <string name="stream_quality_resolution">Resolution</string>
+    <string name="stream_quality_fps">Frame rate</string>
+    <string name="stream_quality_fps_format">%1$d fps</string>
+    <string name="stream_quality_apply">Reconnect to apply</string>
+    <string name="stream_quality_apply_note">The picture pauses for a few seconds while it reconnects.</string>
+    <string name="stream_quality_remote_note">Remote connections can\'t switch mid-stream. Your choice applies next time you connect.</string>
+    <string name="stream_quality_more_note">1080p and 60 fps are Pro. Codec, bitrate and decoder are in Settings.</string>
+    <string name="stream_quality_more_note_free">Codec, bitrate and decoder are in Settings.</string>
+    <string name="stream_panel_scaling">Scaling</string>
+    <string name="stream_scaling_fit">Fit the screen</string>
+    <string name="stream_scaling_stretch">Stretch to fill</string>
+    <string name="stream_scaling_crop">Zoom to fill</string>
+    <string name="stream_panel_layout">Layout</string>
+    <string name="stream_layout_auto">Auto</string>
+    <string name="stream_layout_overlay">Overlay</string>
+    <string name="stream_layout_split">Split</string>
+    <string name="stream_layout_subtitle">Split keeps the picture and the on-screen gamepad apart so neither covers the other. Auto splits when the screen is upright or a foldable is half open.</string>
+    <string name="stream_pad_preset_compact">Compact</string>
+    <string name="stream_pad_preset_standard">Standard</string>
+    <string name="stream_pad_preset_subtitle">Compact uses smaller, fainter keys so less of the picture is covered. Standard uses the full-size gamepad. Custom uses a layout you made.</string>
+    <string name="stream_pad_preset_custom">Custom</string>
+    <string name="stream_pad_preset_custom_empty">No custom layouts yet. Create one in Settings, Pad layouts.</string>
+    <string name="stream_panel_pad">Gamepad</string>
+    <string name="stream_pad_visible_subtitle">Auto hides the on-screen gamepad while a physical one is connected. Always keeps both usable at the same time.</string>
+    <string name="stream_pad_auto">Auto</string>
+    <string name="stream_pad_always">Always</string>
+    <string name="stream_pad_hidden">Hidden</string>
+    <string name="stream_pad_alpha">Overlay opacity</string>
+    <string name="stream_pad_scrim">Screen dim</string>
+    <string name="stream_pad_scrim_subtitle">Darkens the picture so the on-screen buttons stand out. 0% turns it off.</string>
+    <string name="stream_pad_coexist_hint">A controller is connected. Show the on-screen pad as well?</string>
+    <string name="stream_pad_coexist_action">Show both</string>
+    <string name="stream_pad_coexist_dismiss">Not now</string>
+    <string name="stream_panel_actions">Actions</string>
+    <string name="stream_screenshot">Screenshot</string>
+    <string name="stream_screenshot_saved">Screenshot saved to your photos.</string>
+    <string name="stream_screenshot_failed">Could not save the screenshot.</string>
+    <string name="stream_key_frame">Fix picture</string>
+    <string name="stream_key_frame_requested">Asked the console for a fresh picture.</string>
+    <string name="stream_switch_controller">Switch to controller mode</string>
+    <string name="stream_close_panel">Close</string>
+    <string name="stream_end_session">End session</string>
+    <string name="stream_hold_to_exit">Hold to exit</string>
+    <string name="stream_hud_link" translatable="false">LINK // %1$s</string>
+
+    <!-- 共用按鈕 -->
+    <string name="stream_ok">OK</string>
+    <string name="stream_cancel">Cancel</string>
+    <string name="stream_back_home">Back to home</string>
+    <string name="stream_open_doctor">Connection doctor</string>
+
+    <!-- 結束確認 -->
+    <string name="stream_confirm_end_title">End session?</string>
+    <string name="stream_confirm_end_text">The game keeps running on the console.</string>
+
+    <!-- 登入 PIN -->
+    <string name="stream_login_pin_title">Login PIN</string>
+    <string name="stream_login_pin_text">The console is asking for the PIN you set for remote access.</string>
+    <string name="stream_login_pin_hint">4-digit PIN</string>
+    <string name="stream_login_pin_incorrect">That PIN did not work. Try again.</string>
+
+    <!-- 主機要求輸入文字（19 B1） -->
+
+    <!-- 結束原因 -->
+    <string name="stream_end_stopped_title">Session ended</string>
+    <string name="stream_end_stopped_body">You ended the session.</string>
+    <string name="stream_end_in_use_title">Console is busy</string>
+    <string name="stream_end_in_use_body">Someone is already streaming from this console. End that session and try again.</string>
+    <string name="stream_end_shutdown_title">Console turned off</string>
+    <string name="stream_end_shutdown_body">The console shut down. Wake it up and start again.</string>
+    <string name="stream_end_version_title">App update needed</string>
+    <string name="stream_end_version_body">The console system has been updated. Please wait for an app update that supports it.</string>
+    <string name="stream_end_unreachable_title">Cannot reach the console</string>
+    <string name="stream_end_unreachable_body">Check that the phone and the console are on the same Wi-Fi network and that remote play is turned on.</string>
+    <string name="stream_end_unreachable_remote_body">The data channel to the console did not get through. If a VPN or proxy app is on, add Relaypad to its bypass list. You can also check the console\'s network in the connection doctor.</string>
+    <string name="stream_end_vpn_hint">A VPN was on for this connection. If it is a VPN or proxy app, add Relaypad to its bypass list and try again.</string>
+    <string name="stream_end_setup_failed_title">Console did not start the session</string>
+    <string name="stream_end_setup_failed_body">The connection to the console got through, but the console stopped while the session was starting. Wait a moment and try again. If it keeps happening, tap Share diagnostics and send it to us.</string>
+    <string name="stream_share_diagnostics">Share diagnostics</string>
+    <string name="stream_end_disconnected_title">Connection lost</string>
+    <string name="stream_end_disconnected_body">The console dropped the connection. This is usually a weak Wi-Fi signal.</string>
+    <string name="stream_end_unknown_title">Session ended</string>
+    <string name="stream_end_unknown_body">The session ended for an unknown reason.</string>
+    <string name="stream_end_regist_title">Console refused the connection</string>
+    <string name="stream_end_regist_body">The console could not sign in to your account. Check that it is signed in, that remote play is turned on, and that the app uses the same account.</string>
+    <string name="stream_end_remote_play_off_title">Remote play is off on the console</string>
+    <string name="stream_end_remote_play_off_body">The console is on, but it does not accept remote play connections. On the console, open Settings, System, Remote Play, turn on Enable Remote Play, and try again.</string>
+    <string name="stream_end_not_found_title">Console not saved</string>
+    <string name="stream_end_not_found_body">This console is no longer in your list. Add it again to stream.</string>
+    <string name="stream_end_repair_title">Pairing needs repair</string>
+    <string name="stream_end_repair_body">The saved keys for this console cannot be read. Pair with it again.</string>
+    <string name="stream_end_no_address_title">No address saved</string>
+    <string name="stream_end_no_address_body">Find the console on your network first, then start streaming.</string>
+
+    <!-- 遠端連線（07 §9.1、§9.3、§10）。R2 新增的四條失敗文案與兩顆引導按鈕待補其餘 17 語 -->
+    <!-- 效能疊層（01 §4.3、02 §4）：Pro 功能，串流中即時顯示 -->
+    <string name="stream_share">Share</string>
+    <!-- 精簡串流模式（01 §4.3）：只顯示畫面，給外接手柄的使用者 -->
+    <!-- USB 手柄（02 §6）：扳機效果與觸覺只走 USB -->
+    <string name="stream_usb_pad_title">Controller over USB</string>
+    <string name="stream_usb_pad_permission">Allow USB access to use adaptive triggers and haptics</string>
+    <string name="stream_usb_pad_grant">Allow</string>
+    <string name="stream_usb_pad_busy_title">USB access blocked</string>
+    <string name="stream_usb_pad_busy_body">Another driver on this phone holds the controller, so effects cannot be sent. Connect it over Bluetooth instead.</string>
+
+    <string name="stream_minimal_mode">Minimal mode</string>
+    <string name="stream_minimal_mode_subtitle">Hide the on-screen pad and keep only the picture</string>
+
+    <string name="stream_perf_overlay">Performance overlay</string>
+    <string name="stream_perf_overlay_subtitle">Show live video and network numbers on top of the picture</string>
+    <string name="stream_perf_style_compact">Compact</string>
+    <string name="stream_perf_style_detailed">Detailed</string>
+    <string name="stream_stats_video">Video</string>
+    <string name="stream_stats_fps">Frames</string>
+    <string name="stream_stats_bitrate">Bitrate</string>
+    <string name="stream_stats_rtt">Round trip</string>
+    <string name="stream_stats_loss">Packet loss</string>
+    <string name="stream_stats_decode">Decode</string>
+    <string name="stream_stats_render">Render</string>
+    <string name="stream_stats_total">Total ≈ RTT + decode + render</string>
+    <string name="stream_stats_latency_short">Latency</string>
+    <string name="stream_stats_loss_short">Loss</string>
+
+    <!-- HDR 與 HEVC 的能力降級（02 §4）：使用者選了但這台裝置播不出來時要講清楚 -->
+    <string name="stream_notice_hevc_unavailable">This device cannot decode HEVC, so the stream is using H.264 instead.</string>
+    <string name="stream_notice_hdr_unavailable">This device or screen cannot show HDR, so the stream is using SDR instead.</string>
+    <!-- PS4 只送 H.264（HEVC／HDR 是 PS5 才有）：不講清楚的話使用者只看到黑畫面 -->
+    <string name="stream_notice_codec_ps4_h264">PS4 only streams in H.264, so HEVC is off for this console.</string>
+    <string name="stream_notice_fsr_unavailable">This device cannot run FSR, so the picture is going out directly.</string>
+    <string name="stream_notice_mic_denied">Microphone permission was denied.</string>
+    <string name="stream_notice_mic_failed">Could not start the microphone.</string>
+    <string name="stream_notice_mic_not_connected">Connect to the console first.</string>
+    <!-- 主機正在顯示不允許遠端遊玩的內容（27 A3）：常駐到主機回報恢復，不是一次性提示 -->
+    <string name="stream_cant_display">The console is showing something that can\'t be streamed. The picture returns when you leave that screen.</string>
+
+    <string name="stream_remote_title">Remote connection</string>
+    <string name="stream_remote_back">Back</string>
+    <string name="stream_remote_cancel">Cancel</string>
+    <string name="stream_remote_retry">Try again</string>
+    <string name="stream_remote_open_doctor">Open the connection doctor</string>
+    <string name="stream_remote_failed_section">Could not connect</string>
+    <string name="stream_remote_retrying">The first attempt did not get through. Trying again with wider port guessing.</string>
+    <string name="stream_remote_step_token">Signing in to your account</string>
+    <string name="stream_remote_step_session">Opening a remote session</string>
+    <string name="stream_remote_step_addresses">Exchanging network addresses</string>
+    <string name="stream_remote_step_direct">Building a direct connection</string>
+    <string name="stream_remote_fail_no_account">Add an account first. Signing in inside the app or with your browser both work; the Online ID lookup does not.</string>
+    <string name="stream_remote_fail_needs_relogin">The sign-in for this account has expired, or it was made before remote connection existed. Sign in once more and try again.</string>
+    <string name="stream_remote_fail_needs_match">This console has not been matched to a console on your account yet. Open Consoles on your account and pick it once.</string>
+    <string name="stream_remote_fail_needs_pairing">This console has no pairing keys on this phone. Pair it once at home first.</string>
+    <string name="stream_remote_fail_host_remote_off">Remote play is switched off on the console itself. Turn it on under Settings, System, Remote Play, Enable Remote Play.</string>
+    <string name="stream_remote_fail_check_remote_play">Also check that remote play is still on at the console: Settings, System, Remote Play, Enable Remote Play.</string>
+    <string name="stream_remote_fail_psn">The account service did not answer. Check your connection and try again in a moment. If PlayStation Network is hard to reach where you are, go to Settings, PSN connection proxy to send PSN traffic through the proxy app on your phone.</string>
+    <string name="stream_remote_fail_host_offline">The console did not answer. Check that it is on or in rest mode, and that \"Stay connected to the internet\" and \"Enable turning on the console from the network\" are on in its power settings.</string>
+    <string name="stream_remote_fail_nat_symmetric">Your current network does not allow a direct connection. Try another network, turn on port guessing in settings, or use a VPN that puts you on the same network as the console.</string>
+    <string name="stream_remote_fail_cgnat">Your carrier shares one public address between many users, so the console cannot reach you directly. Manual port forwarding will not help here; try another network or a VPN.</string>
+    <string name="stream_remote_fail_signaling_timeout">The console got the request, but its reply took too long to come back through PlayStation Network. Try again. If PSN is slow or unstable where you are, set up Settings, PSN connection proxy. Also check that \"Stay connected to the internet\" is on in the console\'s power settings.</string>
+    <string name="stream_remote_fail_host_network_strict">Your phone\'s side looks fine, but the console sits behind more than one layer of NAT (the modem is not in bridge mode, or the provider uses CGNAT), so a direct connection rarely gets through. Put the modem in bridge mode or turn on UPnP on the router, ask the provider for a public IP address, or use a home VPN such as Tailscale.</string>
+    <string name="stream_remote_fail_vpn_blocking">A VPN or proxy app on this phone is catching the game stream. Add Relaypad to its bypass list (per-app proxy), then enter its local port under Settings, PSN connection proxy, for example 127.0.0.1:7890.</string>
+    <string name="stream_remote_fail_punch">The console could not be reached directly. This usually means the network blocks it: try another network, or use a VPN that puts you on the same network as the console.</string>
+    <string name="stream_remote_fail_cancelled">Cancelled.</string>
+    <string name="stream_remote_fail_unknown">Could not connect. The connection doctor can tell you which part of the network is at fault.</string>
+    <string name="stream_remote_fail_disabled">Remote connection is temporarily unavailable. Please update the app or try again later.</string>
+    <string name="stream_remote_open_accounts">Go to accounts</string>
+    <string name="stream_remote_open_match">Match the console</string>
+    <string name="stream_remote_open_pairing">Pair a console</string>
+    <string name="stream_remote_open_psn_proxy">PSN connection proxy settings</string>
+
+    <!-- 外接顯示（13）：手機接上電視，畫面過去、手柄留下 -->
+    <string name="stream_external_stage_title">Picture is on the TV</string>
+    <string name="stream_external_stage_body">This screen is your controller. Unplug the cable or stop casting to bring the picture back here.</string>
+    <string name="stream_external_locked">A screen is connected. Pro sends only the game to it and keeps the controller here on your phone.</string>
+    <string name="stream_external_locked_action">Unlock</string>
+    <string name="stream_external_hint_title">Turn on your TV\'s game mode</string>
+    <string name="stream_external_hint_body">In their normal picture modes most TVs add 60 to 120 ms of delay. Game mode brings that down to 10 to 30 ms, and it is the single biggest change you can make. A cable is also faster than casting, which adds another 100 ms or more.</string>
+    <string name="stream_external_hint_dismiss">Got it</string>
+
+    <!-- 直播助手（docs/28 §4.1、§7.2）：QuickPanel 入口、HDR 提示、返回確認多的一句 -->
+    <string name="stream_live_entry">Go live</string>
+    <string name="stream_live_entry_subtitle">Stream this game to your channel</string>
+    <string name="stream_live_entry_active">You\'re live. Tap for stream controls.</string>
+    <string name="stream_live_hdr_notice">HDR is on, so your stream\'s colors may look washed out. For accurate colors, turn off HDR in settings and reconnect.</string>
+    <string name="stream_confirm_end_live">You\'re live. Leaving this screen ends your stream.</string>
+</resources>

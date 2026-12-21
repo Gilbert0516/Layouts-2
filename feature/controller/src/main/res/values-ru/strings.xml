@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Экран контроллера -->
+    <string name="controller_title">Контроллер</string>
+    <string name="controller_menu">Меню</string>
+    <string name="controller_hold_to_exit">Удерживайте для выхода</string>
+    <string name="controller_hud_battery">Батарея %1$d%%</string>
+    <string name="controller_close_menu">Закрыть</string>
+    <string name="controller_exit">Выход</string>
+    <string name="controller_open_doctor">Диагностика подключения</string>
+    <string name="controller_ok">ОК</string>
+    <string name="controller_cancel">Отмена</string>
+    <string name="controller_retry">Повторить</string>
+    <string name="controller_unlock">Разблокировать</string>
+
+    <string name="controller_phase_loading">Загрузка</string>
+    <string name="controller_phase_connecting">Подключение</string>
+    <string name="controller_phase_waking">Пробуждение №%1$d</string>
+    <string name="controller_phase_connected">Подключено</string>
+    <string name="controller_phase_ended">Завершено</string>
+    <string name="controller_phase_failed">Ошибка</string>
+
+    <string name="controller_section_layout">Раскладка</string>
+    <string name="controller_remote_layout">Раскладка пульта</string>
+    <string name="controller_remote_layout_subtitle">Крупные кнопки для медиаприложений</string>
+    <string name="controller_layout_current">Текущая</string>
+    <string name="controller_layout_remote_note">Используется раскладка пульта. Отключите её, чтобы выбрать другую.</string>
+    <string name="controller_edit_layout">Изменить раскладку</string>
+
+    <string name="controller_section_input">Ввод</string>
+    <string name="controller_gyro">Датчики движения</string>
+    <string name="controller_gyro_subtitle">Передавать гироскоп и акселерометр</string>
+    <string name="controller_haptics">Виброотдача кнопок</string>
+    <string name="controller_mic">Микрофон</string>
+    <string name="controller_mic_muted">Выключен</string>
+    <string name="controller_mic_live">В эфире</string>
+
+    <string name="controller_section_actions">Действия</string>
+    <string name="controller_wake">Разбудить консоль</string>
+    <string name="controller_sleep">Перевести консоль в режим ожидания</string>
+    <string name="controller_home">Главный экран консоли</string>
+    <string name="controller_lock">Блокировка экрана</string>
+    <string name="controller_lock_subtitle">Не реагировать на касания до разблокировки</string>
+    <string name="controller_switch_stream">Перейти к трансляции</string>
+
+    <string name="controller_notice_wake_sent">Пакет пробуждения отправлен. Дайте консоли несколько секунд.</string>
+    <string name="controller_notice_wake_failed">Не удалось отправить пакет пробуждения.</string>
+    <string name="controller_notice_sleep_sent">Запрос на режим ожидания отправлен.</string>
+
+    <string name="controller_login_pin_title">PIN для входа</string>
+    <string name="controller_login_pin_hint">Введите PIN, показанный на консоли</string>
+    <string name="controller_login_pin_incorrect">Неверный PIN, попробуйте ещё раз.</string>
+
+    <string name="controller_ended_title">Сеанс завершён</string>
+    <string name="controller_failed_title">Не удалось запустить</string>
+    <string name="controller_error_not_found">Эта консоль больше не сохранена.</string>
+    <string name="controller_error_needs_repair">После восстановления копии ключи сопряжения утеряны. Выполните сопряжение с консолью заново.</string>
+    <string name="controller_error_no_address">Адрес этой консоли неизвестен. Сначала найдите её.</string>
+    <string name="controller_error_start_failed">Не удалось запустить сеанс.</string>
+
+    <string name="controller_quit_stopped">Остановлено.</string>
+    <string name="controller_quit_refused">Консоль отклонила подключение.</string>
+    <string name="controller_quit_in_use">Remote Play уже используется на консоли.</string>
+    <string name="controller_quit_crash">Консоль неожиданно завершила сеанс.</string>
+    <string name="controller_quit_version">Версия системного ПО консоли пока не поддерживается. Дождитесь обновления приложения.</string>
+    <string name="controller_quit_unreachable">Не удалось связаться с консолью.</string>
+    <string name="controller_quit_disconnected">Консоль разорвала подключение.</string>
+    <string name="controller_quit_shutdown">Консоль выключилась.</string>
+    <string name="controller_quit_regist_failed">Консоль не смогла войти в ваш аккаунт. Проверьте, что на ней выполнен вход в аккаунт, включён Remote Play и в приложении используется тот же аккаунт.</string>
+    <string name="controller_quit_remote_play_off">На консоли выключено удалённое подключение. На консоли откройте Настройки → Система → Удалённое подключение, включите «Включить удалённое подключение» и попробуйте ещё раз.</string>
+    <string name="controller_quit_unknown">Причина неизвестна.</string>
+
+    <!-- Редактор раскладки -->
+    <string name="editor_section_control">Выбранный элемент</string>
+    <string name="editor_select_hint">Нажмите на элемент, чтобы выбрать его, перетащите, чтобы переместить.</string>
+    <string name="editor_size">Размер</string>
+    <string name="editor_opacity">Прозрачность</string>
+    <string name="editor_hide">Скрыть этот элемент</string>
+    <string name="editor_show">Показать этот элемент</string>
+    <string name="editor_section_layout">Раскладка</string>
+    <string name="editor_presets">Заготовки</string>
+    <string name="editor_presets_text">Заменить текущую раскладку заготовкой.</string>
+    <string name="editor_export">Экспорт JSON</string>
+    <string name="editor_export_subtitle">Копирует раскладку в буфер обмена</string>
+    <string name="editor_import">Импорт JSON</string>
+    <string name="editor_import_subtitle">Читает раскладку из буфера обмена</string>
+    <string name="editor_close">Закрыть</string>
+    <string name="editor_save">Сохранить</string>
+    <string name="editor_unsaved">Есть несохранённые изменения</string>
+    <string name="editor_saved">Раскладка сохранена.</string>
+    <string name="editor_import_failed">В буфере обмена нет подходящей раскладки.</string>
+    <string name="editor_imported">Раскладка импортирована. Сохраните, чтобы оставить её.</string>
+    <string name="editor_exported">Раскладка скопирована в буфер обмена.</string>
+    <string name="editor_panel_expand">Показать панель редактирования</string>
+    <string name="editor_panel_collapse">Скрыть панель редактирования</string>
+    <string name="editor_panel_swap_side">Переместить панель на другую сторону</string>
+
+    <!-- 佈局清單頁（19 B2c） -->
+    <string name="layouts_title">Раскладки геймпада</string>
+    <string name="layouts_hint">Нажмите на раскладку, чтобы изменить её. Если изменить встроенную раскладку, изменения сохранятся как копия.</string>
+    <string name="layouts_tab_landscape">Альбомная</string>
+    <string name="layouts_tab_portrait">Портретная</string>
+    <string name="layouts_builtin_tag">Встроенная</string>
+    <string name="layouts_rename">Переименовать</string>
+    <string name="layouts_rename_title">Переименовать раскладку</string>
+    <string name="layouts_rename_hint">Это название показывается в меню «Раскладка» на экране геймпада.</string>
+    <string name="layouts_rename_label">Название</string>
+    <string name="layouts_delete">Удалить</string>
+    <string name="layouts_delete_title">Удалить эту раскладку?</string>
+    <string name="layouts_delete_text">Раскладка «%1$s» будет удалена. Это действие нельзя отменить.</string>
+    <string name="controller_section_gamepad">Физический контроллер</string>
+    <string name="controller_gamepad_none">Контроллер не подключён. Контроллеры по Bluetooth и USB передаются автоматически.</string>
+    <string name="controller_gamepad_active">Используется %1$s. Откройте меню, чтобы показать экранный геймпад.</string>
+    <string name="controller_virtual_pad">Экранный геймпад</string>
+    <string name="controller_virtual_pad_subtitle">«Авто» оставляет экранный геймпад на этой странице и скрывает его только в трансляции, когда подключён контроллер. «Всегда» показывает его на обоих экранах.</string>
+    <string name="controller_pad_auto">Авто</string>
+    <string name="controller_pad_always">Всегда</string>
+    <string name="controller_pad_hidden">Скрыт</string>
+    <string name="controller_gamepad_connected_hint">%1$s подключён. Чтобы видеть игру на этом телефоне, перейдите к трансляции.</string>
+    <string name="controller_pad_alpha">Прозрачность экранного геймпада</string>
+    <string name="controller_confirm_end_title">Завершить сеанс?</string>
+    <string name="controller_confirm_end_text">Подключение к консоли будет закрыто.</string>
+    <string name="controller_mic_off">Выключен. Нажмите, чтобы включить</string>
+    <string name="controller_notice_mic_denied">Доступ к микрофону отклонён.</string>
+    <string name="controller_notice_mic_failed">Не удалось включить микрофон.</string>
+    <string name="controller_notice_mic_not_connected">Сначала подключитесь к консоли.</string>
+    <string name="controller_gamepad_mapping">Назначение кнопок</string>
+
+    <!-- Экран назначения кнопок -->
+    <string name="mapping_title">Назначение кнопок</string>
+    <string name="mapping_back">Назад</string>
+    <string name="mapping_section_devices">Контроллеры</string>
+    <string name="mapping_selected">Изменяется</string>
+    <string name="mapping_empty_title">Контроллер не подключён</string>
+    <string name="mapping_empty_description">Подключите контроллер по Bluetooth или USB и вернитесь сюда.</string>
+    <string name="mapping_section_test">Проверка вживую</string>
+    <string name="mapping_section_buttons">Кнопки</string>
+    <string name="mapping_unbound">Не назначено</string>
+    <string name="mapping_clear">Очистить</string>
+    <string name="mapping_section_combos">Сочетания</string>
+    <string name="mapping_combos_note">Сочетания кнопок фиксированы. Чтобы вызывать PS, сенсорную панель или MIC одной кнопкой, назначьте её в разделе «Кнопки» выше.</string>
+    <string name="mapping_section_axes">Стики</string>
+    <string name="mapping_invert">Инвертировать</string>
+    <string name="mapping_reset">Сброс</string>
+    <string name="mapping_save">Сохранить</string>
+    <string name="mapping_cancel">Отмена</string>
+    <string name="mapping_capture_title">Назначить: %1$s</string>
+    <string name="mapping_capture_text">Нажмите кнопку на контроллере.</string>
+    <string name="mapping_saved">Схема для этого контроллера сохранена.</string>
+    <string name="mapping_reset_done">Возвращена схема по умолчанию. Сохраните, чтобы оставить её.</string>
+</resources>

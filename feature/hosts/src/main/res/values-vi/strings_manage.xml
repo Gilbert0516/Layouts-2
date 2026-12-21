@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 主機管理清單 -->
+    <string name="hosts_manage_title">Máy chơi game</string>
+    <string name="hosts_manage_back">Quay lại</string>
+    <string name="hosts_manage_unit">UNIT %1$02d</string>
+    <string name="hosts_manage_status_ready">Sẵn sàng</string>
+    <string name="hosts_manage_status_rest">Chế độ nghỉ</string>
+    <string name="hosts_manage_status_offline">Không có trên mạng này</string>
+    <string name="hosts_manage_wake">Đánh thức</string>
+    <string name="hosts_manage_dismiss">Bỏ qua</string>
+    <string name="hosts_manage_running_now">Đang chơi: %1$s</string>
+    <string name="hosts_manage_last_connected_at">Kết nối lần cuối %1$s</string>
+    <string name="hosts_manage_never_connected">Chưa từng kết nối</string>
+    <string name="hosts_manage_empty_title">Chưa có máy chơi game</string>
+    <string name="hosts_manage_empty_desc">Chỉ cần thiết lập một lần là máy chơi game sẽ ở lại danh sách này.</string>
+    <string name="hosts_manage_empty_action">Thiết lập máy chơi game</string>
+    <string name="hosts_manage_add_another">Thêm máy chơi game khác</string>
+    <string name="hosts_manage_wake_no_address">Chưa có địa chỉ cho máy chơi game này. Hãy quét tìm nó trước.</string>
+
+    <!-- 主機詳情 -->
+    <string name="hosts_manage_detail_untitled">Máy chơi game</string>
+    <string name="hosts_manage_section_console">Máy chơi game</string>
+    <string name="hosts_manage_section_account">Tài khoản</string>
+    <string name="hosts_manage_section_actions">Thao tác</string>
+    <string name="hosts_manage_row_name">Tên</string>
+    <string name="hosts_manage_row_generation">Thế hệ</string>
+    <string name="hosts_manage_row_system">Phiên bản hệ thống</string>
+    <string name="hosts_manage_row_address">Địa chỉ</string>
+    <string name="hosts_manage_row_paired">Đã ghép nối</string>
+    <string name="hosts_manage_row_last_connected">Kết nối lần cuối</string>
+    <string name="hosts_manage_generation_4">Thế hệ 4</string>
+    <string name="hosts_manage_generation_5">Thế hệ 5</string>
+    <string name="hosts_manage_value_unknown">Không rõ</string>
+    <string name="hosts_manage_value_never">Chưa bao giờ</string>
+    <string name="hosts_manage_cancel">Hủy</string>
+    <string name="hosts_manage_rename_title">Đổi tên máy chơi game</string>
+    <string name="hosts_manage_rename_desc">Tên này chỉ được dùng bên trong ứng dụng.</string>
+    <string name="hosts_manage_rename_label">Tên</string>
+    <string name="hosts_manage_rename_confirm">Lưu</string>
+    <string name="hosts_manage_account_none">Không có</string>
+    <string name="hosts_manage_account_title">Tài khoản của máy chơi game</string>
+    <string name="hosts_manage_account_desc">Hãy chọn tài khoản mà máy chơi game này ghép nối cùng.</string>
+    <string name="hosts_manage_account_empty">Hãy thêm tài khoản tại Cài đặt → Tài khoản</string>
+    <string name="hosts_manage_account_done">Xong</string>
+    <string name="hosts_manage_repair">Ghép nối lại</string>
+    <string name="hosts_manage_repair_notice">Khóa ghép nối đã mất sau khi khôi phục dữ liệu. Hãy ghép nối lại.</string>
+    <string name="hosts_manage_forget">Quên máy chơi game này</string>
+    <string name="hosts_manage_forget_title">Quên máy chơi game này?</string>
+    <string name="hosts_manage_forget_desc">Bạn sẽ phải ghép nối lại trước phiên chơi kế tiếp.</string>
+    <string name="hosts_manage_forget_confirm">Quên</string>
+
+    <!-- 帳號頁 -->
+    <string name="hosts_accounts_title">Tài khoản</string>
+    <string name="hosts_accounts_back">Quay lại</string>
+    <string name="hosts_accounts_empty_title">Chưa có tài khoản</string>
+    <string name="hosts_accounts_empty_desc">Cần có tài khoản để ghép nối một máy chơi game, và để kết nối từ bên ngoài mạng nhà bạn.</string>
+    <string name="hosts_accounts_add">Thêm tài khoản</string>
+    <string name="hosts_accounts_cancel">Hủy</string>
+    <string name="hosts_accounts_signed_in">Đã đăng nhập</string>
+    <string name="hosts_accounts_online_id_only">Chỉ có Online ID</string>
+    <string name="hosts_accounts_expired">%1$s · Phiên đăng nhập đã hết hạn</string>
+    <string name="hosts_accounts_needs_relogin">%1$s · Cần đăng nhập lại để dùng kết nối từ xa</string>
+    <string name="hosts_accounts_remove">Xóa</string>
+    <string name="hosts_accounts_remove_title">Xóa tài khoản này?</string>
+    <string name="hosts_accounts_remove_desc">Các máy chơi game gắn với tài khoản này vẫn chạy được trong mạng nội bộ, nhưng sẽ không có tài khoản cho tới khi bạn chọn tài khoản mới.</string>
+    <string name="hosts_accounts_remove_confirm">Xóa</string>
+    <string name="hosts_accounts_account_id_copy">Sao chép</string>
+    <string name="hosts_accounts_account_id_copied">Đã sao chép Account ID</string>
+
+    <string name="hosts_psn_match_title">Máy chơi game trên tài khoản của bạn</string>
+    <string name="hosts_psn_match_back">Quay lại</string>
+    <string name="hosts_psn_match_subtitle">Hãy chọn máy chơi game nào trên tài khoản của bạn chính là máy đã được ghép nối trên điện thoại này. Kết quả khớp được ghi nhớ, nên sau này đổi tên máy hay ghép nối thêm một máy nữa cũng không làm mất kết quả đó.</string>
+    <plurals name="hosts_psn_match_auto">
+        <item quantity="other">Đã tự động khớp %1$d máy chơi game theo tên.</item>
+    </plurals>
+    <string name="hosts_psn_match_unbound">Chưa khớp · chạm để chọn</string>
+    <string name="hosts_psn_match_bound">Đã khớp với %1$s</string>
+    <string name="hosts_psn_match_disabled">Máy chơi game này đã tự tắt tính năng chơi từ xa, nên việc kết nối sẽ thất bại cho tới khi bạn bật lại trên máy.</string>
+    <string name="hosts_psn_match_pick_title">Đây là máy chơi game đã ghép nối nào?</string>
+    <string name="hosts_psn_match_pick_desc">Hãy chọn máy chơi game trên điện thoại này tương ứng với nó. Kết nối từ xa yêu cầu máy chơi game đã từng được ghép nối ở đây ít nhất một lần.</string>
+    <string name="hosts_psn_match_pick_empty">Điện thoại này chưa ghép nối với máy chơi game nào. Hãy ghép nối một máy từ màn hình chính trước.</string>
+    <string name="hosts_psn_match_current">Hiện tại</string>
+    <string name="hosts_psn_match_choose">Chọn</string>
+    <string name="hosts_psn_match_unbind">Xóa kết quả khớp này</string>
+    <string name="hosts_psn_match_cancel">Hủy</string>
+    <string name="hosts_psn_match_none_title">Không tìm thấy máy chơi game</string>
+    <string name="hosts_psn_match_none_desc">Tài khoản này không có máy chơi game nào dùng được cho việc chơi từ xa. Hãy kiểm tra xem tính năng chơi từ xa trên máy đã được bật chưa.</string>
+    <string name="hosts_psn_match_needs_relogin">Hãy đăng nhập lại tài khoản của bạn để dùng nó cho kết nối từ xa.</string>
+    <string name="hosts_psn_match_no_account">Hãy thêm tài khoản trước. Đăng nhập trong ứng dụng hoặc bằng trình duyệt đều được; cách tra Online ID thì không, vì kết nối từ xa cần đăng nhập đầy đủ.</string>
+</resources>

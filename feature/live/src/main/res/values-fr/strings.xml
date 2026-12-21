@@ -1,0 +1,555 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  直播助手的畫面字串（docs/28 §4）。英文定稿，19 語等功能做完一次補（docs/28 §15.2）。
+  功能名稱還沒拍板（docs/28 §14 #1）：名稱只寫在 live_feature_name 與 live_capture_mode_name，
+  其他句子需要名稱時用佔位符帶進來，改名只動這兩條。
+  key 前綴避開平台代理的 live_platform_* 與 live_error_*（core-live 的 strings_live_platforms.xml）。
+-->
+<resources>
+    <!-- 名稱（暫定，集中在這兩條） -->
+    <string name="live_feature_name">Passer en live</string>
+    <string name="live_capture_mode_name">Mode live</string>
+
+    <!-- 通用動作 -->
+    <string name="live_action_go_live">Passer en live</string>
+    <string name="live_action_start_recording">Lancer l\'enregistrement</string>
+    <string name="live_action_next">Suivant</string>
+    <string name="live_action_back">Retour</string>
+    <string name="live_action_close">Fermer</string>
+    <string name="live_action_cancel">Annuler</string>
+    <string name="live_action_change">Modifier</string>
+    <string name="live_action_save">Enregistrer</string>
+    <string name="live_action_delete">Supprimer</string>
+    <string name="live_action_open">Ouvrir</string>
+    <string name="live_action_share">Partager</string>
+    <string name="live_action_paste">Coller</string>
+    <string name="live_action_use_it">Utiliser</string>
+    <string name="live_action_no_thanks">Non merci</string>
+    <string name="live_action_see_pro">Voir Pro</string>
+    <string name="live_action_open_settings">Ouvrir les paramètres</string>
+    <string name="live_step_back_cd">Étape précédente</string>
+    <string name="live_state_on">Activé</string>
+    <string name="live_state_off">Désactivé</string>
+
+    <!-- 第 0 步：怎麼玩 -->
+    <string name="live_mode_title">Où allez-vous jouer ?</string>
+    <string name="live_mode_body">Vous passez en live dans les deux cas. Touchez l\'endroit où vous allez jouer ; vous pourrez changer plus tard.</string>
+    <string name="live_mode_phone_title">Sur ce téléphone</string>
+    <string name="live_mode_phone_body">Jouez sur le téléphone comme d\'habitude. Le live tourne en parallèle et le panneau du live glisse depuis la droite.</string>
+    <string name="live_mode_tv_title">Sur le téléviseur</string>
+    <string name="live_mode_tv_body">Regardez le téléviseur et jouez avec une manette connectée à ce téléphone. Le téléphone, posé à côté, s\'occupe seulement du live, comme une carte d\'acquisition.</string>
+
+    <!-- 第 1 步：選平台 -->
+    <string name="live_pick_title">Où voulez-vous faire votre live ?</string>
+    <string name="live_pick_saved">Enregistrées</string>
+    <string name="live_pick_group_one_click">Populaires</string>
+    <string name="live_pick_group_template">Autres plateformes</string>
+    <string name="live_pick_group_relay">Services multistream</string>
+    <string name="live_pick_group_custom">Autre chose</string>
+    <string name="live_pick_requirement_tag">Conditions</string>
+    <!-- 一鍵登入的平台格子上的小標：不用貼金鑰 -->
+    <string name="live_pick_one_tap_tag">Simple connexion</string>
+    <string name="live_pick_requirement_cd">%1$s, conditions de compte requises</string>
+    <string name="live_pick_record_only_title">Enregistrer seulement, sans live</string>
+    <string name="live_pick_record_only_body">Enregistre une vidéo sur ce téléphone.</string>
+    <string name="live_pick_saved_edit">Modifier</string>
+    <string name="live_pick_loading">Chargement des plateformes…</string>
+    <string name="live_pick_configured_tag">Configuré</string>
+    <string name="live_pick_missing_note">Vous ne trouvez pas votre plateforme ? Douyin et Kuaishou ne donnent pas de clé de stream aux comptes personnels, donc aucune app tierce ne peut y diffuser. Toute autre plateforme qui vous fournit un serveur RTMP et une clé fonctionne avec « Serveur personnalisé ».</string>
+    <!-- 目錄裡 custom 那一格的名稱（目錄的 name 是英文寫死的，這格要翻） -->
+    <string name="live_custom_platform_name">Serveur personnalisé</string>
+
+    <!-- 第 2 步：位址與金鑰 -->
+    <string name="live_key_title">Connecter %1$s</string>
+    <string name="live_key_requirement_label">À savoir avant de passer en live</string>
+    <string name="live_key_guide_label">Où trouver votre clé de stream</string>
+    <string name="live_key_guide_show">Voir les étapes</string>
+    <string name="live_key_guide_hide">Masquer les étapes</string>
+    <string name="live_key_open_page">Ouvrir la page %1$s</string>
+    <string name="live_key_url_label">URL du serveur</string>
+    <string name="live_key_url_hint">rtmp://…</string>
+    <string name="live_key_url_fixed">Remplie pour vous. Ne la modifiez que si la plateforme vous en a donné une autre.</string>
+    <string name="live_key_key_label">Clé de stream</string>
+    <string name="live_key_key_hint">Collez votre clé de stream</string>
+    <string name="live_key_key_saved_hint">Enregistrée. Laissez vide pour la conserver.</string>
+    <string name="live_key_show_cd">Afficher la clé de stream</string>
+    <string name="live_key_hide_cd">Masquer la clé de stream</string>
+    <string name="live_key_clipboard_offer">Le presse-papiers semble contenir une adresse ou une clé de stream. L\'utiliser ?</string>
+    <string name="live_key_paste_none">Rien dans le presse-papiers ne ressemble à une adresse ou une clé de stream.</string>
+    <string name="live_key_private">La clé reste chiffrée sur ce téléphone. Toute personne qui l\'a peut diffuser sur votre chaîne : gardez-la pour vous.</string>
+    <string name="live_key_err_url_empty">Saisissez l\'URL du serveur.</string>
+    <string name="live_key_err_url_not_rtmp">Elle doit commencer par rtmp:// ou rtmps://.</string>
+    <string name="live_key_err_url_needs_rtmps">%1$s n\'accepte que les adresses qui commencent par rtmps://.</string>
+    <string name="live_key_err_url_spaces">Retirez les espaces de l\'adresse.</string>
+    <string name="live_key_err_key">Collez la clé de stream. Elle ne peut pas contenir d\'espaces.</string>
+    <string name="live_key_save_failed">Enregistrement impossible. Réessayez.</string>
+    <!-- 每場換金鑰的平台（TikTok、Instagram、B站、斗鱼） -->
+    <string name="live_key_fresh_note">%1$s vous donne une nouvelle clé de stream à chaque live. Collez la clé de ce live.</string>
+    <string name="live_key_add_another">Ajouter plutôt un autre compte</string>
+
+    <string name="live_key_note_label_account">Compte</string>
+    <string name="live_key_note_label_access">Obtenir la clé</string>
+    <string name="live_key_note_label_life">Validité</string>
+    <string name="live_key_note_label_cap">Qualité max.</string>
+    <string name="live_key_note_access_app">Vous la trouvez dans l\'app %1$s.</string>
+    <string name="live_key_note_access_browser">Ouvrez la page dans un navigateur pour l\'obtenir. Si elle s\'affiche mal sur le téléphone, passez à la version ordinateur.</string>
+    <string name="live_key_note_access_computer">La page de la clé est faite pour ordinateur. Récupérez la clé sur un ordinateur, puis transférez-la avec « Scanner un QR » ci-dessous.</string>
+    <string name="live_key_note_access_computer_paste">La page de la clé est faite pour ordinateur. Récupérez la clé sur un ordinateur, envoyez-la sur ce téléphone et collez-la ici.</string>
+    <string name="live_key_note_life_long">La clé ne change pas. Enregistrez-la une fois, vous n\'aurez plus à la coller.</string>
+    <string name="live_key_note_life_each">Il vous faut une nouvelle clé à chaque live.</string>
+    <string name="live_key_note_life_opt_in">Par défaut, elle change à chaque live. Activez une clé permanente dans %1$s et vous n\'aurez plus à la coller à chaque fois.</string>
+    <string name="live_key_note_life_opt_in_saved">%1$s vous donne une nouvelle clé à chaque live, sauf si vous activez sa clé permanente. Activez-la pour que la clé enregistrée ici continue de fonctionner.</string>
+    <plurals name="live_key_note_life_window_minutes">
+        <item quantity="one">Il vous faut une nouvelle clé à chaque live, et vous avez %1$d minute pour démarrer une fois que vous l\'avez.</item>
+        <item quantity="many">Il vous faut une nouvelle clé à chaque live, et vous avez %1$d minutes pour démarrer une fois que vous l\'avez.</item>
+        <item quantity="other">Il vous faut une nouvelle clé à chaque live, et vous avez %1$d minutes pour démarrer une fois que vous l\'avez.</item>
+    </plurals>
+    <plurals name="live_key_note_life_window_hours">
+        <item quantity="one">Il vous faut une nouvelle clé à chaque live, et vous avez %1$d heure pour démarrer une fois que vous l\'avez.</item>
+        <item quantity="many">Il vous faut une nouvelle clé à chaque live, et vous avez %1$d heures pour démarrer une fois que vous l\'avez.</item>
+        <item quantity="other">Il vous faut une nouvelle clé à chaque live, et vous avez %1$d heures pour démarrer une fois que vous l\'avez.</item>
+    </plurals>
+    <string name="live_key_note_cap">Jusqu\'à %1$s, %2$d kbps</string>
+    <plurals name="live_key_go_live_within_minutes">
+        <item quantity="one">Passez en live d\'ici %1$d minute, sinon cette clé ne marchera plus.</item>
+        <item quantity="many">Passez en live d\'ici %1$d minutes, sinon cette clé ne marchera plus.</item>
+        <item quantity="other">Passez en live d\'ici %1$d minutes, sinon cette clé ne marchera plus.</item>
+    </plurals>
+    <plurals name="live_key_go_live_within_hours">
+        <item quantity="one">Passez en live d\'ici %1$d heure, sinon cette clé ne marchera plus.</item>
+        <item quantity="many">Passez en live d\'ici %1$d heures, sinon cette clé ne marchera plus.</item>
+        <item quantity="other">Passez en live d\'ici %1$d heures, sinon cette clé ne marchera plus.</item>
+    </plurals>
+
+    <string name="live_key_scan">Scanner un QR</string>
+    <string name="live_key_computer_scan_note">Sur un ordinateur, ouvrez dapplebyte.com/key et collez-y le serveur et la clé, puis scannez le QR affiché avec « Scanner un QR » ici. La clé sert uniquement à générer le QR dans le navigateur de votre ordinateur. Elle n\'est jamais envoyée en ligne.</string>
+    <string name="live_key_scan_unavailable">Le scanner n\'est pas encore prêt. Réessayez dans un instant, ou collez simplement la clé.</string>
+    <string name="live_key_scan_unrecognized">Ce code QR n\'est ni une adresse ni une clé de stream.</string>
+
+    <!-- 第 3 步：開播前檢查 -->
+    <string name="live_check_title">Prêt à passer en live</string>
+    <string name="live_check_title_record">Prêt à enregistrer</string>
+    <string name="live_check_running">Vérification de votre connexion…</string>
+    <string name="live_check_destination">Live sur %1$s</string>
+    <string name="live_check_record_only">Enregistrement sur ce téléphone uniquement</string>
+    <string name="live_check_uplink">Débit montant : environ %1$s Mbps</string>
+    <string name="live_check_uplink_unknown">Impossible de mesurer le débit montant. Nous ajusterons pendant le live.</string>
+    <string name="live_check_quality_label">Qualité</string>
+    <string name="live_check_quality_recommended">Recommandé pour votre connexion : %1$s</string>
+    <string name="live_check_quality_use_recommended">Utiliser la recommandation</string>
+    <string name="live_check_orientation_label">Format</string>
+    <string name="live_check_landscape">Paysage</string>
+    <string name="live_check_portrait">Portrait 9:16</string>
+    <string name="live_scene_settings_label">Apparence du live</string>
+    <string name="live_scene_settings_hint">Disposition, caméra et filigrane. Vous pouvez aussi les modifier dans l\'onglet Scène pendant le live.</string>
+    <string name="live_scene_settings_open">Régler</string>
+    <string name="live_scene_settings_close">Terminé</string>
+    <string name="live_scene_orientation_hint">Les lives en paysage et en portrait gardent chacun leur propre position de caméra. Choisissez celui que vous voulez régler.</string>
+    <string name="live_check_record_title">Enregistrer aussi une vidéo sur ce téléphone</string>
+    <string name="live_check_record_subtitle">Va dans le dossier Movies.</string>
+    <string name="live_check_warnings_label">Attention</string>
+    <string name="live_check_capture_on">%1$s activé : le téléphone devient la régie du live. Jouez sur le téléviseur.</string>
+    <string name="live_check_probe_label">Test de connexion</string>
+    <string name="live_check_probe_running">Test de la connexion…</string>
+    <string name="live_check_probe_reachable">Serveur joignable</string>
+    <string name="live_check_probe_reachable_note">La clé ne peut être vérifiée qu\'une fois en live.</string>
+    <string name="live_check_probe_key_ok">Serveur joignable, clé valide</string>
+    <string name="live_check_probe_failed">Connexion au serveur impossible.</string>
+    <string name="live_check_probe_fix">Corriger</string>
+    <string name="live_check_probe_retry">Retester</string>
+    <string name="live_check_probe_named">%1$s : %2$s</string>
+    <string name="live_warn_not_charging">Branchez le chargeur. Le live vide vite la batterie.</string>
+    <string name="live_warn_on_cellular">Vous êtes en données mobiles. Le live envoie beaucoup de données, le Wi-Fi est plus sûr.</string>
+    <string name="live_warn_already_hot">Le téléphone est déjà chaud. Retirez la coque ou laissez-le à l\'air libre ; nous baisserons la qualité s\'il chauffe.</string>
+    <string name="live_warn_low_battery">Batterie faible. Branchez le chargeur avant de commencer.</string>
+    <string name="live_warn_uplink_too_low">Votre débit montant est faible pour cette qualité. Choisissez-en une plus basse, ou rapprochez-vous de la box.</string>
+    <string name="live_warn_remote">Vous êtes connecté à la console par Internet. L\'image et la latence seront moins bonnes qu\'à la maison.</string>
+
+    <!-- 第 1 步：從第 3 步「再加一個平台」走進來時的標題 -->
+    <string name="live_pick_title_second">Ajouter une deuxième plateforme</string>
+    <string name="live_pick_title_dual_vertical">Où envoyer la version verticale ?</string>
+    <string name="live_pick_title_dual_landscape">Où envoyer la version paysage ?</string>
+    <!-- 一鍵目的地的帳號被登出了 -->
+    <string name="live_pick_saved_signin_needed">Reconnectez-vous</string>
+
+    <!-- 第 2 步：一鍵登入（docs/28 §6.2）；%1$s 是平台名 -->
+    <string name="live_login_body">Aucune clé de stream à copier. Connectez-vous une fois et nous nous occupons du reste.</string>
+    <string name="live_login_with">Se connecter avec %1$s</string>
+    <string name="live_login_continue_as">Continuer en tant que %1$s</string>
+    <string name="live_login_other_account">Utiliser un autre compte</string>
+    <string name="live_login_use_key">Utiliser plutôt une clé de stream</string>
+    <string name="live_login_use_login">Se connecter plutôt avec %1$s</string>
+    <string name="live_login_starting">Ouverture de %1$s…</string>
+    <string name="live_login_signing_in">Connexion…</string>
+    <string name="live_login_code_title">Approuver sur %1$s</string>
+    <!-- %2$s 是不含 https:// 的網址，例如 twitch.tv/activate -->
+    <string name="live_login_code_body">Nous avons ouvert %1$s pour vous. Vérifiez que ce code s\'affiche, puis touchez Autoriser. Sur un autre appareil ? Allez sur %2$s et saisissez le code.</string>
+    <!-- 讀給 TalkBack：碼一個字一個字念，%1$s 是用空格隔開的碼 -->
+    <string name="live_login_code_cd">Code de connexion : %1$s</string>
+    <string name="live_login_copy_code">Copier le code</string>
+    <string name="live_login_code_copied">Copié</string>
+    <string name="live_login_open_page">Ouvrir %1$s</string>
+    <!-- %1$s 是剩餘時間，例如 9:52 -->
+    <string name="live_login_expires">Le code expire dans %1$s</string>
+    <string name="live_login_browser_waiting">Terminez la connexion à %1$s, puis revenez ici.</string>
+    <string name="live_login_browser_reopen">Rouvrir la connexion</string>
+    <string name="live_login_cancelled">La connexion a été annulée ou le code a expiré. Réessayez.</string>
+    <string name="live_login_failed">Connexion impossible. Vérifiez votre connexion Internet et réessayez.</string>
+    <string name="live_login_unavailable">La connexion n\'est pas disponible pour le moment. Utilisez plutôt une clé de stream.</string>
+    <string name="live_login_not_eligible_title">Ce compte ne peut pas encore faire de live</string>
+    <string name="live_login_not_eligible_generic">%1$s ne permet pas encore à ce compte de faire des lives. Vérifiez les paramètres de votre compte sur %1$s, puis reconnectez-vous.</string>
+    <string name="live_login_try_again">Se reconnecter</string>
+    <string name="live_login_relogin_note">Vous avez été déconnecté de %1$s. Reconnectez-vous pour continuer à y faire vos lives.</string>
+
+    <!-- 第 3 步：標題與分類（只對一鍵平台） -->
+    <string name="live_broadcast_section">Titre et catégorie</string>
+    <string name="live_broadcast_loading">Chargement du titre actuel…</string>
+    <string name="live_category_label">Catégorie</string>
+    <string name="live_category_hint">Rechercher un jeu</string>
+    <!-- %1$s 是平台上現在的分類（遊戲名） -->
+    <string name="live_category_current">Catégorie : %1$s</string>
+    <string name="live_category_undo">Annuler</string>
+    <string name="live_category_searching">Recherche…</string>
+    <string name="live_category_none">Aucun résultat. Essayez un nom plus court.</string>
+    <string name="live_broadcast_update">Mettre à jour</string>
+    <string name="live_broadcast_updated">Mis à jour</string>
+    <string name="live_broadcast_update_failed">Mise à jour impossible. Réessayez dans un instant.</string>
+    <string name="live_broadcast_failed">Impossible de modifier le titre du live. Vous êtes toujours en live ; changez-le depuis l\'onglet État.</string>
+    <!-- 開播鍵按下後、正在存金鑰與送標題 -->
+    <string name="live_check_going_live">Préparation…</string>
+
+    <!-- 第 3 步：同播與雙格式（Pro） -->
+    <string name="live_extra_section">Diffuser aussi sur</string>
+    <string name="live_extra_locked">Diffuser sur une deuxième plateforme</string>
+    <string name="live_extra_hint">La même image part sur deux plateformes à la fois.</string>
+    <string name="live_extra_setup_new">Configurer une autre plateforme</string>
+    <!-- %1$s 是目的地名稱 -->
+    <string name="live_dual_vertical_to">Envoyer aussi une version verticale à %1$s</string>
+    <string name="live_dual_landscape_to">Envoyer aussi une version paysage à %1$s</string>
+    <string name="live_dual_locked_vertical">Envoyer aussi une version verticale</string>
+    <string name="live_dual_locked_landscape">Envoyer aussi une version paysage</string>
+    <string name="live_dual_setup_vertical">Configurer une plateforme pour la version verticale</string>
+    <string name="live_dual_setup_landscape">Configurer une plateforme pour la version paysage</string>
+    <string name="live_dual_hint">Cela encode une deuxième image : le téléphone travaille davantage et chauffe plus.</string>
+    <string name="live_kick_simulcast_note">Partenaires Kick : diffuser sur d\'autres plateformes en même temps peut réduire votre part des revenus Kick. Consultez d\'abord les règles de Kick.</string>
+    <plurals name="live_warn_uplink_multi">
+        <item quantity="one">Votre débit montant risque de ne pas suffire pour %1$d live à cette qualité. Retirez une plateforme ou choisissez une qualité plus basse.</item>
+        <item quantity="many">Votre débit montant risque de ne pas suffire pour %1$d lives à la fois. Retirez une plateforme ou choisissez une qualité plus basse.</item>
+        <item quantity="other">Votre débit montant risque de ne pas suffire pour %1$d lives à la fois. Retirez une plateforme ou choisissez une qualité plus basse.</item>
+    </plurals>
+
+    <!-- 第 3 步：進階 -->
+    <string name="live_advanced_label">Avancé</string>
+    <string name="live_advanced_show">Afficher</string>
+    <string name="live_bitrate_manual">Régler le débit manuellement</string>
+    <string name="live_bitrate_label">Débit (kbps)</string>
+    <!-- %1$s 平台名、%2$d 上限 -->
+    <string name="live_bitrate_limit">%1$s accepte jusqu\'à %2$d kbps.</string>
+    <string name="live_bitrate_limit_generic">Jusqu\'à %1$d kbps.</string>
+    <string name="live_bitrate_err">Saisissez un nombre entre %1$d et %2$d.</string>
+
+    <!-- 首頁 -->
+    <string name="live_home_confirm_title">Repasser en live ?</string>
+    <string name="live_home_confirm_body">Comme la dernière fois : %1$s.</string>
+    <string name="live_home_title_label">Titre du live</string>
+    <string name="live_home_title_hint">Laissez vide pour garder le titre actuel</string>
+    <string name="live_list_separator">, </string>
+    <string name="live_home_fresh_key_label">Clé de stream %1$s</string>
+    <string name="live_home_fresh_key_note">Ces plateformes changent la clé à chaque live. Collez la clé de ce live pour démarrer.</string>
+    <string name="live_home_server_current">Serveur : %1$s</string>
+    <string name="live_home_server_changed">Serveur remplacé par %1$s</string>
+    <string name="live_home_server_invalid">Cette adresse de serveur ne fonctionne pas pour cette plateforme. Collez l\'adresse qu\'elle vous donne.</string>
+    <string name="live_home_card_title">Diffusez votre console en live</string>
+    <string name="live_home_card_body">Envoyez votre partie sur Twitch, YouTube, Kick et d\'autres. Sans PC ni carte d\'acquisition.</string>
+    <string name="live_home_card_last">La dernière fois : %1$s</string>
+    <string name="live_home_card_host">Console : %1$s</string>
+    <!-- 還沒有主機時從首頁進開播精靈，最後一步改成去設定主機（docs/38 B5） -->
+    <string name="live_setup_no_host_note">Votre plateforme et votre clé sont enregistrées. Configurez maintenant votre PS5 ou PS4, puis touchez « Passer en live » sur l\'écran d\'accueil.</string>
+    <string name="live_setup_no_host_action">Configurer une console</string>
+
+    <!-- 目的地管理 -->
+    <string name="live_dest_title">Destinations</string>
+    <string name="live_dest_empty_title">Aucune destination</string>
+    <string name="live_dest_empty_body">Ajoutez-en une ci-dessous, ou configurez-en une lors de votre prochain live.</string>
+    <string name="live_dest_add">Ajouter une destination</string>
+    <string name="live_dest_add_title">Nouvelle destination</string>
+    <string name="live_dest_key_saved">Clé enregistrée</string>
+    <string name="live_dest_key_missing">Aucune clé</string>
+    <string name="live_dest_rename">Renommer</string>
+    <string name="live_dest_change_key">Changer de clé</string>
+    <string name="live_dest_rename_title">Renommer</string>
+    <string name="live_dest_name_label">Nom</string>
+    <string name="live_dest_key_title">Nouvelle clé de stream pour %1$s</string>
+    <string name="live_dest_delete_title">Supprimer %1$s ?</string>
+    <string name="live_dest_delete_body">La clé de stream enregistrée est aussi supprimée de ce téléphone.</string>
+    <string name="live_dest_subtitle">%1$s · %2$s</string>
+    <string name="live_dest_accounts_section">Comptes connectés</string>
+    <string name="live_dest_section">Destinations</string>
+    <!-- %1$s 是平台名 -->
+    <string name="live_dest_account_subtitle">Compte %1$s</string>
+    <string name="live_dest_sign_out">Se déconnecter</string>
+    <string name="live_dest_sign_out_title">Se déconnecter de %1$s ?</string>
+    <string name="live_dest_sign_out_body">Sa destination enregistrée est aussi supprimée de ce téléphone. Vous pourrez vous reconnecter chaque fois que vous passerez en live.</string>
+    <string name="live_dest_signed_in">Connecté</string>
+    <string name="live_dest_signed_out">Déconnecté. Reconnectez-vous au moment de passer en live.</string>
+
+    <!-- 膠囊 -->
+    <string name="live_capsule_starting">Démarrage…</string>
+    <string name="live_capsule_cd">En live depuis %1$s. Ouvrir le panneau du live.</string>
+    <string name="live_capsule_starting_cd">Démarrage du live. Ouvrir le panneau du live.</string>
+    <string name="live_capsule_weak">Faible</string>
+    <string name="live_capsule_down">Coupé</string>
+    <plurals name="live_viewers_cd">
+        <item quantity="one">%1$d spectateur</item>
+        <item quantity="many">%1$d spectateurs</item>
+        <item quantity="other">%1$d spectateurs</item>
+    </plurals>
+
+    <!-- 面板 -->
+    <string name="live_panel_close_cd">Fermer le panneau du live</string>
+    <plurals name="live_panel_trial">
+        <item quantity="one">Essai Pro : %1$d live restant</item>
+        <item quantity="many">Essai Pro : %1$d lives restants</item>
+        <item quantity="other">Essai Pro : %1$d lives restants</item>
+    </plurals>
+    <string name="live_panel_starting_title">Préparation…</string>
+    <string name="live_panel_starting_body">Le live démarre dès que l\'image du jeu arrive.</string>
+    <string name="live_panel_ending">Fin du live…</string>
+    <string name="live_quick_mic">Micro</string>
+    <string name="live_quick_camera">Caméra</string>
+    <string name="live_quick_privacy">Masquer</string>
+    <string name="live_quick_brb">BRB</string>
+    <string name="live_quick_end">Terminer</string>
+    <!-- 精彩回放：存最近 30 秒 -->
+    <string name="live_quick_clip">Clip</string>
+    <string name="live_clip_saving">Enregistrement des 30 dernières secondes…</string>
+    <string name="live_clip_saved">Clip enregistré</string>
+    <string name="live_clip_saved_folder">Clip enregistré dans le dossier Movies.</string>
+    <string name="live_clip_failed">Impossible d\'enregistrer un clip. Le replay instantané a d\'abord besoin de quelques secondes de live.</string>
+    <string name="live_end_confirm_title">Terminer le live ?</string>
+    <string name="live_end_confirm_body">Les spectateurs verront le live se terminer.</string>
+    <string name="live_end_confirm_body_recording">Les spectateurs verront le live se terminer. Votre enregistrement est conservé.</string>
+    <string name="live_end_confirm_action">Terminer le live</string>
+    <string name="live_tab_status">État</string>
+    <string name="live_tab_scene">Scène</string>
+    <string name="live_tab_audio">Audio</string>
+    <string name="live_tab_chat">Chat</string>
+
+    <!-- 狀態分頁 -->
+    <string name="live_verdict_smooth">Tout va bien. Le live est fluide.</string>
+    <string name="live_verdict_connecting">Connexion à la plateforme…</string>
+    <string name="live_verdict_reconnecting">La connexion a été coupée. Reconnexion en cours ; l\'enregistrement continue.</string>
+    <string name="live_verdict_some_failed">Une destination a échoué. L\'autre est toujours en live.</string>
+    <string name="live_verdict_only_recording">Le live s\'est arrêté, mais l\'enregistrement continue.</string>
+    <string name="live_verdict_host_away">Console perdue. Les spectateurs voient la carte « Je reviens » pendant la reconnexion.</string>
+    <string name="live_verdict_network_bitrate">Le débit montant a du mal à suivre, nous avons donc baissé le débit.</string>
+    <string name="live_verdict_network_fps">Le débit montant a toujours du mal, nous avons donc divisé la fréquence d\'images par deux.</string>
+    <string name="live_verdict_thermal_fps">Le téléphone chauffe, nous avons donc divisé la fréquence d\'images par deux.</string>
+    <string name="live_verdict_thermal_camera_slow">Le téléphone chauffe, la caméra passe donc à 15 fps.</string>
+    <string name="live_verdict_thermal_camera_off">Le téléphone chauffe, nous avons donc coupé la caméra.</string>
+    <string name="live_verdict_thermal_second_off">Le téléphone chauffe, nous avons donc arrêté le deuxième format.</string>
+    <string name="live_verdict_overheated">Le téléphone est très chaud. Pensez à terminer bientôt, ou retirez-le de sa coque.</string>
+    <string name="live_verdict_quality_lowered">Nous avons choisi une qualité plus basse pour garder un live stable.</string>
+    <string name="live_verdict_encoder_behind">Le téléphone n\'arrive pas à suivre, nous avons donc allégé la charge.</string>
+    <string name="live_status_not_live">Vous n\'êtes pas encore en live. Les réglages faits ici s\'appliquent dès le démarrage.</string>
+    <string name="live_status_outputs">Destinations</string>
+    <string name="live_status_recording">Enregistrement sur ce téléphone</string>
+    <!-- 雙格式那一路；%1$s 是目的地名稱 -->
+    <string name="live_status_output_vertical">%1$s (vertical)</string>
+    <string name="live_status_output_landscape">%1$s (paysage)</string>
+    <string name="live_settings_section">Paramètres</string>
+    <string name="live_replay_toggle">Replay instantané</string>
+    <string name="live_replay_subtitle">Garde les 30 dernières secondes pour que vous puissiez enregistrer un clip.</string>
+    <!-- 熄屏繼續直播（docs/28 L9）；%1$s 是 live_console_saver（省電黑屏）的名稱 -->
+    <string name="live_background_toggle">Continuer le live écran éteint</string>
+    <string name="live_background_subtitle">Écran éteint, une manette connectée au téléphone cesse de fonctionner. Pour économiser la batterie tout en jouant, utilisez plutôt %1$s.</string>
+    <string name="live_background_notify">Autorisez les notifications pour voir la durée du live et un bouton Terminer quand l\'écran est éteint.</string>
+    <string name="live_background_allow">Autoriser</string>
+    <string name="live_stat_bitrate">Débit</string>
+    <string name="live_stat_fps">Images/s</string>
+    <string name="live_stat_dropped">Perdues</string>
+    <string name="live_stat_queue">File d\'attente</string>
+    <string name="live_stat_temp">Temp.</string>
+    <string name="live_stat_quality">Qualité</string>
+    <string name="live_thermal_normal">Normale</string>
+    <string name="live_thermal_warm">Tiède</string>
+    <string name="live_thermal_hot">Chaud</string>
+    <string name="live_thermal_critical">Très chaud</string>
+    <string name="live_phase_idle">En attente</string>
+    <string name="live_phase_connecting">Connexion</string>
+    <string name="live_phase_publishing">En live</string>
+    <string name="live_phase_reconnecting">Reconnexion (%1$d)</string>
+    <string name="live_phase_failed">Échec</string>
+    <string name="live_phase_closed">Arrêté</string>
+    <string name="live_err_bad_url">L\'adresse du serveur est incorrecte.</string>
+    <string name="live_err_dns">Serveur introuvable. Vérifiez votre connexion Internet.</string>
+    <string name="live_err_timeout">Le serveur n\'a pas répondu. Vérifiez votre connexion Internet.</string>
+    <string name="live_err_tls">La connexion sécurisée a échoué. Vérifiez que l\'adresse commence par rtmps://.</string>
+    <string name="live_err_handshake">Le serveur a refusé la connexion. Vérifiez l\'adresse du serveur.</string>
+    <string name="live_err_rejected">La plateforme a refusé la clé de stream. Elle est peut-être erronée ou expirée, ou le compte ne peut pas encore faire de live.</string>
+    <string name="live_err_network">La connexion a été coupée.</string>
+    <string name="live_err_closed">La plateforme a mis fin au live. La même clé est peut-être en live ailleurs, ou le compte a reçu un avertissement.</string>
+    <string name="live_err_missing_key">Aucune clé de stream n\'est enregistrée pour cette destination. Collez-la à nouveau.</string>
+    <string name="live_err_unknown">Un problème est survenu. Nous continuons d\'essayer.</string>
+    <string name="live_fix_new_key">Obtenir une nouvelle clé</string>
+    <string name="live_fix_check_url">Vérifier l\'adresse</string>
+    <string name="live_fix_wifi">Paramètres Wi-Fi</string>
+    <string name="live_fix_requirements">Voir les conditions</string>
+    <string name="live_fix_retry">Réessayer</string>
+    <string name="live_fix_dialog_title_server">Corriger le serveur de %1$s</string>
+    <string name="live_fix_dialog_saving">Enregistrement…</string>
+
+    <!-- 畫面分頁 -->
+    <string name="live_scene_section">Scène</string>
+    <string name="live_scene_live">Live</string>
+    <string name="live_scene_starting">Démarrage</string>
+    <string name="live_scene_brb">BRB</string>
+    <string name="live_scene_ended">Fin</string>
+    <string name="live_sketch_title">Ce que voient les spectateurs (schéma)</string>
+    <string name="live_sketch_game">Jeu</string>
+    <string name="live_sketch_cd">Schéma de l\'emplacement du jeu, de la caméra et du filigrane dans le live</string>
+    <string name="live_layout_section">Disposition</string>
+    <string name="live_layout_full">Plein écran</string>
+    <string name="live_layout_pip">Caméra en coin</string>
+    <string name="live_layout_side">Barre latérale</string>
+    <string name="live_layout_stack">Empilé</string>
+    <string name="live_layout_center">Centré</string>
+    <string name="live_layout_fullcrop">Remplir</string>
+    <string name="live_camera_section">Caméra</string>
+    <string name="live_camera_toggle">Afficher ma caméra</string>
+    <string name="live_camera_front">Avant</string>
+    <string name="live_camera_back">Arrière</string>
+    <string name="live_camera_mirror">Miroir</string>
+    <string name="live_camera_shape">Forme</string>
+    <string name="live_shape_rect">Carré</string>
+    <string name="live_shape_rounded">Arrondi</string>
+    <string name="live_shape_circle">Cercle</string>
+    <string name="live_camera_border">Bordure</string>
+    <string name="live_camera_position">Position</string>
+    <string name="live_camera_size">Taille</string>
+    <string name="live_camera_drag_hint">Faites glisser le cadre pour déplacer la caméra. Il se cale dans le coin le plus proche.</string>
+    <string name="live_camera_pad_cd">Position de la caméra dans le live</string>
+    <string name="live_camera_denied">L\'accès à la caméra est désactivé. Autorisez-le dans les paramètres système pour apparaître dans le live.</string>
+    <string name="live_corner_top_left">En haut à gauche</string>
+    <string name="live_corner_top_right">En haut à droite</string>
+    <string name="live_corner_bottom_left">En bas à gauche</string>
+    <string name="live_corner_bottom_right">En bas à droite</string>
+    <string name="live_watermark_section">Filigrane</string>
+    <string name="live_watermark_toggle">Afficher le filigrane</string>
+    <string name="live_watermark_free">Le filigrane reste affiché tant que vous n\'avez pas Pro. Choisissez le coin où il gêne le moins.</string>
+    <string name="live_cards_section">Cartes de scène</string>
+    <string name="live_cards_starting">Texte de démarrage</string>
+    <string name="live_cards_brb">Texte « Je reviens »</string>
+    <string name="live_cards_ended">Texte de fin</string>
+    <string name="live_cards_hint">Laissez vide pour le texte par défaut.</string>
+    <string name="live_privacy_section">Confidentialité</string>
+    <string name="live_privacy_toggle">Masquer le jeu</string>
+    <string name="live_chat_overlay_section">Chat dans le live</string>
+    <string name="live_chat_overlay_toggle">Afficher le chat dans le live</string>
+    <string name="live_chat_overlay_opacity">Fond</string>
+    <string name="live_chat_overlay_pad_cd">Position du chat dans le live</string>
+    <string name="live_chat_overlay_twitch_only">Twitch fait partie de ce live : seuls les messages Twitch s\'affichent à l\'écran (règle de Twitch sur le multistream). L\'onglet Chat ici les montre toujours tous.</string>
+    <string name="live_alerts_toggle">Alertes dans le live</string>
+    <string name="live_alerts_subtitle">Les follows, subs, bits et raids s\'affichent à l\'écran.</string>
+    <string name="live_privacy_subtitle">Cache l\'image du jeu et coupe son son. Utile pour saisir un mot de passe ou lire des messages.</string>
+
+    <!-- 聲音分頁 -->
+    <string name="live_audio_game">Volume du jeu</string>
+    <string name="live_audio_mic">Volume du micro</string>
+    <string name="live_audio_mic_to_live">Micro dans le live</string>
+    <string name="live_audio_mic_to_live_subtitle">Les spectateurs entendent votre micro. C\'est indépendant du chat vocal avec la console.</string>
+    <string name="live_audio_noise">Réduction du bruit</string>
+    <string name="live_audio_levels">Niveaux</string>
+    <string name="live_audio_level_game">Jeu</string>
+    <string name="live_audio_level_mic">Micro</string>
+    <string name="live_audio_mic_denied">L\'accès au micro est désactivé. Autorisez-le dans les paramètres système pour que les spectateurs vous entendent.</string>
+    <string name="live_audio_capture_tip">Le son du téléviseur arrive aussi dans votre micro. Un casque, ou un téléphone éloigné des haut-parleurs, aide.</string>
+    <string name="live_percent">%1$d %%</string>
+
+    <!-- 聊天分頁（docs/28 L7） -->
+    <string name="live_chat_empty_title">Le chat s\'affiche ici une fois en live</string>
+    <string name="live_chat_empty_body">Connectez-vous à Twitch en configurant le live, et vous pourrez lire le chat et y répondre ici même.</string>
+    <!-- 第一次開聊天的使用條款（docs/28 §10 UGC）：三句，各自一行 -->
+    <string name="live_chat_terms_title">Avant d\'ouvrir le chat</string>
+    <string name="live_chat_terms_others">Les messages du chat sont écrits par d\'autres personnes sur la plateforme, pas par nous.</string>
+    <string name="live_chat_terms_tools">Vous pouvez masquer, exclure temporairement, bannir ou signaler n\'importe qui depuis ici.</string>
+    <string name="live_chat_terms_storage">Nous ne stockons pas le chat. Les messages restent sur ce téléphone uniquement pendant le live.</string>
+    <string name="live_chat_terms_accept">Accepter et ouvrir le chat</string>
+    <string name="live_chat_waiting">Aucun message pour l\'instant.</string>
+    <string name="live_chat_state_disconnected">Non connecté</string>
+    <string name="live_chat_state_connecting">Connexion</string>
+    <string name="live_chat_state_connected">Connecté</string>
+    <string name="live_chat_state_unauthorized">Déconnecté</string>
+    <string name="live_chat_state_unsupported">Indisponible</string>
+    <string name="live_chat_unsupported">Le chat de cette plateforme nécessite la connexion en un geste (Twitch pour l\'instant).</string>
+    <!-- %1$s 是平台名 -->
+    <string name="live_chat_unauthorized">%1$s vous a déconnecté du chat.</string>
+    <string name="live_chat_relogin">Se reconnecter</string>
+    <string name="live_chat_relogin_done">Reconnecté. Le chat se reconnectera à votre prochain live.</string>
+    <string name="live_chat_jump_latest">Aller au plus récent</string>
+    <!-- 訊息前的小標記：主播本人、版主、訂閱者 -->
+    <string name="live_chat_badge_host">Vous</string>
+    <string name="live_chat_badge_mod">Modo</string>
+    <string name="live_chat_badge_sub">Sub</string>
+    <!-- 讀給 TalkBack：%1$s 作者、%2$s 訊息 -->
+    <string name="live_chat_message_cd">%1$s : %2$s. Touchez deux fois pour les actions.</string>
+    <string name="live_chat_input_label">Message</string>
+    <string name="live_chat_input_hint">Écrivez au chat</string>
+    <string name="live_chat_send">Envoyer</string>
+    <string name="live_chat_send_failed">Envoi impossible. Réessayez.</string>
+    <string name="live_chat_read_aloud">Lire le chat à voix haute</string>
+    <string name="live_chat_read_aloud_subtitle">Vous seul l\'entendez, ça ne passe pas dans le live. Sans casque, votre micro peut le capter.</string>
+    <!-- 點一則訊息後的動作；%1$s 是作者 -->
+    <string name="live_chat_actions_title">Message de %1$s</string>
+    <string name="live_chat_action_delete">Supprimer le message</string>
+    <string name="live_chat_action_timeout">Exclure 10 minutes</string>
+    <string name="live_chat_action_ban">Bannir</string>
+    <string name="live_chat_action_hide">Masquer cette personne</string>
+    <string name="live_chat_action_hide_subtitle">Sur ce téléphone uniquement. Ses messages ne s\'affichent plus, ne sont plus lus à voix haute et ne passent plus dans le live.</string>
+    <!-- 平台沒有「檢舉這一則」的網址：開的是對方的頁面，在那裡檢舉 -->
+    <string name="live_chat_action_report">Ouvrir sa page pour signaler</string>
+    <string name="live_chat_ban_confirm_title">Bannir %1$s ?</string>
+    <string name="live_chat_ban_confirm_body">Cette personne ne pourra plus écrire sur votre chaîne tant que vous ne l\'aurez pas débannie sur la plateforme.</string>
+    <!-- %1$s 是平台名 -->
+    <string name="live_chat_action_failed">Action impossible sur %1$s. Vous devrez peut-être vous reconnecter.</string>
+
+    <!-- 總結 -->
+    <string name="live_summary_title">Live terminé</string>
+    <string name="live_summary_title_record">Enregistrement terminé</string>
+    <string name="live_summary_duration">Durée</string>
+    <string name="live_summary_bitrate">Débit moyen</string>
+    <string name="live_summary_dropped">Perdues</string>
+    <string name="live_summary_peak">Pic de spectateurs</string>
+    <string name="live_summary_degrade">Baisses de qualité</string>
+    <string name="live_summary_recording">Enregistrement</string>
+    <string name="live_summary_recording_missing">La vidéo a été enregistrée, mais elle ne peut pas être ouverte d\'ici. Regardez dans le dossier Movies.</string>
+    <plurals name="live_summary_trial_left">
+        <item quantity="one">Ce live a utilisé un essai Pro. Il vous reste %1$d live d\'essai.</item>
+        <item quantity="many">Ce live a utilisé un essai Pro. Il vous reste %1$d lives d\'essai.</item>
+        <item quantity="other">Ce live a utilisé un essai Pro. Il vous reste %1$d lives d\'essai.</item>
+    </plurals>
+    <string name="live_summary_trial_last">C\'était votre dernier live d\'essai Pro. Dès le prochain, la caméra, le vertical, une deuxième plateforme et le replay instantané nécessitent Pro. Vos réglages sont conservés : avec Pro, ils reviennent aussitôt.</string>
+    <string name="live_summary_trial_after">Après les lives d\'essai, la caméra, le vertical, une deuxième plateforme et le replay instantané nécessitent Pro. Vos réglages sont conservés.</string>
+    <string name="live_failed_title">Impossible de passer en live</string>
+    <string name="live_ended_pipeline">Ce téléphone n\'a pas pu démarrer l\'encodeur vidéo. Redémarrez l\'application et réessayez ; si cela se reproduit, essayez 720p30.</string>
+    <string name="live_ended_all_failed">Toutes les destinations ont échoué, nous avons donc arrêté.</string>
+    <string name="live_ended_destination_missing">La destination enregistrée ou sa clé est introuvable. Configurez-la à nouveau.</string>
+    <string name="live_ended_no_host">Connectez-vous d\'abord à votre console, puis passez en live.</string>
+    <string name="live_ended_host_gone">La console est restée déconnectée trop longtemps, nous avons donc arrêté.</string>
+    <string name="live_ended_backgrounded">La page de streaming a quitté l\'écran, le live s\'est donc arrêté. Gardez-la ouverte, ou dans la petite fenêtre, pendant le live.</string>
+    <string name="live_ended_storage_full">Le téléphone n\'a plus d\'espace de stockage. Libérez de l\'espace et réessayez.</string>
+    <string name="live_ended_unknown">Le live s\'est arrêté de façon inattendue.</string>
+
+    <!-- 純淨模式的導播台 -->
+    <string name="live_console_to">Vers %1$s</string>
+    <string name="live_console_pad_title">Connectez une manette à ce téléphone</string>
+    <string name="live_console_pad_body">En %1$s, vous jouez sur le téléviseur avec une manette connectée au téléphone.</string>
+    <string name="live_console_pad_bt">Bluetooth : maintenez la touche PS et la touche Créer (ou SHARE) jusqu\'à ce que le voyant clignote, puis choisissez la manette dans les paramètres Bluetooth.</string>
+    <string name="live_console_pad_usb">USB : branchez la manette au téléphone avec un câble. C\'est l\'option la plus stable.</string>
+    <string name="live_console_pad_bt_action">Paramètres Bluetooth</string>
+    <string name="live_console_saver">Mode écran noir</string>
+    <string name="live_console_saver_subtitle">Noircit et assombrit l\'écran. Le live continue. Touchez n\'importe où pour le réveiller.</string>
+    <string name="live_console_saver_wake_cd">Touchez pour réveiller l\'écran</string>
+    <string name="live_console_exit">Quitter le %1$s</string>
+    <string name="live_console_exit_subtitle">Revenir au jeu sur le téléphone.</string>
+</resources>

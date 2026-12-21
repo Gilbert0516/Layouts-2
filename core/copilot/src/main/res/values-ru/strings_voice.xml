@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 語音指令關鍵詞（docs/23/06 §3.8）。名稱與順序跟 values/strings_voice.xml 一致。 -->
+<resources>
+    <string-array name="voice_cmd_map">
+        <item>открой карту</item>
+        <item>открыть карту</item>
+        <item>покажи карту</item>
+        <item>карта</item>
+        <item>карту</item>
+    </string-array>
+    <string-array name="voice_cmd_pause">
+        <item>пауза</item>
+        <item>на паузу</item>
+        <item>поставь на паузу</item>
+        <item>поставь игру на паузу</item>
+        <item>меню паузы</item>
+    </string-array>
+    <string-array name="voice_cmd_screenshot">
+        <item>скриншот</item>
+        <item>сделай скриншот</item>
+        <item>снимок экрана</item>
+        <item>сделай снимок экрана</item>
+        <item>скрин</item>
+    </string-array>
+    <string-array name="voice_cmd_share">
+        <item>поделиться</item>
+        <item>поделись</item>
+        <item>кнопка create</item>
+        <item>кнопка share</item>
+        <item>открой меню create</item>
+    </string-array>
+    <string-array name="voice_cmd_home">
+        <item>домой</item>
+        <item>главный экран</item>
+        <item>на главный экран</item>
+        <item>выйди на главный экран</item>
+        <item>кнопка ps</item>
+        <item>кнопка playstation</item>
+    </string-array>
+    <string-array name="voice_cmd_touchpad">
+        <item>тачпад</item>
+        <item>нажми тачпад</item>
+        <item>нажми на тачпад</item>
+        <item>кликни тачпад</item>
+        <item>сенсорная панель</item>
+    </string-array>
+    <string-array name="voice_cmd_mic">
+        <item>выключи микрофон</item>
+        <item>включи микрофон</item>
+        <item>отключи микрофон</item>
+        <item>переключи микрофон</item>
+        <item>микрофон</item>
+    </string-array>
+    <string-array name="voice_cmd_describe">
+        <item>опиши экран</item>
+        <item>прочитай экран</item>
+        <item>что на экране</item>
+        <item>прочитай мне</item>
+        <item>опиши</item>
+    </string-array>
+</resources>

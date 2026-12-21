@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="connect_log_token_refreshed">Sesi masuk akun diperbarui</string>
+    <string name="connect_log_token_reused">Sesi masuk akun masih berlaku, dipakai lagi</string>
+    <string name="connect_log_nat_ok">Jenis jaringan memungkinkan koneksi langsung</string>
+    <string name="connect_log_nat_strict">Jenis jaringan ketat, mungkin perlu percobaan kedua</string>
+    <string name="connect_log_upnp_searching">Menanyakan UPnP ke router…</string>
+    <string name="connect_log_upnp_found">Router mendukung UPnP, port dibuka</string>
+    <string name="connect_log_upnp_not_found">Router tidak punya UPnP, dilewati</string>
+    <string name="connect_log_upnp_skipped">Jaringan ini sebelumnya tidak punya UPnP, dilewati</string>
+    <string name="connect_log_public_address">Alamat publik: %1$s</string>
+    <string name="connect_log_public_address_found">Alamat publik ditemukan</string>
+    <string name="connect_log_session_created">Sesi dibuka di PlayStation Network</string>
+    <string name="connect_log_console_notified">Meminta PlayStation Network memberi tahu konsol</string>
+    <string name="connect_log_waiting_console">Menunggu jawaban konsol…</string>
+    <string name="connect_log_console_answered_from">Konsol menjawab dari %1$s</string>
+    <string name="connect_log_console_answered">Konsol menjawab</string>
+    <string name="connect_log_connected">Koneksi langsung tersambung</string>
+    <string name="connect_log_retrying">Percobaan pertama tidak berhasil, mencoba cara lain</string>
+    <string name="connect_log_registering">Mendaftarkan ponsel ini ke konsol…</string>
+    <string name="connect_log_registered_with">Terdaftar ke %1$s</string>
+    <string name="connect_log_registered">Terdaftar ke konsol</string>
+    <string name="connect_log_failed">Percobaan ini tidak berhasil</string>
+</resources>

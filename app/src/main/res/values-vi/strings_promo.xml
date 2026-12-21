@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  導流問卷（vi）。translatable="false" 的產品名 key 不在此檔。
+  Relaypad、Gamepad Pro、JoyLink、PS5、PS4、PC、Mac、Android TV、Bluetooth 不翻譯（04 §5.1）。
+-->
+<resources>
+
+    <!-- 頁首 -->
+    <string name="promo_welcome_title">Trước khi bắt đầu</string>
+    <string name="promo_welcome_subtitle">Một câu hỏi nhanh</string>
+    <string name="promo_welcome_body">Relaypad kết nối với máy PS5 hoặc PS4 của chính bạn. Bạn đang có gì trong tay?</string>
+    <string name="promo_welcome_section">Chọn một</string>
+
+    <!-- 選項一 -->
+    <string name="promo_option_console_title">Máy chơi game PS5 hoặc PS4</string>
+    <string name="promo_option_console_body">Máy chơi game để ở nhà và bạn bật được máy. Stream máy sang điện thoại này, hoặc dùng điện thoại làm tay cầm cho máy.</string>
+    <string name="promo_option_console_action">Tiếp tục</string>
+
+    <!-- 選項二 -->
+    <string name="promo_option_gamepad_title">Có tay cầm, chưa có máy chơi game</string>
+    <string name="promo_option_gamepad_body">Gamepad Pro ánh xạ tay cầm bạn đang có sang thao tác chạm, để bạn chơi mọi game Android bằng nút, cần analog và cò thật. Không cần root.</string>
+
+    <!-- 選項三 -->
+    <string name="promo_option_joylink_title">Không có cả hai</string>
+    <string name="promo_option_joylink_body">JoyLink biến điện thoại này thành tay cầm Bluetooth, bàn di chuột và điều khiển TV cho PC, Mac và Android TV. Không cần mua thêm thiết bị.</string>
+
+    <!-- 導流按鈕 -->
+    <string name="promo_action_get">Tải %1$s</string>
+    <string name="promo_action_open">Mở %1$s</string>
+    <string name="promo_from_developer">Cùng nhà phát triển với Relaypad.</string>
+    <string name="promo_skip">Để sau</string>
+
+    <!-- 首頁空狀態的「我沒有主機」面板（27 B1） -->
+    <string name="promo_no_console_action">Tôi không có máy chơi game</string>
+    <string name="promo_no_console_title">Không có máy chơi game? Các app này không cần</string>
+    <string name="promo_no_console_body">Relaypad chỉ dùng được với PS5 hoặc PS4.</string>
+</resources>

@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Konfiguracja i wyszukiwanie -->
+    <string name="host_state_ready">Gotowa</string>
+    <string name="console_generation_4">4. generacja</string>
+    <string name="console_generation_5">5. generacja</string>
+
+    <!-- Komunikaty -->
+
+    <!-- Sesja -->
+    <string name="action_controller_mode">Kontroler</string>
+    <string name="action_stream_mode">Strumieniowanie</string>
+    <string name="action_ok">OK</string>
+
+    <!-- Nakładka strumienia -->
+
+    <!-- Panel dziennika -->
+
+    <!-- Ekran główny -->
+    <string name="home_subtitle">// Lobby</string>
+    <string name="home_section_hosts">Konsole</string>
+    <string name="home_notice_dismiss">Ukryj</string>
+    <string name="device_warning_body">Ten telefon może mieć trudności ze strumieniowaniem: %1$s. Nadal możesz spróbować; 720p / 30 fps to najbezpieczniejsze ustawienie.</string>
+    <string name="device_warning_reason_separator">", "</string>
+    <string name="device_warning_reason_ram">mniej niż 4 GB pamięci</string>
+    <string name="device_warning_reason_low_ram">oznaczony przez system jako urządzenie z małą ilością pamięci</string>
+    <string name="device_warning_reason_decoder">brak sprzętowego dekodera wideo</string>
+    <string name="home_section_modes">Graj</string>
+    <string name="home_section_doctor">Połączenie</string>
+    <string name="home_empty_title">Brak konsoli</string>
+    <string name="home_empty_description">Relaypad pozwala grać na konsoli PS5 lub PS4, którą już masz. Nie zawiera własnych gier i nie jest usługą grania w chmurze.</string>
+    <string name="home_empty_action">Skonfiguruj konsolę</string>
+    <string name="home_add_host">Dodaj kolejną konsolę</string>
+    <string name="home_manage_hosts">Zarządzaj</string>
+    <string name="home_host_paired">Sparowana</string>
+    <string name="home_host_never_connected">Brak połączeń</string>
+    <string name="home_host_status_lan_ready">W tej sieci · Włączona</string>
+    <string name="home_host_status_lan_standby">W tej sieci · Tryb spoczynku</string>
+    <string name="home_host_status_searching">Szukanie…</string>
+    <string name="home_host_status_away">Poza tą siecią</string>
+    <string name="home_host_status_offline">Offline</string>
+    <string name="home_host_running_app">W grze: %1$s</string>
+    <string name="home_play_searching">Szukanie konsoli…</string>
+    <string name="home_play_waking">Wybudzanie…</string>
+    <string name="home_play_cancel">Anuluj</string>
+    <string name="home_mode_stream">Lokalnie</string>
+    <string name="home_mode_remote">Zdalnie</string>
+    <string name="home_mode_pad">Pad</string>
+    <string name="home_start_stream">Rozpocznij strumieniowanie</string>
+    <string name="home_start_remote">Graj zdalnie</string>
+    <string name="home_start_pad">Użyj jako pada</string>
+    <string name="home_hint_stream_ready">Strumieniowanie przez tę sieć z najmniejszym opóźnieniem</string>
+    <string name="home_hint_standby_wake">W trybie spoczynku. Konsola zostanie najpierw wybudzona.</string>
+    <string name="home_hint_stream_away">Nie znaleziono w tej sieci. Poza domem? Wybierz Zdalnie.</string>
+    <string name="home_hint_remote_fallback">Nie znaleziono w tej sieci, więc wybrano Zdalnie. Dotknij, aby połączyć.</string>
+    <string name="home_hint_pad_away">Tryb pada wymaga, aby telefon i konsola były w tej samej sieci</string>
+    <string name="home_controller_subtitle">Użyj telefonu jako pada</string>
+    <string name="home_doctor_title">Diagnostyka połączenia</string>
+    <string name="home_doctor_description">Sprawdza sieć i konsolę.</string>
+    <string name="home_doctor_action">Uruchom</string>
+    <string name="home_footer_unofficial">Aplikacja nieoficjalna. Niezwiązana z producentem konsoli.</string>
+    <string name="action_settings">Ustawienia</string>
+    <string name="action_back">Wstecz</string>
+
+    <!-- Ustawienia -->
+    <string name="settings_title">Ustawienia</string>
+    <string name="settings_section_consoles">Konsole</string>
+    <string name="settings_row_hosts">Konsole</string>
+    <string name="settings_row_hosts_subtitle">Zmiana nazwy, wybudzanie, ponowne parowanie, usuwanie</string>
+    <string name="settings_row_accounts">Konta</string>
+    <string name="settings_row_accounts_subtitle">Logowania używane do parowania</string>
+    <string name="settings_section_stream">Strumieniowanie</string>
+    <string name="settings_section_pad">Kontroler</string>
+    <string name="settings_section_network">Sieć</string>
+    <string name="settings_section_privacy">Prywatność</string>
+    <string name="settings_section_appearance">Wygląd</string>
+    <string name="settings_section_about">O aplikacji</string>
+    <string name="settings_row_quality">Jakość obrazu</string>
+    <string name="settings_row_layouts">Układy pada</string>
+    <string name="settings_row_layouts_subtitle">Edytuj układy pada ekranowego, zmieniaj ich nazwy lub je usuwaj</string>
+    <string name="settings_row_remote">Połączenie zdalne</string>
+    <string name="settings_row_doctor">Diagnostyka połączenia</string>
+    <string name="settings_row_doctor_subtitle">Sprawdź sieć i konsolę jednym dotknięciem</string>
+    <string name="settings_row_port_forward">Przekierowanie portów routera</string>
+    <string name="settings_row_port_forward_subtitle">Przekieruj lub usuń porty konsoli na routerze</string>
+    <string name="settings_row_port_guessing">Zgadywanie portów dla połączenia zdalnego</string>
+    <string name="settings_row_port_guessing_subtitle">Pomaga przy hotspotach i restrykcyjnych sieciach. Zużywa więcej socketów, więc zostaw wyłączone, chyba że połączenie się nie udało.</string>
+    <string name="settings_row_analytics">Statystyki użycia</string>
+    <string name="settings_row_analytics_subtitle">Tylko anonimowe zdarzenia. Bez danych konta i sieci.</string>
+    <string name="settings_row_theme">Motyw</string>
+    <string name="settings_row_version">Wersja</string>
+    <string name="settings_row_licenses">Licencje open source</string>
+
+    <!-- Wygląd -->
+    <string name="appearance_title">Wygląd</string>
+    <string name="theme_hud_name">Arena HUD</string>
+    <string name="theme_hud_description">Chłodna ciemna baza, ścięte panele, niebieska poświata.</string>
+    <string name="theme_mecha_name">Mecha Industrial</string>
+    <string name="theme_mecha_description">Panele z karbonu, twarde krawędzie, pomarańcz i ostrzegawcza żółć.</string>
+    <string name="theme_sunset_name">Sunset Strip</string>
+    <string name="theme_sunset_description">Ciemnofioletowe tło, zachód słońca, neon magenta i cyjan.</string>
+    <string name="theme_preview_host">Salon</string>
+
+    <!-- Lab -->
+
+    <!-- Wejście do połączenia zdalnego (07 §9.1) -->
+    <string name="home_remote_subtitle">Graj spoza swojej sieci domowej</string>
+    <string name="home_remote_disabled">Chwilowo niedostępne</string>
+    <string name="home_remote_host_off">Remote Play jest wyłączone w konsoli</string>
+    <string name="home_remote_local_auto">Konsola jest w tej sieci, więc strumieniowanie odbędzie się lokalnie</string>
+    <string name="home_remote_local_hint">Konsola jest w tej sieci. Lokalnie będzie szybciej</string>
+    <string name="home_remote_needs_match">Najpierw wymaga dopasowania konsoli. Dotknij, aby to ustawić.</string>
+    <string name="settings_row_remote_subtitle">Dopasuj konsolę i łącz się z dowolnego miejsca</string>
+    <string name="settings_row_remote_prefer_local">W domu strumieniuj lokalnie</string>
+    <string name="settings_row_remote_prefer_local_subtitle">Gdy konsola jest w tej samej sieci, połączenie zdalne przełącza się na strumieniowanie lokalne. Wyłącz, aby zawsze łączyć się przez PSN.</string>
+
+    <!-- 直播助手（docs/28 §4.3）：設定頁的目的地管理入口。19 語等直播功能做完一次補（docs/28 §15.2） -->
+    <string name="settings_section_live">Transmisja na żywo</string>
+    <string name="settings_row_live_destinations">Miejsca docelowe</string>
+    <string name="settings_row_live_destinations_subtitle">Zapisane platformy i klucze strumienia</string>
+    <string name="settings_row_live_scene">Wygląd transmisji</string>
+    <string name="settings_row_live_scene_subtitle">Układ, kamera i znak wodny</string>
+    <!-- 應用內更新（docs/38 A2）：flexible 更新下載完，畫面底部的重新啟動橫條 -->
+    <string name="update_ready_title">Pobrano aktualizację</string>
+    <string name="update_ready_action">Uruchom ponownie</string>
+    <!-- 付費牆（docs/38 A4）：Play 在這個地區或裝置不能付款時，價格區與購買失敗提示共用 -->
+    <string name="pro_billing_unavailable">Zakupy są niedostępne w Twoim regionie lub na tym urządzeniu.</string>
+</resources>

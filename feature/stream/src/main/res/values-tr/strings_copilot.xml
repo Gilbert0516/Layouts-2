@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AI 副駕駛：串流頁入口、提問列、字幕條、錯誤文案（docs/23/06 §3.2、§3.3、§3.9）。 -->
+<resources>
+    <!-- HUD 入口（無障礙描述） -->
+    <string name="copilot_hud_voice">Yapay zekâya sesle sor</string>
+
+    <!-- 提問列 -->
+    <string name="copilot_prompt_listening">Dinliyorum…</string>
+    <string name="copilot_prompt_mic">Konuşmak için basılı tutun</string>
+    <string name="copilot_prompt_no_speech">Anlayamadım. Tekrar konuşmak için basılı tutun</string>
+    <string name="copilot_prompt_mic_denied">Mikrofon erişimi yok. Bunun yerine rehber paneline yazın</string>
+    <string name="copilot_close">Kapat</string>
+
+    <!-- 字幕條 -->
+    <string name="copilot_bar_thinking">Düşünüyor…</string>
+    <string name="copilot_bar_guess">Tahmin</string>
+    <string name="copilot_bar_expand">Yanıtın tamamını göster</string>
+    <string name="copilot_bar_collapse">Daralt</string>
+    <string name="copilot_open_settings">Ayarlar\'a git</string>
+
+    <!-- 快捷面板 -->
+    <string name="copilot_panel_title">AI yardımcı pilot</string>
+    <string name="copilot_panel_enabled">Ekran hakkında sor</string>
+    <string name="copilot_panel_enabled_subtitle">Görüntü yalnızca siz sorduğunuzda sağlayıcınıza gönderilir</string>
+    <string name="copilot_panel_describe">Ekranı anlat</string>
+
+    <!-- 錯誤：每一種 CopilotError 一條 -->
+    <string name="copilot_bar_error_no_key">Önce Ayarlar\'dan bir API anahtarı ekleyin</string>
+    <string name="copilot_bar_error_unauthorized">Bu anahtar kabul edilmedi. Ayarlar\'dan kontrol edin</string>
+    <string name="copilot_bar_error_rate_limited">Aynı anda çok fazla soru soruldu. Biraz bekleyip tekrar deneyin</string>
+    <string name="copilot_bar_error_timeout">Sağlayıcı yanıt vermedi</string>
+    <string name="copilot_bar_error_network">Sağlayıcıya ulaşılamıyor. Bağlantınızı kontrol edin</string>
+    <string name="copilot_bar_error_refused">Buna yanıt vermeyeceğim</string>
+    <string name="copilot_bar_error_server">Sağlayıcıda sorun var. Daha sonra tekrar deneyin</string>
+    <string name="copilot_bar_error_malformed">Yanıt bozuk geldi. Yeniden sormayı deneyin</string>
+    <string name="copilot_bar_error_unknown">Bir şeyler ters gitti. Tekrar deneyin</string>
+    <string name="copilot_bar_error_search_disabled">Bu anahtarın bağlı olduğu kuruluş web aramasını kapatmış.</string>
+
+    <!-- 攻略面板（docs/23/08 §2.2、§2.3） -->
+    <string name="copilot_hud_guide">Oyun rehberi</string>
+    <string name="copilot_panel_guide">Oyun rehberi paneli</string>
+    <string name="copilot_guide_title">Rehber</string>
+    <string name="copilot_guide_tab_current">Şimdiki</string>
+    <string name="copilot_guide_tab_recent">Geçmiş</string>
+    <string name="copilot_guide_game_hint">Oyun adı (sonuçları iyileştirir)</string>
+    <string name="copilot_guide_topic_hint">Hangi konuda yardım istiyorsunuz?</string>
+    <string name="copilot_guide_search">Ara</string>
+    <string name="copilot_guide_cancel">İptal</string>
+    <string name="copilot_guide_quick_boss">Boss savaşı</string>
+    <string name="copilot_guide_quick_stuck">Hikâyede takıldım</string>
+    <string name="copilot_guide_quick_collect">Toplanabilir eşyalar</string>
+    <string name="copilot_guide_quick_build">Build ve yetenekler</string>
+    <string name="copilot_guide_quick_start">Başlangıç ipuçları</string>
+    <string name="copilot_guide_suggest_loading">Ekrandan oyun tanınıyor…</string>
+    <string name="copilot_guide_suggest_refresh">Yeniden tanı</string>
+    <string name="copilot_guide_searching">Aranıyor…</string>
+    <string name="copilot_guide_searching_query">Aranıyor: %1$s</string>
+    <plurals name="copilot_guide_searched_count">
+        <item quantity="one">%1$d arama</item>
+        <item quantity="other">%1$d arama</item>
+    </plurals>
+    <string name="copilot_guide_elapsed">%1$d sn</string>
+    <string name="copilot_guide_plain_notice">Web araması yok: modelin kendi bilgisiyle yazıldı, güncel olmayabilir.</string>
+    <string name="copilot_guide_search_incomplete">Bazı aramalar tamamlanamadı.</string>
+    <string name="copilot_guide_sources">Kaynaklar</string>
+    <string name="copilot_guide_version">v%1$d</string>
+    <string name="copilot_guide_copy">Kopyala</string>
+    <string name="copilot_guide_copied">Kopyalandı</string>
+    <string name="copilot_guide_followup_hint">Devam sorusu sorun ya da yeniden yazdırın…</string>
+    <string name="copilot_guide_attach_frame">Mevcut ekranı ekle</string>
+    <string name="copilot_guide_send">Gönder</string>
+    <string name="copilot_guide_recent_empty">Aradığınız rehberler burada saklanır.</string>
+    <string name="copilot_guide_delete">Sil</string>
+    <string name="copilot_guide_disclaimer">Oyun içi yönergeler farklıysa onlara uyun.</string>
+    <string name="copilot_guide_unknown_game">Bilinmeyen oyun</string>
+    <string name="copilot_guide_section_summary">Özet</string>
+    <string name="copilot_guide_section_prep">Hazırlık</string>
+    <string name="copilot_guide_section_steps">Adımlar</string>
+    <string name="copilot_guide_section_pitfalls">Sık yapılan hatalar</string>
+    <string name="copilot_guide_step_done">Tamamlandı</string>
+    <string name="copilot_guide_step_todo">Yapılacak</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android TV 串流頁（docs/11 批次 9）。沿用 feature-stream 的字串之外新增的部分。 -->
+<resources>
+    <string name="tv_stream_pro_title">Unlock TV streaming</string>
+    <string name="tv_stream_pro_body">Streaming on Android TV is part of Pro. If you already bought Pro on your phone with the same Google account, it unlocks here too.</string>
+    <string name="tv_stream_pro_action">Unlock Pro</string>
+    <string name="tv_stream_back">Back</string>
+    <string name="tv_stream_gamepad_title">Connect a controller to start</string>
+    <string name="tv_stream_gamepad_body">Pair a controller with this TV over Bluetooth, or plug one in with a USB cable. The stream starts on its own once it is connected.</string>
+    <string name="tv_stream_gamepad_lost">Controller disconnected. Reconnect it to keep playing.</string>
+    <string name="tv_stream_back_again">Press back again to end the session</string>
+    <string name="tv_stream_panel_hint">Press OK on the remote, or hold L1 + R1 + L3 + R3, to open the quick panel</string>
+    <string name="tv_stream_waking">Waking the console (try %1$d)</string>
+    <string name="tv_stream_waking_body">The console is not responding yet. A wake-up signal was sent, and we will keep trying for about 30 seconds.</string>
+    <string name="tv_stream_on">On</string>
+    <string name="tv_stream_off">Off</string>
+</resources>

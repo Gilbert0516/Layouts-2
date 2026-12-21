@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        平台目錄的資格門檻與「去哪裡拿金鑰」的教程步驟（docs/28 §4.6、§6.3）。
+        key 名稱必須和 assets/live_platforms.json 的 requirementKey／guideStepKeys 一致（PlatformCatalogResourcesTest 會檢查）。
+        寫給沒用過推流軟體的人看：講在哪個選單拿到伺服器位址與串流金鑰。各平台改版快，選單名稱寫穩定的說法；
+        中日韓平台的介面只有當地語言，括號裡留原文選單名，翻譯時保留括號內原文不要譯。
+        2026-11-16 核實。
+    -->
+
+    <!-- Twitch -->
+    <string name="live_platform_req_twitch">Twitch chỉ hiện khóa luồng sau khi bạn bật xác thực hai yếu tố.</string>
+    <string name="live_platform_guide_twitch_1">Mở twitch.tv trên trình duyệt và đăng nhập. Ứng dụng Twitch không hiện khóa, nên trên điện thoại hãy chuyển trình duyệt sang chế độ trang web cho máy tính.</string>
+    <string name="live_platform_guide_twitch_2">Chạm vào ảnh hồ sơ, rồi Creator Dashboard.</string>
+    <string name="live_platform_guide_twitch_3">Trong menu bên trái, mở Settings, rồi Stream.</string>
+    <string name="live_platform_guide_twitch_4">Sao chép Primary Stream key và dán vào đây. Máy chủ đã được điền sẵn.</string>
+    <string name="live_platform_guide_twitch_5">Đừng chia sẻ khóa với ai. Nếu bị lộ, hãy nhấn Reset trên cùng trang đó và dán khóa mới.</string>
+
+    <!-- YouTube -->
+    <string name="live_platform_req_youtube">Kênh của bạn phải được xác minh bằng số điện thoại. Lần đầu bật tính năng phát trực tiếp có thể mất tới 24 giờ.</string>
+    <string name="live_platform_guide_youtube_1">Mở studio.youtube.com trên trình duyệt và đăng nhập vào kênh của bạn.</string>
+    <string name="live_platform_guide_youtube_2">Chạm Tạo ở góc trên bên phải, rồi Phát trực tiếp.</string>
+    <string name="live_platform_guide_youtube_3">Nếu YouTube hỏi bạn muốn phát trực tiếp bằng cách nào, hãy chọn phần mềm phát trực tiếp (Stream).</string>
+    <string name="live_platform_guide_youtube_4">Sao chép Khóa luồng (Stream key) và dán vào đây. Máy chủ đã được điền sẵn.</string>
+
+    <!-- Kick -->
+    <string name="live_platform_guide_kick_1">Mở dashboard.kick.com/stream trên trình duyệt và đăng nhập.</string>
+    <string name="live_platform_guide_kick_2">Mở menu Channel và chọn Stream URL and Key.</string>
+    <string name="live_platform_guide_kick_3">Sao chép Stream Key và dán vào đây. Máy chủ đã được điền sẵn. Nếu Kick hiện Stream URL khác, hãy dán cả URL đó.</string>
+    <string name="live_platform_guide_kick_4">Hãy đặt tiêu đề và danh mục trên Kick trước khi phát trực tiếp, nếu không livestream có thể không bắt đầu.</string>
+
+    <!-- TikTok -->
+    <string name="live_platform_req_tiktok">TikTok chỉ cấp khóa luồng cho một số tài khoản. Bạn cần đủ 18 tuổi trở lên và thường phải có ít nhất 1.000 người theo dõi, mà kể cả vậy cũng chưa chắc được cấp.</string>
+    <string name="live_platform_guide_tiktok_1">Trên máy tính, mở livecenter.tiktok.com/producer và đăng nhập.</string>
+    <string name="live_platform_guide_tiktok_2">Nhấn Go LIVE, thêm tiêu đề và chọn danh mục.</string>
+    <string name="live_platform_guide_tiktok_3">Lưu lại. Server URL và Stream Key sẽ hiện trong phần cài đặt luồng.</string>
+    <string name="live_platform_guide_tiktok_4">Sao chép cả hai vào đây. TikTok thường cấp khóa mới cho mỗi buổi, nên lần nào cũng hãy kiểm tra lại.</string>
+
+    <!-- Facebook -->
+    <string name="live_platform_req_facebook">Trang cá nhân hoặc Trang của bạn phải tạo được ít nhất 60 ngày và có ít nhất 100 người theo dõi.</string>
+    <string name="live_platform_guide_facebook_1">Trên máy tính, mở facebook.com/live/create và đăng nhập.</string>
+    <string name="live_platform_guide_facebook_2">Chọn phần mềm phát trực tiếp làm cách phát.</string>
+    <string name="live_platform_guide_facebook_3">Không bắt buộc: trong phần cài đặt nâng cao, bật khóa luồng cố định để không phải lấy khóa mới mỗi lần.</string>
+    <string name="live_platform_guide_facebook_4">Sao chép Khóa luồng (Stream key) và dán vào đây. Máy chủ đã được điền sẵn. Nếu Facebook hiện URL máy chủ (Stream URL) khác, hãy dán cả URL đó.</string>
+    <string name="live_platform_guide_facebook_5">Khi bản xem trước hiện trên Facebook, hãy nhấn cả Phát trực tiếp (Go live) ở đó.</string>
+
+    <!-- Instagram -->
+    <string name="live_platform_req_instagram">Tài khoản của bạn phải ở chế độ công khai và có ít nhất 1.000 người theo dõi.</string>
+    <string name="live_platform_guide_instagram_1">Trên máy tính, đăng nhập instagram.com. Khóa luồng chỉ có trên trang web, không có trong ứng dụng.</string>
+    <string name="live_platform_guide_instagram_2">Nhấn Create (+), rồi Live.</string>
+    <string name="live_platform_guide_instagram_3">Thêm tiêu đề và chọn ai được xem. Practice giữ livestream ở chế độ riêng tư trong lúc bạn thử.</string>
+    <string name="live_platform_guide_instagram_4">Sao chép Stream URL và Stream key vào đây. Khóa thay đổi mỗi lần.</string>
+    <string name="live_platform_guide_instagram_5">Hãy bắt đầu ở đây trước, rồi nhấn Go live trên Instagram. Khi kết thúc, hãy nhấn End live video trên Instagram trước khi dừng ở đây.</string>
+
+    <!-- X -->
+    <string name="live_platform_req_x">Muốn phát lên X từ ứng dụng khác thì cần X Premium. Tài khoản được bảo vệ (riêng tư) không phát trực tiếp được.</string>
+    <string name="live_platform_guide_x_1">Trên máy tính, mở x.com/i/live-studio và đăng nhập.</string>
+    <string name="live_platform_guide_x_2">Vào mục phát trực tiếp và tạo nguồn livestream mới. Chọn RTMP.</string>
+    <string name="live_platform_guide_x_3">Sao chép RTMP URL vào ô máy chủ ở đây và stream key vào ô khóa.</string>
+    <string name="live_platform_guide_x_4">Hãy bắt đầu ở đây trước, rồi phát trực tiếp từ chính trang đó trên X.</string>
+
+    <!-- Rumble -->
+    <string name="live_platform_guide_rumble_1">Mở rumble.com/live trên trình duyệt và đăng nhập.</string>
+    <string name="live_platform_guide_rumble_2">Chạm biểu tượng máy quay ở góc trên bên phải, rồi Go Live.</string>
+    <string name="live_platform_guide_rumble_3">Điền thông tin livestream rồi gửi.</string>
+    <string name="live_platform_guide_rumble_4">Mở phần cấu hình streamer (streamer configuration) và sao chép Stream URL và Stream key vào đây.</string>
+    <string name="live_platform_guide_rumble_5">Nếu không muốn lấy khóa mới mỗi lần, hãy tạo khóa luồng cố định (static stream key) tại rumble.com/account/static-stream-key và dùng nó từ đó về sau.</string>
+
+    <!-- Telegram -->
+    <string name="live_platform_guide_telegram_1">Mở kênh hoặc nhóm của bạn trong Telegram. Bạn phải là chủ sở hữu hoặc quản trị viên.</string>
+    <string name="live_platform_guide_telegram_2">Chạm tên kênh ở trên cùng, rồi Live Stream. Trong nhóm, mục này có tên Video Chat.</string>
+    <string name="live_platform_guide_telegram_3">Chọn Stream With…, rồi sao chép Server URL và Stream Key vào đây.</string>
+    <string name="live_platform_guide_telegram_4">Hãy bắt đầu ở đây trước, rồi chạm Start Streaming trong Telegram.</string>
+
+    <!-- Bilibili -->
+    <string name="live_platform_req_bilibili">Bilibili chỉ cho phát trực tiếp từ ứng dụng khác với tài khoản có ít nhất 5.000 người theo dõi và đã xác minh danh tính thật. Tài khoản đăng ký ngoài Trung Quốc đại lục phải xin Bilibili cấp quyền phát trực tiếp trước.</string>
+    <string name="live_platform_guide_bilibili_1">Trên máy tính, đăng nhập link.bilibili.com để mở Trung tâm phát trực tiếp (直播中心).</string>
+    <string name="live_platform_guide_bilibili_2">Vào Phòng live của tôi (我的直播间), rồi Cài đặt phát sóng (开播设置).</string>
+    <string name="live_platform_guide_bilibili_3">Chọn danh mục (game console nằm trong 单机游戏 › 主机游戏) và nhấn Bắt đầu phát (开始直播). Bilibili cấm phát một số game, nên hãy xem danh sách trước khi lên sóng.</string>
+    <string name="live_platform_guide_bilibili_4">Máy chủ đã được điền sẵn. Sao chép khóa luồng (串流密钥) và dán vào đây. Nếu địa chỉ máy chủ (服务器地址) hiện ra khác, hãy dán cả địa chỉ đó. Khóa thay đổi mỗi lần bạn bắt đầu.</string>
+    <string name="live_platform_guide_bilibili_5">Dừng ở đây không đóng phòng live của bạn. Hãy kết thúc cả trên Bilibili.</string>
+
+    <!-- 虎牙 -->
+    <string name="live_platform_req_huya">Bạn phải qua bước xác minh streamer của Huya trước.</string>
+    <string name="live_platform_guide_huya_1">Đăng nhập i.huya.com trên trình duyệt.</string>
+    <string name="live_platform_guide_huya_2">Mở Tôi là streamer (我是主播), rồi Cài đặt streamer (主播设置).</string>
+    <string name="live_platform_guide_huya_3">Chọn đẩy luồng từ xa (远程推流) và lấy địa chỉ đẩy luồng.</string>
+    <string name="live_platform_guide_huya_4">Sao chép vào đây. Nếu chỉ có một địa chỉ dài, hãy dán nguyên vào ô máy chủ, ứng dụng sẽ tự tách giúp bạn.</string>
+    <string name="live_platform_guide_huya_5">Hãy tắt VPN trước, nếu không bạn có thể nhận máy chủ ở sai khu vực.</string>
+
+    <!-- 斗鱼 -->
+    <string name="live_platform_req_douyu">Bạn cần xác minh danh tính thật trên Douyu.</string>
+    <string name="live_platform_guide_douyu_1">Đăng nhập douyu.com và mở trang phát trực tiếp trong trung tâm nhà sáng tạo.</string>
+    <string name="live_platform_guide_douyu_2">Nhấn Bắt đầu phát (开始直播).</string>
+    <string name="live_platform_guide_douyu_3">Sao chép địa chỉ RTMP và mã phát (直播码) vào đây. Hãy bắt đầu phát trong khoảng 5 phút, nếu không mã sẽ hết hạn và bạn phải lấy mã mới.</string>
+    <string name="live_platform_guide_douyu_4">Hãy tắt VPN trước, nếu không bạn có thể nhận máy chủ ở sai khu vực.</string>
+
+    <!-- 视频号 -->
+    <string name="live_platform_req_wechat_channels">Bạn phải mở khóa phát bằng phần mềm (推流直播) trước: tài khoản đã xác minh, có ít nhất 500 người theo dõi, 10 video công khai và đã từng phát trực tiếp 3 lần. Game không có giấy phép phát hành tại Trung Quốc (版号) thì không được phát.</string>
+    <string name="live_platform_guide_wechat_channels_1">Trên máy tính, mở channels.weixin.qq.com và đăng nhập bằng cách quét mã QR bằng WeChat.</string>
+    <string name="live_platform_guide_wechat_channels_2">Trong menu bên trái, mở Trực tiếp (直播), rồi Quản lý trực tiếp (直播管理).</string>
+    <string name="live_platform_guide_wechat_channels_3">Điền danh mục, ảnh bìa và tiêu đề, rồi nhấp Tạo (创建).</string>
+    <string name="live_platform_guide_wechat_channels_4">Sao chép địa chỉ đẩy luồng (推流地址) và khóa đẩy luồng (推流密钥) vào đây. Địa chỉ dùng được trong 2 giờ và hết hiệu lực khi buổi phát kết thúc.</string>
+    <string name="live_platform_guide_wechat_channels_5">Khi kết thúc, hãy nhấp Kết thúc trực tiếp (结束直播) trên trang web trước, rồi mới dừng ở đây.</string>
+
+    <!-- ツイキャス -->
+    <string name="live_platform_guide_twitcasting_1">Đăng nhập twitcasting.tv trên trình duyệt.</string>
+    <string name="live_platform_guide_twitcasting_2">Vào Phát sóng (配信する), rồi Phát qua công cụ (ツール配信).</string>
+    <string name="live_platform_guide_twitcasting_3">Mở phần cài đặt kết nối công cụ (ツールとの連携設定), chuyển sang thẻ Máy chủ / Khóa luồng (サーバー/ストリームキー), rồi sao chép URL và khóa luồng (ストリームキー) vào đây.</string>
+    <string name="live_platform_guide_twitcasting_4">URL thay đổi khi bạn đổi cài đặt chất lượng ở đó, nên hãy sao chép lại sau mỗi lần đổi.</string>
+
+    <!-- ニコニコ生放送 -->
+    <string name="live_platform_req_niconico">Đa số tài khoản phát được tối đa 720p. 1080p chỉ mở cho một số tài khoản.</string>
+    <string name="live_platform_guide_niconico_1">Đăng nhập live.nicovideo.jp và tạo một chương trình (番組).</string>
+    <string name="live_platform_guide_niconico_2">URL luồng và khóa luồng hiện ở bên dưới trình phát.</string>
+    <string name="live_platform_guide_niconico_3">Sao chép cả hai vào đây. Nếu bị lộ, hãy dùng Cấp lại (再発行) để lấy cái mới.</string>
+    <string name="live_platform_guide_niconico_4">Bắt đầu phát ở đây. Khi hình ảnh đã lên, hãy quay lại trình duyệt và nhấn Bắt đầu chương trình (番組開始).</string>
+
+    <!-- SOOP -->
+    <string name="live_platform_guide_soop_1">Đăng nhập dashboard.sooplive.com trên trình duyệt.</string>
+    <string name="live_platform_guide_soop_2">Mở cài đặt phát sóng bằng thiết bị ngoài (외부장치 방송 설정). Cài đặt bộ mã hóa (인코더 설정) nằm gần cuối trang.</string>
+    <string name="live_platform_guide_soop_3">Sao chép tên luồng (스트림 이름) và dán vào đây. Đó chính là khóa luồng của bạn. Máy chủ đã được điền sẵn. Nếu URL máy chủ (서버 URL) hiện ra khác, hãy dán cả URL đó.</string>
+
+    <!-- CHZZK -->
+    <string name="live_platform_req_chzzk">Bạn cần tài khoản Naver, và người chưa thành niên không được phát trực tiếp trên CHZZK.</string>
+    <string name="live_platform_guide_chzzk_1">Đăng nhập studio.chzzk.naver.com bằng tài khoản Naver.</string>
+    <string name="live_platform_guide_chzzk_2">Trong menu bên trái, mở Quản lý phát sóng (방송 관리), rồi Cài đặt (설정).</string>
+    <string name="live_platform_guide_chzzk_3">Trong cài đặt luồng (스트림 설정), chạm Xem khóa luồng (스트림 키 보기) và sao chép khóa vào đây. Máy chủ đã được điền sẵn. Nếu CHZZK hiện cái khác, hãy dán cả cái đó.</string>
+    <string name="live_platform_guide_chzzk_4">Sau khi livestream đã kết nối, hãy nhấn Bắt đầu phát sóng (방송 시작) trong CHZZK Studio.</string>
+
+    <!-- VK Video Live -->
+    <string name="live_platform_req_vk_live">Bạn cần VK ID có email đã xác nhận và đã tạo kênh.</string>
+    <string name="live_platform_guide_vk_live_1">Đăng nhập live.vkvideo.ru bằng VK ID.</string>
+    <string name="live_platform_guide_vk_live_2">Chạm ảnh đại diện, rồi Studio (Студия).</string>
+    <string name="live_platform_guide_vk_live_3">Mở Khóa và widget (Ключи и виджеты).</string>
+    <string name="live_platform_guide_vk_live_4">Sao chép URL máy chủ và khóa luồng vào đây.</string>
+
+    <!-- Restream -->
+    <string name="live_platform_guide_restream_1">Đăng nhập app.restream.io và kết nối các nền tảng bạn muốn phát lên.</string>
+    <string name="live_platform_guide_restream_2">Bắt đầu một livestream mới và chọn phát bằng encoder (RTMP).</string>
+    <string name="live_platform_guide_restream_3">Sao chép khóa luồng vào đây. Máy chủ đã được điền sẵn.</string>
+    <string name="live_platform_guide_restream_4">Restream chuyển tiếp livestream của bạn tới mọi nền tảng đã kết nối, nên điện thoại chỉ cần tải lên một lần.</string>
+
+    <!-- Castr -->
+    <string name="live_platform_req_castr">Castr có bản dùng thử miễn phí, sau đó cần gói trả phí.</string>
+    <string name="live_platform_guide_castr_1">Đăng nhập castr.com và mở bảng điều khiển.</string>
+    <string name="live_platform_guide_castr_2">Mở livestream của bạn, hoặc tạo mới, rồi vào phần thiết lập nguồn phát.</string>
+    <string name="live_platform_guide_castr_3">Sao chép URL máy chủ và khóa luồng vào đây.</string>
+    <string name="live_platform_guide_castr_4">Thêm các nền tảng bạn muốn trong Castr. Castr sẽ chuyển tiếp livestream tới tất cả.</string>
+
+    <!-- 自訂 -->
+    <string name="live_platform_guide_custom_1">Trong phần cài đặt phát trực tiếp của nền tảng, hãy tìm địa chỉ máy chủ (bắt đầu bằng rtmp:// hoặc rtmps://) và khóa luồng. Thông tin này thường nằm ở phần hướng dẫn phát bằng OBS.</string>
+    <string name="live_platform_guide_custom_2">Dán máy chủ và khóa. Nếu bạn có một địa chỉ dài với khóa ở cuối, hãy dán nguyên, ứng dụng sẽ tự tách.</string>
+    <string name="live_platform_guide_custom_3">Nếu nền tảng có rtmps://, hãy dùng nó để khóa không bị gửi đi dưới dạng văn bản thô.</string>
+
+    <!--
+        推流錯誤翻成人話（docs/28 §4.6 錯誤頁），每種 PublishError 一條；鍵名對應見 PublishErrorAdvice。
+        動作按鈕的字也在這裡（live_error_action_*）。
+    -->
+    <string name="live_error_bad_url">Địa chỉ máy chủ có vẻ không đúng. Địa chỉ phải bắt đầu bằng rtmp:// hoặc rtmps://.</string>
+    <string name="live_error_dns">Không tìm thấy máy chủ đó. Hãy kiểm tra địa chỉ và kết nối Internet.</string>
+    <string name="live_error_connect_timeout">Máy chủ không phản hồi. Hãy kiểm tra kết nối rồi thử lại.</string>
+    <string name="live_error_tls">Không thiết lập được kết nối bảo mật. Hãy kiểm tra địa chỉ máy chủ và chắc chắn ngày giờ trên điện thoại đúng.</string>
+    <string name="live_error_handshake">Máy chủ từ chối kết nối. Nhiều khả năng địa chỉ máy chủ bị sai.</string>
+    <string name="live_error_rejected">Nền tảng không chấp nhận khóa luồng. Khóa có thể sai hoặc đã hết hạn, hoặc tài khoản của bạn chưa được phát trực tiếp.</string>
+    <string name="live_error_network_lost">Mất kết nối với nền tảng.</string>
+    <string name="live_error_closed_by_server">Nền tảng đã kết thúc livestream. Có thể livestream đã bị dừng từ phía đó, hoặc cùng khóa này đang phát ở nơi khác.</string>
+    <string name="live_error_missing_key">Chưa lưu khóa luồng cho nơi phát này. Hãy dán lại để phát trực tiếp.</string>
+    <string name="live_error_unknown">Đã có lỗi xảy ra trong lúc phát trực tiếp.</string>
+
+    <string name="live_error_action_repaste_key">Dán lại khóa</string>
+    <string name="live_error_action_edit_server">Sửa địa chỉ máy chủ</string>
+    <string name="live_error_action_check_network">Kiểm tra kết nối</string>
+    <string name="live_error_action_see_requirements">Xem điều kiện</string>
+    <string name="live_error_action_retry">Thử lại</string>
+</resources>

@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AI 副駕駛：設定頁、語音指令表（docs/23/06 §3.6、§3.8、§3.11）。服務商與產品名不翻譯。 -->
+<resources>
+    <!-- 設定頁入口 -->
+    <string name="copilot_section">Trợ lý AI</string>
+    <string name="copilot_settings_row">Trợ lý AI</string>
+    <string name="copilot_settings_row_subtitle">Tìm hướng dẫn game ngay trên màn hình stream, lệnh giọng nói, mô tả màn hình</string>
+
+    <!-- 設定頁 -->
+    <string name="copilot_title">Trợ lý AI</string>
+    <string name="copilot_remote_off">Tính năng này tạm thời đang tắt.</string>
+    <string name="copilot_enable">Dùng Trợ lý AI</string>
+    <string name="copilot_enable_subtitle">Nhấn giữ hình stream để hỏi về những gì bạn đang thấy</string>
+    <string name="copilot_not_set_up">Chưa thiết lập. Hãy chọn nhà cung cấp và thêm key.</string>
+
+    <string name="copilot_section_provider">Nhà cung cấp</string>
+    <string name="copilot_provider_anthropic">Anthropic</string>
+    <string name="copilot_provider_anthropic_desc">Các mô hình Claude, dùng key Anthropic của riêng bạn</string>
+    <string name="copilot_provider_google">Google</string>
+    <string name="copilot_provider_google_desc">Các mô hình Gemini, dùng key Google AI Studio của riêng bạn</string>
+    <string name="copilot_provider_deepseek">DeepSeek</string>
+    <string name="copilot_provider_deepseek_desc">Các mô hình DeepSeek V4.1 Flash, dùng key DeepSeek của riêng bạn</string>
+    <string name="copilot_provider_openai">Tương thích OpenAI</string>
+    <string name="copilot_provider_openai_desc">OpenAI, OpenRouter, Ollama hoặc bất kỳ endpoint tương thích nào</string>
+    <string name="copilot_provider_short_anthropic">Anthropic</string>
+    <string name="copilot_provider_short_google">Google</string>
+    <string name="copilot_provider_short_deepseek">DeepSeek</string>
+    <string name="copilot_provider_short_openai">OpenAI</string>
+    <string name="copilot_get_key">Lấy key</string>
+    <string name="copilot_price_format">Khoảng $%1$s cho mỗi câu hỏi</string>
+    <string name="copilot_price_unknown">Chi phí tùy vào endpoint</string>
+
+    <string name="copilot_key_saved">Key đã lưu</string>
+    <string name="copilot_key_stored_note">Chỉ được lưu dạng mã hóa trên điện thoại này.</string>
+    <string name="copilot_key_clear">Xóa</string>
+    <string name="copilot_key_label">API key</string>
+    <string name="copilot_key_label_replace">Thay key</string>
+    <string name="copilot_key_placeholder">Dán key của bạn vào đây</string>
+    <string name="copilot_key_show">Hiện</string>
+    <string name="copilot_key_hide">Ẩn</string>
+    <string name="copilot_key_paste">Dán</string>
+    <string name="copilot_key_save">Lưu</string>
+    <string name="copilot_key_warning_format">Key này có vẻ là key của %1$s. Bạn vẫn có thể lưu.</string>
+
+    <string name="copilot_model_label">Mô hình</string>
+    <string name="copilot_model_placeholder_empty">Nhập tên mô hình</string>
+    <string name="copilot_base_url_label">Base URL</string>
+
+    <string name="copilot_probe">Kiểm tra kết nối</string>
+    <string name="copilot_probe_running">Đang kiểm tra…</string>
+    <string name="copilot_probe_ok_format">Đã kết nối sau %1$d ms. Phản hồi: %2$s</string>
+    <string name="copilot_probe_missing_base_url">Hãy điền base URL trước.</string>
+    <string name="copilot_probe_missing_model">Hãy điền tên mô hình trước.</string>
+
+    <string name="copilot_error_no_key">Hãy thêm key trước.</string>
+    <string name="copilot_error_unauthorized">Key bị từ chối. Hãy kiểm tra xem key đã dán đủ chưa và có đúng của nhà cung cấp này không.</string>
+    <string name="copilot_error_rate_limited">Quá nhiều yêu cầu, hoặc tài khoản đã hết tín dụng. Hãy thử lại sau.</string>
+    <string name="copilot_error_timeout">Chờ quá lâu mà không có phản hồi. Hãy kiểm tra kết nối mạng.</string>
+    <string name="copilot_error_network">Không kết nối được tới nhà cung cấp. Hãy kiểm tra kết nối mạng.</string>
+    <string name="copilot_error_refused">Mô hình đã từ chối trả lời.</string>
+    <string name="copilot_error_server_format">Nhà cung cấp đang gặp sự cố (%1$d). Hãy thử lại sau.</string>
+    <string name="copilot_error_malformed">Phản hồi trả về ở định dạng không đọc được. Hãy kiểm tra tên mô hình.</string>
+    <string name="copilot_error_unknown">Đã có lỗi xảy ra. Hãy thử lại.</string>
+    <string name="copilot_error_search_disabled">Tổ chức của key này đã tắt tính năng tìm kiếm web.</string>
+
+    <string name="copilot_section_behavior">Hành vi</string>
+    <string name="copilot_long_press">Nhấn giữ để xem hướng dẫn</string>
+    <string name="copilot_long_press_subtitle">Nhấn giữ hình stream để mở bảng hướng dẫn game</string>
+    <string name="copilot_tts">Đọc to câu trả lời</string>
+    <string name="copilot_tts_subtitle">Dùng giọng đọc văn bản thành giọng nói của điện thoại</string>
+
+    <string name="copilot_section_guide">Hướng dẫn game</string>
+    <string name="copilot_guide_depth">Độ sâu tìm kiếm</string>
+    <string name="copilot_guide_depth_subtitle">Số lượt tìm kiếm web tối đa cho một bản hướng dẫn</string>
+    <string name="copilot_guide_depth_low">Nhẹ (tối đa 3)</string>
+    <string name="copilot_guide_depth_medium">Tiêu chuẩn (tối đa 5)</string>
+    <string name="copilot_guide_depth_high">Kỹ lưỡng (tối đa 8)</string>
+    <string name="copilot_guide_english">Tìm cả bằng tiếng Anh</string>
+    <string name="copilot_guide_english_subtitle">Nguồn tiếng Anh thường đầy đủ nhất; hướng dẫn vẫn được viết bằng ngôn ngữ của bạn</string>
+    <string name="copilot_guide_price">Chi phí ước tính mỗi bản hướng dẫn</string>
+    <string name="copilot_guide_price_value">Khoảng $%1$s</string>
+    <string name="copilot_guide_clear">Xóa các hướng dẫn đã lưu</string>
+    <plurals name="copilot_guide_clear_subtitle">
+        <item quantity="other">%1$d hướng dẫn đã lưu trên điện thoại này</item>
+    </plurals>
+    <string name="copilot_guide_clear_confirm">Xóa tất cả hướng dẫn đã lưu? Không thể hoàn tác.</string>
+
+    <string name="copilot_section_voice">Lệnh giọng nói</string>
+    <string name="copilot_voice_row">Lệnh giọng nói</string>
+    <string name="copilot_voice_row_subtitle">Nói “mở bản đồ” là nút được bấm ngay, không cần đến mô hình</string>
+
+    <string name="copilot_section_usage">Mức sử dụng</string>
+    <string name="copilot_usage_title">Tháng này</string>
+    <string name="copilot_usage_subtitle">Chỉ đếm trên điện thoại này, không bao giờ tải lên. Chi phí chỉ là ước tính.</string>
+    <plurals name="copilot_usage_value">
+        <item quantity="other">%1$d câu hỏi · khoảng $%2$s</item>
+    </plurals>
+    <plurals name="copilot_usage_searches">
+        <item quantity="other">%1$d lượt tìm kiếm web</item>
+    </plurals>
+
+    <string name="copilot_privacy_title">Trước khi bạn lưu key</string>
+    <string name="copilot_privacy_body">Màn hình chỉ được gửi đi khi bạn đặt câu hỏi, và chỉ tới nhà cung cấp bạn thiết lập ở đây. Chúng tôi không có máy chủ trung gian, không bao giờ thấy câu hỏi hay màn hình của bạn, và không lưu bất kỳ nhật ký nào.</string>
+    <string name="copilot_privacy_ok">Đã hiểu</string>
+    <string name="copilot_action_cancel">Hủy</string>
+
+    <!-- 語音指令表 -->
+    <string name="copilot_voice_title">Lệnh giọng nói</string>
+    <string name="copilot_voice_intro">Lệnh nào khớp sẽ chạy ngay mà không cần hỏi mô hình. Chạm vào một lệnh để đổi nút của nó hoặc thêm câu nói của riêng bạn.</string>
+    <string name="copilot_voice_off">Tắt</string>
+    <string name="copilot_voice_action_buttons_format">Bấm %1$s</string>
+    <string name="copilot_voice_action_changed_format">%1$s (đã đổi)</string>
+    <string name="copilot_voice_action_screenshot">Lưu ảnh chụp màn hình trên điện thoại này</string>
+    <string name="copilot_voice_action_home">Về màn hình chính của máy</string>
+    <string name="copilot_voice_action_mic">Tắt hoặc bật tiếng micrô của máy</string>
+    <string name="copilot_voice_action_describe">Mô tả những gì đang có trên màn hình</string>
+    <string name="copilot_voice_button">Nút</string>
+    <string name="copilot_voice_button_default">Mặc định</string>
+    <string name="copilot_voice_button_picker_title">Nút nào?</string>
+    <string name="copilot_voice_button_picker_text">Được bấm một lần khi bạn nói lệnh này.</string>
+    <string name="copilot_voice_synonyms">Câu nói của bạn</string>
+    <string name="copilot_voice_synonyms_empty">Hiện chỉ có các câu nói có sẵn.</string>
+    <string name="copilot_voice_synonym_label">Thêm câu nói</string>
+    <string name="copilot_voice_synonym_placeholder">ví dụ: xem bản đồ</string>
+    <string name="copilot_voice_synonym_add">Thêm</string>
+    <string name="copilot_voice_synonym_remove">Gỡ</string>
+
+    <string name="voice_cmd_name_map">Mở bản đồ</string>
+    <string name="voice_cmd_name_pause">Tạm dừng</string>
+    <string name="voice_cmd_name_screenshot">Chụp màn hình</string>
+    <string name="voice_cmd_name_share">Chia sẻ</string>
+    <string name="voice_cmd_name_home">Màn hình chính của máy</string>
+    <string name="voice_cmd_name_touchpad">Touchpad</string>
+    <string name="voice_cmd_name_mic">Micrô của máy</string>
+    <string name="voice_cmd_name_describe">Mô tả màn hình</string>
+
+    <!-- 改鍵選單的鍵名 -->
+    <string name="copilot_btn_cross">Nút X</string>
+    <string name="copilot_btn_circle">Nút Tròn</string>
+    <string name="copilot_btn_square">Nút Vuông</string>
+    <string name="copilot_btn_triangle">Nút Tam giác</string>
+    <string name="copilot_btn_dpad_up">D-pad lên</string>
+    <string name="copilot_btn_dpad_down">D-pad xuống</string>
+    <string name="copilot_btn_dpad_left">D-pad trái</string>
+    <string name="copilot_btn_dpad_right">D-pad phải</string>
+    <string name="copilot_btn_share">Create / Share</string>
+    <string name="copilot_btn_touchpad">Touchpad</string>
+    <string name="copilot_btn_ps">Nút PS</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  熄屏與背景直播的常駐通知（docs/28 §7.8、L9）。只在 Remote Config live_background_enabled 與使用者開關都開、
+  而且正在直播時才會出現。通知在鎖定畫面上也看得到：不放平台名稱、頻道名、標題。
+  功能名稱沿用 feature-live 的 live_feature_name（docs/28 §14 #1 命名還沒拍板，名稱只集中在那幾個 key）。
+-->
+<resources>
+
+    <string name="live_service_channel_name">लाइव स्ट्रीमिंग</string>
+    <string name="live_service_channel_description">तब दिखता है जब स्क्रीन बंद होने पर या दूसरे ऐप इस्तेमाल करते समय लाइव चलता रहता है।</string>
+
+    <string name="live_service_status_live">आप लाइव हैं</string>
+    <string name="live_service_status_live_recording">आप लाइव हैं और रिकॉर्ड कर रहे हैं</string>
+    <string name="live_service_status_recording">रिकॉर्डिंग हो रही है</string>
+    <string name="live_service_status_reconnecting">स्ट्रीमिंग प्लेटफ़ॉर्म से दोबारा जुड़ रहा है…</string>
+    <string name="live_service_status_host_lost">कंसोल डिस्कनेक्ट हो गया। दर्शकों को आपकी “बस अभी लौटते हैं” स्क्रीन दिख रही है।</string>
+    <string name="live_service_status_starting">आपका लाइव बैकग्राउंड में चलता रखा जा रहा है</string>
+
+    <string name="live_service_action_end">लाइव ख़त्म करें</string>
+    <string name="live_service_action_open">ऐप खोलें</string>
+</resources>

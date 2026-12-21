@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AI 副駕駛：設定頁、語音指令表（docs/23/06 §3.6、§3.8、§3.11）。服務商與產品名不翻譯。 -->
+<resources>
+    <!-- 設定頁入口 -->
+    <string name="copilot_section">AI 副駕駛</string>
+    <string name="copilot_settings_row">AI 副駕駛</string>
+    <string name="copilot_settings_row_subtitle">串流頁的攻略搜尋、語音指令、口述畫面</string>
+
+    <!-- 設定頁 -->
+    <string name="copilot_title">AI 副駕駛</string>
+    <string name="copilot_remote_off">此功能暫時關閉。</string>
+    <string name="copilot_enable">開啟 AI 副駕駛</string>
+    <string name="copilot_enable_subtitle">串流時長按畫面，問它你看到的東西</string>
+    <string name="copilot_not_set_up">尚未設定：選一家服務商，填入 key。</string>
+
+    <string name="copilot_section_provider">服務商</string>
+    <string name="copilot_provider_anthropic">Anthropic</string>
+    <string name="copilot_provider_anthropic_desc">用你自己的 Anthropic key 使用 Claude 模型</string>
+    <string name="copilot_provider_google">Google</string>
+    <string name="copilot_provider_google_desc">用你自己的 Google AI Studio key 使用 Gemini 模型</string>
+    <string name="copilot_provider_deepseek">DeepSeek</string>
+    <string name="copilot_provider_deepseek_desc">用你自己的 DeepSeek key 使用 DeepSeek V4.1 Flash 模型</string>
+    <string name="copilot_provider_openai">OpenAI 相容</string>
+    <string name="copilot_provider_openai_desc">OpenAI、OpenRouter、Ollama 等任何相容端點</string>
+    <string name="copilot_provider_short_anthropic">Anthropic</string>
+    <string name="copilot_provider_short_google">Google</string>
+    <string name="copilot_provider_short_deepseek">DeepSeek</string>
+    <string name="copilot_provider_short_openai">OpenAI</string>
+    <string name="copilot_get_key">申請 key</string>
+    <string name="copilot_price_format">每次提問約 %1$s 美元</string>
+    <string name="copilot_price_unknown">費用依端點而定</string>
+
+    <string name="copilot_key_saved">已存的 key</string>
+    <string name="copilot_key_stored_note">只加密存在這支手機上。</string>
+    <string name="copilot_key_clear">清除</string>
+    <string name="copilot_key_label">API key</string>
+    <string name="copilot_key_label_replace">換一把 key</string>
+    <string name="copilot_key_placeholder">把 key 貼在這裡</string>
+    <string name="copilot_key_show">顯示</string>
+    <string name="copilot_key_hide">隱藏</string>
+    <string name="copilot_key_paste">貼上</string>
+    <string name="copilot_key_save">儲存</string>
+    <string name="copilot_key_warning_format">這把 key 看起來是 %1$s 的，還是可以存。</string>
+
+    <string name="copilot_model_label">模型</string>
+    <string name="copilot_model_placeholder_empty">填入模型名稱</string>
+    <string name="copilot_base_url_label">Base URL</string>
+
+    <string name="copilot_probe">測試連線</string>
+    <string name="copilot_probe_running">測試中…</string>
+    <string name="copilot_probe_ok_format">連上了，%1$d ms。回覆：%2$s</string>
+    <string name="copilot_probe_missing_base_url">先填 base URL。</string>
+    <string name="copilot_probe_missing_model">先填模型名稱。</string>
+
+    <string name="copilot_error_no_key">先填 key。</string>
+    <string name="copilot_error_unauthorized">key 被拒絕了。確認有沒有貼完整、是不是這一家的。</string>
+    <string name="copilot_error_rate_limited">請求太頻繁，或帳戶額度用完了，晚點再試。</string>
+    <string name="copilot_error_timeout">等太久沒有回應，檢查一下網路。</string>
+    <string name="copilot_error_network">連不到服務商，檢查一下網路。</string>
+    <string name="copilot_error_refused">模型拒絕回答。</string>
+    <string name="copilot_error_server_format">服務商出了問題（%1$d），晚點再試。</string>
+    <string name="copilot_error_malformed">回覆的格式讀不懂，檢查一下模型名稱。</string>
+    <string name="copilot_error_unknown">出了點問題，再試一次。</string>
+    <string name="copilot_error_search_disabled">這把 key 所屬的組織關閉了網路搜尋。</string>
+
+    <string name="copilot_section_behavior">行為</string>
+    <string name="copilot_long_press">長按開攻略</string>
+    <string name="copilot_long_press_subtitle">長按串流畫面開啟攻略面板</string>
+    <string name="copilot_tts">朗讀回答</string>
+    <string name="copilot_tts_subtitle">用手機內建的文字轉語音</string>
+
+    <string name="copilot_section_guide">攻略搜尋</string>
+    <string name="copilot_guide_depth">搜尋深度</string>
+    <string name="copilot_guide_depth_subtitle">每份攻略最多用幾次網路搜尋</string>
+    <string name="copilot_guide_depth_low">精簡（最多 3 次）</string>
+    <string name="copilot_guide_depth_medium">標準（最多 5 次）</string>
+    <string name="copilot_guide_depth_high">深入（最多 8 次）</string>
+    <string name="copilot_guide_english">也用英文搜尋</string>
+    <string name="copilot_guide_english_subtitle">英文來源通常最完整，攻略仍用你的語言寫</string>
+    <string name="copilot_guide_price">每份攻略估計費用</string>
+    <string name="copilot_guide_price_value">約 %1$s 美元</string>
+    <string name="copilot_guide_clear">刪除已存攻略</string>
+    <plurals name="copilot_guide_clear_subtitle">
+        <item quantity="other">這支手機上存了 %1$d 份攻略</item>
+    </plurals>
+    <string name="copilot_guide_clear_confirm">要刪除全部已存攻略嗎？刪了就回不來。</string>
+
+    <string name="copilot_section_voice">語音指令</string>
+    <string name="copilot_voice_row">語音指令</string>
+    <string name="copilot_voice_row_subtitle">說「打開地圖」就直接按鍵，不經過模型</string>
+
+    <string name="copilot_section_usage">用量</string>
+    <string name="copilot_usage_title">本月</string>
+    <string name="copilot_usage_subtitle">只在這支手機上統計，不會上傳。費用是估算值。</string>
+    <plurals name="copilot_usage_value">
+        <item quantity="other">%1$d 次・約 %2$s 美元</item>
+    </plurals>
+    <plurals name="copilot_usage_searches">
+        <item quantity="other">%1$d 次網路搜尋</item>
+    </plurals>
+
+    <string name="copilot_privacy_title">存 key 之前</string>
+    <string name="copilot_privacy_body">只有在你提問時，畫面才會送出，而且只送到你在這裡填的服務商。我們沒有伺服器，不經手你的問題和畫面，也不留任何記錄。</string>
+    <string name="copilot_privacy_ok">我知道了</string>
+    <string name="copilot_action_cancel">取消</string>
+
+    <!-- 語音指令表 -->
+    <string name="copilot_voice_title">語音指令</string>
+    <string name="copilot_voice_intro">說中指令就直接執行，不問模型。點一條可以改按鍵，或加上你習慣的說法。</string>
+    <string name="copilot_voice_off">已關閉</string>
+    <string name="copilot_voice_action_buttons_format">按 %1$s</string>
+    <string name="copilot_voice_action_changed_format">%1$s（已改）</string>
+    <string name="copilot_voice_action_screenshot">在手機上存一張截圖</string>
+    <string name="copilot_voice_action_home">回到主機主畫面</string>
+    <string name="copilot_voice_action_mic">切換主機麥克風靜音</string>
+    <string name="copilot_voice_action_describe">口述目前的畫面</string>
+    <string name="copilot_voice_button">按鍵</string>
+    <string name="copilot_voice_button_default">預設</string>
+    <string name="copilot_voice_button_picker_title">按哪個鍵？</string>
+    <string name="copilot_voice_button_picker_text">說出這條指令時按一下。</string>
+    <string name="copilot_voice_synonyms">你的說法</string>
+    <string name="copilot_voice_synonyms_empty">目前只用內建說法。</string>
+    <string name="copilot_voice_synonym_label">加一個說法</string>
+    <string name="copilot_voice_synonym_placeholder">例如：看地圖</string>
+    <string name="copilot_voice_synonym_add">加入</string>
+    <string name="copilot_voice_synonym_remove">移除</string>
+
+    <string name="voice_cmd_name_map">打開地圖</string>
+    <string name="voice_cmd_name_pause">暫停</string>
+    <string name="voice_cmd_name_screenshot">截圖</string>
+    <string name="voice_cmd_name_share">分享</string>
+    <string name="voice_cmd_name_home">回主畫面</string>
+    <string name="voice_cmd_name_touchpad">觸控板</string>
+    <string name="voice_cmd_name_mic">主機麥克風</string>
+    <string name="voice_cmd_name_describe">描述畫面</string>
+
+    <!-- 改鍵選單的鍵名 -->
+    <string name="copilot_btn_cross">✕ 鍵</string>
+    <string name="copilot_btn_circle">○ 鍵</string>
+    <string name="copilot_btn_square">□ 鍵</string>
+    <string name="copilot_btn_triangle">△ 鍵</string>
+    <string name="copilot_btn_dpad_up">十字鍵上</string>
+    <string name="copilot_btn_dpad_down">十字鍵下</string>
+    <string name="copilot_btn_dpad_left">十字鍵左</string>
+    <string name="copilot_btn_dpad_right">十字鍵右</string>
+    <string name="copilot_btn_share">Create／Share</string>
+    <string name="copilot_btn_touchpad">觸控板</string>
+    <string name="copilot_btn_ps">PS 鍵</string>
+</resources>

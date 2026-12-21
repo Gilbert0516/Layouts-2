@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        平台目錄的資格門檻與「去哪裡拿金鑰」的教程步驟（docs/28 §4.6、§6.3）。
+        key 名稱必須和 assets/live_platforms.json 的 requirementKey／guideStepKeys 一致（PlatformCatalogResourcesTest 會檢查）。
+        寫給沒用過推流軟體的人看：講在哪個選單拿到伺服器位址與串流金鑰。各平台改版快，選單名稱寫穩定的說法；
+        中日韓平台的介面只有當地語言，括號裡留原文選單名，翻譯時保留括號內原文不要譯。
+        2026-11-16 核實。
+    -->
+
+    <!-- Twitch -->
+    <string name="live_platform_req_twitch">Twitch toont je streamsleutel pas nadat je tweestapsverificatie hebt ingeschakeld.</string>
+    <string name="live_platform_guide_twitch_1">Open twitch.tv in een browser en meld je aan. De Twitch-app toont de sleutel niet, dus zet de browser op je telefoon op de desktopversie.</string>
+    <string name="live_platform_guide_twitch_2">Tik op je profielfoto en dan op Creator Dashboard.</string>
+    <string name="live_platform_guide_twitch_3">Open in het menu links Settings en dan Stream.</string>
+    <string name="live_platform_guide_twitch_4">Kopieer de Primary Stream key en plak hem hier. De server is al ingevuld.</string>
+    <string name="live_platform_guide_twitch_5">Deel de sleutel met niemand. Is hij uitgelekt, druk dan op dezelfde pagina op Reset en plak de nieuwe.</string>
+
+    <!-- YouTube -->
+    <string name="live_platform_req_youtube">Je kanaal moet met een telefoonnummer zijn geverifieerd. De eerste keer dat je livestreamen inschakelt, kan het tot 24 uur duren.</string>
+    <string name="live_platform_guide_youtube_1">Open studio.youtube.com in een browser en meld je aan bij je kanaal.</string>
+    <string name="live_platform_guide_youtube_2">Tik rechtsboven op Create en dan op Go live.</string>
+    <string name="live_platform_guide_youtube_3">Vraagt YouTube hoe je live wilt gaan, kies dan streamingsoftware (Stream).</string>
+    <string name="live_platform_guide_youtube_4">Kopieer de streamsleutel en plak hem hier. De server is al ingevuld.</string>
+
+    <!-- Kick -->
+    <string name="live_platform_guide_kick_1">Open dashboard.kick.com/stream in een browser en meld je aan.</string>
+    <string name="live_platform_guide_kick_2">Open het menu Channel en kies Stream URL and Key.</string>
+    <string name="live_platform_guide_kick_3">Kopieer de Stream Key en plak hem hier. De server is al ingevuld. Toont Kick een andere Stream URL, plak die dan ook.</string>
+    <string name="live_platform_guide_kick_4">Stel op Kick een titel en categorie in voordat je live gaat, anders start de livestream misschien niet.</string>
+
+    <!-- TikTok -->
+    <string name="live_platform_req_tiktok">TikTok geeft alleen sommige accounts een streamsleutel. Je moet 18 jaar of ouder zijn en meestal minstens 1000 volgers hebben, en zelfs dan is het niet gegarandeerd.</string>
+    <string name="live_platform_guide_tiktok_1">Open op een computer livecenter.tiktok.com/producer en meld je aan.</string>
+    <string name="live_platform_guide_tiktok_2">Klik op Go LIVE, voeg een titel toe en kies een categorie.</string>
+    <string name="live_platform_guide_tiktok_3">Sla het op. De Server URL en Stream Key verschijnen in de streaminstellingen.</string>
+    <string name="live_platform_guide_tiktok_4">Kopieer ze allebei hierheen. TikTok geeft je meestal per livestream een nieuwe sleutel, dus controleer hem elke keer.</string>
+
+    <!-- Facebook -->
+    <string name="live_platform_req_facebook">Je profiel of pagina moet minstens 60 dagen oud zijn en minstens 100 volgers hebben.</string>
+    <string name="live_platform_guide_facebook_1">Open op een computer facebook.com/live/create en meld je aan.</string>
+    <string name="live_platform_guide_facebook_2">Kies streamingsoftware als manier om live te gaan.</string>
+    <string name="live_platform_guide_facebook_3">Optioneel: zet in de geavanceerde instellingen een vaste streamsleutel aan, zodat je niet elke keer een nieuwe nodig hebt.</string>
+    <string name="live_platform_guide_facebook_4">Kopieer de streamsleutel en plak hem hier. De server is al ingevuld. Toont Facebook een andere stream-URL, plak die dan ook.</string>
+    <string name="live_platform_guide_facebook_5">Zodra de preview op Facebook verschijnt, druk je daar ook op Go live.</string>
+
+    <!-- Instagram -->
+    <string name="live_platform_req_instagram">Je account moet openbaar zijn en minstens 1000 volgers hebben.</string>
+    <string name="live_platform_guide_instagram_1">Meld je op een computer aan op instagram.com. Streamsleutels staan alleen op de website, niet in de app.</string>
+    <string name="live_platform_guide_instagram_2">Klik op Create (+) en dan op Live.</string>
+    <string name="live_platform_guide_instagram_3">Voeg een titel toe en kies wie mag kijken. Met Practice blijft het privé terwijl je test.</string>
+    <string name="live_platform_guide_instagram_4">Kopieer de stream-URL en streamsleutel hierheen. De sleutel verandert elke keer.</string>
+    <string name="live_platform_guide_instagram_5">Start eerst hier en druk dan op Instagram op Go live. Om te stoppen druk je op Instagram op End live video voordat je hier stopt.</string>
+
+    <!-- X -->
+    <string name="live_platform_req_x">Om vanuit een andere app naar X te streamen heb je X Premium nodig. Beschermde (privé) accounts kunnen niet live gaan.</string>
+    <string name="live_platform_guide_x_1">Open op een computer x.com/i/live-studio en meld je aan.</string>
+    <string name="live_platform_guide_x_2">Ga naar het livegedeelte en maak een nieuwe livestreambron aan. Kies RTMP.</string>
+    <string name="live_platform_guide_x_3">Kopieer de RTMP-URL naar het servervak hier en de streamsleutel naar het sleutelvak.</string>
+    <string name="live_platform_guide_x_4">Start eerst hier en ga dan op dezelfde pagina op X live.</string>
+
+    <!-- Rumble -->
+    <string name="live_platform_guide_rumble_1">Open rumble.com/live in een browser en meld je aan.</string>
+    <string name="live_platform_guide_rumble_2">Tik rechtsboven op het camerapictogram en dan op Go Live.</string>
+    <string name="live_platform_guide_rumble_3">Vul de gegevens van de livestream in en verstuur ze.</string>
+    <string name="live_platform_guide_rumble_4">Open de streamerconfiguratie en kopieer de Stream URL en Stream key hierheen.</string>
+    <string name="live_platform_guide_rumble_5">Wil je niet elke keer een nieuwe sleutel, maak dan op rumble.com/account/static-stream-key een vaste (static) streamsleutel aan en gebruik die voortaan.</string>
+
+    <!-- Telegram -->
+    <string name="live_platform_guide_telegram_1">Open je kanaal of groep in Telegram. Je moet eigenaar of beheerder zijn.</string>
+    <string name="live_platform_guide_telegram_2">Tik bovenaan op de kanaalnaam en dan op Live Stream. In een groep heet het Video Chat.</string>
+    <string name="live_platform_guide_telegram_3">Kies Stream With… en kopieer dan de server-URL en streamsleutel hierheen.</string>
+    <string name="live_platform_guide_telegram_4">Start eerst hier en tik dan in Telegram op Start Streaming.</string>
+
+    <!-- Bilibili -->
+    <string name="live_platform_req_bilibili">Bilibili staat livestreamen vanuit andere apps alleen toe voor accounts met minstens 5000 volgers en verificatie met je echte naam. Accounts die buiten het Chinese vasteland zijn aangemaakt, moeten eerst bij Bilibili toegang tot livestreamen aanvragen.</string>
+    <string name="live_platform_guide_bilibili_1">Meld je op een computer aan op link.bilibili.com om het Live Center (直播中心) te openen.</string>
+    <string name="live_platform_guide_bilibili_2">Ga naar Mijn liveroom (我的直播间) en dan naar Live-instellingen (开播设置).</string>
+    <string name="live_platform_guide_bilibili_3">Kies een categorie (consolegames staan onder 单机游戏 › 主机游戏) en druk op Live starten (开始直播). Bilibili verbiedt livestreams van sommige games, dus check de lijst voordat je live gaat.</string>
+    <string name="live_platform_guide_bilibili_4">De server is al ingevuld. Kopieer de streamsleutel (串流密钥) en plak hem hier. Staat er een ander serveradres (服务器地址), plak dat dan ook. De sleutel verandert elke keer dat je start.</string>
+    <string name="live_platform_guide_bilibili_5">Als je hier stopt, wordt je liveroom niet gesloten. Beëindig hem ook op Bilibili.</string>
+
+    <!-- 虎牙 -->
+    <string name="live_platform_req_huya">Je moet eerst de streamerverificatie van Huya halen.</string>
+    <string name="live_platform_guide_huya_1">Meld je in een browser aan op i.huya.com.</string>
+    <string name="live_platform_guide_huya_2">Open Ik ben streamer (我是主播) en dan Streamerinstellingen (主播设置).</string>
+    <string name="live_platform_guide_huya_3">Kies externe push (远程推流) en haal het pushadres op.</string>
+    <string name="live_platform_guide_huya_4">Kopieer het hierheen. Krijg je maar één lang adres, plak het dan helemaal in het servervak; het wordt dan voor je gesplitst.</string>
+    <string name="live_platform_guide_huya_5">Zet eerst elke vpn uit, anders krijg je misschien een server in de verkeerde regio.</string>
+
+    <!-- 斗鱼 -->
+    <string name="live_platform_req_douyu">Je hebt verificatie met je echte naam nodig op Douyu.</string>
+    <string name="live_platform_guide_douyu_1">Meld je aan op douyu.com en open de livepagina van het creatorcentrum.</string>
+    <string name="live_platform_guide_douyu_2">Druk op Live starten (开始直播).</string>
+    <string name="live_platform_guide_douyu_3">Kopieer het RTMP-adres en de livecode (直播码) hierheen. Begin binnen ongeveer 5 minuten met streamen, anders verloopt de code en heb je een nieuwe nodig.</string>
+    <string name="live_platform_guide_douyu_4">Zet eerst elke vpn uit, anders krijg je misschien een server in de verkeerde regio.</string>
+
+    <!-- 视频号 -->
+    <string name="live_platform_req_wechat_channels">Je moet eerst streamen via software (推流直播) ontgrendelen: een geverifieerd account met minstens 500 volgers, 10 openbare video\'s en 3 eerdere livestreams. Games zonder Chinese publicatievergunning (版号) mogen niet gestreamd worden.</string>
+    <string name="live_platform_guide_wechat_channels_1">Open op een computer channels.weixin.qq.com en meld je aan door de QR-code met WeChat te scannen.</string>
+    <string name="live_platform_guide_wechat_channels_2">Open in het menu links Live (直播) en dan Livebeheer (直播管理).</string>
+    <string name="live_platform_guide_wechat_channels_3">Vul de categorie, omslag en titel in en klik dan op Aanmaken (创建).</string>
+    <string name="live_platform_guide_wechat_channels_4">Kopieer het pushadres (推流地址) en de pushsleutel (推流密钥) hierheen. Het adres werkt 2 uur en stopt zodra de livestream afgelopen is.</string>
+    <string name="live_platform_guide_wechat_channels_5">Om te stoppen klik je eerst op de webpagina op Live beëindigen (结束直播) en stop je daarna hier.</string>
+
+    <!-- ツイキャス -->
+    <string name="live_platform_guide_twitcasting_1">Meld je in een browser aan op twitcasting.tv.</string>
+    <string name="live_platform_guide_twitcasting_2">Ga naar Uitzenden (配信する) en dan naar Uitzenden via tool (ツール配信).</string>
+    <string name="live_platform_guide_twitcasting_3">Open de toolinstellingen (ツールとの連携設定), ga naar het tabblad Server / streamsleutel (サーバー/ストリームキー) en kopieer de URL en streamsleutel (ストリームキー) hierheen.</string>
+    <string name="live_platform_guide_twitcasting_4">De URL verandert als je daar de kwaliteitsinstelling wijzigt, dus kopieer hem na elke wijziging opnieuw.</string>
+
+    <!-- ニコニコ生放送 -->
+    <string name="live_platform_req_niconico">De meeste accounts kunnen tot 720p streamen. 1080p is alleen open voor sommige accounts.</string>
+    <string name="live_platform_guide_niconico_1">Meld je aan op live.nicovideo.jp en maak een programma (番組) aan.</string>
+    <string name="live_platform_guide_niconico_2">De stream-URL en streamsleutel verschijnen onder de speler.</string>
+    <string name="live_platform_guide_niconico_3">Kopieer ze allebei hierheen. Zijn ze uitgelekt, gebruik dan Opnieuw uitgeven (再発行) om nieuwe te krijgen.</string>
+    <string name="live_platform_guide_niconico_4">Start hier met streamen. Zodra het beeld binnenkomt, ga je terug naar de browser en druk je op Programma starten (番組開始).</string>
+
+    <!-- SOOP -->
+    <string name="live_platform_guide_soop_1">Meld je in een browser aan op dashboard.sooplive.com.</string>
+    <string name="live_platform_guide_soop_2">Open de instellingen voor uitzenden met extern apparaat (외부장치 방송 설정). De encoderinstellingen (인코더 설정) staan onderaan de pagina.</string>
+    <string name="live_platform_guide_soop_3">Kopieer de streamnaam (스트림 이름) en plak hem hier. Dat is je streamsleutel. De server is al ingevuld. Staat er een andere server-URL (서버 URL), plak die dan ook.</string>
+
+    <!-- CHZZK -->
+    <string name="live_platform_req_chzzk">Je hebt een Naver-account nodig, en minderjarigen kunnen niet streamen op CHZZK.</string>
+    <string name="live_platform_guide_chzzk_1">Meld je aan op studio.chzzk.naver.com met je Naver-account.</string>
+    <string name="live_platform_guide_chzzk_2">Open in het menu links Uitzendbeheer (방송 관리) en dan Instellingen (설정).</string>
+    <string name="live_platform_guide_chzzk_3">Tik onder streaminstellingen (스트림 설정) op Streamsleutel tonen (스트림 키 보기) en kopieer de sleutel hierheen. De server is al ingevuld. Toont CHZZK een andere, plak die dan ook.</string>
+    <string name="live_platform_guide_chzzk_4">Zodra de livestream verbonden is, druk je in CHZZK Studio op Uitzending starten (방송 시작).</string>
+
+    <!-- VK Video Live -->
+    <string name="live_platform_req_vk_live">Je hebt een VK ID nodig met een bevestigd e-mailadres en een ingesteld kanaal.</string>
+    <string name="live_platform_guide_vk_live_1">Meld je aan op live.vkvideo.ru met je VK ID.</string>
+    <string name="live_platform_guide_vk_live_2">Tik op je avatar en dan op Studio (Студия).</string>
+    <string name="live_platform_guide_vk_live_3">Open Sleutels en widgets (Ключи и виджеты).</string>
+    <string name="live_platform_guide_vk_live_4">Kopieer de server-URL en streamsleutel hierheen.</string>
+
+    <!-- Restream -->
+    <string name="live_platform_guide_restream_1">Meld je aan op app.restream.io en koppel de platforms waarop je live wilt gaan.</string>
+    <string name="live_platform_guide_restream_2">Start een nieuwe livestream en kies streamen met een encoder (RTMP).</string>
+    <string name="live_platform_guide_restream_3">Kopieer de streamsleutel hierheen. De server is al ingevuld.</string>
+    <string name="live_platform_guide_restream_4">Restream stuurt je livestream door naar elk gekoppeld platform, dus je telefoon uploadt maar één keer.</string>
+
+    <!-- Castr -->
+    <string name="live_platform_req_castr">Castr heeft een gratis proefperiode en daarna een betaald abonnement nodig.</string>
+    <string name="live_platform_guide_castr_1">Meld je aan op castr.com en open je dashboard.</string>
+    <string name="live_platform_guide_castr_2">Open je stream, of maak er een, en ga naar het instellen van de streambron.</string>
+    <string name="live_platform_guide_castr_3">Kopieer de server-URL en streamsleutel hierheen.</string>
+    <string name="live_platform_guide_castr_4">Voeg in Castr de platforms toe die je wilt. Castr stuurt je livestream naar allemaal door.</string>
+
+    <!-- 自訂 -->
+    <string name="live_platform_guide_custom_1">Zoek in de streaminstellingen van je platform het serveradres (het begint met rtmp:// of rtmps://) en de streamsleutel. Vaak staat het bij het onderdeel over streamen met OBS.</string>
+    <string name="live_platform_guide_custom_2">Plak de server en de sleutel. Heb je één lang adres met de sleutel aan het eind, plak het dan helemaal; het wordt voor je gesplitst.</string>
+    <string name="live_platform_guide_custom_3">Biedt het platform rtmps:// aan, gebruik dat dan, zodat je sleutel niet als platte tekst wordt verstuurd.</string>
+
+    <!--
+        推流錯誤翻成人話（docs/28 §4.6 錯誤頁），每種 PublishError 一條；鍵名對應見 PublishErrorAdvice。
+        動作按鈕的字也在這裡（live_error_action_*）。
+    -->
+    <string name="live_error_bad_url">Dat serveradres ziet er niet goed uit. Het moet beginnen met rtmp:// of rtmps://.</string>
+    <string name="live_error_dns">Die server is niet gevonden. Controleer het adres en je internetverbinding.</string>
+    <string name="live_error_connect_timeout">De server reageerde niet. Controleer je verbinding en probeer het opnieuw.</string>
+    <string name="live_error_tls">Er kon geen beveiligde verbinding worden opgezet. Controleer het serveradres en of de datum en tijd van je telefoon kloppen.</string>
+    <string name="live_error_handshake">De server heeft de verbinding geweigerd. Waarschijnlijk is het serveradres fout.</string>
+    <string name="live_error_rejected">Het platform heeft de streamsleutel niet geaccepteerd. Misschien is hij fout of verlopen, of mag je account nog niet live gaan.</string>
+    <string name="live_error_network_lost">De verbinding met het platform is weggevallen.</string>
+    <string name="live_error_closed_by_server">Het platform heeft de livestream beëindigd. Misschien is hij daar gestopt, of is dezelfde sleutel ergens anders live.</string>
+    <string name="live_error_missing_key">Voor deze bestemming is geen streamsleutel opgeslagen. Plak hem opnieuw om live te gaan.</string>
+    <string name="live_error_unknown">Er ging iets mis tijdens de livestream.</string>
+
+    <string name="live_error_action_repaste_key">Sleutel opnieuw plakken</string>
+    <string name="live_error_action_edit_server">Serveradres verbeteren</string>
+    <string name="live_error_action_check_network">Verbinding controleren</string>
+    <string name="live_error_action_see_requirements">Voorwaarden bekijken</string>
+    <string name="live_error_action_retry">Opnieuw proberen</string>
+</resources>

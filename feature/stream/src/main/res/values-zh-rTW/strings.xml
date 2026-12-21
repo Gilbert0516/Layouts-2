@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stream_connecting">連線中…</string>
+    <string name="stream_reconnecting">重新連線中（%1$d/%2$d）</string>
+
+    <string name="stream_panel_title">快捷面板</string>
+    <string name="stream_panel_quality">畫質</string>
+    <string name="stream_quality_value">%1$dp · %2$d fps · %3$s</string>
+    <string name="stream_quality_live">%1$d fps · %2$dp</string>
+    <string name="stream_quality_unknown">尚未開始</string>
+    <string name="stream_quality_resolution">解析度</string>
+    <string name="stream_quality_fps">幀率</string>
+    <string name="stream_quality_fps_format">%1$d fps</string>
+    <string name="stream_quality_apply">重新連線套用</string>
+    <string name="stream_quality_apply_note">重新連線期間畫面會停幾秒。</string>
+    <string name="stream_quality_remote_note">遠端連線沒辦法中途切換，下次連線時套用。</string>
+    <string name="stream_quality_more_note">1080p 與 60 fps 是 Pro 功能。編碼、位元率與解碼器請到設定頁調整。</string>
+    <string name="stream_quality_more_note_free">編碼、位元率與解碼器請到設定頁調整。</string>
+    <string name="stream_panel_scaling">畫面比例</string>
+    <string name="stream_scaling_fit">完整顯示</string>
+    <string name="stream_scaling_stretch">拉伸填滿</string>
+    <string name="stream_scaling_crop">放大填滿</string>
+    <string name="stream_panel_layout">版面</string>
+    <string name="stream_layout_auto">自動</string>
+    <string name="stream_layout_overlay">疊加</string>
+    <string name="stream_layout_split">分割</string>
+    <string name="stream_layout_subtitle">「分割」會把畫面和螢幕手柄分開擺，不會互相遮住。「自動」在螢幕直放或摺疊機半開時分割。</string>
+    <string name="stream_pad_preset_compact">精簡</string>
+    <string name="stream_pad_preset_standard">標準</string>
+    <string name="stream_pad_preset_subtitle">「精簡」用更小、更淡的按鍵，少遮一點畫面。「標準」是完整尺寸的手柄。「自訂」用你自己做的佈局。</string>
+    <string name="stream_pad_preset_custom">自訂</string>
+    <string name="stream_pad_preset_custom_empty">還沒有自訂佈局。到「設定 → 手柄佈局」建立一套。</string>
+    <string name="stream_panel_pad">手柄</string>
+    <string name="stream_pad_visible_subtitle">「自動」會在接上實體手柄時隱藏螢幕手柄，「永遠顯示」則兩套同時可用。</string>
+    <string name="stream_pad_auto">自動</string>
+    <string name="stream_pad_always">永遠顯示</string>
+    <string name="stream_pad_hidden">隱藏</string>
+    <string name="stream_pad_alpha">疊層透明度</string>
+    <string name="stream_pad_scrim">畫面遮罩</string>
+    <string name="stream_pad_scrim_subtitle">把畫面壓暗，讓螢幕上的按鍵更清楚。調到 0% 就是關閉。</string>
+    <string name="stream_pad_coexist_hint">偵測到實體手柄。要同時顯示畫面手柄嗎？</string>
+    <string name="stream_pad_coexist_action">兩個都顯示</string>
+    <string name="stream_pad_coexist_dismiss">先不要</string>
+    <string name="stream_panel_actions">操作</string>
+    <string name="stream_screenshot">截圖</string>
+    <string name="stream_screenshot_saved">截圖已存到相簿。</string>
+    <string name="stream_screenshot_failed">無法儲存截圖。</string>
+    <string name="stream_key_frame">修復畫面</string>
+    <string name="stream_key_frame_requested">已向主機要求新的畫面。</string>
+    <string name="stream_switch_controller">切到控制器模式</string>
+    <string name="stream_close_panel">關閉</string>
+    <string name="stream_end_session">結束會話</string>
+    <string name="stream_hold_to_exit">按住退出</string>
+
+    <string name="stream_ok">確定</string>
+    <string name="stream_cancel">取消</string>
+    <string name="stream_back_home">回首頁</string>
+    <string name="stream_open_doctor">連線醫生</string>
+
+    <string name="stream_confirm_end_title">要結束會話嗎？</string>
+    <string name="stream_confirm_end_text">遊戲會繼續在主機上執行。</string>
+
+    <string name="stream_login_pin_title">登入 PIN</string>
+    <string name="stream_login_pin_text">主機要求你為遠端存取設定的 PIN。</string>
+    <string name="stream_login_pin_hint">4 位數 PIN</string>
+    <string name="stream_login_pin_incorrect">這個 PIN 不正確，再試一次。</string>
+
+    <string name="stream_end_stopped_title">會話已結束</string>
+    <string name="stream_end_stopped_body">你已結束會話。</string>
+    <string name="stream_end_in_use_title">主機使用中</string>
+    <string name="stream_end_in_use_body">已有人在從這台主機串流。先結束那個會話再試一次。</string>
+    <string name="stream_end_shutdown_title">主機已關機</string>
+    <string name="stream_end_shutdown_body">主機已關閉。喚醒後再重新開始。</string>
+    <string name="stream_end_version_title">需要更新 app</string>
+    <string name="stream_end_version_body">主機系統已更新，請等待支援它的 app 更新。</string>
+    <string name="stream_end_unreachable_title">無法連上主機</string>
+    <string name="stream_end_unreachable_body">確認手機和主機在同一個 Wi-Fi，且主機已開啟 Remote Play。</string>
+    <string name="stream_end_unreachable_remote_body">主機的資料通道沒有打通。若開著 VPN 或代理 App，請把 Relaypad 加入它的繞過名單；也可以到連線醫生檢查主機的網路。</string>
+    <string name="stream_end_vpn_hint">這次連線時開著 VPN。若是 VPN 或代理 App，請把 Relaypad 加入它的繞過名單後再試。</string>
+    <string name="stream_end_setup_failed_title">主機沒有開始會話</string>
+    <string name="stream_end_setup_failed_body">已經連上主機，但主機在會話啟動途中停了下來。請稍等一下再試一次。如果一直發生，請點「分享診斷記錄」傳給我們。</string>
+    <string name="stream_share_diagnostics">分享診斷記錄</string>
+    <string name="stream_end_disconnected_title">連線中斷</string>
+    <string name="stream_end_disconnected_body">主機斷開了連線，通常是 Wi-Fi 訊號太弱。</string>
+    <string name="stream_end_unknown_title">會話已結束</string>
+    <string name="stream_end_unknown_body">會話因不明原因結束。</string>
+    <string name="stream_end_regist_title">主機拒絕連線</string>
+    <string name="stream_end_regist_body">主機沒辦法用你的帳號登入。確認主機已登入帳號、已開啟遠端遊玩，而且 App 用的是同一個帳號。</string>
+    <string name="stream_end_remote_play_off_title">主機沒開遠端遊玩</string>
+    <string name="stream_end_remote_play_off_body">主機是開著的，但不接受遠端遊玩連線。請到主機的「設定 → 系統 → 遠端遊玩」打開「啟用遠端遊玩」，再試一次。</string>
+    <string name="stream_end_not_found_title">主機未儲存</string>
+    <string name="stream_end_not_found_body">這台主機已不在你的清單中，重新新增後才能串流。</string>
+    <string name="stream_end_repair_title">需要重新配對</string>
+    <string name="stream_end_repair_body">這台主機儲存的金鑰無法讀取，請重新配對。</string>
+    <string name="stream_end_no_address_title">沒有儲存位址</string>
+    <string name="stream_end_no_address_body">先在網路上找到主機，再開始串流。</string>
+
+    <string name="stream_share">分享</string>
+    <string name="stream_usb_pad_title">USB 連接的手柄</string>
+    <string name="stream_usb_pad_permission">允許 USB 存取，才能使用自適應扳機與觸覺回饋</string>
+    <string name="stream_usb_pad_grant">允許</string>
+    <string name="stream_usb_pad_busy_title">USB 存取被封鎖</string>
+    <string name="stream_usb_pad_busy_body">這支手機上有其他驅動程式佔用了手柄，無法送出效果。請改用藍牙連接。</string>
+
+    <string name="stream_minimal_mode">精簡模式</string>
+    <string name="stream_minimal_mode_subtitle">隱藏畫面按鍵，只留下畫面</string>
+
+    <string name="stream_perf_overlay">效能疊層</string>
+    <string name="stream_perf_overlay_subtitle">在畫面上即時顯示視訊與網路數值</string>
+    <string name="stream_perf_style_compact">精簡</string>
+    <string name="stream_perf_style_detailed">詳細</string>
+    <string name="stream_stats_video">視訊</string>
+    <string name="stream_stats_fps">影格</string>
+    <string name="stream_stats_bitrate">位元率</string>
+    <string name="stream_stats_rtt">往返時間</string>
+    <string name="stream_stats_loss">封包遺失</string>
+    <string name="stream_stats_decode">解碼</string>
+    <string name="stream_stats_render">渲染</string>
+    <string name="stream_stats_total">總計 ≈ 往返 + 解碼 + 渲染</string>
+    <string name="stream_stats_latency_short">延遲</string>
+    <string name="stream_stats_loss_short">丟包</string>
+
+    <string name="stream_notice_hevc_unavailable">這台裝置無法解碼 HEVC，已改用 H.264 串流。</string>
+    <string name="stream_notice_hdr_unavailable">這台裝置或螢幕不支援 HDR，已改用 SDR 串流。</string>
+    <string name="stream_notice_codec_ps4_h264">PS4 只能用 H.264 串流，這台主機已關閉 HEVC。</string>
+    <string name="stream_notice_fsr_unavailable">這台裝置跑不了 FSR，畫面改為直出。</string>
+    <string name="stream_notice_mic_denied">沒有麥克風權限。</string>
+    <string name="stream_notice_mic_failed">無法啟動麥克風。</string>
+    <string name="stream_notice_mic_not_connected">請先連上主機。</string>
+    <string name="stream_cant_display">主機目前顯示的內容不能串流，離開那個畫面後就會恢復。</string>
+
+    <string name="stream_remote_title">遠端連線</string>
+    <string name="stream_remote_back">返回</string>
+    <string name="stream_remote_cancel">取消</string>
+    <string name="stream_remote_retry">再試一次</string>
+    <string name="stream_remote_open_doctor">開啟連線醫生</string>
+    <string name="stream_remote_failed_section">連不上</string>
+    <string name="stream_remote_retrying">第一次沒有打通，正在用更廣的埠猜測重試。</string>
+    <string name="stream_remote_step_token">登入你的帳號</string>
+    <string name="stream_remote_step_session">建立遠端會話</string>
+    <string name="stream_remote_step_addresses">交換網路位址</string>
+    <string name="stream_remote_step_direct">建立直連</string>
+    <string name="stream_remote_fail_no_account">請先新增帳號。用 App 內登入或用瀏覽器登入都可以；Online ID 查詢不行。</string>
+    <string name="stream_remote_fail_needs_relogin">這個帳號的登入已過期，或是遠端連線功能出現之前登入的。請重新登入一次再試。</string>
+    <string name="stream_remote_fail_needs_match">這台主機還沒對應到帳號上的主機。到「帳號上的主機」指定一次就好。</string>
+    <string name="stream_remote_fail_needs_pairing">這支手機上沒有這台主機的配對金鑰。請先在家裡配對一次。</string>
+    <string name="stream_remote_fail_host_remote_off">主機自己關掉了遠端遊玩。請到主機的「設定 → 系統 → 遠端遊玩 → 啟用遠端遊玩」開啟。</string>
+    <string name="stream_remote_fail_check_remote_play">也確認一下主機的遠端遊玩還開著：「設定 → 系統 → 遠端遊玩 → 啟用遠端遊玩」。</string>
+    <string name="stream_remote_fail_psn">帳號服務沒有回應。確認網路後稍後再試一次。所在地區連不上 PlayStation Network 時，可到「設定 → PSN 連線代理」讓 PSN 連線走手機上的代理 App。</string>
+    <string name="stream_remote_fail_host_offline">主機沒有回應。確認主機已開機或處於待機，並在電源設定裡開啟「保持連線至網際網路」與「允許透過網路開啟主機」。</string>
+    <string name="stream_remote_fail_nat_symmetric">目前的網路不允許直接連線。換一個網路、在設定裡開啟埠猜測，或改用能把你和主機放在同一個網路的 VPN。</string>
+    <string name="stream_remote_fail_cgnat">你的網路商讓多個用戶共用同一個公網位址，主機無法直接找到你。手動埠轉發在這種情況下沒有用，請換網路或改用 VPN。</string>
+    <string name="stream_remote_fail_signaling_timeout">主機收到通知了，但它的回覆經 PSN 傳回來太慢。請再試一次；所在地區 PSN 不穩的話，到「設定 → PSN 連線代理」設定代理。也確認主機電源設定裡的「保持連線至網際網路」有開。</string>
+    <string name="stream_remote_fail_host_network_strict">手機這邊沒問題，但主機那邊的網路有多層 NAT（數據機沒設橋接，或電信商用了 CGNAT），很難直接打通。可以把數據機改成橋接、在路由器開 UPnP、向電信商申請公網 IP，或改用家用 VPN（例如 Tailscale）。</string>
+    <string name="stream_remote_fail_vpn_blocking">手機上開著 VPN 或代理 App，遊戲串流被它攔住了。請把 Relaypad 加入它的繞過名單（分應用代理），再到「設定 → PSN 連線代理」填入它的本機埠，例如 127.0.0.1:7890。</string>
+    <string name="stream_remote_fail_punch">無法直接連到主機。通常是網路擋住了：換一個網路，或改用能把你和主機放在同一個網路的 VPN。</string>
+    <string name="stream_remote_fail_cancelled">已取消。</string>
+    <string name="stream_remote_fail_unknown">連不上。跑一次連線醫生可以看出是網路哪一段的問題。</string>
+    <string name="stream_remote_fail_disabled">遠端連線暫時停用，請更新 App 或稍後再試。</string>
+    <string name="stream_remote_open_accounts">前往帳號</string>
+    <string name="stream_remote_open_match">前往帳號上的主機</string>
+    <string name="stream_remote_open_pairing">前往配對</string>
+    <string name="stream_remote_open_psn_proxy">PSN 連線代理設定</string>
+
+    <!-- 外接顯示（13）：手機接電視，畫面過去、手柄留下 -->
+    <string name="stream_external_stage_title">畫面在電視上</string>
+    <string name="stream_external_stage_body">這面螢幕就是你的手柄。拔掉線或停止投影，畫面就會回到這裡。</string>
+    <string name="stream_external_locked">偵測到外接螢幕。Pro 可以只把遊戲畫面送過去，手柄留在手機這一面。</string>
+    <string name="stream_external_locked_action">解鎖</string>
+    <string name="stream_external_hint_title">記得把電視切到遊戲模式</string>
+    <string name="stream_external_hint_body">多數電視在一般影像模式下會多出 60 到 120 毫秒延遲，切到遊戲模式只剩 10 到 30 毫秒，這是你能做的改動裡影響最大的一項。接線也比無線投影快，無線投影會再多出 100 毫秒以上。</string>
+    <string name="stream_external_hint_dismiss">知道了</string>
+
+    <!-- 直播助手（docs/28 §4.1、§7.2）：QuickPanel 入口、HDR 提示、返回確認多的一句 -->
+    <string name="stream_live_entry">開播</string>
+    <string name="stream_live_entry_subtitle">把這場遊戲直播到你的頻道</string>
+    <string name="stream_live_entry_active">直播中。點一下開啟直播控制。</string>
+    <string name="stream_live_hdr_notice">HDR 開著，直播畫面的顏色可能會偏淡。想要顏色正確，到設定關掉 HDR 再重新連線。</string>
+    <string name="stream_confirm_end_live">你正在直播，離開這個畫面就會收播。</string>
+</resources>

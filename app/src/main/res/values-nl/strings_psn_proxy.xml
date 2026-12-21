@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Instellingen → Netwerk → PSN-verbindingsproxy. -->
+<resources>
+    <string name="settings_row_psn_proxy">PSN-verbindingsproxy</string>
+    <string name="settings_row_psn_proxy_subtitle">Alleen nodig waar PlayStation Network moeilijk bereikbaar is</string>
+    <string name="settings_psn_proxy_value_auto">Automatisch</string>
+    <string name="settings_psn_proxy_value_off">Uit</string>
+
+    <string name="settings_psn_proxy_dialog_body">Kun je PlayStation Network niet bereiken waar je bent, stuur het PSN-verkeer dan via de proxy-app op je telefoon (bijvoorbeeld de lokale poort van Clash). Het streamen van de game zelf blijft rechtstreeks verbinden.</string>
+    <string name="settings_psn_proxy_vpn_tip">Draait je proxy-app in VPN-modus, voeg Relaypad dan toe aan de uitzonderingslijst ervan.</string>
+
+    <string name="settings_psn_proxy_mode_auto">Automatisch (aanbevolen)</string>
+    <string name="settings_psn_proxy_mode_auto_subtitle">Gebruikt de proxy die je systeem of VPN-app deelt, en verbindt anders rechtstreeks</string>
+    <string name="settings_psn_proxy_mode_off">Uit</string>
+    <string name="settings_psn_proxy_mode_off_subtitle">Altijd rechtstreeks verbinden met PlayStation Network</string>
+    <string name="settings_psn_proxy_mode_manual">Handmatig</string>
+    <string name="settings_psn_proxy_mode_manual_subtitle">De lokale poort van je proxy-app gebruiken</string>
+
+    <string name="settings_psn_proxy_type">Type</string>
+    <string name="settings_psn_proxy_host">Host</string>
+    <string name="settings_psn_proxy_port">Poort</string>
+    <string name="settings_psn_proxy_host_error">Vul een host in.</string>
+    <string name="settings_psn_proxy_port_error">Gebruik een poort van 1 tot 65535.</string>
+
+    <string name="settings_psn_proxy_detect">Lokale proxy zoeken</string>
+    <string name="settings_psn_proxy_detecting">Zoeken…</string>
+    <string name="settings_psn_proxy_detect_found">%1$s gevonden</string>
+    <string name="settings_psn_proxy_detect_none">Geen proxy-app gevonden op de gebruikelijke poorten. Controleer of hij draait, of vul de poort zelf in.</string>
+
+    <string name="settings_psn_proxy_test">Verbinding testen</string>
+    <string name="settings_psn_proxy_testing">Testen…</string>
+    <string name="settings_psn_proxy_test_ok">Bereikbaar · %1$d ms</string>
+    <string name="settings_psn_proxy_test_slow">Traag · %1$d ms</string>
+    <string name="settings_psn_proxy_test_fail">PlayStation Network niet bereikbaar</string>
+
+    <string name="settings_psn_proxy_save">Opslaan</string>
+    <string name="settings_psn_proxy_cancel">Annuleren</string>
+</resources>

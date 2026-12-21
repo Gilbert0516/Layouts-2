@@ -1,0 +1,303 @@
+package com.dylan.remotepad.core.input.layout
+
+import com.dylan.remotepad.core.session.ControllerButton
+import kotlinx.serialization.Serializable
+import kotlin.math.min
+
+/** 佈局方向；直橫向各自獨立一份（01 §4.2）。 */
+@Serializable
+enum class PadOrientation { LANDSCAPE, PORTRAIT }
+
+/** 搖桿模式。 */
+@Serializable
+enum class StickMode {
+    /** 原點固定在控件中心。 */
+    FIXED,
+
+    /** 原點取第一次落點，手指拉出半徑後原點跟著移動。 */
+    FOLLOW,
+}
+
+/**
+ * [PadControlKind.STICK_DPAD_TOGGLE] 這一刻是搖桿還是十字鍵（15 §2.5）。
+ *
+ * 存在 [PadControlParams.toggleMode]，所以切換過的狀態會跟著佈局一起存檔與匯出。
+ */
+@Serializable
+enum class StickDpadMode {
+    STICK,
+    DPAD,
+    ;
+
+    fun toggled(): StickDpadMode = if (this == STICK) DPAD else STICK
+}
+
+/** [PadControlKind.STICK_DPAD_TOGGLE] 在搖桿模式時驅動哪一根搖桿。 */
+@Serializable
+enum class PadStickSide { LEFT, RIGHT }
+
+/** 控件種類。一個 kind 對應一個可繪製、可命中的元件。 */
+@Serializable
+enum class PadControlKind {
+    FACE_CROSS,
+    FACE_MOON,
+    FACE_BOX,
+    FACE_PYRAMID,
+
+    /** 單一十字控件，內部依角度判 8 向。 */
+    DPAD,
+
+    L1,
+    R1,
+
+    /** 類比扳機，按住即滿值。 */
+    L2,
+
+    /** 類比扳機，按住即滿值。 */
+    R2,
+
+    L3,
+    R3,
+    OPTIONS,
+    SHARE,
+    PS,
+
+    /** 麥克風靜音鍵；協定沒有對應位元，只回報按壓給上層處理。 */
+    MIC,
+
+    STICK_LEFT,
+    STICK_RIGHT,
+
+    /** 矩形觸控區：單指滑動、雙指、點擊。 */
+    TOUCHPAD,
+
+    /**
+     * 搖桿／十字鍵合體控件（15 §2.5）：同一個圓裡兩種模式，下緣一顆膠囊點了切換。
+     *
+     * 模式與驅動哪一根搖桿存在 [PadControlParams.toggleMode] 與 [PadControlParams.toggleSide]。
+     * 一個控件而不是兩個疊著隱藏：串流用的 Compact 佈局要把左右兩塊拇指區壓到最小，
+     * 兩個控件會把命中框互相擠掉，而使用者要的其實是「這一塊現在是什麼」。
+     */
+    STICK_DPAD_TOGGLE,
+    ;
+
+    /** 對應的按鍵位元；沒有直接對應的回 0。 */
+    val buttonMask: Int
+        get() = when (this) {
+            FACE_CROSS -> ControllerButton.CROSS
+            FACE_MOON -> ControllerButton.MOON
+            FACE_BOX -> ControllerButton.BOX
+            FACE_PYRAMID -> ControllerButton.PYRAMID
+            L1 -> ControllerButton.L1
+            R1 -> ControllerButton.R1
+            L3 -> ControllerButton.L3
+            R3 -> ControllerButton.R3
+            OPTIONS -> ControllerButton.OPTIONS
+            SHARE -> ControllerButton.SHARE
+            PS -> ControllerButton.PS
+            else -> 0
+        }
+
+    /** 命中判定用圓形（true）或矩形（false）。 */
+    val isRound: Boolean
+        get() = when (this) {
+            DPAD, L1, R1, L2, R2, TOUCHPAD -> false
+            else -> true
+        }
+
+    val isStick: Boolean get() = this == STICK_LEFT || this == STICK_RIGHT
+
+    val isAnalogTrigger: Boolean get() = this == L2 || this == R2
+
+    /** 命中框寬 ÷ size 的預設值（params 沒填時用）。 */
+    val defaultWidthRatio: Float get() = 1f
+
+    /** 命中框高 ÷ size 的預設值（05 §6：肩鍵 96 × 34）。 */
+    val defaultHeightRatio: Float
+        get() = when (this) {
+            L1, R1, L2, R2 -> 0.36f
+            TOUCHPAD -> 0.5f
+            else -> 1f
+        }
+}
+
+/**
+ * 控件的可調參數。全部有預設值，舊檔缺欄位時自動補上。
+ *
+ * [widthRatio] / [heightRatio] 為 0 代表沿用 [PadControlKind] 的預設比例。
+ */
+@Serializable
+data class PadControlParams(
+    /** 搖桿模式。 */
+    val stickMode: StickMode = StickMode.FIXED,
+
+    /** 搖桿死區，0..0.5。 */
+    val deadZone: Float = 0.15f,
+
+    /** 搖桿靈敏度，0.5..2。 */
+    val sensitivity: Float = 1f,
+
+    /** 命中框寬 ÷ size；0 表示用 kind 預設。 */
+    val widthRatio: Float = 0f,
+
+    /** 命中框高 ÷ size；0 表示用 kind 預設。 */
+    val heightRatio: Float = 0f,
+
+    /** 十字鍵中心不觸發的半徑比例，0..0.6。 */
+    val centerDeadZone: Float = 0.25f,
+
+    /** 類比扳機是否依按壓位置給壓力值；關閉時按住即滿值。 */
+    val pressure: Boolean = false,
+
+    /** 壓力對應開啟時的起始值（控件上緣），0.1..1。 */
+    val pressureBase: Float = 0.35f,
+
+    /**
+     * [PadControlKind.STICK_DPAD_TOGGLE] 目前的模式（15 §2.5）。
+     *
+     * 有預設值，所以舊檔沒有這個欄位時自動是搖桿模式；其他 kind 不理會它。
+     */
+    val toggleMode: StickDpadMode = StickDpadMode.STICK,
+
+    /** [PadControlKind.STICK_DPAD_TOGGLE] 在搖桿模式驅動左或右搖桿。 */
+    val toggleSide: PadStickSide = PadStickSide.LEFT,
+) {
+    /** 夾到合法範圍；解析外部 JSON 後一律走一次。 */
+    fun sanitized(): PadControlParams = copy(
+        deadZone = deadZone.coerceIn(0f, 0.5f),
+        sensitivity = sensitivity.coerceIn(0.5f, 2f),
+        widthRatio = widthRatio.coerceIn(0f, 8f),
+        heightRatio = heightRatio.coerceIn(0f, 8f),
+        centerDeadZone = centerDeadZone.coerceIn(0f, 0.6f),
+        pressureBase = pressureBase.coerceIn(0.1f, 1f),
+    )
+}
+
+/**
+ * 一個控件的規格。
+ *
+ * 座標與尺寸都是比例：[centerX] 對畫布寬、[centerY] 對畫布高、[size] 對短邊，
+ * 這樣同一套算法可以直接套到橫向與直向，而兩個方向又各自存一份佈局。
+ */
+@Serializable
+data class PadControlSpec(
+    val kind: PadControlKind,
+    val centerX: Float,
+    val centerY: Float,
+    val size: Float,
+    val opacity: Float = 1f,
+    val visible: Boolean = true,
+    val params: PadControlParams = PadControlParams(),
+) {
+    fun sanitized(): PadControlSpec = copy(
+        centerX = centerX.coerceIn(0f, 1f),
+        centerY = centerY.coerceIn(0f, 1f),
+        size = size.coerceIn(MIN_SIZE, MAX_SIZE),
+        opacity = opacity.coerceIn(MIN_OPACITY, 1f),
+        params = params.sanitized(),
+    )
+
+    companion object {
+        const val MIN_SIZE: Float = 0.02f
+        const val MAX_SIZE: Float = 1f
+        const val MIN_OPACITY: Float = 0.05f
+    }
+}
+
+/** 一套佈局。[version] 不符時 [PadLayoutJson.decode] 會失敗。 */
+@Serializable
+data class PadLayout(
+    val id: String,
+    val name: String,
+    val orientation: PadOrientation,
+    val controls: List<PadControlSpec>,
+    val version: Int = CURRENT_VERSION,
+) {
+    fun sanitized(): PadLayout = copy(controls = controls.map(PadControlSpec::sanitized))
+
+    /** 只留看得見的控件；命中判定用。 */
+    val activeControls: List<PadControlSpec> get() = controls.filter { it.visible }
+
+    companion object {
+        const val CURRENT_VERSION: Int = 1
+    }
+}
+
+/** 控件在畫布上的實際盒子（像素）。 */
+data class PadControlBox(
+    val centerX: Float,
+    val centerY: Float,
+    val halfWidth: Float,
+    val halfHeight: Float,
+) {
+    val left: Float get() = centerX - halfWidth
+    val top: Float get() = centerY - halfHeight
+    val right: Float get() = centerX + halfWidth
+    val bottom: Float get() = centerY + halfHeight
+    val width: Float get() = halfWidth * 2f
+    val height: Float get() = halfHeight * 2f
+
+    /** 圓形近似用的內切半徑。 */
+    val inscribedRadius: Float get() = min(halfWidth, halfHeight)
+}
+
+/** 把比例換算成畫布上的像素盒子。 */
+fun PadControlSpec.boxIn(width: Float, height: Float): PadControlBox {
+    val shortSide = min(width, height)
+    val wr = if (params.widthRatio > 0f) params.widthRatio else kind.defaultWidthRatio
+    val hr = if (params.heightRatio > 0f) params.heightRatio else kind.defaultHeightRatio
+    return PadControlBox(
+        centerX = centerX * width,
+        centerY = centerY * height,
+        halfWidth = size * shortSide * wr / 2f,
+        halfHeight = size * shortSide * hr / 2f,
+    )
+}
+
+/**
+ * 搖桿／十字鍵切換膠囊的幾何（15 §2.5）。
+ *
+ * 膠囊畫在控件盒子**內側**的下緣，不另外撐大命中框：撐大的話 Compact 佈局裡
+ * 搖桿下方那一圈會吃掉面鍵與底部功能鍵的空間，而編輯器的拖曳邊界也會跟著不準。
+ */
+object TogglePill {
+    /** 膠囊寬 ÷ 控件盒寬。 */
+    const val WIDTH_RATIO: Float = 0.58f
+
+    /** 膠囊高 ÷ 控件盒高。 */
+    const val HEIGHT_RATIO: Float = 0.20f
+
+    /** 膠囊底邊離控件盒底邊的距離 ÷ 控件盒高。 */
+    const val BOTTOM_INSET_RATIO: Float = 0.03f
+}
+
+/** 切換膠囊在畫布上的盒子；不是合體控件時回 null。 */
+fun PadControlSpec.togglePillIn(width: Float, height: Float): PadControlBox? {
+    if (kind != PadControlKind.STICK_DPAD_TOGGLE) return null
+    val box = boxIn(width, height)
+    if (box.halfWidth <= 0f || box.halfHeight <= 0f) return null
+    val halfW = box.halfWidth * TogglePill.WIDTH_RATIO
+    val halfH = box.halfHeight * TogglePill.HEIGHT_RATIO
+    val bottom = box.bottom - box.height * TogglePill.BOTTOM_INSET_RATIO
+    return PadControlBox(
+        centerX = box.centerX,
+        centerY = bottom - halfH,
+        halfWidth = halfW,
+        halfHeight = halfH,
+    )
+}
+
+/** 這個點是不是落在切換膠囊上（引擎用來把落點判成「切模式」而不是「推搖桿」）。 */
+fun PadControlSpec.togglePillContains(x: Float, y: Float, width: Float, height: Float): Boolean {
+    val pill = togglePillIn(width, height) ?: return false
+    return x in pill.left..pill.right && y in pill.top..pill.bottom
+}
+
+/** 命中判定：圓形控件用橢圓、其餘用矩形。 */
+fun PadControlSpec.containsPoint(x: Float, y: Float, width: Float, height: Float): Boolean {
+    val box = boxIn(width, height)
+    if (box.halfWidth <= 0f || box.halfHeight <= 0f) return false
+    val dx = (x - box.centerX) / box.halfWidth
+    val dy = (y - box.centerY) / box.halfHeight
+    return if (kind.isRound) dx * dx + dy * dy <= 1f else dx in -1f..1f && dy in -1f..1f
+}

@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 主機管理頁、主機詳情頁與帳號頁（01 §4.6、05 §9）。共用字串在 strings.xml。 -->
+
+    <!-- 主機管理清單 -->
+    <string name="hosts_manage_title">Consoles</string>
+    <string name="hosts_manage_back">Back</string>
+    <string name="hosts_manage_unit">UNIT %1$02d</string>
+    <string name="hosts_manage_status_ready">Ready</string>
+    <string name="hosts_manage_status_rest">Rest mode</string>
+    <string name="hosts_manage_status_offline">Not on this network</string>
+    <string name="hosts_manage_wake">Wake</string>
+    <string name="hosts_manage_dismiss">Dismiss</string>
+    <string name="hosts_manage_running_now">Playing: %1$s</string>
+    <string name="hosts_manage_last_connected_at">Last connected %1$s</string>
+    <string name="hosts_manage_never_connected">Never connected</string>
+    <string name="hosts_manage_empty_title">No console yet</string>
+    <string name="hosts_manage_empty_desc">Set up a console once and it stays on this list.</string>
+    <string name="hosts_manage_empty_action">Set up a console</string>
+    <string name="hosts_manage_add_another">Add another console</string>
+    <string name="hosts_manage_wake_no_address">No address for this console yet. Scan for it first.</string>
+
+    <!-- 主機詳情 -->
+    <string name="hosts_manage_detail_untitled">Console</string>
+    <string name="hosts_manage_section_console">Console</string>
+    <string name="hosts_manage_section_account">Account</string>
+    <string name="hosts_manage_section_actions">Actions</string>
+    <string name="hosts_manage_row_name">Name</string>
+    <string name="hosts_manage_row_generation">Generation</string>
+    <string name="hosts_manage_row_system">System version</string>
+    <string name="hosts_manage_row_address">Address</string>
+    <string name="hosts_manage_row_paired">Paired</string>
+    <string name="hosts_manage_row_last_connected">Last connected</string>
+    <string name="hosts_manage_generation_4">4th gen</string>
+    <string name="hosts_manage_generation_5">5th gen</string>
+    <string name="hosts_manage_value_unknown">Unknown</string>
+    <string name="hosts_manage_value_never">Never</string>
+    <string name="hosts_manage_cancel">Cancel</string>
+    <string name="hosts_manage_rename_title">Rename console</string>
+    <string name="hosts_manage_rename_desc">This name is only used inside this app.</string>
+    <string name="hosts_manage_rename_label">Name</string>
+    <string name="hosts_manage_rename_confirm">Save</string>
+    <string name="hosts_manage_account_none">None</string>
+    <string name="hosts_manage_account_title">Console account</string>
+    <string name="hosts_manage_account_desc">Pick the account this console is paired with.</string>
+    <string name="hosts_manage_account_empty">Add an account in Settings → Accounts</string>
+    <string name="hosts_manage_account_done">Done</string>
+    <string name="hosts_manage_repair">Pair again</string>
+    <string name="hosts_manage_repair_notice">Pairing keys are missing after a restore. Pair again.</string>
+    <string name="hosts_manage_forget">Forget this console</string>
+    <string name="hosts_manage_forget_title">Forget this console?</string>
+    <string name="hosts_manage_forget_desc">You will need to pair again before the next session.</string>
+    <string name="hosts_manage_forget_confirm">Forget</string>
+
+    <!-- 帳號頁 -->
+    <string name="hosts_accounts_title">Accounts</string>
+    <string name="hosts_accounts_back">Back</string>
+    <string name="hosts_accounts_empty_title">No account yet</string>
+    <string name="hosts_accounts_empty_desc">An account is needed to pair a console, and to connect from outside your home network.</string>
+    <string name="hosts_accounts_add">Add account</string>
+    <string name="hosts_accounts_cancel">Cancel</string>
+    <string name="hosts_accounts_signed_in">Signed in</string>
+    <string name="hosts_accounts_online_id_only">Online ID only</string>
+    <string name="hosts_accounts_expired">%1$s · Sign-in expired</string>
+    <string name="hosts_accounts_needs_relogin">%1$s · Sign in again for remote connection</string>
+    <string name="hosts_accounts_remove">Remove</string>
+    <string name="hosts_accounts_remove_title">Remove this account?</string>
+    <string name="hosts_accounts_remove_desc">Consoles linked to it keep working locally, but will have no account until you pick a new one.</string>
+    <string name="hosts_accounts_remove_confirm">Remove</string>
+    <string name="hosts_accounts_account_id_label" translatable="false">Account ID</string>
+    <string name="hosts_accounts_account_id_copy">Copy</string>
+    <string name="hosts_accounts_account_id_copied">Account ID copied</string>
+
+    <!-- 主機對應（07 §3.5）：線上服務只給暱稱，本地主鍵是探索回來的 host id，兩邊要對一次 -->
+    <string name="hosts_psn_match_title">Consoles on your account</string>
+    <string name="hosts_psn_match_back">Back</string>
+    <string name="hosts_psn_match_subtitle">Pick which console on your account is the one already paired on this phone. The match is remembered, so renaming a console or pairing a second one later does not break it.</string>
+    <!-- 複數：英文的 1 台與 n 台字尾不同，串成同一句就會出現「Matched 3 console」（10 §3 P2-7） -->
+    <plurals name="hosts_psn_match_auto">
+        <item quantity="one">Matched %1$d console by name automatically.</item>
+        <item quantity="other">Matched %1$d consoles by name automatically.</item>
+    </plurals>
+    <string name="hosts_psn_match_unbound">Not matched yet · tap to choose</string>
+    <string name="hosts_psn_match_bound">Matched to %1$s</string>
+    <string name="hosts_psn_match_disabled">Remote play is switched off on this console itself, so connecting will fail until it is turned on there.</string>
+    <string name="hosts_psn_match_pick_title">Which paired console is this?</string>
+    <string name="hosts_psn_match_pick_desc">Choose the console on this phone that corresponds to it. Remote connection needs the console to have been paired here at least once.</string>
+    <string name="hosts_psn_match_pick_empty">No console has been paired on this phone yet. Pair one first, from the home screen.</string>
+    <string name="hosts_psn_match_current">Current</string>
+    <string name="hosts_psn_match_choose">Choose</string>
+    <string name="hosts_psn_match_unbind">Clear this match</string>
+    <string name="hosts_psn_match_cancel">Cancel</string>
+    <string name="hosts_psn_match_none_title">No console found</string>
+    <string name="hosts_psn_match_none_desc">This account has no console that can be used for remote play. Check that remote play is switched on for the console.</string>
+    <string name="hosts_psn_match_needs_relogin">Sign in to your account again to use it for remote connection.</string>
+    <string name="hosts_psn_match_no_account">Add an account first. Signing in inside the app or with your browser both work; the Online ID lookup does not, because remote connection needs a full sign-in.</string>
+</resources>

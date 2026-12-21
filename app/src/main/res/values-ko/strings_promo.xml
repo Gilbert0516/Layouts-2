@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  유입 설문（한국어）。translatable="false" 인 제품명 key 는 이 파일에 없음。
+  Relaypad, Gamepad Pro, JoyLink, PS5, PS4, PC, Mac, Android TV, Bluetooth 는 번역하지 않음（04 §5.1）。
+-->
+<resources>
+
+    <!-- 머리말 -->
+    <string name="promo_welcome_title">시작하기 전에</string>
+    <string name="promo_welcome_subtitle">한 가지만 물어볼게요</string>
+    <string name="promo_welcome_body">Relaypad는 내가 가진 PS5나 PS4에 연결하는 앱이에요. 지금 가지고 있는 게 뭔가요?</string>
+    <string name="promo_welcome_section">하나 고르기</string>
+
+    <!-- 선택지 1 -->
+    <string name="promo_option_console_title">PS5나 PS4 콘솔이 있어요</string>
+    <string name="promo_option_console_body">콘솔이 집에 있고 전원을 켤 수 있어요. 이 휴대폰으로 스트리밍하거나, 휴대폰을 컨트롤러로 쓸 수 있어요.</string>
+    <string name="promo_option_console_action">계속</string>
+
+    <!-- 선택지 2 -->
+    <string name="promo_option_gamepad_title">컨트롤러만 있고 콘솔은 없어요</string>
+    <string name="promo_option_gamepad_body">Gamepad Pro는 이미 가지고 있는 컨트롤러를 터치에 연결해 줘요. 실제 버튼과 스틱, 트리거로 어떤 Android 게임이든 즐길 수 있고 root도 필요 없어요.</string>
+
+    <!-- 선택지 3 -->
+    <string name="promo_option_joylink_title">둘 다 없어요</string>
+    <string name="promo_option_joylink_body">JoyLink는 이 휴대폰을 PC, Mac, Android TV용 Bluetooth 컨트롤러이자 터치패드, TV 리모컨으로 만들어 줘요. 따로 장비를 살 필요도 없고요.</string>
+
+    <!-- 유입 버튼 -->
+    <string name="promo_action_get">%1$s 받기</string>
+    <string name="promo_action_open">%1$s 열기</string>
+    <string name="promo_from_developer">Relaypad와 같은 개발자가 만들었어요.</string>
+    <string name="promo_skip">지금은 건너뛰기</string>
+
+    <!-- 首頁空狀態的「我沒有主機」面板（27 B1） -->
+    <string name="promo_no_console_action">콘솔이 없어요</string>
+    <string name="promo_no_console_title">콘솔이 없어도 쓸 수 있는 앱</string>
+    <string name="promo_no_console_body">Relaypad는 PS5나 PS4에서만 쓸 수 있어요.</string>
+</resources>

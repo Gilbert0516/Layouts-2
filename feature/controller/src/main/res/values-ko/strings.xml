@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 컨트롤러 화면 -->
+    <string name="controller_title">컨트롤러</string>
+    <string name="controller_menu">메뉴</string>
+    <string name="controller_hold_to_exit">길게 눌러 종료</string>
+    <string name="controller_hud_battery">배터리 %1$d%%</string>
+    <string name="controller_close_menu">닫기</string>
+    <string name="controller_exit">종료</string>
+    <string name="controller_open_doctor">연결 진단</string>
+    <string name="controller_ok">확인</string>
+    <string name="controller_cancel">취소</string>
+    <string name="controller_retry">다시 시도</string>
+    <string name="controller_unlock">잠금 해제</string>
+
+    <string name="controller_phase_loading">불러오는 중</string>
+    <string name="controller_phase_connecting">연결 중</string>
+    <string name="controller_phase_waking">%1$d번째 깨우기</string>
+    <string name="controller_phase_connected">연결됨</string>
+    <string name="controller_phase_ended">종료됨</string>
+    <string name="controller_phase_failed">실패</string>
+
+    <string name="controller_section_layout">레이아웃</string>
+    <string name="controller_remote_layout">리모컨 레이아웃</string>
+    <string name="controller_remote_layout_subtitle">미디어 앱용 큰 버튼</string>
+    <string name="controller_layout_current">현재</string>
+    <string name="controller_layout_remote_note">리모컨 레이아웃을 사용 중입니다. 끄면 다른 레이아웃을 선택할 수 있습니다.</string>
+    <string name="controller_edit_layout">레이아웃 편집</string>
+
+    <string name="controller_section_input">입력</string>
+    <string name="controller_gyro">모션 센서</string>
+    <string name="controller_gyro_subtitle">자이로스코프와 가속도계를 전송해요</string>
+    <string name="controller_haptics">버튼 진동</string>
+    <string name="controller_mic">마이크</string>
+    <string name="controller_mic_muted">음소거</string>
+    <string name="controller_mic_live">사용 중</string>
+
+    <string name="controller_section_actions">동작</string>
+    <string name="controller_wake">콘솔 깨우기</string>
+    <string name="controller_sleep">콘솔 대기 모드로</string>
+    <string name="controller_home">콘솔 홈</string>
+    <string name="controller_lock">화면 잠금</string>
+    <string name="controller_lock_subtitle">잠금을 풀 때까지 터치를 무시해요</string>
+    <string name="controller_switch_stream">스트리밍으로 전환</string>
+
+    <string name="controller_notice_wake_sent">깨우기 신호를 보냈어요. 콘솔이 켜질 때까지 몇 초 기다려 주세요.</string>
+    <string name="controller_notice_wake_failed">깨우기 신호를 보내지 못했어요.</string>
+    <string name="controller_notice_sleep_sent">대기 모드 전환을 요청했어요.</string>
+
+    <string name="controller_login_pin_title">로그인 PIN</string>
+    <string name="controller_login_pin_hint">콘솔 화면에 표시된 PIN을 입력하세요</string>
+    <string name="controller_login_pin_incorrect">PIN이 올바르지 않아요. 다시 시도해 주세요.</string>
+
+    <string name="controller_ended_title">세션이 종료됐어요</string>
+    <string name="controller_failed_title">시작할 수 없어요</string>
+    <string name="controller_error_not_found">이 콘솔은 더 이상 저장돼 있지 않아요.</string>
+    <string name="controller_error_needs_repair">복원 후 페어링 키가 사라졌어요. 콘솔과 다시 페어링해 주세요.</string>
+    <string name="controller_error_no_address">이 콘솔의 주소를 알 수 없어요. 먼저 스캔해 주세요.</string>
+    <string name="controller_error_start_failed">세션을 시작하지 못했어요.</string>
+
+    <string name="controller_quit_stopped">중지했어요.</string>
+    <string name="controller_quit_refused">콘솔이 연결을 거부했어요.</string>
+    <string name="controller_quit_in_use">콘솔에서 리모트 플레이를 이미 사용 중이에요.</string>
+    <string name="controller_quit_crash">콘솔이 세션을 예기치 않게 종료했어요.</string>
+    <string name="controller_quit_version">콘솔 시스템 버전을 아직 지원하지 않아요. 앱 업데이트를 기다려 주세요.</string>
+    <string name="controller_quit_unreachable">콘솔에 연결하지 못했어요.</string>
+    <string name="controller_quit_disconnected">콘솔이 연결을 끊었어요.</string>
+    <string name="controller_quit_shutdown">콘솔이 종료됐어요.</string>
+    <string name="controller_quit_regist_failed">콘솔이 계정으로 로그인하지 못했어요. 콘솔이 로그인돼 있는지, 리모트 플레이가 켜져 있는지, 앱이 같은 계정을 쓰는지 확인해 주세요.</string>
+    <string name="controller_quit_remote_play_off">콘솔에서 리모트 플레이가 꺼져 있어요. 콘솔의 설정 → 시스템 → 리모트 플레이에서 리모트 플레이 활성화를 켠 다음 다시 시도해 주세요.</string>
+    <string name="controller_quit_unknown">알 수 없는 이유예요.</string>
+
+    <!-- 레이아웃 편집기 -->
+    <string name="editor_section_control">선택한 조작키</string>
+    <string name="editor_select_hint">조작키를 눌러 선택하고, 끌어서 옮기세요.</string>
+    <string name="editor_size">크기</string>
+    <string name="editor_opacity">투명도</string>
+    <string name="editor_hide">이 조작키 숨기기</string>
+    <string name="editor_show">이 조작키 표시</string>
+    <string name="editor_section_layout">레이아웃</string>
+    <string name="editor_presets">프리셋</string>
+    <string name="editor_presets_text">현재 레이아웃을 프리셋으로 바꿔요.</string>
+    <string name="editor_export">JSON 내보내기</string>
+    <string name="editor_export_subtitle">레이아웃을 클립보드로 복사해요</string>
+    <string name="editor_import">JSON 가져오기</string>
+    <string name="editor_import_subtitle">클립보드에서 레이아웃을 읽어요</string>
+    <string name="editor_close">닫기</string>
+    <string name="editor_save">저장</string>
+    <string name="editor_unsaved">저장하지 않은 변경</string>
+    <string name="editor_saved">레이아웃을 저장했어요.</string>
+    <string name="editor_import_failed">클립보드에 올바른 레이아웃이 없어요.</string>
+    <string name="editor_imported">레이아웃을 가져왔어요. 저장해야 유지돼요.</string>
+    <string name="editor_exported">레이아웃을 클립보드에 복사했어요.</string>
+    <string name="editor_panel_expand">편집 패널 표시</string>
+    <string name="editor_panel_collapse">편집 패널 숨기기</string>
+    <string name="editor_panel_swap_side">패널을 반대쪽으로 이동</string>
+
+    <!-- 佈局清單頁（19 B2c） -->
+    <string name="layouts_title">패드 레이아웃</string>
+    <string name="layouts_hint">레이아웃을 누르면 편집할 수 있어요. 기본 제공 레이아웃을 편집하면 변경 사항이 사본으로 저장돼요.</string>
+    <string name="layouts_tab_landscape">가로</string>
+    <string name="layouts_tab_portrait">세로</string>
+    <string name="layouts_builtin_tag">기본 제공</string>
+    <string name="layouts_rename">이름 변경</string>
+    <string name="layouts_rename_title">레이아웃 이름 변경</string>
+    <string name="layouts_rename_hint">이 이름은 게임패드 화면의 레이아웃 메뉴에 표시돼요.</string>
+    <string name="layouts_rename_label">이름</string>
+    <string name="layouts_delete">삭제</string>
+    <string name="layouts_delete_title">이 레이아웃을 삭제할까요?</string>
+    <string name="layouts_delete_text">‘%1$s’ 레이아웃이 삭제돼요. 삭제하면 되돌릴 수 없어요.</string>
+    <string name="controller_section_gamepad">물리 컨트롤러</string>
+    <string name="controller_gamepad_none">연결된 컨트롤러가 없어요. 블루투스와 USB 컨트롤러는 자동으로 전달돼요.</string>
+    <string name="controller_gamepad_active">%1$s 사용 중이에요. 화면 패드를 보려면 메뉴를 여세요.</string>
+    <string name="controller_virtual_pad">화면 패드</string>
+    <string name="controller_virtual_pad_subtitle">‘자동’은 이 페이지에서는 화면 패드를 그대로 보여 주고, 스트리밍 중 컨트롤러가 연결됐을 때만 숨겨요. ‘항상 표시’는 두 페이지 모두 보여 줘요.</string>
+    <string name="controller_pad_auto">자동</string>
+    <string name="controller_pad_always">항상 표시</string>
+    <string name="controller_pad_hidden">숨김</string>
+    <string name="controller_gamepad_connected_hint">%1$s 연결됨. 휴대폰에서 게임 화면을 보려면 스트리밍으로 전환해 주세요.</string>
+    <string name="controller_pad_alpha">화면 패드 투명도</string>
+    <string name="controller_confirm_end_title">세션을 끝낼까요?</string>
+    <string name="controller_confirm_end_text">콘솔과의 연결이 끊겨요.</string>
+    <string name="controller_mic_off">꺼짐. 누르면 켜져요</string>
+    <string name="controller_notice_mic_denied">마이크 권한이 거부됐어요.</string>
+    <string name="controller_notice_mic_failed">마이크를 시작하지 못했어요.</string>
+    <string name="controller_notice_mic_not_connected">먼저 콘솔에 연결해 주세요.</string>
+    <string name="controller_gamepad_mapping">버튼 매핑</string>
+
+    <!-- 버튼 매핑 화면 -->
+    <string name="mapping_title">버튼 매핑</string>
+    <string name="mapping_back">뒤로</string>
+    <string name="mapping_section_devices">컨트롤러</string>
+    <string name="mapping_selected">편집 중</string>
+    <string name="mapping_empty_title">연결된 컨트롤러가 없어요</string>
+    <string name="mapping_empty_description">블루투스나 USB로 컨트롤러를 연결한 뒤 다시 들어와 주세요.</string>
+    <string name="mapping_section_test">실시간 테스트</string>
+    <string name="mapping_section_buttons">버튼</string>
+    <string name="mapping_unbound">지정 안 됨</string>
+    <string name="mapping_clear">지우기</string>
+    <string name="mapping_section_combos">조합키</string>
+    <string name="mapping_combos_note">조합키는 고정돼 있어요. PS, 터치패드, MIC를 버튼 하나로 쓰려면 위쪽 ‘버튼’에서 지정하세요.</string>
+    <string name="mapping_section_axes">스틱</string>
+    <string name="mapping_invert">반전</string>
+    <string name="mapping_reset">초기화</string>
+    <string name="mapping_save">저장</string>
+    <string name="mapping_cancel">취소</string>
+    <string name="mapping_capture_title">%1$s 지정</string>
+    <string name="mapping_capture_text">컨트롤러에서 버튼을 눌러 주세요.</string>
+    <string name="mapping_saved">이 컨트롤러의 매핑을 저장했어요.</string>
+    <string name="mapping_reset_done">기본 매핑으로 되돌렸어요. 저장해야 유지돼요.</string>
+</resources>

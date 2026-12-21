@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pro 결제 화면（한국어）。원문은 values/strings_pro.xml -->
+<resources>
+
+    <!-- 제목 영역 -->
+    <string name="pro_title">Pro 잠금 해제</string>
+    <string name="pro_subtitle">한 번만 결제하면 모든 기능이 영구히 열려요. 구독도 광고도 없어요.</string>
+    <string name="pro_close">닫기</string>
+
+    <!-- 무료와 Pro 비교표 -->
+    <string name="pro_column_free">무료</string>
+    <string name="pro_row_controller">컨트롤러 모드 전체</string>
+    <string name="pro_row_stream_local">720p / 30 fps 로컬 스트리밍</string>
+    <string name="pro_row_doctor">연결 진단</string>
+    <string name="pro_row_hosts">여러 대의 콘솔과 여러 개의 계정</string>
+    <string name="pro_row_resolution">1080p와 60 fps</string>
+    <string name="pro_row_bitrate">수동 비트레이트</string>
+    <string name="pro_row_hevc">HEVC와 HDR</string>
+    <string name="pro_row_enhance">FSR 샤프닝과 성능 오버레이</string>
+    <string name="pro_row_remote">집 밖에서 플레이</string>
+    <string name="pro_row_tv">Android TV</string>
+    <string name="pro_row_pip">화면 속 화면</string>
+    <string name="pro_row_external_display">게임은 TV로, 컨트롤러는 휴대폰으로</string>
+    <string name="pro_row_haptics">USB 진동과 어댑티브 트리거</string>
+    <string name="pro_row_soon">이후 업데이트 예정</string>
+    <string name="pro_section_roadmap">이후 업데이트 예정（지금 구매해도 잠금 해제가 앞당겨지지 않아요）</string>
+
+    <!-- 가격 카드 -->
+    <string name="pro_discount_label">출시 기념가</string>
+    <string name="pro_discount_countdown">%1$s 후 종료</string>
+    <string name="pro_countdown_days">%1$d일 %2$02d:%3$02d</string>
+    <string name="pro_price_original_label">정가</string>
+
+    <!-- 구매 영역 -->
+    <string name="pro_buy_now">지금 잠금 해제</string>
+    <string name="pro_one_time_note">일회성 결제예요. 같은 Google 계정으로 로그인한 모든 기기에서 쓸 수 있어요.</string>
+    <string name="pro_restore">구매 복원</string>
+    <string name="pro_privacy_policy">개인정보</string>
+    <string name="pro_pending_note">결제가 아직 Google Play에서 처리 중이에요. 결제가 끝나면 Pro가 알아서 잠금 해제되니 다시 구매하지 않아도 돼요.</string>
+    <string name="pro_refund_note">환불: 구매 후 48시간 안에는 Google Play에서 환불을 요청할 수 있어요. 그 이후에는 구매일로부터 7일 안에 메일을 보내 주시면 이유를 묻지 않고 환불해 드려요.</string>
+
+    <!-- 잠금 해제 상태 -->
+    <string name="pro_unlocked_title">Pro 잠금 해제됨</string>
+    <string name="pro_unlocked_desc">이 기기에서 모든 Pro 기능을 쓸 수 있어요.</string>
+
+    <!-- 안내 문구 -->
+    <string name="pro_purchase_success">결제가 완료되어 Pro가 열렸어요.</string>
+    <string name="pro_purchase_failed">결제에 실패했어요. 잠시 후 다시 시도해 주세요.</string>
+    <string name="pro_purchase_canceled">결제를 취소했어요.</string>
+    <string name="pro_restore_success">구매를 복원해서 Pro가 열렸어요.</string>
+    <string name="pro_restore_none">Google Play에 로그인된 Google 계정에 구매 내역이 없어요.</string>
+    <string name="pro_price_not_ready">Google Play에 연결하는 중이에요. 잠시 후 다시 시도해 주세요.</string>
+    <string name="pro_purchase_pending">결제 처리 중이에요. Google Play가 확인하면 Pro가 자동으로 잠금 해제돼요.</string>
+    <string name="pro_restore_error">Google Play에 연결하지 못했어요. 네트워크 연결과 Google Play 로그인 상태를 확인한 뒤 다시 시도해 주세요.</string>
+    <string name="pro_restore_pending">구매가 아직 Google Play에서 결제 처리 중이에요. 결제가 끝나면 Pro가 잠금 해제돼요.</string>
+
+</resources>

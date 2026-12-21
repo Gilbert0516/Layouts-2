@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 直連使用者自填的服務商；RECORD_AUDIO 已由 core-media 宣告（主機麥克風），語音辨識共用 -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!--
+        targetSdk 30 以上的套件可見性：沒有這段，SpeechRecognizer.isRecognitionAvailable 一律回 false，
+        HUD 的麥克風鍵永遠不會出現（docs/23/06 §3.7）。
+    -->
+    <queries>
+        <intent>
+            <action android:name="android.speech.RecognitionService" />
+        </intent>
+    </queries>
+</manifest>

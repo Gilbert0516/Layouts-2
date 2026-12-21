@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 語音指令關鍵詞（docs/23/06 §3.8）。名稱與順序跟 values/strings_voice.xml 一致。 -->
+<resources>
+    <string-array name="voice_cmd_map">
+        <item>지도 열어 줘</item>
+        <item>지도 열어</item>
+        <item>맵 열어 줘</item>
+        <item>지도 보여 줘</item>
+        <item>지도</item>
+        <item>맵</item>
+    </string-array>
+    <string-array name="voice_cmd_pause">
+        <item>일시정지</item>
+        <item>일시 정지해 줘</item>
+        <item>게임 멈춰</item>
+        <item>잠깐 멈춰</item>
+        <item>멈춰</item>
+    </string-array>
+    <string-array name="voice_cmd_screenshot">
+        <item>스크린샷</item>
+        <item>스샷</item>
+        <item>스크린샷 찍어 줘</item>
+        <item>화면 캡처</item>
+        <item>캡처</item>
+    </string-array>
+    <string-array name="voice_cmd_share">
+        <item>공유</item>
+        <item>공유해 줘</item>
+        <item>만들기 버튼</item>
+        <item>크리에이트 버튼</item>
+    </string-array>
+    <string-array name="voice_cmd_home">
+        <item>홈으로</item>
+        <item>홈 화면</item>
+        <item>홈</item>
+        <item>PS 버튼</item>
+        <item>피에스 버튼</item>
+    </string-array>
+    <string-array name="voice_cmd_touchpad">
+        <item>터치패드</item>
+        <item>터치패드 눌러 줘</item>
+        <item>터치패드 눌러</item>
+        <item>터치패드 클릭</item>
+    </string-array>
+    <string-array name="voice_cmd_mic">
+        <item>음소거</item>
+        <item>음소거 해제</item>
+        <item>마이크 켜 줘</item>
+        <item>마이크 꺼 줘</item>
+        <item>마이크</item>
+    </string-array>
+    <string-array name="voice_cmd_describe">
+        <item>화면 읽어 줘</item>
+        <item>화면 설명해 줘</item>
+        <item>화면에 뭐 있어</item>
+        <item>읽어 줘</item>
+        <item>설명해 줘</item>
+    </string-array>
+</resources>

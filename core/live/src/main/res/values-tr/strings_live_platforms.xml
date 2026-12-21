@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        平台目錄的資格門檻與「去哪裡拿金鑰」的教程步驟（docs/28 §4.6、§6.3）。
+        key 名稱必須和 assets/live_platforms.json 的 requirementKey／guideStepKeys 一致（PlatformCatalogResourcesTest 會檢查）。
+        寫給沒用過推流軟體的人看：講在哪個選單拿到伺服器位址與串流金鑰。各平台改版快，選單名稱寫穩定的說法；
+        中日韓平台的介面只有當地語言，括號裡留原文選單名，翻譯時保留括號內原文不要譯。
+        2026-11-16 核實。
+    -->
+
+    <!-- Twitch -->
+    <string name="live_platform_req_twitch">Twitch, yayın anahtarınızı yalnızca iki faktörlü kimlik doğrulamayı açtıktan sonra gösterir.</string>
+    <string name="live_platform_guide_twitch_1">Tarayıcıda twitch.tv\'yi açıp giriş yapın. Twitch uygulaması anahtarı göstermez; telefondaysanız tarayıcıyı masaüstü sitesine geçirin.</string>
+    <string name="live_platform_guide_twitch_2">Profil resminize, ardından İçerik Üretici Kontrol Paneli\'ne dokunun.</string>
+    <string name="live_platform_guide_twitch_3">Soldaki menüde Ayarlar\'ı, ardından Yayın\'ı açın.</string>
+    <string name="live_platform_guide_twitch_4">Birincil yayın anahtarını kopyalayıp buraya yapıştırın. Sunucu zaten doldurulmuş durumda.</string>
+    <string name="live_platform_guide_twitch_5">Anahtarı kimseyle paylaşmayın. Sızarsa aynı sayfada Sıfırla\'ya basıp yenisini yapıştırın.</string>
+
+    <!-- YouTube -->
+    <string name="live_platform_req_youtube">Kanalınızın telefon numarasıyla doğrulanmış olması gerekir. Canlı yayını ilk kez açtığınızda etkinleşmesi 24 saati bulabilir.</string>
+    <string name="live_platform_guide_youtube_1">Tarayıcıda studio.youtube.com\'u açıp kanalınıza giriş yapın.</string>
+    <string name="live_platform_guide_youtube_2">Sağ üstteki Oluştur\'a, ardından Canlı yayın başlat\'a dokunun.</string>
+    <string name="live_platform_guide_youtube_3">YouTube nasıl yayın yapmak istediğinizi sorarsa yayın yazılımını (Stream) seçin.</string>
+    <string name="live_platform_guide_youtube_4">Yayın anahtarını kopyalayıp buraya yapıştırın. Sunucu zaten doldurulmuş durumda.</string>
+
+    <!-- Kick -->
+    <string name="live_platform_guide_kick_1">Tarayıcıda dashboard.kick.com/stream adresini açıp giriş yapın.</string>
+    <string name="live_platform_guide_kick_2">Channel menüsünü açıp Stream URL and Key\'i seçin.</string>
+    <string name="live_platform_guide_kick_3">Stream Key\'i kopyalayıp buraya yapıştırın. Sunucu zaten doldurulmuş durumda. Kick farklı bir Stream URL gösteriyorsa onu da yapıştırın.</string>
+    <string name="live_platform_guide_kick_4">Yayına başlamadan önce Kick\'te bir başlık ve kategori belirleyin; yoksa yayın başlamayabilir.</string>
+
+    <!-- TikTok -->
+    <string name="live_platform_req_tiktok">TikTok yayın anahtarını yalnızca bazı hesaplara verir. 18 yaşından büyük olmanız ve genellikle en az 1.000 takipçinizin olması gerekir; bu durumda bile garanti değildir.</string>
+    <string name="live_platform_guide_tiktok_1">Bilgisayarda livecenter.tiktok.com/producer adresini açıp giriş yapın.</string>
+    <string name="live_platform_guide_tiktok_2">Go LIVE\'a tıklayın, bir başlık ekleyip kategori seçin.</string>
+    <string name="live_platform_guide_tiktok_3">Kaydedin. Server URL ve Stream Key, yayın ayarlarında görünür.</string>
+    <string name="live_platform_guide_tiktok_4">İkisini de buraya kopyalayın. TikTok genellikle her yayın için yeni anahtar verir; her seferinde kontrol edin.</string>
+
+    <!-- Facebook -->
+    <string name="live_platform_req_facebook">Profilinizin veya Sayfanızın en az 60 günlük olması ve en az 100 takipçisinin bulunması gerekir.</string>
+    <string name="live_platform_guide_facebook_1">Bilgisayarda facebook.com/live/create adresini açıp giriş yapın.</string>
+    <string name="live_platform_guide_facebook_2">Yayın yöntemi olarak yayın yazılımını seçin.</string>
+    <string name="live_platform_guide_facebook_3">İsteğe bağlı: gelişmiş ayarlarda kalıcı yayın anahtarını açın; böylece her seferinde yeni anahtar gerekmez.</string>
+    <string name="live_platform_guide_facebook_4">Stream key\'i kopyalayıp buraya yapıştırın. Sunucu zaten doldurulmuş durumda. Facebook farklı bir Stream URL gösteriyorsa onu da yapıştırın.</string>
+    <string name="live_platform_guide_facebook_5">Facebook\'ta önizleme göründüğünde orada da Go live\'a basın.</string>
+
+    <!-- Instagram -->
+    <string name="live_platform_req_instagram">Hesabınızın herkese açık olması ve en az 1.000 takipçisinin bulunması gerekir.</string>
+    <string name="live_platform_guide_instagram_1">Bilgisayarda instagram.com\'da giriş yapın. Yayın anahtarları uygulamada değil, yalnızca web sitesinde bulunur.</string>
+    <string name="live_platform_guide_instagram_2">Create (+), ardından Live\'a tıklayın.</string>
+    <string name="live_platform_guide_instagram_3">Bir başlık ekleyin ve kimlerin izleyebileceğini seçin. Practice, test ederken yayını gizli tutar.</string>
+    <string name="live_platform_guide_instagram_4">Stream URL ve Stream key\'i buraya kopyalayın. Anahtar her seferinde değişir.</string>
+    <string name="live_platform_guide_instagram_5">Önce burada başlatın, sonra Instagram\'da Go live\'a basın. Bitirirken burada durdurmadan önce Instagram\'da End live video\'ya basın.</string>
+
+    <!-- X -->
+    <string name="live_platform_req_x">Başka bir uygulamadan X\'e yayın yapmak için X Premium gerekir. Korumalı (gizli) hesaplar canlı yayın yapamaz.</string>
+    <string name="live_platform_guide_x_1">Bilgisayarda x.com/i/live-studio adresini açıp giriş yapın.</string>
+    <string name="live_platform_guide_x_2">Canlı yayın bölümüne gidip yeni bir yayın kaynağı oluşturun. RTMP\'yi seçin.</string>
+    <string name="live_platform_guide_x_3">RTMP URL\'sini buradaki sunucu kutusuna, yayın anahtarını anahtar kutusuna kopyalayın.</string>
+    <string name="live_platform_guide_x_4">Önce burada başlatın, sonra X\'te aynı sayfadan yayına geçin.</string>
+
+    <!-- Rumble -->
+    <string name="live_platform_guide_rumble_1">Tarayıcıda rumble.com/live adresini açıp giriş yapın.</string>
+    <string name="live_platform_guide_rumble_2">Sağ üstteki kamera simgesine, ardından Go Live\'a dokunun.</string>
+    <string name="live_platform_guide_rumble_3">Yayın bilgilerini doldurup gönderin.</string>
+    <string name="live_platform_guide_rumble_4">Yayıncı yapılandırmasını açıp Stream URL ve Stream key\'i buraya kopyalayın.</string>
+    <string name="live_platform_guide_rumble_5">Her seferinde yeni anahtar istemiyorsanız rumble.com/account/static-stream-key adresinden sabit bir yayın anahtarı oluşturun ve bundan sonra onu kullanın.</string>
+
+    <!-- Telegram -->
+    <string name="live_platform_guide_telegram_1">Telegram\'da kanalınızı veya grubunuzu açın. Sahibi ya da yöneticisi olmanız gerekir.</string>
+    <string name="live_platform_guide_telegram_2">Üstteki kanal adına, ardından Live Stream\'e dokunun. Grupta bunun adı Video Chat\'tir.</string>
+    <string name="live_platform_guide_telegram_3">Stream With…\'i seçin, ardından Server URL ve Stream Key\'i buraya kopyalayın.</string>
+    <string name="live_platform_guide_telegram_4">Önce burada başlatın, sonra Telegram\'da Start Streaming\'e dokunun.</string>
+
+    <!-- Bilibili -->
+    <string name="live_platform_req_bilibili">Bilibili, başka uygulamalardan yayın yapmaya yalnızca en az 5.000 takipçisi olan ve gerçek ad doğrulaması yapılmış hesaplarda izin verir. Çin anakarası dışında açılmış hesapların önce Bilibili\'ye yayın izni için başvurması gerekir.</string>
+    <string name="live_platform_guide_bilibili_1">Bilgisayarda Live Center\'ı (直播中心) açmak için link.bilibili.com\'da giriş yapın.</string>
+    <string name="live_platform_guide_bilibili_2">My Live Room (我的直播间), ardından Live Settings (开播设置) bölümüne gidin.</string>
+    <string name="live_platform_guide_bilibili_3">Bir kategori seçip (konsol oyunları 单机游戏 › 主机游戏 altında) Start Live\'a (开始直播) basın. Bilibili bazı oyunların yayınlanmasını yasaklıyor; yayına başlamadan önce listeye göz atın.</string>
+    <string name="live_platform_guide_bilibili_4">Sunucu zaten doldurulmuş durumda. Yayın anahtarını (串流密钥) kopyalayıp buraya yapıştırın. Gösterilen sunucu adresi (服务器地址) farklıysa onu da yapıştırın. Anahtar her başlatışta değişir.</string>
+    <string name="live_platform_guide_bilibili_5">Burada durdurmak yayın odanızı kapatmaz. Bilibili\'de de bitirin.</string>
+
+    <!-- 虎牙 -->
+    <string name="live_platform_req_huya">Önce Huya\'nın yayıncı doğrulamasını geçmeniz gerekir.</string>
+    <string name="live_platform_guide_huya_1">Tarayıcıda i.huya.com\'da giriş yapın.</string>
+    <string name="live_platform_guide_huya_2">I\'m a streamer (我是主播), ardından Streamer Settings (主播设置) bölümünü açın.</string>
+    <string name="live_platform_guide_huya_3">Remote push (远程推流) seçeneğini seçip yayın adresini alın.</string>
+    <string name="live_platform_guide_huya_4">Buraya kopyalayın. Tek bir uzun adres aldıysanız tamamını sunucu kutusuna yapıştırın; sizin için ayrılır.</string>
+    <string name="live_platform_guide_huya_5">Önce VPN\'i kapatın; yoksa yanlış bölgede bir sunucu alabilirsiniz.</string>
+
+    <!-- 斗鱼 -->
+    <string name="live_platform_req_douyu">Douyu\'da gerçek ad doğrulaması gerekir.</string>
+    <string name="live_platform_guide_douyu_1">douyu.com\'da giriş yapıp içerik üretici merkezinin canlı yayın sayfasını açın.</string>
+    <string name="live_platform_guide_douyu_2">Start Live\'a (开始直播) basın.</string>
+    <string name="live_platform_guide_douyu_3">RTMP adresini ve yayın kodunu (直播码) buraya kopyalayın. Yaklaşık 5 dakika içinde yayına başlayın; yoksa kodun süresi dolar ve yenisini almanız gerekir.</string>
+    <string name="live_platform_guide_douyu_4">Önce VPN\'i kapatın; yoksa yanlış bölgede bir sunucu alabilirsiniz.</string>
+
+    <!-- 视频号 -->
+    <string name="live_platform_req_wechat_channels">Önce yazılımla yayını (推流直播) açmanız gerekir: en az 500 takipçisi, 10 herkese açık videosu ve daha önce yapılmış 3 canlı yayını olan doğrulanmış bir hesap. Çin yayın lisansı (版号) olmayan oyunlar yayınlanamaz.</string>
+    <string name="live_platform_guide_wechat_channels_1">Bilgisayarda channels.weixin.qq.com adresini açın ve QR kodu WeChat ile tarayarak giriş yapın.</string>
+    <string name="live_platform_guide_wechat_channels_2">Soldaki menüde Live (直播), ardından Live management (直播管理) bölümünü açın.</string>
+    <string name="live_platform_guide_wechat_channels_3">Kategori, kapak ve başlığı doldurup Create\'e (创建) tıklayın.</string>
+    <string name="live_platform_guide_wechat_channels_4">Yayın adresini (推流地址) ve yayın anahtarını (推流密钥) buraya kopyalayın. Adres 2 saat geçerlidir ve yayın bitince çalışmaz.</string>
+    <string name="live_platform_guide_wechat_channels_5">Bitirirken önce web sayfasında End live\'a (结束直播) tıklayın, sonra burada durdurun.</string>
+
+    <!-- ツイキャス -->
+    <string name="live_platform_guide_twitcasting_1">Tarayıcıda twitcasting.tv\'de giriş yapın.</string>
+    <string name="live_platform_guide_twitcasting_2">Broadcast (配信する), ardından Tool broadcast (ツール配信) bölümüne gidin.</string>
+    <string name="live_platform_guide_twitcasting_3">Araç ayarlarını (ツールとの連携設定) açın, Server / Stream key sekmesine (サーバー/ストリームキー) geçin ve URL\'yi ve yayın anahtarını (ストリームキー) buraya kopyalayın.</string>
+    <string name="live_platform_guide_twitcasting_4">Orada kalite ayarını değiştirdiğinizde URL de değişir; her değişiklikten sonra yeniden kopyalayın.</string>
+
+    <!-- ニコニコ生放送 -->
+    <string name="live_platform_req_niconico">Çoğu hesap en fazla 720p yayın yapabilir. 1080p yalnızca bazı hesaplara açıktır.</string>
+    <string name="live_platform_guide_niconico_1">live.nicovideo.jp\'de giriş yapıp bir program (番組) oluşturun.</string>
+    <string name="live_platform_guide_niconico_2">Yayın URL\'si ve yayın anahtarı oynatıcının altında görünür.</string>
+    <string name="live_platform_guide_niconico_3">İkisini de buraya kopyalayın. Sızarsa yenilerini almak için Reissue (再発行) seçeneğini kullanın.</string>
+    <string name="live_platform_guide_niconico_4">Yayını burada başlatın. Görüntü gelince tarayıcıya dönüp Start program\'a (番組開始) basın.</string>
+
+    <!-- SOOP -->
+    <string name="live_platform_guide_soop_1">Tarayıcıda dashboard.sooplive.com\'da giriş yapın.</string>
+    <string name="live_platform_guide_soop_2">Harici cihazla yayın ayarlarını (외부장치 방송 설정) açın. Kodlayıcı ayarları (인코더 설정) sayfanın alt kısmında.</string>
+    <string name="live_platform_guide_soop_3">Yayın adını (스트림 이름) kopyalayıp buraya yapıştırın; yayın anahtarınız budur. Sunucu zaten doldurulmuş durumda. Gösterilen sunucu URL\'si (서버 URL) farklıysa onu da yapıştırın.</string>
+
+    <!-- CHZZK -->
+    <string name="live_platform_req_chzzk">Bir Naver hesabı gerekir; reşit olmayanlar CHZZK\'da yayın yapamaz.</string>
+    <string name="live_platform_guide_chzzk_1">Naver hesabınızla studio.chzzk.naver.com\'da giriş yapın.</string>
+    <string name="live_platform_guide_chzzk_2">Soldaki menüde Yayın yönetimi (방송 관리), ardından Ayarlar (설정) bölümünü açın.</string>
+    <string name="live_platform_guide_chzzk_3">Yayın ayarlarında (스트림 설정) Show stream key\'e (스트림 키 보기) dokunup anahtarı buraya kopyalayın. Sunucu zaten doldurulmuş durumda. CHZZK farklı bir şey gösteriyorsa onu da yapıştırın.</string>
+    <string name="live_platform_guide_chzzk_4">Yayın bağlandıktan sonra CHZZK Studio\'da Start broadcast\'e (방송 시작) basın.</string>
+
+    <!-- VK Video Live -->
+    <string name="live_platform_req_vk_live">E-postası onaylanmış bir VK ID ve kurulmuş bir kanal gerekir.</string>
+    <string name="live_platform_guide_vk_live_1">VK ID\'nizle live.vkvideo.ru\'da giriş yapın.</string>
+    <string name="live_platform_guide_vk_live_2">Avatarınıza, ardından Studio\'ya (Студия) dokunun.</string>
+    <string name="live_platform_guide_vk_live_3">Keys and widgets (Ключи и виджеты) bölümünü açın.</string>
+    <string name="live_platform_guide_vk_live_4">Sunucu URL\'sini ve yayın anahtarını buraya kopyalayın.</string>
+
+    <!-- Restream -->
+    <string name="live_platform_guide_restream_1">app.restream.io\'da giriş yapın ve yayın yapmak istediğiniz platformları bağlayın.</string>
+    <string name="live_platform_guide_restream_2">Yeni bir yayın başlatın ve kodlayıcıyla yayını (RTMP) seçin.</string>
+    <string name="live_platform_guide_restream_3">Yayın anahtarını buraya kopyalayın. Sunucu zaten doldurulmuş durumda.</string>
+    <string name="live_platform_guide_restream_4">Restream yayınınızı bağladığınız tüm platformlara aktarır; böylece telefonunuz yalnızca bir kez yükler.</string>
+
+    <!-- Castr -->
+    <string name="live_platform_req_castr">Castr\'ın ücretsiz bir deneme süresi vardır, sonrasında ücretli plan gerekir.</string>
+    <string name="live_platform_guide_castr_1">castr.com\'da giriş yapıp kontrol panelinizi açın.</string>
+    <string name="live_platform_guide_castr_2">Yayınınızı açın ya da yeni bir tane oluşturun ve yayın kaynağı ayarlarına gidin.</string>
+    <string name="live_platform_guide_castr_3">Sunucu URL\'sini ve yayın anahtarını buraya kopyalayın.</string>
+    <string name="live_platform_guide_castr_4">İstediğiniz platformları Castr\'a ekleyin. Castr yayınınızı hepsine aktarır.</string>
+
+    <!-- 自訂 -->
+    <string name="live_platform_guide_custom_1">Platformunuzun yayın ayarlarında sunucu adresini (rtmp:// veya rtmps:// ile başlar) ve yayın anahtarını bulun. Genellikle OBS ile yayın yapmayı anlatan bölümdedir.</string>
+    <string name="live_platform_guide_custom_2">Sunucuyu ve anahtarı yapıştırın. Sonunda anahtarın bulunduğu tek bir uzun adresiniz varsa tamamını yapıştırın; sizin için ayrılır.</string>
+    <string name="live_platform_guide_custom_3">Platform rtmps:// sunuyorsa anahtarınızın düz metin olarak gönderilmemesi için onu kullanın.</string>
+
+    <!--
+        推流錯誤翻成人話（docs/28 §4.6 錯誤頁），每種 PublishError 一條；鍵名對應見 PublishErrorAdvice。
+        動作按鈕的字也在這裡（live_error_action_*）。
+    -->
+    <string name="live_error_bad_url">Bu sunucu adresi doğru görünmüyor. rtmp:// veya rtmps:// ile başlamalı.</string>
+    <string name="live_error_dns">Sunucu bulunamadı. Adresi ve internet bağlantınızı kontrol edin.</string>
+    <string name="live_error_connect_timeout">Sunucu yanıt vermedi. Bağlantınızı kontrol edip tekrar deneyin.</string>
+    <string name="live_error_tls">Güvenli bağlantı kurulamadı. Sunucu adresini kontrol edin ve telefonunuzun tarih ile saatinin doğru olduğundan emin olun.</string>
+    <string name="live_error_handshake">Sunucu bağlantıyı reddetti. Sunucu adresi büyük olasılıkla yanlış.</string>
+    <string name="live_error_rejected">Platform yayın anahtarını kabul etmedi. Anahtar yanlış veya süresi dolmuş olabilir ya da hesabınız henüz yayın yapamıyor olabilir.</string>
+    <string name="live_error_network_lost">Platformla bağlantı kesildi.</string>
+    <string name="live_error_closed_by_server">Platform yayını sonlandırdı. Yayın orada durdurulmuş olabilir ya da aynı anahtar başka bir yerde yayında olabilir.</string>
+    <string name="live_error_missing_key">Bu hedef için kayıtlı yayın anahtarı yok. Yayına başlamak için yeniden yapıştırın.</string>
+    <string name="live_error_unknown">Yayın sırasında bir sorun oluştu.</string>
+
+    <string name="live_error_action_repaste_key">Anahtarı yeniden yapıştır</string>
+    <string name="live_error_action_edit_server">Sunucu adresini düzelt</string>
+    <string name="live_error_action_check_network">Bağlantıyı kontrol et</string>
+    <string name="live_error_action_see_requirements">Koşulları gör</string>
+    <string name="live_error_action_retry">Tekrar dene</string>
+</resources>

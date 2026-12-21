@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  release 開著 shrinkResources：這幾組字串是用名稱查的（Resources.getIdentifier），
+  名稱來自平台目錄 JSON 或版面代號，程式碼裡看不到常數，資源壓縮會把它們當成沒用到刪掉。
+  - live_platform_*：平台門檻與教程步驟（core-live 的 strings_live_platforms.xml，docs/28 §6.3）
+  - live_error_*：推流錯誤說明（同上，docs/28 §4.6）
+  - live_layout_*：版面模板名稱（feature-live）
+-->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@string/live_platform_*,@string/live_error_*,@string/live_layout_*" />

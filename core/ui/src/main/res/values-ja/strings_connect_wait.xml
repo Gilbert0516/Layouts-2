@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rp_connect_wait_estimate">通常 20〜40 秒ほどかかります</string>
+    <string name="rp_connect_wait_details_show">詳細を表示</string>
+    <string name="rp_connect_wait_details_hide">詳細を隠す</string>
+    <string name="rp_connect_wait_details_empty">まだ記録はありません。</string>
+    <string name="rp_connect_wait_tip_label">ヒント</string>
+    <string name="rp_connect_wait_tip_setup_once">この設定は一度だけです。次からはホーム画面の「プレイ」を押すだけで接続できます。</string>
+    <string name="rp_connect_wait_tip_psn_wait">待ち時間の大半は、PlayStation Network がゲーム機にリクエストを届けている時間です。止まっているわけではありません。</string>
+    <string name="rp_connect_wait_tip_same_wifi">ゲーム機と同じ Wi-Fi なら、「プレイ」から数秒で接続できます。</string>
+    <string name="rp_connect_wait_tip_wake_settings">外出先からゲーム機を起動するには、ゲーム機の省電力設定で「インターネットに接続したままにする」と「ネットワーク経由でゲーム機の電源を入れられるようにする」をオンにしてください。</string>
+    <string name="rp_connect_wait_tip_5ghz">スマートフォンは 5 GHz の Wi-Fi、ゲーム機は有線 LAN にすると、映像がいちばん滑らかになります。</string>
+    <string name="rp_connect_wait_tip_mobile_data">モバイルデータ通信でも使えます。1 時間あたりおよそ 2 〜 6 GB です。「設定 → モバイルデータ通信」で 720p に下げられます。</string>
+</resources>

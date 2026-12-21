@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  直播 Pro 的付費牆內容（docs/28 §9.2、§9.3、§9.7）。key 前綴 live_pro_。
+  文案規則（docs/28 §9.3 第 1、2 點）：不寫「沒有訂閱」「永久」「一次付清就是全部」「以後所有功能」，
+  寫的是買斷「目前的」Pro 功能。不得含主機商標字樣（04 §5.6）。
+  這一輪只寫 en，19 語在 docs/28 第四輪統一走 android-strings-sync。
+-->
+<resources>
+
+    <!-- 付費牆標題下的一句（新用戶：進階功能在收費） -->
+    <string name="live_pro_subtitle">지금 제공되는 Pro 라이브 방송 기능을 한 번의 구매로 잠금 해제해요.</string>
+    <!-- 早期用戶（live_paid_since 之前裝的，進階功能免費）：取代上一句，對照表只剩關浮水印那一列。不提試用 -->
+    <string name="live_pro_subtitle_early">라이브 방송 기능은 이미 모두 쓸 수 있어요. 이제 Pro로 더해지는 건 모서리 워터마크 끄기 하나뿐이에요.</string>
+
+    <!-- 對照表：免費也有的列（只給新用戶看）。畫質不收費：免費就到 1080p60、手調位元率、錄影 -->
+    <string name="live_pro_row_free_live">플랫폼 하나에 최대 1080p60으로 방송, 시간 제한 없음</string>
+    <string name="live_pro_row_free_tools">장면 카드와 녹화</string>
+
+    <!-- 對照表：Pro 列，順序與 ProFeature 的五個 LIVE_* 對應。圖片與文字圖層還沒有介面，不列 -->
+    <string name="live_pro_row_overlays">카메라 창과 카메라 자리를 잡아 주는 레이아웃</string>
+    <string name="live_pro_row_vertical">세로 9:16 레이아웃</string>
+    <!-- 程式碼：同一路最多推兩個平台，另可多送一路另一方向的版本到第三個平台 -->
+    <string name="live_pro_row_simulcast">두 플랫폼에 동시 송출, 다른 방향 버전도 하나 더 송출</string>
+    <string name="live_pro_row_replay">마지막 30초 즉시 다시보기</string>
+    <string name="live_pro_row_watermark">모서리 워터마크 끄기</string>
+
+    <!-- 對照表下的一行：既有的串流功能本來就免費，Pro 只多直播這一組 -->
+    <string name="live_pro_existing_free">최대 1080p·60 fps로 콘솔 플레이, 컨트롤러 모드, 집 밖에서 플레이, Android TV는 원래 무료예요. Pro는 위의 라이브 방송 기능만 더해요.</string>
+
+    <!-- 從試用結束的總結頁進來時（PaywallSource.LIVE_TRIAL_END） -->
+    <string name="live_pro_trial_end_note">Pro 체험 방송을 모두 사용했어요. 카메라, 레이아웃 등 설정은 저장돼 있어서 Pro를 잠금 해제하면 바로 돌아와요.</string>
+
+    <!-- 已解鎖 -->
+    <string name="live_pro_unlocked_desc">위의 Pro 라이브 방송 기능이 잠금 해제됐어요.</string>
+    <!-- 早期用戶買完：表上只有浮水印，直接說去哪裡關 -->
+    <string name="live_pro_unlocked_desc_early">이제 방송 패널 ‘장면’ 탭의 ‘워터마크’ 항목에서 워터마크를 끌 수 있어요.</string>
+
+    <!--
+      設定頁 Pro 入口的副標，取代 settings_row_pro_subtitle（那一句列的是 17 D10 起已經免費的功能）。
+      第一條給新用戶，_early 給早期用戶（進階功能本來就免費，只講浮水印）。
+    -->
+    <string name="live_pro_settings_subtitle">카메라 · 세로 · 두 플랫폼 · 워터마크 없음</string>
+    <string name="live_pro_settings_subtitle_early">모서리 워터마크 끄기</string>
+
+</resources>

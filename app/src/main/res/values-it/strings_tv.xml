@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tv_home_subtitle">Scegli una console per giocare</string>
+    <string name="tv_home_add_host">Aggiungi console</string>
+    <string name="tv_home_add_host_subtitle">Abbina con il PIN mostrato sulla console</string>
+    <string name="tv_home_empty_description">Abbina una console sulla stessa rete di casa, poi collega un controller per avviare lo streaming.</string>
+    <string name="tv_home_need_gamepad">Collega un controller per lo streaming. Vanno bene sia Bluetooth sia USB.</string>
+
+    <string name="tv_host_status_standby">Modalità riposo</string>
+    <string name="tv_host_status_offline">Offline</string>
+    <string name="tv_host_status_searching">Ricerca…</string>
+    <string name="tv_host_playing">In gioco: %1$s</string>
+
+    <string name="tv_paywall_same_account">Hai acquistato Pro sul telefono con lo stesso account Google? Qui si sblocca da solo. Se non succede, premi Ripristina acquisto.</string>
+    <string name="tv_settings_restore_subtitle">Acquistato sul telefono? Ripristinalo su questa TV.</string>
+</resources>

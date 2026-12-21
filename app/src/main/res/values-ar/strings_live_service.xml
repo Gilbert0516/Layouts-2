@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  熄屏與背景直播的常駐通知（docs/28 §7.8、L9）。只在 Remote Config live_background_enabled 與使用者開關都開、
+  而且正在直播時才會出現。通知在鎖定畫面上也看得到：不放平台名稱、頻道名、標題。
+  功能名稱沿用 feature-live 的 live_feature_name（docs/28 §14 #1 命名還沒拍板，名稱只集中在那幾個 key）。
+-->
+<resources>
+
+    <string name="live_service_channel_name">البث المباشر</string>
+    <string name="live_service_channel_description">يظهر ما دام البث المباشر مستمرًا والشاشة مطفأة أو أثناء استخدامك تطبيقات أخرى.</string>
+
+    <string name="live_service_status_live">أنت على الهواء</string>
+    <string name="live_service_status_live_recording">أنت على الهواء وتسجّل</string>
+    <string name="live_service_status_recording">جارٍ التسجيل</string>
+    <string name="live_service_status_reconnecting">جارٍ إعادة الاتصال بمنصة البث المباشر…</string>
+    <string name="live_service_status_host_lost">انقطع الاتصال بجهاز الألعاب. يرى المشاهدون شاشة «سأعود حالًا».</string>
+    <string name="live_service_status_starting">يستمر البث المباشر في الخلفية</string>
+
+    <string name="live_service_action_end">إنهاء البث المباشر</string>
+    <string name="live_service_action_open">فتح التطبيق</string>
+</resources>

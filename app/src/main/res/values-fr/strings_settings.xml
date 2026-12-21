@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Nouvelles lignes de la page Paramètres -->
+    <string name="settings_section_pro">Pro</string>
+    <string name="settings_row_pro">Passer à Pro</string>
+    <string name="settings_row_pro_subtitle">1080p · 60 fps · Connexion à distance · TV</string>
+    <string name="settings_row_pro_unlocked">Pro débloqué</string>
+    <string name="settings_row_pro_unlocked_subtitle">Toutes les fonctionnalités Pro sont disponibles sur cet appareil.</string>
+    <string name="settings_row_scaling">Mise à l\'échelle</string>
+    <string name="settings_row_scaling_subtitle">Touchez pour changer la façon dont l\'image remplit l\'écran</string>
+    <string name="settings_row_mobile_data">Données mobiles</string>
+    <string name="settings_row_mobile_data_subtitle">Utiliser 720p à 30 fps sur les données mobiles</string>
+    <string name="settings_row_pip">Image dans l\'image</string>
+    <string name="settings_row_pip_subtitle">Continuer le streaming dans une petite fenêtre quand vous quittez l\'application</string>
+    <string name="settings_row_gamepads">Affectation des boutons</string>
+    <string name="settings_row_gamepads_subtitle">Manettes physiques</string>
+    <string name="settings_row_privacy">Confidentialité</string>
+    <string name="settings_row_privacy_subtitle">Ce que nous collectons et ce que nous ne collectons pas</string>
+    <string name="settings_row_about">À propos</string>
+
+    <!-- Page Qualité vidéo -->
+    <string name="quality_title">Qualité vidéo</string>
+    <string name="quality_section_resolution">Résolution</string>
+    <string name="quality_section_fps">Fréquence d\'images</string>
+    <string name="quality_section_codec">Codec</string>
+    <string name="quality_section_scaling">Mise à l\'échelle</string>
+    <string name="quality_scaling_fit">Adapter à l\'écran</string>
+    <string name="quality_scaling_fit_subtitle">Affiche toute l\'image ; bandes noires si les formats diffèrent</string>
+    <string name="quality_scaling_stretch">Étirer pour remplir</string>
+    <string name="quality_scaling_stretch_subtitle">Remplit l\'écran et déforme l\'image</string>
+    <string name="quality_scaling_crop">Zoomer pour remplir</string>
+    <string name="quality_scaling_crop_subtitle">Remplit l\'écran et coupe les bords</string>
+    <string name="quality_section_bitrate">Débit</string>
+    <string name="quality_summary_format">%1$s · %2$d fps</string>
+    <string name="quality_fps_format">%1$d fps</string>
+    <string name="quality_bitrate_auto">Auto</string>
+    <string name="quality_bitrate_auto_subtitle">Utilise le débit recommandé pour la résolution</string>
+    <string name="quality_bitrate_manual">Manuel</string>
+    <string name="quality_codec_unsupported_device">Non pris en charge sur cet appareil</string>
+    <string name="quality_codec_unsupported_screen">Cet écran ne prend pas en charge le HDR</string>
+    <string name="quality_codec_unavailable">Temporairement indisponible</string>
+    <string name="quality_codec_ps5_only">PS5 uniquement ; une PS4 diffuse toujours en H.264</string>
+    <string name="quality_section_decoder">Décodeur</string>
+    <string name="quality_decoder_auto">Automatique</string>
+    <string name="quality_decoder_auto_desc">Choisit un décodeur matériel à faible latence lorsqu\'il est disponible</string>
+    <string name="quality_decoder_hardware">Matériel uniquement</string>
+    <string name="quality_decoder_hardware_desc">Ne bascule jamais sur un décodeur logiciel</string>
+    <string name="quality_decoder_hw">Matériel</string>
+    <string name="quality_decoder_sw">Logiciel</string>
+    <string name="quality_decoder_low_latency">faible latence</string>
+
+    <!-- FSR (Pro, 02 §4) : ce réglage prend effet à la prochaine session de streaming, car le chemin GL est un autre pipeline -->
+    <string name="quality_section_enhance">Amélioration</string>
+    <string name="quality_fsr">Mise à l\'échelle FSR</string>
+    <string name="quality_fsr_subtitle">Met le flux à l\'échelle pour remplir l\'écran et le rend plus net</string>
+    <string name="quality_fsr_sharpening_format">Netteté : %1$s</string>
+    <string name="quality_fsr_restart">Prend effet au prochain lancement du flux</string>
+    <string name="quality_hint">La version gratuite diffuse jusqu\'à 720p · 30 fps. Les réglages supérieurs demandent Pro.</string>
+
+    <!-- Page Confidentialité -->
+    <string name="privacy_title">Confidentialité</string>
+    <string name="privacy_collect_title">Ce que nous collectons</string>
+    <string name="privacy_collect_body">Des événements d\'utilisation anonymes et des réglages distants, pour voir quels écrans posent problème et désactiver une fonctionnalité qu\'une mise à jour de la console vient de casser. Vous pouvez couper les statistiques ci-dessous. Les événements ne contiennent jamais votre Account ID, votre adresse IP ni le nom de votre console.</string>
+    <string name="privacy_no_collect_title">Ce que nous ne collectons pas</string>
+    <string name="privacy_no_collect_body">Cette application n\'a pas de compte et aucun serveur qui nous appartienne ne s\'intercale entre vous et votre console. Les clés d\'appairage et les jetons de connexion sont chiffrés par le Keystore Android et restent sur cet appareil. Rien de ce que vous saisissez ne nous est envoyé. Seule exception, la recherche d\'un Online ID : le nom que vous tapez est envoyé à un service tiers public (psn.flipscreen.games) pour retrouver votre Account ID.</string>
+    <string name="privacy_signin_title">Pourquoi se connecter</string>
+    <string name="privacy_signin_body">La page de connexion appartient au fabricant de la console, pas à nous. Le jeton de connexion reste sur cet appareil et n\'est envoyé qu\'aux services du fabricant de la console : pour récupérer votre Account ID, lister les consoles de votre compte, configurer une console sans code, vous connecter depuis l\'extérieur de votre réseau domestique et permettre au diagnostic de connexion de vérifier si Remote Play est activé.</string>
+
+    <!-- Page À propos -->
+    <string name="about_title">À propos</string>
+    <string name="about_row_source">Code source</string>
+    <string name="about_section_help">Aide</string>
+    <string name="about_section_app">Infos sur l’appli</string>
+    <string name="about_trademark_title">Marques</string>
+    <string name="about_trademark_notice">PlayStation®, PS4® et PS5® sont des marques de Sony Interactive Entertainment Inc. Relaypad est un client Remote Play indépendant pour ces consoles, sans lien avec Sony, ni autorisé ni approuvé par Sony. Il est destiné à un usage sur du matériel qui vous appartient, avec votre propre compte et avec des contenus que vous possédez ou que vous êtes autorisé à utiliser. Relaypad ne contourne aucune protection contre la copie, ne contourne aucune vérification de compte ou de licence et ne favorise en rien le piratage.</string>
+
+    <!-- Page Licences open source -->
+    <string name="licenses_title">Licences open source</string>
+    <string name="licenses_summary">Cette application est un logiciel libre sous licence AGPL-3.0.</string>
+    <string name="licenses_summary_with_source">Cette application est un logiciel libre sous licence AGPL-3.0. Source : %1$s</string>
+    <string name="licenses_section_third_party">Composants tiers</string>
+    <string name="licenses_section_license">Licence</string>
+    <string name="licenses_loading">Chargement…</string>
+
+</resources>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 語音指令關鍵詞（docs/23/06 §3.8）。名稱與順序跟 values/strings_voice.xml 一致。 -->
+<resources>
+    <string-array name="voice_cmd_map">
+        <item>otwórz mapę</item>
+        <item>pokaż mapę</item>
+        <item>włącz mapę</item>
+        <item>mapa</item>
+        <item>mapę</item>
+    </string-array>
+    <string-array name="voice_cmd_pause">
+        <item>pauza</item>
+        <item>pauzuj</item>
+        <item>zapauzuj</item>
+        <item>zatrzymaj grę</item>
+        <item>wstrzymaj grę</item>
+    </string-array>
+    <string-array name="voice_cmd_screenshot">
+        <item>zrzut ekranu</item>
+        <item>zrób zrzut ekranu</item>
+        <item>screenshot</item>
+        <item>zrób screena</item>
+        <item>screen</item>
+    </string-array>
+    <string-array name="voice_cmd_share">
+        <item>udostępnij</item>
+        <item>udostępnij to</item>
+        <item>przycisk create</item>
+        <item>otwórz menu create</item>
+    </string-array>
+    <string-array name="voice_cmd_home">
+        <item>ekran główny</item>
+        <item>wróć do ekranu głównego</item>
+        <item>home</item>
+        <item>przycisk ps</item>
+        <item>przycisk playstation</item>
+    </string-array>
+    <string-array name="voice_cmd_touchpad">
+        <item>touchpad</item>
+        <item>naciśnij touchpad</item>
+        <item>kliknij touchpad</item>
+        <item>dotknij touchpada</item>
+    </string-array>
+    <string-array name="voice_cmd_mic">
+        <item>wycisz</item>
+        <item>wyłącz wyciszenie</item>
+        <item>włącz mikrofon</item>
+        <item>wyłącz mikrofon</item>
+        <item>wycisz mikrofon</item>
+        <item>mikrofon</item>
+    </string-array>
+    <string-array name="voice_cmd_describe">
+        <item>opisz ekran</item>
+        <item>przeczytaj ekran</item>
+        <item>co jest na ekranie</item>
+        <item>przeczytaj mi to</item>
+        <item>opisz</item>
+    </string-array>
+</resources>

@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 連線與重連 -->
+    <string name="stream_connecting">Menyambungkan…</string>
+    <string name="stream_reconnecting">Menyambung ulang (%1$d/%2$d)</string>
+
+    <!-- 快捷面板 -->
+    <string name="stream_panel_title">Panel cepat</string>
+    <string name="stream_panel_quality">Kualitas video</string>
+    <string name="stream_quality_value">%1$dp · %2$d fps · %3$s</string>
+    <string name="stream_quality_live">%1$d fps · %2$dp</string>
+    <string name="stream_quality_unknown">Belum dimulai</string>
+    <string name="stream_quality_resolution">Resolusi</string>
+    <string name="stream_quality_fps">Kecepatan frame</string>
+    <string name="stream_quality_fps_format">%1$d fps</string>
+    <string name="stream_quality_apply">Sambung ulang untuk menerapkan</string>
+    <string name="stream_quality_apply_note">Gambar akan berhenti beberapa detik saat menyambung ulang.</string>
+    <string name="stream_quality_remote_note">Koneksi jarak jauh tidak bisa diganti di tengah sesi. Pilihanmu berlaku saat terhubung berikutnya.</string>
+    <string name="stream_quality_more_note">1080p dan 60 fps adalah fitur Pro. Codec, bitrate, dan dekoder ada di Setelan.</string>
+    <string name="stream_quality_more_note_free">Codec, bitrate, dan dekoder ada di Setelan.</string>
+    <string name="stream_panel_scaling">Penskalaan</string>
+    <string name="stream_scaling_fit">Pas di layar</string>
+    <string name="stream_scaling_stretch">Regangkan penuh</string>
+    <string name="stream_scaling_crop">Perbesar penuh</string>
+    <string name="stream_panel_layout">Tata letak</string>
+    <string name="stream_layout_auto">Otomatis</string>
+    <string name="stream_layout_overlay">Overlay</string>
+    <string name="stream_layout_split">Terbagi</string>
+    <string name="stream_layout_subtitle">Pilihan Terbagi memisahkan gambar dan gamepad layar agar tidak saling menutupi. Pilihan Otomatis membagi layar saat layar tegak atau ponsel lipat setengah terbuka.</string>
+    <string name="stream_pad_preset_compact">Ringkas</string>
+    <string name="stream_pad_preset_standard">Standar</string>
+    <string name="stream_pad_preset_subtitle">Pilihan Ringkas memakai tombol yang lebih kecil dan lebih samar agar gambar tertutup lebih sedikit. Pilihan Standar memakai gamepad ukuran penuh. Pilihan Kustom memakai tata letak buatan Anda.</string>
+    <string name="stream_pad_preset_custom">Kustom</string>
+    <string name="stream_pad_preset_custom_empty">Belum ada tata letak kustom. Buat di Setelan → Tata letak gamepad.</string>
+    <string name="stream_panel_pad">Gamepad</string>
+    <string name="stream_pad_visible_subtitle">Pilihan Otomatis menyembunyikan gamepad layar saat ada gamepad fisik yang tersambung; pilihan Selalu membuat keduanya bisa dipakai bersamaan.</string>
+    <string name="stream_pad_auto">Otomatis</string>
+    <string name="stream_pad_always">Selalu</string>
+    <string name="stream_pad_hidden">Tersembunyi</string>
+    <string name="stream_pad_alpha">Opasitas overlay</string>
+    <string name="stream_pad_scrim">Peredup layar</string>
+    <string name="stream_pad_scrim_subtitle">Menggelapkan gambar agar tombol di layar lebih menonjol. 0% berarti mati.</string>
+    <string name="stream_pad_coexist_hint">Kontroler fisik tersambung. Tampilkan gamepad layar juga?</string>
+    <string name="stream_pad_coexist_action">Tampilkan keduanya</string>
+    <string name="stream_pad_coexist_dismiss">Nanti saja</string>
+    <string name="stream_panel_actions">Aksi</string>
+    <string name="stream_screenshot">Tangkapan layar</string>
+    <string name="stream_screenshot_saved">Tangkapan layar tersimpan di galeri foto Anda.</string>
+    <string name="stream_screenshot_failed">Tidak bisa menyimpan tangkapan layar.</string>
+    <string name="stream_key_frame">Perbaiki gambar</string>
+    <string name="stream_key_frame_requested">Meminta gambar baru dari konsol.</string>
+    <string name="stream_switch_controller">Beralih ke mode kontroler</string>
+    <string name="stream_close_panel">Tutup</string>
+    <string name="stream_end_session">Akhiri sesi</string>
+    <string name="stream_hold_to_exit">Tahan untuk keluar</string>
+
+    <!-- 共用按鈕 -->
+    <string name="stream_ok">OK</string>
+    <string name="stream_cancel">Batal</string>
+    <string name="stream_back_home">Kembali ke beranda</string>
+    <string name="stream_open_doctor">Dokter Koneksi</string>
+
+    <!-- 結束確認 -->
+    <string name="stream_confirm_end_title">Akhiri sesi?</string>
+    <string name="stream_confirm_end_text">Gamenya tetap berjalan di konsol.</string>
+
+    <!-- 登入 PIN -->
+    <string name="stream_login_pin_title">PIN login</string>
+    <string name="stream_login_pin_text">Konsol meminta PIN yang Anda setel untuk akses jarak jauh.</string>
+    <string name="stream_login_pin_hint">PIN 4 digit</string>
+    <string name="stream_login_pin_incorrect">PIN itu tidak berhasil. Coba lagi.</string>
+
+    <!-- 主機要求輸入文字（19 B1） -->
+
+    <!-- 結束原因 -->
+    <string name="stream_end_stopped_title">Sesi berakhir</string>
+    <string name="stream_end_stopped_body">Anda mengakhiri sesi ini.</string>
+    <string name="stream_end_in_use_title">Konsol sedang sibuk</string>
+    <string name="stream_end_in_use_body">Seseorang sudah melakukan streaming dari konsol ini. Akhiri sesi tersebut lalu coba lagi.</string>
+    <string name="stream_end_shutdown_title">Konsol dimatikan</string>
+    <string name="stream_end_shutdown_body">Konsol sudah dimatikan. Bangunkan lalu mulai lagi.</string>
+    <string name="stream_end_version_title">Perlu pembaruan aplikasi</string>
+    <string name="stream_end_version_body">Sistem konsol sudah diperbarui. Silakan tunggu pembaruan aplikasi yang mendukungnya.</string>
+    <string name="stream_end_unreachable_title">Tidak bisa menjangkau konsol</string>
+    <string name="stream_end_unreachable_body">Pastikan ponsel dan konsol berada di jaringan Wi-Fi yang sama dan Remote Play sudah aktif.</string>
+    <string name="stream_end_unreachable_remote_body">Saluran data ke konsol tidak tembus. Jika aplikasi VPN atau proxy sedang aktif, tambahkan Relaypad ke daftar pengecualiannya. Anda juga bisa memeriksa jaringan konsol di Dokter Koneksi.</string>
+    <string name="stream_end_vpn_hint">Ada VPN yang aktif selama koneksi ini. Jika itu aplikasi VPN atau proxy, tambahkan Relaypad ke daftar pengecualiannya lalu coba lagi.</string>
+    <string name="stream_end_setup_failed_title">Konsol tidak memulai sesi</string>
+    <string name="stream_end_setup_failed_body">Koneksi ke konsol berhasil, tetapi konsol berhenti saat sesi sedang dimulai. Tunggu sebentar lalu coba lagi. Jika terus terjadi, ketuk Bagikan diagnostik dan kirimkan kepada kami.</string>
+    <string name="stream_share_diagnostics">Bagikan diagnostik</string>
+    <string name="stream_end_disconnected_title">Koneksi terputus</string>
+    <string name="stream_end_disconnected_body">Konsol memutus koneksi. Biasanya ini karena sinyal Wi-Fi lemah.</string>
+    <string name="stream_end_unknown_title">Sesi berakhir</string>
+    <string name="stream_end_unknown_body">Sesi berakhir karena alasan yang tidak diketahui.</string>
+    <string name="stream_end_regist_title">Konsol menolak koneksi</string>
+    <string name="stream_end_regist_body">Konsol tidak bisa masuk ke akun Anda. Periksa apakah konsol sudah masuk, apakah main jarak jauh sudah aktif, dan apakah aplikasi memakai akun yang sama.</string>
+    <string name="stream_end_remote_play_off_title">Remote Play mati di konsol</string>
+    <string name="stream_end_remote_play_off_body">Konsol menyala, tapi tidak menerima koneksi Remote Play. Di konsol, buka Setelan → Sistem → Remote Play, nyalakan Aktifkan Remote Play, lalu coba lagi.</string>
+    <string name="stream_end_not_found_title">Konsol tidak tersimpan</string>
+    <string name="stream_end_not_found_body">Konsol ini sudah tidak ada di daftar Anda. Tambahkan lagi untuk melakukan streaming.</string>
+    <string name="stream_end_repair_title">Penyandingan perlu diperbaiki</string>
+    <string name="stream_end_repair_body">Kunci tersimpan untuk konsol ini tidak bisa dibaca. Sandingkan lagi dengan konsol.</string>
+    <string name="stream_end_no_address_title">Tidak ada alamat tersimpan</string>
+    <string name="stream_end_no_address_body">Temukan dulu konsol di jaringan Anda, lalu mulai streaming.</string>
+
+    <string name="stream_share">Bagikan</string>
+    <string name="stream_usb_pad_title">Kontroler lewat USB</string>
+    <string name="stream_usb_pad_permission">Izinkan akses USB untuk memakai trigger adaptif dan haptik</string>
+    <string name="stream_usb_pad_grant">Izinkan</string>
+    <string name="stream_usb_pad_busy_title">Akses USB diblokir</string>
+    <string name="stream_usb_pad_busy_body">Driver lain di ponsel ini sedang memegang kontroler sehingga efeknya tidak bisa dikirim. Sambungkan lewat Bluetooth saja.</string>
+
+    <string name="stream_minimal_mode">Mode minimal</string>
+    <string name="stream_minimal_mode_subtitle">Sembunyikan pad di layar dan sisakan gambarnya saja</string>
+
+    <string name="stream_perf_overlay">Overlay performa</string>
+    <string name="stream_perf_overlay_subtitle">Menampilkan angka video dan jaringan secara langsung di atas gambar</string>
+    <string name="stream_perf_style_compact">Ringkas</string>
+    <string name="stream_perf_style_detailed">Detail</string>
+    <string name="stream_stats_video">Video</string>
+    <string name="stream_stats_fps">Frame</string>
+    <string name="stream_stats_bitrate">Bitrate</string>
+    <string name="stream_stats_rtt">Waktu bolak-balik</string>
+    <string name="stream_stats_loss">Paket hilang</string>
+    <string name="stream_stats_decode">Dekode</string>
+    <string name="stream_stats_render">Render</string>
+    <string name="stream_stats_total">Total ≈ Waktu bolak-balik + Dekode + Render</string>
+    <string name="stream_stats_latency_short">Latensi</string>
+    <string name="stream_stats_loss_short">Hilang</string>
+
+    <string name="stream_notice_hevc_unavailable">Perangkat ini tidak bisa mendekode HEVC, jadi streaming memakai H.264.</string>
+    <string name="stream_notice_hdr_unavailable">Perangkat atau layar ini tidak bisa menampilkan HDR, jadi streaming memakai SDR.</string>
+    <string name="stream_notice_codec_ps4_h264">PS4 hanya streaming dalam H.264, jadi HEVC dimatikan untuk konsol ini.</string>
+    <string name="stream_notice_fsr_unavailable">Perangkat ini tidak bisa menjalankan FSR, jadi gambar ditampilkan langsung.</string>
+    <string name="stream_notice_mic_denied">Izin mikrofon ditolak.</string>
+    <string name="stream_notice_mic_failed">Tidak bisa menyalakan mikrofon.</string>
+    <string name="stream_notice_mic_not_connected">Sambungkan dulu ke konsol.</string>
+    <string name="stream_cant_display">Konsol sedang menampilkan konten yang tidak bisa di-streaming. Gambar akan kembali setelah Anda keluar dari layar itu.</string>
+
+    <string name="stream_remote_title">Koneksi jarak jauh</string>
+    <string name="stream_remote_back">Kembali</string>
+    <string name="stream_remote_cancel">Batal</string>
+    <string name="stream_remote_retry">Coba lagi</string>
+    <string name="stream_remote_open_doctor">Buka Dokter Koneksi</string>
+    <string name="stream_remote_failed_section">Tidak bisa tersambung</string>
+    <string name="stream_remote_retrying">Percobaan pertama tidak berhasil. Mencoba lagi dengan tebakan port yang lebih luas.</string>
+    <string name="stream_remote_step_token">Masuk ke akun Anda</string>
+    <string name="stream_remote_step_session">Membuka sesi jarak jauh</string>
+    <string name="stream_remote_step_addresses">Bertukar alamat jaringan</string>
+    <string name="stream_remote_step_direct">Membangun koneksi langsung</string>
+    <string name="stream_remote_fail_no_account">Tambahkan akun dulu. Masuk di dalam aplikasi atau lewat browser sama-sama bisa; pencarian Online ID tidak bisa.</string>
+    <string name="stream_remote_fail_needs_relogin">Sesi masuk akun ini sudah kedaluwarsa, atau dilakukan sebelum fitur koneksi jarak jauh ada. Masuk sekali lagi lalu coba lagi.</string>
+    <string name="stream_remote_fail_needs_match">Konsol ini belum dicocokkan dengan konsol mana pun di akun Anda. Buka Konsol di akun Anda lalu pilih sekali.</string>
+    <string name="stream_remote_fail_needs_pairing">Konsol ini tidak punya kunci penyandingan di ponsel ini. Sandingkan sekali di rumah dulu.</string>
+    <string name="stream_remote_fail_host_remote_off">Fitur main jarak jauh dinonaktifkan di konsol itu sendiri. Aktifkan lewat Setelan → Sistem → Remote Play → Aktifkan Remote Play.</string>
+    <string name="stream_remote_fail_check_remote_play">Pastikan juga Remote Play di konsol masih aktif: Setelan → Sistem → Remote Play → Aktifkan Remote Play.</string>
+    <string name="stream_remote_fail_psn">Layanan akun tidak menjawab. Periksa koneksi Anda lalu coba lagi sebentar lagi. Jika PlayStation Network sulit dijangkau dari tempat Anda, buka Setelan → Proxy koneksi PSN untuk mengarahkan lalu lintas PSN lewat aplikasi proxy di ponsel Anda.</string>
+    <string name="stream_remote_fail_host_offline">Konsol tidak menjawab. Pastikan konsol menyala atau dalam mode istirahat, dan opsi “Tetap Terhubung ke Internet” serta “Aktifkan Menyalakan Konsol dari Jaringan” aktif di setelan dayanya.</string>
+    <string name="stream_remote_fail_nat_symmetric">Jaringan Anda saat ini tidak mengizinkan koneksi langsung. Coba jaringan lain, aktifkan tebakan port di setelan, atau pakai VPN yang menempatkan Anda di jaringan yang sama dengan konsol.</string>
+    <string name="stream_remote_fail_cgnat">Operator Anda membagi satu alamat publik untuk banyak pengguna, jadi konsol tidak bisa menjangkau Anda secara langsung. Penerusan port manual tidak membantu di sini; coba jaringan lain atau pakai VPN.</string>
+    <string name="stream_remote_fail_signaling_timeout">Konsol sudah menerima permintaan, tetapi balasannya terlalu lama kembali lewat PlayStation Network. Coba lagi. Jika PSN lambat atau tidak stabil di tempat Anda, atur Setelan → Proxy koneksi PSN. Pastikan juga “Tetap Terhubung ke Internet” aktif di setelan daya konsol.</string>
+    <string name="stream_remote_fail_host_network_strict">Sisi ponsel Anda tampak baik, tetapi konsol berada di balik lebih dari satu lapis NAT (modem tidak dalam mode bridge, atau penyedia memakai CGNAT), jadi koneksi langsung jarang tembus. Pasang modem ke mode bridge atau nyalakan UPnP di router, minta alamat IP publik ke penyedia, atau pakai VPN ke rumah seperti Tailscale.</string>
+    <string name="stream_remote_fail_vpn_blocking">Aplikasi VPN atau proxy di ponsel ini menangkap stream game. Tambahkan Relaypad ke daftar pengecualiannya (proxy per aplikasi), lalu masukkan port lokalnya di Setelan → Proxy koneksi PSN, misalnya 127.0.0.1:7890.</string>
+    <string name="stream_remote_fail_punch">Konsol tidak bisa dijangkau secara langsung. Biasanya ini berarti jaringannya memblokir: coba jaringan lain, atau pakai VPN yang menempatkan Anda di jaringan yang sama dengan konsol.</string>
+    <string name="stream_remote_fail_cancelled">Dibatalkan.</string>
+    <string name="stream_remote_fail_unknown">Tidak bisa tersambung. Dokter Koneksi bisa menunjukkan bagian jaringan mana yang bermasalah.</string>
+    <string name="stream_remote_fail_disabled">Koneksi jarak jauh sementara tidak tersedia. Perbarui aplikasi atau coba lagi nanti.</string>
+    <string name="stream_remote_open_accounts">Buka akun</string>
+    <string name="stream_remote_open_match">Cocokkan konsol</string>
+    <string name="stream_remote_open_pairing">Sandingkan konsol</string>
+    <string name="stream_remote_open_psn_proxy">Setelan proxy koneksi PSN</string>
+
+    <!-- 外接顯示（13）：手機接電視，畫面過去、手柄留下 -->
+    <string name="stream_external_stage_title">Gambar ada di TV</string>
+    <string name="stream_external_stage_body">Layar ini adalah kontroler Anda. Cabut kabelnya atau hentikan transmisi layar untuk mengembalikan gambarnya ke sini.</string>
+    <string name="stream_external_locked">Ada layar yang tersambung. Pro hanya mengirim gambar game ke sana dan membiarkan kontroler tetap di ponsel Anda.</string>
+    <string name="stream_external_locked_action">Buka kunci</string>
+    <string name="stream_external_hint_title">Aktifkan mode game di TV Anda</string>
+    <string name="stream_external_hint_body">Di mode gambar biasa, kebanyakan TV menambah 60 sampai 120 ms penundaan. Mode game menurunkannya jadi 10 sampai 30 ms, dan itu perubahan paling berpengaruh yang bisa Anda lakukan. Kabel juga lebih cepat daripada transmisi layar, yang menambah 100 ms atau lebih.</string>
+    <string name="stream_external_hint_dismiss">Mengerti</string>
+    <!-- 直播助手（docs/28 §4.1、§7.2）：QuickPanel 入口、HDR 提示、返回確認多的一句 -->
+    <string name="stream_live_entry">Mulai live</string>
+    <string name="stream_live_entry_subtitle">Siarkan game ini ke channel Anda</string>
+    <string name="stream_live_entry_active">Anda sedang live. Ketuk untuk kontrol siaran.</string>
+    <string name="stream_live_hdr_notice">HDR aktif, jadi warna di siaran Anda bisa terlihat pudar. Untuk warna yang akurat, matikan HDR di setelan lalu sambung ulang.</string>
+    <string name="stream_confirm_end_live">Anda sedang live. Keluar dari layar ini akan mengakhiri siaran.</string>
+</resources>

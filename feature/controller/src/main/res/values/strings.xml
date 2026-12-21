@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 控制器頁 -->
+    <string name="controller_title">Controller</string>
+    <string name="controller_menu">Menu</string>
+    <string name="controller_hold_to_exit">Hold to exit</string>
+    <string name="controller_hud_link" translatable="false">LINK // %1$s</string>
+    <string name="controller_hud_battery">BAT %1$d%%</string>
+    <string name="controller_close_menu">Close</string>
+    <string name="controller_exit">Exit</string>
+    <string name="controller_open_doctor">Connection doctor</string>
+    <string name="controller_ok">OK</string>
+    <string name="controller_cancel">Cancel</string>
+    <string name="controller_retry">Retry</string>
+    <string name="controller_unlock">Unlock</string>
+
+    <string name="controller_phase_loading">Loading</string>
+    <string name="controller_phase_connecting">Connecting</string>
+    <string name="controller_phase_waking">Wake attempt %1$d</string>
+    <string name="controller_phase_connected">Connected</string>
+    <string name="controller_phase_ended">Ended</string>
+    <string name="controller_phase_failed">Failed</string>
+
+    <string name="controller_section_layout">Layout</string>
+    <string name="controller_remote_layout">Remote layout</string>
+    <string name="controller_remote_layout_subtitle">Big keys for media apps</string>
+    <string name="controller_layout_current">Current</string>
+    <string name="controller_layout_remote_note">The remote layout is in use. Turn it off to pick another layout.</string>
+    <string name="controller_edit_layout">Edit layout</string>
+
+    <string name="controller_section_input">Input</string>
+    <string name="controller_gyro">Motion sensing</string>
+    <string name="controller_gyro_subtitle">Send gyroscope and accelerometer</string>
+    <string name="controller_haptics">Button haptics</string>
+    <string name="controller_mic">Microphone</string>
+    <string name="controller_mic_muted">Muted</string>
+    <string name="controller_mic_live">Live</string>
+
+    <string name="controller_section_actions">Actions</string>
+    <string name="controller_wake">Wake console</string>
+    <string name="controller_sleep">Put console to rest</string>
+    <string name="controller_home">Console home</string>
+    <string name="controller_lock">Lock screen</string>
+    <string name="controller_lock_subtitle">Ignore touches until unlocked</string>
+    <string name="controller_switch_stream">Switch to streaming</string>
+
+    <string name="controller_notice_wake_sent">Wake-up packet sent. Give the console a few seconds.</string>
+    <string name="controller_notice_wake_failed">Could not send the wake-up packet.</string>
+    <string name="controller_notice_sleep_sent">Rest request sent.</string>
+
+    <string name="controller_login_pin_title">Login PIN</string>
+    <string name="controller_login_pin_hint">Enter the PIN shown on the console</string>
+    <string name="controller_login_pin_incorrect">Wrong PIN, try again.</string>
+
+    <string name="controller_ended_title">Session ended</string>
+    <string name="controller_failed_title">Cannot start</string>
+    <string name="controller_error_not_found">This console is no longer saved.</string>
+    <string name="controller_error_needs_repair">Pairing keys are missing after a restore. Pair the console again.</string>
+    <string name="controller_error_no_address">No address is known for this console. Scan for it first.</string>
+    <string name="controller_error_start_failed">The session could not be started.</string>
+
+    <string name="controller_quit_stopped">Stopped.</string>
+    <string name="controller_quit_refused">The console refused the connection.</string>
+    <string name="controller_quit_in_use">Remote Play is already in use on the console.</string>
+    <string name="controller_quit_crash">The console ended the session unexpectedly.</string>
+    <string name="controller_quit_version">The console system version is not supported yet. Please wait for an app update.</string>
+    <string name="controller_quit_unreachable">Could not reach the console.</string>
+    <string name="controller_quit_disconnected">The console disconnected.</string>
+    <string name="controller_quit_shutdown">The console shut down.</string>
+    <string name="controller_quit_regist_failed">The console could not sign in to your account. Check that it is signed in, that remote play is turned on, and that the app uses the same account.</string>
+    <string name="controller_quit_remote_play_off">Remote play is switched off on the console. On the console, open Settings, System, Remote Play, turn on Enable Remote Play, and try again.</string>
+    <string name="controller_quit_unknown">Unknown reason.</string>
+
+    <!-- 佈局編輯器 -->
+    <string name="editor_section_control">Selected control</string>
+    <string name="editor_select_hint">Tap a control to select it, drag to move.</string>
+    <string name="editor_size">Size</string>
+    <string name="editor_opacity">Opacity</string>
+    <string name="editor_hide">Hide this control</string>
+    <string name="editor_show">Show this control</string>
+    <string name="editor_section_layout">Layout</string>
+    <string name="editor_presets">Presets</string>
+    <string name="editor_presets_text">Replace the current layout with a preset.</string>
+    <string name="editor_export">Export JSON</string>
+    <string name="editor_export_subtitle">Copies the layout to the clipboard</string>
+    <string name="editor_import">Import JSON</string>
+    <string name="editor_import_subtitle">Reads a layout from the clipboard</string>
+    <string name="editor_close">Close</string>
+    <string name="editor_save">Save</string>
+    <string name="editor_unsaved">Unsaved changes</string>
+    <string name="editor_saved">Layout saved.</string>
+    <string name="editor_import_failed">The clipboard does not contain a valid layout.</string>
+    <string name="editor_imported">Layout imported. Save to keep it.</string>
+    <string name="editor_exported">Layout copied to the clipboard.</string>
+    <string name="editor_panel_expand">Show the editor panel</string>
+    <string name="editor_panel_collapse">Hide the editor panel</string>
+    <string name="editor_panel_swap_side">Move the panel to the other side</string>
+
+    <!-- 佈局清單頁（19 B2c） -->
+    <string name="layouts_title">Pad layouts</string>
+    <string name="layouts_hint">Tap a layout to edit it. Editing a built-in layout saves your changes as a copy.</string>
+    <string name="layouts_tab_landscape">Landscape</string>
+    <string name="layouts_tab_portrait">Portrait</string>
+    <string name="layouts_builtin_tag">Built-in</string>
+    <string name="layouts_rename">Rename</string>
+    <string name="layouts_rename_title">Rename layout</string>
+    <string name="layouts_rename_hint">This name shows in the layout menu on the pad screen.</string>
+    <string name="layouts_rename_label">Name</string>
+    <string name="layouts_delete">Delete</string>
+    <string name="layouts_delete_title">Delete this layout?</string>
+    <string name="layouts_delete_text">%1$s will be deleted. You can\'t undo this.</string>
+    <string name="controller_section_gamepad">Physical controller</string>
+    <string name="controller_gamepad_none">No controller connected. Bluetooth and USB controllers are forwarded automatically.</string>
+    <string name="controller_gamepad_active">Using %1$s. Open the menu to show the on-screen pad.</string>
+    <string name="controller_virtual_pad">On-screen pad</string>
+    <string name="controller_virtual_pad_subtitle">Auto keeps the on-screen pad on this page and hides it only in streaming while a controller is connected. Always shows it on both.</string>
+    <string name="controller_pad_auto">Auto</string>
+    <string name="controller_pad_always">Always</string>
+    <string name="controller_pad_hidden">Hidden</string>
+    <string name="controller_gamepad_connected_hint">%1$s connected. To see the game on this phone, switch to streaming.</string>
+    <string name="controller_pad_alpha">On-screen pad opacity</string>
+    <string name="controller_confirm_end_title">End the session?</string>
+    <string name="controller_confirm_end_text">The connection to the console will be closed.</string>
+    <string name="controller_mic_off">Off. Tap to turn on</string>
+    <string name="controller_notice_mic_denied">Microphone permission was denied.</string>
+    <string name="controller_notice_mic_failed">Could not start the microphone.</string>
+    <string name="controller_notice_mic_not_connected">Connect to the console first.</string>
+    <string name="controller_gamepad_mapping">Button mapping</string>
+
+    <!-- 手柄映射頁 -->
+    <string name="mapping_title">Button mapping</string>
+    <string name="mapping_back">Back</string>
+    <string name="mapping_section_devices">Controllers</string>
+    <string name="mapping_selected">Editing</string>
+    <string name="mapping_empty_title">No controller connected</string>
+    <string name="mapping_empty_description">Connect a controller over Bluetooth or USB, then come back here.</string>
+    <string name="mapping_section_test">Live test</string>
+    <string name="mapping_section_buttons">Buttons</string>
+    <string name="mapping_unbound">Not bound</string>
+    <string name="mapping_clear">Clear</string>
+    <string name="mapping_section_combos">Combos</string>
+    <string name="mapping_combos_note">Button combos are fixed. To reach PS, touchpad or MIC with a single button, map it under Buttons above.</string>
+    <string name="mapping_section_axes">Sticks</string>
+    <string name="mapping_invert">Invert</string>
+    <string name="mapping_reset">Reset</string>
+    <string name="mapping_save">Save</string>
+    <string name="mapping_cancel">Cancel</string>
+    <string name="mapping_capture_title">Bind %1$s</string>
+    <string name="mapping_capture_text">Press a button on the controller.</string>
+    <string name="mapping_saved">Mapping saved for this controller.</string>
+    <string name="mapping_reset_done">Reset to the default mapping. Save to keep it.</string>
+</resources>

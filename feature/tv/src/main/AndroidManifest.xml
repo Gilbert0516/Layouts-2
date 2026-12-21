@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- TV 的 uses-feature、LEANBACK_LAUNCHER 與 banner 宣告在 app 的 manifest（單一 Activity 在那裡）。 -->
+<manifest />

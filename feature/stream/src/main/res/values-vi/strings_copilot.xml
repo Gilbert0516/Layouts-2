@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AI 副駕駛：串流頁入口、提問列、字幕條、錯誤文案（docs/23/06 §3.2、§3.3、§3.9）。 -->
+<resources>
+    <!-- HUD 入口（無障礙描述） -->
+    <string name="copilot_hud_voice">Hỏi AI bằng giọng nói</string>
+
+    <!-- 提問列 -->
+    <string name="copilot_prompt_listening">Đang nghe…</string>
+    <string name="copilot_prompt_mic">Giữ để nói</string>
+    <string name="copilot_prompt_no_speech">Chưa nghe rõ. Giữ để nói lại</string>
+    <string name="copilot_prompt_mic_denied">Không có quyền dùng micrô. Hãy gõ trong bảng hướng dẫn game</string>
+    <string name="copilot_close">Đóng</string>
+
+    <!-- 字幕條 -->
+    <string name="copilot_bar_thinking">Đang suy nghĩ…</string>
+    <string name="copilot_bar_guess">Phỏng đoán</string>
+    <string name="copilot_bar_expand">Xem toàn bộ câu trả lời</string>
+    <string name="copilot_bar_collapse">Thu gọn</string>
+    <string name="copilot_open_settings">Mở Cài đặt</string>
+
+    <!-- 快捷面板 -->
+    <string name="copilot_panel_title">Trợ lý AI</string>
+    <string name="copilot_panel_enabled">Hỏi về màn hình</string>
+    <string name="copilot_panel_enabled_subtitle">Hình ảnh chỉ được gửi tới nhà cung cấp của bạn khi bạn hỏi</string>
+    <string name="copilot_panel_describe">Mô tả màn hình</string>
+
+    <!-- 錯誤：每一種 CopilotError 一條 -->
+    <string name="copilot_bar_error_no_key">Hãy thêm API key trong Cài đặt trước</string>
+    <string name="copilot_bar_error_unauthorized">Key này không được chấp nhận. Hãy kiểm tra trong Cài đặt</string>
+    <string name="copilot_bar_error_rate_limited">Hỏi dồn dập quá. Chờ một chút rồi thử lại</string>
+    <string name="copilot_bar_error_timeout">Nhà cung cấp không phản hồi</string>
+    <string name="copilot_bar_error_network">Không kết nối được tới nhà cung cấp. Hãy kiểm tra kết nối mạng</string>
+    <string name="copilot_bar_error_refused">Tôi sẽ không trả lời câu này</string>
+    <string name="copilot_bar_error_server">Nhà cung cấp đang gặp sự cố. Hãy thử lại sau</string>
+    <string name="copilot_bar_error_malformed">Phản hồi bị lỗi. Hãy thử hỏi lại</string>
+    <string name="copilot_bar_error_unknown">Đã có lỗi xảy ra. Hãy thử lại</string>
+    <string name="copilot_bar_error_search_disabled">Tổ chức của key này đã tắt tính năng tìm kiếm web.</string>
+
+    <!-- 攻略面板（docs/23/08 §2.2、§2.3） -->
+    <string name="copilot_hud_guide">Hướng dẫn game</string>
+    <string name="copilot_panel_guide">Bảng hướng dẫn game</string>
+    <string name="copilot_guide_title">Hướng dẫn</string>
+    <string name="copilot_guide_tab_current">Hiện tại</string>
+    <string name="copilot_guide_tab_recent">Gần đây</string>
+    <string name="copilot_guide_game_hint">Tên game (giúp chính xác hơn)</string>
+    <string name="copilot_guide_topic_hint">Bạn cần giúp gì?</string>
+    <string name="copilot_guide_search">Tìm</string>
+    <string name="copilot_guide_cancel">Hủy</string>
+    <string name="copilot_guide_quick_boss">Đánh boss</string>
+    <string name="copilot_guide_quick_stuck">Kẹt cốt truyện</string>
+    <string name="copilot_guide_quick_collect">Vật phẩm sưu tầm</string>
+    <string name="copilot_guide_quick_build">Build &amp; kỹ năng</string>
+    <string name="copilot_guide_quick_start">Cho người mới</string>
+    <string name="copilot_guide_suggest_loading">Đang xem màn hình để nhận diện game…</string>
+    <string name="copilot_guide_suggest_refresh">Nhận diện lại</string>
+    <string name="copilot_guide_searching">Đang tìm…</string>
+    <string name="copilot_guide_searching_query">Đang tìm: %1$s</string>
+    <plurals name="copilot_guide_searched_count">
+        <item quantity="other">%1$d lượt tìm</item>
+    </plurals>
+    <string name="copilot_guide_elapsed">%1$d giây</string>
+    <string name="copilot_guide_plain_notice">Không tìm trên web: nội dung dựa trên kiến thức sẵn có của mô hình nên có thể đã lỗi thời.</string>
+    <string name="copilot_guide_search_incomplete">Một số lượt tìm chưa hoàn tất.</string>
+    <string name="copilot_guide_sources">Nguồn</string>
+    <string name="copilot_guide_version">v%1$d</string>
+    <string name="copilot_guide_copy">Sao chép</string>
+    <string name="copilot_guide_copied">Đã sao chép</string>
+    <string name="copilot_guide_followup_hint">Hỏi thêm hoặc yêu cầu viết lại…</string>
+    <string name="copilot_guide_attach_frame">Đính kèm màn hình hiện tại</string>
+    <string name="copilot_guide_send">Gửi</string>
+    <string name="copilot_guide_recent_empty">Các hướng dẫn bạn đã tìm sẽ được lưu ở đây.</string>
+    <string name="copilot_guide_delete">Xóa</string>
+    <string name="copilot_guide_disclaimer">Nếu khác với gợi ý trong game, hãy làm theo game.</string>
+    <string name="copilot_guide_unknown_game">Game không xác định</string>
+    <string name="copilot_guide_section_summary">Tóm tắt</string>
+    <string name="copilot_guide_section_prep">Chuẩn bị</string>
+    <string name="copilot_guide_section_steps">Các bước</string>
+    <string name="copilot_guide_section_pitfalls">Lỗi thường gặp</string>
+    <string name="copilot_guide_step_done">Xong</string>
+    <string name="copilot_guide_step_todo">Chưa làm</string>
+</resources>

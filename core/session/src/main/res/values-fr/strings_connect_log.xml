@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="connect_log_token_refreshed">Connexion au compte actualisée</string>
+    <string name="connect_log_token_reused">Connexion au compte encore valide, réutilisée</string>
+    <string name="connect_log_nat_ok">Le type de réseau permet une connexion directe</string>
+    <string name="connect_log_nat_strict">Type de réseau strict, un deuxième essai peut être nécessaire</string>
+    <string name="connect_log_upnp_searching">Interrogation du routeur sur l\'UPnP…</string>
+    <string name="connect_log_upnp_found">Le routeur prend en charge l\'UPnP, port ouvert</string>
+    <string name="connect_log_upnp_not_found">Pas d\'UPnP sur le routeur, étape ignorée</string>
+    <string name="connect_log_upnp_skipped">Pas d\'UPnP sur ce réseau la dernière fois, étape ignorée</string>
+    <string name="connect_log_public_address">Adresse publique : %1$s</string>
+    <string name="connect_log_public_address_found">Adresse publique trouvée</string>
+    <string name="connect_log_session_created">Session ouverte sur PlayStation Network</string>
+    <string name="connect_log_console_notified">Demande envoyée à PlayStation Network pour prévenir la console</string>
+    <string name="connect_log_waiting_console">En attente de la réponse de la console…</string>
+    <string name="connect_log_console_answered_from">La console a répondu depuis %1$s</string>
+    <string name="connect_log_console_answered">La console a répondu</string>
+    <string name="connect_log_connected">Connexion directe établie</string>
+    <string name="connect_log_retrying">Le premier essai n\'est pas passé, nouvelle tentative autrement</string>
+    <string name="connect_log_registering">Enregistrement de ce téléphone auprès de la console…</string>
+    <string name="connect_log_registered_with">Enregistré auprès de %1$s</string>
+    <string name="connect_log_registered">Enregistré auprès de la console</string>
+    <string name="connect_log_failed">Cette tentative n\'a pas abouti</string>
+</resources>

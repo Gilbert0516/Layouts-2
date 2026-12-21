@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="connect_log_token_refreshed">Login da conta atualizado</string>
+    <string name="connect_log_token_reused">Login da conta ainda válido, reaproveitado</string>
+    <string name="connect_log_nat_ok">O tipo de rede permite conexão direta</string>
+    <string name="connect_log_nat_strict">Tipo de rede restrito, pode precisar de uma segunda tentativa</string>
+    <string name="connect_log_upnp_searching">Perguntando ao roteador sobre UPnP…</string>
+    <string name="connect_log_upnp_found">O roteador suporta UPnP, porta aberta</string>
+    <string name="connect_log_upnp_not_found">O roteador não tem UPnP, ignorado</string>
+    <string name="connect_log_upnp_skipped">Esta rede já não tinha UPnP antes, ignorado</string>
+    <string name="connect_log_public_address">Endereço público: %1$s</string>
+    <string name="connect_log_public_address_found">Endereço público encontrado</string>
+    <string name="connect_log_session_created">Sessão aberta na PlayStation Network</string>
+    <string name="connect_log_console_notified">Pedido enviado à PlayStation Network para avisar o console</string>
+    <string name="connect_log_waiting_console">Aguardando resposta do console…</string>
+    <string name="connect_log_console_answered_from">O console respondeu de %1$s</string>
+    <string name="connect_log_console_answered">O console respondeu</string>
+    <string name="connect_log_connected">Conexão direta estabelecida</string>
+    <string name="connect_log_retrying">A primeira tentativa não passou, tentando de outro jeito</string>
+    <string name="connect_log_registering">Registrando este celular no console…</string>
+    <string name="connect_log_registered_with">Registrado em %1$s</string>
+    <string name="connect_log_registered">Registrado no console</string>
+    <string name="connect_log_failed">Esta tentativa não deu certo</string>
+</resources>

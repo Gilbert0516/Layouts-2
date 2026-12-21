@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- タイトル -->
+    <string name="pro_title">Pro のロックを解除</string>
+    <string name="pro_subtitle">一度の購入で、すべてがずっと使えます。定期購入も広告もありません。</string>
+    <string name="pro_close">閉じる</string>
+
+    <!-- 無料版と Pro の比較 -->
+    <string name="pro_column_free">無料</string>
+    <string name="pro_row_controller">コントローラーモードのすべて</string>
+    <string name="pro_row_stream_local">ローカルでの 720p / 30 fps ストリーミング</string>
+    <string name="pro_row_doctor">接続診断</string>
+    <string name="pro_row_hosts">複数のゲーム機とアカウント</string>
+    <string name="pro_row_resolution">1080p と 60 fps</string>
+    <string name="pro_row_bitrate">ビットレートの手動設定</string>
+    <string name="pro_row_hevc">HEVC と HDR</string>
+    <string name="pro_row_enhance">FSR シャープネスとパフォーマンス表示</string>
+    <string name="pro_row_remote">自宅の外からのプレイ</string>
+    <string name="pro_row_tv">Android TV</string>
+    <string name="pro_row_pip">ピクチャーインピクチャー</string>
+    <string name="pro_row_external_display">ゲームはテレビ、コントローラーはスマートフォン</string>
+    <string name="pro_row_haptics">USB 経由の振動とアダプティブトリガー</string>
+    <string name="pro_row_soon">今後のアップデートで対応</string>
+    <string name="pro_section_roadmap">今後のアップデートで対応（今購入しても解除は早まりません）</string>
+
+    <!-- 価格カード -->
+    <string name="pro_discount_label">リリース記念価格</string>
+    <string name="pro_discount_countdown">残り %1$s</string>
+    <string name="pro_countdown_days">%1$d日 %2$02d:%3$02d</string>
+    <string name="pro_price_original_label">通常価格</string>
+
+    <!-- 購入 -->
+    <string name="pro_buy_now">今すぐロックを解除</string>
+    <string name="pro_one_time_note">買い切りです。同じ Google アカウントでログインしたどの端末でも使えます。</string>
+    <string name="pro_restore">購入を復元</string>
+    <string name="pro_privacy_policy">プライバシー</string>
+    <string name="pro_pending_note">お支払いは Google Play でまだ処理中です。完了すると Pro のロックは自動で解除されるので、もう一度購入する必要はありません。</string>
+    <string name="pro_refund_note">返金について：購入から 48 時間以内は Google Play から返金をリクエストできます。それ以降は、購入日から 7 日以内にメールでご連絡いただければ、理由をうかがうことなく返金します。</string>
+
+    <!-- 解除済み -->
+    <string name="pro_unlocked_title">Pro 解除済み</string>
+    <string name="pro_unlocked_desc">この端末で Pro のすべての機能を使えます。</string>
+
+    <!-- 通知バー -->
+    <string name="pro_purchase_success">購入が完了し、Pro のロックを解除しました。</string>
+    <string name="pro_purchase_failed">購入に失敗しました。しばらくしてからもう一度お試しください。</string>
+    <string name="pro_purchase_canceled">購入をキャンセルしました。</string>
+    <string name="pro_restore_success">購入を復元し、Pro のロックを解除しました。</string>
+    <string name="pro_restore_none">Google Play にログイン中の Google アカウントには購入履歴がありません。</string>
+    <string name="pro_price_not_ready">Google Play に接続しています。しばらくしてからもう一度お試しください。</string>
+    <string name="pro_purchase_pending">支払いを処理しています。Google Play で確認が取れると、Pro のロックが自動で解除されます。</string>
+    <string name="pro_restore_error">Google Play に接続できませんでした。ネットワーク接続と Google Play へのログインを確認して、もう一度お試しください。</string>
+    <string name="pro_restore_pending">この購入は Google Play で支払い処理中です。支払いが完了すると Pro のロックが解除されます。</string>
+
+</resources>

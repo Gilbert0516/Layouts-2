@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 控制器頁 -->
+    <string name="controller_title">Mando</string>
+    <string name="controller_menu">Menú</string>
+    <string name="controller_hold_to_exit">Mantén pulsado para salir</string>
+    <string name="controller_hud_battery">BAT %1$d%%</string>
+    <string name="controller_close_menu">Cerrar</string>
+    <string name="controller_exit">Salir</string>
+    <string name="controller_open_doctor">Diagnóstico de conexión</string>
+    <string name="controller_ok">Aceptar</string>
+    <string name="controller_cancel">Cancelar</string>
+    <string name="controller_retry">Reintentar</string>
+    <string name="controller_unlock">Desbloquear</string>
+
+    <string name="controller_phase_loading">Cargando</string>
+    <string name="controller_phase_connecting">Conectando</string>
+    <string name="controller_phase_waking">Intento de encendido %1$d</string>
+    <string name="controller_phase_connected">Conectado</string>
+    <string name="controller_phase_ended">Finalizada</string>
+    <string name="controller_phase_failed">Error</string>
+
+    <string name="controller_section_layout">Diseño</string>
+    <string name="controller_remote_layout">Diseño de control remoto</string>
+    <string name="controller_remote_layout_subtitle">Botones grandes para apps multimedia</string>
+    <string name="controller_layout_current">Actual</string>
+    <string name="controller_layout_remote_note">El diseño de control remoto está activo. Desactívalo para elegir otro.</string>
+    <string name="controller_edit_layout">Editar diseño</string>
+
+    <string name="controller_section_input">Entrada</string>
+    <string name="controller_gyro">Sensor de movimiento</string>
+    <string name="controller_gyro_subtitle">Envía el giroscopio y el acelerómetro</string>
+    <string name="controller_haptics">Vibración de los botones</string>
+    <string name="controller_mic">Micrófono</string>
+    <string name="controller_mic_muted">Silenciado</string>
+    <string name="controller_mic_live">Activo</string>
+
+    <string name="controller_section_actions">Acciones</string>
+    <string name="controller_wake">Encender la consola</string>
+    <string name="controller_sleep">Poner la consola en reposo</string>
+    <string name="controller_home">Inicio de la consola</string>
+    <string name="controller_lock">Bloquear la pantalla</string>
+    <string name="controller_lock_subtitle">Ignora los toques hasta que la desbloquees</string>
+    <string name="controller_switch_stream">Cambiar a transmisión</string>
+
+    <string name="controller_notice_wake_sent">Paquete de encendido enviado. Dale unos segundos a la consola.</string>
+    <string name="controller_notice_wake_failed">No se pudo enviar el paquete de encendido.</string>
+    <string name="controller_notice_sleep_sent">Solicitud de reposo enviada.</string>
+
+    <string name="controller_login_pin_title">PIN de inicio de sesión</string>
+    <string name="controller_login_pin_hint">Escribe el PIN que aparece en la consola</string>
+    <string name="controller_login_pin_incorrect">PIN incorrecto, inténtalo de nuevo.</string>
+
+    <string name="controller_ended_title">Sesión finalizada</string>
+    <string name="controller_failed_title">No se puede iniciar</string>
+    <string name="controller_error_not_found">Esta consola ya no está guardada.</string>
+    <string name="controller_error_needs_repair">Faltan las claves de emparejamiento tras la restauración. Vuelve a emparejar la consola.</string>
+    <string name="controller_error_no_address">No se conoce ninguna dirección de esta consola. Búscala primero.</string>
+    <string name="controller_error_start_failed">No se pudo iniciar la sesión.</string>
+
+    <string name="controller_quit_stopped">Detenida.</string>
+    <string name="controller_quit_refused">La consola rechazó la conexión.</string>
+    <string name="controller_quit_in_use">Remote Play ya está en uso en la consola.</string>
+    <string name="controller_quit_crash">La consola terminó la sesión de forma inesperada.</string>
+    <string name="controller_quit_version">La versión del sistema de la consola todavía no es compatible. Espera a que se actualice la app.</string>
+    <string name="controller_quit_unreachable">No se pudo contactar con la consola.</string>
+    <string name="controller_quit_disconnected">La consola se desconectó.</string>
+    <string name="controller_quit_shutdown">La consola se apagó.</string>
+    <string name="controller_quit_regist_failed">La consola no pudo iniciar sesión en tu cuenta. Comprueba que la consola tenga la sesión iniciada, que Remote Play esté activado y que la app use la misma cuenta.</string>
+    <string name="controller_quit_remote_play_off">Remote Play está desactivado en la consola. En la consola, ve a Ajustes → Sistema → Remote Play, activa Activar Remote Play y vuelve a intentarlo.</string>
+    <string name="controller_quit_unknown">Motivo desconocido.</string>
+
+    <!-- 佈局編輯器 -->
+    <string name="editor_section_control">Control seleccionado</string>
+    <string name="editor_select_hint">Toca un control para seleccionarlo y arrástralo para moverlo.</string>
+    <string name="editor_size">Tamaño</string>
+    <string name="editor_opacity">Opacidad</string>
+    <string name="editor_hide">Ocultar este control</string>
+    <string name="editor_show">Mostrar este control</string>
+    <string name="editor_section_layout">Diseño</string>
+    <string name="editor_presets">Diseños predefinidos</string>
+    <string name="editor_presets_text">Sustituye el diseño actual por uno predefinido.</string>
+    <string name="editor_export">Exportar JSON</string>
+    <string name="editor_export_subtitle">Copia el diseño en el portapapeles</string>
+    <string name="editor_import">Importar JSON</string>
+    <string name="editor_import_subtitle">Lee un diseño del portapapeles</string>
+    <string name="editor_close">Cerrar</string>
+    <string name="editor_save">Guardar</string>
+    <string name="editor_unsaved">Cambios sin guardar</string>
+    <string name="editor_saved">Diseño guardado.</string>
+    <string name="editor_import_failed">El portapapeles no contiene un diseño válido.</string>
+    <string name="editor_imported">Diseño importado. Guárdalo para conservarlo.</string>
+    <string name="editor_exported">Diseño copiado en el portapapeles.</string>
+    <string name="editor_panel_expand">Mostrar el panel de edición</string>
+    <string name="editor_panel_collapse">Ocultar el panel de edición</string>
+    <string name="editor_panel_swap_side">Mover el panel al otro lado</string>
+
+    <!-- 佈局清單頁（19 B2c） -->
+    <string name="layouts_title">Diseños del mando</string>
+    <string name="layouts_hint">Toca un diseño para editarlo. Al editar un diseño incluido, los cambios se guardan como copia.</string>
+    <string name="layouts_tab_landscape">Horizontal</string>
+    <string name="layouts_tab_portrait">Vertical</string>
+    <string name="layouts_builtin_tag">Incluido</string>
+    <string name="layouts_rename">Cambiar nombre</string>
+    <string name="layouts_rename_title">Cambiar nombre del diseño</string>
+    <string name="layouts_rename_hint">Este nombre aparece en el menú de diseños de la pantalla del mando.</string>
+    <string name="layouts_rename_label">Nombre</string>
+    <string name="layouts_delete">Eliminar</string>
+    <string name="layouts_delete_title">¿Eliminar este diseño?</string>
+    <string name="layouts_delete_text">Se eliminará «%1$s». No se puede deshacer.</string>
+    <string name="controller_section_gamepad">Mando físico</string>
+    <string name="controller_gamepad_none">No hay ningún mando conectado. Los mandos Bluetooth y USB se reenvían automáticamente.</string>
+    <string name="controller_gamepad_active">Usando %1$s. Abre el menú para mostrar el mando en pantalla.</string>
+    <string name="controller_virtual_pad">Mando en pantalla</string>
+    <string name="controller_virtual_pad_subtitle">«Auto» mantiene el mando en pantalla en esta página y solo lo oculta en la transmisión si hay un mando conectado. «Siempre» lo muestra en ambas.</string>
+    <string name="controller_pad_auto">Auto</string>
+    <string name="controller_pad_always">Siempre</string>
+    <string name="controller_pad_hidden">Oculto</string>
+    <string name="controller_gamepad_connected_hint">%1$s conectado. Para ver el juego en este teléfono, cambia a transmisión.</string>
+    <string name="controller_pad_alpha">Opacidad del mando en pantalla</string>
+    <string name="controller_confirm_end_title">¿Terminar la sesión?</string>
+    <string name="controller_confirm_end_text">Se cerrará la conexión con la consola.</string>
+    <string name="controller_mic_off">Desactivado. Toca para activarlo</string>
+    <string name="controller_notice_mic_denied">Se denegó el permiso del micrófono.</string>
+    <string name="controller_notice_mic_failed">No se pudo iniciar el micrófono.</string>
+    <string name="controller_notice_mic_not_connected">Conéctate primero a la consola.</string>
+    <string name="controller_gamepad_mapping">Asignación de botones</string>
+
+    <!-- 手柄映射頁 -->
+    <string name="mapping_title">Asignación de botones</string>
+    <string name="mapping_back">Atrás</string>
+    <string name="mapping_section_devices">Mandos</string>
+    <string name="mapping_selected">Editando</string>
+    <string name="mapping_empty_title">No hay ningún mando conectado</string>
+    <string name="mapping_empty_description">Conecta un mando por Bluetooth o USB y vuelve aquí.</string>
+    <string name="mapping_section_test">Prueba en vivo</string>
+    <string name="mapping_section_buttons">Botones</string>
+    <string name="mapping_unbound">Sin asignar</string>
+    <string name="mapping_clear">Borrar</string>
+    <string name="mapping_section_combos">Combinaciones</string>
+    <string name="mapping_combos_note">Las combinaciones de botones son fijas. Para usar PS, el panel táctil o MIC con un solo botón, asígnalo en «Botones», más arriba.</string>
+    <string name="mapping_section_axes">Palancas</string>
+    <string name="mapping_invert">Invertir</string>
+    <string name="mapping_reset">Restablecer</string>
+    <string name="mapping_save">Guardar</string>
+    <string name="mapping_cancel">Cancelar</string>
+    <string name="mapping_capture_title">Asignar %1$s</string>
+    <string name="mapping_capture_text">Pulsa un botón del mando.</string>
+    <string name="mapping_saved">Asignación guardada para este mando.</string>
+    <string name="mapping_reset_done">Se restableció la asignación por defecto. Guárdala para conservarla.</string>
+</resources>

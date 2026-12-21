@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- कनेक्शन और दोबारा कनेक्ट -->
+    <string name="stream_connecting">कनेक्ट हो रहा है…</string>
+    <string name="stream_reconnecting">दोबारा कनेक्ट हो रहा है (%1$d/%2$d)</string>
+
+    <!-- क्विक पैनल -->
+    <string name="stream_panel_title">क्विक पैनल</string>
+    <string name="stream_panel_quality">वीडियो क्वालिटी</string>
+    <string name="stream_quality_value">%1$dp · %2$d fps · %3$s</string>
+    <string name="stream_quality_live">%1$d fps · %2$dp</string>
+    <string name="stream_quality_unknown">अभी शुरू नहीं हुआ</string>
+    <string name="stream_quality_resolution">रेज़ोल्यूशन</string>
+    <string name="stream_quality_fps">फ़्रेम रेट</string>
+    <string name="stream_quality_fps_format">%1$d fps</string>
+    <string name="stream_quality_apply">दोबारा कनेक्ट करके लागू करें</string>
+    <string name="stream_quality_apply_note">दोबारा कनेक्ट होते समय तस्वीर कुछ सेकंड रुकेगी।</string>
+    <string name="stream_quality_remote_note">रिमोट कनेक्शन में बीच में बदलाव नहीं हो सकता। आपकी पसंद अगली बार कनेक्ट करने पर लागू होगी।</string>
+    <string name="stream_quality_more_note">1080p और 60 fps Pro हैं। कोडेक, बिटरेट और डिकोडर सेटिंग्स में बदलें।</string>
+    <string name="stream_quality_more_note_free">कोडेक, बिटरेट और डिकोडर सेटिंग्स में बदलें।</string>
+    <string name="stream_panel_scaling">स्केलिंग</string>
+    <string name="stream_scaling_fit">स्क्रीन में फ़िट</string>
+    <string name="stream_scaling_stretch">खींचकर भरें</string>
+    <string name="stream_scaling_crop">ज़ूम करके भरें</string>
+    <string name="stream_panel_layout">लेआउट</string>
+    <string name="stream_layout_auto">ऑटो</string>
+    <string name="stream_layout_overlay">ओवरले</string>
+    <string name="stream_layout_split">स्प्लिट</string>
+    <string name="stream_layout_subtitle">“स्प्लिट” तस्वीर और ऑन-स्क्रीन गेमपैड को अलग-अलग रखता है, ताकि कोई किसी को न ढके। “ऑटो” स्क्रीन पोर्ट्रेट में होने पर या फ़ोल्डेबल फ़ोन आधा खुला होने पर स्प्लिट कर देता है।</string>
+    <string name="stream_pad_preset_compact">कॉम्पैक्ट</string>
+    <string name="stream_pad_preset_standard">स्टैंडर्ड</string>
+    <string name="stream_pad_preset_subtitle">“कॉम्पैक्ट” छोटे और हल्के बटन दिखाता है, जिससे तस्वीर कम ढकती है। “स्टैंडर्ड” पूरे आकार का गेमपैड दिखाता है। “कस्टम” आपका बनाया हुआ लेआउट इस्तेमाल करता है।</string>
+    <string name="stream_pad_preset_custom">कस्टम</string>
+    <string name="stream_pad_preset_custom_empty">अभी कोई कस्टम लेआउट नहीं है। सेटिंग्स → पैड लेआउट में एक बनाएँ।</string>
+    <string name="stream_panel_pad">गेमपैड</string>
+    <string name="stream_pad_visible_subtitle">“ऑटो” फ़िज़िकल गेमपैड जुड़े होने पर ऑन-स्क्रीन गेमपैड छिपा देता है; “हमेशा” दोनों को एक साथ चालू रखता है।</string>
+    <string name="stream_pad_auto">ऑटो</string>
+    <string name="stream_pad_always">हमेशा</string>
+    <string name="stream_pad_hidden">छिपा</string>
+    <string name="stream_pad_alpha">ओवरले की ओपेसिटी</string>
+    <string name="stream_pad_scrim">स्क्रीन डिम</string>
+    <string name="stream_pad_scrim_subtitle">तस्वीर को गहरा करता है, ताकि ऑन-स्क्रीन बटन साफ़ दिखें। 0% पर यह बंद हो जाता है।</string>
+    <string name="stream_pad_coexist_hint">कंट्रोलर जुड़ा है। ऑन-स्क्रीन पैड भी दिखाएँ?</string>
+    <string name="stream_pad_coexist_action">दोनों दिखाएँ</string>
+    <string name="stream_pad_coexist_dismiss">अभी नहीं</string>
+    <string name="stream_panel_actions">कार्रवाइयाँ</string>
+    <string name="stream_screenshot">स्क्रीनशॉट</string>
+    <string name="stream_screenshot_saved">स्क्रीनशॉट आपकी फ़ोटो में सेव हो गया।</string>
+    <string name="stream_screenshot_failed">स्क्रीनशॉट सेव नहीं किया जा सका।</string>
+    <string name="stream_key_frame">तस्वीर ठीक करें</string>
+    <string name="stream_key_frame_requested">कंसोल से नई तस्वीर माँगी गई।</string>
+    <string name="stream_switch_controller">कंट्रोलर मोड पर जाएँ</string>
+    <string name="stream_close_panel">बंद करें</string>
+    <string name="stream_end_session">सेशन ख़त्म करें</string>
+    <string name="stream_hold_to_exit">बाहर निकलने के लिए दबाए रखें</string>
+
+    <!-- साझा बटन -->
+    <string name="stream_ok">ठीक है</string>
+    <string name="stream_cancel">रद्द करें</string>
+    <string name="stream_back_home">होम पर वापस</string>
+    <string name="stream_open_doctor">कनेक्शन डॉक्टर</string>
+
+    <!-- ख़त्म करने की पुष्टि -->
+    <string name="stream_confirm_end_title">सेशन ख़त्म करें?</string>
+    <string name="stream_confirm_end_text">गेम कंसोल पर चलता रहेगा।</string>
+
+    <!-- लॉगिन PIN -->
+    <string name="stream_login_pin_title">लॉगिन PIN</string>
+    <string name="stream_login_pin_text">कंसोल वह PIN माँग रहा है जो आपने रिमोट एक्सेस के लिए सेट किया था।</string>
+    <string name="stream_login_pin_hint">4 अंकों का PIN</string>
+    <string name="stream_login_pin_incorrect">यह PIN काम नहीं आया। फिर कोशिश करें।</string>
+
+    <!-- 主機要求輸入文字（19 B1） -->
+
+    <!-- ख़त्म होने के कारण -->
+    <string name="stream_end_stopped_title">सेशन ख़त्म हुआ</string>
+    <string name="stream_end_stopped_body">आपने सेशन ख़त्म कर दिया।</string>
+    <string name="stream_end_in_use_title">कंसोल व्यस्त है</string>
+    <string name="stream_end_in_use_body">इस कंसोल से पहले से ही कोई स्ट्रीम कर रहा है। वह सेशन ख़त्म करें और फिर कोशिश करें।</string>
+    <string name="stream_end_shutdown_title">कंसोल बंद हो गया</string>
+    <string name="stream_end_shutdown_body">कंसोल बंद हो गया। उसे जगाएँ और दोबारा शुरू करें।</string>
+    <string name="stream_end_version_title">ऐप का अपडेट चाहिए</string>
+    <string name="stream_end_version_body">कंसोल का सिस्टम अपडेट हो चुका है। कृपया उसे सपोर्ट करने वाले ऐप अपडेट का इंतज़ार करें।</string>
+    <string name="stream_end_unreachable_title">कंसोल तक नहीं पहुँच सके</string>
+    <string name="stream_end_unreachable_body">जाँचें कि फ़ोन और कंसोल एक ही Wi-Fi नेटवर्क पर हैं और कंसोल पर Remote Play चालू है।</string>
+    <string name="stream_end_unreachable_remote_body">कंसोल तक डेटा चैनल नहीं बन पाया। अगर कोई VPN या प्रॉक्सी ऐप चालू है, तो Relaypad को उसकी बायपास सूची में जोड़ें। आप कनेक्शन डॉक्टर में कंसोल का नेटवर्क भी जाँच सकते हैं।</string>
+    <string name="stream_end_vpn_hint">इस कनेक्शन के दौरान VPN चालू था। अगर वह कोई VPN या प्रॉक्सी ऐप है, तो Relaypad को उसकी बायपास सूची में जोड़कर दोबारा कोशिश करें।</string>
+    <string name="stream_end_setup_failed_title">कंसोल ने सेशन शुरू नहीं किया</string>
+    <string name="stream_end_setup_failed_body">कंसोल से कनेक्शन हो गया, लेकिन सेशन शुरू होते समय कंसोल रुक गया। थोड़ी देर रुककर दोबारा कोशिश करें। अगर ऐसा बार-बार हो, तो \"डायग्नोस्टिक्स शेयर करें\" पर टैप करके हमें भेजें।</string>
+    <string name="stream_share_diagnostics">डायग्नोस्टिक्स शेयर करें</string>
+    <string name="stream_end_disconnected_title">कनेक्शन टूट गया</string>
+    <string name="stream_end_disconnected_body">कंसोल ने कनेक्शन छोड़ दिया। इसकी वजह आम तौर पर कमज़ोर Wi-Fi सिग्नल होती है।</string>
+    <string name="stream_end_unknown_title">सेशन ख़त्म हुआ</string>
+    <string name="stream_end_unknown_body">सेशन किसी अज्ञात कारण से ख़त्म हुआ।</string>
+    <string name="stream_end_regist_title">कंसोल ने कनेक्शन अस्वीकार किया</string>
+    <string name="stream_end_regist_body">कंसोल आपके अकाउंट में साइन इन नहीं कर सका। जाँचें कि कंसोल अकाउंट में साइन इन है, Remote Play चालू है, और ऐप उसी अकाउंट का इस्तेमाल करता है।</string>
+    <string name="stream_end_remote_play_off_title">कंसोल पर रिमोट प्ले बंद है</string>
+    <string name="stream_end_remote_play_off_body">कंसोल चालू है, लेकिन रिमोट प्ले कनेक्शन स्वीकार नहीं कर रहा। कंसोल पर सेटिंग्स → सिस्टम → रिमोट प्ले में जाकर रिमोट प्ले चालू करें, फिर दोबारा कोशिश करें।</string>
+    <string name="stream_end_not_found_title">कंसोल सेव नहीं है</string>
+    <string name="stream_end_not_found_body">यह कंसोल अब आपकी सूची में नहीं है। स्ट्रीम करने के लिए उसे दोबारा जोड़ें।</string>
+    <string name="stream_end_repair_title">पेयरिंग ठीक करनी होगी</string>
+    <string name="stream_end_repair_body">इस कंसोल की सेव की गई कीज़ पढ़ी नहीं जा सकतीं। उसके साथ दोबारा पेयर करें।</string>
+    <string name="stream_end_no_address_title">कोई पता सेव नहीं है</string>
+    <string name="stream_end_no_address_body">पहले अपने नेटवर्क पर कंसोल ढूँढें, फिर स्ट्रीमिंग शुरू करें।</string>
+    <string name="stream_share">शेयर करें</string>
+    <string name="stream_usb_pad_title">USB पर कंट्रोलर</string>
+    <string name="stream_usb_pad_permission">अडैप्टिव ट्रिगर और हैप्टिक फ़ीडबैक इस्तेमाल करने के लिए USB एक्सेस की अनुमति दें</string>
+    <string name="stream_usb_pad_grant">अनुमति दें</string>
+    <string name="stream_usb_pad_busy_title">USB एक्सेस अवरुद्ध है</string>
+    <string name="stream_usb_pad_busy_body">इस फ़ोन पर कोई दूसरा ड्राइवर कंट्रोलर को थामे हुए है, इसलिए उसके इफ़ेक्ट भेजे नहीं जा सकते। इसे ब्लूटूथ से कनेक्ट करें।</string>
+    <string name="stream_minimal_mode">मिनिमल मोड</string>
+    <string name="stream_minimal_mode_subtitle">ऑन-स्क्रीन गेमपैड छिपाता है और सिर्फ़ तस्वीर रखता है</string>
+    <string name="stream_perf_overlay">परफ़ॉर्मेंस ओवरले</string>
+    <string name="stream_perf_overlay_subtitle">तस्वीर के ऊपर वीडियो और नेटवर्क के आँकड़े लाइव दिखाता है</string>
+    <string name="stream_perf_style_compact">कॉम्पैक्ट</string>
+    <string name="stream_perf_style_detailed">विस्तृत</string>
+    <string name="stream_stats_video">वीडियो</string>
+    <string name="stream_stats_fps">फ़्रेम</string>
+    <string name="stream_stats_bitrate">बिटरेट</string>
+    <string name="stream_stats_rtt">आने-जाने का समय</string>
+    <string name="stream_stats_loss">पैकेट लॉस</string>
+    <string name="stream_stats_decode">डिकोड</string>
+    <string name="stream_stats_render">रेंडर</string>
+    <string name="stream_stats_total">कुल ≈ आने-जाने का समय + डिकोड + रेंडर</string>
+    <string name="stream_stats_latency_short">लेटेंसी</string>
+    <string name="stream_stats_loss_short">लॉस</string>
+    <string name="stream_notice_hevc_unavailable">यह डिवाइस HEVC डिकोड करने में सक्षम नहीं है, इसलिए स्ट्रीम में H.264 इस्तेमाल हो रहा है।</string>
+    <string name="stream_notice_hdr_unavailable">यह डिवाइस या स्क्रीन HDR दिखाने में सक्षम नहीं है, इसलिए स्ट्रीम में SDR इस्तेमाल हो रहा है।</string>
+    <string name="stream_notice_codec_ps4_h264">PS4 सिर्फ़ H.264 में स्ट्रीम करता है, इसलिए इस कंसोल के लिए HEVC बंद है।</string>
+    <string name="stream_notice_fsr_unavailable">यह डिवाइस FSR चलाने में सक्षम नहीं है, इसलिए तस्वीर सीधे दिखाई जा रही है।</string>
+    <string name="stream_notice_mic_denied">माइक्रोफ़ोन की अनुमति नहीं मिली।</string>
+    <string name="stream_notice_mic_failed">माइक्रोफ़ोन शुरू नहीं किया जा सका।</string>
+    <string name="stream_notice_mic_not_connected">पहले कंसोल से कनेक्ट करें।</string>
+    <string name="stream_cant_display">कंसोल पर कुछ ऐसा दिख रहा है जिसे स्ट्रीम नहीं किया जा सकता। उस स्क्रीन से बाहर निकलते ही तस्वीर वापस आ जाएगी।</string>
+    <string name="stream_remote_title">रिमोट कनेक्शन</string>
+    <string name="stream_remote_back">वापस</string>
+    <string name="stream_remote_cancel">रद्द करें</string>
+    <string name="stream_remote_retry">फिर कोशिश करें</string>
+    <string name="stream_remote_open_doctor">कनेक्शन डॉक्टर खोलें</string>
+    <string name="stream_remote_failed_section">कनेक्ट नहीं हो सका</string>
+    <string name="stream_remote_retrying">पहली कोशिश पार नहीं गई। पोर्ट का दायरा बढ़ाकर दोबारा कोशिश की जा रही है।</string>
+    <string name="stream_remote_step_token">आपके अकाउंट में साइन इन करना</string>
+    <string name="stream_remote_step_session">रिमोट सेशन खोलना</string>
+    <string name="stream_remote_step_addresses">नेटवर्क पते का आदान-प्रदान</string>
+    <string name="stream_remote_step_direct">सीधा कनेक्शन बनाना</string>
+    <string name="stream_remote_fail_no_account">पहले अकाउंट जोड़ें। ऐप के अंदर साइन इन करना या ब्राउज़र से करना, दोनों चलते हैं; Online ID से खोज नहीं चलती।</string>
+    <string name="stream_remote_fail_needs_relogin">इस अकाउंट का साइन-इन ख़त्म हो चुका है, या वह रिमोट कनेक्शन से पहले किया गया था। एक बार फिर साइन इन करके दोबारा कोशिश करें।</string>
+    <string name="stream_remote_fail_needs_match">इस कंसोल का मिलान अभी आपके अकाउंट के किसी कंसोल से नहीं हुआ है। “आपके अकाउंट के कंसोल” खोलकर एक बार चुन लें।</string>
+    <string name="stream_remote_fail_needs_pairing">इस फ़ोन पर इस कंसोल की पेयरिंग कीज़ नहीं हैं। पहले घर पर एक बार पेयर करें।</string>
+    <string name="stream_remote_fail_host_remote_off">कंसोल पर ही रिमोट प्ले बंद है। कंसोल पर सेटिंग्स → सिस्टम → रिमोट प्ले → रिमोट प्ले चालू करें में जाकर उसे चालू करें।</string>
+    <string name="stream_remote_fail_check_remote_play">यह भी जाँच लें कि कंसोल पर रिमोट प्ले अब भी चालू है: सेटिंग्स → सिस्टम → रिमोट प्ले → रिमोट प्ले चालू करें।</string>
+    <string name="stream_remote_fail_psn">अकाउंट सेवा ने जवाब नहीं दिया। अपना कनेक्शन जाँचें और थोड़ी देर बाद दोबारा कोशिश करें। अगर आपकी जगह से PlayStation Network तक पहुँचना मुश्किल है, तो सेटिंग्स → PSN कनेक्शन प्रॉक्सी में जाकर PSN ट्रैफ़िक को अपने फ़ोन के प्रॉक्सी ऐप से होकर भेजें।</string>
+    <string name="stream_remote_fail_host_offline">कंसोल ने जवाब नहीं दिया। देखें कि वह चालू है या रेस्ट मोड में है, और उसकी पावर सेटिंग्स में “इंटरनेट से जुड़े रहें” और “नेटवर्क से कंसोल चालू करने की सुविधा” ऑन हैं।</string>
+    <string name="stream_remote_fail_nat_symmetric">आपका मौजूदा नेटवर्क सीधा कनेक्शन नहीं होने देता। दूसरा नेटवर्क आज़माएँ, सेटिंग्स में पोर्ट का अंदाज़ा लगाना चालू करें, या ऐसा VPN इस्तेमाल करें जो आपको कंसोल वाले नेटवर्क पर पहुँचा दे।</string>
+    <string name="stream_remote_fail_cgnat">आपका नेटवर्क ऑपरेटर एक ही सार्वजनिक पता कई उपयोगकर्ताओं में बाँटता है, इसलिए कंसोल सीधे आप तक नहीं पहुँच सकता। यहाँ पोर्ट फ़ॉरवर्डिंग ख़ुद करने से भी फ़ायदा नहीं होगा; दूसरा नेटवर्क या VPN आज़माएँ।</string>
+    <string name="stream_remote_fail_signaling_timeout">कंसोल को अनुरोध मिल गया, लेकिन उसका जवाब PlayStation Network से होकर लौटने में बहुत देर लगी। दोबारा कोशिश करें। अगर आपकी जगह PSN धीमा या अस्थिर है, तो सेटिंग्स → PSN कनेक्शन प्रॉक्सी सेट करें। यह भी देख लें कि कंसोल की पावर सेटिंग्स में “इंटरनेट से जुड़े रहें” ऑन है।</string>
+    <string name="stream_remote_fail_host_network_strict">आपके फ़ोन की तरफ़ सब ठीक लगता है, लेकिन कंसोल NAT की एक से ज़्यादा परतों के पीछे है (मॉडेम ब्रिज मोड में नहीं है, या प्रोवाइडर CGNAT इस्तेमाल करता है), इसलिए सीधा कनेक्शन शायद ही बन पाता है। मॉडेम को ब्रिज मोड में डालें या राउटर पर UPnP चालू करें, प्रोवाइडर से पब्लिक IP पता माँगें, या Tailscale जैसा होम VPN इस्तेमाल करें।</string>
+    <string name="stream_remote_fail_vpn_blocking">इस फ़ोन पर कोई VPN या प्रॉक्सी ऐप गेम स्ट्रीम को बीच में पकड़ रहा है। Relaypad को उसकी बायपास सूची में जोड़ें (प्रति-ऐप प्रॉक्सी), फिर सेटिंग्स → PSN कनेक्शन प्रॉक्सी में उसका लोकल पोर्ट डालें, जैसे 127.0.0.1:7890।</string>
+    <string name="stream_remote_fail_punch">कंसोल तक सीधे नहीं पहुँचा जा सका। आम तौर पर इसका मतलब है कि नेटवर्क उसे रोक रहा है: दूसरा नेटवर्क आज़माएँ, या ऐसा VPN इस्तेमाल करें जो आपको कंसोल वाले नेटवर्क पर पहुँचा दे।</string>
+    <string name="stream_remote_fail_cancelled">रद्द कर दिया।</string>
+    <string name="stream_remote_fail_unknown">कनेक्ट नहीं हो सका। कनेक्शन डॉक्टर बता सकता है कि नेटवर्क के किस हिस्से में दिक़्क़त है।</string>
+    <string name="stream_remote_fail_disabled">रिमोट कनेक्शन फ़िलहाल उपलब्ध नहीं है। ऐप अपडेट करें या बाद में दोबारा कोशिश करें।</string>
+    <string name="stream_remote_open_accounts">अकाउंट पर जाएँ</string>
+    <string name="stream_remote_open_match">कंसोल का मिलान करें</string>
+    <string name="stream_remote_open_pairing">कंसोल पेयर करें</string>
+    <string name="stream_remote_open_psn_proxy">PSN कनेक्शन प्रॉक्सी सेटिंग्स</string>
+
+    <!-- 外接顯示（13）：手機接電視，畫面過去、手柄留下 -->
+    <string name="stream_external_stage_title">तस्वीर TV पर है</string>
+    <string name="stream_external_stage_body">यह स्क्रीन आपका कंट्रोलर है। केबल निकालें या कास्टिंग बंद करें, तस्वीर वापस यहीं आ जाएगी।</string>
+    <string name="stream_external_locked">एक स्क्रीन जुड़ी है। Pro उस पर सिर्फ़ गेम भेजता है और कंट्रोलर फ़ोन पर ही रखता है।</string>
+    <string name="stream_external_locked_action">अनलॉक करें</string>
+    <string name="stream_external_hint_title">TV का गेम मोड चालू करें</string>
+    <string name="stream_external_hint_body">आम पिक्चर मोड में ज़्यादातर TV 60 से 120 ms की देरी जोड़ देते हैं। गेम मोड उसे 10 से 30 ms तक ले आता है, और इससे बड़ा फ़र्क़ आप कुछ और करके नहीं ला सकते। केबल कास्टिंग से भी तेज़ है, क्योंकि कास्टिंग 100 ms या उससे ज़्यादा और जोड़ देती है।</string>
+    <string name="stream_external_hint_dismiss">ठीक है</string>
+
+    <!-- 直播助手（docs/28 §4.1、§7.2）：QuickPanel 入口、HDR 提示、返回確認多的一句 -->
+    <string name="stream_live_entry">लाइव जाएँ</string>
+    <string name="stream_live_entry_subtitle">यह गेम अपने चैनल पर लाइव दिखाएँ</string>
+    <string name="stream_live_entry_active">आप लाइव हैं। लाइव कंट्रोल के लिए टैप करें।</string>
+    <string name="stream_live_hdr_notice">HDR चालू है, इसलिए आपके लाइव के रंग फीके दिख सकते हैं। सही रंगों के लिए सेटिंग्स में HDR बंद करें और दोबारा कनेक्ट करें।</string>
+    <string name="stream_confirm_end_live">आप लाइव हैं। यह स्क्रीन छोड़ने पर आपका लाइव ख़त्म हो जाएगा।</string>
+</resources>

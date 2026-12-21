@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tv_stream_pro_title">Sblocca lo streaming sulla TV</string>
+    <string name="tv_stream_pro_body">Lo streaming su Android TV fa parte di Pro. Se hai già acquistato Pro sul telefono con lo stesso account Google, si sblocca anche qui.</string>
+    <string name="tv_stream_pro_action">Sblocca Pro</string>
+    <string name="tv_stream_back">Indietro</string>
+    <string name="tv_stream_gamepad_title">Collega un controller per iniziare</string>
+    <string name="tv_stream_gamepad_body">Abbina un controller a questa TV via Bluetooth, oppure collegalo con un cavo USB. Lo streaming parte da solo appena è connesso.</string>
+    <string name="tv_stream_gamepad_lost">Controller scollegato. Ricollegalo per continuare a giocare.</string>
+    <string name="tv_stream_back_again">Premi di nuovo Indietro per terminare la sessione</string>
+    <string name="tv_stream_panel_hint">Premi OK sul telecomando, oppure tieni premuti L1 + R1 + L3 + R3, per aprire il pannello rapido</string>
+    <string name="tv_stream_waking">Riattivazione della console (tentativo %1$d)</string>
+    <string name="tv_stream_waking_body">La console non risponde ancora. È stato inviato un segnale di riattivazione e continueremo a provare per circa 30 secondi.</string>
+    <string name="tv_stream_on">Attivo</string>
+    <string name="tv_stream_off">Disattivo</string>
+</resources>

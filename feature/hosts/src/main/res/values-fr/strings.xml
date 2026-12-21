@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Les trois méthodes pour obtenir un Account ID -->
+    <string name="hosts_account_existing">Comptes enregistrés</string>
+    <string name="hosts_account_in_use">Utilisé</string>
+    <string name="hosts_account_masked">%1$s••••••••</string>
+    <string name="hosts_account_paths">Obtenir votre Account ID</string>
+    <string name="hosts_account_recommended">Recommandé</string>
+    <string name="hosts_account_path_embedded_title">Se connecter dans l\'application</string>
+    <string name="hosts_account_path_embedded_desc">Connectez-vous avec votre mot de passe sur la page officielle, sans quitter l\'application. Les clés d\'accès ne fonctionnent pas ici — choisissez le navigateur pour celles-ci.</string>
+    <string name="hosts_account_path_browser_title">Se connecter avec le navigateur</string>
+    <string name="hosts_account_path_browser_desc">Ouvre votre navigateur, ce qui permet d\'utiliser les clés d\'accès et les gestionnaires de mots de passe. L\'adresse est reprise automatiquement à votre retour.</string>
+    <string name="hosts_account_path_online_id_title">Utiliser votre Online ID</string>
+    <string name="hosts_account_path_online_id_desc">Sans connexion. Appairage local uniquement ; la connexion à distance demandera une identification plus tard.</string>
+    <string name="hosts_account_login_notice">La page de connexion appartient au fabricant de la console. Cette application n\'a aucun serveur et ne voit jamais votre mot de passe.</string>
+    <string name="hosts_account_try_other_path">Essayez une autre méthode ci-dessous.</string>
+    <string name="hosts_account_reopen_login">Rouvrir la page de connexion</string>
+    <string name="hosts_account_relogin_notice">La connexion de ce compte a expiré. Reconnectez-vous pour continuer à l\'utiliser.</string>
+    <string name="hosts_account_back_to_paths">Choisir une autre méthode</string>
+    <string name="hosts_account_browser_steps">1. Appuyez sur le bouton ci-dessous pour ouvrir la page de connexion.\n2. Connectez-vous. Le navigateur arrive ensuite sur une page blanche, c\'est normal.\n3. Copiez toute l\'adresse depuis la barre d\'adresse.\n4. Revenez ici. L\'adresse est reprise automatiquement.</string>
+    <string name="hosts_account_redirect_label">L\'adresse ressemble à ceci</string>
+    <string name="hosts_account_redirect_hint">Copiez-la en entier, y compris la partie après code=. Cette page n\'affiche rien : la barre d\'adresse est le seul endroit où la récupérer.</string>
+    <string name="hosts_account_paste_manual">Si elle n\'a pas été reprise, collez-la ici</string>
+    <string name="hosts_account_open_browser">Ouvrir la page de connexion</string>
+    <string name="hosts_account_paste_label">Adresse de redirection</string>
+    <string name="hosts_account_paste_hint">https://…/redirect?code=…</string>
+    <string name="hosts_account_paste_from_clipboard">Coller depuis le presse-papiers</string>
+    <string name="hosts_account_online_id_steps">Saisissez l\'Online ID affiché sur la console. Il est recherché via un service public.</string>
+    <string name="hosts_account_online_id_label">Online ID</string>
+    <string name="hosts_account_lookup">Rechercher</string>
+    <string name="hosts_account_online_id_limit">L\'Online ID ne fonctionne que pour l\'appairage local sur les consoles de 4e génération antérieures à la 8.0.</string>
+    <string name="hosts_account_error_no_code">Cette adresse ne contient pas de code de connexion. Copiez l\'adresse de redirection complète.</string>
+    <string name="hosts_account_error_login_page">La page de connexion n\'a pas pu être chargée.</string>
+    <string name="hosts_account_error_network">Aucun réseau. Vérifiez votre connexion et réessayez.</string>
+    <string name="hosts_account_error_service">Le service de comptes n\'a pas répondu comme prévu.</string>
+    <string name="hosts_account_error_expired">Ce code de connexion a expiré. Rouvrez la page de connexion pour en obtenir un nouveau.</string>
+    <string name="hosts_account_error_not_found">Aucun compte trouvé avec cet Online ID.</string>
+    <string name="hosts_account_error_online_id_service">La recherche par Online ID ne répond pas pour l\'instant. Connectez-vous plutôt à PlayStation Network.</string>
+    <string name="hosts_account_error_account_id_format">Cet Account ID n\'est pas valide. Il fait 12 caractères et se termine généralement par =.</string>
+    <!-- Sélecteur de méthode à deux niveaux -->
+    <string name="hosts_account_group_sign_in_title">Se connecter à PlayStation Network</string>
+    <string name="hosts_account_group_sign_in_desc">Récupère votre Account ID et vous garde connecté, pour pouvoir aussi vous connecter depuis l\'extérieur de votre réseau domestique.</string>
+    <string name="hosts_account_group_local_title">Configuration locale uniquement</string>
+    <string name="hosts_account_group_local_desc">Sans connexion. Suffisant pour appairer sur votre propre réseau ; se connecter depuis l\'extérieur demandera une identification plus tard.</string>
+    <string name="hosts_account_advanced_show">Avancé</string>
+    <string name="hosts_account_advanced_hide">Masquer les options avancées</string>
+    <string name="hosts_account_path_account_id_title">Saisir un Account ID</string>
+    <string name="hosts_account_path_account_id_desc">Saisissez l\'ID de 12 caractères pris sur un appareil où vous êtes déjà connecté. Rien n\'est envoyé nulle part.</string>
+    <string name="hosts_account_account_id_steps">Ouvrez cette application sur un appareil déjà connecté, copiez l\'Account ID depuis sa liste de comptes, puis saisissez-le ici.</string>
+    <string name="hosts_account_account_id_label">Account ID</string>
+    <string name="hosts_account_account_id_hint">12 caractères, se terminant généralement par =</string>
+    <string name="hosts_account_account_id_use">Utiliser cet ID</string>
+    <!-- Account ID 欄打進 Online ID 或 email 時的即時提示（docs/38 B1） -->
+    <string name="hosts_account_account_id_looks_online_id">Cela ressemble à un Online ID, votre nom PlayStation. L\'Account ID est un autre code de 12 caractères. Si vous n\'en avez pas, connectez-vous plutôt.</string>
+    <string name="hosts_account_account_id_looks_email">Cela ressemble à une adresse e-mail. Connectez-vous plutôt à PlayStation Network.</string>
+    <string name="hosts_account_account_id_sign_in_instead">Se connecter plutôt</string>
+    <!-- 帳號步選擇器底下的出口：回首頁並打開「沒有主機」面板（docs/38 B2） -->
+    <string name="hosts_account_no_account_exit">Je n\'ai pas de compte PlayStation ni de console</string>
+
+    <!-- Page de connexion intégrée impossible à charger -->
+    <string name="hosts_account_web_error_http">La page de connexion a renvoyé une erreur (HTTP %1$d).</string>
+    <string name="hosts_account_web_error_ssl">Le certificat de sécurité de la page de connexion n\'est pas reconnu par cet appareil, elle n\'a donc pas été ouverte.</string>
+    <string name="hosts_account_web_error_blank">La page de connexion s\'est chargée mais est restée vide. Certains réseaux et appareils la bloquent ici.</string>
+    <string name="hosts_account_web_error_network">Impossible d\'atteindre la page de connexion. Vérifiez votre connexion.</string>
+    <string name="hosts_account_web_error_renderer">La page de connexion ne répondait plus et a dû être rechargée.</string>
+    <string name="hosts_account_web_retry">Réessayer</string>
+    <string name="hosts_account_web_use_browser">Utiliser plutôt le navigateur</string>
+    <string name="hosts_accounts_relogin">Se reconnecter</string>
+
+    <!-- Recherche, réveil et appairage -->
+    <string name="hosts_discovery_failed">Échec de la recherche. Vérifiez que le Wi‑Fi est activé.</string>
+    <string name="hosts_wake_sent">Réveil envoyé. Laissez quelques secondes à la console.</string>
+    <string name="hosts_wake_failed">Impossible d\'envoyer le paquet de réveil.</string>
+    <string name="hosts_pair_error_account">Ajoutez un compte avant d\'appairer.</string>
+    <string name="hosts_pair_error_failed">Échec de l\'appairage. Vérifiez le code d\'appairage et réessayez.</string>
+</resources>

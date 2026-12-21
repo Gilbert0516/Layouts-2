@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ayarlar → Ağ → PSN bağlantı proxy’si (PSN’ye ulaşmanın zor olduğu bölgeler için). PlayStation Network, PSN, Clash, VPN, HTTP, SOCKS5 çevrilmez. -->
+<resources>
+    <string name="settings_row_psn_proxy">PSN bağlantı proxy\'si</string>
+    <string name="settings_row_psn_proxy_subtitle">Yalnızca PlayStation Network\'e ulaşmanın zor olduğu yerlerde gerekir</string>
+    <string name="settings_psn_proxy_value_auto">Otomatik</string>
+    <string name="settings_psn_proxy_value_off">Kapalı</string>
+
+    <string name="settings_psn_proxy_dialog_body">Bulunduğunuz yerde PlayStation Network\'e ulaşamıyorsanız PSN trafiğini telefonunuzdaki proxy uygulaması üzerinden gönderin (örneğin Clash\'in yerel portu). Oyun akışının kendisi yine doğrudan bağlanır.</string>
+    <string name="settings_psn_proxy_vpn_tip">Proxy uygulamanız VPN modunda çalışıyorsa Relaypad\'i onun hariç tutma listesine ekleyin.</string>
+
+    <string name="settings_psn_proxy_mode_auto">Otomatik (önerilen)</string>
+    <string name="settings_psn_proxy_mode_auto_subtitle">Sistemin ya da VPN uygulamanızın paylaştığı proxy\'yi kullanır, yoksa doğrudan bağlanır</string>
+    <string name="settings_psn_proxy_mode_off">Kapalı</string>
+    <string name="settings_psn_proxy_mode_off_subtitle">PlayStation Network\'e her zaman doğrudan bağlan</string>
+    <string name="settings_psn_proxy_mode_manual">Elle</string>
+    <string name="settings_psn_proxy_mode_manual_subtitle">Proxy uygulamanızın yerel portunu kullan</string>
+
+    <string name="settings_psn_proxy_type">Tür</string>
+    <string name="settings_psn_proxy_host">Sunucu</string>
+    <string name="settings_psn_proxy_port">Port</string>
+    <string name="settings_psn_proxy_host_error">Bir sunucu girin.</string>
+    <string name="settings_psn_proxy_port_error">1 ile 65535 arasında bir port girin.</string>
+
+    <string name="settings_psn_proxy_detect">Yerel proxy\'yi bul</string>
+    <string name="settings_psn_proxy_detecting">Aranıyor…</string>
+    <string name="settings_psn_proxy_detect_found">%1$s bulundu</string>
+    <string name="settings_psn_proxy_detect_none">Yaygın portlarda proxy uygulaması bulunamadı. Uygulamanın çalıştığından emin olun ya da portu kendiniz girin.</string>
+
+    <string name="settings_psn_proxy_test">Bağlantıyı test et</string>
+    <string name="settings_psn_proxy_testing">Test ediliyor…</string>
+    <string name="settings_psn_proxy_test_ok">Ulaşılabilir · %1$d ms</string>
+    <string name="settings_psn_proxy_test_slow">Yavaş · %1$d ms</string>
+    <string name="settings_psn_proxy_test_fail">PlayStation Network\'e ulaşılamıyor</string>
+
+    <string name="settings_psn_proxy_save">Kaydet</string>
+    <string name="settings_psn_proxy_cancel">İptal</string>
+</resources>

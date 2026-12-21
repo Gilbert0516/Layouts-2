@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="connect_log_token_refreshed">تم تحديث تسجيل الدخول إلى الحساب</string>
+    <string name="connect_log_token_reused">تسجيل الدخول ما زال صالحًا، وسيُعاد استخدامه</string>
+    <string name="connect_log_nat_ok">نوع الشبكة يسمح باتصال مباشر</string>
+    <string name="connect_log_nat_strict">نوع الشبكة صارم، وقد تلزم محاولة ثانية</string>
+    <string name="connect_log_upnp_searching">جارٍ سؤال الراوتر عن UPnP…</string>
+    <string name="connect_log_upnp_found">الراوتر يدعم UPnP، وتم فتح منفذ</string>
+    <string name="connect_log_upnp_not_found">لا يدعم الراوتر UPnP، تم التخطي</string>
+    <string name="connect_log_upnp_skipped">هذه الشبكة بلا UPnP من قبل، تم التخطي</string>
+    <string name="connect_log_public_address">العنوان العام: %1$s</string>
+    <string name="connect_log_public_address_found">تم العثور على العنوان العام</string>
+    <string name="connect_log_session_created">تم فتح جلسة على PlayStation Network</string>
+    <string name="connect_log_console_notified">طُلب من PlayStation Network إبلاغ جهاز الألعاب</string>
+    <string name="connect_log_waiting_console">بانتظار رد جهاز الألعاب…</string>
+    <string name="connect_log_console_answered_from">ردّ جهاز الألعاب من %1$s</string>
+    <string name="connect_log_console_answered">ردّ جهاز الألعاب</string>
+    <string name="connect_log_connected">تم إنشاء اتصال مباشر</string>
+    <string name="connect_log_retrying">لم تنجح المحاولة الأولى، تجري المحاولة بطريقة أخرى</string>
+    <string name="connect_log_registering">جارٍ تسجيل هذا الهاتف لدى جهاز الألعاب…</string>
+    <string name="connect_log_registered_with">تم التسجيل لدى %1$s</string>
+    <string name="connect_log_registered">تم التسجيل لدى جهاز الألعاب</string>
+    <string name="connect_log_failed">لم تنجح هذه المحاولة</string>
+</resources>

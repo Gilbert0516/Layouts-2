@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Управление консолями, карточка консоли и аккаунты. -->
+
+    <!-- Список консолей -->
+    <string name="hosts_manage_title">Консоли</string>
+    <string name="hosts_manage_back">Назад</string>
+    <string name="hosts_manage_unit">UNIT %1$02d</string>
+    <string name="hosts_manage_status_ready">Готова</string>
+    <string name="hosts_manage_status_rest">Режим ожидания</string>
+    <string name="hosts_manage_status_offline">Нет в этой сети</string>
+    <string name="hosts_manage_wake">Разбудить</string>
+    <string name="hosts_manage_dismiss">Закрыть</string>
+    <string name="hosts_manage_running_now">Идёт игра: %1$s</string>
+    <string name="hosts_manage_last_connected_at">Последнее подключение: %1$s</string>
+    <string name="hosts_manage_never_connected">Подключений не было</string>
+    <string name="hosts_manage_empty_title">Консолей пока нет</string>
+    <string name="hosts_manage_empty_desc">Настройте консоль один раз, и она останется в этом списке.</string>
+    <string name="hosts_manage_empty_action">Настроить консоль</string>
+    <string name="hosts_manage_add_another">Добавить ещё консоль</string>
+    <string name="hosts_manage_wake_no_address">У этой консоли пока нет адреса. Сначала найдите её.</string>
+
+    <!-- Карточка консоли -->
+    <string name="hosts_manage_detail_untitled">Консоль</string>
+    <string name="hosts_manage_section_console">Консоль</string>
+    <string name="hosts_manage_section_account">Аккаунт</string>
+    <string name="hosts_manage_section_actions">Действия</string>
+    <string name="hosts_manage_row_name">Имя</string>
+    <string name="hosts_manage_row_generation">Поколение</string>
+    <string name="hosts_manage_row_system">Версия системы</string>
+    <string name="hosts_manage_row_address">Адрес</string>
+    <string name="hosts_manage_row_paired">Сопряжена</string>
+    <string name="hosts_manage_row_last_connected">Последнее подключение</string>
+    <string name="hosts_manage_generation_4">4-е поколение</string>
+    <string name="hosts_manage_generation_5">5-е поколение</string>
+    <string name="hosts_manage_value_unknown">Неизвестно</string>
+    <string name="hosts_manage_value_never">Никогда</string>
+    <string name="hosts_manage_cancel">Отмена</string>
+    <string name="hosts_manage_rename_title">Переименовать консоль</string>
+    <string name="hosts_manage_rename_desc">Это имя используется только внутри приложения.</string>
+    <string name="hosts_manage_rename_label">Имя</string>
+    <string name="hosts_manage_rename_confirm">Сохранить</string>
+    <string name="hosts_manage_account_none">Нет</string>
+    <string name="hosts_manage_account_title">Аккаунт консоли</string>
+    <string name="hosts_manage_account_desc">Выберите аккаунт, с которым сопряжена эта консоль.</string>
+    <string name="hosts_manage_account_empty">Добавьте аккаунт в разделе «Настройки → Аккаунты»</string>
+    <string name="hosts_manage_account_done">Готово</string>
+    <string name="hosts_manage_repair">Сопрячь заново</string>
+    <string name="hosts_manage_repair_notice">После восстановления копии ключи сопряжения утеряны. Выполните сопряжение заново.</string>
+    <string name="hosts_manage_forget">Удалить эту консоль</string>
+    <string name="hosts_manage_forget_title">Удалить эту консоль?</string>
+    <string name="hosts_manage_forget_desc">Перед следующим сеансом придётся выполнить сопряжение заново.</string>
+    <string name="hosts_manage_forget_confirm">Удалить</string>
+
+    <!-- Аккаунты -->
+    <string name="hosts_accounts_title">Аккаунты</string>
+    <string name="hosts_accounts_back">Назад</string>
+    <string name="hosts_accounts_empty_title">Аккаунтов пока нет</string>
+    <string name="hosts_accounts_empty_desc">Аккаунт нужен для сопряжения с консолью и для подключения вне домашней сети.</string>
+    <string name="hosts_accounts_add">Добавить аккаунт</string>
+    <string name="hosts_accounts_cancel">Отмена</string>
+    <string name="hosts_accounts_signed_in">Выполнен вход</string>
+    <string name="hosts_accounts_online_id_only">Только Online ID</string>
+    <string name="hosts_accounts_expired">%1$s · Срок входа истёк</string>
+    <string name="hosts_accounts_needs_relogin">%1$s · Войдите снова для удалённого подключения</string>
+    <string name="hosts_accounts_remove">Удалить</string>
+    <string name="hosts_accounts_remove_title">Удалить этот аккаунт?</string>
+    <string name="hosts_accounts_remove_desc">Связанные с ним консоли продолжат работать локально, но останутся без аккаунта, пока вы не выберете новый.</string>
+    <string name="hosts_accounts_remove_confirm">Удалить</string>
+    <string name="hosts_accounts_account_id_copy">Копировать</string>
+    <string name="hosts_accounts_account_id_copied">Account ID скопирован</string>
+
+    <string name="hosts_psn_match_title">Консоли в вашем аккаунте</string>
+    <string name="hosts_psn_match_back">Назад</string>
+    <string name="hosts_psn_match_subtitle">Выберите, какая консоль в вашем аккаунте соответствует уже сопряжённой с этим телефоном. Сопоставление запоминается, поэтому переименование консоли или сопряжение второй консоли позже его не сломает.</string>
+    <plurals name="hosts_psn_match_auto">
+        <item quantity="one">По имени автоматически сопоставлена %1$d консоль.</item>
+        <item quantity="few">По имени автоматически сопоставлено %1$d консоли.</item>
+        <item quantity="many">По имени автоматически сопоставлено %1$d консолей.</item>
+        <item quantity="other">По имени автоматически сопоставлено %1$d консоли.</item>
+    </plurals>
+    <string name="hosts_psn_match_unbound">Ещё не сопоставлено · нажмите, чтобы выбрать</string>
+    <string name="hosts_psn_match_bound">Сопоставлено с %1$s</string>
+    <string name="hosts_psn_match_disabled">На этой консоли удалённое подключение отключено, поэтому соединение будет срываться, пока его там не включат.</string>
+    <string name="hosts_psn_match_pick_title">Какая из сопряжённых консолей это?</string>
+    <string name="hosts_psn_match_pick_desc">Выберите консоль на этом телефоне, которая ей соответствует. Для удалённого подключения консоль должна быть хотя бы раз сопряжена здесь.</string>
+    <string name="hosts_psn_match_pick_empty">На этом телефоне ещё нет сопряжённых консолей. Сначала сопрягите одну с главного экрана.</string>
+    <string name="hosts_psn_match_current">Текущая</string>
+    <string name="hosts_psn_match_choose">Выбрать</string>
+    <string name="hosts_psn_match_unbind">Убрать сопоставление</string>
+    <string name="hosts_psn_match_cancel">Отмена</string>
+    <string name="hosts_psn_match_none_title">Консоль не найдена</string>
+    <string name="hosts_psn_match_none_desc">В этом аккаунте нет консоли, пригодной для удалённого подключения. Проверьте, что на консоли включено удалённое подключение.</string>
+    <string name="hosts_psn_match_needs_relogin">Войдите в аккаунт снова, чтобы использовать его для удалённого подключения.</string>
+    <string name="hosts_psn_match_no_account">Сначала добавьте аккаунт. Подходят и вход в приложении, и вход через браузер; поиск по Online ID — нет, потому что для удалённого подключения нужен полный вход.</string>
+</resources>

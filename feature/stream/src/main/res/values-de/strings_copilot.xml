@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AI 副駕駛：串流頁入口、提問列、字幕條、錯誤文案（docs/23/06 §3.2、§3.3、§3.9）。 -->
+<resources>
+    <!-- HUD 入口（無障礙描述） -->
+    <string name="copilot_hud_voice">KI per Sprache fragen</string>
+
+    <!-- 提問列 -->
+    <string name="copilot_prompt_listening">Hört zu…</string>
+    <string name="copilot_prompt_mic">Zum Sprechen halten</string>
+    <string name="copilot_prompt_no_speech">Nicht verstanden. Halten Sie zum Sprechen erneut gedrückt</string>
+    <string name="copilot_prompt_mic_denied">Kein Zugriff aufs Mikrofon. Geben Sie Ihre Frage stattdessen im Spielguide-Panel ein</string>
+    <string name="copilot_close">Schließen</string>
+
+    <!-- 字幕條 -->
+    <string name="copilot_bar_thinking">Denkt nach…</string>
+    <string name="copilot_bar_guess">Vermutung</string>
+    <string name="copilot_bar_expand">Ganze Antwort anzeigen</string>
+    <string name="copilot_bar_collapse">Einklappen</string>
+    <string name="copilot_open_settings">Zu den Einstellungen</string>
+
+    <!-- 快捷面板 -->
+    <string name="copilot_panel_title">KI-Copilot</string>
+    <string name="copilot_panel_enabled">Fragen zum Bildschirm</string>
+    <string name="copilot_panel_enabled_subtitle">Das Bild geht nur dann an Ihren Anbieter, wenn Sie fragen</string>
+    <string name="copilot_panel_describe">Bildschirm beschreiben</string>
+
+    <!-- 錯誤：每一種 CopilotError 一條 -->
+    <string name="copilot_bar_error_no_key">Fügen Sie zuerst in den Einstellungen einen API-Schlüssel hinzu</string>
+    <string name="copilot_bar_error_unauthorized">Dieser Schlüssel wurde nicht akzeptiert. Prüfen Sie ihn in den Einstellungen</string>
+    <string name="copilot_bar_error_rate_limited">Zu viele Fragen auf einmal. Warten Sie kurz und versuchen Sie es erneut</string>
+    <string name="copilot_bar_error_timeout">Der Anbieter hat nicht geantwortet</string>
+    <string name="copilot_bar_error_network">Der Anbieter ist nicht erreichbar. Prüfen Sie Ihre Verbindung</string>
+    <string name="copilot_bar_error_refused">Darauf antworte ich nicht</string>
+    <string name="copilot_bar_error_server">Beim Anbieter gibt es gerade Probleme. Versuchen Sie es später erneut</string>
+    <string name="copilot_bar_error_malformed">Die Antwort kam unleserlich zurück. Fragen Sie noch einmal</string>
+    <string name="copilot_bar_error_unknown">Etwas ist schiefgelaufen. Versuchen Sie es erneut</string>
+    <string name="copilot_bar_error_search_disabled">Die Organisation dieses Schlüssels hat die Websuche deaktiviert.</string>
+
+    <!-- 攻略面板（docs/23/08 §2.2、§2.3） -->
+    <string name="copilot_hud_guide">Spielguide</string>
+    <string name="copilot_panel_guide">Spielguide-Panel</string>
+    <string name="copilot_guide_title">Guide</string>
+    <string name="copilot_guide_tab_current">Aktuell</string>
+    <string name="copilot_guide_tab_recent">Zuletzt</string>
+    <string name="copilot_guide_game_hint">Spielname (für genauere Ergebnisse)</string>
+    <string name="copilot_guide_topic_hint">Wobei brauchen Sie Hilfe?</string>
+    <string name="copilot_guide_search">Suchen</string>
+    <string name="copilot_guide_cancel">Abbrechen</string>
+    <string name="copilot_guide_quick_boss">Bosskampf</string>
+    <string name="copilot_guide_quick_stuck">In der Story festgesteckt</string>
+    <string name="copilot_guide_quick_collect">Sammelobjekte</string>
+    <string name="copilot_guide_quick_build">Build &amp; Skills</string>
+    <string name="copilot_guide_quick_start">Einsteigertipps</string>
+    <string name="copilot_guide_suggest_loading">Spiel wird anhand des Bildschirms erkannt…</string>
+    <string name="copilot_guide_suggest_refresh">Neu erkennen</string>
+    <string name="copilot_guide_searching">Suche läuft…</string>
+    <string name="copilot_guide_searching_query">Suche: %1$s</string>
+    <plurals name="copilot_guide_searched_count">
+        <item quantity="one">%1$d Suche</item>
+        <item quantity="other">%1$d Suchen</item>
+    </plurals>
+    <string name="copilot_guide_elapsed">%1$d s</string>
+    <string name="copilot_guide_plain_notice">Keine Websuche: aus dem eigenen Wissen des Modells geschrieben und eventuell veraltet.</string>
+    <string name="copilot_guide_search_incomplete">Einige Suchen wurden nicht abgeschlossen.</string>
+    <string name="copilot_guide_sources">Quellen</string>
+    <string name="copilot_guide_version">v%1$d</string>
+    <string name="copilot_guide_copy">Kopieren</string>
+    <string name="copilot_guide_copied">Kopiert</string>
+    <string name="copilot_guide_followup_hint">Nachfrage stellen oder Neufassung anfordern…</string>
+    <string name="copilot_guide_attach_frame">Aktuellen Bildschirm anhängen</string>
+    <string name="copilot_guide_send">Senden</string>
+    <string name="copilot_guide_recent_empty">Guides, nach denen Sie suchen, werden hier gespeichert.</string>
+    <string name="copilot_guide_delete">Löschen</string>
+    <string name="copilot_guide_disclaimer">Weichen die Hinweise im Spiel ab, folgen Sie diesen.</string>
+    <string name="copilot_guide_unknown_game">Unbekanntes Spiel</string>
+    <string name="copilot_guide_section_summary">Zusammenfassung</string>
+    <string name="copilot_guide_section_prep">Vorbereitung</string>
+    <string name="copilot_guide_section_steps">Schritte</string>
+    <string name="copilot_guide_section_pitfalls">Häufige Fehler</string>
+    <string name="copilot_guide_step_done">Erledigt</string>
+    <string name="copilot_guide_step_todo">Offen</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tv_pairing_step_progress">第 %1$d 步，共 %2$d 步</string>
+    <string name="tv_pairing_method_account_id_title">輸入 Account ID</string>
+    <string name="tv_pairing_method_account_id_desc">所有主機都能用。從手機上的 app 抄過來。</string>
+    <string name="tv_pairing_account_id_where">在手機上開啟 Relaypad，進入 設定 → 帳號，就能看到 Account ID，照著輸入到這裡。</string>
+    <string name="tv_pairing_account_id_placeholder">12 個字元，通常以 = 結尾</string>
+    <string name="tv_pairing_discover_empty_desc">讓電視和主機連到同一個網路，主機保持開機或待機。也可以直接在下面輸入位址。</string>
+    <string name="tv_pairing_discover_network_warning">電視目前不在區域網路上。區域連線需要電視與主機在同一個網路。</string>
+    <string name="tv_pairing_code_input_hint">先選要輸入的欄位，再用數字盤或遙控器的數字鍵輸入。</string>
+    <string name="tv_pairing_pad_delete">刪除</string>
+    <string name="tv_pairing_pad_clear">清除</string>
+    <string name="tv_pairing_saving">正在儲存主機…</string>
+</resources>

@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        平台目錄的資格門檻與「去哪裡拿金鑰」的教程步驟（docs/28 §4.6、§6.3）。
+        key 名稱必須和 assets/live_platforms.json 的 requirementKey／guideStepKeys 一致（PlatformCatalogResourcesTest 會檢查）。
+        寫給沒用過推流軟體的人看：講在哪個選單拿到伺服器位址與串流金鑰。各平台改版快，選單名稱寫穩定的說法；
+        中日韓平台的介面只有當地語言，括號裡留原文選單名，翻譯時保留括號內原文不要譯。
+        2026-11-16 核實。
+    -->
+
+    <!-- Twitch -->
+    <string name="live_platform_req_twitch">Twitch показывает ключ трансляции только после включения двухфакторной аутентификации.</string>
+    <string name="live_platform_guide_twitch_1">Откройте twitch.tv в браузере и войдите. Приложение Twitch ключ не показывает, поэтому на телефоне переключите браузер на версию для ПК.</string>
+    <string name="live_platform_guide_twitch_2">Нажмите на фото профиля, затем «Панель управления автора».</string>
+    <string name="live_platform_guide_twitch_3">В меню слева откройте «Настройки», затем «Трансляция».</string>
+    <string name="live_platform_guide_twitch_4">Скопируйте «Основной ключ трансляции» и вставьте его сюда. Сервер уже заполнен.</string>
+    <string name="live_platform_guide_twitch_5">Никому не показывайте ключ. Если он утёк, нажмите «Сбросить» на той же странице и вставьте новый.</string>
+
+    <!-- YouTube -->
+    <string name="live_platform_req_youtube">Канал должен быть подтверждён по номеру телефона. При первом включении прямых трансляций может пройти до 24 часов.</string>
+    <string name="live_platform_guide_youtube_1">Откройте studio.youtube.com в браузере и войдите в свой канал.</string>
+    <string name="live_platform_guide_youtube_2">Нажмите «Создать» справа вверху, затем «Начать трансляцию».</string>
+    <string name="live_platform_guide_youtube_3">Если YouTube спросит, как вы хотите выйти в эфир, выберите программу для трансляций (Stream).</string>
+    <string name="live_platform_guide_youtube_4">Скопируйте «Ключ трансляции» и вставьте его сюда. Сервер уже заполнен.</string>
+
+    <!-- Kick -->
+    <string name="live_platform_guide_kick_1">Откройте dashboard.kick.com/stream в браузере и войдите.</string>
+    <string name="live_platform_guide_kick_2">Откройте меню Channel и выберите Stream URL and Key.</string>
+    <string name="live_platform_guide_kick_3">Скопируйте Stream Key и вставьте его сюда. Сервер уже заполнен. Если Kick показывает другой Stream URL, вставьте и его.</string>
+    <string name="live_platform_guide_kick_4">Перед эфиром задайте на Kick название и категорию, иначе стрим может не запуститься.</string>
+
+    <!-- TikTok -->
+    <string name="live_platform_req_tiktok">TikTok выдаёт ключи стрима не всем аккаунтам. Нужно быть старше 18 лет и обычно иметь не меньше 1000 подписчиков, но даже это ничего не гарантирует.</string>
+    <string name="live_platform_guide_tiktok_1">На компьютере откройте livecenter.tiktok.com/producer и войдите.</string>
+    <string name="live_platform_guide_tiktok_2">Нажмите Go LIVE, добавьте название и выберите категорию.</string>
+    <string name="live_platform_guide_tiktok_3">Сохраните. Server URL и Stream Key появятся в настройках стрима.</string>
+    <string name="live_platform_guide_tiktok_4">Скопируйте оба сюда. TikTok обычно выдаёт новый ключ на каждый стрим, так что проверяйте его каждый раз.</string>
+
+    <!-- Facebook -->
+    <string name="live_platform_req_facebook">Профилю или Странице должно быть не меньше 60 дней, и нужно не меньше 100 подписчиков.</string>
+    <string name="live_platform_guide_facebook_1">На компьютере откройте facebook.com/live/create и войдите.</string>
+    <string name="live_platform_guide_facebook_2">Выберите программу для трансляций как способ выхода в эфир.</string>
+    <string name="live_platform_guide_facebook_3">По желанию: в расширенных настройках включите постоянный ключ, чтобы не получать новый каждый раз.</string>
+    <string name="live_platform_guide_facebook_4">Скопируйте Stream key и вставьте его сюда. Сервер уже заполнен. Если Facebook показывает другой Stream URL, вставьте и его.</string>
+    <string name="live_platform_guide_facebook_5">Когда на Facebook появится предпросмотр, нажмите Go live и там.</string>
+
+    <!-- Instagram -->
+    <string name="live_platform_req_instagram">Аккаунт должен быть открытым, и у него должно быть не меньше 1000 подписчиков.</string>
+    <string name="live_platform_guide_instagram_1">На компьютере войдите на instagram.com. Ключи стрима есть только на сайте, в приложении их нет.</string>
+    <string name="live_platform_guide_instagram_2">Нажмите Create (+), затем Live.</string>
+    <string name="live_platform_guide_instagram_3">Добавьте название и выберите, кто сможет смотреть. Practice оставляет эфир закрытым, пока вы тестируете.</string>
+    <string name="live_platform_guide_instagram_4">Скопируйте сюда Stream URL и Stream key. Ключ каждый раз меняется.</string>
+    <string name="live_platform_guide_instagram_5">Сначала запустите стрим здесь, затем нажмите Go live в Instagram. В конце сначала нажмите End live video в Instagram, а потом остановите стрим здесь.</string>
+
+    <!-- X -->
+    <string name="live_platform_req_x">Чтобы стримить в X из другого приложения, нужна подписка X Premium. Защищённые (закрытые) аккаунты не могут выходить в эфир.</string>
+    <string name="live_platform_guide_x_1">На компьютере откройте x.com/i/live-studio и войдите.</string>
+    <string name="live_platform_guide_x_2">Перейдите в раздел трансляций и создайте новый источник. Выберите RTMP.</string>
+    <string name="live_platform_guide_x_3">Скопируйте RTMP URL в поле сервера здесь, а ключ стрима — в поле ключа.</string>
+    <string name="live_platform_guide_x_4">Сначала запустите стрим здесь, затем выйдите в эфир на той же странице X.</string>
+
+    <!-- Rumble -->
+    <string name="live_platform_guide_rumble_1">Откройте rumble.com/live в браузере и войдите.</string>
+    <string name="live_platform_guide_rumble_2">Нажмите значок камеры справа вверху, затем Go Live.</string>
+    <string name="live_platform_guide_rumble_3">Заполните данные стрима и отправьте.</string>
+    <string name="live_platform_guide_rumble_4">Откройте настройки стримера и скопируйте сюда Stream URL и Stream key.</string>
+    <string name="live_platform_guide_rumble_5">Если не хотите каждый раз новый ключ, создайте статический ключ стрима на rumble.com/account/static-stream-key и дальше пользуйтесь им.</string>
+
+    <!-- Telegram -->
+    <string name="live_platform_guide_telegram_1">Откройте свой канал или группу в Telegram. Вы должны быть владельцем или администратором.</string>
+    <string name="live_platform_guide_telegram_2">Нажмите на название канала вверху, затем Live Stream. В группе это называется Video Chat.</string>
+    <string name="live_platform_guide_telegram_3">Выберите Stream With…, затем скопируйте сюда Server URL и Stream Key.</string>
+    <string name="live_platform_guide_telegram_4">Сначала запустите стрим здесь, затем нажмите Start Streaming в Telegram.</string>
+
+    <!-- Bilibili -->
+    <string name="live_platform_req_bilibili">Bilibili разрешает стримить из сторонних приложений только аккаунтам с подтверждённой личностью и не меньше чем 5000 подписчиков. Аккаунтам, зарегистрированным за пределами материкового Китая, сначала нужно подать в Bilibili заявку на доступ к стримам.</string>
+    <string name="live_platform_guide_bilibili_1">На компьютере войдите на link.bilibili.com, чтобы открыть Live Center (直播中心).</string>
+    <string name="live_platform_guide_bilibili_2">Перейдите в My Live Room (我的直播间), затем Live Settings (开播设置).</string>
+    <string name="live_platform_guide_bilibili_3">Выберите категорию (консольные игры — в 单机游戏 › 主机游戏) и нажмите Start Live (开始直播). Некоторые игры на Bilibili стримить запрещено, так что перед эфиром проверьте список.</string>
+    <string name="live_platform_guide_bilibili_4">Сервер уже заполнен. Скопируйте ключ стрима (串流密钥) и вставьте его сюда. Если показан другой адрес сервера (服务器地址), вставьте и его. Ключ меняется при каждом запуске.</string>
+    <string name="live_platform_guide_bilibili_5">Остановка здесь не закрывает вашу комнату на Bilibili. Завершите эфир и там.</string>
+
+    <!-- 虎牙 -->
+    <string name="live_platform_req_huya">Сначала нужно пройти верификацию стримера на Huya.</string>
+    <string name="live_platform_guide_huya_1">Войдите на i.huya.com в браузере.</string>
+    <string name="live_platform_guide_huya_2">Откройте I\'m a streamer (我是主播), затем Streamer Settings (主播设置).</string>
+    <string name="live_platform_guide_huya_3">Выберите remote push (远程推流) и получите адрес для отправки.</string>
+    <string name="live_platform_guide_huya_4">Скопируйте его сюда. Если дали один длинный адрес, вставьте его целиком в поле сервера — он разделится сам.</string>
+    <string name="live_platform_guide_huya_5">Сначала выключите VPN, иначе можно получить сервер не в том регионе.</string>
+
+    <!-- 斗鱼 -->
+    <string name="live_platform_req_douyu">На Douyu нужна верификация личности.</string>
+    <string name="live_platform_guide_douyu_1">Войдите на douyu.com и откройте страницу эфира в центре автора.</string>
+    <string name="live_platform_guide_douyu_2">Нажмите Start Live (开始直播).</string>
+    <string name="live_platform_guide_douyu_3">Скопируйте сюда адрес RTMP и код трансляции (直播码). Начните стрим примерно в течение 5 минут, иначе код истечёт и понадобится новый.</string>
+    <string name="live_platform_guide_douyu_4">Сначала выключите VPN, иначе можно получить сервер не в том регионе.</string>
+
+    <!-- 视频号 -->
+    <string name="live_platform_req_wechat_channels">Сначала нужно открыть доступ к стримам через программу (推流直播): подтверждённый аккаунт, не меньше 500 подписчиков, 10 публичных видео и 3 проведённых эфира. Игры без китайской лицензии на издание (版号) стримить нельзя.</string>
+    <string name="live_platform_guide_wechat_channels_1">На компьютере откройте channels.weixin.qq.com и войдите, отсканировав QR-код в WeChat.</string>
+    <string name="live_platform_guide_wechat_channels_2">В меню слева откройте Live (直播), затем Live management (直播管理).</string>
+    <string name="live_platform_guide_wechat_channels_3">Укажите категорию, обложку и название, затем нажмите Create (创建).</string>
+    <string name="live_platform_guide_wechat_channels_4">Скопируйте сюда адрес трансляции (推流地址) и ключ трансляции (推流密钥). Адрес действует 2 часа и перестаёт работать, как только эфир закончится.</string>
+    <string name="live_platform_guide_wechat_channels_5">Чтобы закончить, сначала нажмите End live (结束直播) на веб-странице, а потом остановите стрим здесь.</string>
+
+    <!-- ツイキャス -->
+    <string name="live_platform_guide_twitcasting_1">Войдите на twitcasting.tv в браузере.</string>
+    <string name="live_platform_guide_twitcasting_2">Перейдите в Broadcast (配信する), затем Tool broadcast (ツール配信).</string>
+    <string name="live_platform_guide_twitcasting_3">Откройте настройки инструментов (ツールとの連携設定), перейдите на вкладку Server / Stream key (サーバー/ストリームキー) и скопируйте сюда URL и ключ стрима (ストリームキー).</string>
+    <string name="live_platform_guide_twitcasting_4">URL меняется, когда вы меняете там качество, поэтому после каждого изменения копируйте его заново.</string>
+
+    <!-- ニコニコ生放送 -->
+    <string name="live_platform_req_niconico">Большинство аккаунтов могут стримить до 720p. 1080p доступно только некоторым.</string>
+    <string name="live_platform_guide_niconico_1">Войдите на live.nicovideo.jp и создайте программу (番組).</string>
+    <string name="live_platform_guide_niconico_2">URL и ключ стрима появятся под плеером.</string>
+    <string name="live_platform_guide_niconico_3">Скопируйте оба сюда. Если они утекли, получите новые через Reissue (再発行).</string>
+    <string name="live_platform_guide_niconico_4">Запустите стрим здесь. Когда появится картинка, вернитесь в браузер и нажмите Start program (番組開始).</string>
+
+    <!-- SOOP -->
+    <string name="live_platform_guide_soop_1">Войдите на dashboard.sooplive.com в браузере.</string>
+    <string name="live_platform_guide_soop_2">Откройте настройки трансляции с внешнего устройства (외부장치 방송 설정). Настройки энкодера (인코더 설정) — ближе к низу страницы.</string>
+    <string name="live_platform_guide_soop_3">Скопируйте имя потока (스트림 이름) и вставьте его сюда — это и есть ключ стрима. Сервер уже заполнен. Если показан другой URL сервера (서버 URL), вставьте и его.</string>
+
+    <!-- CHZZK -->
+    <string name="live_platform_req_chzzk">Нужен аккаунт Naver, а несовершеннолетним стримить на CHZZK нельзя.</string>
+    <string name="live_platform_guide_chzzk_1">Войдите на studio.chzzk.naver.com с аккаунтом Naver.</string>
+    <string name="live_platform_guide_chzzk_2">В меню слева откройте управление трансляцией (방송 관리), затем настройки (설정).</string>
+    <string name="live_platform_guide_chzzk_3">В настройках потока (스트림 설정) нажмите «Показать ключ стрима» (스트림 키 보기) и скопируйте ключ сюда. Сервер уже заполнен. Если CHZZK показывает другой, вставьте и его.</string>
+    <string name="live_platform_guide_chzzk_4">Когда стрим подключится, нажмите Start broadcast (방송 시작) в CHZZK Studio.</string>
+
+    <!-- VK Video Live -->
+    <string name="live_platform_req_vk_live">Нужен VK ID с подтверждённой почтой и созданный канал.</string>
+    <string name="live_platform_guide_vk_live_1">Войдите на live.vkvideo.ru через VK ID.</string>
+    <string name="live_platform_guide_vk_live_2">Нажмите на аватар, затем «Студия».</string>
+    <string name="live_platform_guide_vk_live_3">Откройте «Ключи и виджеты».</string>
+    <string name="live_platform_guide_vk_live_4">Скопируйте сюда URL сервера и ключ стрима.</string>
+
+    <!-- Restream -->
+    <string name="live_platform_guide_restream_1">Войдите на app.restream.io и подключите платформы, на которые хотите стримить.</string>
+    <string name="live_platform_guide_restream_2">Начните новый стрим и выберите трансляцию через энкодер (RTMP).</string>
+    <string name="live_platform_guide_restream_3">Скопируйте сюда ключ стрима. Сервер уже заполнен.</string>
+    <string name="live_platform_guide_restream_4">Restream передаёт ваш стрим на все подключённые платформы, так что телефон отправляет его только один раз.</string>
+
+    <!-- Castr -->
+    <string name="live_platform_req_castr">У Castr есть бесплатный пробный период, потом нужен платный тариф.</string>
+    <string name="live_platform_guide_castr_1">Войдите на castr.com и откройте панель управления.</string>
+    <string name="live_platform_guide_castr_2">Откройте свой стрим или создайте новый и перейдите к настройке источника.</string>
+    <string name="live_platform_guide_castr_3">Скопируйте сюда URL сервера и ключ стрима.</string>
+    <string name="live_platform_guide_castr_4">Добавьте в Castr нужные платформы. Он передаст ваш стрим на все из них.</string>
+
+    <!-- 自訂 -->
+    <string name="live_platform_guide_custom_1">В настройках стрима на вашей платформе найдите адрес сервера (начинается с rtmp:// или rtmps://) и ключ стрима. Обычно они в разделе про стрим через OBS.</string>
+    <string name="live_platform_guide_custom_2">Вставьте сервер и ключ. Если у вас один длинный адрес с ключом в конце, вставьте его целиком — он разделится сам.</string>
+    <string name="live_platform_guide_custom_3">Если платформа поддерживает rtmps://, используйте его, чтобы ключ не передавался открытым текстом.</string>
+
+    <!--
+        推流錯誤翻成人話（docs/28 §4.6 錯誤頁），每種 PublishError 一條；鍵名對應見 PublishErrorAdvice。
+        動作按鈕的字也在這裡（live_error_action_*）。
+    -->
+    <string name="live_error_bad_url">Адрес сервера выглядит неправильно. Он должен начинаться с rtmp:// или rtmps://.</string>
+    <string name="live_error_dns">Сервер не найден. Проверьте адрес и подключение к интернету.</string>
+    <string name="live_error_connect_timeout">Сервер не ответил. Проверьте подключение и попробуйте ещё раз.</string>
+    <string name="live_error_tls">Не удалось установить защищённое соединение. Проверьте адрес сервера, а также дату и время на телефоне.</string>
+    <string name="live_error_handshake">Сервер отклонил подключение. Скорее всего, адрес сервера неверный.</string>
+    <string name="live_error_rejected">Платформа не приняла ключ стрима. Возможно, он неверный или устарел, либо с вашего аккаунта пока нельзя стримить.</string>
+    <string name="live_error_network_lost">Связь с платформой потеряна.</string>
+    <string name="live_error_closed_by_server">Платформа завершила стрим. Возможно, его остановили там или по этому ключу уже идёт эфир в другом месте.</string>
+    <string name="live_error_missing_key">Для этой площадки не сохранён ключ стрима. Вставьте его снова, чтобы выйти в эфир.</string>
+    <string name="live_error_unknown">Во время стрима что-то пошло не так.</string>
+
+    <string name="live_error_action_repaste_key">Вставить ключ снова</string>
+    <string name="live_error_action_edit_server">Исправить адрес сервера</string>
+    <string name="live_error_action_check_network">Проверить подключение</string>
+    <string name="live_error_action_see_requirements">Условия</string>
+    <string name="live_error_action_retry">Повторить</string>
+</resources>

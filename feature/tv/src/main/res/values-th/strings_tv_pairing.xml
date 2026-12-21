@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tv_pairing_step_progress">ขั้นตอนที่ %1$d จาก %2$d</string>
+    <string name="tv_pairing_method_account_id_title">กรอก Account ID</string>
+    <string name="tv_pairing_method_account_id_desc">ใช้ได้กับเครื่องเกมทุกเครื่อง คัดลอกจากแอปบนโทรศัพท์</string>
+    <string name="tv_pairing_account_id_where">บนโทรศัพท์ ให้เปิด Relaypad แล้วไปที่ การตั้งค่า → บัญชี เพื่อดู Account ID จากนั้นพิมพ์ลงที่นี่</string>
+    <string name="tv_pairing_account_id_placeholder">12 ตัวอักษร มักลงท้ายด้วย =</string>
+    <string name="tv_pairing_discover_empty_desc">เชื่อมต่อทีวีเครื่องนี้กับเครือข่ายเดียวกับเครื่องเกม และเปิดเครื่องเกมไว้หรือให้อยู่ในโหมดพัก หรือจะพิมพ์ที่อยู่ของเครื่องด้านล่างก็ได้</string>
+    <string name="tv_pairing_discover_network_warning">ทีวีเครื่องนี้ไม่ได้อยู่บนเครือข่ายภายใน การเล่นภายในเครือข่ายต้องให้ทีวีกับเครื่องเกมอยู่บนเครือข่ายเดียวกัน</string>
+    <string name="tv_pairing_code_input_hint">เลือกช่องก่อน แล้วกรอกตัวเลขด้วยแป้นตัวเลขหรือปุ่มตัวเลขบนรีโมท</string>
+    <string name="tv_pairing_pad_delete">ลบ</string>
+    <string name="tv_pairing_pad_clear">ล้าง</string>
+    <string name="tv_pairing_saving">กำลังบันทึกเครื่องเกม…</string>
+</resources>

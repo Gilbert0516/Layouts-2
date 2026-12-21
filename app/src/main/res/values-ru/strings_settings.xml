@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Новые пункты настроек -->
+    <string name="settings_section_pro">Pro</string>
+    <string name="settings_row_pro">Перейти на Pro</string>
+    <string name="settings_row_pro_subtitle">1080p · 60 fps · Удалённое подключение · ТВ</string>
+    <string name="settings_row_pro_unlocked">Pro открыт</string>
+    <string name="settings_row_pro_unlocked_subtitle">Все возможности Pro доступны на этом устройстве.</string>
+    <string name="settings_row_scaling">Масштабирование</string>
+    <string name="settings_row_scaling_subtitle">Нажмите, чтобы сменить способ заполнения экрана</string>
+    <string name="settings_row_mobile_data">Мобильный интернет</string>
+    <string name="settings_row_mobile_data_subtitle">Использовать 720p и 30 fps в мобильном интернете</string>
+    <string name="settings_row_pip">Картинка в картинке</string>
+    <string name="settings_row_pip_subtitle">Продолжать трансляцию в маленьком окне, когда вы выходите из приложения</string>
+    <string name="settings_row_gamepads">Назначение кнопок</string>
+    <string name="settings_row_gamepads_subtitle">Физические геймпады</string>
+    <string name="settings_row_privacy">Конфиденциальность</string>
+    <string name="settings_row_privacy_subtitle">Что мы собираем, а что нет</string>
+    <string name="settings_row_about">О приложении</string>
+
+    <!-- Качество видео -->
+    <string name="quality_title">Качество видео</string>
+    <string name="quality_section_resolution">Разрешение</string>
+    <string name="quality_section_fps">Частота кадров</string>
+    <string name="quality_section_codec">Кодек</string>
+    <string name="quality_section_scaling">Масштабирование</string>
+    <string name="quality_scaling_fit">Вписать в экран</string>
+    <string name="quality_scaling_fit_subtitle">Показывает всю картинку; при разных пропорциях будут чёрные полосы</string>
+    <string name="quality_scaling_stretch">Растянуть на экран</string>
+    <string name="quality_scaling_stretch_subtitle">Заполняет экран и искажает картинку</string>
+    <string name="quality_scaling_crop">Увеличить до экрана</string>
+    <string name="quality_scaling_crop_subtitle">Заполняет экран и обрезает края</string>
+    <string name="quality_section_bitrate">Битрейт</string>
+    <string name="quality_summary_format">%1$s · %2$d fps</string>
+    <string name="quality_fps_format">%1$d fps</string>
+    <string name="quality_bitrate_auto">Авто</string>
+    <string name="quality_bitrate_auto_subtitle">Рекомендуемый битрейт для выбранного разрешения</string>
+    <string name="quality_bitrate_manual">Вручную</string>
+    <string name="quality_codec_unsupported_device">Не поддерживается на этом устройстве</string>
+    <string name="quality_codec_unsupported_screen">Этот экран не поддерживает HDR</string>
+    <string name="quality_codec_unavailable">Временно недоступно</string>
+    <string name="quality_codec_ps5_only">Только PS5; PS4 всегда транслирует в H.264</string>
+    <string name="quality_section_decoder">Декодер</string>
+    <string name="quality_decoder_auto">Автоматически</string>
+    <string name="quality_decoder_auto_desc">Выбирает аппаратный декодер с низкой задержкой, если он доступен</string>
+    <string name="quality_decoder_hardware">Только аппаратный</string>
+    <string name="quality_decoder_hardware_desc">Никогда не переключается на программный декодер</string>
+    <string name="quality_decoder_hw">Аппаратный</string>
+    <string name="quality_decoder_sw">Программный</string>
+    <string name="quality_decoder_low_latency">низкая задержка</string>
+
+    <!-- FSR (Pro, 02 §4): настройка применяется при следующем запуске трансляции, так как путь GL — это другой конвейер -->
+    <string name="quality_section_enhance">Улучшение</string>
+    <string name="quality_fsr">Масштабирование FSR</string>
+    <string name="quality_fsr_subtitle">Масштабирует поток на весь экран и повышает резкость</string>
+    <string name="quality_fsr_sharpening_format">Резкость: %1$s</string>
+    <string name="quality_fsr_restart">Применится при следующем запуске трансляции</string>
+    <string name="quality_hint">Бесплатная версия транслирует до 720p · 30 fps. Более высокие настройки требуют Pro.</string>
+
+    <!-- Конфиденциальность -->
+    <string name="privacy_title">Конфиденциальность</string>
+    <string name="privacy_collect_title">Что мы собираем</string>
+    <string name="privacy_collect_body">Анонимные события использования и удалённые настройки, чтобы видеть, какие экраны ломаются, и отключить функцию, если её сломало обновление консоли. Статистику можно выключить ниже. События никогда не содержат ваш Account ID, ваш IP-адрес или имя консоли.</string>
+    <string name="privacy_no_collect_title">Что мы не собираем</string>
+    <string name="privacy_no_collect_body">В этом приложении нет аккаунта, а между вами и вашей консолью нет нашего сервера. Ключи сопряжения и токены входа шифруются хранилищем Android Keystore и остаются на этом устройстве. Ничего из того, что вы вводите, нам не отправляется. Единственное исключение — поиск по Online ID: введённое имя отправляется в публичный сторонний сервис (psn.flipscreen.games), чтобы найти ваш Account ID.</string>
+    <string name="privacy_signin_title">Зачем нужен вход</string>
+    <string name="privacy_signin_body">Страница входа принадлежит производителю консоли, а не нам. Токен входа остаётся на этом устройстве и отправляется только в сервисы производителя консоли: чтобы считать ваш Account ID, получить список консолей в вашем аккаунте, добавить консоль без кода, подключаться вне домашней сети и чтобы диагностика подключения могла проверить, включён ли Remote Play.</string>
+
+    <!-- О приложении -->
+    <string name="about_title">О приложении</string>
+    <string name="about_row_source">Исходный код</string>
+    <string name="about_section_help">Помощь</string>
+    <string name="about_section_app">О приложении</string>
+    <string name="about_trademark_title">Товарные знаки</string>
+    <string name="about_trademark_notice">PlayStation®, PS4® и PS5® — товарные знаки Sony Interactive Entertainment Inc. Relaypad — независимый клиент Remote Play для этих консолей; приложение не связано с Sony, не авторизовано и не одобрено ею. Оно предназначено для использования на принадлежащем вам оборудовании, под вашей учётной записью и с контентом, которым вы владеете или на использование которого у вас есть лицензия. Relaypad не обходит защиту от копирования, не обходит проверки учётной записи или лицензии и не способствует пиратству.</string>
+
+    <!-- Лицензии открытого ПО -->
+    <string name="licenses_title">Лицензии открытого ПО</string>
+    <string name="licenses_summary">Это приложение — свободное ПО под лицензией AGPL-3.0.</string>
+    <string name="licenses_summary_with_source">Это приложение — свободное ПО под лицензией AGPL-3.0. Исходный код: %1$s</string>
+    <string name="licenses_section_third_party">Сторонние компоненты</string>
+    <string name="licenses_section_license">Лицензия</string>
+    <string name="licenses_loading">Загрузка…</string>
+
+</resources>

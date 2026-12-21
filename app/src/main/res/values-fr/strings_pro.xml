@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Titre -->
+    <string name="pro_title">Débloquer Pro</string>
+    <string name="pro_subtitle">Un seul achat, tout est débloqué pour toujours. Sans abonnement, sans publicité.</string>
+    <string name="pro_close">Fermer</string>
+
+    <!-- Comparatif gratuit / Pro -->
+    <string name="pro_column_free">Gratuit</string>
+    <string name="pro_row_controller">Mode manette, en entier</string>
+    <string name="pro_row_stream_local">Streaming local en 720p / 30 fps</string>
+    <string name="pro_row_doctor">Diagnostic de connexion</string>
+    <string name="pro_row_hosts">Plusieurs consoles et plusieurs comptes</string>
+    <string name="pro_row_resolution">1080p et 60 fps</string>
+    <string name="pro_row_bitrate">Débit manuel</string>
+    <string name="pro_row_hevc">HEVC et HDR</string>
+    <string name="pro_row_enhance">Netteté FSR et superposition des performances</string>
+    <string name="pro_row_remote">Jouer depuis l\'extérieur de votre réseau domestique</string>
+    <string name="pro_row_tv">Android TV</string>
+    <string name="pro_row_pip">Image dans l\'image</string>
+    <string name="pro_row_external_display">Le jeu sur le téléviseur, la manette sur votre téléphone</string>
+    <string name="pro_row_haptics">Retour haptique USB et gâchettes adaptatives</string>
+    <string name="pro_row_soon">Prévu dans une prochaine mise à jour</string>
+    <string name="pro_section_roadmap">Prévu dans une prochaine mise à jour (acheter maintenant ne débloque rien plus tôt)</string>
+
+    <!-- Carte de prix -->
+    <string name="pro_discount_label">Prix de lancement</string>
+    <string name="pro_discount_countdown">Fin dans %1$s</string>
+    <string name="pro_countdown_days">%1$dj %2$02d:%3$02d</string>
+    <string name="pro_price_original_label">Prix normal</string>
+
+    <!-- Achat -->
+    <string name="pro_buy_now">Débloquer maintenant</string>
+    <string name="pro_one_time_note">Paiement unique. Valable sur tous vos appareils connectés au même compte Google.</string>
+    <string name="pro_restore">Restaurer l\'achat</string>
+    <string name="pro_privacy_policy">Confidentialité</string>
+    <string name="pro_pending_note">Votre paiement est toujours en attente chez Google Play. Pro se débloquera tout seul une fois le paiement validé : inutile de l\'acheter à nouveau.</string>
+    <string name="pro_refund_note">Remboursements : faites la demande auprès de Google Play dans les 48 heures suivant l\'achat. Passé ce délai, écrivez-nous dans les 7 jours suivant l\'achat et nous vous remboursons, sans poser de question.</string>
+
+    <!-- État débloqué -->
+    <string name="pro_unlocked_title">Pro débloqué</string>
+    <string name="pro_unlocked_desc">Toutes les fonctionnalités Pro sont disponibles sur cet appareil.</string>
+
+    <!-- Bandeaux -->
+    <string name="pro_purchase_success">Achat effectué, Pro débloqué.</string>
+    <string name="pro_purchase_failed">Échec de l\'achat, réessayez plus tard.</string>
+    <string name="pro_purchase_canceled">Achat annulé.</string>
+    <string name="pro_restore_success">Achat restauré, Pro débloqué.</string>
+    <string name="pro_restore_none">Aucun achat trouvé pour le compte Google connecté à Google Play.</string>
+    <string name="pro_price_not_ready">Connexion à Google Play en cours, réessayez dans un instant.</string>
+    <string name="pro_purchase_pending">Paiement en attente. Pro se débloquera automatiquement dès que Google Play l\'aura confirmé.</string>
+    <string name="pro_restore_error">Impossible de joindre Google Play. Vérifiez votre connexion et qu\'un compte est bien connecté dans Google Play, puis réessayez.</string>
+    <string name="pro_restore_pending">Votre achat est toujours en attente de paiement chez Google Play. Pro se débloquera dès que le paiement sera validé.</string>
+
+</resources>

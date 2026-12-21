@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Titelbereich -->
+    <string name="pro_title">Pro freischalten</string>
+    <string name="pro_subtitle">Einmal kaufen, dauerhaft alles freigeschaltet. Kein Abo, keine Werbung.</string>
+    <string name="pro_close">Schließen</string>
+
+    <!-- Vergleich Gratis und Pro -->
+    <string name="pro_column_free">Gratis</string>
+    <string name="pro_row_controller">Controller-Modus, komplett</string>
+    <string name="pro_row_stream_local">Lokales Streaming mit 720p / 30 fps</string>
+    <string name="pro_row_doctor">Verbindungsdiagnose</string>
+    <string name="pro_row_hosts">Mehrere Konsolen und Konten</string>
+    <string name="pro_row_resolution">1080p und 60 fps</string>
+    <string name="pro_row_bitrate">Manuelle Bitrate</string>
+    <string name="pro_row_hevc">HEVC und HDR</string>
+    <string name="pro_row_enhance">FSR-Schärfung und Performance-Overlay</string>
+    <string name="pro_row_remote">Spielen außerhalb des Heimnetzwerks</string>
+    <string name="pro_row_tv">Android TV</string>
+    <string name="pro_row_pip">Bild-in-Bild</string>
+    <string name="pro_row_external_display">Spiel auf dem Fernseher, Controller auf dem Telefon</string>
+    <string name="pro_row_haptics">USB-Haptik und adaptive Trigger</string>
+    <string name="pro_row_soon">Kommt in einem späteren Update</string>
+    <string name="pro_section_roadmap">In einem späteren Update (ein Kauf jetzt schaltet nicht früher frei)</string>
+
+    <!-- Preiskarte -->
+    <string name="pro_discount_label">Einführungspreis</string>
+    <string name="pro_discount_countdown">Endet in %1$s</string>
+    <string name="pro_countdown_days">%1$dT %2$02d:%3$02d</string>
+    <string name="pro_price_original_label">Normalpreis</string>
+
+    <!-- Kaufbereich -->
+    <string name="pro_buy_now">Jetzt freischalten</string>
+    <string name="pro_one_time_note">Einmalzahlung. Gilt auf jedem Gerät, das mit demselben Google-Konto angemeldet ist.</string>
+    <string name="pro_restore">Kauf wiederherstellen</string>
+    <string name="pro_privacy_policy">Datenschutz</string>
+    <string name="pro_pending_note">Ihre Zahlung wird bei Google Play noch bearbeitet. Pro wird automatisch freigeschaltet, sobald sie abgeschlossen ist. Sie müssen also nicht erneut kaufen.</string>
+    <string name="pro_refund_note">Rückerstattung: Innerhalb von 48 Stunden nach dem Kauf beantragen Sie sie bei Google Play. Danach schreiben Sie uns innerhalb von 7 Tagen nach dem Kauf eine E-Mail, und wir erstatten ohne Nachfragen.</string>
+
+    <!-- Freigeschalteter Zustand -->
+    <string name="pro_unlocked_title">Pro freigeschaltet</string>
+    <string name="pro_unlocked_desc">Alle Pro-Funktionen sind auf diesem Gerät verfügbar.</string>
+
+    <!-- Hinweise -->
+    <string name="pro_purchase_success">Kauf abgeschlossen, Pro freigeschaltet.</string>
+    <string name="pro_purchase_failed">Kauf fehlgeschlagen, bitte später erneut versuchen.</string>
+    <string name="pro_purchase_canceled">Kauf abgebrochen.</string>
+    <string name="pro_restore_success">Kauf wiederhergestellt, Pro freigeschaltet.</string>
+    <string name="pro_restore_none">Für das in Google Play angemeldete Google-Konto wurde kein Kauf gefunden.</string>
+    <string name="pro_price_not_ready">Verbindung zu Google Play wird hergestellt, bitte gleich erneut versuchen.</string>
+    <string name="pro_purchase_pending">Zahlung ausstehend. Pro wird automatisch freigeschaltet, sobald Google Play sie bestätigt.</string>
+    <string name="pro_restore_error">Google Play ist nicht erreichbar. Prüfen Sie die Verbindung und ob Sie in Google Play angemeldet sind, und versuchen Sie es dann erneut.</string>
+    <string name="pro_restore_pending">Ihr Kauf ist bei Google Play noch ausstehend. Pro wird freigeschaltet, sobald die Zahlung eingegangen ist.</string>
+
+</resources>

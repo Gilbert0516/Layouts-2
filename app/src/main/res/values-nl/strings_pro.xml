@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 標題區 -->
+    <string name="pro_title">Pro ontgrendelen</string>
+    <string name="pro_subtitle">Eén aankoop, alles voorgoed ontgrendeld. Geen abonnement, geen advertenties.</string>
+    <string name="pro_close">Sluiten</string>
+
+    <!-- 免費與 Pro 對照表 -->
+    <string name="pro_column_free">Gratis</string>
+    <string name="pro_row_controller">Controllermodus, volledig</string>
+    <string name="pro_row_stream_local">Lokaal streamen op 720p / 30 fps</string>
+    <string name="pro_row_doctor">Verbindingsdokter</string>
+    <string name="pro_row_hosts">Meerdere consoles en accounts</string>
+    <string name="pro_row_resolution">1080p en 60 fps</string>
+    <string name="pro_row_bitrate">Handmatige bitrate</string>
+    <string name="pro_row_hevc">HEVC en HDR</string>
+    <string name="pro_row_enhance">FSR-verscherping en prestatie-overlay</string>
+    <string name="pro_row_remote">Spelen van buiten je thuisnetwerk</string>
+    <string name="pro_row_tv">Android TV</string>
+    <string name="pro_row_pip">Scherm-in-scherm</string>
+    <string name="pro_row_external_display">Spel op de tv, controller op je telefoon</string>
+    <string name="pro_row_haptics">Trillingen via USB en adaptieve triggers</string>
+    <string name="pro_row_soon">Komt in een latere update</string>
+    <string name="pro_section_roadmap">In een latere update (een aankoop nu ontgrendelt dit niet eerder)</string>
+
+    <!-- 價格卡 -->
+    <string name="pro_discount_label">Introductieprijs</string>
+    <string name="pro_discount_countdown">Eindigt over %1$s</string>
+    <string name="pro_countdown_days">%1$dd %2$02d:%3$02d</string>
+    <string name="pro_price_original_label">Normale prijs</string>
+
+    <!-- 購買區 -->
+    <string name="pro_buy_now">Nu ontgrendelen</string>
+    <string name="pro_one_time_note">Eenmalige betaling. Geldt op elk apparaat dat is aangemeld met hetzelfde Google-account.</string>
+    <string name="pro_restore">Aankoop herstellen</string>
+    <string name="pro_privacy_policy">Privacy</string>
+    <string name="pro_pending_note">Je betaling is nog in behandeling bij Google Play. Pro wordt vanzelf ontgrendeld zodra die rond is, dus je hoeft niet opnieuw te kopen.</string>
+    <string name="pro_refund_note">Terugbetalingen: vraag er binnen 48 uur na de aankoop een aan via Google Play. Daarna mail je ons binnen 7 dagen na de aankoop en betalen we terug, zonder vragen.</string>
+
+    <!-- 已解鎖狀態 -->
+    <string name="pro_unlocked_title">Pro ontgrendeld</string>
+    <string name="pro_unlocked_desc">Alle Pro-functies zijn beschikbaar op dit apparaat.</string>
+
+    <!-- 提示條 -->
+    <string name="pro_purchase_success">Aankoop voltooid, Pro ontgrendeld.</string>
+    <string name="pro_purchase_failed">Aankoop mislukt, probeer het later opnieuw.</string>
+    <string name="pro_purchase_canceled">Aankoop geannuleerd.</string>
+    <string name="pro_restore_success">Aankoop hersteld, Pro ontgrendeld.</string>
+    <string name="pro_restore_none">Geen aankoop gevonden voor het Google-account dat in Google Play is aangemeld.</string>
+    <string name="pro_price_not_ready">Verbinding maken met Google Play, probeer het zo opnieuw.</string>
+    <string name="pro_purchase_pending">Betaling in behandeling. Pro wordt automatisch ontgrendeld zodra Google Play die bevestigt.</string>
+    <string name="pro_restore_error">Kan Google Play niet bereiken. Controleer je verbinding en of je bent aangemeld bij Google Play, en probeer het dan opnieuw.</string>
+    <string name="pro_restore_pending">Je aankoop is nog in behandeling bij Google Play. Pro wordt ontgrendeld zodra de betaling rond is.</string>
+
+</resources>

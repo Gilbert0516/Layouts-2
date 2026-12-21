@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Konsolenliste -->
+    <string name="hosts_manage_title">Konsolen</string>
+    <string name="hosts_manage_back">Zurück</string>
+    <string name="hosts_manage_unit">UNIT %1$02d</string>
+    <string name="hosts_manage_status_ready">Bereit</string>
+    <string name="hosts_manage_status_rest">Ruhemodus</string>
+    <string name="hosts_manage_status_offline">Nicht in diesem Netzwerk</string>
+    <string name="hosts_manage_wake">Aufwecken</string>
+    <string name="hosts_manage_dismiss">Ausblenden</string>
+    <string name="hosts_manage_running_now">Läuft: %1$s</string>
+    <string name="hosts_manage_last_connected_at">Zuletzt verbunden %1$s</string>
+    <string name="hosts_manage_never_connected">Nie verbunden</string>
+    <string name="hosts_manage_empty_title">Noch keine Konsole</string>
+    <string name="hosts_manage_empty_desc">Richten Sie eine Konsole einmal ein, dann bleibt sie in dieser Liste.</string>
+    <string name="hosts_manage_empty_action">Konsole einrichten</string>
+    <string name="hosts_manage_add_another">Weitere Konsole hinzufügen</string>
+    <string name="hosts_manage_wake_no_address">Für diese Konsole ist noch keine Adresse bekannt. Suchen Sie zuerst danach.</string>
+
+    <!-- Konsolendetails -->
+    <string name="hosts_manage_detail_untitled">Konsole</string>
+    <string name="hosts_manage_section_console">Konsole</string>
+    <string name="hosts_manage_section_account">Konto</string>
+    <string name="hosts_manage_section_actions">Aktionen</string>
+    <string name="hosts_manage_row_name">Name</string>
+    <string name="hosts_manage_row_generation">Generation</string>
+    <string name="hosts_manage_row_system">Systemversion</string>
+    <string name="hosts_manage_row_address">Adresse</string>
+    <string name="hosts_manage_row_paired">Gekoppelt</string>
+    <string name="hosts_manage_row_last_connected">Zuletzt verbunden</string>
+    <string name="hosts_manage_generation_4">4. Generation</string>
+    <string name="hosts_manage_generation_5">5. Generation</string>
+    <string name="hosts_manage_value_unknown">Unbekannt</string>
+    <string name="hosts_manage_value_never">Nie</string>
+    <string name="hosts_manage_cancel">Abbrechen</string>
+    <string name="hosts_manage_rename_title">Konsole umbenennen</string>
+    <string name="hosts_manage_rename_desc">Dieser Name wird nur innerhalb dieser App verwendet.</string>
+    <string name="hosts_manage_rename_label">Name</string>
+    <string name="hosts_manage_rename_confirm">Speichern</string>
+    <string name="hosts_manage_account_none">Keins</string>
+    <string name="hosts_manage_account_title">Konto der Konsole</string>
+    <string name="hosts_manage_account_desc">Wählen Sie das Konto, mit dem diese Konsole gekoppelt ist.</string>
+    <string name="hosts_manage_account_empty">Konto unter Einstellungen → Konten hinzufügen</string>
+    <string name="hosts_manage_account_done">Fertig</string>
+    <string name="hosts_manage_repair">Erneut koppeln</string>
+    <string name="hosts_manage_repair_notice">Nach der Wiederherstellung fehlen die Kopplungsschlüssel. Koppeln Sie erneut.</string>
+    <string name="hosts_manage_forget">Diese Konsole entfernen</string>
+    <string name="hosts_manage_forget_title">Diese Konsole entfernen?</string>
+    <string name="hosts_manage_forget_desc">Vor der nächsten Sitzung müssen Sie erneut koppeln.</string>
+    <string name="hosts_manage_forget_confirm">Entfernen</string>
+
+    <!-- Kontenseite -->
+    <string name="hosts_accounts_title">Konten</string>
+    <string name="hosts_accounts_back">Zurück</string>
+    <string name="hosts_accounts_empty_title">Noch kein Konto</string>
+    <string name="hosts_accounts_empty_desc">Ein Konto wird gebraucht, um eine Konsole zu koppeln und um sich von außerhalb des Heimnetzwerks zu verbinden.</string>
+    <string name="hosts_accounts_add">Konto hinzufügen</string>
+    <string name="hosts_accounts_cancel">Abbrechen</string>
+    <string name="hosts_accounts_signed_in">Angemeldet</string>
+    <string name="hosts_accounts_online_id_only">Nur Online ID</string>
+    <string name="hosts_accounts_expired">%1$s · Anmeldung abgelaufen</string>
+
+    <string name="hosts_accounts_needs_relogin">%1$s · Für die Remote-Verbindung erneut anmelden</string>
+    <string name="hosts_accounts_remove">Entfernen</string>
+    <string name="hosts_accounts_remove_title">Dieses Konto entfernen?</string>
+    <string name="hosts_accounts_remove_desc">Damit verknüpfte Konsolen funktionieren lokal weiter, haben aber kein Konto mehr, bis Sie ein neues wählen.</string>
+    <string name="hosts_accounts_remove_confirm">Entfernen</string>
+    <string name="hosts_accounts_account_id_copy">Kopieren</string>
+    <string name="hosts_accounts_account_id_copied">Account ID kopiert</string>
+
+    <!-- Konsolenzuordnung (07 §3.5): Der Onlinedienst liefert nur den Namen, der lokale Schlüssel ist die gefundene Host-ID, beides muss einmal abgeglichen werden -->
+    <string name="hosts_psn_match_title">Konsolen auf Ihrem Konto</string>
+    <string name="hosts_psn_match_back">Zurück</string>
+    <string name="hosts_psn_match_subtitle">Wählen Sie aus, welche Konsole in Ihrem Konto die ist, die bereits mit diesem Telefon gekoppelt ist. Die Zuordnung wird gemerkt, deshalb macht es nichts, wenn Sie eine Konsole umbenennen oder später eine zweite koppeln.</string>
+    <plurals name="hosts_psn_match_auto">
+        <item quantity="one">%1$d Konsole automatisch nach Namen zugeordnet.</item>
+        <item quantity="other">%1$d Konsolen automatisch nach Namen zugeordnet.</item>
+    </plurals>
+    <string name="hosts_psn_match_unbound">Noch nicht zugeordnet · zum Auswählen tippen</string>
+    <string name="hosts_psn_match_bound">Zugeordnet zu %1$s</string>
+    <string name="hosts_psn_match_disabled">Die Remote-Verbindung ist auf dieser Konsole selbst ausgeschaltet, deshalb schlägt das Verbinden fehl, bis sie dort eingeschaltet wird.</string>
+    <string name="hosts_psn_match_pick_title">Welche gekoppelte Konsole ist das?</string>
+    <string name="hosts_psn_match_pick_desc">Wählen Sie die Konsole auf diesem Telefon, die dazu passt. Für die Remote-Verbindung muss die Konsole hier mindestens einmal gekoppelt worden sein.</string>
+    <string name="hosts_psn_match_pick_empty">Auf diesem Telefon wurde noch keine Konsole gekoppelt. Koppeln Sie zuerst eine, von der Startseite aus.</string>
+    <string name="hosts_psn_match_current">Aktuell</string>
+    <string name="hosts_psn_match_choose">Auswählen</string>
+    <string name="hosts_psn_match_unbind">Diese Zuordnung aufheben</string>
+    <string name="hosts_psn_match_cancel">Abbrechen</string>
+    <string name="hosts_psn_match_none_title">Keine Konsole gefunden</string>
+    <string name="hosts_psn_match_none_desc">In diesem Konto gibt es keine Konsole, die sich für die Remote-Verbindung nutzen lässt. Prüfen Sie, ob die Remote-Verbindung auf der Konsole eingeschaltet ist.</string>
+    <string name="hosts_psn_match_needs_relogin">Melden Sie sich erneut bei Ihrem Konto an, um es für die Remote-Verbindung zu nutzen.</string>
+    <string name="hosts_psn_match_no_account">Fügen Sie zuerst ein Konto hinzu. Die Anmeldung in der App und die im Browser funktionieren beide, die Suche über die Online ID nicht, denn die Remote-Verbindung braucht eine vollständige Anmeldung.</string>
+</resources>

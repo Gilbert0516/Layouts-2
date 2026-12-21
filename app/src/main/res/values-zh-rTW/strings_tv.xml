@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="tv_home_subtitle">選一台主機開始玩</string>
+    <string name="tv_home_add_host">新增主機</string>
+    <string name="tv_home_add_host_subtitle">用主機畫面上的 PIN 碼配對</string>
+    <string name="tv_home_empty_description">配對一台在同一個家用網路裡的主機，接上手柄就能開始串流。</string>
+    <string name="tv_home_need_gamepad">需要接上手柄才能串流，藍牙或 USB 手柄都可以。</string>
+
+    <string name="tv_host_status_standby">待機</string>
+    <string name="tv_host_status_offline">離線</string>
+    <string name="tv_host_status_searching">搜尋中…</string>
+    <string name="tv_host_playing">正在玩：%1$s</string>
+
+    <string name="tv_paywall_same_account">在手機上以同一個 Google 帳號購買過，這裡會自動解鎖；沒有解鎖的話，按「還原購買」。</string>
+    <string name="tv_settings_restore_subtitle">在手機上買過？在這台電視上還原。</string>
+
+</resources>

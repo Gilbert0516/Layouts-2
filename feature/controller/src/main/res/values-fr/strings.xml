@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Page Manette -->
+    <string name="controller_title">Manette</string>
+    <string name="controller_menu">Menu</string>
+    <string name="controller_hold_to_exit">Maintenir pour quitter</string>
+    <string name="controller_hud_battery">BATT %1$d%%</string>
+    <string name="controller_close_menu">Fermer</string>
+    <string name="controller_exit">Quitter</string>
+    <string name="controller_open_doctor">Diagnostic de connexion</string>
+    <string name="controller_ok">OK</string>
+    <string name="controller_cancel">Annuler</string>
+    <string name="controller_retry">Réessayer</string>
+    <string name="controller_unlock">Déverrouiller</string>
+
+    <string name="controller_phase_loading">Chargement</string>
+    <string name="controller_phase_connecting">Connexion</string>
+    <string name="controller_phase_waking">Essai de réveil %1$d</string>
+    <string name="controller_phase_connected">Connecté</string>
+    <string name="controller_phase_ended">Terminée</string>
+    <string name="controller_phase_failed">Échec</string>
+
+    <string name="controller_section_layout">Disposition</string>
+    <string name="controller_remote_layout">Disposition télécommande</string>
+    <string name="controller_remote_layout_subtitle">Grandes touches pour les applications multimédias</string>
+    <string name="controller_layout_current">Actuelle</string>
+    <string name="controller_layout_remote_note">La disposition télécommande est active. Désactivez-la pour en choisir une autre.</string>
+    <string name="controller_edit_layout">Modifier la disposition</string>
+
+    <string name="controller_section_input">Entrées</string>
+    <string name="controller_gyro">Détection de mouvement</string>
+    <string name="controller_gyro_subtitle">Envoyer le gyroscope et l\'accéléromètre</string>
+    <string name="controller_haptics">Retour haptique des boutons</string>
+    <string name="controller_mic">Microphone</string>
+    <string name="controller_mic_muted">Coupé</string>
+    <string name="controller_mic_live">Actif</string>
+
+    <string name="controller_section_actions">Actions</string>
+    <string name="controller_wake">Réveiller la console</string>
+    <string name="controller_sleep">Mettre la console en mode repos</string>
+    <string name="controller_home">Accueil de la console</string>
+    <string name="controller_lock">Verrouiller l\'écran</string>
+    <string name="controller_lock_subtitle">Ignorer les touchers jusqu\'au déverrouillage</string>
+    <string name="controller_switch_stream">Passer au streaming</string>
+
+    <string name="controller_notice_wake_sent">Paquet de réveil envoyé. Laissez quelques secondes à la console.</string>
+    <string name="controller_notice_wake_failed">Impossible d\'envoyer le paquet de réveil.</string>
+    <string name="controller_notice_sleep_sent">Demande de mise en repos envoyée.</string>
+
+    <string name="controller_login_pin_title">PIN de connexion</string>
+    <string name="controller_login_pin_hint">Saisissez le PIN affiché sur la console</string>
+    <string name="controller_login_pin_incorrect">PIN incorrect, réessayez.</string>
+
+    <string name="controller_ended_title">Session terminée</string>
+    <string name="controller_failed_title">Démarrage impossible</string>
+    <string name="controller_error_not_found">Cette console n\'est plus enregistrée.</string>
+    <string name="controller_error_needs_repair">Les clés d\'appairage manquent après la restauration. Appairez à nouveau la console.</string>
+    <string name="controller_error_no_address">Aucune adresse connue pour cette console. Lancez d\'abord une recherche.</string>
+    <string name="controller_error_start_failed">La session n\'a pas pu être démarrée.</string>
+
+    <string name="controller_quit_stopped">Arrêtée.</string>
+    <string name="controller_quit_refused">La console a refusé la connexion.</string>
+    <string name="controller_quit_in_use">Remote Play est déjà utilisé sur la console.</string>
+    <string name="controller_quit_crash">La console a mis fin à la session de façon inattendue.</string>
+    <string name="controller_quit_version">La version du système de la console n\'est pas encore prise en charge. Veuillez attendre une mise à jour de l\'application.</string>
+    <string name="controller_quit_unreachable">Impossible de joindre la console.</string>
+    <string name="controller_quit_disconnected">La console s\'est déconnectée.</string>
+    <string name="controller_quit_shutdown">La console s\'est éteinte.</string>
+    <string name="controller_quit_regist_failed">La console n\'a pas pu se connecter à votre compte. Vérifiez qu\'elle est connectée à un compte, que le Remote Play est activé et que l\'application utilise le même compte.</string>
+    <string name="controller_quit_remote_play_off">La connexion à distance est désactivée sur la console. Sur la console, allez dans Paramètres → Système → Connexion à distance, activez Activer la connexion à distance, puis réessayez.</string>
+    <string name="controller_quit_unknown">Raison inconnue.</string>
+
+    <!-- Éditeur de disposition -->
+    <string name="editor_section_control">Commande sélectionnée</string>
+    <string name="editor_select_hint">Touchez une commande pour la sélectionner, faites glisser pour la déplacer.</string>
+    <string name="editor_size">Taille</string>
+    <string name="editor_opacity">Opacité</string>
+    <string name="editor_hide">Masquer cette commande</string>
+    <string name="editor_show">Afficher cette commande</string>
+    <string name="editor_section_layout">Disposition</string>
+    <string name="editor_presets">Préréglages</string>
+    <string name="editor_presets_text">Remplacer la disposition actuelle par un préréglage.</string>
+    <string name="editor_export">Exporter en JSON</string>
+    <string name="editor_export_subtitle">Copie la disposition dans le presse-papiers</string>
+    <string name="editor_import">Importer du JSON</string>
+    <string name="editor_import_subtitle">Lit une disposition depuis le presse-papiers</string>
+    <string name="editor_close">Fermer</string>
+    <string name="editor_save">Enregistrer</string>
+    <string name="editor_unsaved">Modifications non enregistrées</string>
+    <string name="editor_saved">Disposition enregistrée.</string>
+    <string name="editor_import_failed">Le presse-papiers ne contient pas de disposition valide.</string>
+    <string name="editor_imported">Disposition importée. Enregistrez pour la conserver.</string>
+    <string name="editor_exported">Disposition copiée dans le presse-papiers.</string>
+    <string name="editor_panel_expand">Afficher le panneau d\'édition</string>
+    <string name="editor_panel_collapse">Masquer le panneau d\'édition</string>
+    <string name="editor_panel_swap_side">Déplacer le panneau de l\'autre côté</string>
+
+    <!-- 佈局清單頁（19 B2c） -->
+    <string name="layouts_title">Dispositions de la manette</string>
+    <string name="layouts_hint">Touchez une disposition pour la modifier. Modifier une disposition intégrée enregistre vos changements comme copie.</string>
+    <string name="layouts_tab_landscape">Paysage</string>
+    <string name="layouts_tab_portrait">Portrait</string>
+    <string name="layouts_builtin_tag">Intégrée</string>
+    <string name="layouts_rename">Renommer</string>
+    <string name="layouts_rename_title">Renommer la disposition</string>
+    <string name="layouts_rename_hint">Ce nom s\'affiche dans le menu « Disposition » de l\'écran manette.</string>
+    <string name="layouts_rename_label">Nom</string>
+    <string name="layouts_delete">Supprimer</string>
+    <string name="layouts_delete_title">Supprimer cette disposition ?</string>
+    <string name="layouts_delete_text">La disposition « %1$s » sera supprimée. Cette action est irréversible.</string>
+    <string name="controller_section_gamepad">Manette physique</string>
+    <string name="controller_gamepad_none">Aucune manette connectée. Les manettes Bluetooth et USB sont transmises automatiquement.</string>
+    <string name="controller_gamepad_active">Manette utilisée : %1$s. Ouvrez le menu pour afficher la manette à l\'écran.</string>
+    <string name="controller_virtual_pad">Manette à l\'écran</string>
+    <string name="controller_virtual_pad_subtitle">« Auto » garde la manette à l\'écran sur cette page et ne la masque qu\'en streaming quand une manette est connectée. « Toujours » l\'affiche sur les deux.</string>
+    <string name="controller_pad_auto">Auto</string>
+    <string name="controller_pad_always">Toujours</string>
+    <string name="controller_pad_hidden">Masquée</string>
+    <string name="controller_gamepad_connected_hint">Manette connectée : %1$s. Pour voir le jeu sur ce téléphone, passez au streaming.</string>
+    <string name="controller_pad_alpha">Opacité de la manette à l\'écran</string>
+    <string name="controller_confirm_end_title">Terminer la session ?</string>
+    <string name="controller_confirm_end_text">La connexion à la console sera fermée.</string>
+    <string name="controller_mic_off">Coupé. Touchez pour activer</string>
+    <string name="controller_notice_mic_denied">L\'autorisation du microphone a été refusée.</string>
+    <string name="controller_notice_mic_failed">Impossible de démarrer le microphone.</string>
+    <string name="controller_notice_mic_not_connected">Connectez-vous d\'abord à la console.</string>
+    <string name="controller_gamepad_mapping">Affectation des boutons</string>
+
+    <!-- Page Affectation des boutons -->
+    <string name="mapping_title">Affectation des boutons</string>
+    <string name="mapping_back">Retour</string>
+    <string name="mapping_section_devices">Manettes</string>
+    <string name="mapping_selected">Modification</string>
+    <string name="mapping_empty_title">Aucune manette connectée</string>
+    <string name="mapping_empty_description">Connectez une manette en Bluetooth ou en USB, puis revenez ici.</string>
+    <string name="mapping_section_test">Test en direct</string>
+    <string name="mapping_section_buttons">Boutons</string>
+    <string name="mapping_unbound">Non affecté</string>
+    <string name="mapping_clear">Effacer</string>
+    <string name="mapping_section_combos">Combinaisons</string>
+    <string name="mapping_combos_note">Les combinaisons de boutons sont fixes. Pour accéder à PS, au pavé tactile ou à MIC avec un seul bouton, affectez-le dans « Boutons » ci-dessus.</string>
+    <string name="mapping_section_axes">Sticks</string>
+    <string name="mapping_invert">Inverser</string>
+    <string name="mapping_reset">Réinitialiser</string>
+    <string name="mapping_save">Enregistrer</string>
+    <string name="mapping_cancel">Annuler</string>
+    <string name="mapping_capture_title">Affecter %1$s</string>
+    <string name="mapping_capture_text">Appuyez sur un bouton de la manette.</string>
+    <string name="mapping_saved">Affectation enregistrée pour cette manette.</string>
+    <string name="mapping_reset_done">Affectation par défaut rétablie. Enregistrez pour la conserver.</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  主機捷徑小工具（01 §4.6）。預設 3x1：左邊主機名稱與世代、右邊「喚醒」「連線」兩顆；
+  縮到 2x1 時只留兩顆按鈕，拉高到 2 格時改成上下排（版面判斷在 HostWidget.kt）。
+  updatePeriodMillis 為 0：內容只在主機資料變動與按下按鈕時更新，不定時喚醒行程。
+-->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:configure="com.dylan.remotepad.widget.HostWidgetConfigActivity"
+    android:description="@string/widget_description"
+    android:initialLayout="@layout/glance_default_loading_layout"
+    android:minWidth="180dp"
+    android:minHeight="40dp"
+    android:minResizeWidth="110dp"
+    android:minResizeHeight="40dp"
+    android:previewLayout="@layout/widget_host_preview"
+    android:resizeMode="horizontal|vertical"
+    android:targetCellWidth="3"
+    android:targetCellHeight="1"
+    android:updatePeriodMillis="0"
+    android:widgetCategory="home_screen"
+    android:widgetFeatures="reconfigurable" />

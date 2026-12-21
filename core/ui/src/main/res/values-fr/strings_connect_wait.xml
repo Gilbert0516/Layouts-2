@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rp_connect_wait_estimate">Prend généralement 20 à 40 secondes</string>
+    <string name="rp_connect_wait_details_show">Afficher les détails</string>
+    <string name="rp_connect_wait_details_hide">Masquer les détails</string>
+    <string name="rp_connect_wait_details_empty">Rien d\'enregistré pour l\'instant.</string>
+    <string name="rp_connect_wait_tip_label">Astuce</string>
+    <string name="rp_connect_wait_tip_setup_once">Cette configuration ne se fait qu\'une fois. Ensuite, il suffit d\'appuyer sur « Jouer » depuis l\'écran d\'accueil.</string>
+    <string name="rp_connect_wait_tip_psn_wait">L\'essentiel de cette attente, c\'est PlayStation Network qui transmet la demande à votre console. Rien n\'est bloqué.</string>
+    <string name="rp_connect_wait_tip_same_wifi">Sur le même Wi-Fi que la console, « Jouer » se connecte en quelques secondes.</string>
+    <string name="rp_connect_wait_tip_wake_settings">Pour allumer la console à distance, activez « Rester connecté à Internet » et « Activer la mise en marche de la console depuis le réseau » dans ses paramètres d\'économie d\'énergie.</string>
+    <string name="rp_connect_wait_tip_5ghz">Un Wi-Fi 5 GHz sur le téléphone et un câble sur la console donnent l\'image la plus fluide.</string>
+    <string name="rp_connect_wait_tip_mobile_data">Les données mobiles fonctionnent aussi, pour environ 2 à 6 Go par heure. Dans « Paramètres → Données mobiles », vous pouvez passer le streaming en 720p.</string>
+</resources>

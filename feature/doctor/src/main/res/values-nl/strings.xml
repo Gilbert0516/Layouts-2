@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 頁面外框 -->
+    <string name="doctor_title">Verbindingsdokter</string>
+    <string name="doctor_back">Terug</string>
+    <string name="doctor_status_checking">Controleren…</string>
+    <string name="doctor_status_all_good">Alles in orde</string>
+    <string name="doctor_status_issue_one">1 probleem</string>
+    <string name="doctor_status_issues">%1$d problemen</string>
+    <string name="doctor_how_to_fix">Zo los je het op</string>
+    <string name="doctor_copy_report">Rapport kopiëren</string>
+    <string name="doctor_share">Delen</string>
+    <string name="doctor_run_again">Opnieuw uitvoeren</string>
+    <string name="doctor_copied">Rapport gekopieerd</string>
+    <string name="doctor_dismiss">Sluiten</string>
+    <string name="doctor_share_unavailable">Geen enkele app op dit apparaat kan tekst delen</string>
+    <string name="doctor_hint_no_console">Stel eerst een console in, dan worden ook de controles uitgevoerd die een console nodig hebben.</string>
+
+    <!-- 報告文字（複製與分享用） -->
+    <string name="doctor_report_console">Console</string>
+    <string name="doctor_report_generated">Gemaakt op</string>
+    <string name="doctor_report_fix">Oplossing</string>
+
+    <!-- 共用 -->
+    <string name="doctor_detail_pending">Controleren…</string>
+    <string name="doctor_value_ms">%1$s ms</string>
+    <string name="doctor_value_mb">%1$d MB</string>
+    <string name="doctor_band_unknown">onbekende band</string>
+
+    <!-- 01 手機網路類型與頻段 -->
+    <string name="doctor_check_network_title">Netwerk van de telefoon</string>
+    <string name="doctor_check_network_wifi">Wi-Fi, %1$s</string>
+    <string name="doctor_check_network_ethernet">Bedraad netwerk</string>
+    <string name="doctor_check_network_cellular">Mobiele data</string>
+    <string name="doctor_check_network_other">Verbonden, maar niet via Wi-Fi of een kabel</string>
+    <string name="doctor_check_network_none">Niet met een netwerk verbonden</string>
+    <string name="doctor_check_network_fix_band">2.4 GHz is druk en veroorzaakt haperingen. Ga naar het 5 GHz- of 6 GHz-netwerk van dezelfde router.</string>
+    <string name="doctor_check_network_fix_cellular">Lokaal spelen vereist dat de telefoon en de console op hetzelfde netwerk zitten. Zet mobiele data uit en maak verbinding met het Wi-Fi-netwerk thuis.</string>
+    <string name="doctor_check_network_fix_none">Verbind de telefoon eerst met het Wi-Fi-netwerk thuis en voer de controle daarna opnieuw uit.</string>
+    <string name="doctor_check_network_fix_other">Maak verbinding met het Wi-Fi-netwerk thuis, zodat de telefoon en de console elkaar kunnen zien.</string>
+
+    <!-- 02 與主機同網段 -->
+    <string name="doctor_check_subnet_title">Zelfde netwerk als de console</string>
+    <string name="doctor_check_subnet_pass">Telefoon %1$s en console %2$s zitten in hetzelfde subnet</string>
+    <string name="doctor_check_subnet_fail">Telefoon %1$s en console %2$s zitten in verschillende subnetten</string>
+    <string name="doctor_check_subnet_no_local">Deze telefoon heeft geen IPv4-adres op het huidige netwerk</string>
+    <string name="doctor_check_subnet_skipped">Geen adres van de console om mee te vergelijken</string>
+    <string name="doctor_check_subnet_fix">De twee apparaten hangen achter verschillende routers, of een van beide zit op een gastnetwerk. Zet ze allebei op dezelfde router en schakel de gastmodus en AP-isolatie uit.</string>
+
+    <!-- 03 主機狀態 -->
+    <string name="doctor_check_console_title">Status van de console</string>
+    <string name="doctor_check_console_ready">Klaar om te verbinden</string>
+    <string name="doctor_check_console_standby">In slaapstand</string>
+    <string name="doctor_check_console_missing">Geen antwoord op dit netwerk</string>
+    <string name="doctor_check_console_skipped">Nog geen console ingesteld</string>
+    <string name="doctor_check_console_fix_standby">Wek de console via Instellingen → Consoles met Wekken, of tik gewoon op Begin met streamen, dat de console eerst wekt. Zorg ook dat de console mag worden ingeschakeld door een apparaat op het netwerk.</string>
+    <string name="doctor_check_console_fix_missing">Zet de console aan, controleer of Remote Play erop is ingeschakeld en zorg dat hij op hetzelfde netwerk zit als deze telefoon.</string>
+    <string name="doctor_check_remote_play_title">Remote Play op de console</string>
+    <string name="doctor_check_remote_play_on">Aan, volgens je account</string>
+    <string name="doctor_check_remote_play_off">Uit, volgens je account</string>
+    <string name="doctor_check_remote_play_refused">De vorige verbinding is geweigerd omdat Remote Play uit stond</string>
+    <string name="doctor_check_remote_play_unknown">Kan nu niet vanaf deze telefoon worden gecontroleerd</string>
+    <string name="doctor_check_remote_play_fix">Ga op de console naar Instellingen → Systeem → Remote Play, zet Remote Play inschakelen aan en maak opnieuw verbinding.</string>
+
+    <!-- 04 主機有線或無線 -->
+
+    <!-- 05 到主機 RTT 與抖動 -->
+    <string name="doctor_check_rtt_title">Roundtriptijd en jitter</string>
+    <string name="doctor_check_rtt_detail">Gemiddeld %1$s ms, jitter %2$s ms, %3$d van %4$d verloren</string>
+    <string name="doctor_check_rtt_lost">Geen antwoord van de console op TCP 9295</string>
+    <string name="doctor_check_rtt_skipped">Geen adres van de console om te testen</string>
+    <string name="doctor_check_rtt_fix_slow">Boven 30 ms op een thuisnetwerk betekent bijna altijd een zwakke Wi-Fi. Ga dichter bij de router zitten, schakel over naar 5 GHz of sluit de console met een kabel aan.</string>
+    <string name="doctor_check_rtt_fix_lost">Wek de console en controleer daarna of niets op de router het verkeer tussen apparaten blokkeert.</string>
+
+    <!-- 06 上下行頻寬粗估 -->
+    <string name="doctor_check_bandwidth_title">Geschatte verbindingssnelheid</string>
+    <string name="doctor_check_bandwidth_detail">Omlaag %1$s Mbps, omhoog %2$s Mbps (schatting van het systeem)</string>
+    <string name="doctor_check_bandwidth_skipped">Het systeem meldt geen verbindingssnelheid op dit netwerk</string>
+    <string name="doctor_check_bandwidth_fix">Onder 15 Mbps gaat het beeld haperen. Verlaag de streamkwaliteit of ga dichter bij de router zitten.</string>
+
+    <!-- 07 VPN 與攔截 app -->
+    <string name="doctor_check_vpn_title">VPN- en filter-apps</string>
+    <string name="doctor_check_vpn_pass">Geen VPN op het actieve netwerk</string>
+    <string name="doctor_check_vpn_fail">Een VPN- of filter-app heeft het actieve netwerk in handen</string>
+    <string name="doctor_check_vpn_tunnel">Er staat een VPN aan, maar de console antwoordt erdoorheen. Dat is de ondersteunde manier om van buiten je thuisnetwerk te spelen.</string>
+    <string name="doctor_check_vpn_fix">VPN-apps, privé-DNS en advertentieblokkers kunnen lokaal verkeer omleiden en de console verbergen. Zet ze thuis uit tijdens het spelen. Gebruik je een VPN naar huis, zorg dan dat die je thuisnetwerk routeert.</string>
+
+    <!-- 08 藍牙干擾 -->
+    <string name="doctor_check_bluetooth_title">Storing door bluetooth</string>
+    <string name="doctor_check_bluetooth_off">Bluetooth staat uit</string>
+    <string name="doctor_check_bluetooth_pad">Bluetooth staat aan met een verbonden controller</string>
+    <string name="doctor_check_bluetooth_idle">Bluetooth en Wi-Fi staan beide op 2.4 GHz. Ze delen de band, wat haperingen kan veroorzaken.</string>
+    <string name="doctor_check_bluetooth_5ghz">Bluetooth staat aan, maar Wi-Fi niet op 2.4 GHz. Dat is geen probleem.</string>
+    <string name="doctor_check_bluetooth_fix">Hapert de stream, zet het Wi-Fi dan op 5 GHz. Pak alleen een USB-kabel voor de controller als je bluetooth helemaal wilt vermijden.</string>
+    <!-- 反饋郵件入口 -->
+    <string name="doctor_send_report">Mail ons</string>
+    <string name="doctor_feedback_subject">Relaypad-verbindingsrapport</string>
+
+    <!-- 埠轉發（07 §4）：UPnP 一鍵映射與手動說明共用同一份埠清單 -->
+    <string name="doctor_port_title">Routerpoorten</string>
+    <string name="doctor_port_back">Terug</string>
+    <string name="doctor_port_open">Routerpoortinstellingen openen</string>
+    <string name="doctor_port_console_section">Console</string>
+    <string name="doctor_port_no_console">Nog geen console gekoppeld</string>
+    <string name="doctor_port_generation_5">5e generatie</string>
+    <string name="doctor_port_generation_4">4e generatie</string>
+    <string name="doctor_port_address_label">Adres van de console op je thuisnetwerk</string>
+    <string name="doctor_port_address_hint">192.168.1.20</string>
+    <string name="doctor_port_address_invalid">Dit lijkt nog geen lokaal adres.</string>
+    <string name="doctor_port_upnp_section">Automatisch (UPnP)</string>
+    <string name="doctor_port_gateway_found">Je router accepteert UPnP</string>
+    <string name="doctor_port_gateway_missing">Geen UPnP-router gevonden op dit netwerk</string>
+    <string name="doctor_port_gateway_checking">Je router wordt gecontroleerd…</string>
+    <string name="doctor_port_wan">De router meldt %1$s als zijn internetadres</string>
+    <string name="doctor_port_map">De poorten automatisch doorsturen</string>
+    <string name="doctor_port_renew">De poortdoorsturingen vernieuwen</string>
+    <string name="doctor_port_remove">De poortdoorsturingen verwijderen</string>
+    <string name="doctor_port_mapped">Alle poorten doorgestuurd.</string>
+    <string name="doctor_port_removed">Poortdoorsturingen verwijderd.</string>
+    <string name="doctor_port_failed">De router weigerde het verzoek.</string>
+    <string name="doctor_port_no_gateway">Dit netwerk heeft geen UPnP-router, dus er is niets gewijzigd. Gebruik de handmatige lijst hieronder.</string>
+    <string name="doctor_port_not_same_lan">Je telefoon zit niet op hetzelfde netwerk als de console, dus er is niets gewijzigd. Maak verbinding met het Wi-Fi-netwerk thuis en probeer het opnieuw.</string>
+    <string name="doctor_port_partial">Sommige poorten werden geweigerd, meestal omdat iets anders ze al gebruikt.</string>
+    <string name="doctor_port_upnp_disabled">Automatisch doorsturen is tijdelijk niet beschikbaar. Stel de poorten hieronder handmatig in.</string>
+    <string name="doctor_port_permanent_lease">Je router accepteert alleen permanente doorsturingen. Verwijder ze hier zodra je ze niet meer nodig hebt.</string>
+    <string name="doctor_port_entry_ok">Doorgestuurd</string>
+    <string name="doctor_port_entry_failed">Geweigerd</string>
+    <string name="doctor_port_role_wake">Wekken</string>
+    <string name="doctor_port_role_control">Besturing</string>
+    <string name="doctor_port_role_data">Beeld en geluid</string>
+    <string name="doctor_port_manual_section">Handmatig instellen</string>
+    <string name="doctor_port_manual_steps">Open de beheerpagina van je router, zoek poortdoorsturing en voeg voor elke regel hieronder één doorsturing toe. Laat elke doorsturing naar het consoleadres hierboven wijzen, en gebruik hetzelfde nummer voor de buiten- en de binnenpoort.</string>
+    <string name="doctor_port_copy">Deze instellingen kopiëren</string>
+    <string name="doctor_port_router_hint">De beheerpagina staat meestal op een van deze adressen:</string>
+    <string name="doctor_port_security_note">Poorten doorsturen zet de console open naar het internet. Gebruik liever een VPN die je telefoon op hetzelfde netwerk als de console zet, en verwijder de doorsturingen als je ze niet meer nodig hebt.</string>
+
+    <!-- v2：UPnP、NAT 類型、公網 IPv4（07 §6）。前面三項服務遠端連線 -->
+    <string name="doctor_check_upnp_title">UPnP van de router</string>
+    <string name="doctor_check_upnp_pass">Je router accepteert automatische poortdoorsturing</string>
+    <string name="doctor_check_upnp_warn">Geen router met UPnP op dit netwerk</string>
+    <string name="doctor_check_upnp_unknown">De router kon niet worden gecontroleerd</string>
+    <string name="doctor_check_upnp_fix">Automatisch doorsturen is niet beschikbaar, stel de poorten dus handmatig in onder Instellingen → Routerpoorten doorsturen. Al het andere blijft werken.</string>
+    <string name="doctor_check_nat_title">Netwerkadresvertaling</string>
+    <string name="doctor_check_nat_pass">Je netwerk staat een directe verbinding toe</string>
+    <string name="doctor_check_nat_cgnat">Je provider deelt één adres met veel huishoudens</string>
+    <string name="doctor_check_nat_symmetric">Je netwerk geeft voor elke bestemming een andere poort</string>
+    <string name="doctor_check_nat_random_ports">Poorten worden willekeurig toegewezen, dus ze moeten worden geraden</string>
+    <string name="doctor_check_nat_skipped">Geen testserver bereikbaar</string>
+    <string name="doctor_check_nat_fix">Directe verbindingen mislukken hier meestal. Probeer een ander netwerk, of een VPN die je telefoon op hetzelfde netwerk als de console zet.</string>
+    <string name="doctor_check_public_ip_title">Openbaar IPv4-adres</string>
+    <string name="doctor_check_public_ip_pass">Dit netwerk heeft een openbaar IPv4-adres</string>
+    <string name="doctor_check_public_ip_fail">Dit netwerk heeft geen openbaar IPv4-adres</string>
+    <string name="doctor_check_public_ip_skipped">Geen testserver bereikbaar</string>
+    <string name="doctor_check_public_ip_fix">Verbinding van buitenaf vereist IPv4. Stap over op een netwerk dat een IPv4-adres biedt.</string>
+    <string name="doctor_check_account_title">Account</string>
+    <string name="doctor_check_account_ready">Deze telefoon heeft een account dat geschikt is voor Remote Play</string>
+    <string name="doctor_check_account_none">Er is geen account opgeslagen op deze telefoon</string>
+    <string name="doctor_check_account_none_fix">Meld je aan in de instelwizard of in Instellingen en voer deze controle daarna opnieuw uit.</string>
+    <string name="doctor_check_account_needs_relogin">De opgeslagen aanmelding kan niet voor Remote Play worden gebruikt</string>
+    <string name="doctor_check_account_needs_relogin_fix">Meld je opnieuw aan met hetzelfde account. Lokaal koppelen blijft werken, maar voor Remote Play is een nieuwe aanmelding nodig.</string>
+    <string name="doctor_check_device_title">Capaciteit van het apparaat</string>
+    <string name="doctor_check_device_ok">%1$s geheugen, met hardwarematige H.264-decodering</string>
+    <string name="doctor_check_device_warn">Deze telefoon kan het met streamen moeilijk krijgen: %1$s</string>
+    <string name="doctor_check_device_fix">Zet het beeld in Instellingen op 720p / 30 fps. Streamen werkt op deze telefoon nog steeds, maar hogere instellingen gaan haperen of wegvallen.</string>
+    <string name="doctor_check_device_reason_separator">", "</string>
+    <string name="doctor_check_device_reason_ram">minder dan 4 GB geheugen</string>
+    <string name="doctor_check_device_reason_low_ram">door het systeem aangemerkt als apparaat met weinig geheugen</string>
+    <string name="doctor_check_device_reason_decoder">geen hardwaredecoder voor video</string>
+
+    <!-- Extern scherm (13 §5.4): antwoord op de kabel zit erin maar de app doet niets -->
+    <string name="doctor_check_external_display_title">Extern scherm</string>
+    <string name="doctor_check_external_display_ready">Er is een scherm aangesloten, dus het beeld kan er tijdens het streamen naartoe</string>
+    <string name="doctor_check_external_display_none">Er is nu geen extern scherm aangesloten</string>
+    <string name="doctor_check_external_display_fix">Als de kabel er al in zit, kan je telefoon misschien geen video via USB-C versturen. Veel middenklassetelefoons kunnen dat niet, en vooraf is het niet te controleren. Draadloos casten vanuit de systeeminstellingen werkt ook, met meer vertraging.</string>
+
+    <!-- 2026-10 verbinding van buitenaf in regio's waar PSN moeilijk bereikbaar is: PSN-verbinding, VPN omzeilen, drie controles van het thuisnetwerk van de console, diagnose delen. -->
+    <string name="doctor_action_open_settings">Instellingen openen</string>
+    <string name="doctor_share_diagnostics">Log van verbinding van buitenaf delen</string>
+    <string name="doctor_share_diagnostics_subject">Relaypad: log van verbinding van buitenaf</string>
+
+    <string name="doctor_check_vpn_bypass_ok">Er staat een VPN aan, maar de verbinding van buitenaf stuurt de gamestream er automatisch omheen</string>
+    <string name="doctor_check_vpn_bypass_blocked">Deze VPN- of proxy-app laat andere apps er niet omheen, dus blokkeert hij de gamestream van de verbinding van buitenaf</string>
+    <string name="doctor_check_vpn_bypass_fix">Voeg Relaypad in je VPN- of proxy-app toe aan de uitzonderingslijst (proxy per app) en stel daarna Instellingen → PSN-verbindingsproxy in, zodat PSN-verkeer nog steeds via je proxy gaat.</string>
+
+    <string name="doctor_check_psn_title">Verbinding met PlayStation Network</string>
+    <string name="doctor_check_psn_pass">Bereikbaar vanaf deze telefoon</string>
+    <string name="doctor_check_psn_pass_proxy">Bereikbaar via je proxy</string>
+    <string name="doctor_check_psn_slow">Bereikbaar, maar traag, dus aanmelden en verbindingen van buitenaf duren langer</string>
+    <string name="doctor_check_psn_fail">PlayStation Network niet bereikbaar vanaf deze telefoon</string>
+    <string name="doctor_check_psn_fail_proxy">PlayStation Network niet bereikbaar via de proxy in Instellingen</string>
+    <string name="doctor_check_psn_skipped">De controle was niet op tijd klaar</string>
+    <string name="doctor_check_psn_fix">Is PlayStation Network geblokkeerd of traag waar je bent, stel dan een proxy in onder Instellingen → PSN-verbindingsproxy. Alleen PSN-verkeer gaat via de proxy; de gamestream verbindt nog steeds rechtstreeks.</string>
+    <string name="doctor_check_psn_fix_proxy">Controleer of je proxy-app draait en of de poort onder Instellingen → PSN-verbindingsproxy dezelfde is als die de app gebruikt.</string>
+
+    <string name="doctor_section_host_network">Thuisnetwerk van de console</string>
+    <string name="doctor_section_host_network_hint">De controles hierboven gaan over het netwerk waar je telefoon nu op zit. Deze gaan over het netwerk aan de kant van de console.</string>
+    <string name="doctor_check_host_detail_measured">%1$s (laatst gecontroleerd %2$s)</string>
+    <string name="doctor_check_host_unknown">Nog niet gecontroleerd. Laat de dokter één keer lopen terwijl je telefoon op het Wi-Fi-netwerk van de console zit, of maak één keer verbinding van buitenaf.</string>
+
+    <string name="doctor_check_host_public_title">Openbaar adres van de console</string>
+    <string name="doctor_check_host_public_ok">Het netwerk van de console heeft een eigen openbaar IP-adres</string>
+    <string name="doctor_check_host_public_cgnat">De provider van de console deelt één adres tussen veel huishoudens (CGNAT)</string>
+    <string name="doctor_check_host_public_double_nat">De console zit achter twee routers (dubbele NAT)</string>
+    <string name="doctor_check_host_public_cgnat_fix">Met een gedeeld adres werken directe verbindingen van buitenaf bijna nooit, en poorten doorsturen helpt niet. Vraag je provider om een openbaar IP-adres, of gebruik een VPN naar huis zoals Tailscale, die je telefoon op je thuisnetwerk zet.</string>
+    <string name="doctor_check_host_public_double_nat_fix">Meestal is dat het modem van de provider plus je eigen router. Zet het modem in bridgemodus, of zet DMZ aan in het modem en laat die naar je router wijzen.</string>
+
+    <string name="doctor_check_host_upnp_title">UPnP van de router van de console</string>
+    <string name="doctor_check_host_upnp_ok">De router thuis accepteert automatisch poorten doorsturen</string>
+    <string name="doctor_check_host_upnp_off">Op de router thuis staat UPnP uit</string>
+    <string name="doctor_check_host_upnp_fix">Zet UPnP aan in de instellingen van je router thuis, of stuur de poorten met de hand door op de pagina Routerpoorten terwijl je thuis bent.</string>
+
+    <string name="doctor_check_host_nat_title">NAT-type van de console</string>
+    <string name="doctor_check_host_nat_ok">De router thuis houdt poorten stabiel, dus directe verbindingen werken</string>
+    <string name="doctor_check_host_nat_strict">De router thuis kiest poorten onvoorspelbaar, dus directe verbindingen mislukken vaak</string>
+    <string name="doctor_check_host_nat_fix">Zet UPnP aan op je router thuis of stuur de poorten met de hand door. Laat de adrescontrole hierboven een gedeeld adres zien, dan helpt dat niet en gebruik je beter een VPN naar huis.</string>
+</resources>

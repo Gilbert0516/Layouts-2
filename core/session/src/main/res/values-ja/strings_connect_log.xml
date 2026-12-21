@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="connect_log_token_refreshed">アカウントのログインを更新しました</string>
+    <string name="connect_log_token_reused">アカウントのログインは有効なので、そのまま使います</string>
+    <string name="connect_log_nat_ok">直接接続できるネットワークです</string>
+    <string name="connect_log_nat_strict">制限の厳しいネットワークです。再試行が必要な場合があります</string>
+    <string name="connect_log_upnp_searching">ルーターに UPnP の対応を確認中…</string>
+    <string name="connect_log_upnp_found">ルーターが UPnP に対応しているため、ポートを開きました</string>
+    <string name="connect_log_upnp_not_found">ルーターが UPnP に対応していないため、スキップしました</string>
+    <string name="connect_log_upnp_skipped">このネットワークは以前 UPnP 非対応と確認済みのため、スキップしました</string>
+    <string name="connect_log_public_address">グローバルアドレス: %1$s</string>
+    <string name="connect_log_public_address_found">グローバルアドレスを取得しました</string>
+    <string name="connect_log_session_created">PlayStation Network でセッションを開始しました</string>
+    <string name="connect_log_console_notified">ゲーム機への通知を PlayStation Network に依頼しました</string>
+    <string name="connect_log_waiting_console">ゲーム機の応答を待っています…</string>
+    <string name="connect_log_console_answered_from">ゲーム機が %1$s から応答しました</string>
+    <string name="connect_log_console_answered">ゲーム機が応答しました</string>
+    <string name="connect_log_connected">直接接続が確立しました</string>
+    <string name="connect_log_retrying">1 回目は通らなかったため、別の方法で再試行します</string>
+    <string name="connect_log_registering">このスマートフォンをゲーム機に登録中…</string>
+    <string name="connect_log_registered_with">%1$s に登録しました</string>
+    <string name="connect_log_registered">ゲーム機に登録しました</string>
+    <string name="connect_log_failed">今回は接続できませんでした</string>
+</resources>

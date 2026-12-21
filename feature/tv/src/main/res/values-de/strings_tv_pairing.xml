@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tv_pairing_step_progress">Schritt %1$d von %2$d</string>
+    <string name="tv_pairing_method_account_id_title">Account ID eingeben</string>
+    <string name="tv_pairing_method_account_id_desc">Funktioniert mit jeder Konsole. Kopieren Sie sie aus der App auf Ihrem Telefon.</string>
+    <string name="tv_pairing_account_id_where">Öffnen Sie Relaypad auf Ihrem Telefon und gehen Sie zu Einstellungen → Konten, um Ihre Account ID zu sehen. Geben Sie sie dann hier ein.</string>
+    <string name="tv_pairing_account_id_placeholder">12 Zeichen, endet meist mit =</string>
+    <string name="tv_pairing_discover_empty_desc">Verbinden Sie diesen Fernseher mit demselben Netzwerk wie die Konsole und lassen Sie die Konsole eingeschaltet oder im Ruhemodus. Sie können ihre Adresse auch unten eingeben.</string>
+    <string name="tv_pairing_discover_network_warning">Dieser Fernseher ist nicht mit einem lokalen Netzwerk verbunden. Für lokales Spielen müssen Fernseher und Konsole im selben Netzwerk sein.</string>
+    <string name="tv_pairing_code_input_hint">Wählen Sie ein Feld und geben Sie die Ziffern über das Tastenfeld oder die Zifferntasten Ihrer Fernbedienung ein.</string>
+    <string name="tv_pairing_pad_delete">Löschen</string>
+    <string name="tv_pairing_pad_clear">Leeren</string>
+    <string name="tv_pairing_saving">Konsole wird gespeichert…</string>
+</resources>

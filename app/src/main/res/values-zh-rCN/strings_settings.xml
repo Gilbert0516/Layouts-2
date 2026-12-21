@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  批次 E：设置页完整版、画质页、隐私页、关于页与开源许可二级页（简体中文）。
+  translatable="false" 的 key 不在此档（规格代号、编码名称、Mbps 格式、源码网址）。
+-->
+<resources>
+
+    <!-- 设置页新增行（01 §6、04 §5.5） -->
+    <string name="settings_section_pro">Pro</string>
+    <string name="settings_row_pro">升级到 Pro</string>
+    <string name="settings_row_pro_subtitle">1080p · 60 fps · 外网连接 · 电视</string>
+    <string name="settings_row_pro_unlocked">已解锁 Pro</string>
+    <string name="settings_row_pro_unlocked_subtitle">这台设备已经可以使用全部 Pro 功能。</string>
+    <string name="settings_row_scaling">画面比例</string>
+    <string name="settings_row_scaling_subtitle">点一下切换画面铺满屏幕的方式</string>
+    <string name="settings_row_mobile_data">移动数据</string>
+    <string name="settings_row_mobile_data_subtitle">使用移动数据时改用 720p、30 fps</string>
+    <string name="settings_row_pip">画中画</string>
+    <string name="settings_row_pip_subtitle">离开 app 时缩成小窗继续串流</string>
+    <string name="settings_row_gamepads">按键映射</string>
+    <string name="settings_row_gamepads_subtitle">实体手柄</string>
+    <string name="settings_row_privacy">隐私</string>
+    <string name="settings_row_privacy_subtitle">我们收集什么、不收集什么</string>
+    <string name="settings_row_about">关于</string>
+
+    <!-- 画质页（01 §4.3、01 §4.10） -->
+    <string name="quality_title">画质</string>
+    <string name="quality_section_resolution">分辨率</string>
+    <string name="quality_section_fps">帧率</string>
+    <string name="quality_section_codec">编码</string>
+    <string name="quality_section_scaling">画面比例</string>
+    <string name="quality_scaling_fit">完整显示</string>
+    <string name="quality_scaling_fit_subtitle">显示完整画面，比例不同时会有黑边</string>
+    <string name="quality_scaling_stretch">拉伸铺满</string>
+    <string name="quality_scaling_stretch_subtitle">铺满屏幕，画面会变形</string>
+    <string name="quality_scaling_crop">放大铺满</string>
+    <string name="quality_scaling_crop_subtitle">铺满屏幕，边缘会被裁掉</string>
+    <string name="quality_section_bitrate">码率</string>
+    <string name="quality_summary_format">%1$s · %2$d fps</string>
+    <string name="quality_fps_format">%1$d fps</string>
+    <string name="quality_bitrate_auto">自动</string>
+    <string name="quality_bitrate_auto_subtitle">按分辨率使用推荐码率</string>
+    <string name="quality_bitrate_manual">手动</string>
+    <string name="quality_codec_unsupported_device">这台设备不支持</string>
+    <string name="quality_codec_unsupported_screen">这块屏幕不支持 HDR</string>
+    <string name="quality_codec_unavailable">暂时无法使用</string>
+    <string name="quality_codec_ps5_only">仅 PS5 支持；PS4 一律用 H.264 串流</string>
+    <string name="quality_section_decoder">解码器</string>
+    <string name="quality_decoder_auto">自动</string>
+    <string name="quality_decoder_auto_desc">有低延迟硬件解码器时优先使用</string>
+    <string name="quality_decoder_hardware">仅硬件</string>
+    <string name="quality_decoder_hardware_desc">不会回退到软件解码器</string>
+    <string name="quality_decoder_hw">硬件</string>
+    <string name="quality_decoder_sw">软件</string>
+    <string name="quality_decoder_low_latency">低延迟</string>
+
+    <!-- FSR（Pro，02 §4）：设置改了要下一场串流才生效，因为 GL 路径是另一条管线 -->
+    <string name="quality_section_enhance">画质增强</string>
+    <string name="quality_fsr">FSR 超分辨率</string>
+    <string name="quality_fsr_subtitle">把串流画面放大到铺满屏幕，并做锐化处理</string>
+    <string name="quality_fsr_sharpening_format">锐化强度：%1$s</string>
+    <string name="quality_fsr_restart">下次开始串流时生效</string>
+    <string name="quality_hint">免费版最高 720p · 30 fps，更高的设置需要 Pro。</string>
+
+    <!-- 隐私页（01 §4.8） -->
+    <string name="privacy_title">隐私</string>
+    <string name="privacy_collect_title">我们收集什么</string>
+    <string name="privacy_collect_body">匿名的使用事件与远程配置，用来了解哪些页面会出错，并在主机系统更新导致功能失效时把它先关掉。你可以在下方关闭使用统计。事件不会带上你的 Account ID、IP 地址或主机名称。</string>
+    <string name="privacy_no_collect_title">我们不收集什么</string>
+    <string name="privacy_no_collect_body">这个 app 没有账号体系，你和主机之间也没有我们的服务器。配对密钥与登录凭证用 Android Keystore 加密，只保存在这台设备上。你输入的内容不会发给我们；唯一的例外是用 Online ID 查询 Account ID：你输入的 Online ID 会发送到第三方公开查询服务（psn.flipscreen.games）。</string>
+    <string name="privacy_signin_title">为什么需要登录</string>
+    <string name="privacy_signin_body">登录页面属于主机制造商，不是我们的。登录凭证保存在这台设备上，只会发送到主机制造商的服务，用来读回你的 Account ID、列出账号上的主机、免配对码设置主机、从家庭网络之外连接，以及让连接诊断检查主机有没有开启 Remote Play。</string>
+
+    <!-- 关于页（02 §2.1） -->
+    <string name="about_title">关于</string>
+    <string name="about_row_source">源代码</string>
+    <string name="about_section_help">帮助与反馈</string>
+    <string name="about_section_app">应用信息</string>
+    <string name="about_trademark_title">商标声明</string>
+    <string name="about_trademark_notice">PlayStation®、PS4®、PS5® 是 Sony Interactive Entertainment Inc. 的商标。Relaypad 是搭配这些主机使用的独立 Remote Play 客户端，与 Sony 没有关联，未获其授权或认可。本 app 仅供你在自己拥有的主机上、以自己的账号、搭配你拥有或已获授权的内容使用。Relaypad 不会破解防拷贝保护，不会绕过任何账号或授权验证，也不会助长盗版。</string>
+
+    <!-- 开源许可二级页（02 §2.1） -->
+    <string name="licenses_title">开源许可</string>
+    <string name="licenses_summary">这是一个以 AGPL-3.0 许可发布的自由软件。</string>
+    <string name="licenses_summary_with_source">这是一个以 AGPL-3.0 许可发布的自由软件。源代码：%1$s</string>
+    <string name="licenses_section_third_party">第三方组件</string>
+    <string name="licenses_section_license">许可协议</string>
+    <string name="licenses_loading">加载中…</string>
+
+</resources>

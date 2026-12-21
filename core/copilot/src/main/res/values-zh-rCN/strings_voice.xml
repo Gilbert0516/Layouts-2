@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 語音指令關鍵詞（docs/23/06 §3.8）。名稱與順序跟 values/strings_voice.xml 一致。 -->
+<resources>
+    <string-array name="voice_cmd_map">
+        <item>打开地图</item>
+        <item>开地图</item>
+        <item>看地图</item>
+        <item>地图</item>
+    </string-array>
+    <string-array name="voice_cmd_pause">
+        <item>暂停</item>
+        <item>暂停游戏</item>
+        <item>先停一下</item>
+        <item>停一下</item>
+    </string-array>
+    <string-array name="voice_cmd_screenshot">
+        <item>截图</item>
+        <item>截个图</item>
+        <item>截屏</item>
+        <item>屏幕截图</item>
+        <item>截一张图</item>
+    </string-array>
+    <string-array name="voice_cmd_share">
+        <item>分享</item>
+        <item>分享一下</item>
+        <item>按创建键</item>
+        <item>创建键</item>
+    </string-array>
+    <string-array name="voice_cmd_home">
+        <item>回主页</item>
+        <item>回主界面</item>
+        <item>主界面</item>
+        <item>按PS键</item>
+        <item>PS键</item>
+    </string-array>
+    <string-array name="voice_cmd_touchpad">
+        <item>触控板</item>
+        <item>按触控板</item>
+        <item>点触控板</item>
+        <item>按一下触控板</item>
+        <item>触摸板</item>
+    </string-array>
+    <string-array name="voice_cmd_mic">
+        <item>静音</item>
+        <item>取消静音</item>
+        <item>开麦</item>
+        <item>闭麦</item>
+        <item>关麦</item>
+        <item>麦克风</item>
+    </string-array>
+    <string-array name="voice_cmd_describe">
+        <item>念给我听</item>
+        <item>读给我听</item>
+        <item>描述画面</item>
+        <item>画面上有什么</item>
+        <item>读一下画面</item>
+    </string-array>
+</resources>

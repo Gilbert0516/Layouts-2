@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Подключение и переподключение -->
+    <string name="stream_connecting">Подключение…</string>
+    <string name="stream_reconnecting">Переподключение (%1$d/%2$d)</string>
+
+    <!-- Быстрая панель -->
+    <string name="stream_panel_title">Быстрая панель</string>
+    <string name="stream_panel_quality">Качество видео</string>
+    <string name="stream_quality_value">%1$dp · %2$d fps · %3$s</string>
+    <string name="stream_quality_live">%1$d fps · %2$dp</string>
+    <string name="stream_quality_unknown">Ещё не запущено</string>
+    <string name="stream_quality_resolution">Разрешение</string>
+    <string name="stream_quality_fps">Частота кадров</string>
+    <string name="stream_quality_fps_format">%1$d fps</string>
+    <string name="stream_quality_apply">Переподключиться и применить</string>
+    <string name="stream_quality_apply_note">Во время переподключения картинка замрёт на несколько секунд.</string>
+    <string name="stream_quality_remote_note">При удалённом подключении это нельзя поменять на ходу. Выбор применится при следующем подключении.</string>
+    <string name="stream_quality_more_note">1080p и 60 fps — функции Pro. Кодек, битрейт и декодер настраиваются в «Настройках».</string>
+    <string name="stream_quality_more_note_free">Кодек, битрейт и декодер настраиваются в «Настройках».</string>
+    <string name="stream_panel_scaling">Масштабирование</string>
+    <string name="stream_scaling_fit">Вписать в экран</string>
+    <string name="stream_scaling_stretch">Растянуть на экран</string>
+    <string name="stream_scaling_crop">Увеличить до экрана</string>
+    <string name="stream_panel_layout">Компоновка</string>
+    <string name="stream_layout_auto">Авто</string>
+    <string name="stream_layout_overlay">Поверх</string>
+    <string name="stream_layout_split">Раздельно</string>
+    <string name="stream_layout_subtitle">«Раздельно» разводит картинку и экранный геймпад, чтобы они не перекрывали друг друга. «Авто» разделяет экран, когда он стоит вертикально или складной телефон наполовину раскрыт.</string>
+    <string name="stream_pad_preset_compact">Компактный</string>
+    <string name="stream_pad_preset_standard">Стандартный</string>
+    <string name="stream_pad_preset_subtitle">«Компактный» использует кнопки поменьше и побледнее, поэтому закрывает меньше картинки. «Стандартный» использует геймпад в полном размере. «Свой» использует созданную вами раскладку.</string>
+    <string name="stream_pad_preset_custom">Свой</string>
+    <string name="stream_pad_preset_custom_empty">Своих раскладок пока нет. Создайте раскладку в разделе «Настройки → Раскладки геймпада».</string>
+    <string name="stream_panel_pad">Геймпад</string>
+    <string name="stream_pad_visible_subtitle">«Авто» скрывает экранный геймпад, когда подключён физический; «Всегда» позволяет пользоваться обоими сразу.</string>
+    <string name="stream_pad_auto">Авто</string>
+    <string name="stream_pad_always">Всегда</string>
+    <string name="stream_pad_hidden">Скрыт</string>
+    <string name="stream_pad_alpha">Прозрачность наложения</string>
+    <string name="stream_pad_scrim">Затемнение экрана</string>
+    <string name="stream_pad_scrim_subtitle">Затемняет картинку, чтобы экранные кнопки были заметнее. При 0% затемнение выключено.</string>
+    <string name="stream_pad_coexist_hint">Контроллер подключён. Показывать экранный геймпад тоже?</string>
+    <string name="stream_pad_coexist_action">Показывать оба</string>
+    <string name="stream_pad_coexist_dismiss">Не сейчас</string>
+    <string name="stream_panel_actions">Действия</string>
+    <string name="stream_screenshot">Снимок экрана</string>
+    <string name="stream_screenshot_saved">Снимок экрана сохранён в галерею.</string>
+    <string name="stream_screenshot_failed">Не удалось сохранить снимок экрана.</string>
+    <string name="stream_key_frame">Обновить картинку</string>
+    <string name="stream_key_frame_requested">У консоли запрошен свежий кадр.</string>
+    <string name="stream_switch_controller">Перейти в режим контроллера</string>
+    <string name="stream_close_panel">Закрыть</string>
+    <string name="stream_end_session">Завершить сеанс</string>
+    <string name="stream_hold_to_exit">Удерживайте для выхода</string>
+
+    <!-- Общие кнопки -->
+    <string name="stream_ok">ОК</string>
+    <string name="stream_cancel">Отмена</string>
+    <string name="stream_back_home">На главную</string>
+    <string name="stream_open_doctor">Диагностика подключения</string>
+
+    <!-- Подтверждение завершения -->
+    <string name="stream_confirm_end_title">Завершить сеанс?</string>
+    <string name="stream_confirm_end_text">Игра продолжит работать на консоли.</string>
+
+    <!-- PIN для входа -->
+    <string name="stream_login_pin_title">PIN для входа</string>
+    <string name="stream_login_pin_text">Консоль запрашивает PIN, который вы задали для удалённого доступа.</string>
+    <string name="stream_login_pin_hint">PIN из 4 цифр</string>
+    <string name="stream_login_pin_incorrect">Этот PIN не подошёл. Попробуйте ещё раз.</string>
+
+    <!-- 主機要求輸入文字（19 B1） -->
+
+    <!-- Причины завершения -->
+    <string name="stream_end_stopped_title">Сеанс завершён</string>
+    <string name="stream_end_stopped_body">Вы завершили сеанс.</string>
+    <string name="stream_end_in_use_title">Консоль занята</string>
+    <string name="stream_end_in_use_body">С этой консоли уже идёт трансляция. Завершите тот сеанс и попробуйте ещё раз.</string>
+    <string name="stream_end_shutdown_title">Консоль выключена</string>
+    <string name="stream_end_shutdown_body">Консоль выключилась. Разбудите её и начните заново.</string>
+    <string name="stream_end_version_title">Нужно обновить приложение</string>
+    <string name="stream_end_version_body">Системное ПО консоли обновилось. Дождитесь обновления приложения с поддержкой этой версии.</string>
+    <string name="stream_end_unreachable_title">Не удаётся связаться с консолью</string>
+    <string name="stream_end_unreachable_body">Проверьте, что телефон и консоль в одной сети Wi-Fi и что удалённая игра включена.</string>
+    <string name="stream_end_unreachable_remote_body">Канал данных до консоли так и не установился. Если включено VPN- или прокси-приложение, добавьте Relaypad в его список исключений. Сеть консоли также можно проверить в диагностике подключения.</string>
+    <string name="stream_end_vpn_hint">Во время этого подключения был включён VPN. Если это VPN- или прокси-приложение, добавьте Relaypad в его список исключений и попробуйте снова.</string>
+    <string name="stream_end_setup_failed_title">Консоль не начала сеанс</string>
+    <string name="stream_end_setup_failed_body">Подключение к консоли установлено, но консоль остановилась во время запуска сеанса. Подождите немного и попробуйте снова. Если это повторяется, нажмите «Поделиться диагностикой» и отправьте её нам.</string>
+    <string name="stream_share_diagnostics">Поделиться диагностикой</string>
+    <string name="stream_end_disconnected_title">Связь потеряна</string>
+    <string name="stream_end_disconnected_body">Консоль разорвала подключение. Обычно причина в слабом сигнале Wi-Fi.</string>
+    <string name="stream_end_unknown_title">Сеанс завершён</string>
+    <string name="stream_end_unknown_body">Сеанс завершился по неизвестной причине.</string>
+    <string name="stream_end_regist_title">Консоль отклонила подключение</string>
+    <string name="stream_end_regist_body">Консоль не смогла войти в ваш аккаунт. Проверьте, что на ней выполнен вход в аккаунт, включён Remote Play и в приложении используется тот же аккаунт.</string>
+    <string name="stream_end_remote_play_off_title">На консоли выключено удалённое подключение</string>
+    <string name="stream_end_remote_play_off_body">Консоль включена, но не принимает удалённые подключения. На консоли откройте Настройки → Система → Удалённое подключение, включите «Включить удалённое подключение» и попробуйте ещё раз.</string>
+    <string name="stream_end_not_found_title">Консоль не сохранена</string>
+    <string name="stream_end_not_found_body">Этой консоли больше нет в вашем списке. Добавьте её снова, чтобы транслировать.</string>
+    <string name="stream_end_repair_title">Нужно повторить сопряжение</string>
+    <string name="stream_end_repair_body">Сохранённые ключи этой консоли не читаются. Выполните сопряжение с ней заново.</string>
+    <string name="stream_end_no_address_title">Адрес не сохранён</string>
+    <string name="stream_end_no_address_body">Сначала найдите консоль в своей сети, затем начинайте трансляцию.</string>
+
+    <string name="stream_share">Поделиться</string>
+
+    <string name="stream_usb_pad_title">Геймпад по USB</string>
+    <string name="stream_usb_pad_permission">Разрешите доступ по USB, чтобы использовать адаптивные курки и виброотдачу</string>
+    <string name="stream_usb_pad_grant">Разрешить</string>
+    <string name="stream_usb_pad_busy_title">Доступ по USB заблокирован</string>
+    <string name="stream_usb_pad_busy_body">Другой драйвер на этом телефоне занимает геймпад, поэтому эффекты отправить нельзя. Подключите его по Bluetooth.</string>
+
+    <string name="stream_minimal_mode">Минимальный режим</string>
+    <string name="stream_minimal_mode_subtitle">Скрывает экранный геймпад и оставляет только картинку</string>
+
+    <string name="stream_perf_overlay">Панель производительности</string>
+    <string name="stream_perf_overlay_subtitle">Показывает поверх картинки показатели видео и сети в реальном времени</string>
+    <string name="stream_perf_style_compact">Компактный</string>
+    <string name="stream_perf_style_detailed">Подробный</string>
+    <string name="stream_stats_video">Видео</string>
+    <string name="stream_stats_fps">Кадры</string>
+    <string name="stream_stats_bitrate">Битрейт</string>
+    <string name="stream_stats_rtt">Время отклика</string>
+    <string name="stream_stats_loss">Потери пакетов</string>
+    <string name="stream_stats_decode">Декодирование</string>
+    <string name="stream_stats_render">Отрисовка</string>
+    <string name="stream_stats_total">Итого ≈ время отклика + декодирование + отрисовка</string>
+    <string name="stream_stats_latency_short">Задержка</string>
+    <string name="stream_stats_loss_short">Потери</string>
+
+    <string name="stream_notice_hevc_unavailable">Это устройство не может декодировать HEVC, поэтому используется H.264.</string>
+    <string name="stream_notice_hdr_unavailable">Это устройство или экран не поддерживает HDR, поэтому используется SDR.</string>
+    <string name="stream_notice_codec_ps4_h264">PS4 транслирует только в H.264, поэтому HEVC для этой консоли отключён.</string>
+    <string name="stream_notice_fsr_unavailable">Это устройство не может запустить FSR, поэтому картинка выводится напрямую.</string>
+    <string name="stream_notice_mic_denied">Доступ к микрофону отклонён.</string>
+    <string name="stream_notice_mic_failed">Не удалось включить микрофон.</string>
+    <string name="stream_notice_mic_not_connected">Сначала подключитесь к консоли.</string>
+    <string name="stream_cant_display">На консоли открыто то, что нельзя транслировать. Картинка вернётся, когда вы уйдёте с этого экрана.</string>
+
+    <string name="stream_remote_title">Удалённое подключение</string>
+    <string name="stream_remote_back">Назад</string>
+    <string name="stream_remote_cancel">Отмена</string>
+    <string name="stream_remote_retry">Повторить</string>
+    <string name="stream_remote_open_doctor">Открыть диагностику подключения</string>
+    <string name="stream_remote_failed_section">Не удалось подключиться</string>
+    <string name="stream_remote_retrying">Первая попытка не прошла. Пробуем снова с более широким перебором портов.</string>
+    <string name="stream_remote_step_token">Вход в ваш аккаунт</string>
+    <string name="stream_remote_step_session">Открытие удалённого сеанса</string>
+    <string name="stream_remote_step_addresses">Обмен сетевыми адресами</string>
+    <string name="stream_remote_step_direct">Установка прямого соединения</string>
+    <string name="stream_remote_fail_no_account">Сначала добавьте аккаунт. Подходят и вход в приложении, и вход через браузер; поиск по Online ID — нет.</string>
+    <string name="stream_remote_fail_needs_relogin">Вход для этого аккаунта истёк или был выполнен до появления удалённого подключения. Войдите ещё раз и повторите.</string>
+    <string name="stream_remote_fail_needs_match">Эта консоль ещё не сопоставлена с консолью в вашем аккаунте. Откройте «Консоли в вашем аккаунте» и выберите её один раз.</string>
+    <string name="stream_remote_fail_needs_pairing">На этом телефоне нет ключей сопряжения для этой консоли. Сначала сопрягите её дома.</string>
+    <string name="stream_remote_fail_host_remote_off">Удалённое подключение отключено на самой консоли. Включите его в настройках консоли: Настройки → Система → Удалённое подключение → Включить удалённое подключение.</string>
+    <string name="stream_remote_fail_check_remote_play">Проверьте также, что удалённое подключение на консоли всё ещё включено: Настройки → Система → Удалённое подключение → Включить удалённое подключение.</string>
+    <string name="stream_remote_fail_psn">Служба аккаунта не ответила. Проверьте подключение и повторите через минуту. Если PlayStation Network у вас плохо доступна, откройте «Настройки → Прокси для PSN», чтобы направить трафик PSN через прокси-приложение на телефоне.</string>
+    <string name="stream_remote_fail_host_offline">Консоль не ответила. Убедитесь, что она включена или находится в режиме ожидания, а в её настройках энергосбережения включены «Оставаться подключённым к Интернету» и «Включение консоли по сети».</string>
+    <string name="stream_remote_fail_nat_symmetric">Текущая сеть не позволяет подключиться напрямую. Попробуйте другую сеть, включите перебор портов в настройках или используйте VPN, который помещает вас в одну сеть с консолью.</string>
+    <string name="stream_remote_fail_cgnat">Оператор делит один публичный адрес между многими абонентами, поэтому консоль не может дотянуться до вас напрямую. Ручной проброс портов здесь не поможет — попробуйте другую сеть или VPN.</string>
+    <string name="stream_remote_fail_signaling_timeout">Консоль получила запрос, но её ответ слишком долго шёл обратно через PlayStation Network. Попробуйте ещё раз. Если PSN у вас работает медленно или нестабильно, настройте раздел «Настройки → Прокси для PSN». Также проверьте, что в настройках энергосбережения консоли включено «Оставаться подключённым к Интернету».</string>
+    <string name="stream_remote_fail_host_network_strict">С телефоном всё в порядке, но консоль находится за несколькими уровнями NAT (модем не в режиме моста или провайдер использует CGNAT), поэтому прямое подключение проходит редко. Переведите модем в режим моста или включите UPnP на роутере, попросите у провайдера публичный IP-адрес или используйте домашний VPN, например Tailscale.</string>
+    <string name="stream_remote_fail_vpn_blocking">VPN- или прокси-приложение на этом телефоне перехватывает трансляцию игры. Добавьте Relaypad в его список исключений (прокси для отдельных приложений), затем укажите его локальный порт в разделе «Настройки → Прокси для PSN», например 127.0.0.1:7890.</string>
+    <string name="stream_remote_fail_punch">Не удалось подключиться к консоли напрямую. Обычно её блокирует сеть: попробуйте другую сеть или VPN, который помещает вас в одну сеть с консолью.</string>
+    <string name="stream_remote_fail_cancelled">Отменено.</string>
+    <string name="stream_remote_fail_unknown">Не удалось подключиться. Диагностика подключения покажет, какая часть сети виновата.</string>
+    <string name="stream_remote_fail_disabled">Удалённое подключение временно недоступно. Обновите приложение или повторите позже.</string>
+    <string name="stream_remote_open_accounts">Открыть аккаунты</string>
+    <string name="stream_remote_open_match">Сопоставить консоль</string>
+    <string name="stream_remote_open_pairing">Сопрячь консоль</string>
+    <string name="stream_remote_open_psn_proxy">Настройки прокси для PSN</string>
+
+    <!-- 外接顯示（13）：手機接上電視，畫面過去、手柄留下 -->
+    <string name="stream_external_stage_title">Картинка на телевизоре</string>
+    <string name="stream_external_stage_body">Этот экран — ваш контроллер. Отключите кабель или остановите трансляцию экрана, чтобы вернуть картинку сюда.</string>
+    <string name="stream_external_locked">Подключён внешний экран. С Pro на него уходит только игра, а контроллер остаётся здесь, на телефоне.</string>
+    <string name="stream_external_locked_action">Разблокировать</string>
+    <string name="stream_external_hint_title">Включите на телевизоре игровой режим</string>
+    <string name="stream_external_hint_body">В обычных режимах изображения большинство телевизоров добавляют от 60 до 120 мс задержки. Игровой режим снижает её до 10–30 мс, и это самое действенное, что вы можете сделать. Кабель к тому же быстрее беспроводной трансляции, которая добавляет ещё 100 мс и больше.</string>
+    <string name="stream_external_hint_dismiss">Понятно</string>
+    <!-- 直播助手（docs/28 §4.1、§7.2）：QuickPanel 入口、HDR 提示、返回確認多的一句 -->
+    <string name="stream_live_entry">Выйти в эфир</string>
+    <string name="stream_live_entry_subtitle">Стримить эту игру на ваш канал</string>
+    <string name="stream_live_entry_active">Вы в эфире. Нажмите, чтобы управлять стримом.</string>
+    <string name="stream_live_hdr_notice">Включён HDR, поэтому цвета в стриме могут выглядеть блёклыми. Для точных цветов выключите HDR в настройках и переподключитесь.</string>
+    <string name="stream_confirm_end_live">Вы в эфире. Если уйти с этого экрана, стрим завершится.</string>
+</resources>

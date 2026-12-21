@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tv_pairing_step_progress">Stap %1$d van %2$d</string>
+    <string name="tv_pairing_method_account_id_title">Account ID invoeren</string>
+    <string name="tv_pairing_method_account_id_desc">Werkt met elke console. Kopieer het uit de app op je telefoon.</string>
+    <string name="tv_pairing_account_id_where">Open Relaypad op je telefoon en ga naar Instellingen → Accounts om je Account ID te zien, en typ het hier in.</string>
+    <string name="tv_pairing_account_id_placeholder">12 tekens, meestal eindigend op =</string>
+    <string name="tv_pairing_discover_empty_desc">Verbind deze tv met hetzelfde netwerk als de console en laat de console aanstaan of in de slaapstand. Je kunt het adres ook hieronder invullen.</string>
+    <string name="tv_pairing_discover_network_warning">Deze tv zit niet op een lokaal netwerk. Lokaal spelen werkt alleen als de tv en de console op hetzelfde netwerk zitten.</string>
+    <string name="tv_pairing_code_input_hint">Kies een veld en voer de cijfers in met het toetsenblok of de cijfertoetsen op je afstandsbediening.</string>
+    <string name="tv_pairing_pad_delete">Wissen</string>
+    <string name="tv_pairing_pad_clear">Leegmaken</string>
+    <string name="tv_pairing_saving">Console opslaan…</string>
+</resources>

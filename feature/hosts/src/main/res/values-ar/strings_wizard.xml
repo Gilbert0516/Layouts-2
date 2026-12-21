@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- الخطوات الخمس لمعالج الإعداد الأول. النصوص المشتركة في strings.xml. -->
+
+    <!-- إجراءات مشتركة -->
+    <string name="hosts_wizard_next">التالي</string>
+    <string name="hosts_wizard_back">رجوع</string>
+    <string name="hosts_wizard_skip">تخطي الآن</string>
+
+    <!-- صفحة الترحيب -->
+    <string name="hosts_wizard_welcome_title">أعدّ جهاز الألعاب الخاص بك</string>
+    <string name="hosts_wizard_welcome_steps_title">ثلاث خطوات وتبدأ اللعب</string>
+    <string name="hosts_wizard_welcome_steps_desc">سجّل الدخول إلى حسابك، واختر جهاز الألعاب، ثم اربط هذا الهاتف. تفعل ذلك مرة واحدة فقط.</string>
+    <string name="hosts_wizard_welcome_need_title">تحتاج إلى جهاز PS5 أو PS4 خاص بك</string>
+    <string name="hosts_wizard_welcome_need_desc">يتصل Relaypad بجهاز ألعاب في منزلك، ولا يتضمن ألعابًا.</string>
+    <string name="hosts_wizard_welcome_ads_title">بلا إعلانات وبلا اشتراك</string>
+    <string name="hosts_wizard_welcome_ads_desc">لا تظهر إعلانات أثناء اللعب، ولا توجد رسوم شهرية.</string>
+    <string name="hosts_wizard_welcome_action">لنبدأ</string>
+    <string name="hosts_wizard_welcome_prepare_title">شغّل Remote Play أولًا</string>
+    <string name="hosts_wizard_welcome_prepare_desc">على جهاز الألعاب، شغّل: الإعدادات → النظام → Remote Play → تفعيل Remote Play. بعد ذلك اترك الجهاز قيد التشغيل أو في وضع السكون.</string>
+
+    <!-- الخطوة 1: نوع جهاز الألعاب -->
+    <string name="hosts_wizard_console_title">أي جهاز ألعاب لديك؟</string>
+    <string name="hosts_wizard_console_gen5_title">الجيل الخامس</string>
+    <string name="hosts_wizard_console_gen5_desc">الجيل الحالي، بما في ذلك الطرازان الرقمي والنحيف.</string>
+    <string name="hosts_wizard_console_gen4_title">الجيل الرابع</string>
+    <string name="hosts_wizard_console_gen4_desc">الجيل السابق، بما في ذلك الطرازان النحيف والاحترافي.</string>
+    <string name="hosts_wizard_console_firmware_label">إصدار برنامج النظام</string>
+    <string name="hosts_wizard_console_firmware_hint">تحقق منه على جهاز الألعاب في الإعدادات → النظام → برنامج النظام.</string>
+    <string name="hosts_wizard_console_firmware_modern_title">8.0 أو أحدث</string>
+    <string name="hosts_wizard_console_firmware_modern_desc">تسجيل الدخول مطلوب للحصول على Account ID.</string>
+    <string name="hosts_wizard_console_firmware_legacy_title">7.x</string>
+    <string name="hosts_wizard_console_firmware_legacy_desc">يتم الإقران باستخدام حسابك والرمز الظاهر على جهاز الألعاب.</string>
+    <string name="hosts_wizard_console_firmware_ancient_title">أقدم من 7.0</string>
+    <string name="hosts_wizard_console_firmware_ancient_desc">يتم الإقران باستخدام حسابك والرمز الظاهر على جهاز الألعاب.</string>
+
+    <!-- الخطوة 2: Account ID -->
+    <string name="hosts_wizard_account_title">احصل على Account ID</string>
+    <string name="hosts_wizard_account_selected">يتم استخدام %1$s</string>
+    <string name="hosts_wizard_account_online_id_blocked">يحتاج جهاز الألعاب إلى Account ID ناتج عن تسجيل دخول، لذا فإن خيار Online ID مُعطّل.</string>
+
+    <!-- الخطوة 3: العثور على جهاز الألعاب -->
+    <string name="hosts_wizard_discover_title">ابحث عن جهاز الألعاب</string>
+    <string name="hosts_wizard_discover_scanning">جارٍ البحث في هذه الشبكة…</string>
+    <string name="hosts_wizard_discover_found_label">أجهزة الألعاب على هذه الشبكة</string>
+    <string name="hosts_wizard_discover_empty_title">لم يُعثر على أي جهاز ألعاب</string>
+    <string name="hosts_wizard_discover_empty_desc">ضع الهاتف على شبكة Wi-Fi نفسها مع جهاز الألعاب، واترك الجهاز مشغّلًا أو في وضع السكون. ويمكنك أيضًا كتابة عنوانه أدناه.</string>
+    <string name="hosts_wizard_discover_vpn_warning">يوجد VPN قيد التشغيل، لذا لا يستطيع البحث في الشبكة العثور على جهاز الألعاب. إن كنت في المنزل، فأوقف VPN وابحث من جديد. وإن كنت تتصل عبر VPN منزلي، فاختر جهاز الألعاب من حسابك أو اكتب عنوان IP الخاص به.</string>
+    <string name="hosts_wizard_discover_vpn_action">فتح إعدادات VPN</string>
+    <string name="hosts_wizard_discover_network_warning">هذا الهاتف غير متصل بشبكة Wi-Fi. يحتاج اللعب المحلي إلى وجود الهاتف وجهاز الألعاب على الشبكة نفسها.</string>
+    <string name="hosts_wizard_discover_network_action">فتح إعدادات Wi-Fi</string>
+    <string name="hosts_wizard_discover_manual_label">اكتب العنوان</string>
+    <string name="hosts_wizard_discover_manual_field">عنوان IP لجهاز الألعاب</string>
+    <string name="hosts_wizard_discover_manual_hint">192.168.1.24</string>
+    <string name="hosts_wizard_discover_manual_error">أدخل عنوانًا مثل 192.168.1.24.</string>
+    <string name="hosts_wizard_discover_manual_action">استخدم هذا العنوان</string>
+    <string name="hosts_wizard_discover_wake">إيقاظ جهاز الألعاب</string>
+    <string name="hosts_wizard_discover_waking">جارٍ الإيقاظ…</string>
+    <string name="hosts_wizard_host_ready">جاهز</string>
+    <string name="hosts_wizard_host_standby">وضع السكون</string>
+    <string name="hosts_wizard_host_unknown">لا يستجيب</string>
+    <string name="hosts_wizard_consoles_title">اختر جهاز الألعاب</string>
+    <string name="hosts_wizard_consoles_found_label">أجهزة الألعاب الخاصة بك</string>
+    <string name="hosts_wizard_consoles_empty_desc">لم يُعثر على شيء بعد. ضع الهاتف على شبكة Wi-Fi نفسها مع جهاز الألعاب واترك الجهاز مشغّلًا أو في وضع السكون، أو سجّل الدخول لعرض أجهزة الألعاب المرتبطة بحسابك.</string>
+    <string name="hosts_wizard_consoles_presence_both">الشبكة + الحساب</string>
+    <string name="hosts_wizard_consoles_presence_lan">على هذه الشبكة</string>
+    <string name="hosts_wizard_consoles_presence_psn">الحساب فقط</string>
+    <string name="hosts_wizard_consoles_paired">تم إعداده بالفعل</string>
+    <string name="hosts_wizard_consoles_remote_off">Remote Play مُعطّل على هذا الجهاز</string>
+    <string name="hosts_wizard_consoles_same_name">له الاسم نفسه لجهاز ألعاب آخر، لذا تعذّرت مطابقته تلقائيًا</string>
+    <string name="hosts_wizard_consoles_needs_account">سجّل الدخول إلى حسابك، أو انتقل إلى الشبكة نفسها التي عليها هذا الجهاز.</string>
+    <string name="hosts_wizard_consoles_rescan">ابحث من جديد</string>
+    <string name="hosts_wizard_consoles_manual">اكتب عنوان IP</string>
+    <string name="hosts_wizard_consoles_manual_generation_hint">العناوين المكتوبة يدويًا لا تكشف نوع الجهاز، لذا اختر الطراز بنفسك.</string>
+    <string name="hosts_wizard_consoles_manual_needs_generation">اختر طراز جهاز الألعاب قبل استخدام هذا العنوان.</string>
+    <string name="hosts_wizard_consoles_psn_loading">جارٍ تحميل أجهزة الألعاب المرتبطة بحسابك…</string>
+    <string name="hosts_wizard_consoles_psn_relogin">انتهت صلاحية تسجيل دخولك إلى PlayStation Network، لذا لا تظهر أجهزة الألعاب المرتبطة بحسابك. سجّل الدخول مرة أخرى لاستعادتها.</string>
+    <string name="hosts_wizard_consoles_psn_unreachable">تعذّر الوصول إلى PlayStation Network، لذا تظهر أجهزة الألعاب الموجودة على هذه الشبكة فقط.</string>
+
+    <!-- الخطوة 4: الإقران برمز PIN -->
+    <string name="hosts_wizard_pair_title">الإقران بجهاز الألعاب</string>
+    <string name="hosts_wizard_pair_intro">على جهاز الألعاب، افتح:</string>
+    <string name="hosts_wizard_pair_path_gen5">الإعدادات → النظام → Remote Play → ربط الجهاز</string>
+    <string name="hosts_wizard_pair_path_gen4">الإعدادات → إعدادات اتصال Remote Play → إضافة جهاز</string>
+    <string name="hosts_wizard_pair_code_label">رمز الإقران</string>
+    <string name="hosts_wizard_pair_code_hint">8 أرقام</string>
+    <string name="hosts_wizard_pair_paste">لصق</string>
+    <string name="hosts_wizard_pair_console_pin_label">رمز مرور جهاز الألعاب (اختياري)</string>
+    <string name="hosts_wizard_pair_console_pin_hint">4 أرقام</string>
+    <string name="hosts_wizard_pair_console_pin_desc">مطلوب فقط إذا طلب جهاز الألعاب رمز مرور عند إضافة جهاز جديد.</string>
+    <string name="hosts_wizard_pair_diagram_console">على شاشة جهاز الألعاب</string>
+    <string name="hosts_wizard_pair_hint">يعرض جهاز الألعاب رمزًا من 8 أرقام. أدخله أدناه خلال 5 دقائق.</string>
+    <string name="hosts_wizard_remote_play_hint">على جهاز الألعاب، شغّل: الإعدادات → النظام → Remote Play → تفعيل Remote Play. بدون ذلك لا يمكن الوصول إلى الجهاز إطلاقًا.</string>
+    <string name="hosts_wizard_pair_countdown_label">تنتهي صلاحية الرمز خلال</string>
+    <string name="hosts_wizard_pair_expired">انتهت صلاحية الرمز. احصل على رمز جديد من جهاز الألعاب.</string>
+    <string name="hosts_wizard_pair_retry">حاول مرة أخرى</string>
+    <string name="hosts_wizard_pair_cancel">إلغاء الإقران</string>
+    <string name="hosts_wizard_pair_action">إقران</string>
+    <string name="hosts_wizard_pair_running">جارٍ الإقران…</string>
+    <string name="hosts_wizard_register_title">أعدّ جهاز الألعاب هذا</string>
+    <string name="hosts_wizard_register_method_intro">اختر طريقة إضافة هذا الهاتف إلى جهاز الألعاب. أيًّا كانت الطريقة، سيعمل بالشكل نفسه بعد ذلك.</string>
+    <string name="hosts_wizard_register_method_pin_title">الإقران برمز</string>
+    <string name="hosts_wizard_register_method_pin_desc">الأسرع إذا كان جهاز الألعاب قيد التشغيل: يستغرق الإقران بضع ثوانٍ. اذهب إلى جهاز الألعاب، وافتح شاشة ربط الجهاز، وأدخل الرمز المكوّن من 8 أرقام الظاهر عليها. يجب أن يكون الهاتف وجهاز الألعاب على الشبكة نفسها.</string>
+    <string name="hosts_wizard_register_method_pin_unavailable">يعمل فقط عندما يكون الهاتف على الشبكة نفسها مع جهاز الألعاب. عُثر على هذا الجهاز عبر حسابك فقط.</string>
+    <string name="hosts_wizard_register_method_psn_title">إعداد بدون رمز</string>
+    <string name="hosts_wizard_register_method_psn_desc">لا حاجة إلى الذهاب إلى جهاز الألعاب، ولا بأس إن كان في وضع السكون، لكن الأمر يستغرق نحو 30 ثانية. يجب أن يكون Remote Play مفعّلًا على الجهاز وأن يكون متصلًا بالإنترنت.</string>
+    <string name="hosts_wizard_register_change_method">اختر طريقة أخرى</string>
+    <string name="hosts_wizard_register_limits">يجب أن يكون جهاز الألعاب مشغّلًا أو في وضع السكون، وأن يكون Remote Play مفعّلًا عليه، وأن يعمل بأحدث إصدار من برنامج النظام، وأن يستطيع الوصول إلى الإنترنت.</string>
+    <string name="hosts_wizard_register_step_token">جارٍ تحديث حسابك</string>
+    <string name="hosts_wizard_register_step_session">جارٍ فتح جلسة</string>
+    <string name="hosts_wizard_register_step_addresses">جارٍ تبادل العناوين</string>
+    <string name="hosts_wizard_register_step_register">جارٍ التسجيل لدى جهاز الألعاب</string>
+    <string name="hosts_wizard_register_cancel">إلغاء الإعداد</string>
+    <string name="hosts_wizard_register_cancelled">أُلغي الإعداد بدون رمز. ولا يزال بإمكانك الإقران برمز من جهاز الألعاب.</string>
+    <string name="hosts_wizard_register_retry_psn">جرّب بدون رمز مرة أخرى</string>
+    <string name="hosts_wizard_register_failed_disabled">الإعداد بدون رمز مُعطّل حاليًا. أقرِن برمز من جهاز الألعاب بدلًا من ذلك.</string>
+    <string name="hosts_wizard_register_failed_account">يحتاج الإعداد بدون رمز إلى حساب PlayStation Network مسجّل الدخول. أقرِن برمز من جهاز الألعاب بدلًا من ذلك.</string>
+    <string name="hosts_wizard_register_failed_relogin">انتهت صلاحية تسجيل دخولك إلى PlayStation Network. سجّل الدخول مرة أخرى، أو أقرِن برمز من جهاز الألعاب.</string>
+    <string name="hosts_wizard_register_failed_psn">تعذّر الوصول إلى PlayStation Network. تحقق من الاتصال، أو أقرِن برمز من جهاز الألعاب.</string>
+    <string name="hosts_wizard_register_failed_offline">لم يستجب جهاز الألعاب. شغّله أو اتركه في وضع السكون ثم حاول مرة أخرى، أو أقرِن برمز.</string>
+    <string name="hosts_wizard_register_failed_punch">تعذّر فتح اتصال مباشر بجهاز الألعاب. بعض الشبكات تمنع ذلك، ومنها شبكات الجوال التي تتشارك عنوانًا واحدًا بين كثير من المستخدمين. أقرِن برمز من جهاز الألعاب بدلًا من ذلك.</string>
+    <string name="hosts_wizard_register_failed_rejected">رفض جهاز الألعاب الطلب. أقرِن برمز من جهاز الألعاب بدلًا من ذلك.</string>
+    <string name="hosts_wizard_register_failed_not_primary">هذا ليس جهاز الألعاب الأساسي لحسابك، لذا لا يمكن إعداده بدون رمز. أقرِن برمز من جهاز الألعاب بدلًا من ذلك.</string>
+    <string name="hosts_wizard_register_failed_timeout">استغرق الإعداد بدون رمز وقتًا أطول من اللازم. أقرِن برمز من جهاز الألعاب بدلًا من ذلك.</string>
+    <string name="hosts_wizard_register_needs_address">لم يُعثر على هذا الجهاز إلا عبر حسابك، فلا يوجد عنوان للإقران برمز. ضع الهاتف على الشبكة نفسها مع جهاز الألعاب وابحث من جديد.</string>
+    <string name="hosts_wizard_register_failed_unknown">لم ينجح الإعداد بدون رمز. أقرِن برمز من جهاز الألعاب بدلًا من ذلك.</string>
+    <string name="hosts_wizard_register_pin_manual">الإعداد بدون رمز يعمل فقط مع جهاز ألعاب مختار من القائمة. إذا كتبت العنوان يدويًا، فأقرِن برمز من جهاز الألعاب.</string>
+    <string name="hosts_wizard_register_pin_not_signed_in">أُضيف هذا الحساب دون تسجيل الدخول، لذا لا يتوفر الإعداد بدون رمز. أقرِن برمز من جهاز الألعاب، أو سجّل الدخول إلى حسابك لتتخطى الرمز في المرة القادمة.</string>
+    <string name="hosts_wizard_register_pin_gen4">أجهزة الجيل الرابع لا يمكن إعدادها إلا برمز من جهاز الألعاب.</string>
+    <string name="hosts_wizard_register_pin_ambiguous">يوجد في حسابك أكثر من جهاز ألعاب بهذا الاسم، لذا تعذّرت مطابقة هذا الجهاز. ارجع واختر الجهاز المكتوب عليه «إعداد بدون رمز»، أو أقرِن برمز من جهاز الألعاب.</string>
+    <string name="hosts_wizard_register_pin_not_on_account">لم يُعثر على جهاز الألعاب هذا في حساب PlayStation Network الخاص بك، لذا لا يمكن إعداده بدون رمز. تأكد من أن الجهاز مسجّل الدخول إلى الحساب نفسه، أو أقرِن برمز من جهاز الألعاب.</string>
+    <string name="hosts_wizard_register_pin_remote_off">Remote Play مُعطّل على هذا الجهاز، لذا لا يمكن إعداده بدون رمز. فعّله من الإعدادات → النظام → Remote Play، أو أقرِن برمز من جهاز الألعاب.</string>
+
+    <!-- الخطوة 5: فحص سريع -->
+    <string name="hosts_wizard_check_title">فحص سريع</string>
+    <string name="hosts_wizard_check_all_good">كل شيء سليم</string>
+    <string name="hosts_wizard_check_issue_one">مشكلة واحدة</string>
+    <string name="hosts_wizard_check_issues">%1$d مشكلات</string>
+    <string name="hosts_wizard_check_network_title">الشبكة المحلية</string>
+    <string name="hosts_wizard_check_network_pass">الهاتف متصل بشبكة Wi-Fi أو بشبكة سلكية.</string>
+    <string name="hosts_wizard_check_network_fail">الهاتف غير متصل بشبكة محلية.</string>
+    <string name="hosts_wizard_check_network_fix">وصّل الهاتف بشبكة Wi-Fi نفسها مع جهاز الألعاب. بيانات الجوال لا تصل إلى جهاز ألعاب في المنزل.</string>
+    <string name="hosts_wizard_check_vpn_title">تطبيقات VPN والتصفية</string>
+    <string name="hosts_wizard_check_vpn_pass">لا شيء يعترض حركة البيانات المحلية.</string>
+    <string name="hosts_wizard_check_vpn_fail">يوجد تطبيق VPN أو تطبيق تصفية قيد التشغيل، ولم يستجب جهاز الألعاب.</string>
+    <string name="hosts_wizard_check_vpn_fix">إن كنت في المنزل، فأوقف تطبيقات VPN أو DNS الخاص أو حجب الإعلانات، ثم افتح هذا الفحص من جديد. وإن كنت تستخدم VPN منزليًا، فتأكد من أنه يوجّه حركة البيانات إلى شبكتك المنزلية.</string>
+    <string name="hosts_wizard_check_vpn_tunnel">VPN مفعّل، لكن جهاز الألعاب لا يزال يستجيب عبره.</string>
+    <string name="hosts_wizard_check_console_title">جهاز الألعاب</string>
+    <string name="hosts_wizard_check_console_pass">استجاب جهاز الألعاب على هذه الشبكة.</string>
+    <string name="hosts_wizard_check_console_standby">جهاز الألعاب في وضع السكون.</string>
+    <string name="hosts_wizard_check_console_standby_fix">اضغط «إيقاظ جهاز الألعاب»، أو اضغط زر الطاقة على جهاز الألعاب.</string>
+    <string name="hosts_wizard_check_console_pending">لم يظهر على هذه الشبكة بعد.</string>
+    <string name="hosts_wizard_check_console_pending_fix">شغّل جهاز الألعاب وأبقِه على الشبكة نفسها مع الهاتف.</string>
+    <string name="hosts_wizard_check_pairing_title">الإقران</string>
+    <string name="hosts_wizard_check_pairing_pass">هذا الهاتف مقترن بجهاز الألعاب.</string>
+    <string name="hosts_wizard_check_pairing_fail">هذا الهاتف غير مقترن بعد.</string>
+    <string name="hosts_wizard_check_pairing_fix">عد إلى خطوة الإقران وأدخل رمزًا جديدًا من جهاز الألعاب.</string>
+    <string name="hosts_wizard_check_via_psn">تم الإعداد بدون رمز إقران.</string>
+    <string name="hosts_wizard_check_via_pin">تم الإعداد برمز إقران من جهاز الألعاب.</string>
+    <string name="hosts_wizard_check_controller">استخدم يد التحكم</string>
+    <string name="hosts_wizard_check_stream">ابدأ البث</string>
+    <string name="hosts_wizard_check_home">الرئيسية</string>
+</resources>

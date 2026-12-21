@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Sayfa çerçevesi -->
+    <string name="doctor_title">Bağlantı doktoru</string>
+    <string name="doctor_back">Geri</string>
+    <string name="doctor_status_checking">Kontrol ediliyor…</string>
+    <string name="doctor_status_all_good">Her şey yolunda</string>
+    <string name="doctor_status_issue_one">1 sorun</string>
+    <string name="doctor_status_issues">%1$d sorun</string>
+    <string name="doctor_how_to_fix">Nasıl düzeltilir</string>
+    <string name="doctor_copy_report">Raporu kopyala</string>
+    <string name="doctor_share">Paylaş</string>
+    <string name="doctor_run_again">Yeniden çalıştır</string>
+    <string name="doctor_copied">Rapor kopyalandı</string>
+    <string name="doctor_dismiss">Kapat</string>
+    <string name="doctor_share_unavailable">Bu cihazda metin paylaşabilecek bir uygulama yok</string>
+    <string name="doctor_hint_no_console">Önce bir konsol kurun; konsol gerektiren kontroller de o zaman çalışır.</string>
+
+    <!-- Rapor metni (kopyalama ve paylaşma için) -->
+    <string name="doctor_report_console">Konsol</string>
+    <string name="doctor_report_generated">Oluşturulma</string>
+    <string name="doctor_report_fix">Çözüm</string>
+
+    <!-- Ortak -->
+    <string name="doctor_detail_pending">Kontrol ediliyor…</string>
+    <string name="doctor_value_ms">%1$s ms</string>
+    <string name="doctor_value_mb">%1$d MB</string>
+    <string name="doctor_band_unknown">bilinmeyen bant</string>
+
+    <!-- 01 Telefon ağı türü ve bandı -->
+    <string name="doctor_check_network_title">Telefon ağı</string>
+    <string name="doctor_check_network_wifi">Wi-Fi, %1$s</string>
+    <string name="doctor_check_network_ethernet">Kablolu ağ</string>
+    <string name="doctor_check_network_cellular">Mobil veri</string>
+    <string name="doctor_check_network_other">Bağlı, ancak Wi-Fi veya kablolu ağ değil</string>
+    <string name="doctor_check_network_none">Hiçbir ağa bağlı değil</string>
+    <string name="doctor_check_network_fix_band">2.4 GHz kalabalıktır ve kare düşürür. Aynı modemin 5 GHz veya 6 GHz ağına katılın.</string>
+    <string name="doctor_check_network_fix_cellular">Yerel oyun için telefon ile konsolun aynı ağda olması gerekir. Mobil veriyi kapatın ve ev Wi-Fi ağına katılın.</string>
+    <string name="doctor_check_network_fix_none">Önce telefonu ev Wi-Fi ağına bağlayın, sonra kontrolü yeniden çalıştırın.</string>
+    <string name="doctor_check_network_fix_other">Telefon ile konsolun birbirini görebilmesi için ev Wi-Fi ağına katılın.</string>
+
+    <!-- 02 Konsolla aynı alt ağ -->
+    <string name="doctor_check_subnet_title">Konsolla aynı ağ</string>
+    <string name="doctor_check_subnet_pass">Telefon %1$s ile konsol %2$s aynı alt ağda</string>
+    <string name="doctor_check_subnet_fail">Telefon %1$s ile konsol %2$s farklı alt ağlarda</string>
+    <string name="doctor_check_subnet_no_local">Bu telefonun geçerli ağda IPv4 adresi yok</string>
+    <string name="doctor_check_subnet_skipped">Karşılaştırılacak konsol adresi yok</string>
+    <string name="doctor_check_subnet_fix">İki cihaz farklı modemlerin arkasında ya da biri misafir ağında. İkisini de aynı modeme bağlayın, misafir modunu ve erişim noktası yalıtımını kapatın.</string>
+
+    <!-- 03 Konsol durumu -->
+    <string name="doctor_check_console_title">Konsol durumu</string>
+    <string name="doctor_check_console_ready">Bağlanmaya hazır</string>
+    <string name="doctor_check_console_standby">Dinlenme modunda</string>
+    <string name="doctor_check_console_missing">Bu ağda yanıt yok</string>
+    <string name="doctor_check_console_skipped">Henüz kurulmuş bir konsol yok</string>
+    <string name="doctor_check_console_fix_standby">Konsolu Ayarlar → Konsollar altındaki “Uyandır” düğmesiyle uyandırın ya da doğrudan “Akışı başlat” düğmesine dokunun; konsol önce uyandırılır. Ayrıca konsolun bir ağ cihazı tarafından başlatılmasına izin verildiğinden emin olun.</string>
+    <string name="doctor_check_console_fix_missing">Konsolu açın, üzerinde Remote Play\'in etkin olduğunu kontrol edin ve bu telefonla aynı ağda olduğundan emin olun.</string>
+    <string name="doctor_check_remote_play_title">Konsolda Remote Play</string>
+    <string name="doctor_check_remote_play_on">Açık (hesabınıza göre)</string>
+    <string name="doctor_check_remote_play_off">Kapalı (hesabınıza göre)</string>
+    <string name="doctor_check_remote_play_refused">Remote Play kapalı olduğu için konsol son bağlantıyı reddetti</string>
+    <string name="doctor_check_remote_play_unknown">Şu anda bu telefondan kontrol edilemiyor</string>
+    <string name="doctor_check_remote_play_fix">Konsolda Ayarlar → Sistem → Uzaktan bağlantı bölümüne gidip Uzaktan bağlantıyı etkinleştir seçeneğini açın, ardından yeniden bağlanın.</string>
+
+    <!-- 04 Konsol kablolu mu kablosuz mu -->
+
+    <!-- 05 Konsola gidiş-dönüş süresi ve sapma -->
+    <string name="doctor_check_rtt_title">Gidiş-dönüş süresi ve sapma</string>
+    <string name="doctor_check_rtt_detail">Ortalama %1$s ms, sapma %2$s ms, %4$d denemenin %3$d tanesi kayıp</string>
+    <string name="doctor_check_rtt_lost">Konsoldan TCP 9295 üzerinde yanıt yok</string>
+    <string name="doctor_check_rtt_skipped">Yoklanacak konsol adresi yok</string>
+    <string name="doctor_check_rtt_fix_slow">Ev ağında 30 ms üstü neredeyse her zaman zayıf Wi-Fi demektir. Modeme yaklaşın, 5 GHz\'e geçin veya konsolu kabloyla bağlayın.</string>
+    <string name="doctor_check_rtt_fix_lost">Konsolu uyandırın, sonra modemde cihazlar arası trafiği engelleyen bir ayar olmadığını kontrol edin.</string>
+
+    <!-- 06 Bant genişliği kaba tahmini -->
+    <string name="doctor_check_bandwidth_title">Bağlantı hızı tahmini</string>
+    <string name="doctor_check_bandwidth_detail">İndirme %1$s Mbps, yükleme %2$s Mbps (sistemin bildirdiği tahmin)</string>
+    <string name="doctor_check_bandwidth_skipped">Sistem bu ağda bağlantı hızı bildirmiyor</string>
+    <string name="doctor_check_bandwidth_fix">15 Mbps altında görüntü takılır. Akış kalitesini düşürün veya modeme yaklaşın.</string>
+
+    <!-- 07 VPN ve filtreleme uygulamaları -->
+    <string name="doctor_check_vpn_title">VPN ve filtreleme uygulamaları</string>
+    <string name="doctor_check_vpn_pass">Etkin ağda VPN yok</string>
+    <string name="doctor_check_vpn_fail">Etkin ağı bir VPN veya filtreleme uygulaması tutuyor</string>
+    <string name="doctor_check_vpn_tunnel">Bir VPN açık, ancak konsol onun üzerinden yanıt veriyor. Ev ağınızın dışından oynamanın desteklenen yolu budur.</string>
+    <string name="doctor_check_vpn_fix">VPN, özel DNS ve reklam engelleyici uygulamalar yerel trafiği yeniden yönlendirip konsolu gizleyebilir. Evdeyseniz oynarken bunları kapatın. Ev VPN\'i kullanıyorsanız ev ağınızı yönlendirdiğinden emin olun.</string>
+
+    <!-- 08 Bluetooth paraziti -->
+    <string name="doctor_check_bluetooth_title">Bluetooth paraziti</string>
+    <string name="doctor_check_bluetooth_off">Bluetooth kapalı</string>
+    <string name="doctor_check_bluetooth_pad">Bluetooth açık ve bir kumanda bağlı</string>
+    <string name="doctor_check_bluetooth_idle">Bluetooth ve Wi-Fi ikisi de 2.4 GHz üzerinde açık. Aynı bandı paylaşıyorlar, bu da takılmaya yol açabilir.</string>
+    <string name="doctor_check_bluetooth_5ghz">Bluetooth açık, ancak Wi-Fi 2.4 GHz üzerinde değil, yani sorun yok.</string>
+    <string name="doctor_check_bluetooth_fix">Akış takılırsa Wi-Fi\'yi 5 GHz\'e geçirin. Kumanda için USB kabloyu yalnızca Bluetooth\'tan tamamen kaçınmak istiyorsanız kullanın.</string>
+    <string name="doctor_send_report">Bize e-posta gönderin</string>
+    <string name="doctor_feedback_subject">Relaypad bağlantı raporu</string>
+
+    <string name="doctor_port_title">Modem portları</string>
+    <string name="doctor_port_back">Geri</string>
+    <string name="doctor_port_open">Modem port ayarlarını aç</string>
+    <string name="doctor_port_console_section">Konsol</string>
+    <string name="doctor_port_no_console">Henüz eşleştirilmiş konsol yok</string>
+    <string name="doctor_port_generation_5">5. nesil</string>
+    <string name="doctor_port_generation_4">4. nesil</string>
+    <string name="doctor_port_address_label">Konsolun ev ağınızdaki adresi</string>
+    <string name="doctor_port_address_hint">192.168.1.20</string>
+    <string name="doctor_port_address_invalid">Bu henüz yerel bir adrese benzemiyor.</string>
+    <string name="doctor_port_upnp_section">Otomatik (UPnP)</string>
+    <string name="doctor_port_gateway_found">Modeminiz UPnP\'yi kabul ediyor</string>
+    <string name="doctor_port_gateway_missing">Bu ağda UPnP destekli modem yok</string>
+    <string name="doctor_port_gateway_checking">Modeminiz kontrol ediliyor…</string>
+    <string name="doctor_port_wan">Modem, internet adresi olarak %1$s bildiriyor</string>
+    <string name="doctor_port_map">Portları otomatik yönlendir</string>
+    <string name="doctor_port_renew">Port yönlendirmelerini yenile</string>
+    <string name="doctor_port_remove">Port yönlendirmelerini kaldır</string>
+    <string name="doctor_port_mapped">Tüm portlar yönlendirildi.</string>
+    <string name="doctor_port_removed">Port yönlendirmeleri kaldırıldı.</string>
+    <string name="doctor_port_failed">Modem isteği reddetti.</string>
+    <string name="doctor_port_no_gateway">Bu ağda UPnP destekli modem yok, bu yüzden hiçbir şey değiştirilmedi. Aşağıdaki listeyi kullanın.</string>
+    <string name="doctor_port_not_same_lan">Telefonunuz konsolla aynı ağda değil, bu yüzden hiçbir şey değiştirilmedi. Ev Wi-Fi ağınıza bağlanıp yeniden deneyin.</string>
+    <string name="doctor_port_partial">Bazı portlar reddedildi; bunun nedeni genellikle başka bir şeyin onları kullanıyor olmasıdır.</string>
+    <string name="doctor_port_upnp_disabled">Otomatik yönlendirme geçici olarak kullanılamıyor. Portları aşağıdan elle ayarlayın.</string>
+    <string name="doctor_port_permanent_lease">Modeminiz yalnızca kalıcı yönlendirmeleri kabul ediyor. İhtiyacınız kalmadığında buradan kaldırın.</string>
+    <string name="doctor_port_entry_ok">Yönlendirildi</string>
+    <string name="doctor_port_entry_failed">Reddedildi</string>
+    <string name="doctor_port_role_wake">Uyandırma</string>
+    <string name="doctor_port_role_control">Kontrol</string>
+    <string name="doctor_port_role_data">Görüntü ve ses</string>
+    <string name="doctor_port_manual_section">Elle kur</string>
+    <string name="doctor_port_manual_steps">Modemin yönetim sayfasını açın, port yönlendirmeyi bulun ve aşağıdaki her satır için bir kural ekleyin. Her kuralı yukarıdaki konsol adresine yönlendirin ve dış port ile iç port için aynı numarayı kullanın.</string>
+    <string name="doctor_port_copy">Bu ayarları kopyala</string>
+    <string name="doctor_port_router_hint">Yönetim sayfası genellikle şu adreslerden birindedir:</string>
+    <string name="doctor_port_security_note">Portları yönlendirmek konsolu internete açar. Telefonunuzu konsolla aynı ağa koyan bir VPN\'i tercih edin ve artık ihtiyacınız kalmadığında yönlendirmeleri kaldırın.</string>
+    <string name="doctor_check_upnp_title">Modem UPnP</string>
+    <string name="doctor_check_upnp_pass">Modeminiz otomatik port yönlendirmeyi kabul ediyor</string>
+    <string name="doctor_check_upnp_warn">Bu ağda UPnP destekli modem yok</string>
+    <string name="doctor_check_upnp_unknown">Modem kontrol edilemedi</string>
+    <string name="doctor_check_upnp_fix">Otomatik yönlendirme kullanılamıyor; portları Ayarlar → Modem port yönlendirme bölümünden elle ayarlayın. Diğer her şey çalışmaya devam eder.</string>
+    <string name="doctor_check_nat_title">Ağ adresi dönüşümü</string>
+    <string name="doctor_check_nat_pass">Ağınız doğrudan bağlantıya izin veriyor</string>
+    <string name="doctor_check_nat_cgnat">Sağlayıcınız tek adresi birçok eve paylaştırıyor</string>
+    <string name="doctor_check_nat_symmetric">Ağınız her hedef için farklı bir port atıyor</string>
+    <string name="doctor_check_nat_random_ports">Portlar rastgele atanıyor, bu yüzden tahmin edilmeleri gerekiyor</string>
+    <string name="doctor_check_nat_skipped">Bir test sunucusuna ulaşılamadı</string>
+    <string name="doctor_check_nat_fix">Doğrudan bağlantılar burada genellikle başarısız olur. Başka bir ağ deneyin ya da telefonunuzu konsolla aynı ağa koyan bir VPN kullanın.</string>
+    <string name="doctor_check_public_ip_title">Genel IPv4 adresi</string>
+    <string name="doctor_check_public_ip_pass">Bu ağın genel bir IPv4 adresi var</string>
+    <string name="doctor_check_public_ip_fail">Bu ağın genel IPv4 adresi yok</string>
+    <string name="doctor_check_public_ip_skipped">Bir test sunucusuna ulaşılamadı</string>
+    <string name="doctor_check_public_ip_fix">Uzaktan bağlantı için IPv4 gerekir. IPv4 sağlayan bir ağa geçin.</string>
+    <string name="doctor_check_account_title">Hesap</string>
+    <string name="doctor_check_account_ready">Bu telefonda uzaktan bağlantı için kullanılabilen bir hesap var</string>
+    <string name="doctor_check_account_none">Bu telefonda kayıtlı hesap yok</string>
+    <string name="doctor_check_account_none_fix">Kurulum sihirbazından ya da Ayarlar → Hesaplar bölümünden giriş yapın, sonra bu kontrolü yeniden çalıştırın.</string>
+    <string name="doctor_check_account_needs_relogin">Kayıtlı giriş uzaktan bağlantı için kullanılamıyor</string>
+    <string name="doctor_check_account_needs_relogin_fix">Aynı hesapla yeniden giriş yapın. Yerel eşleştirme çalışmaya devam eder, ama uzaktan bağlantı için yeniden giriş gerekir.</string>
+    <string name="doctor_check_device_title">Cihaz kapasitesi</string>
+    <string name="doctor_check_device_ok">%1$s bellek, donanımsal H.264 kod çözme var</string>
+    <string name="doctor_check_device_warn">Bu telefon akışta zorlanabilir: %1$s</string>
+    <string name="doctor_check_device_fix">Ayarlar\'dan görüntüyü 720p / 30 fps yapın. Bu telefonda akış yine çalışır, ama daha yüksek ayarlar takılır ya da kopar.</string>
+    <string name="doctor_check_device_reason_separator">", "</string>
+    <string name="doctor_check_device_reason_ram">4 GB\'den az bellek</string>
+    <string name="doctor_check_device_reason_low_ram">düşük bellekli cihaz modu</string>
+    <string name="doctor_check_device_reason_decoder">donanımsal video kod çözücü yok</string>
+
+    <!-- 外接顯示（13 §5.4）：回答「線插了但 app 沒反應」 -->
+    <string name="doctor_check_external_display_title">Harici ekran</string>
+    <string name="doctor_check_external_display_ready">Bir ekran bağlı, akış sırasında görüntü oraya gönderilebilir</string>
+    <string name="doctor_check_external_display_none">Şu anda bağlı bir harici ekran yok</string>
+    <string name="doctor_check_external_display_fix">Kablo zaten takılıysa telefonunuz USB-C üzerinden video gönderemiyor olabilir. Pek çok orta seviye telefon bunu yapamaz ve denemeden önce anlamanın bir yolu yoktur. Sistem ayarlarından kablosuz ekran yayınlama da çalışır, gecikmesi daha fazla olur.</string>
+
+    <!-- 2026-10 大陸等地區的遠端連線：PSN 連線、VPN 繞過、主機網路三項、分享遠端診斷記錄 -->
+    <string name="doctor_action_open_settings">Ayarları aç</string>
+    <string name="doctor_share_diagnostics">Uzaktan bağlantı kaydını paylaş</string>
+    <string name="doctor_share_diagnostics_subject">Relaypad uzaktan bağlantı kaydı</string>
+
+    <string name="doctor_check_vpn_bypass_ok">Bir VPN açık, ancak uzaktan bağlantı oyun akışını otomatik olarak VPN\'in dışından geçiriyor</string>
+    <string name="doctor_check_vpn_bypass_blocked">Bu VPN ya da proxy uygulaması diğer uygulamaların kendisini atlamasına izin vermiyor, bu yüzden uzaktan oyun akışını engelliyor</string>
+    <string name="doctor_check_vpn_bypass_fix">VPN ya da proxy uygulamanızda Relaypad\'i hariç tutma listesine ekleyin (uygulama bazlı proxy), ardından PSN trafiği yine proxy\'niz üzerinden gitsin diye Ayarlar → PSN bağlantı proxy\'si bölümünü ayarlayın.</string>
+
+    <string name="doctor_check_psn_title">PlayStation Network bağlantısı</string>
+    <string name="doctor_check_psn_pass">Bu telefondan ulaşılabiliyor</string>
+    <string name="doctor_check_psn_pass_proxy">Proxy\'niz üzerinden ulaşılabiliyor</string>
+    <string name="doctor_check_psn_slow">Ulaşılabiliyor ama yavaş; giriş ve uzaktan bağlantılar daha uzun sürecek</string>
+    <string name="doctor_check_psn_fail">Bu telefondan PlayStation Network\'e ulaşılamıyor</string>
+    <string name="doctor_check_psn_fail_proxy">Ayarlar\'daki proxy üzerinden PlayStation Network\'e ulaşılamıyor</string>
+    <string name="doctor_check_psn_skipped">Kontrol zamanında tamamlanamadı</string>
+    <string name="doctor_check_psn_fix">Bulunduğunuz yerde PlayStation Network engelliyse ya da yavaşsa Ayarlar → PSN bağlantı proxy\'si bölümünden ayarlayın. Proxy\'den yalnızca PSN trafiği geçer; oyun akışı yine doğrudan bağlanır.</string>
+    <string name="doctor_check_psn_fix_proxy">Proxy uygulamanızın çalıştığından ve Ayarlar → PSN bağlantı proxy\'si bölümündeki portun uygulamanın kullandığı portla aynı olduğundan emin olun.</string>
+
+    <string name="doctor_section_host_network">Konsolun ev ağı</string>
+    <string name="doctor_section_host_network_hint">Yukarıdaki kontroller telefonunuzun şu an bağlı olduğu ağla ilgili. Bunlar ise konsol tarafındaki ağla ilgili.</string>
+    <string name="doctor_check_host_detail_measured">%1$s (son kontrol: %2$s)</string>
+    <string name="doctor_check_host_unknown">Henüz kontrol edilmedi. Telefonunuz konsolun Wi-Fi ağındayken doktoru bir kez çalıştırın ya da bir kez uzaktan bağlanın.</string>
+
+    <string name="doctor_check_host_public_title">Konsolun genel adresi</string>
+    <string name="doctor_check_host_public_ok">Konsolun ağının kendine ait genel bir IP adresi var</string>
+    <string name="doctor_check_host_public_cgnat">Konsolun sağlayıcısı tek adresi birçok eve paylaştırıyor (CGNAT)</string>
+    <string name="doctor_check_host_public_double_nat">Konsol iki yönlendiricinin arkasında (çift NAT)</string>
+    <string name="doctor_check_host_public_cgnat_fix">Paylaşılan adresle dışarıdan doğrudan bağlantı neredeyse hiç çalışmaz, port yönlendirme de işe yaramaz. Sağlayıcınızdan genel bir IP adresi isteyin ya da telefonunuzu ev ağınıza dahil eden Tailscale gibi bir ev VPN\'i kullanın.</string>
+    <string name="doctor_check_host_public_double_nat_fix">Bu genellikle sağlayıcının modemi ile sizin kendi yönlendiricinizdir. Modemi köprü moduna alın ya da modemde DMZ\'yi açıp yönlendiricinizin adresini girin.</string>
+
+    <string name="doctor_check_host_upnp_title">Konsol modemi UPnP</string>
+    <string name="doctor_check_host_upnp_ok">Evdeki modem otomatik port yönlendirmeyi kabul ediyor</string>
+    <string name="doctor_check_host_upnp_off">Evdeki modemde UPnP kapalı</string>
+    <string name="doctor_check_host_upnp_fix">Ev modeminizin ayarlarından UPnP\'yi açın ya da evdeyken Modem portları sayfasından portları elle yönlendirin.</string>
+
+    <string name="doctor_check_host_nat_title">Konsolun NAT türü</string>
+    <string name="doctor_check_host_nat_ok">Evdeki modem portları sabit tutuyor, bu yüzden doğrudan bağlantılar çalışıyor</string>
+    <string name="doctor_check_host_nat_strict">Evdeki modem portları öngörülemez şekilde seçiyor, bu yüzden doğrudan bağlantılar sık sık başarısız oluyor</string>
+    <string name="doctor_check_host_nat_fix">Ev modeminizde UPnP\'yi açın ya da portları elle yönlendirin. Yukarıdaki adres kontrolü paylaşılan bir adres gösteriyorsa bu işe yaramaz; bunun yerine bir ev VPN\'i kullanın.</string>
+</resources>

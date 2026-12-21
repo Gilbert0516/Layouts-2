@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  批次 F：Pro 付费墙（简体中文）。
+  translatable="false" 的 key 不在此档（PRO 标签、折扣百分比与倒计时格式）。
+  HEVC、HDR、FSR、Android TV 不翻译（04 §5.1）。
+-->
+<resources>
+
+    <!-- 标题区 -->
+    <string name="pro_title">解锁 Pro</string>
+    <string name="pro_subtitle">买一次全部解锁，永久可用。没有订阅，也没有广告。</string>
+    <string name="pro_close">关闭</string>
+
+    <!-- 免费与 Pro 对照表（01 §3） -->
+    <string name="pro_column_free">免费</string>
+    <string name="pro_row_controller">控制器模式全部功能</string>
+    <string name="pro_row_stream_local">本地 720p／30 fps 串流</string>
+    <string name="pro_row_doctor">连接诊断</string>
+    <string name="pro_row_hosts">多台主机、多个账号</string>
+    <string name="pro_row_resolution">1080p 与 60 fps</string>
+    <string name="pro_row_bitrate">手动调码率</string>
+    <string name="pro_row_hevc">HEVC 与 HDR</string>
+    <string name="pro_row_enhance">FSR 锐化与性能叠加层</string>
+    <string name="pro_row_remote">不在家也能连上来玩</string>
+    <string name="pro_row_tv">Android TV</string>
+    <string name="pro_row_pip">画中画</string>
+    <string name="pro_row_external_display">游戏画面上电视，手柄留在手机</string>
+    <string name="pro_row_haptics">USB 触感反馈与自适应扳机</string>
+    <string name="pro_row_soon">后续更新提供</string>
+    <string name="pro_section_roadmap">后续更新（现在购买不会提前解锁）</string>
+
+    <!-- 价格卡：首发期显示首发价与倒计时，之后只显示原价（04 §1.3） -->
+    <string name="pro_discount_label">首发价</string>
+    <string name="pro_discount_countdown">%1$s 后结束</string>
+    <string name="pro_countdown_days">%1$d 天 %2$02d:%3$02d</string>
+    <string name="pro_price_original_label">原价</string>
+
+    <!-- 购买区 -->
+    <string name="pro_buy_now">立即解锁</string>
+    <string name="pro_one_time_note">一次性付费。用同一个 Google 账号登录的设备都能用。</string>
+    <string name="pro_restore">恢复购买</string>
+    <string name="pro_privacy_policy">隐私</string>
+    <string name="pro_pending_note">你的付款还在 Google Play 处理中。付款完成后 Pro 会自动解锁，不用再买一次。</string>
+    <string name="pro_refund_note">退款：购买后 48 小时内，直接在 Google Play 申请。超过 48 小时的话，在购买后 7 天内给我们写信，无条件退款。</string>
+
+    <!-- 已解锁状态 -->
+    <string name="pro_unlocked_title">已解锁 Pro</string>
+    <string name="pro_unlocked_desc">这台设备已经可以使用全部 Pro 功能。</string>
+
+    <!-- 提示条 -->
+    <string name="pro_purchase_success">购买完成，Pro 已解锁。</string>
+    <string name="pro_purchase_failed">购买失败，请稍后再试。</string>
+    <string name="pro_purchase_canceled">已取消购买。</string>
+    <string name="pro_restore_success">已恢复购买，Pro 已解锁。</string>
+    <string name="pro_restore_none">Google Play 当前登录的账号没有购买记录。</string>
+    <string name="pro_price_not_ready">正在连接 Google Play，请稍后再试。</string>
+    <string name="pro_purchase_pending">付款处理中。Google Play 确认后 Pro 会自动解锁。</string>
+    <string name="pro_restore_error">连不上 Google Play。请检查网络连接，并确认 Google Play 已登录账号，然后再试一次。</string>
+    <string name="pro_restore_pending">你的购买还在 Google Play 等待付款完成，付款完成后 Pro 就会解锁。</string>
+
+</resources>

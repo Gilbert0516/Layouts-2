@@ -1,0 +1,550 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  直播助手的畫面字串（docs/28 §4）。英文定稿，19 語等功能做完一次補（docs/28 §15.2）。
+  功能名稱還沒拍板（docs/28 §14 #1）：名稱只寫在 live_feature_name 與 live_capture_mode_name，
+  其他句子需要名稱時用佔位符帶進來，改名只動這兩條。
+  key 前綴避開平台代理的 live_platform_* 與 live_error_*（core-live 的 strings_live_platforms.xml）。
+-->
+<resources>
+    <!-- 名稱（暫定，集中在這兩條） -->
+    <string name="live_feature_name">लाइव जाएँ</string>
+    <string name="live_capture_mode_name">लाइव मोड</string>
+
+    <!-- 通用動作 -->
+    <string name="live_action_go_live">लाइव जाएँ</string>
+    <string name="live_action_start_recording">रिकॉर्डिंग शुरू करें</string>
+    <string name="live_action_next">आगे</string>
+    <string name="live_action_back">वापस</string>
+    <string name="live_action_close">बंद करें</string>
+    <string name="live_action_cancel">रद्द करें</string>
+    <string name="live_action_change">बदलें</string>
+    <string name="live_action_save">सेव करें</string>
+    <string name="live_action_delete">हटाएँ</string>
+    <string name="live_action_open">खोलें</string>
+    <string name="live_action_share">शेयर करें</string>
+    <string name="live_action_paste">पेस्ट करें</string>
+    <string name="live_action_use_it">इस्तेमाल करें</string>
+    <string name="live_action_no_thanks">नहीं, धन्यवाद</string>
+    <string name="live_action_see_pro">Pro देखें</string>
+    <string name="live_action_open_settings">सेटिंग्स खोलें</string>
+    <string name="live_step_back_cd">पिछला चरण</string>
+    <string name="live_state_on">चालू</string>
+    <string name="live_state_off">बंद</string>
+
+    <!-- 第 0 步：怎麼玩 -->
+    <string name="live_mode_title">आप कहाँ खेलेंगे?</string>
+    <!-- 兩個選項都會開播，只差在人在哪裡玩；「直播模式」這個名字容易讓人以為另一個不是直播 -->
+    <string name="live_mode_body">दोनों में आप लाइव जाएँगे। जहाँ खेलेंगे उस पर टैप करें; बाद में बदल सकते हैं।</string>
+    <string name="live_mode_phone_title">इसी फ़ोन पर</string>
+    <string name="live_mode_phone_body">हमेशा की तरह फ़ोन पर खेलें। लाइव साथ-साथ चलता है, और लाइव पैनल स्क्रीन के किनारे से खिसककर आता है।</string>
+    <string name="live_mode_tv_title">TV पर</string>
+    <string name="live_mode_tv_body">TV देखते हुए इस फ़ोन से जुड़े कंट्रोलर से खेलें। फ़ोन उसके पास रखा रहता है और कैप्चर कार्ड की तरह सिर्फ़ लाइव चलाता है।</string>
+
+    <!-- 第 1 步：選平台 -->
+    <string name="live_pick_title">आप कहाँ लाइव जाना चाहते हैं?</string>
+    <string name="live_pick_saved">सेव किए गए</string>
+    <string name="live_pick_group_one_click">लोकप्रिय</string>
+    <string name="live_pick_group_template">और प्लेटफ़ॉर्म</string>
+    <string name="live_pick_group_relay">मल्टीस्ट्रीम सेवाएँ</string>
+    <string name="live_pick_group_custom">कुछ और</string>
+    <string name="live_pick_requirement_tag">शर्तें</string>
+    <!-- 一鍵登入的平台格子上的小標：不用貼金鑰 -->
+    <string name="live_pick_one_tap_tag">बस साइन इन करें</string>
+    <string name="live_pick_requirement_cd">%1$s, अकाउंट से जुड़ी शर्तें हैं</string>
+    <string name="live_pick_record_only_title">सिर्फ़ रिकॉर्ड करें, लाइव नहीं</string>
+    <string name="live_pick_record_only_body">इस फ़ोन पर एक वीडियो सेव करता है।</string>
+    <string name="live_pick_saved_edit">बदलें</string>
+    <string name="live_pick_loading">प्लेटफ़ॉर्म लोड हो रहे हैं…</string>
+    <string name="live_pick_configured_tag">सेट है</string>
+    <string name="live_pick_missing_note">आपका प्लेटफ़ॉर्म नहीं मिल रहा? Douyin और Kuaishou पर्सनल अकाउंट को स्ट्रीम की नहीं देते, इसलिए कोई भी थर्ड-पार्टी ऐप वहाँ स्ट्रीम नहीं कर सकता। कोई भी दूसरा प्लेटफ़ॉर्म जो आपको RTMP सर्वर और की देता है, “कस्टम सर्वर” से चल जाएगा।</string>
+    <!-- 目錄裡 custom 那一格的名稱（目錄的 name 是英文寫死的，這格要翻） -->
+    <string name="live_custom_platform_name">कस्टम सर्वर</string>
+
+    <!-- 第 2 步：位址與金鑰 -->
+    <string name="live_key_title">%1$s जोड़ें</string>
+    <string name="live_key_requirement_label">लाइव जाने से पहले जान लें</string>
+    <string name="live_key_guide_label">स्ट्रीम की कहाँ मिलेगी</string>
+    <string name="live_key_guide_show">चरण दिखाएँ</string>
+    <string name="live_key_guide_hide">चरण छिपाएँ</string>
+    <string name="live_key_open_page">%1$s का पेज खोलें</string>
+    <string name="live_key_url_label">सर्वर URL</string>
+    <string name="live_key_url_hint">rtmp://…</string>
+    <string name="live_key_url_fixed">आपके लिए भर दिया गया है। इसे तभी बदलें जब प्लेटफ़ॉर्म ने कोई दूसरा दिया हो।</string>
+    <string name="live_key_key_label">स्ट्रीम की</string>
+    <string name="live_key_key_hint">अपनी स्ट्रीम की पेस्ट करें</string>
+    <string name="live_key_key_saved_hint">सेव है। इसे रखने के लिए ख़ाली छोड़ दें।</string>
+    <string name="live_key_show_cd">स्ट्रीम की दिखाएँ</string>
+    <string name="live_key_hide_cd">स्ट्रीम की छिपाएँ</string>
+    <string name="live_key_clipboard_offer">आपके क्लिपबोर्ड में स्ट्रीम पता या की जैसा कुछ है। इसे इस्तेमाल करें?</string>
+    <string name="live_key_paste_none">क्लिपबोर्ड में स्ट्रीम पते या की जैसा कुछ नहीं है।</string>
+    <string name="live_key_private">की इसी फ़ोन पर एन्क्रिप्ट होकर रहती है। जिसके पास यह हो, वह आपके चैनल पर लाइव जा सकता है, इसलिए इसे किसी से शेयर न करें।</string>
+    <string name="live_key_err_url_empty">सर्वर URL डालें।</string>
+    <string name="live_key_err_url_not_rtmp">यह rtmp:// या rtmps:// से शुरू होना चाहिए।</string>
+    <string name="live_key_err_url_needs_rtmps">%1$s सिर्फ़ rtmps:// से शुरू होने वाले पते लेता है।</string>
+    <string name="live_key_err_url_spaces">पते से स्पेस हटाएँ।</string>
+    <string name="live_key_err_key">स्ट्रीम की पेस्ट करें। इसमें स्पेस नहीं हो सकते।</string>
+    <string name="live_key_save_failed">सेव नहीं हो सका। फिर से कोशिश करें।</string>
+    <!-- 每場換金鑰的平台（TikTok、Instagram、B站、斗鱼） -->
+    <string name="live_key_fresh_note">%1$s हर बार लाइव जाने पर नई स्ट्रीम की देता है। इस लाइव की की पेस्ट करें।</string>
+    <string name="live_key_add_another">इसके बजाय दूसरा अकाउंट जोड़ें</string>
+
+    <string name="live_key_note_label_account">अकाउंट</string>
+    <string name="live_key_note_label_access">की कहाँ मिलेगी</string>
+    <string name="live_key_note_label_life">की कब तक चलेगी</string>
+    <string name="live_key_note_label_cap">क्वालिटी लिमिट</string>
+    <string name="live_key_note_access_app">यह %1$s ऐप में मिल जाएगी।</string>
+    <string name="live_key_note_access_browser">इसे पाने के लिए पेज ब्राउज़र में खोलें। फ़ोन पर ठीक न दिखे तो डेस्कटॉप साइट पर स्विच करें।</string>
+    <string name="live_key_note_access_computer">की वाला पेज कंप्यूटर के लिए बना है। कंप्यूटर पर की लें, फिर नीचे “QR स्कैन करें” से यहाँ लाएँ।</string>
+    <string name="live_key_note_access_computer_paste">की वाला पेज कंप्यूटर के लिए बना है। कंप्यूटर पर की लें, फिर इसे इस फ़ोन पर भेजकर यहाँ पेस्ट करें।</string>
+    <string name="live_key_note_life_long">की बदलती नहीं है। एक बार सेव कर लें, फिर दोबारा पेस्ट करने की ज़रूरत नहीं।</string>
+    <string name="live_key_note_life_each">हर बार लाइव जाने पर नई की चाहिए।</string>
+    <string name="live_key_note_life_opt_in">डिफ़ॉल्ट रूप से यह हर लाइव पर बदलती है। %1$s में स्थायी की चालू करें, तो हर बार पेस्ट नहीं करना पड़ेगा।</string>
+    <string name="live_key_note_life_opt_in_saved">जब तक आप स्थायी की चालू नहीं करते, %1$s हर लाइव पर नई की देता है। इसे चालू करें ताकि यहाँ सेव की गई की काम करती रहे।</string>
+    <plurals name="live_key_note_life_window_minutes">
+        <item quantity="one">हर बार लाइव जाने पर नई की चाहिए, और की मिलने के बाद शुरू करने के लिए आपके पास %1$d मिनट है।</item>
+        <item quantity="other">हर बार लाइव जाने पर नई की चाहिए, और की मिलने के बाद शुरू करने के लिए आपके पास %1$d मिनट हैं।</item>
+    </plurals>
+    <plurals name="live_key_note_life_window_hours">
+        <item quantity="one">हर बार लाइव जाने पर नई की चाहिए, और की मिलने के बाद शुरू करने के लिए आपके पास %1$d घंटा है।</item>
+        <item quantity="other">हर बार लाइव जाने पर नई की चाहिए, और की मिलने के बाद शुरू करने के लिए आपके पास %1$d घंटे हैं।</item>
+    </plurals>
+    <string name="live_key_note_cap">%1$s, %2$d kbps तक</string>
+    <plurals name="live_key_go_live_within_minutes">
+        <item quantity="one">%1$d मिनट के अंदर लाइव जाएँ, वरना यह की काम करना बंद कर देगी।</item>
+        <item quantity="other">%1$d मिनट के अंदर लाइव जाएँ, वरना यह की काम करना बंद कर देगी।</item>
+    </plurals>
+    <plurals name="live_key_go_live_within_hours">
+        <item quantity="one">%1$d घंटे के अंदर लाइव जाएँ, वरना यह की काम करना बंद कर देगी।</item>
+        <item quantity="other">%1$d घंटे के अंदर लाइव जाएँ, वरना यह की काम करना बंद कर देगी।</item>
+    </plurals>
+
+    <string name="live_key_scan">QR स्कैन करें</string>
+    <string name="live_key_computer_scan_note">कंप्यूटर पर dapplebyte.com/key खोलें और वहाँ सर्वर और की पेस्ट करें, फिर स्क्रीन पर दिखे QR को यहाँ “QR स्कैन करें” से स्कैन करें। की सिर्फ़ आपके कंप्यूटर के ब्राउज़र में QR बनाने के लिए इस्तेमाल होती है। इसे कभी अपलोड नहीं किया जाता।</string>
+    <string name="live_key_scan_unavailable">स्कैनर अभी तैयार नहीं है। थोड़ी देर में फिर कोशिश करें, या सीधे पेस्ट कर दें।</string>
+    <string name="live_key_scan_unrecognized">यह QR कोड कोई स्ट्रीम पता या की नहीं है।</string>
+
+    <!-- 第 3 步：開播前檢查 -->
+    <string name="live_check_title">लाइव जाने के लिए तैयार</string>
+    <string name="live_check_title_record">रिकॉर्ड करने के लिए तैयार</string>
+    <string name="live_check_running">आपका कनेक्शन जाँचा जा रहा है…</string>
+    <string name="live_check_destination">%1$s पर लाइव</string>
+    <string name="live_check_record_only">सिर्फ़ इसी फ़ोन पर रिकॉर्डिंग</string>
+    <string name="live_check_uplink">अपलोड स्पीड: लगभग %1$s Mbps</string>
+    <string name="live_check_uplink_unknown">अपलोड स्पीड नहीं मापी जा सकी। लाइव के दौरान हम ख़ुद एडजस्ट करेंगे।</string>
+    <string name="live_check_quality_label">क्वालिटी</string>
+    <string name="live_check_quality_recommended">आपके कनेक्शन के लिए सुझाई गई: %1$s</string>
+    <string name="live_check_quality_use_recommended">सुझाई गई इस्तेमाल करें</string>
+    <string name="live_check_orientation_label">आकार</string>
+    <string name="live_check_landscape">लैंडस्केप</string>
+    <string name="live_check_portrait">पोर्ट्रेट 9:16</string>
+    <string name="live_scene_settings_label">स्ट्रीम का लुक</string>
+    <string name="live_scene_settings_hint">लेआउट, कैमरा और वॉटरमार्क। लाइव के दौरान भी आप इन्हें “सीन” टैब से बदल सकते हैं।</string>
+    <string name="live_scene_settings_open">एडजस्ट करें</string>
+    <string name="live_scene_settings_close">हो गया</string>
+    <string name="live_scene_orientation_hint">लैंडस्केप और पोर्ट्रेट स्ट्रीम में कैमरा की जगह अलग-अलग सेव रहती है। जिसे एडजस्ट करना है, वह चुनें।</string>
+    <string name="live_check_record_title">इस फ़ोन पर वीडियो भी सेव करें</string>
+    <string name="live_check_record_subtitle">Movies फ़ोल्डर में जाता है।</string>
+    <string name="live_check_warnings_label">ध्यान दें</string>
+    <string name="live_check_capture_on">%1$s चालू है: फ़ोन लाइव का कंट्रोल रूम बन जाता है। TV पर खेलें।</string>
+    <string name="live_check_probe_label">कनेक्शन टेस्ट</string>
+    <string name="live_check_probe_running">कनेक्शन टेस्ट हो रहा है…</string>
+    <string name="live_check_probe_reachable">सर्वर से कनेक्ट हो गया</string>
+    <string name="live_check_probe_reachable_note">की सिर्फ़ लाइव जाने पर ही जाँची जा सकती है।</string>
+    <string name="live_check_probe_key_ok">सर्वर से कनेक्ट हो गया, की ठीक है</string>
+    <string name="live_check_probe_failed">सर्वर से कनेक्ट नहीं हो सका।</string>
+    <string name="live_check_probe_fix">ठीक करें</string>
+    <string name="live_check_probe_retry">फिर टेस्ट करें</string>
+    <string name="live_check_probe_named">%1$s: %2$s</string>
+    <string name="live_warn_not_charging">चार्जर लगाएँ। लाइव से बैटरी तेज़ी से ख़त्म होती है।</string>
+    <string name="live_warn_on_cellular">आप मोबाइल डेटा पर हैं। लाइव में बहुत अपलोड होता है, इसलिए Wi-Fi बेहतर है।</string>
+    <string name="live_warn_already_hot">फ़ोन पहले से गर्म है। कवर हटा दें या उसे खुली जगह रखें; ज़्यादा गर्म होने पर हम क्वालिटी घटा देंगे।</string>
+    <string name="live_warn_low_battery">बैटरी कम है। शुरू करने से पहले चार्जर लगाएँ।</string>
+    <string name="live_warn_uplink_too_low">इस क्वालिटी के लिए आपकी अपलोड स्पीड धीमी है। कम क्वालिटी चुनें, या राउटर के पास जाएँ।</string>
+    <string name="live_warn_remote">आप इंटरनेट के ज़रिए कंसोल से जुड़े हैं। तस्वीर और देरी घर की तुलना में ख़राब रहेगी।</string>
+
+    <!-- 第 1 步：從第 3 步「再加一個平台」走進來時的標題 -->
+    <string name="live_pick_title_second">दूसरा प्लेटफ़ॉर्म जोड़ें</string>
+    <string name="live_pick_title_dual_vertical">वर्टिकल वर्शन कहाँ जाए?</string>
+    <string name="live_pick_title_dual_landscape">लैंडस्केप वर्शन कहाँ जाए?</string>
+    <!-- 一鍵目的地的帳號被登出了 -->
+    <string name="live_pick_saved_signin_needed">फिर से साइन इन करें</string>
+
+    <!-- 第 2 步：一鍵登入（docs/28 §6.2）；%1$s 是平台名 -->
+    <string name="live_login_body">कोई स्ट्रीम की कॉपी नहीं करनी। एक बार साइन इन करें, बाकी हम सेट कर देंगे।</string>
+    <string name="live_login_with">%1$s से साइन इन करें</string>
+    <string name="live_login_continue_as">%1$s के रूप में जारी रखें</string>
+    <string name="live_login_other_account">दूसरा अकाउंट इस्तेमाल करें</string>
+    <string name="live_login_use_key">इसके बजाय स्ट्रीम की इस्तेमाल करें</string>
+    <string name="live_login_use_login">इसके बजाय %1$s से साइन इन करें</string>
+    <string name="live_login_starting">%1$s खुल रहा है…</string>
+    <string name="live_login_signing_in">साइन इन हो रहा है…</string>
+    <string name="live_login_code_title">%1$s पर मंज़ूरी दें</string>
+    <!-- %2$s 是不含 https:// 的網址，例如 twitch.tv/activate -->
+    <string name="live_login_code_body">हमने आपके लिए %1$s खोल दिया है। देखें कि वहाँ यही कोड दिख रहा है, फिर Authorize पर टैप करें। किसी दूसरे डिवाइस पर हैं? %2$s पर जाएँ और कोड डालें।</string>
+    <!-- 讀給 TalkBack：碼一個字一個字念，%1$s 是用空格隔開的碼 -->
+    <string name="live_login_code_cd">साइन इन कोड: %1$s</string>
+    <string name="live_login_copy_code">कोड कॉपी करें</string>
+    <string name="live_login_code_copied">कॉपी हो गया</string>
+    <string name="live_login_open_page">%1$s खोलें</string>
+    <!-- %1$s 是剩餘時間，例如 9:52 -->
+    <string name="live_login_expires">कोड %1$s में ख़त्म हो जाएगा</string>
+    <string name="live_login_browser_waiting">%1$s में साइन इन पूरा करें, फिर यहाँ लौटें।</string>
+    <string name="live_login_browser_reopen">साइन इन फिर से खोलें</string>
+    <string name="live_login_cancelled">साइन इन रद्द हो गया या कोड ख़त्म हो गया। फिर से कोशिश करें।</string>
+    <string name="live_login_failed">साइन इन नहीं हो सका। अपना इंटरनेट कनेक्शन जाँचें और फिर से कोशिश करें।</string>
+    <string name="live_login_unavailable">साइन इन अभी उपलब्ध नहीं है। इसके बजाय स्ट्रीम की इस्तेमाल करें।</string>
+    <string name="live_login_not_eligible_title">यह अकाउंट अभी लाइव नहीं जा सकता</string>
+    <string name="live_login_not_eligible_generic">%1$s इस अकाउंट को अभी लाइव जाने नहीं दे रहा। %1$s पर अपनी अकाउंट सेटिंग्स जाँचें, फिर से साइन इन करें।</string>
+    <string name="live_login_try_again">फिर से साइन इन करें</string>
+    <string name="live_login_relogin_note">आप %1$s से साइन आउट हो गए हैं। वहाँ लाइव जारी रखने के लिए फिर से साइन इन करें।</string>
+
+    <!-- 第 3 步：標題與分類（只對一鍵平台） -->
+    <string name="live_broadcast_section">टाइटल और कैटेगरी</string>
+    <string name="live_broadcast_loading">मौजूदा टाइटल लोड हो रहा है…</string>
+    <string name="live_category_label">कैटेगरी</string>
+    <string name="live_category_hint">कोई गेम खोजें</string>
+    <!-- %1$s 是平台上現在的分類（遊戲名） -->
+    <string name="live_category_current">कैटेगरी: %1$s</string>
+    <string name="live_category_undo">पहले जैसा करें</string>
+    <string name="live_category_searching">खोजा जा रहा है…</string>
+    <string name="live_category_none">कुछ नहीं मिला। छोटा नाम आज़माएँ।</string>
+    <string name="live_broadcast_update">अपडेट करें</string>
+    <string name="live_broadcast_updated">अपडेट हो गया</string>
+    <string name="live_broadcast_update_failed">अपडेट नहीं हो सका। थोड़ी देर में फिर से कोशिश करें।</string>
+    <string name="live_broadcast_failed">लाइव का टाइटल अपडेट नहीं हो सका। आप अब भी लाइव हैं; इसे “स्टेटस” टैब से बदलें।</string>
+    <!-- 開播鍵按下後、正在存金鑰與送標題 -->
+    <string name="live_check_going_live">तैयारी हो रही है…</string>
+
+    <!-- 第 3 步：同播與雙格式（Pro） -->
+    <string name="live_extra_section">इस पर भी लाइव</string>
+    <string name="live_extra_locked">दूसरे प्लेटफ़ॉर्म पर भी लाइव</string>
+    <string name="live_extra_hint">वही तस्वीर एक साथ दो प्लेटफ़ॉर्म पर जाती है।</string>
+    <string name="live_extra_setup_new">दूसरा प्लेटफ़ॉर्म सेट करें</string>
+    <!-- %1$s 是目的地名稱 -->
+    <string name="live_dual_vertical_to">%1$s पर वर्टिकल वर्शन भी भेजें</string>
+    <string name="live_dual_landscape_to">%1$s पर लैंडस्केप वर्शन भी भेजें</string>
+    <string name="live_dual_locked_vertical">वर्टिकल वर्शन भी भेजें</string>
+    <string name="live_dual_locked_landscape">लैंडस्केप वर्शन भी भेजें</string>
+    <string name="live_dual_setup_vertical">वर्टिकल वर्शन के लिए प्लेटफ़ॉर्म सेट करें</string>
+    <string name="live_dual_setup_landscape">लैंडस्केप वर्शन के लिए प्लेटफ़ॉर्म सेट करें</string>
+    <string name="live_dual_hint">इसमें दूसरी तस्वीर भी एन्कोड होती है, इसलिए फ़ोन पर ज़्यादा ज़ोर पड़ता है और वह ज़्यादा गर्म होता है।</string>
+    <string name="live_kick_simulcast_note">Kick पार्टनर ध्यान दें: एक साथ दूसरे प्लेटफ़ॉर्म पर लाइव जाने से Kick पर आपका रेवेन्यू शेयर घट सकता है। पहले Kick के नियम देख लें।</string>
+    <plurals name="live_warn_uplink_multi">
+        <item quantity="one">इस क्वालिटी पर %1$d लाइव स्ट्रीम के लिए आपकी अपलोड स्पीड शायद काफ़ी न हो। एक प्लेटफ़ॉर्म हटाएँ या कम क्वालिटी चुनें।</item>
+        <item quantity="other">एक साथ %1$d लाइव स्ट्रीम के लिए आपकी अपलोड स्पीड शायद काफ़ी न हो। एक प्लेटफ़ॉर्म हटाएँ या कम क्वालिटी चुनें।</item>
+    </plurals>
+
+    <!-- 第 3 步：進階 -->
+    <string name="live_advanced_label">एडवांस्ड</string>
+    <string name="live_advanced_show">दिखाएँ</string>
+    <string name="live_bitrate_manual">बिटरेट ख़ुद सेट करें</string>
+    <string name="live_bitrate_label">बिटरेट (kbps)</string>
+    <!-- %1$s 平台名、%2$d 上限 -->
+    <string name="live_bitrate_limit">%1$s ज़्यादा से ज़्यादा %2$d kbps लेता है।</string>
+    <string name="live_bitrate_limit_generic">ज़्यादा से ज़्यादा %1$d kbps।</string>
+    <string name="live_bitrate_err">%1$d से %2$d तक की संख्या डालें।</string>
+
+    <!-- 首頁 -->
+    <string name="live_home_confirm_title">फिर से लाइव जाएँ?</string>
+    <string name="live_home_confirm_body">पिछली बार जैसा: %1$s।</string>
+    <string name="live_home_title_label">लाइव का टाइटल</string>
+    <string name="live_home_title_hint">मौजूदा टाइटल रखने के लिए ख़ाली छोड़ें</string>
+    <string name="live_list_separator">", "</string>
+    <string name="live_home_fresh_key_label">%1$s की स्ट्रीम की</string>
+    <string name="live_home_fresh_key_note">ये प्लेटफ़ॉर्म हर लाइव पर की बदल देते हैं। लाइव जाने के लिए इस बार की की पेस्ट करें।</string>
+    <string name="live_home_server_current">सर्वर: %1$s</string>
+    <string name="live_home_server_changed">सर्वर बदलकर %1$s किया गया</string>
+    <string name="live_home_server_invalid">यह सर्वर पता इस प्लेटफ़ॉर्म के लिए काम नहीं करता। प्लेटफ़ॉर्म से मिला पता पेस्ट करें।</string>
+    <string name="live_home_card_title">अपना कंसोल लाइव स्ट्रीम करें</string>
+    <string name="live_home_card_body">अपना गेमप्ले Twitch, YouTube, Kick वगैरह पर भेजें। न PC चाहिए, न कैप्चर कार्ड।</string>
+    <string name="live_home_card_last">पिछली बार: %1$s</string>
+    <string name="live_home_card_host">कंसोल: %1$s</string>
+    <!-- 還沒有主機時從首頁進開播精靈，最後一步改成去設定主機（docs/38 B5） -->
+    <string name="live_setup_no_host_note">आपका प्लेटफ़ॉर्म और स्ट्रीम की सेव हो गई है। अब अपना PS5 या PS4 सेट करें, फिर होम स्क्रीन पर “लाइव जाएँ” पर टैप करें।</string>
+    <string name="live_setup_no_host_action">कंसोल सेट करें</string>
+
+    <!-- 目的地管理 -->
+    <string name="live_dest_title">डेस्टिनेशन</string>
+    <string name="live_dest_empty_title">अभी कोई डेस्टिनेशन नहीं</string>
+    <string name="live_dest_empty_body">नीचे से एक जोड़ें, या अगली बार लाइव जाते समय सेट करें।</string>
+    <string name="live_dest_add">डेस्टिनेशन जोड़ें</string>
+    <string name="live_dest_add_title">नया डेस्टिनेशन</string>
+    <string name="live_dest_key_saved">की सेव है</string>
+    <string name="live_dest_key_missing">की नहीं है</string>
+    <string name="live_dest_rename">नाम बदलें</string>
+    <string name="live_dest_change_key">की बदलें</string>
+    <string name="live_dest_rename_title">नाम बदलें</string>
+    <string name="live_dest_name_label">नाम</string>
+    <string name="live_dest_key_title">%1$s के लिए नई स्ट्रीम की</string>
+    <string name="live_dest_delete_title">%1$s हटाएँ?</string>
+    <string name="live_dest_delete_body">सेव की गई स्ट्रीम की भी इस फ़ोन से हट जाएगी।</string>
+    <string name="live_dest_subtitle">%1$s · %2$s</string>
+    <string name="live_dest_accounts_section">साइन इन किए गए अकाउंट</string>
+    <string name="live_dest_section">डेस्टिनेशन</string>
+    <!-- %1$s 是平台名 -->
+    <string name="live_dest_account_subtitle">%1$s अकाउंट</string>
+    <string name="live_dest_sign_out">साइन आउट करें</string>
+    <string name="live_dest_sign_out_title">%1$s से साइन आउट करें?</string>
+    <string name="live_dest_sign_out_body">इसका सेव किया गया डेस्टिनेशन भी इस फ़ोन से हट जाएगा। लाइव जाते समय आप कभी भी फिर से साइन इन कर सकते हैं।</string>
+    <string name="live_dest_signed_in">साइन इन है</string>
+    <string name="live_dest_signed_out">साइन आउट हो गया। लाइव जाते समय फिर से साइन इन करें।</string>
+
+    <!-- 膠囊 -->
+    <string name="live_capsule_starting">शुरू हो रहा है…</string>
+    <string name="live_capsule_cd">%1$s से लाइव। लाइव पैनल खोलें।</string>
+    <string name="live_capsule_starting_cd">लाइव शुरू हो रहा है। लाइव पैनल खोलें।</string>
+    <string name="live_capsule_weak">कमज़ोर</string>
+    <string name="live_capsule_down">बंद</string>
+    <plurals name="live_viewers_cd">
+        <item quantity="one">%1$d दर्शक</item>
+        <item quantity="other">%1$d दर्शक</item>
+    </plurals>
+
+    <!-- 面板 -->
+    <string name="live_panel_close_cd">लाइव पैनल बंद करें</string>
+    <plurals name="live_panel_trial">
+        <item quantity="one">Pro ट्रायल: %1$d लाइव बाकी</item>
+        <item quantity="other">Pro ट्रायल: %1$d लाइव बाकी</item>
+    </plurals>
+    <string name="live_panel_starting_title">तैयारी हो रही है…</string>
+    <string name="live_panel_starting_body">गेम की तस्वीर आते ही लाइव शुरू हो जाएगा।</string>
+    <string name="live_panel_ending">लाइव ख़त्म हो रहा है…</string>
+    <string name="live_quick_mic">माइक</string>
+    <string name="live_quick_camera">कैमरा</string>
+    <string name="live_quick_privacy">छिपाएँ</string>
+    <string name="live_quick_brb">BRB</string>
+    <string name="live_quick_end">ख़त्म</string>
+    <!-- 精彩回放：存最近 30 秒 -->
+    <string name="live_quick_clip">क्लिप</string>
+    <string name="live_clip_saving">पिछले 30 सेकंड सेव हो रहे हैं…</string>
+    <string name="live_clip_saved">क्लिप सेव हो गई</string>
+    <string name="live_clip_saved_folder">क्लिप Movies फ़ोल्डर में सेव हो गई।</string>
+    <string name="live_clip_failed">क्लिप सेव नहीं हो सकी। इंस्टेंट रीप्ले के लिए पहले कुछ सेकंड का लाइव चाहिए।</string>
+    <string name="live_end_confirm_title">लाइव ख़त्म करें?</string>
+    <string name="live_end_confirm_body">दर्शकों को लाइव ख़त्म होता दिखेगा।</string>
+    <string name="live_end_confirm_body_recording">दर्शकों को लाइव ख़त्म होता दिखेगा। आपकी रिकॉर्डिंग बनी रहेगी।</string>
+    <string name="live_end_confirm_action">लाइव ख़त्म करें</string>
+    <string name="live_tab_status">स्टेटस</string>
+    <string name="live_tab_scene">सीन</string>
+    <string name="live_tab_audio">ऑडियो</string>
+    <string name="live_tab_chat">चैट</string>
+
+    <!-- 狀態分頁 -->
+    <string name="live_verdict_smooth">सब ठीक है। लाइव आराम से चल रहा है।</string>
+    <string name="live_verdict_connecting">प्लेटफ़ॉर्म से जुड़ रहा है…</string>
+    <string name="live_verdict_reconnecting">कनेक्शन टूट गया। अभी दोबारा जुड़ रहा है; रिकॉर्डिंग चलती रहेगी।</string>
+    <string name="live_verdict_some_failed">एक डेस्टिनेशन विफल हुआ। दूसरा अब भी लाइव है।</string>
+    <string name="live_verdict_only_recording">लाइव रुक गया, लेकिन रिकॉर्डिंग अब भी चल रही है।</string>
+    <string name="live_verdict_host_away">कंसोल से संपर्क टूट गया। दोबारा जुड़ने तक दर्शकों को “बस अभी लौटते हैं” कार्ड दिखेगा।</string>
+    <string name="live_verdict_network_bitrate">अपलोड में दिक़्क़त है, इसलिए हमने बिटरेट घटा दिया।</string>
+    <string name="live_verdict_network_fps">अपलोड में अब भी दिक़्क़त है, इसलिए हमने फ़्रेम रेट आधा कर दिया।</string>
+    <string name="live_verdict_thermal_fps">फ़ोन गर्म है, इसलिए हमने फ़्रेम रेट आधा कर दिया।</string>
+    <string name="live_verdict_thermal_camera_slow">फ़ोन गर्म है, इसलिए कैमरा 15 fps पर चल रहा है।</string>
+    <string name="live_verdict_thermal_camera_off">फ़ोन गर्म है, इसलिए हमने कैमरा बंद कर दिया।</string>
+    <string name="live_verdict_thermal_second_off">फ़ोन गर्म है, इसलिए हमने दूसरा लेआउट बंद कर दिया।</string>
+    <string name="live_verdict_overheated">फ़ोन बहुत गर्म है। जल्दी ख़त्म करने के बारे में सोचें, या उसे कवर से निकाल दें।</string>
+    <string name="live_verdict_quality_lowered">लाइव को स्थिर रखने के लिए हमने कम क्वालिटी चुनी।</string>
+    <string name="live_verdict_encoder_behind">फ़ोन साथ नहीं दे पा रहा, इसलिए हमने लोड घटा दिया।</string>
+    <string name="live_status_not_live">आप अभी लाइव नहीं हैं। यहाँ के बदलाव शुरू करते ही लागू होंगे।</string>
+    <string name="live_status_outputs">डेस्टिनेशन</string>
+    <string name="live_status_recording">इस फ़ोन पर रिकॉर्डिंग</string>
+    <!-- 雙格式那一路；%1$s 是目的地名稱 -->
+    <string name="live_status_output_vertical">%1$s (वर्टिकल)</string>
+    <string name="live_status_output_landscape">%1$s (लैंडस्केप)</string>
+    <string name="live_settings_section">सेटिंग्स</string>
+    <string name="live_replay_toggle">इंस्टेंट रीप्ले</string>
+    <string name="live_replay_subtitle">पिछले 30 सेकंड रखता है, ताकि आप क्लिप सेव कर सकें।</string>
+    <!-- 熄屏繼續直播（docs/28 L9）；%1$s 是 live_console_saver（省電黑屏）的名稱 -->
+    <string name="live_background_toggle">स्क्रीन बंद होने पर भी लाइव जारी रखें</string>
+    <string name="live_background_subtitle">स्क्रीन बंद होने पर फ़ोन से जुड़ा कंट्रोलर काम करना बंद कर देता है। बैटरी बचाते हुए खेलते रहने के लिए इसके बजाय “%1$s” इस्तेमाल करें।</string>
+    <string name="live_background_notify">स्क्रीन बंद होने पर लाइव का समय और ख़त्म करने का बटन देखने के लिए नोटिफ़िकेशन की अनुमति दें।</string>
+    <string name="live_background_allow">अनुमति दें</string>
+    <string name="live_stat_bitrate">बिटरेट</string>
+    <string name="live_stat_fps">फ़्रेम रेट</string>
+    <string name="live_stat_dropped">ड्रॉप हुए</string>
+    <string name="live_stat_queue">कतार</string>
+    <string name="live_stat_temp">तापमान</string>
+    <string name="live_stat_quality">क्वालिटी</string>
+    <string name="live_thermal_normal">सामान्य</string>
+    <string name="live_thermal_warm">गुनगुना</string>
+    <string name="live_thermal_hot">गर्म</string>
+    <string name="live_thermal_critical">बहुत गर्म</string>
+    <string name="live_phase_idle">इंतज़ार</string>
+    <string name="live_phase_connecting">जुड़ रहा है</string>
+    <string name="live_phase_publishing">लाइव</string>
+    <string name="live_phase_reconnecting">दोबारा जुड़ रहा है (%1$d)</string>
+    <string name="live_phase_failed">विफल</string>
+    <string name="live_phase_closed">रुका हुआ</string>
+    <string name="live_err_bad_url">सर्वर का पता सही नहीं है।</string>
+    <string name="live_err_dns">सर्वर नहीं मिला। अपना इंटरनेट कनेक्शन जाँचें।</string>
+    <string name="live_err_timeout">सर्वर ने जवाब नहीं दिया। अपना इंटरनेट कनेक्शन जाँचें।</string>
+    <string name="live_err_tls">सुरक्षित कनेक्शन विफल रहा। जाँचें कि पता rtmps:// से शुरू होता है।</string>
+    <string name="live_err_handshake">सर्वर ने कनेक्शन ठुकरा दिया। सर्वर का पता जाँचें।</string>
+    <string name="live_err_rejected">प्लेटफ़ॉर्म ने स्ट्रीम की ठुकरा दी। हो सकता है वह ग़लत हो या ख़त्म हो चुकी हो, या अकाउंट अभी लाइव न जा सकता हो।</string>
+    <string name="live_err_network">कनेक्शन टूट गया।</string>
+    <string name="live_err_closed">प्लेटफ़ॉर्म ने लाइव ख़त्म कर दिया। हो सकता है वही की कहीं और लाइव हो, या अकाउंट पर कोई चेतावनी हो।</string>
+    <string name="live_err_missing_key">इस डेस्टिनेशन के लिए कोई स्ट्रीम की सेव नहीं है। उसे फिर से पेस्ट करें।</string>
+    <string name="live_err_unknown">कुछ गड़बड़ हो गई। हम कोशिश करते रहेंगे।</string>
+    <string name="live_fix_new_key">नई की लें</string>
+    <string name="live_fix_check_url">पता जाँचें</string>
+    <string name="live_fix_wifi">Wi-Fi सेटिंग्स</string>
+    <string name="live_fix_requirements">शर्तें देखें</string>
+    <string name="live_fix_retry">फिर से कोशिश करें</string>
+    <string name="live_fix_dialog_title_server">%1$s का सर्वर ठीक करें</string>
+    <string name="live_fix_dialog_saving">सेव हो रहा है…</string>
+
+    <!-- 畫面分頁 -->
+    <string name="live_scene_section">सीन</string>
+    <string name="live_scene_live">लाइव</string>
+    <string name="live_scene_starting">शुरुआत</string>
+    <string name="live_scene_brb">BRB</string>
+    <string name="live_scene_ended">ख़त्म</string>
+    <string name="live_sketch_title">दर्शकों को क्या दिखता है (स्केच)</string>
+    <string name="live_sketch_game">गेम</string>
+    <string name="live_sketch_cd">स्ट्रीम पर गेम, कैमरा और वॉटरमार्क कहाँ हैं, इसका स्केच</string>
+    <string name="live_layout_section">लेआउट</string>
+    <string name="live_layout_full">फ़ुल स्क्रीन</string>
+    <string name="live_layout_pip">कोने में कैमरा</string>
+    <string name="live_layout_side">साइडबार</string>
+    <string name="live_layout_stack">ऊपर-नीचे</string>
+    <string name="live_layout_center">बीच में</string>
+    <string name="live_layout_fullcrop">भरें</string>
+    <string name="live_camera_section">कैमरा</string>
+    <string name="live_camera_toggle">मेरा कैमरा दिखाएँ</string>
+    <string name="live_camera_front">आगे का</string>
+    <string name="live_camera_back">पीछे का</string>
+    <string name="live_camera_mirror">मिरर</string>
+    <string name="live_camera_shape">आकार</string>
+    <string name="live_shape_rect">चौकोर</string>
+    <string name="live_shape_rounded">गोल कोने</string>
+    <string name="live_shape_circle">गोला</string>
+    <string name="live_camera_border">बॉर्डर</string>
+    <string name="live_camera_position">जगह</string>
+    <string name="live_camera_size">साइज़</string>
+    <string name="live_camera_drag_hint">कैमरा खिसकाने के लिए बॉक्स को खींचें। यह सबसे पास वाले कोने पर टिक जाता है।</string>
+    <string name="live_camera_pad_cd">लाइव में कैमरे की जगह</string>
+    <string name="live_camera_denied">कैमरा ऐक्सेस बंद है। लाइव में ख़ुद को दिखाने के लिए सिस्टम सेटिंग्स में इसकी अनुमति दें।</string>
+    <string name="live_corner_top_left">ऊपर बाएँ</string>
+    <string name="live_corner_top_right">ऊपर दाएँ</string>
+    <string name="live_corner_bottom_left">नीचे बाएँ</string>
+    <string name="live_corner_bottom_right">नीचे दाएँ</string>
+    <string name="live_watermark_section">वॉटरमार्क</string>
+    <string name="live_watermark_toggle">वॉटरमार्क दिखाएँ</string>
+    <!-- 沒買 Pro 時（含試用場、早期用戶）開關鎖著，點了開付費牆 -->
+    <string name="live_watermark_free">Pro लेने तक वॉटरमार्क दिखता रहेगा। वह कोना चुनें जहाँ यह सबसे कम ढके।</string>
+    <string name="live_cards_section">सीन कार्ड</string>
+    <string name="live_cards_starting">शुरुआत का टेक्स्ट</string>
+    <string name="live_cards_brb">“बस अभी लौटते हैं” का टेक्स्ट</string>
+    <string name="live_cards_ended">ख़त्म होने का टेक्स्ट</string>
+    <string name="live_cards_hint">डिफ़ॉल्ट टेक्स्ट के लिए ख़ाली छोड़ें।</string>
+    <string name="live_privacy_section">प्राइवेसी</string>
+    <string name="live_privacy_toggle">गेम छिपाएँ</string>
+    <string name="live_chat_overlay_section">लाइव पर चैट</string>
+    <string name="live_chat_overlay_toggle">लाइव पर चैट दिखाएँ</string>
+    <string name="live_chat_overlay_opacity">बैकग्राउंड</string>
+    <string name="live_chat_overlay_pad_cd">लाइव में चैट की जगह</string>
+    <string name="live_chat_overlay_twitch_only">इस लाइव में Twitch शामिल है, इसलिए स्क्रीन पर सिर्फ़ Twitch के मैसेज दिखते हैं (Twitch का मल्टीस्ट्रीमिंग नियम)। यहाँ का चैट टैब फिर भी सारे मैसेज दिखाता है।</string>
+    <string name="live_alerts_toggle">लाइव पर अलर्ट</string>
+    <string name="live_alerts_subtitle">फ़ॉलो, सब, Bits और रेड स्क्रीन पर दिखते हैं।</string>
+    <string name="live_privacy_subtitle">गेम की तस्वीर ढक देता है और आवाज़ बंद कर देता है। पासवर्ड टाइप करते या मैसेज पढ़ते समय इसका इस्तेमाल करें।</string>
+
+    <!-- 聲音分頁 -->
+    <string name="live_audio_game">गेम का वॉल्यूम</string>
+    <string name="live_audio_mic">माइक का वॉल्यूम</string>
+    <string name="live_audio_mic_to_live">लाइव में माइक</string>
+    <string name="live_audio_mic_to_live_subtitle">दर्शक आपका माइक सुनते हैं। यह कंसोल के वॉइस चैट से अलग है।</string>
+    <string name="live_audio_noise">नॉइज़ रिडक्शन</string>
+    <string name="live_audio_levels">लेवल</string>
+    <string name="live_audio_level_game">गेम</string>
+    <string name="live_audio_level_mic">माइक</string>
+    <string name="live_audio_mic_denied">माइक्रोफ़ोन ऐक्सेस बंद है। दर्शक आपको सुन सकें, इसके लिए सिस्टम सेटिंग्स में इसकी अनुमति दें।</string>
+    <string name="live_audio_capture_tip">TV की आवाज़ भी आपके माइक तक पहुँचती है। हेडफ़ोन लगाने या फ़ोन को स्पीकर से दूर रखने से मदद मिलती है।</string>
+    <string name="live_percent">%1$d%%</string>
+
+    <!-- 聊天分頁（docs/28 L7） -->
+    <string name="live_chat_empty_title">लाइव जाने के बाद चैट यहाँ दिखेगी</string>
+    <string name="live_chat_empty_body">लाइव सेट करते समय Twitch में साइन इन करें, फिर आप यहीं चैट पढ़ और जवाब दे सकेंगे।</string>
+    <!-- 第一次開聊天的使用條款（docs/28 §10 UGC）：三句，各自一行 -->
+    <string name="live_chat_terms_title">चैट खोलने से पहले</string>
+    <string name="live_chat_terms_others">चैट मैसेज प्लेटफ़ॉर्म के दूसरे लोग लिखते हैं, हम नहीं।</string>
+    <string name="live_chat_terms_tools">आप यहीं से किसी को भी छिपा, टाइम आउट, बैन या रिपोर्ट कर सकते हैं।</string>
+    <string name="live_chat_terms_storage">हम चैट स्टोर नहीं करते। मैसेज सिर्फ़ लाइव के दौरान इस फ़ोन पर रहते हैं।</string>
+    <string name="live_chat_terms_accept">सहमत हूँ, चैट खोलें</string>
+    <string name="live_chat_waiting">अभी कोई मैसेज नहीं।</string>
+    <string name="live_chat_state_disconnected">जुड़ा नहीं है</string>
+    <string name="live_chat_state_connecting">जुड़ रहा है</string>
+    <string name="live_chat_state_connected">जुड़ा है</string>
+    <string name="live_chat_state_unauthorized">साइन आउट</string>
+    <string name="live_chat_state_unsupported">उपलब्ध नहीं</string>
+    <string name="live_chat_unsupported">इस प्लेटफ़ॉर्म की चैट के लिए वन-टैप साइन इन चाहिए (अभी सिर्फ़ Twitch)।</string>
+    <!-- %1$s 是平台名 -->
+    <string name="live_chat_unauthorized">%1$s ने आपको चैट से साइन आउट कर दिया।</string>
+    <string name="live_chat_relogin">फिर से साइन इन करें</string>
+    <string name="live_chat_relogin_done">फिर से साइन इन हो गया। अगली बार लाइव जाने पर चैट दोबारा जुड़ जाएगी।</string>
+    <string name="live_chat_jump_latest">नए मैसेज पर जाएँ</string>
+    <!-- 訊息前的小標記：主播本人、版主、訂閱者 -->
+    <string name="live_chat_badge_host">आप</string>
+    <string name="live_chat_badge_mod">मॉड</string>
+    <string name="live_chat_badge_sub">सब</string>
+    <!-- 讀給 TalkBack：%1$s 作者、%2$s 訊息 -->
+    <string name="live_chat_message_cd">%1$s: %2$s। विकल्पों के लिए दो बार टैप करें।</string>
+    <string name="live_chat_input_label">मैसेज</string>
+    <string name="live_chat_input_hint">चैट में कुछ कहें</string>
+    <string name="live_chat_send">भेजें</string>
+    <string name="live_chat_send_failed">भेजा नहीं जा सका। फिर से कोशिश करें।</string>
+    <string name="live_chat_read_aloud">चैट पढ़कर सुनाएँ</string>
+    <string name="live_chat_read_aloud_subtitle">सिर्फ़ आप सुनते हैं, यह लाइव में नहीं जाती। हेडफ़ोन के बिना आपका माइक इसे पकड़ सकता है।</string>
+    <!-- 點一則訊息後的動作；%1$s 是作者 -->
+    <string name="live_chat_actions_title">%1$s का मैसेज</string>
+    <string name="live_chat_action_delete">मैसेज हटाएँ</string>
+    <string name="live_chat_action_timeout">10 मिनट का टाइम आउट</string>
+    <string name="live_chat_action_ban">बैन करें</string>
+    <string name="live_chat_action_hide">इस व्यक्ति को छिपाएँ</string>
+    <string name="live_chat_action_hide_subtitle">सिर्फ़ इस फ़ोन पर। इनके मैसेज दिखना, पढ़कर सुनाया जाना और लाइव पर जाना बंद हो जाता है।</string>
+    <!-- 平台沒有「檢舉這一則」的網址：開的是對方的頁面，在那裡檢舉 -->
+    <string name="live_chat_action_report">रिपोर्ट करने के लिए इनका पेज खोलें</string>
+    <string name="live_chat_ban_confirm_title">%1$s को बैन करें?</string>
+    <string name="live_chat_ban_confirm_body">जब तक आप प्लेटफ़ॉर्म पर इन्हें अनबैन नहीं करते, ये आपके चैनल पर चैट नहीं कर पाएँगे।</string>
+    <!-- %1$s 是平台名 -->
+    <string name="live_chat_action_failed">%1$s पर यह नहीं हो सका। शायद आपको फिर से साइन इन करना होगा।</string>
+
+    <!-- 總結 -->
+    <string name="live_summary_title">लाइव ख़त्म हुआ</string>
+    <string name="live_summary_title_record">रिकॉर्डिंग पूरी हुई</string>
+    <string name="live_summary_duration">अवधि</string>
+    <string name="live_summary_bitrate">औसत बिटरेट</string>
+    <string name="live_summary_dropped">ड्रॉप हुए</string>
+    <string name="live_summary_peak">सबसे ज़्यादा दर्शक</string>
+    <string name="live_summary_degrade">क्वालिटी कितनी बार घटी</string>
+    <string name="live_summary_recording">रिकॉर्डिंग</string>
+    <string name="live_summary_recording_missing">वीडियो सेव हो गया, लेकिन यहाँ से खुल नहीं सकता। Movies फ़ोल्डर में देखें।</string>
+    <plurals name="live_summary_trial_left">
+        <item quantity="one">इस लाइव में एक Pro ट्रायल इस्तेमाल हुआ। %1$d ट्रायल लाइव बाकी है।</item>
+        <item quantity="other">इस लाइव में एक Pro ट्रायल इस्तेमाल हुआ। %1$d ट्रायल लाइव बाकी हैं।</item>
+    </plurals>
+    <!-- 試用只蓋進階功能；畫質不收費、浮水印試用場本來就有，兩者都不在這裡講 -->
+    <string name="live_summary_trial_last">यह आपका आख़िरी Pro ट्रायल लाइव था। अगली बार से कैमरा, वर्टिकल, दूसरा प्लेटफ़ॉर्म और इंस्टेंट रीप्ले के लिए Pro चाहिए। आपकी सेटिंग्स सेव रहती हैं, इसलिए Pro लेते ही सब वापस आ जाता है।</string>
+    <string name="live_summary_trial_after">ट्रायल लाइव के बाद कैमरा, वर्टिकल, दूसरा प्लेटफ़ॉर्म और इंस्टेंट रीप्ले के लिए Pro चाहिए। आपकी सेटिंग्स सेव रहती हैं।</string>
+    <string name="live_failed_title">लाइव नहीं जा सके</string>
+    <string name="live_ended_pipeline">यह फ़ोन वीडियो एन्कोडर शुरू नहीं कर सका। ऐप रीस्टार्ट करके फिर से कोशिश करें; बार-बार हो तो 720p30 आज़माएँ।</string>
+    <string name="live_ended_all_failed">सारे डेस्टिनेशन विफल हुए, इसलिए हमने लाइव रोक दिया।</string>
+    <string name="live_ended_destination_missing">सेव किया गया डेस्टिनेशन या उसकी की नहीं मिली। उसे फिर से सेट करें।</string>
+    <string name="live_ended_no_host">पहले अपने कंसोल से जुड़ें, फिर लाइव जाएँ।</string>
+    <string name="live_ended_host_gone">कंसोल बहुत देर तक डिस्कनेक्ट रहा, इसलिए हमने लाइव रोक दिया।</string>
+    <string name="live_ended_backgrounded">स्ट्रीम पेज स्क्रीन से हट गया, इसलिए लाइव रुक गया। लाइव के दौरान इसे खुला रखें, या छोटी विंडो में।</string>
+    <string name="live_ended_storage_full">फ़ोन की स्टोरेज भर गई। जगह ख़ाली करके फिर से कोशिश करें।</string>
+    <string name="live_ended_unknown">लाइव अचानक रुक गया।</string>
+
+    <!-- 直播模式的導播台 -->
+    <string name="live_console_to">%1$s पर</string>
+    <string name="live_console_pad_title">इस फ़ोन से कंट्रोलर जोड़ें</string>
+    <string name="live_console_pad_body">%1$s में आप फ़ोन से जुड़े कंट्रोलर से TV पर खेलते हैं।</string>
+    <string name="live_console_pad_bt">ब्लूटूथ: लाइट चमकने तक PS बटन और Create (या Share) बटन दबाए रखें, फिर ब्लूटूथ सेटिंग्स में कंट्रोलर चुनें।</string>
+    <string name="live_console_pad_usb">USB: केबल से कंट्रोलर को फ़ोन में लगाएँ। यह सबसे स्थिर तरीका है।</string>
+    <string name="live_console_pad_bt_action">ब्लूटूथ सेटिंग्स</string>
+    <string name="live_console_saver">स्क्रीन-ऑफ़ सेवर</string>
+    <string name="live_console_saver_subtitle">स्क्रीन को काला और धीमा कर देता है। लाइव चलता रहता है। जगाने के लिए कहीं भी टैप करें।</string>
+    <string name="live_console_saver_wake_cd">स्क्रीन जगाने के लिए टैप करें</string>
+    <string name="live_console_exit">%1$s से बाहर निकलें</string>
+    <string name="live_console_exit_subtitle">फ़ोन पर खेलने पर लौटें।</string>
+</resources>

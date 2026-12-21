@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- صفحة إدارة أجهزة الألعاب وتفاصيل الجهاز وصفحة الحسابات. -->
+
+    <!-- قائمة إدارة أجهزة الألعاب -->
+    <string name="hosts_manage_title">أجهزة الألعاب</string>
+    <string name="hosts_manage_back">رجوع</string>
+    <string name="hosts_manage_unit">الوحدة %1$02d</string>
+    <string name="hosts_manage_status_ready">جاهز</string>
+    <string name="hosts_manage_status_rest">وضع السكون</string>
+    <string name="hosts_manage_status_offline">ليس على هذه الشبكة</string>
+    <string name="hosts_manage_wake">إيقاظ</string>
+    <string name="hosts_manage_dismiss">تجاهل</string>
+    <string name="hosts_manage_running_now">قيد اللعب: %1$s</string>
+    <string name="hosts_manage_last_connected_at">آخر اتصال %1$s</string>
+    <string name="hosts_manage_never_connected">لم يتم الاتصال به أبدًا</string>
+    <string name="hosts_manage_empty_title">لا يوجد جهاز ألعاب بعد</string>
+    <string name="hosts_manage_empty_desc">أعدّ جهاز ألعاب مرة واحدة ليبقى في هذه القائمة.</string>
+    <string name="hosts_manage_empty_action">إعداد جهاز ألعاب</string>
+    <string name="hosts_manage_add_another">إضافة جهاز ألعاب آخر</string>
+    <string name="hosts_manage_wake_no_address">لا يوجد عنوان لجهاز الألعاب هذا بعد. ابحث عنه أولًا.</string>
+
+    <!-- تفاصيل جهاز الألعاب -->
+    <string name="hosts_manage_detail_untitled">جهاز ألعاب</string>
+    <string name="hosts_manage_section_console">جهاز الألعاب</string>
+    <string name="hosts_manage_section_account">الحساب</string>
+    <string name="hosts_manage_section_actions">الإجراءات</string>
+    <string name="hosts_manage_row_name">الاسم</string>
+    <string name="hosts_manage_row_generation">الجيل</string>
+    <string name="hosts_manage_row_system">إصدار النظام</string>
+    <string name="hosts_manage_row_address">العنوان</string>
+    <string name="hosts_manage_row_paired">مقترن</string>
+    <string name="hosts_manage_row_last_connected">آخر اتصال</string>
+    <string name="hosts_manage_generation_4">الجيل الرابع</string>
+    <string name="hosts_manage_generation_5">الجيل الخامس</string>
+    <string name="hosts_manage_value_unknown">غير معروف</string>
+    <string name="hosts_manage_value_never">أبدًا</string>
+    <string name="hosts_manage_cancel">إلغاء</string>
+    <string name="hosts_manage_rename_title">إعادة تسمية جهاز الألعاب</string>
+    <string name="hosts_manage_rename_desc">يُستخدم هذا الاسم داخل هذا التطبيق فقط.</string>
+    <string name="hosts_manage_rename_label">الاسم</string>
+    <string name="hosts_manage_rename_confirm">حفظ</string>
+    <string name="hosts_manage_account_none">لا شيء</string>
+    <string name="hosts_manage_account_title">حساب جهاز الألعاب</string>
+    <string name="hosts_manage_account_desc">اختر الحساب المقترن به جهاز الألعاب هذا.</string>
+    <string name="hosts_manage_account_empty">أضف حسابًا من الإعدادات → الحسابات</string>
+    <string name="hosts_manage_account_done">تم</string>
+    <string name="hosts_manage_repair">إعادة الإقران</string>
+    <string name="hosts_manage_repair_notice">مفاتيح الإقران مفقودة بعد استعادة النسخة الاحتياطية. أعد الإقران.</string>
+    <string name="hosts_manage_forget">نسيان جهاز الألعاب هذا</string>
+    <string name="hosts_manage_forget_title">نسيان جهاز الألعاب هذا؟</string>
+    <string name="hosts_manage_forget_desc">ستحتاج إلى الإقران من جديد قبل الجلسة التالية.</string>
+    <string name="hosts_manage_forget_confirm">نسيان</string>
+
+    <!-- صفحة الحسابات -->
+    <string name="hosts_accounts_title">الحسابات</string>
+    <string name="hosts_accounts_back">رجوع</string>
+    <string name="hosts_accounts_empty_title">لا يوجد حساب بعد</string>
+    <string name="hosts_accounts_empty_desc">الحساب ضروري لإقران جهاز ألعاب، وللاتصال من خارج شبكتك المنزلية.</string>
+    <string name="hosts_accounts_add">إضافة حساب</string>
+    <string name="hosts_accounts_cancel">إلغاء</string>
+    <string name="hosts_accounts_signed_in">تم تسجيل الدخول</string>
+    <string name="hosts_accounts_online_id_only">Online ID فقط</string>
+    <string name="hosts_accounts_expired">%1$s · انتهت صلاحية تسجيل الدخول</string>
+    <string name="hosts_accounts_needs_relogin">%1$s · سجّل الدخول مجددًا للاتصال عن بُعد</string>
+    <string name="hosts_accounts_remove">إزالة</string>
+    <string name="hosts_accounts_remove_title">إزالة هذا الحساب؟</string>
+    <string name="hosts_accounts_remove_desc">تستمر أجهزة الألعاب المرتبطة به في العمل محليًا، لكنها ستبقى بلا حساب حتى تختار حسابًا جديدًا.</string>
+    <string name="hosts_accounts_remove_confirm">إزالة</string>
+    <string name="hosts_accounts_account_id_copy">نسخ</string>
+    <string name="hosts_accounts_account_id_copied">تم نسخ Account ID</string>
+    <string name="hosts_psn_match_title">أجهزة الألعاب في حسابك</string>
+    <string name="hosts_psn_match_back">رجوع</string>
+    <string name="hosts_psn_match_subtitle">اختر أي جهاز ألعاب في حسابك هو نفسه الجهاز المقترن بالفعل على هذا الهاتف. تبقى المطابقة محفوظة، فتغيير اسم الجهاز أو إقران جهاز ثانٍ لاحقًا لا يفسدها.</string>
+    <plurals name="hosts_psn_match_auto">
+        <item quantity="zero">تمت مطابقة %1$d أجهزة ألعاب بالاسم تلقائيًا.</item>
+        <item quantity="one">تمت مطابقة %1$d جهاز ألعاب بالاسم تلقائيًا.</item>
+        <item quantity="two">تمت مطابقة %1$d جهازَي ألعاب بالاسم تلقائيًا.</item>
+        <item quantity="few">تمت مطابقة %1$d أجهزة ألعاب بالاسم تلقائيًا.</item>
+        <item quantity="many">تمت مطابقة %1$d جهاز ألعاب بالاسم تلقائيًا.</item>
+        <item quantity="other">تمت مطابقة %1$d جهاز ألعاب بالاسم تلقائيًا.</item>
+    </plurals>
+    <string name="hosts_psn_match_unbound">لم تتم المطابقة بعد · اضغط للاختيار</string>
+    <string name="hosts_psn_match_bound">مطابَق مع %1$s</string>
+    <string name="hosts_psn_match_disabled">اللعب عن بُعد معطّل على جهاز الألعاب هذا نفسه، لذا سيفشل الاتصال حتى يُفعَّل هناك.</string>
+    <string name="hosts_psn_match_pick_title">أي جهاز ألعاب مقترن هو هذا؟</string>
+    <string name="hosts_psn_match_pick_desc">اختر جهاز الألعاب الموجود على هذا الهاتف والذي يقابله. يحتاج الاتصال عن بُعد إلى أن يكون الجهاز قد اقترن هنا مرة واحدة على الأقل.</string>
+    <string name="hosts_psn_match_pick_empty">لم يُقترن أي جهاز ألعاب على هذا الهاتف بعد. أقرِن واحدًا أولًا من الصفحة الرئيسية.</string>
+    <string name="hosts_psn_match_current">الحالي</string>
+    <string name="hosts_psn_match_choose">اختيار</string>
+    <string name="hosts_psn_match_unbind">مسح هذه المطابقة</string>
+    <string name="hosts_psn_match_cancel">إلغاء</string>
+    <string name="hosts_psn_match_none_title">لم يُعثر على أي جهاز ألعاب</string>
+    <string name="hosts_psn_match_none_desc">لا يوجد في هذا الحساب جهاز ألعاب يمكن استخدامه للعب عن بُعد. تحقق من تفعيل اللعب عن بُعد على الجهاز.</string>
+    <string name="hosts_psn_match_needs_relogin">سجّل الدخول إلى حسابك مرة أخرى لاستخدامه في الاتصال عن بُعد.</string>
+    <string name="hosts_psn_match_no_account">أضف حسابًا أولًا. تسجيل الدخول داخل التطبيق أو عبر المتصفح كلاهما يعمل؛ أما البحث بـ Online ID فلا، لأن الاتصال عن بُعد يحتاج إلى تسجيل دخول كامل.</string>
+</resources>

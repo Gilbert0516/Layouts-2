@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  批次 F：Pro 付費牆（01 §4.10、03 §7、05 §9）。key 前綴 pro_。
+  不翻譯詞表（04 §5.1）：HEVC、HDR、FSR、Android TV、PRO。
+  文字不得含主機商標字樣（04 §5.6），觸覺回饋一列用中性描述。
+  只維護 en 與 zh-TW，其餘 17 語第 6 週統一走 android-strings-sync（04 §5.1）。
+-->
+<resources>
+
+    <!-- 標題區 -->
+    <string name="pro_title">Unlock Pro</string>
+    <string name="pro_subtitle">One purchase, everything unlocked for good. No subscription, no ads.</string>
+    <string name="pro_close">Close</string>
+
+    <!-- 免費與 Pro 對照表（01 §3） -->
+    <string name="pro_column_free">Free</string>
+    <string name="pro_column_pro" translatable="false">PRO</string>
+    <string name="pro_row_controller">Controller mode, all of it</string>
+    <string name="pro_row_stream_local">Local streaming at 720p / 30 fps</string>
+    <string name="pro_row_doctor">Connection doctor</string>
+    <string name="pro_row_hosts">Multiple consoles and accounts</string>
+    <string name="pro_row_resolution">1080p and 60 fps</string>
+    <string name="pro_row_bitrate">Manual bitrate</string>
+    <string name="pro_row_hevc">HEVC and HDR</string>
+    <string name="pro_row_enhance">FSR sharpening and performance overlay</string>
+    <string name="pro_row_remote">Play from outside your home network</string>
+    <string name="pro_row_tv">Android TV</string>
+    <string name="pro_row_pip">Picture-in-picture</string>
+    <string name="pro_row_external_display">Game on the TV, controller on your phone</string>
+    <string name="pro_row_haptics">USB haptics and adaptive triggers</string>
+    <string name="pro_row_soon">Coming in a later update</string>
+    <string name="pro_section_roadmap">In a later update (not unlocked by buying now)</string>
+
+    <!-- 價格卡：首發期顯示首發價與倒數，之後只顯示原價（04 §1.3） -->
+    <string name="pro_discount_label">Launch price</string>
+    <string name="pro_discount_countdown">Ends in %1$s</string>
+    <string name="pro_discount_off" translatable="false">-%1$d%%</string>
+    <string name="pro_countdown_hms" translatable="false">%1$02d:%2$02d:%3$02d</string>
+    <string name="pro_countdown_days">%1$dd %2$02d:%3$02d</string>
+    <string name="pro_price_original_label">Standard price</string>
+
+    <!-- 購買區 -->
+    <string name="pro_buy_now">Unlock now</string>
+    <string name="pro_one_time_note">One-time payment. Yours on every device signed in to the same Google account.</string>
+    <string name="pro_restore">Restore purchase</string>
+    <string name="pro_privacy_policy">Privacy</string>
+    <string name="pro_pending_note">Your payment is still pending with Google Play. Pro unlocks on its own once it goes through, so there\'s no need to buy again.</string>
+    <string name="pro_refund_note">Refunds: request one from Google Play within 48 hours of buying. After that, email us within 7 days of the purchase and we refund it, no questions asked.</string>
+
+    <!-- 已解鎖狀態 -->
+    <string name="pro_unlocked_title">Pro unlocked</string>
+    <string name="pro_unlocked_desc">Every Pro feature is available on this device.</string>
+
+    <!-- 提示條 -->
+    <string name="pro_purchase_success">Purchase complete, Pro unlocked.</string>
+    <string name="pro_purchase_failed">Purchase failed, please try again later.</string>
+    <string name="pro_purchase_canceled">Purchase canceled.</string>
+    <string name="pro_restore_success">Purchase restored, Pro unlocked.</string>
+    <string name="pro_restore_none">No purchase found for the Google account signed in to Google Play.</string>
+    <string name="pro_price_not_ready">Connecting to Google Play, please try again shortly.</string>
+    <string name="pro_purchase_pending">Payment pending. Pro unlocks automatically once Google Play confirms it.</string>
+    <string name="pro_restore_error">Couldn\'t reach Google Play. Check your connection and that you\'re signed in to Google Play, then try again.</string>
+    <string name="pro_restore_pending">Your purchase is still pending with Google Play. Pro unlocks once the payment goes through.</string>
+
+</resources>

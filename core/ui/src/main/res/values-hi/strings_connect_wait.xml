@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rp_connect_wait_estimate">आम तौर पर 20–40 सेकंड लगते हैं</string>
+    <string name="rp_connect_wait_details_show">विवरण दिखाएँ</string>
+    <string name="rp_connect_wait_details_hide">विवरण छिपाएँ</string>
+    <string name="rp_connect_wait_details_empty">अभी तक कुछ दर्ज नहीं हुआ।</string>
+    <string name="rp_connect_wait_tip_label">टिप</string>
+    <string name="rp_connect_wait_tip_setup_once">यह सेटअप बस एक बार करना होता है। उसके बाद होम स्क्रीन पर “खेलें” दबाना काफ़ी है।</string>
+    <string name="rp_connect_wait_tip_psn_wait">इस इंतज़ार का ज़्यादातर समय PlayStation Network आपके कंसोल तक अनुरोध पहुँचाने में लगाता है। कुछ अटका नहीं है।</string>
+    <string name="rp_connect_wait_tip_same_wifi">कंसोल वाले Wi-Fi पर ही हों, तो “खेलें” कुछ सेकंड में जुड़ जाता है।</string>
+    <string name="rp_connect_wait_tip_wake_settings">घर से बाहर रहकर कंसोल जगाने के लिए, उसकी पावर सेटिंग्स में “इंटरनेट से जुड़े रहें” और “नेटवर्क से कंसोल चालू करने की सुविधा” ऑन करें।</string>
+    <string name="rp_connect_wait_tip_5ghz">फ़ोन पर 5 GHz Wi-Fi और कंसोल पर केबल हो, तो तस्वीर सबसे स्मूद चलती है।</string>
+    <string name="rp_connect_wait_tip_mobile_data">मोबाइल डेटा पर भी चलता है, हर घंटे क़रीब 2 से 6 GB लगते हैं। “सेटिंग्स → मोबाइल डेटा” में स्ट्रीम को 720p पर लाया जा सकता है।</string>
+</resources>

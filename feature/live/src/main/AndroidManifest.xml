@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application>
+        <!--
+          掃 QR 匯入金鑰（docs/33 §4.4）：Google Code Scanner 的掃描模組隨安裝一起下載，第一次按「掃描 QR」才不用等。
+          relaypad://live-key 刻意不註冊 intent-filter（docs/33 §6）：不讓外部連結把金鑰塞進來，只給掃碼用。
+        -->
+        <meta-data
+            android:name="com.google.mlkit.vision.DEPENDENCIES"
+            android:value="barcode_ui" />
+    </application>
+</manifest>

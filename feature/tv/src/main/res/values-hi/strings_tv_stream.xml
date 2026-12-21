@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tv_stream_pro_title">TV स्ट्रीमिंग अनलॉक करें</string>
+    <string name="tv_stream_pro_body">Android TV पर स्ट्रीमिंग Pro का हिस्सा है। अगर आपने फ़ोन पर इसी Google अकाउंट से Pro ख़रीदा है, तो यहाँ भी यह अनलॉक हो जाता है।</string>
+    <string name="tv_stream_pro_action">Pro अनलॉक करें</string>
+    <string name="tv_stream_back">वापस</string>
+    <string name="tv_stream_gamepad_title">शुरू करने के लिए कंट्रोलर जोड़ें</string>
+    <string name="tv_stream_gamepad_body">ब्लूटूथ से कंट्रोलर को इस TV के साथ पेयर करें, या USB केबल से लगाएँ। जुड़ते ही स्ट्रीम अपने आप शुरू हो जाएगी।</string>
+    <string name="tv_stream_gamepad_lost">कंट्रोलर डिस्कनेक्ट हो गया। खेलते रहने के लिए उसे फिर से जोड़ें।</string>
+    <string name="tv_stream_back_again">सेशन ख़त्म करने के लिए फिर से बैक दबाएँ</string>
+    <string name="tv_stream_panel_hint">क्विक पैनल खोलने के लिए रिमोट पर OK दबाएँ, या L1 + R1 + L3 + R3 दबाकर रखें</string>
+    <string name="tv_stream_waking">कंसोल जगाया जा रहा है (कोशिश %1$d)</string>
+    <string name="tv_stream_waking_body">कंसोल अभी जवाब नहीं दे रहा। वेक-अप सिग्नल भेज दिया गया है, और हम करीब 30 सेकंड तक कोशिश करते रहेंगे।</string>
+    <string name="tv_stream_on">चालू</string>
+    <string name="tv_stream_off">बंद</string>
+</resources>

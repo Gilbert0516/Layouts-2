@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rp_expand">Espandi</string>
+    <string name="rp_collapse">Comprimi</string>
+    <string name="rp_close">Chiudi</string>
+    <string name="rp_check_passed">Superato</string>
+    <string name="rp_check_failed">Non superato</string>
+    <string name="rp_step_of">Passaggio %1$d di %2$d</string>
+</resources>

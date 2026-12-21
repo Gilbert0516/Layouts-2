@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 語音指令關鍵詞（docs/23/06 §3.8）。名稱與順序跟 values/strings_voice.xml 一致。 -->
+<resources>
+    <string-array name="voice_cmd_map">
+        <item>打開地圖</item>
+        <item>開地圖</item>
+        <item>看地圖</item>
+        <item>叫出地圖</item>
+        <item>地圖</item>
+    </string-array>
+    <string-array name="voice_cmd_pause">
+        <item>暫停</item>
+        <item>暫停遊戲</item>
+        <item>先停一下</item>
+        <item>停一下</item>
+    </string-array>
+    <string-array name="voice_cmd_screenshot">
+        <item>截圖</item>
+        <item>截個圖</item>
+        <item>螢幕截圖</item>
+        <item>截一張圖</item>
+    </string-array>
+    <string-array name="voice_cmd_share">
+        <item>分享</item>
+        <item>分享一下</item>
+        <item>按建立</item>
+        <item>建立鍵</item>
+    </string-array>
+    <string-array name="voice_cmd_home">
+        <item>回首頁</item>
+        <item>回主畫面</item>
+        <item>主畫面</item>
+        <item>按PS鍵</item>
+        <item>PS鍵</item>
+    </string-array>
+    <string-array name="voice_cmd_touchpad">
+        <item>觸控板</item>
+        <item>按觸控板</item>
+        <item>點觸控板</item>
+        <item>按一下觸控板</item>
+    </string-array>
+    <string-array name="voice_cmd_mic">
+        <item>靜音</item>
+        <item>取消靜音</item>
+        <item>開麥克風</item>
+        <item>關麥克風</item>
+        <item>切換麥克風</item>
+        <item>麥克風</item>
+    </string-array>
+    <string-array name="voice_cmd_describe">
+        <item>唸給我聽</item>
+        <item>念給我聽</item>
+        <item>描述畫面</item>
+        <item>畫面上有什麼</item>
+        <item>讀一下畫面</item>
+    </string-array>
+</resources>

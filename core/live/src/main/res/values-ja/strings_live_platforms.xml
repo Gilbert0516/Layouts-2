@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        平台目錄的資格門檻與「去哪裡拿金鑰」的教程步驟（docs/28 §4.6、§6.3）。
+        key 名稱必須和 assets/live_platforms.json 的 requirementKey／guideStepKeys 一致（PlatformCatalogResourcesTest 會檢查）。
+        寫給沒用過推流軟體的人看：講在哪個選單拿到伺服器位址與串流金鑰。各平台改版快，選單名稱寫穩定的說法；
+        中日韓平台的介面只有當地語言，括號裡留原文選單名，翻譯時保留括號內原文不要譯。
+        2026-11-16 核實。
+    -->
+
+    <!-- Twitch -->
+    <string name="live_platform_req_twitch">Twitch では、2 段階認証をオンにしないとストリームキーが表示されません。</string>
+    <string name="live_platform_guide_twitch_1">ブラウザで twitch.tv を開いてログインします。Twitch アプリではキーが表示されないので、スマートフォンではブラウザを PC 版サイト表示に切り替えてください。</string>
+    <string name="live_platform_guide_twitch_2">プロフィール画像をタップし、「クリエイターダッシュボード」を開きます。</string>
+    <string name="live_platform_guide_twitch_3">左のメニューで「設定」→「配信」を開きます。</string>
+    <string name="live_platform_guide_twitch_4">「プライマリストリームキー」をコピーして、ここに貼り付けます。サーバーは入力済みです。</string>
+    <string name="live_platform_guide_twitch_5">キーは誰にも教えないでください。漏れた場合は、同じページの「リセット」を押して、新しいキーを貼り付けてください。</string>
+
+    <!-- YouTube -->
+    <string name="live_platform_req_youtube">チャンネルを電話番号で確認しておく必要があります。初めてライブ配信を有効にするときは、使えるようになるまで最大 24 時間かかることがあります。</string>
+    <string name="live_platform_guide_youtube_1">ブラウザで studio.youtube.com を開き、自分のチャンネルにログインします。</string>
+    <string name="live_platform_guide_youtube_2">右上の「作成」をタップし、「ライブ配信を開始」を選びます。</string>
+    <string name="live_platform_guide_youtube_3">配信方法を聞かれたら、ストリーミング ソフトウェア（エンコーダ配信）を選びます。</string>
+    <string name="live_platform_guide_youtube_4">「ストリームキー」をコピーして、ここに貼り付けます。サーバーは入力済みです。</string>
+
+    <!-- Kick -->
+    <string name="live_platform_guide_kick_1">ブラウザで dashboard.kick.com/stream を開いてログインします。</string>
+    <string name="live_platform_guide_kick_2">「Channel」メニューを開き、「Stream URL and Key」を選びます。</string>
+    <string name="live_platform_guide_kick_3">「Stream Key」をコピーして、ここに貼り付けます。サーバーは入力済みです。Kick に別の「Stream URL」が表示されている場合は、それも貼り付けてください。</string>
+    <string name="live_platform_guide_kick_4">配信を始める前に Kick でタイトルとカテゴリーを設定してください。設定しないと配信が始まらないことがあります。</string>
+
+    <!-- TikTok -->
+    <string name="live_platform_req_tiktok">TikTok のストリームキーは一部のアカウントにしか発行されません。18 歳以上で、通常はフォロワー 1,000 人以上が必要ですが、それでも必ずもらえるとは限りません。</string>
+    <string name="live_platform_guide_tiktok_1">パソコンで livecenter.tiktok.com/producer を開いてログインします。</string>
+    <string name="live_platform_guide_tiktok_2">「Go LIVE」をクリックし、タイトルを入力してカテゴリーを選びます。</string>
+    <string name="live_platform_guide_tiktok_3">保存すると、配信設定に「Server URL」と「Stream Key」が表示されます。</string>
+    <string name="live_platform_guide_tiktok_4">両方をここにコピーします。TikTok は通常、配信ごとに新しいキーを発行するので、毎回確認してください。</string>
+
+    <!-- Facebook -->
+    <string name="live_platform_req_facebook">プロフィールまたはページが作成から 60 日以上経っていて、フォロワーが 100 人以上いる必要があります。</string>
+    <string name="live_platform_guide_facebook_1">パソコンで facebook.com/live/create を開いてログインします。</string>
+    <string name="live_platform_guide_facebook_2">配信方法としてストリーミングソフトウェアを選びます。</string>
+    <string name="live_platform_guide_facebook_3">任意：詳細設定で固定のストリームキーをオンにすると、毎回新しいキーを用意する必要がなくなります。</string>
+    <string name="live_platform_guide_facebook_4">ストリームキーをコピーして、ここに貼り付けます。サーバーは入力済みです。Facebook に別のストリーム URL が表示されている場合は、それも貼り付けてください。</string>
+    <string name="live_platform_guide_facebook_5">Facebook にプレビューが表示されたら、Facebook 側でも「ライブ配信を開始」を押します。</string>
+
+    <!-- Instagram -->
+    <string name="live_platform_req_instagram">アカウントが公開アカウントで、フォロワーが 1,000 人以上いる必要があります。</string>
+    <string name="live_platform_guide_instagram_1">パソコンで instagram.com にログインします。ストリームキーはアプリではなくウェブサイトにしかありません。</string>
+    <string name="live_platform_guide_instagram_2">「作成（＋）」をクリックし、「ライブ」を選びます。</string>
+    <string name="live_platform_guide_instagram_3">タイトルを入力して公開範囲を選びます。「Practice（練習）」にすると、テスト中は非公開のままです。</string>
+    <string name="live_platform_guide_instagram_4">ストリーム URL とストリームキーをここにコピーします。キーは毎回変わります。</string>
+    <string name="live_platform_guide_instagram_5">先にここで配信を始めてから、Instagram で「ライブ配信を開始」を押します。終わるときは、ここで止める前に Instagram でライブ動画を終了してください。</string>
+
+    <!-- X -->
+    <string name="live_platform_req_x">ほかのアプリから X に配信するには X Premium が必要です。非公開（鍵）アカウントではライブ配信できません。</string>
+    <string name="live_platform_guide_x_1">パソコンで x.com/i/live-studio を開いてログインします。</string>
+    <string name="live_platform_guide_x_2">ライブのセクションに進み、新しいライブ配信のソースを作成します。RTMP を選んでください。</string>
+    <string name="live_platform_guide_x_3">RTMP URL をここのサーバー欄に、ストリームキーをキー欄にコピーします。</string>
+    <string name="live_platform_guide_x_4">先にここで配信を始めてから、X の同じページでライブ配信を開始します。</string>
+
+    <!-- Rumble -->
+    <string name="live_platform_guide_rumble_1">ブラウザで rumble.com/live を開いてログインします。</string>
+    <string name="live_platform_guide_rumble_2">右上のカメラアイコンをタップし、「Go Live」を選びます。</string>
+    <string name="live_platform_guide_rumble_3">配信の詳細を入力して送信します。</string>
+    <string name="live_platform_guide_rumble_4">配信者向けの設定（streamer configuration）を開き、「Stream URL」と「Stream key」をここにコピーします。</string>
+    <string name="live_platform_guide_rumble_5">毎回新しいキーにしたくない場合は、rumble.com/account/static-stream-key で固定ストリームキー（static stream key）を作成し、以降はそれを使います。</string>
+
+    <!-- Telegram -->
+    <string name="live_platform_guide_telegram_1">Telegram で自分のチャンネルかグループを開きます。オーナーか管理者である必要があります。</string>
+    <string name="live_platform_guide_telegram_2">上部のチャンネル名をタップし、「Live Stream」を選びます。グループでは「Video Chat」という名前です。</string>
+    <string name="live_platform_guide_telegram_3">「Stream With…」を選び、「Server URL」と「Stream Key」をここにコピーします。</string>
+    <string name="live_platform_guide_telegram_4">先にここで配信を始めてから、Telegram で「Start Streaming」をタップします。</string>
+
+    <!-- Bilibili -->
+    <string name="live_platform_req_bilibili">Bilibili でほかのアプリから配信できるのは、フォロワー 5,000 人以上で実名認証を済ませたアカウントだけです。中国本土以外で登録したアカウントは、先に Bilibili に配信資格を申請する必要があります。</string>
+    <string name="live_platform_guide_bilibili_1">パソコンで link.bilibili.com にログインし、ライブセンター（直播中心）を開きます。</string>
+    <string name="live_platform_guide_bilibili_2">マイライブルーム（我的直播间）→ 配信設定（开播设置）に進みます。</string>
+    <string name="live_platform_guide_bilibili_3">カテゴリーを選び（家庭用ゲームは 单机游戏 › 主机游戏 にあります）、配信開始（开始直播）を押します。Bilibili には配信禁止のゲームがあるので、配信前にリストを確認してください。</string>
+    <string name="live_platform_guide_bilibili_4">サーバーは入力済みです。ストリームキー（串流密钥）をコピーして、ここに貼り付けます。表示されたサーバーアドレス（服务器地址）が違う場合は、それも貼り付けてください。キーは配信を始めるたびに変わります。</string>
+    <string name="live_platform_guide_bilibili_5">ここで止めてもライブルームは閉じません。Bilibili でも配信を終了してください。</string>
+
+    <!-- 虎牙 -->
+    <string name="live_platform_req_huya">先に Huya の配信者認証を通過する必要があります。</string>
+    <string name="live_platform_guide_huya_1">ブラウザで i.huya.com にログインします。</string>
+    <string name="live_platform_guide_huya_2">配信者ページ（我是主播）→ 配信者設定（主播设置）を開きます。</string>
+    <string name="live_platform_guide_huya_3">リモート配信（远程推流）を選び、配信用アドレスを取得します。</string>
+    <string name="live_platform_guide_huya_4">それをここにコピーします。長いアドレスが 1 つだけ表示された場合は、まるごとサーバー欄に貼り付ければ自動で分割されます。</string>
+    <string name="live_platform_guide_huya_5">先に VPN をオフにしてください。オンのままだと、別の地域のサーバーが割り当てられることがあります。</string>
+
+    <!-- 斗鱼 -->
+    <string name="live_platform_req_douyu">Douyu で実名認証を済ませる必要があります。</string>
+    <string name="live_platform_guide_douyu_1">douyu.com にログインし、クリエイターセンターの配信ページを開きます。</string>
+    <string name="live_platform_guide_douyu_2">配信開始（开始直播）を押します。</string>
+    <string name="live_platform_guide_douyu_3">RTMP アドレスと配信コード（直播码）をここにコピーします。コードは 5 分ほどで期限が切れるので、それまでに配信を始めてください。切れたら取り直しが必要です。</string>
+    <string name="live_platform_guide_douyu_4">先に VPN をオフにしてください。オンのままだと、別の地域のサーバーが割り当てられることがあります。</string>
+
+    <!-- 视频号 -->
+    <string name="live_platform_req_wechat_channels">先に外部ソフトでの配信（推流直播）を開放する必要があります。条件は、認証済みのアカウントで、フォロワー 500 人以上、公開動画 10 本、ライブ配信の実績 3 回です。版号（中国の出版許可）のないゲームは配信できません。</string>
+    <string name="live_platform_guide_wechat_channels_1">パソコンで channels.weixin.qq.com を開き、WeChat で QR コードを読み取ってログインします。</string>
+    <string name="live_platform_guide_wechat_channels_2">左のメニューでライブ（直播）→ ライブ管理（直播管理）を開きます。</string>
+    <string name="live_platform_guide_wechat_channels_3">カテゴリー、カバー画像、タイトルを入力して、作成（创建）をクリックします。</string>
+    <string name="live_platform_guide_wechat_channels_4">配信アドレス（推流地址）と配信キー（推流密钥）をここにコピーします。アドレスの有効期限は 2 時間で、配信を終えると使えなくなります。</string>
+    <string name="live_platform_guide_wechat_channels_5">終わるときは、先に Web ページで配信終了（结束直播）をクリックしてから、ここで止めてください。</string>
+
+    <!-- ツイキャス -->
+    <string name="live_platform_guide_twitcasting_1">ブラウザで twitcasting.tv にログインします。</string>
+    <string name="live_platform_guide_twitcasting_2">「配信する」→「ツール配信」に進みます。</string>
+    <string name="live_platform_guide_twitcasting_3">「ツールとの連携設定」を開き、「サーバー/ストリームキー」タブに切り替えて、URL と「ストリームキー」をここにコピーします。</string>
+    <string name="live_platform_guide_twitcasting_4">そこで画質の設定を変えると URL も変わるので、変更したあとはもう一度コピーしてください。</string>
+
+    <!-- ニコニコ生放送 -->
+    <string name="live_platform_req_niconico">ほとんどのアカウントは 720p まで配信できます。1080p は一部のアカウントのみ利用できます。</string>
+    <string name="live_platform_guide_niconico_1">live.nicovideo.jp にログインし、番組を作成します。</string>
+    <string name="live_platform_guide_niconico_2">プレイヤーの下にストリーム URL とストリームキーが表示されます。</string>
+    <string name="live_platform_guide_niconico_3">両方をここにコピーします。漏れた場合は「再発行」で新しいものを取得してください。</string>
+    <string name="live_platform_guide_niconico_4">ここで配信を始めます。映像が届いたら、ブラウザに戻って「番組開始」を押します。</string>
+
+    <!-- SOOP -->
+    <string name="live_platform_guide_soop_1">ブラウザで dashboard.sooplive.com にログインします。</string>
+    <string name="live_platform_guide_soop_2">外部機器での配信設定（외부장치 방송 설정）を開きます。エンコーダー設定（인코더 설정）はページの下のほうにあります。</string>
+    <string name="live_platform_guide_soop_3">ストリーム名（스트림 이름）をコピーして、ここに貼り付けます。これがストリームキーです。サーバーは入力済みです。表示されたサーバー URL（서버 URL）が違う場合は、それも貼り付けてください。</string>
+
+    <!-- CHZZK -->
+    <string name="live_platform_req_chzzk">Naver アカウントが必要で、未成年は CHZZK で配信できません。</string>
+    <string name="live_platform_guide_chzzk_1">Naver アカウントで studio.chzzk.naver.com にログインします。</string>
+    <string name="live_platform_guide_chzzk_2">左のメニューで配信管理（방송 관리）→ 設定（설정）を開きます。</string>
+    <string name="live_platform_guide_chzzk_3">ストリーム設定（스트림 설정）で「ストリームキーを表示」（스트림 키 보기）をタップし、キーをここにコピーします。サーバーは入力済みです。CHZZK に別のものが表示されている場合は、それも貼り付けてください。</string>
+    <string name="live_platform_guide_chzzk_4">配信が接続されたら、CHZZK Studio で配信開始（방송 시작）を押します。</string>
+
+    <!-- VK Video Live -->
+    <string name="live_platform_req_vk_live">メールアドレスを確認済みの VK ID と、作成済みのチャンネルが必要です。</string>
+    <string name="live_platform_guide_vk_live_1">VK ID で live.vkvideo.ru にログインします。</string>
+    <string name="live_platform_guide_vk_live_2">アバターをタップし、スタジオ（Студия）を開きます。</string>
+    <string name="live_platform_guide_vk_live_3">キーとウィジェット（Ключи и виджеты）を開きます。</string>
+    <string name="live_platform_guide_vk_live_4">サーバー URL とストリームキーをここにコピーします。</string>
+
+    <!-- Restream -->
+    <string name="live_platform_guide_restream_1">app.restream.io にログインし、配信したいプラットフォームを連携します。</string>
+    <string name="live_platform_guide_restream_2">新しい配信を始め、エンコーダー（RTMP）での配信を選びます。</string>
+    <string name="live_platform_guide_restream_3">ストリームキーをここにコピーします。サーバーは入力済みです。</string>
+    <string name="live_platform_guide_restream_4">Restream が連携したすべてのプラットフォームに配信を中継するので、スマートフォンからのアップロードは 1 回分で済みます。</string>
+
+    <!-- Castr -->
+    <string name="live_platform_req_castr">Castr には無料トライアルがあり、その後は有料プランが必要です。</string>
+    <string name="live_platform_guide_castr_1">castr.com にログインし、ダッシュボードを開きます。</string>
+    <string name="live_platform_guide_castr_2">配信を開くか新しく作成し、配信ソースの設定に進みます。</string>
+    <string name="live_platform_guide_castr_3">サーバー URL とストリームキーをここにコピーします。</string>
+    <string name="live_platform_guide_castr_4">配信したいプラットフォームを Castr に追加します。Castr がすべてに配信を中継します。</string>
+
+    <!-- 自訂 -->
+    <string name="live_platform_guide_custom_1">プラットフォームの配信設定で、サーバーアドレス（rtmp:// または rtmps:// で始まります）とストリームキーを探してください。OBS で配信する方法の説明に載っていることがよくあります。</string>
+    <string name="live_platform_guide_custom_2">サーバーとキーを貼り付けます。キーが末尾に付いた長いアドレスが 1 つだけの場合は、まるごと貼り付ければ自動で分割されます。</string>
+    <string name="live_platform_guide_custom_3">プラットフォームが rtmps:// に対応しているなら、キーが暗号化されずに送られないよう、そちらを使ってください。</string>
+
+    <!--
+        推流錯誤翻成人話（docs/28 §4.6 錯誤頁），每種 PublishError 一條；鍵名對應見 PublishErrorAdvice。
+        動作按鈕的字也在這裡（live_error_action_*）。
+    -->
+    <string name="live_error_bad_url">サーバーアドレスが正しくないようです。rtmp:// か rtmps:// で始まる必要があります。</string>
+    <string name="live_error_dns">サーバーが見つかりませんでした。アドレスとインターネット接続を確認してください。</string>
+    <string name="live_error_connect_timeout">サーバーから応答がありません。接続を確認してから、もう一度お試しください。</string>
+    <string name="live_error_tls">暗号化接続を確立できませんでした。サーバーアドレスを確認し、スマートフォンの日付と時刻が正しいか確かめてください。</string>
+    <string name="live_error_handshake">サーバーに接続を拒否されました。サーバーアドレスが間違っている可能性があります。</string>
+    <string name="live_error_rejected">プラットフォームがストリームキーを受け付けませんでした。キーが間違っているか期限切れか、アカウントがまだ配信できない状態です。</string>
+    <string name="live_error_network_lost">プラットフォームとの接続が切れました。</string>
+    <string name="live_error_closed_by_server">プラットフォーム側で配信が終了されました。向こうで停止されたか、同じキーでほかの場所から配信している可能性があります。</string>
+    <string name="live_error_missing_key">この配信先にはストリームキーが保存されていません。配信するには、もう一度貼り付けてください。</string>
+    <string name="live_error_unknown">配信中に問題が発生しました。</string>
+
+    <string name="live_error_action_repaste_key">キーを貼り直す</string>
+    <string name="live_error_action_edit_server">サーバーアドレスを修正</string>
+    <string name="live_error_action_check_network">接続を確認</string>
+    <string name="live_error_action_see_requirements">条件を見る</string>
+    <string name="live_error_action_retry">もう一度試す</string>
+</resources>

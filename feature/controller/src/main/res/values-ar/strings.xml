@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- صفحة يد التحكم -->
+    <string name="controller_title">يد التحكم</string>
+    <string name="controller_menu">القائمة</string>
+    <string name="controller_hold_to_exit">اضغط مطولًا للخروج</string>
+    <string name="controller_hud_battery">البطارية %1$d%%</string>
+    <string name="controller_close_menu">إغلاق</string>
+    <string name="controller_exit">خروج</string>
+    <string name="controller_open_doctor">تشخيص الاتصال</string>
+    <string name="controller_ok">موافق</string>
+    <string name="controller_cancel">إلغاء</string>
+    <string name="controller_retry">إعادة المحاولة</string>
+    <string name="controller_unlock">إلغاء القفل</string>
+
+    <string name="controller_phase_loading">جارٍ التحميل</string>
+    <string name="controller_phase_connecting">جارٍ الاتصال</string>
+    <string name="controller_phase_waking">محاولة الإيقاظ %1$d</string>
+    <string name="controller_phase_connected">متصل</string>
+    <string name="controller_phase_ended">انتهت</string>
+    <string name="controller_phase_failed">فشل</string>
+
+    <string name="controller_section_layout">التخطيط</string>
+    <string name="controller_remote_layout">تخطيط جهاز التحكم عن بُعد</string>
+    <string name="controller_remote_layout_subtitle">أزرار كبيرة لتطبيقات الوسائط</string>
+    <string name="controller_layout_current">الحالي</string>
+    <string name="controller_layout_remote_note">تخطيط جهاز التحكم عن بُعد قيد الاستخدام. أوقفه لاختيار تخطيط آخر.</string>
+    <string name="controller_edit_layout">تعديل التخطيط</string>
+
+    <string name="controller_section_input">الإدخال</string>
+    <string name="controller_gyro">استشعار الحركة</string>
+    <string name="controller_gyro_subtitle">إرسال بيانات الجيروسكوب ومقياس التسارع</string>
+    <string name="controller_haptics">اهتزاز الأزرار</string>
+    <string name="controller_mic">الميكروفون</string>
+    <string name="controller_mic_muted">مكتوم</string>
+    <string name="controller_mic_live">مباشر</string>
+
+    <string name="controller_section_actions">الإجراءات</string>
+    <string name="controller_wake">إيقاظ جهاز الألعاب</string>
+    <string name="controller_sleep">إحالة جهاز الألعاب إلى السكون</string>
+    <string name="controller_home">الشاشة الرئيسية لجهاز الألعاب</string>
+    <string name="controller_lock">قفل الشاشة</string>
+    <string name="controller_lock_subtitle">تجاهل اللمسات حتى إلغاء القفل</string>
+    <string name="controller_switch_stream">التبديل إلى البث</string>
+
+    <string name="controller_notice_wake_sent">تم إرسال حزمة الإيقاظ. امنح جهاز الألعاب بضع ثوانٍ.</string>
+    <string name="controller_notice_wake_failed">تعذّر إرسال حزمة الإيقاظ.</string>
+    <string name="controller_notice_sleep_sent">تم إرسال طلب السكون.</string>
+
+    <string name="controller_login_pin_title">رمز PIN لتسجيل الدخول</string>
+    <string name="controller_login_pin_hint">أدخل رمز PIN الظاهر على جهاز الألعاب</string>
+    <string name="controller_login_pin_incorrect">رمز PIN غير صحيح، حاول مرة أخرى.</string>
+
+    <string name="controller_ended_title">انتهت الجلسة</string>
+    <string name="controller_failed_title">تعذّر البدء</string>
+    <string name="controller_error_not_found">لم يعد جهاز الألعاب هذا محفوظًا.</string>
+    <string name="controller_error_needs_repair">مفاتيح الإقران مفقودة بعد استعادة النسخة الاحتياطية. أعد إقران جهاز الألعاب.</string>
+    <string name="controller_error_no_address">لا يوجد عنوان معروف لجهاز الألعاب هذا. ابحث عنه أولًا.</string>
+    <string name="controller_error_start_failed">تعذّر بدء الجلسة.</string>
+
+    <string name="controller_quit_stopped">تم الإيقاف.</string>
+    <string name="controller_quit_refused">رفض جهاز الألعاب هذا الاتصال.</string>
+    <string name="controller_quit_in_use">خدمة Remote Play قيد الاستخدام بالفعل على جهاز الألعاب.</string>
+    <string name="controller_quit_crash">أنهى جهاز الألعاب الجلسة بشكل غير متوقع.</string>
+    <string name="controller_quit_version">إصدار نظام جهاز الألعاب غير مدعوم بعد. يرجى انتظار تحديث للتطبيق.</string>
+    <string name="controller_quit_unreachable">تعذّر الوصول إلى جهاز الألعاب.</string>
+    <string name="controller_quit_disconnected">قطع جهاز الألعاب الاتصال.</string>
+    <string name="controller_quit_shutdown">تم إيقاف تشغيل جهاز الألعاب.</string>
+    <string name="controller_quit_regist_failed">لم يتمكن جهاز الألعاب من تسجيل الدخول إلى حسابك. تأكد من أنه مسجّل الدخول إلى حسابك، وأن خيار Remote Play مفعّل، وأن التطبيق يستخدم الحساب نفسه.</string>
+    <string name="controller_quit_remote_play_off">اللعب عن بُعد معطّل على جهاز الألعاب. على جهاز الألعاب، افتح الإعدادات → النظام → اللعب عن بُعد وفعّل خيار تفعيل اللعب عن بُعد، ثم حاول مرة أخرى.</string>
+    <string name="controller_quit_unknown">سبب غير معروف.</string>
+
+    <!-- محرّر التخطيط -->
+    <string name="editor_section_control">عنصر التحكم المحدد</string>
+    <string name="editor_select_hint">اضغط على عنصر تحكم لتحديده، واسحبه لتحريكه.</string>
+    <string name="editor_size">الحجم</string>
+    <string name="editor_opacity">الشفافية</string>
+    <string name="editor_hide">إخفاء عنصر التحكم هذا</string>
+    <string name="editor_show">إظهار عنصر التحكم هذا</string>
+    <string name="editor_section_layout">التخطيط</string>
+    <string name="editor_presets">التخطيطات الجاهزة</string>
+    <string name="editor_presets_text">استبدال التخطيط الحالي بتخطيط جاهز.</string>
+    <string name="editor_export">تصدير JSON</string>
+    <string name="editor_export_subtitle">ينسخ التخطيط إلى الحافظة</string>
+    <string name="editor_import">استيراد JSON</string>
+    <string name="editor_import_subtitle">يقرأ تخطيطًا من الحافظة</string>
+    <string name="editor_close">إغلاق</string>
+    <string name="editor_save">حفظ</string>
+    <string name="editor_unsaved">تغييرات غير محفوظة</string>
+    <string name="editor_saved">تم حفظ التخطيط.</string>
+    <string name="editor_import_failed">لا تحتوي الحافظة على تخطيط صالح.</string>
+    <string name="editor_imported">تم استيراد التخطيط. احفظه للإبقاء عليه.</string>
+    <string name="editor_exported">تم نسخ التخطيط إلى الحافظة.</string>
+    <string name="editor_panel_expand">إظهار لوحة التحرير</string>
+    <string name="editor_panel_collapse">إخفاء لوحة التحرير</string>
+    <string name="editor_panel_swap_side">نقل اللوحة إلى الجانب الآخر</string>
+
+    <!-- 佈局清單頁（19 B2c） -->
+    <string name="layouts_title">تخطيطات يد التحكم</string>
+    <string name="layouts_hint">اضغط على تخطيط لتعديله. وتعديل تخطيط مدمج يحفظ تغييراتك كنسخة منفصلة.</string>
+    <string name="layouts_tab_landscape">عرضي</string>
+    <string name="layouts_tab_portrait">طولي</string>
+    <string name="layouts_builtin_tag">مدمج</string>
+    <string name="layouts_rename">إعادة تسمية</string>
+    <string name="layouts_rename_title">إعادة تسمية التخطيط</string>
+    <string name="layouts_rename_hint">يظهر هذا الاسم في قائمة التخطيطات في شاشة يد التحكم.</string>
+    <string name="layouts_rename_label">الاسم</string>
+    <string name="layouts_delete">حذف</string>
+    <string name="layouts_delete_title">حذف هذا التخطيط؟</string>
+    <string name="layouts_delete_text">سيُحذف «%1$s». ولا يمكن التراجع عن ذلك.</string>
+    <string name="controller_section_gamepad">يد التحكم الفعلية</string>
+    <string name="controller_gamepad_none">لا توجد يد تحكم متصلة. تُمرَّر أيدي التحكم المتصلة عبر Bluetooth أو USB تلقائيًا.</string>
+    <string name="controller_gamepad_active">يتم استخدام %1$s. افتح القائمة لإظهار يد التحكم على الشاشة.</string>
+    <string name="controller_virtual_pad">يد التحكم على الشاشة</string>
+    <string name="controller_virtual_pad_subtitle">«تلقائي» يُبقي يد التحكم على الشاشة ظاهرة في هذه الصفحة، ولا يخفيها إلا أثناء البث عند توصيل يد تحكم. أما «دائمًا» فيُظهرها في الصفحتين.</string>
+    <string name="controller_pad_auto">تلقائي</string>
+    <string name="controller_pad_always">دائمًا</string>
+    <string name="controller_pad_hidden">مخفي</string>
+    <string name="controller_gamepad_connected_hint">تم توصيل %1$s. لرؤية اللعبة على هذا الهاتف، بدِّل إلى البث.</string>
+    <string name="controller_pad_alpha">شفافية يد التحكم على الشاشة</string>
+    <string name="controller_confirm_end_title">إنهاء الجلسة؟</string>
+    <string name="controller_confirm_end_text">سيتم إغلاق الاتصال بجهاز الألعاب.</string>
+    <string name="controller_mic_off">مُوقف. اضغط للتشغيل</string>
+    <string name="controller_notice_mic_denied">تم رفض إذن الميكروفون.</string>
+    <string name="controller_notice_mic_failed">تعذّر تشغيل الميكروفون.</string>
+    <string name="controller_notice_mic_not_connected">اتصل بجهاز الألعاب أولًا.</string>
+    <string name="controller_gamepad_mapping">تعيين الأزرار</string>
+
+    <!-- صفحة تعيين الأزرار -->
+    <string name="mapping_title">تعيين الأزرار</string>
+    <string name="mapping_back">رجوع</string>
+    <string name="mapping_section_devices">أيدي التحكم</string>
+    <string name="mapping_selected">قيد التعديل</string>
+    <string name="mapping_empty_title">لا توجد يد تحكم متصلة</string>
+    <string name="mapping_empty_description">وصّل يد تحكم عبر Bluetooth أو USB، ثم عد إلى هنا.</string>
+    <string name="mapping_section_test">اختبار مباشر</string>
+    <string name="mapping_section_buttons">الأزرار</string>
+    <string name="mapping_unbound">غير مرتبط</string>
+    <string name="mapping_clear">مسح</string>
+    <string name="mapping_section_combos">التركيبات</string>
+    <string name="mapping_combos_note">تركيبات الأزرار ثابتة. للوصول إلى PS أو لوحة اللمس أو MIC بزر واحد، عيّنه ضمن «الأزرار» أعلاه.</string>
+    <string name="mapping_section_axes">العصي</string>
+    <string name="mapping_invert">عكس الاتجاه</string>
+    <string name="mapping_reset">إعادة تعيين</string>
+    <string name="mapping_save">حفظ</string>
+    <string name="mapping_cancel">إلغاء</string>
+    <string name="mapping_capture_title">ربط %1$s</string>
+    <string name="mapping_capture_text">اضغط زرًا على يد التحكم.</string>
+    <string name="mapping_saved">تم حفظ التعيين ليد التحكم هذه.</string>
+    <string name="mapping_reset_done">تمت العودة إلى التعيين الافتراضي. احفظه للإبقاء عليه.</string>
+</resources>

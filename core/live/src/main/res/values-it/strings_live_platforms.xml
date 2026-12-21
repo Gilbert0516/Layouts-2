@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        平台目錄的資格門檻與「去哪裡拿金鑰」的教程步驟（docs/28 §4.6、§6.3）。
+        key 名稱必須和 assets/live_platforms.json 的 requirementKey／guideStepKeys 一致（PlatformCatalogResourcesTest 會檢查）。
+        寫給沒用過推流軟體的人看：講在哪個選單拿到伺服器位址與串流金鑰。各平台改版快，選單名稱寫穩定的說法；
+        中日韓平台的介面只有當地語言，括號裡留原文選單名，翻譯時保留括號內原文不要譯。
+        2026-11-16 核實。
+    -->
+
+    <!-- Twitch -->
+    <string name="live_platform_req_twitch">Twitch mostra la chiave stream solo dopo che hai attivato l\'autenticazione a due fattori.</string>
+    <string name="live_platform_guide_twitch_1">Apri twitch.tv in un browser e accedi. L\'app di Twitch non mostra la chiave, quindi sul telefono passa alla versione desktop del sito nel browser.</string>
+    <string name="live_platform_guide_twitch_2">Tocca la tua immagine del profilo, poi Creator Dashboard.</string>
+    <string name="live_platform_guide_twitch_3">Nel menu a sinistra apri Settings, poi Stream.</string>
+    <string name="live_platform_guide_twitch_4">Copia la Primary Stream key e incollala qui. Il server è già compilato.</string>
+    <string name="live_platform_guide_twitch_5">Non condividere la chiave con nessuno. Se finisce in giro, premi Reset nella stessa pagina e incolla quella nuova.</string>
+
+    <!-- YouTube -->
+    <string name="live_platform_req_youtube">Il tuo canale deve essere verificato con un numero di telefono. La prima volta che attivi le dirette possono servire fino a 24 ore.</string>
+    <string name="live_platform_guide_youtube_1">Apri studio.youtube.com in un browser e accedi al tuo canale.</string>
+    <string name="live_platform_guide_youtube_2">Tocca Crea in alto a destra, poi Trasmetti dal vivo.</string>
+    <string name="live_platform_guide_youtube_3">Se YouTube ti chiede come vuoi andare in diretta, scegli il software di streaming (Stream).</string>
+    <string name="live_platform_guide_youtube_4">Copia la Chiave stream e incollala qui. Il server è già compilato.</string>
+
+    <!-- Kick -->
+    <string name="live_platform_guide_kick_1">Apri dashboard.kick.com/stream in un browser e accedi.</string>
+    <string name="live_platform_guide_kick_2">Apri il menu Channel e scegli Stream URL and Key.</string>
+    <string name="live_platform_guide_kick_3">Copia la Stream Key e incollala qui. Il server è già compilato. Se Kick mostra uno Stream URL diverso, incolla anche quello.</string>
+    <string name="live_platform_guide_kick_4">Imposta un titolo e una categoria su Kick prima di andare in diretta, altrimenti la diretta potrebbe non partire.</string>
+
+    <!-- TikTok -->
+    <string name="live_platform_req_tiktok">TikTok dà le chiavi stream solo ad alcuni account. Devi avere almeno 18 anni e di solito almeno 1.000 follower, e anche così non è garantito.</string>
+    <string name="live_platform_guide_tiktok_1">Da un computer, apri livecenter.tiktok.com/producer e accedi.</string>
+    <string name="live_platform_guide_tiktok_2">Clicca su Go LIVE, aggiungi un titolo e scegli una categoria.</string>
+    <string name="live_platform_guide_tiktok_3">Salva. Server URL e Stream Key compaiono nelle impostazioni della diretta.</string>
+    <string name="live_platform_guide_tiktok_4">Copiali entrambi qui. TikTok di solito ti dà una nuova chiave per ogni diretta, quindi controllala ogni volta.</string>
+
+    <!-- Facebook -->
+    <string name="live_platform_req_facebook">Il tuo profilo o la tua Pagina devono esistere da almeno 60 giorni e avere almeno 100 follower.</string>
+    <string name="live_platform_guide_facebook_1">Da un computer, apri facebook.com/live/create e accedi.</string>
+    <string name="live_platform_guide_facebook_2">Scegli il software di streaming come modo per andare in diretta.</string>
+    <string name="live_platform_guide_facebook_3">Facoltativo: nelle impostazioni avanzate, attiva una chiave stream persistente così non te ne serve una nuova ogni volta.</string>
+    <string name="live_platform_guide_facebook_4">Copia la chiave stream e incollala qui. Il server è già compilato. Se Facebook mostra un URL dello stream diverso, incolla anche quello.</string>
+    <string name="live_platform_guide_facebook_5">Quando su Facebook compare l\'anteprima, avvia la diretta anche lì.</string>
+
+    <!-- Instagram -->
+    <string name="live_platform_req_instagram">Il tuo account deve essere pubblico e avere almeno 1.000 follower.</string>
+    <string name="live_platform_guide_instagram_1">Da un computer, accedi su instagram.com. Le chiavi stream ci sono solo sul sito, non nell\'app.</string>
+    <string name="live_platform_guide_instagram_2">Clicca su Crea (+), poi sull\'opzione della diretta.</string>
+    <string name="live_platform_guide_instagram_3">Aggiungi un titolo e scegli chi può vederla. La modalità di prova (Practice) la tiene privata mentre fai i test.</string>
+    <string name="live_platform_guide_instagram_4">Copia qui l\'URL dello stream e la chiave stream. La chiave cambia ogni volta.</string>
+    <string name="live_platform_guide_instagram_5">Avvia prima qui, poi avvia la diretta su Instagram. Per finire, termina la diretta su Instagram prima di fermarla qui.</string>
+
+    <!-- X -->
+    <string name="live_platform_req_x">Per trasmettere su X da un\'altra app serve X Premium. Gli account protetti (privati) non possono andare in diretta.</string>
+    <string name="live_platform_guide_x_1">Da un computer, apri x.com/i/live-studio e accedi.</string>
+    <string name="live_platform_guide_x_2">Vai alla sezione delle dirette e crea una nuova sorgente di trasmissione. Scegli RTMP.</string>
+    <string name="live_platform_guide_x_3">Copia l\'URL RTMP nella casella del server qui e la chiave stream nella casella della chiave.</string>
+    <string name="live_platform_guide_x_4">Avvia prima qui, poi vai in diretta dalla stessa pagina di X.</string>
+
+    <!-- Rumble -->
+    <string name="live_platform_guide_rumble_1">Apri rumble.com/live in un browser e accedi.</string>
+    <string name="live_platform_guide_rumble_2">Tocca l\'icona della fotocamera in alto a destra, poi Go Live.</string>
+    <string name="live_platform_guide_rumble_3">Compila i dettagli della diretta e invia.</string>
+    <string name="live_platform_guide_rumble_4">Apri la configurazione dello streamer e copia qui lo Stream URL e la Stream key.</string>
+    <string name="live_platform_guide_rumble_5">Se non vuoi una nuova chiave ogni volta, crea una chiave stream fissa (static stream key) su rumble.com/account/static-stream-key e usa sempre quella.</string>
+
+    <!-- Telegram -->
+    <string name="live_platform_guide_telegram_1">Apri il tuo canale o gruppo su Telegram. Devi esserne il proprietario o un amministratore.</string>
+    <string name="live_platform_guide_telegram_2">Tocca il nome del canale in alto, poi l\'opzione per la diretta. In un gruppo si chiama videochat.</string>
+    <string name="live_platform_guide_telegram_3">Scegli di trasmettere con un\'altra app, poi copia qui l\'URL del server e la chiave stream.</string>
+    <string name="live_platform_guide_telegram_4">Avvia prima qui, poi avvia la trasmissione su Telegram.</string>
+
+    <!-- Bilibili -->
+    <string name="live_platform_req_bilibili">Bilibili consente di trasmettere da altre app solo agli account con almeno 5.000 follower e la verifica dell\'identità. Gli account registrati fuori dalla Cina continentale devono prima chiedere a Bilibili l\'accesso alle dirette.</string>
+    <string name="live_platform_guide_bilibili_1">Da un computer, accedi su link.bilibili.com per aprire il Centro dirette (直播中心).</string>
+    <string name="live_platform_guide_bilibili_2">Vai in La mia stanza (我的直播间), poi Impostazioni diretta (开播设置).</string>
+    <string name="live_platform_guide_bilibili_3">Scegli una categoria (i giochi per console sono in 单机游戏 › 主机游戏) e premi Avvia diretta (开始直播). Bilibili vieta di trasmettere alcuni giochi, quindi controlla la lista prima di andare in diretta.</string>
+    <string name="live_platform_guide_bilibili_4">Il server è già compilato. Copia la chiave stream (串流密钥) e incollala qui. Se l\'indirizzo del server (服务器地址) mostrato è diverso, incolla anche quello. La chiave cambia ogni volta che inizi.</string>
+    <string name="live_platform_guide_bilibili_5">Fermarsi qui non chiude la tua stanza. Chiudila anche su Bilibili.</string>
+
+    <!-- 虎牙 -->
+    <string name="live_platform_req_huya">Prima devi superare la verifica streamer di Huya.</string>
+    <string name="live_platform_guide_huya_1">Accedi su i.huya.com in un browser.</string>
+    <string name="live_platform_guide_huya_2">Apri Sono uno streamer (我是主播), poi Impostazioni streamer (主播设置).</string>
+    <string name="live_platform_guide_huya_3">Scegli la trasmissione remota (远程推流) e ottieni l\'indirizzo di trasmissione.</string>
+    <string name="live_platform_guide_huya_4">Copialo qui. Se ottieni un solo indirizzo lungo, incollalo per intero nella casella del server e verrà diviso in automatico.</string>
+    <string name="live_platform_guide_huya_5">Prima disattiva qualsiasi VPN, altrimenti potresti ricevere un server della regione sbagliata.</string>
+
+    <!-- 斗鱼 -->
+    <string name="live_platform_req_douyu">Su Douyu serve la verifica dell\'identità.</string>
+    <string name="live_platform_guide_douyu_1">Accedi su douyu.com e apri la pagina delle dirette nel centro creator.</string>
+    <string name="live_platform_guide_douyu_2">Premi Avvia diretta (开始直播).</string>
+    <string name="live_platform_guide_douyu_3">Copia qui l\'indirizzo RTMP e il codice della diretta (直播码). Inizia a trasmettere entro circa 5 minuti, altrimenti il codice scade e ne serve uno nuovo.</string>
+    <string name="live_platform_guide_douyu_4">Prima disattiva qualsiasi VPN, altrimenti potresti ricevere un server della regione sbagliata.</string>
+
+    <!-- 视频号 -->
+    <string name="live_platform_req_wechat_channels">Prima devi sbloccare la diretta tramite software (推流直播): un account verificato con almeno 500 follower, 10 video pubblici e 3 dirette già fatte. I giochi senza licenza di pubblicazione cinese (版号) non si possono trasmettere.</string>
+    <string name="live_platform_guide_wechat_channels_1">Da un computer, apri channels.weixin.qq.com e accedi inquadrando il codice QR con WeChat.</string>
+    <string name="live_platform_guide_wechat_channels_2">Nel menu a sinistra apri Diretta (直播), poi Gestione dirette (直播管理).</string>
+    <string name="live_platform_guide_wechat_channels_3">Compila categoria, copertina e titolo, poi fai clic su Crea (创建).</string>
+    <string name="live_platform_guide_wechat_channels_4">Copia qui l\'indirizzo push (推流地址) e la chiave push (推流密钥). L\'indirizzo vale 2 ore e smette di funzionare quando la diretta finisce.</string>
+    <string name="live_platform_guide_wechat_channels_5">Per finire, fai prima clic su Termina diretta (结束直播) nella pagina web, poi ferma la diretta qui.</string>
+
+    <!-- ツイキャス -->
+    <string name="live_platform_guide_twitcasting_1">Accedi su twitcasting.tv in un browser.</string>
+    <string name="live_platform_guide_twitcasting_2">Vai in Trasmetti (配信する), poi Trasmissione con strumenti (ツール配信).</string>
+    <string name="live_platform_guide_twitcasting_3">Apri le impostazioni degli strumenti (ツールとの連携設定), passa alla scheda Server / Chiave stream (サーバー/ストリームキー) e copia qui l\'URL e la chiave stream (ストリームキー).</string>
+    <string name="live_platform_guide_twitcasting_4">L\'URL cambia quando modifichi lì l\'impostazione della qualità, quindi ricopialo dopo ogni modifica.</string>
+
+    <!-- ニコニコ生放送 -->
+    <string name="live_platform_req_niconico">La maggior parte degli account può trasmettere fino a 720p. Il 1080p è aperto solo ad alcuni account.</string>
+    <string name="live_platform_guide_niconico_1">Accedi su live.nicovideo.jp e crea un programma (番組).</string>
+    <string name="live_platform_guide_niconico_2">L\'URL dello stream e la chiave stream compaiono sotto il player.</string>
+    <string name="live_platform_guide_niconico_3">Copiali entrambi qui. Se finiscono in giro, usa Rigenera (再発行) per averne di nuovi.</string>
+    <string name="live_platform_guide_niconico_4">Avvia la trasmissione qui. Quando compare l\'immagine, torna al browser e premi Avvia programma (番組開始).</string>
+
+    <!-- SOOP -->
+    <string name="live_platform_guide_soop_1">Accedi su dashboard.sooplive.com in un browser.</string>
+    <string name="live_platform_guide_soop_2">Apri le impostazioni della trasmissione da dispositivo esterno (외부장치 방송 설정). Le impostazioni dell\'encoder (인코더 설정) sono verso il fondo della pagina.</string>
+    <string name="live_platform_guide_soop_3">Copia il nome dello stream (스트림 이름) e incollalo qui: è la tua chiave stream. Il server è già compilato. Se l\'URL del server (서버 URL) mostrato è diverso, incolla anche quello.</string>
+
+    <!-- CHZZK -->
+    <string name="live_platform_req_chzzk">Ti serve un account Naver, e i minorenni non possono trasmettere su CHZZK.</string>
+    <string name="live_platform_guide_chzzk_1">Accedi su studio.chzzk.naver.com con il tuo account Naver.</string>
+    <string name="live_platform_guide_chzzk_2">Nel menu a sinistra apri Gestione trasmissione (방송 관리), poi Impostazioni (설정).</string>
+    <string name="live_platform_guide_chzzk_3">In impostazioni dello stream (스트림 설정), tocca Mostra chiave stream (스트림 키 보기) e copia qui la chiave. Il server è già compilato. Se CHZZK ne mostra uno diverso, incolla anche quello.</string>
+    <string name="live_platform_guide_chzzk_4">Dopo che lo stream si è collegato, premi Avvia trasmissione (방송 시작) in CHZZK Studio.</string>
+
+    <!-- VK Video Live -->
+    <string name="live_platform_req_vk_live">Ti serve un VK ID con l\'email confermata e un canale configurato.</string>
+    <string name="live_platform_guide_vk_live_1">Accedi su live.vkvideo.ru con il tuo VK ID.</string>
+    <string name="live_platform_guide_vk_live_2">Tocca il tuo avatar, poi Studio (Студия).</string>
+    <string name="live_platform_guide_vk_live_3">Apri Chiavi e widget (Ключи и виджеты).</string>
+    <string name="live_platform_guide_vk_live_4">Copia qui l\'URL del server e la chiave stream.</string>
+
+    <!-- Restream -->
+    <string name="live_platform_guide_restream_1">Accedi su app.restream.io e collega le piattaforme su cui vuoi trasmettere.</string>
+    <string name="live_platform_guide_restream_2">Avvia un nuovo stream e scegli di trasmettere con un encoder (RTMP).</string>
+    <string name="live_platform_guide_restream_3">Copia qui la chiave stream. Il server è già compilato.</string>
+    <string name="live_platform_guide_restream_4">Restream inoltra la tua diretta a tutte le piattaforme che hai collegato, così il telefono carica tutto una volta sola.</string>
+
+    <!-- Castr -->
+    <string name="live_platform_req_castr">Castr ha una prova gratuita, poi serve un piano a pagamento.</string>
+    <string name="live_platform_guide_castr_1">Accedi su castr.com e apri la tua dashboard.</string>
+    <string name="live_platform_guide_castr_2">Apri il tuo stream, o creane uno, e vai alla configurazione della sorgente.</string>
+    <string name="live_platform_guide_castr_3">Copia qui l\'URL del server e la chiave stream.</string>
+    <string name="live_platform_guide_castr_4">Aggiungi in Castr le piattaforme che vuoi. Castr inoltra la tua diretta a tutte.</string>
+
+    <!-- 自訂 -->
+    <string name="live_platform_guide_custom_1">Nelle impostazioni di trasmissione della tua piattaforma, cerca l\'indirizzo del server (inizia con rtmp:// o rtmps://) e la chiave stream. Di solito sta nella parte che spiega come trasmettere con OBS.</string>
+    <string name="live_platform_guide_custom_2">Incolla il server e la chiave. Se hai un solo indirizzo lungo con la chiave alla fine, incollalo per intero e verrà diviso in automatico.</string>
+    <string name="live_platform_guide_custom_3">Se la piattaforma offre rtmps://, usalo, così la tua chiave non viaggia in chiaro.</string>
+
+    <!--
+        推流錯誤翻成人話（docs/28 §4.6 錯誤頁），每種 PublishError 一條；鍵名對應見 PublishErrorAdvice。
+        動作按鈕的字也在這裡（live_error_action_*）。
+    -->
+    <string name="live_error_bad_url">Quell\'indirizzo del server non sembra giusto. Deve iniziare con rtmp:// o rtmps://.</string>
+    <string name="live_error_dns">Impossibile trovare quel server. Controlla l\'indirizzo e la connessione a internet.</string>
+    <string name="live_error_connect_timeout">Il server non ha risposto. Controlla la connessione e riprova.</string>
+    <string name="live_error_tls">Impossibile stabilire una connessione sicura. Controlla l\'indirizzo del server e verifica che data e ora del telefono siano corrette.</string>
+    <string name="live_error_handshake">Il server ha rifiutato la connessione. Probabilmente l\'indirizzo del server è sbagliato.</string>
+    <string name="live_error_rejected">La piattaforma non ha accettato la chiave stream. Potrebbe essere sbagliata o scaduta, oppure il tuo account non può ancora andare in diretta.</string>
+    <string name="live_error_network_lost">Connessione con la piattaforma persa.</string>
+    <string name="live_error_closed_by_server">La piattaforma ha chiuso la diretta. Potrebbe essere stata fermata da lì, oppure la stessa chiave è in diretta altrove.</string>
+    <string name="live_error_missing_key">Nessuna chiave stream salvata per questa destinazione. Incollala di nuovo per andare in diretta.</string>
+    <string name="live_error_unknown">Qualcosa è andato storto durante la diretta.</string>
+
+    <string name="live_error_action_repaste_key">Incolla di nuovo la chiave</string>
+    <string name="live_error_action_edit_server">Correggi l\'indirizzo del server</string>
+    <string name="live_error_action_check_network">Controlla la connessione</string>
+    <string name="live_error_action_see_requirements">Vedi i requisiti</string>
+    <string name="live_error_action_retry">Riprova</string>
+</resources>

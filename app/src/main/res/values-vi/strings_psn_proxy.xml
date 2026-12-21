@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  設定 → 網路 → PSN 連線代理（大陸等連不上 PSN 的地區用）。key 前綴 settings_psn_proxy_／settings_row_psn_proxy。
+  「PlayStation Network」「PSN」屬敘述性使用（04 §5.6 收窄後允許）；Clash、VPN、HTTP、SOCKS5 不翻譯。
+-->
+<resources>
+    <string name="settings_row_psn_proxy">Proxy kết nối PSN</string>
+    <string name="settings_row_psn_proxy_subtitle">Chỉ cần khi khó kết nối tới PlayStation Network</string>
+    <string name="settings_psn_proxy_value_auto">Tự động</string>
+    <string name="settings_psn_proxy_value_off">Tắt</string>
+
+    <string name="settings_psn_proxy_dialog_body">Nếu nơi bạn ở không kết nối được tới PlayStation Network, hãy cho lưu lượng PSN đi qua ứng dụng proxy trên điện thoại (ví dụ cổng cục bộ của Clash). Bản thân luồng game vẫn kết nối trực tiếp.</string>
+    <string name="settings_psn_proxy_vpn_tip">Nếu ứng dụng proxy đang chạy ở chế độ VPN, hãy thêm Relaypad vào danh sách bỏ qua của nó.</string>
+
+    <string name="settings_psn_proxy_mode_auto">Tự động (khuyên dùng)</string>
+    <string name="settings_psn_proxy_mode_auto_subtitle">Dùng proxy mà hệ thống hoặc ứng dụng VPN chia sẻ, nếu không có thì kết nối trực tiếp</string>
+    <string name="settings_psn_proxy_mode_off">Tắt</string>
+    <string name="settings_psn_proxy_mode_off_subtitle">Luôn kết nối trực tiếp tới PlayStation Network</string>
+    <string name="settings_psn_proxy_mode_manual">Thủ công</string>
+    <string name="settings_psn_proxy_mode_manual_subtitle">Dùng cổng cục bộ của ứng dụng proxy</string>
+
+    <string name="settings_psn_proxy_type">Loại</string>
+    <string name="settings_psn_proxy_host">Máy chủ</string>
+    <string name="settings_psn_proxy_port">Cổng</string>
+    <string name="settings_psn_proxy_host_error">Hãy nhập máy chủ.</string>
+    <string name="settings_psn_proxy_port_error">Hãy dùng cổng từ 1 đến 65535.</string>
+
+    <string name="settings_psn_proxy_detect">Tìm proxy cục bộ</string>
+    <string name="settings_psn_proxy_detecting">Đang tìm…</string>
+    <string name="settings_psn_proxy_detect_found">Đã tìm thấy %1$s</string>
+    <string name="settings_psn_proxy_detect_none">Không tìm thấy ứng dụng proxy nào trên các cổng thường dùng. Hãy kiểm tra xem ứng dụng có đang chạy không, hoặc tự nhập cổng.</string>
+
+    <string name="settings_psn_proxy_test">Kiểm tra kết nối</string>
+    <string name="settings_psn_proxy_testing">Đang kiểm tra…</string>
+    <string name="settings_psn_proxy_test_ok">Kết nối được · %1$d ms</string>
+    <string name="settings_psn_proxy_test_slow">Chậm · %1$d ms</string>
+    <string name="settings_psn_proxy_test_fail">Không kết nối được tới PlayStation Network</string>
+
+    <string name="settings_psn_proxy_save">Lưu</string>
+    <string name="settings_psn_proxy_cancel">Hủy</string>
+</resources>

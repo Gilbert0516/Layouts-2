@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 首頁快速連線（01 §4.6）：上次的主機在線時出現在首頁最上方 -->
+    <string name="home_quick_wake_title">Wake %1$s</string>
+    <string name="home_quick_wake_hint">In rest mode. Wake it first, then this button switches to Stream.</string>
+    <string name="home_quick_wake_sending">Sending the wake-up…</string>
+    <string name="home_quick_wake_sent">Wake-up sent. Give the console a few seconds.</string>
+    <string name="home_quick_wake_failed">Could not send the wake-up. Tap to try again.</string>
+
+    <!-- 桌面小工具（01 §4.6）。名稱與描述不得含商標字樣（04 §5.6） -->
+    <string name="widget_name">Console shortcut</string>
+    <string name="widget_description">Wake a paired console or jump straight into controller mode.</string>
+    <string name="widget_action_wake">Wake</string>
+    <string name="widget_action_connect">Connect</string>
+    <string name="widget_status_sending">Sending…</string>
+    <string name="widget_status_sent">Wake-up sent</string>
+    <string name="widget_status_failed">Wake-up failed</string>
+    <string name="widget_status_no_address">No known address</string>
+    <string name="widget_host_removed">Console removed</string>
+    <string name="widget_host_removed_hint">Tap to set up again</string>
+    <string name="widget_not_configured">No console picked</string>
+    <string name="widget_not_configured_hint">Tap to pick one</string>
+    <string name="widget_preview_name">Living room</string>
+
+    <!-- 小工具設定頁 -->
+    <string name="widget_config_title">Pick a console</string>
+    <string name="widget_config_subtitle">The widget wakes and connects to this one.</string>
+    <string name="widget_config_empty_title">No paired console yet</string>
+    <string name="widget_config_empty_description">Pair a console in the app first, then add the widget again.</string>
+    <string name="widget_config_open_app">Open the app</string>
+</resources>

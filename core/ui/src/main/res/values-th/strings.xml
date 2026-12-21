@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 元件內建的無障礙描述 -->
+    <string name="rp_expand">ขยาย</string>
+    <string name="rp_collapse">ยุบ</string>
+    <string name="rp_close">ปิด</string>
+    <string name="rp_check_passed">ผ่าน</string>
+    <string name="rp_check_failed">ไม่ผ่าน</string>
+    <string name="rp_step_of">ขั้นที่ %1$d จาก %2$d</string>
+</resources>

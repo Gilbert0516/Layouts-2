@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stream_connecting">Conectando…</string>
+    <string name="stream_reconnecting">Reconectando (%1$d/%2$d)</string>
+
+    <string name="stream_panel_title">Painel rápido</string>
+    <string name="stream_panel_quality">Qualidade de vídeo</string>
+    <string name="stream_quality_value">%1$dp · %2$d fps · %3$s</string>
+    <string name="stream_quality_live">%1$d fps · %2$dp</string>
+    <string name="stream_quality_unknown">Ainda não iniciada</string>
+    <string name="stream_quality_resolution">Resolução</string>
+    <string name="stream_quality_fps">Taxa de quadros</string>
+    <string name="stream_quality_fps_format">%1$d fps</string>
+    <string name="stream_quality_apply">Reconectar para aplicar</string>
+    <string name="stream_quality_apply_note">A imagem para por alguns segundos enquanto reconecta.</string>
+    <string name="stream_quality_remote_note">Na conexão remota não dá para trocar no meio da sessão. Sua escolha vale a partir da próxima conexão.</string>
+    <string name="stream_quality_more_note">1080p e 60 fps são recursos do Pro. Codec, bitrate e decodificador ficam em Configurações.</string>
+    <string name="stream_quality_more_note_free">Codec, bitrate e decodificador ficam em Configurações.</string>
+    <string name="stream_panel_scaling">Escala da imagem</string>
+    <string name="stream_scaling_fit">Ajustar à tela</string>
+    <string name="stream_scaling_stretch">Esticar para preencher</string>
+    <string name="stream_scaling_crop">Ampliar para preencher</string>
+    <string name="stream_panel_layout">Layout</string>
+    <string name="stream_layout_auto">Auto</string>
+    <string name="stream_layout_overlay">Sobreposto</string>
+    <string name="stream_layout_split">Dividido</string>
+    <string name="stream_layout_subtitle">“Dividido” separa a imagem e o controle na tela para um não cobrir o outro. “Auto” divide quando a tela está na vertical ou quando um dobrável está meio aberto.</string>
+    <string name="stream_pad_preset_compact">Compacto</string>
+    <string name="stream_pad_preset_standard">Padrão</string>
+    <string name="stream_pad_preset_subtitle">“Compacto” usa botões menores e mais discretos para cobrir menos a imagem. “Padrão” usa o controle em tamanho normal. “Personalizado” usa um layout criado por você.</string>
+    <string name="stream_pad_preset_custom">Personalizado</string>
+    <string name="stream_pad_preset_custom_empty">Ainda não há layouts personalizados. Crie um em Configurações, Layouts do controle.</string>
+    <string name="stream_panel_pad">Controle</string>
+    <string name="stream_pad_visible_subtitle">“Auto” oculta o controle na tela quando há um controle físico conectado. “Sempre” mantém os dois utilizáveis ao mesmo tempo.</string>
+    <string name="stream_pad_auto">Auto</string>
+    <string name="stream_pad_always">Sempre</string>
+    <string name="stream_pad_hidden">Oculto</string>
+    <string name="stream_pad_alpha">Opacidade da sobreposição</string>
+    <string name="stream_pad_scrim">Escurecer tela</string>
+    <string name="stream_pad_scrim_subtitle">Escurece a imagem para destacar os botões na tela. Em 0% fica desligado.</string>
+    <string name="stream_pad_coexist_hint">Um controle está conectado. Mostrar o controle na tela também?</string>
+    <string name="stream_pad_coexist_action">Mostrar os dois</string>
+    <string name="stream_pad_coexist_dismiss">Agora não</string>
+    <string name="stream_panel_actions">Ações</string>
+    <string name="stream_screenshot">Captura de tela</string>
+    <string name="stream_screenshot_saved">Captura de tela salva nas suas fotos.</string>
+    <string name="stream_screenshot_failed">Não foi possível salvar a captura de tela.</string>
+    <string name="stream_key_frame">Corrigir imagem</string>
+    <string name="stream_key_frame_requested">Pedimos ao console uma imagem nova.</string>
+    <string name="stream_switch_controller">Mudar para o modo controle</string>
+    <string name="stream_close_panel">Fechar</string>
+    <string name="stream_end_session">Encerrar sessão</string>
+    <string name="stream_hold_to_exit">Segure para sair</string>
+
+    <string name="stream_ok">OK</string>
+    <string name="stream_cancel">Cancelar</string>
+    <string name="stream_back_home">Voltar para a tela inicial</string>
+    <string name="stream_open_doctor">Diagnóstico de conexão</string>
+
+    <string name="stream_confirm_end_title">Encerrar a sessão?</string>
+    <string name="stream_confirm_end_text">O jogo continua rodando no console.</string>
+
+    <string name="stream_login_pin_title">PIN de login</string>
+    <string name="stream_login_pin_text">O console está pedindo o PIN que você definiu para o acesso remoto.</string>
+    <string name="stream_login_pin_hint">PIN de 4 dígitos</string>
+    <string name="stream_login_pin_incorrect">Esse PIN não funcionou. Tente de novo.</string>
+
+    <!-- 主機要求輸入文字（19 B1） -->
+
+    <string name="stream_end_stopped_title">Sessão encerrada</string>
+    <string name="stream_end_stopped_body">Você encerrou a sessão.</string>
+    <string name="stream_end_in_use_title">O console está ocupado</string>
+    <string name="stream_end_in_use_body">Alguém já está transmitindo deste console. Encerre aquela sessão e tente de novo.</string>
+    <string name="stream_end_shutdown_title">Console desligado</string>
+    <string name="stream_end_shutdown_body">O console foi desligado. Ative-o e comece de novo.</string>
+    <string name="stream_end_version_title">É preciso atualizar o app</string>
+    <string name="stream_end_version_body">O sistema do console foi atualizado. Aguarde uma atualização do app compatível com ele.</string>
+    <string name="stream_end_unreachable_title">Não foi possível alcançar o console</string>
+    <string name="stream_end_unreachable_body">Verifique se o celular e o console estão na mesma rede Wi-Fi e se o Remote Play está ligado.</string>
+    <string name="stream_end_unreachable_remote_body">O canal de dados até o console não conseguiu passar. Se um app de VPN ou de proxy estiver ligado, adicione o Relaypad à lista de exceções dele. Você também pode verificar a rede do console no diagnóstico de conexão.</string>
+    <string name="stream_end_vpn_hint">Havia uma VPN ligada durante esta conexão. Se for um app de VPN ou de proxy, adicione o Relaypad à lista de exceções dele e tente de novo.</string>
+    <string name="stream_end_setup_failed_title">O console não iniciou a sessão</string>
+    <string name="stream_end_setup_failed_body">A conexão com o console foi feita, mas o console parou enquanto a sessão estava começando. Espere um pouco e tente de novo. Se continuar acontecendo, toque em \"Compartilhar diagnóstico\" e envie para nós.</string>
+    <string name="stream_share_diagnostics">Compartilhar diagnóstico</string>
+    <string name="stream_end_disconnected_title">Conexão perdida</string>
+    <string name="stream_end_disconnected_body">O console derrubou a conexão. Normalmente é sinal fraco de Wi-Fi.</string>
+    <string name="stream_end_unknown_title">Sessão encerrada</string>
+    <string name="stream_end_unknown_body">A sessão foi encerrada por um motivo desconhecido.</string>
+    <string name="stream_end_regist_title">O console recusou a conexão</string>
+    <string name="stream_end_regist_body">O console não conseguiu entrar na sua conta. Verifique se ele está conectado a uma conta, se o Remote Play está ativado e se o app usa a mesma conta.</string>
+    <string name="stream_end_remote_play_off_title">O Remote Play está desligado no console</string>
+    <string name="stream_end_remote_play_off_body">O console está ligado, mas não aceita conexões do Remote Play. No console, abra Configurações, Sistema, Remote Play, ative Ativar Remote Play e tente de novo.</string>
+    <string name="stream_end_not_found_title">Console não salvo</string>
+    <string name="stream_end_not_found_body">Este console não está mais na sua lista. Adicione de novo para transmitir.</string>
+    <string name="stream_end_repair_title">O pareamento precisa ser refeito</string>
+    <string name="stream_end_repair_body">Não é possível ler as chaves salvas deste console. Pareie com ele de novo.</string>
+    <string name="stream_end_no_address_title">Nenhum endereço salvo</string>
+    <string name="stream_end_no_address_body">Encontre o console na sua rede primeiro e depois inicie a transmissão.</string>
+
+    <string name="stream_share">Compartilhar</string>
+
+    <string name="stream_usb_pad_title">Controle por USB</string>
+    <string name="stream_usb_pad_permission">Permita o acesso por USB para usar os gatilhos adaptáveis e a vibração</string>
+    <string name="stream_usb_pad_grant">Permitir</string>
+    <string name="stream_usb_pad_busy_title">Acesso USB bloqueado</string>
+    <string name="stream_usb_pad_busy_body">Outro driver neste celular está usando o controle, então os efeitos não podem ser enviados. Conecte-o por Bluetooth.</string>
+
+    <string name="stream_minimal_mode">Modo mínimo</string>
+    <string name="stream_minimal_mode_subtitle">Oculta o controle na tela e mantém só a imagem</string>
+
+    <string name="stream_perf_overlay">Sobreposição de desempenho</string>
+    <string name="stream_perf_overlay_subtitle">Mostra os números de vídeo e de rede em tempo real sobre a imagem</string>
+    <string name="stream_perf_style_compact">Compacto</string>
+    <string name="stream_perf_style_detailed">Detalhado</string>
+    <string name="stream_stats_video">Vídeo</string>
+    <string name="stream_stats_fps">Quadros</string>
+    <string name="stream_stats_bitrate">Bitrate</string>
+    <string name="stream_stats_rtt">Tempo de resposta</string>
+    <string name="stream_stats_loss">Perda de pacotes</string>
+    <string name="stream_stats_decode">Decodificação</string>
+    <string name="stream_stats_render">Renderização</string>
+    <string name="stream_stats_total">Total ≈ tempo de resposta + decodificação + renderização</string>
+    <string name="stream_stats_latency_short">Latência</string>
+    <string name="stream_stats_loss_short">Perda</string>
+
+    <string name="stream_notice_hevc_unavailable">Este aparelho não consegue decodificar HEVC, então a transmissão está usando H.264.</string>
+    <string name="stream_notice_hdr_unavailable">Este aparelho ou esta tela não consegue mostrar HDR, então a transmissão está usando SDR.</string>
+    <string name="stream_notice_codec_ps4_h264">O PS4 só transmite em H.264, então o HEVC está desativado para este console.</string>
+    <string name="stream_notice_fsr_unavailable">Este aparelho não consegue usar FSR, então a imagem está sendo exibida diretamente.</string>
+    <string name="stream_notice_mic_denied">A permissão do microfone foi negada.</string>
+    <string name="stream_notice_mic_failed">Não foi possível iniciar o microfone.</string>
+    <string name="stream_notice_mic_not_connected">Conecte-se ao console primeiro.</string>
+    <string name="stream_cant_display">O console está mostrando algo que não pode ser transmitido. A imagem volta quando você sair dessa tela.</string>
+
+    <string name="stream_remote_title">Conexão remota</string>
+    <string name="stream_remote_back">Voltar</string>
+    <string name="stream_remote_cancel">Cancelar</string>
+    <string name="stream_remote_retry">Tentar de novo</string>
+    <string name="stream_remote_open_doctor">Abrir o diagnóstico de conexão</string>
+    <string name="stream_remote_failed_section">Não foi possível conectar</string>
+    <string name="stream_remote_retrying">A primeira tentativa não passou. Tentando de novo com uma busca de portas mais ampla.</string>
+    <string name="stream_remote_step_token">Entrando na sua conta</string>
+    <string name="stream_remote_step_session">Abrindo uma sessão remota</string>
+    <string name="stream_remote_step_addresses">Trocando endereços de rede</string>
+    <string name="stream_remote_step_direct">Montando uma conexão direta</string>
+    <string name="stream_remote_fail_no_account">Adicione uma conta primeiro. Tanto entrar no app quanto entrar pelo navegador funcionam; a busca por Online ID não.</string>
+    <string name="stream_remote_fail_needs_relogin">O login desta conta expirou, ou foi feito antes de a conexão remota existir. Entre de novo e tente outra vez.</string>
+    <string name="stream_remote_fail_needs_match">Este console ainda não foi associado a um console da sua conta. Abra “Consoles da sua conta” e escolha uma vez.</string>
+    <string name="stream_remote_fail_needs_pairing">Este console não tem chaves de pareamento neste celular. Pareie com ele uma vez em casa primeiro.</string>
+    <string name="stream_remote_fail_host_remote_off">A conexão remota está desligada no próprio console. Ligue em Configurações, Sistema, Remote Play, Ativar Remote Play.</string>
+    <string name="stream_remote_fail_check_remote_play">Confira também se o Remote Play continua ativado no console: Configurações, Sistema, Remote Play, Ativar Remote Play.</string>
+    <string name="stream_remote_fail_psn">O serviço de contas não respondeu. Verifique a sua conexão e tente de novo em instantes. Se for difícil acessar a PlayStation Network onde você está, vá em Configurações, Proxy de conexão PSN para enviar o tráfego da PSN pelo app de proxy do seu celular.</string>
+    <string name="stream_remote_fail_host_offline">O console não respondeu. Verifique se ele está ligado ou em modo de repouso e se \"Manter conexão com a internet\" e \"Permitir ligar o console pela rede\" estão ativados nas configurações de energia dele.</string>
+    <string name="stream_remote_fail_nat_symmetric">A sua rede atual não permite uma conexão direta. Tente outra rede, ative a busca de portas nas configurações ou use uma VPN que coloque você na mesma rede do console.</string>
+    <string name="stream_remote_fail_cgnat">A sua operadora divide um mesmo endereço público entre vários usuários, então o console não consegue alcançar você diretamente. Encaminhar portas à mão não adianta aqui; tente outra rede ou uma VPN.</string>
+    <string name="stream_remote_fail_signaling_timeout">O console recebeu a solicitação, mas a resposta demorou demais para voltar pela PlayStation Network. Tente de novo. Se a PSN estiver lenta ou instável onde você está, ajuste Configurações, Proxy de conexão PSN. Confira também se \"Manter conexão com a internet\" está ativado nas configurações de energia do console.</string>
+    <string name="stream_remote_fail_host_network_strict">Do lado do seu celular está tudo certo, mas o console está atrás de mais de uma camada de NAT (o modem não está em modo bridge ou a operadora usa CGNAT), então uma conexão direta raramente passa. Coloque o modem em modo bridge ou ative o UPnP no roteador, peça um endereço IP público à operadora ou use uma VPN doméstica como o Tailscale.</string>
+    <string name="stream_remote_fail_vpn_blocking">Um app de VPN ou de proxy neste celular está capturando a transmissão do jogo. Adicione o Relaypad à lista de exceções dele (proxy por app) e depois informe a porta local dele em Configurações, Proxy de conexão PSN, por exemplo 127.0.0.1:7890.</string>
+    <string name="stream_remote_fail_punch">Não foi possível alcançar o console diretamente. Isso geralmente significa que a rede bloqueia: tente outra rede ou use uma VPN que coloque você na mesma rede do console.</string>
+    <string name="stream_remote_fail_cancelled">Cancelado.</string>
+    <string name="stream_remote_fail_unknown">Não foi possível conectar. O diagnóstico de conexão mostra qual parte da rede está com problema.</string>
+    <string name="stream_remote_fail_disabled">A conexão remota está temporariamente indisponível. Atualize o app ou tente de novo mais tarde.</string>
+    <string name="stream_remote_open_accounts">Ir para Contas</string>
+    <string name="stream_remote_open_match">Associar o console</string>
+    <string name="stream_remote_open_pairing">Parear um console</string>
+    <string name="stream_remote_open_psn_proxy">Configurações do proxy de conexão PSN</string>
+
+    <string name="stream_external_stage_title">A imagem está na TV</string>
+    <string name="stream_external_stage_body">Esta tela é o seu controle. Desconecte o cabo ou pare o espelhamento para a imagem voltar para cá.</string>
+    <string name="stream_external_locked">Tem uma tela conectada. Com o Pro, só o jogo vai para ela e o controle fica aqui no celular.</string>
+    <string name="stream_external_locked_action">Desbloquear</string>
+    <string name="stream_external_hint_title">Ative o modo jogo da TV</string>
+    <string name="stream_external_hint_body">Nos modos de imagem normais, a maioria das TVs acrescenta de 60 a 120 ms de atraso. O modo jogo derruba isso para 10 a 30 ms, e é a mudança que mais faz diferença. O cabo também é mais rápido que o espelhamento sem fio, que acrescenta outros 100 ms ou mais.</string>
+    <string name="stream_external_hint_dismiss">Entendi</string>
+
+    <!-- 直播助手（docs/28 §4.1、§7.2）：QuickPanel 入口、HDR 提示、返回確認多的一句 -->
+    <string name="stream_live_entry">Entrar ao vivo</string>
+    <string name="stream_live_entry_subtitle">Faça live deste jogo no seu canal</string>
+    <string name="stream_live_entry_active">Você está ao vivo. Toque para ver os controles da live.</string>
+    <string name="stream_live_hdr_notice">O HDR está ligado, então as cores da sua live podem parecer desbotadas. Para cores fiéis, desligue o HDR nas configurações e reconecte.</string>
+    <string name="stream_confirm_end_live">Você está ao vivo. Sair desta tela encerra a sua live.</string>
+</resources>

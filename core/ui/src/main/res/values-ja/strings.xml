@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- コンポーネント組み込みのユーザー補助説明 -->
+    <string name="rp_expand">開く</string>
+    <string name="rp_collapse">閉じる</string>
+    <string name="rp_close">閉じる</string>
+    <string name="rp_check_passed">問題なし</string>
+    <string name="rp_check_failed">問題あり</string>
+    <string name="rp_step_of">ステップ %1$d / %2$d</string>
+</resources>

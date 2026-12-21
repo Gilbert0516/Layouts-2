@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="connect_log_token_refreshed">계정 로그인 정보를 새로 고쳤어요</string>
+    <string name="connect_log_token_reused">계정 로그인이 아직 유효해서 그대로 써요</string>
+    <string name="connect_log_nat_ok">직접 연결이 가능한 네트워크 유형이에요</string>
+    <string name="connect_log_nat_strict">제한이 엄격한 네트워크 유형이라 한 번 더 시도할 수도 있어요</string>
+    <string name="connect_log_upnp_searching">라우터에 UPnP 지원 여부를 묻는 중…</string>
+    <string name="connect_log_upnp_found">라우터가 UPnP를 지원해서 포트를 열었어요</string>
+    <string name="connect_log_upnp_not_found">라우터에 UPnP가 없어서 건너뛰었어요</string>
+    <string name="connect_log_upnp_skipped">이 네트워크는 전에도 UPnP가 없어서 건너뛰었어요</string>
+    <string name="connect_log_public_address">공인 주소: %1$s</string>
+    <string name="connect_log_public_address_found">공인 주소를 찾았어요</string>
+    <string name="connect_log_session_created">PlayStation Network에 세션을 열었어요</string>
+    <string name="connect_log_console_notified">PlayStation Network에 콘솔 알림을 요청했어요</string>
+    <string name="connect_log_waiting_console">콘솔 응답을 기다리는 중…</string>
+    <string name="connect_log_console_answered_from">콘솔이 %1$s에서 응답했어요</string>
+    <string name="connect_log_console_answered">콘솔이 응답했어요</string>
+    <string name="connect_log_connected">직접 연결에 성공했어요</string>
+    <string name="connect_log_retrying">첫 시도가 통하지 않아 다른 방법으로 다시 시도해요</string>
+    <string name="connect_log_registering">이 휴대폰을 콘솔에 등록하는 중…</string>
+    <string name="connect_log_registered_with">%1$s에 등록했어요</string>
+    <string name="connect_log_registered">콘솔에 등록했어요</string>
+    <string name="connect_log_failed">이번에는 연결하지 못했어요</string>
+</resources>

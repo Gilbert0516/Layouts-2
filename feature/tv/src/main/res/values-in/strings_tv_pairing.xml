@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tv_pairing_step_progress">Langkah %1$d dari %2$d</string>
+    <string name="tv_pairing_method_account_id_title">Masukkan Account ID</string>
+    <string name="tv_pairing_method_account_id_desc">Berfungsi di semua konsol. Lihat di aplikasi pada ponsel Anda.</string>
+    <string name="tv_pairing_account_id_where">Di ponsel, buka Relaypad lalu masuk ke Setelan → Akun untuk melihat Account ID Anda, lalu ketik di sini.</string>
+    <string name="tv_pairing_account_id_placeholder">12 karakter, biasanya diakhiri =</string>
+    <string name="tv_pairing_discover_empty_desc">Sambungkan TV ini ke jaringan yang sama dengan konsol, dan biarkan konsol menyala atau dalam mode istirahat. Anda juga bisa mengetik alamatnya di bawah.</string>
+    <string name="tv_pairing_discover_network_warning">TV ini tidak berada di jaringan lokal. Bermain secara lokal membutuhkan TV dan konsol di jaringan yang sama.</string>
+    <string name="tv_pairing_code_input_hint">Pilih kolom, lalu masukkan angka dengan keypad atau tombol angka di remote.</string>
+    <string name="tv_pairing_pad_delete">Hapus</string>
+    <string name="tv_pairing_pad_clear">Kosongkan</string>
+    <string name="tv_pairing_saving">Menyimpan konsol…</string>
+</resources>

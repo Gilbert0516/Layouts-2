@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- feature-hosts 共用字串（帳號路徑、探索、配對、喚醒）。精靈頁面字串在 strings_wizard.xml，主機管理與帳號頁在 strings_manage.xml。 -->
+
+    <!-- Account ID 三條路徑（01 §4.1 步 2） -->
+    <string name="hosts_account_existing">Saved accounts</string>
+    <string name="hosts_account_in_use">In use</string>
+    <string name="hosts_account_masked">%1$s••••••••</string>
+    <string name="hosts_account_paths">Get your Account ID</string>
+    <string name="hosts_account_recommended">Recommended</string>
+    <string name="hosts_account_path_embedded_title">Sign in inside the app</string>
+    <string name="hosts_account_path_embedded_desc">Sign in with your password on the official page, without leaving the app. Passkeys do not work here — choose the browser for those.</string>
+    <string name="hosts_account_path_browser_title">Sign in with your browser</string>
+    <string name="hosts_account_path_browser_desc">Opens your browser, so passkeys and password managers work. The address is picked up automatically when you come back.</string>
+    <string name="hosts_account_path_online_id_title">Use your Online ID</string>
+    <string name="hosts_account_path_online_id_desc">No sign-in. Local pairing only; remote connection needs a sign-in later.</string>
+    <string name="hosts_account_login_notice">The sign-in page belongs to the console maker. This app has no server and never sees your password.</string>
+    <string name="hosts_account_try_other_path">Try another way below.</string>
+    <string name="hosts_account_reopen_login">Open the sign-in page again</string>
+    <string name="hosts_account_relogin_notice">That account’s sign-in has expired. Sign in again to keep using it.</string>
+    <string name="hosts_account_back_to_paths">Choose another way</string>
+    <string name="hosts_account_browser_steps">1. Tap the button below to open the sign-in page.\n2. Sign in. The browser then lands on a blank page — that is expected.\n3. Copy the whole address from the address bar.\n4. Come back here. The address is picked up automatically.</string>
+    <string name="hosts_account_redirect_label">The address looks like this</string>
+    <string name="hosts_account_redirect_hint">Copy the whole thing, including the part after code=. Nothing is shown on that page, so the address bar is the only place to get it.</string>
+    <string name="hosts_account_paste_manual">If it was not picked up, paste it here</string>
+    <string name="hosts_account_open_browser">Open sign-in page</string>
+    <string name="hosts_account_paste_label">Redirect address</string>
+    <string name="hosts_account_paste_hint">https://…/redirect?code=…</string>
+    <string name="hosts_account_paste_from_clipboard">Paste from clipboard</string>
+    <string name="hosts_account_online_id_steps">Enter the Online ID shown on the console. It is looked up through a public service.</string>
+    <string name="hosts_account_online_id_label">Online ID</string>
+    <string name="hosts_account_lookup">Look up</string>
+    <string name="hosts_account_online_id_limit">Online ID only works for local pairing on 4th gen consoles below 8.0.</string>
+    <string name="hosts_account_error_no_code">That address has no sign-in code. Copy the full redirect address.</string>
+    <string name="hosts_account_error_login_page">The sign-in page could not be loaded.</string>
+    <string name="hosts_account_error_network">No network. Check your connection and try again.</string>
+    <string name="hosts_account_error_service">The account service did not respond as expected.</string>
+    <string name="hosts_account_error_expired">That sign-in code has expired. Open the sign-in page again to get a new one.</string>
+    <string name="hosts_account_error_not_found">No account with that Online ID was found.</string>
+    <!-- Online ID 查詢服務沒回應（27 A2）：直接給下一步，畫面同時展開「登入 PSN」 -->
+    <string name="hosts_account_error_online_id_service">The Online ID lookup isn\'t responding right now. Sign in to PlayStation Network instead.</string>
+    <string name="hosts_account_error_account_id_format">That is not a valid Account ID. It is 12 characters and usually ends with =.</string>
+
+    <!-- 兩層路徑選擇器（docs/16 §1.2） -->
+    <string name="hosts_account_group_sign_in_title">Sign in to PlayStation Network</string>
+    <string name="hosts_account_group_sign_in_desc">Gets your Account ID and keeps you signed in, so you can also connect from outside your home network.</string>
+    <string name="hosts_account_group_local_title">Local setup only</string>
+    <string name="hosts_account_group_local_desc">No sign-in. Enough to pair on your own network; connecting from outside needs a sign-in later.</string>
+    <string name="hosts_account_advanced_show">Advanced</string>
+    <string name="hosts_account_advanced_hide">Hide advanced</string>
+    <string name="hosts_account_path_account_id_title">Enter an Account ID</string>
+    <string name="hosts_account_path_account_id_desc">Type the 12-character ID from a device where you are already signed in. Nothing is sent anywhere.</string>
+    <string name="hosts_account_account_id_steps">Open this app on a device that is already signed in, copy the Account ID from its account list, and type it here.</string>
+    <string name="hosts_account_account_id_label">Account ID</string>
+    <string name="hosts_account_account_id_hint">12 characters, usually ending with =</string>
+    <string name="hosts_account_account_id_use">Use this ID</string>
+    <!-- Account ID 欄打進 Online ID 或 email 時的即時提示（docs/38 B1） -->
+    <string name="hosts_account_account_id_looks_online_id">That looks like an Online ID, your PlayStation name. The Account ID is a different 12-character code. If you don\'t have one, sign in instead.</string>
+    <string name="hosts_account_account_id_looks_email">That looks like an email address. Sign in to PlayStation Network instead.</string>
+    <string name="hosts_account_account_id_sign_in_instead">Sign in instead</string>
+    <!-- 帳號步選擇器底下的出口：回首頁並打開「沒有主機」面板（docs/38 B2） -->
+    <string name="hosts_account_no_account_exit">I don\'t have a PlayStation account or console</string>
+
+    <!-- 內嵌登入頁載不起來時的分類文案（docs/16 §2.3） -->
+    <string name="hosts_account_web_error_http">The sign-in page returned an error (HTTP %1$d).</string>
+    <string name="hosts_account_web_error_ssl">The sign-in page has a security certificate this device does not trust, so it was not opened.</string>
+    <string name="hosts_account_web_error_blank">The sign-in page loaded but stayed empty. Some networks and devices block it here.</string>
+    <string name="hosts_account_web_error_network">The sign-in page could not be reached. Check your connection.</string>
+    <string name="hosts_account_web_error_renderer">The sign-in page stopped responding and had to be reloaded.</string>
+    <string name="hosts_account_web_retry">Try again</string>
+    <string name="hosts_account_web_use_browser">Use the browser instead</string>
+    <!-- 帳號頁的「重新登入」入口（09 二-4）；其餘帳號頁字串在 strings_manage.xml -->
+    <string name="hosts_accounts_relogin">Sign in again</string>
+
+    <!-- 探索、喚醒、配對（步 3、步 4） -->
+    <string name="hosts_discovery_failed">Scanning failed. Check that Wi‑Fi is on.</string>
+    <string name="hosts_wake_sent">Wake-up sent. Give the console a few seconds.</string>
+    <string name="hosts_wake_failed">Could not send the wake-up packet.</string>
+    <string name="hosts_pair_error_account">Add an account before pairing.</string>
+    <string name="hosts_pair_error_failed">Pairing failed. Check the pairing code and try again.</string>
+</resources>

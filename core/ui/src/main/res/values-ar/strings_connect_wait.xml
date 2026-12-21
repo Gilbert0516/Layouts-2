@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rp_connect_wait_estimate">يستغرق عادةً من 20 إلى 40 ثانية</string>
+    <string name="rp_connect_wait_details_show">عرض التفاصيل</string>
+    <string name="rp_connect_wait_details_hide">إخفاء التفاصيل</string>
+    <string name="rp_connect_wait_details_empty">لم يُسجَّل شيء بعد.</string>
+    <string name="rp_connect_wait_tip_label">نصيحة</string>
+    <string name="rp_connect_wait_tip_setup_once">هذا الإعداد مرة واحدة فقط. بعدها يكفي أن تضغط «العب» في الشاشة الرئيسية.</string>
+    <string name="rp_connect_wait_tip_psn_wait">معظم هذا الانتظار هو وقت إيصال PlayStation Network الطلب إلى جهاز الألعاب. لا شيء عالق.</string>
+    <string name="rp_connect_wait_tip_same_wifi">على شبكة Wi-Fi نفسها التي يتصل بها جهاز الألعاب، يتصل «العب» خلال ثوانٍ قليلة.</string>
+    <string name="rp_connect_wait_tip_wake_settings">لتشغيل جهاز الألعاب وأنت خارج المنزل، فعّل «البقاء متصلًا بالإنترنت» و«تمكين تشغيل جهاز الألعاب من الشبكة» في إعدادات الطاقة لديه.</string>
+    <string name="rp_connect_wait_tip_5ghz">شبكة Wi-Fi بتردد 5 GHz للهاتف وكابل لجهاز الألعاب يمنحان أسلس صورة.</string>
+    <string name="rp_connect_wait_tip_mobile_data">بيانات الجوال تعمل أيضًا، وتستهلك نحو 2 إلى 6 GB في الساعة. من «الإعدادات ← بيانات الجوال» يمكنك خفض البث إلى 720p.</string>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 麥克風擷取（01 §4.2）；執行期權限由 feature 頁面請求 -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+</manifest>

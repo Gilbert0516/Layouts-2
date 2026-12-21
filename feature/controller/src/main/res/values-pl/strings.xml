@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Ekran kontrolera -->
+    <string name="controller_title">Kontroler</string>
+    <string name="controller_menu">Menu</string>
+    <string name="controller_hold_to_exit">Przytrzymaj, aby wyjść</string>
+    <string name="controller_hud_battery">BAT %1$d%%</string>
+    <string name="controller_close_menu">Zamknij</string>
+    <string name="controller_exit">Wyjdź</string>
+    <string name="controller_open_doctor">Diagnostyka połączenia</string>
+    <string name="controller_ok">OK</string>
+    <string name="controller_cancel">Anuluj</string>
+    <string name="controller_retry">Ponów</string>
+    <string name="controller_unlock">Odblokuj</string>
+
+    <string name="controller_phase_loading">Wczytywanie</string>
+    <string name="controller_phase_connecting">Łączenie</string>
+    <string name="controller_phase_waking">Próba %1$d</string>
+    <string name="controller_phase_connected">Połączono</string>
+    <string name="controller_phase_ended">Zakończono</string>
+    <string name="controller_phase_failed">Niepowodzenie</string>
+
+    <string name="controller_section_layout">Układ</string>
+    <string name="controller_remote_layout">Układ pilota</string>
+    <string name="controller_remote_layout_subtitle">Duże klawisze do aplikacji multimedialnych</string>
+    <string name="controller_layout_current">Bieżący</string>
+    <string name="controller_layout_remote_note">Układ pilota jest włączony. Wyłącz go, aby wybrać inny układ.</string>
+    <string name="controller_edit_layout">Edytuj układ</string>
+
+    <string name="controller_section_input">Wejście</string>
+    <string name="controller_gyro">Czujniki ruchu</string>
+    <string name="controller_gyro_subtitle">Wysyłaj żyroskop i akcelerometr</string>
+    <string name="controller_haptics">Wibracje przycisków</string>
+    <string name="controller_mic">Mikrofon</string>
+    <string name="controller_mic_muted">Wyciszony</string>
+    <string name="controller_mic_live">Aktywny</string>
+
+    <string name="controller_section_actions">Akcje</string>
+    <string name="controller_wake">Wybudź konsolę</string>
+    <string name="controller_sleep">Uśpij konsolę</string>
+    <string name="controller_home">Ekran główny konsoli</string>
+    <string name="controller_lock">Zablokuj ekran</string>
+    <string name="controller_lock_subtitle">Ignoruj dotyk do czasu odblokowania</string>
+    <string name="controller_switch_stream">Przełącz na strumieniowanie</string>
+
+    <string name="controller_notice_wake_sent">Pakiet wybudzający wysłany. Daj konsoli kilka sekund.</string>
+    <string name="controller_notice_wake_failed">Nie udało się wysłać pakietu wybudzającego.</string>
+    <string name="controller_notice_sleep_sent">Żądanie uśpienia wysłane.</string>
+
+    <string name="controller_login_pin_title">PIN logowania</string>
+    <string name="controller_login_pin_hint">Wpisz PIN wyświetlony na konsoli</string>
+    <string name="controller_login_pin_incorrect">Błędny PIN, spróbuj ponownie.</string>
+
+    <string name="controller_ended_title">Sesja zakończona</string>
+    <string name="controller_failed_title">Nie można uruchomić</string>
+    <string name="controller_error_not_found">Ta konsola nie jest już zapisana.</string>
+    <string name="controller_error_needs_repair">Po przywróceniu kopii brakuje kluczy parowania. Sparuj konsolę ponownie.</string>
+    <string name="controller_error_no_address">Adres tej konsoli nie jest znany. Najpierw ją wyszukaj.</string>
+    <string name="controller_error_start_failed">Nie udało się rozpocząć sesji.</string>
+
+    <string name="controller_quit_stopped">Zatrzymano.</string>
+    <string name="controller_quit_refused">Konsola odrzuciła połączenie.</string>
+    <string name="controller_quit_in_use">Remote Play jest już używane na konsoli.</string>
+    <string name="controller_quit_crash">Konsola nieoczekiwanie zakończyła sesję.</string>
+    <string name="controller_quit_version">Ta wersja systemu konsoli nie jest jeszcze obsługiwana. Poczekaj na aktualizację aplikacji.</string>
+    <string name="controller_quit_unreachable">Nie udało się połączyć z konsolą.</string>
+    <string name="controller_quit_disconnected">Konsola rozłączyła połączenie.</string>
+    <string name="controller_quit_shutdown">Konsola została wyłączona.</string>
+    <string name="controller_quit_regist_failed">Konsola nie mogła zalogować się do Twojego konta. Sprawdź, czy konsola jest zalogowana, czy włączono na niej zdalne odtwarzanie i czy aplikacja używa tego samego konta.</string>
+    <string name="controller_quit_remote_play_off">Remote Play jest wyłączone w konsoli. Na konsoli otwórz Ustawienia → System → Remote Play, włącz opcję Włącz Remote Play i spróbuj ponownie.</string>
+    <string name="controller_quit_unknown">Nieznana przyczyna.</string>
+
+    <!-- Edytor układu -->
+    <string name="editor_section_control">Wybrany element</string>
+    <string name="editor_select_hint">Dotknij elementu, aby go wybrać, przeciągnij, aby przesunąć.</string>
+    <string name="editor_size">Rozmiar</string>
+    <string name="editor_opacity">Krycie</string>
+    <string name="editor_hide">Ukryj ten element</string>
+    <string name="editor_show">Pokaż ten element</string>
+    <string name="editor_section_layout">Układ</string>
+    <string name="editor_presets">Gotowe układy</string>
+    <string name="editor_presets_text">Zastąp bieżący układ gotowym.</string>
+    <string name="editor_export">Eksportuj JSON</string>
+    <string name="editor_export_subtitle">Kopiuje układ do schowka</string>
+    <string name="editor_import">Importuj JSON</string>
+    <string name="editor_import_subtitle">Wczytuje układ ze schowka</string>
+    <string name="editor_close">Zamknij</string>
+    <string name="editor_save">Zapisz</string>
+    <string name="editor_unsaved">Niezapisane zmiany</string>
+    <string name="editor_saved">Układ zapisany.</string>
+    <string name="editor_import_failed">Schowek nie zawiera poprawnego układu.</string>
+    <string name="editor_imported">Układ zaimportowany. Zapisz, aby go zachować.</string>
+    <string name="editor_exported">Układ skopiowany do schowka.</string>
+    <string name="editor_panel_expand">Pokaż panel edycji</string>
+    <string name="editor_panel_collapse">Ukryj panel edycji</string>
+    <string name="editor_panel_swap_side">Przenieś panel na drugą stronę</string>
+
+    <!-- 佈局清單頁（19 B2c） -->
+    <string name="layouts_title">Układy pada</string>
+    <string name="layouts_hint">Dotknij układu, aby go edytować. Zmiany we wbudowanym układzie zapisują się jako kopia.</string>
+    <string name="layouts_tab_landscape">Poziomo</string>
+    <string name="layouts_tab_portrait">Pionowo</string>
+    <string name="layouts_builtin_tag">Wbudowany</string>
+    <string name="layouts_rename">Zmień nazwę</string>
+    <string name="layouts_rename_title">Zmień nazwę układu</string>
+    <string name="layouts_rename_hint">Ta nazwa pojawia się w trybie pada w menu, w sekcji „Układ”.</string>
+    <string name="layouts_rename_label">Nazwa</string>
+    <string name="layouts_delete">Usuń</string>
+    <string name="layouts_delete_title">Usunąć ten układ?</string>
+    <string name="layouts_delete_text">Układ %1$s zostanie usunięty. Tej operacji nie można cofnąć.</string>
+    <string name="controller_section_gamepad">Fizyczny kontroler</string>
+    <string name="controller_gamepad_none">Nie podłączono kontrolera. Kontrolery Bluetooth i USB są przekazywane automatycznie.</string>
+    <string name="controller_gamepad_active">Używany: %1$s. Otwórz menu, aby pokazać pad ekranowy.</string>
+    <string name="controller_virtual_pad">Pad ekranowy</string>
+    <string name="controller_virtual_pad_subtitle">„Auto” pokazuje pad ekranowy na tej stronie, a ukrywa go tylko podczas strumieniowania, gdy podłączony jest kontroler. „Zawsze” pokazuje go w obu miejscach.</string>
+    <string name="controller_pad_auto">Auto</string>
+    <string name="controller_pad_always">Zawsze</string>
+    <string name="controller_pad_hidden">Ukryty</string>
+    <string name="controller_gamepad_connected_hint">Podłączono %1$s. Aby widzieć grę na tym telefonie, przełącz na strumieniowanie.</string>
+    <string name="controller_pad_alpha">Krycie pada ekranowego</string>
+    <string name="controller_confirm_end_title">Zakończyć sesję?</string>
+    <string name="controller_confirm_end_text">Połączenie z konsolą zostanie zamknięte.</string>
+    <string name="controller_mic_off">Wyłączony. Dotknij, aby włączyć</string>
+    <string name="controller_notice_mic_denied">Odmówiono uprawnienia do mikrofonu.</string>
+    <string name="controller_notice_mic_failed">Nie udało się uruchomić mikrofonu.</string>
+    <string name="controller_notice_mic_not_connected">Najpierw połącz się z konsolą.</string>
+    <string name="controller_gamepad_mapping">Mapowanie przycisków</string>
+
+    <!-- Mapowanie przycisków -->
+    <string name="mapping_title">Mapowanie przycisków</string>
+    <string name="mapping_back">Wstecz</string>
+    <string name="mapping_section_devices">Kontrolery</string>
+    <string name="mapping_selected">Edytowany</string>
+    <string name="mapping_empty_title">Nie podłączono kontrolera</string>
+    <string name="mapping_empty_description">Podłącz kontroler przez Bluetooth lub USB, a potem wróć tutaj.</string>
+    <string name="mapping_section_test">Test na żywo</string>
+    <string name="mapping_section_buttons">Przyciski</string>
+    <string name="mapping_unbound">Nieprzypisany</string>
+    <string name="mapping_clear">Wyczyść</string>
+    <string name="mapping_section_combos">Kombinacje</string>
+    <string name="mapping_combos_note">Kombinacje przycisków są stałe. Aby wywołać PS, touchpad lub MIC jednym przyciskiem, przypisz wybraną funkcję w sekcji „Przyciski” powyżej.</string>
+    <string name="mapping_section_axes">Drążki</string>
+    <string name="mapping_invert">Odwróć</string>
+    <string name="mapping_reset">Resetuj</string>
+    <string name="mapping_save">Zapisz</string>
+    <string name="mapping_cancel">Anuluj</string>
+    <string name="mapping_capture_title">Przypisz %1$s</string>
+    <string name="mapping_capture_text">Naciśnij przycisk na kontrolerze.</string>
+    <string name="mapping_saved">Mapowanie zapisane dla tego kontrolera.</string>
+    <string name="mapping_reset_done">Przywrócono domyślne mapowanie. Zapisz, aby je zachować.</string>
+</resources>

@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 初回セットアップの 5 ステップ。共通文字列は strings.xml -->
+
+    <!-- 共通の操作 -->
+    <string name="hosts_wizard_next">次へ</string>
+    <string name="hosts_wizard_back">戻る</string>
+    <string name="hosts_wizard_skip">あとで設定する</string>
+
+    <!-- ようこそ -->
+    <string name="hosts_wizard_welcome_title">ゲーム機を設定する</string>
+    <string name="hosts_wizard_welcome_steps_title">3 ステップで遊べます</string>
+    <string name="hosts_wizard_welcome_steps_desc">アカウントにログインし、ゲーム機を選んで、このスマートフォンを登録します。設定は 1 回だけです。</string>
+    <string name="hosts_wizard_welcome_need_title">ご自身の PS5 か PS4 が必要です</string>
+    <string name="hosts_wizard_welcome_need_desc">Relaypad は自宅のゲーム機に接続します。ゲームは含まれていません。</string>
+    <string name="hosts_wizard_welcome_ads_title">広告なし、定期購入なし</string>
+    <string name="hosts_wizard_welcome_ads_desc">プレイ中に広告が出ることはなく、月額料金もかかりません。</string>
+    <string name="hosts_wizard_welcome_action">はじめる</string>
+    <string name="hosts_wizard_welcome_prepare_title">まずリモートプレイをオンに</string>
+    <string name="hosts_wizard_welcome_prepare_desc">ゲーム機で次をオンにしてください：設定 → システム → Remote Play → リモートプレイを有効にする。あとはゲーム機の電源を入れたまま、またはスタンバイモードにしておくだけです。</string>
+
+    <!-- ステップ 1 ゲーム機の種類 -->
+    <string name="hosts_wizard_console_title">お使いのゲーム機はどれですか</string>
+    <string name="hosts_wizard_console_gen5_title">第5世代</string>
+    <string name="hosts_wizard_console_gen5_desc">現行世代です。デジタル版とスリムモデルを含みます。</string>
+    <string name="hosts_wizard_console_gen4_title">第4世代</string>
+    <string name="hosts_wizard_console_gen4_desc">1 つ前の世代です。スリムモデルと上位モデルを含みます。</string>
+    <string name="hosts_wizard_console_firmware_label">システムソフトウェアのバージョン</string>
+    <string name="hosts_wizard_console_firmware_hint">ゲーム機の「設定 → システム → システムソフトウェア」で確認できます。</string>
+    <string name="hosts_wizard_console_firmware_modern_title">8.0 以降</string>
+    <string name="hosts_wizard_console_firmware_modern_desc">Account ID の取得にログインが必要です。</string>
+    <string name="hosts_wizard_console_firmware_legacy_title">7.x</string>
+    <string name="hosts_wizard_console_firmware_legacy_desc">アカウントとゲーム機に表示されるコードでペアリングします。</string>
+    <string name="hosts_wizard_console_firmware_ancient_title">7.0 より前</string>
+    <string name="hosts_wizard_console_firmware_ancient_desc">アカウントとゲーム機に表示されるコードでペアリングします。</string>
+
+    <!-- ステップ 2 Account ID -->
+    <string name="hosts_wizard_account_title">Account ID を取得</string>
+    <string name="hosts_wizard_account_selected">%1$s を使用中</string>
+    <string name="hosts_wizard_account_online_id_blocked">お使いのゲーム機はログイン済みの Account ID を必要とするため、Online ID の方法は使えません。</string>
+
+    <!-- ステップ 3 ゲーム機を探す -->
+    <string name="hosts_wizard_discover_title">ゲーム機を探す</string>
+    <string name="hosts_wizard_discover_scanning">このネットワークを検索中…</string>
+    <string name="hosts_wizard_discover_found_label">このネットワークのゲーム機</string>
+    <string name="hosts_wizard_discover_empty_title">ゲーム機が見つかりません</string>
+    <string name="hosts_wizard_discover_empty_desc">スマートフォンをゲーム機と同じ Wi‑Fi につなぎ、ゲーム機は電源を入れたままかスタンバイモードにしておいてください。下にアドレスを直接入力することもできます。</string>
+    <string name="hosts_wizard_discover_vpn_warning">VPN がオンになっているため、ネットワーク検索ではゲーム機を見つけられません。自宅にいる場合は、VPN をオフにしてもう一度検索してください。自宅の VPN 経由でつないでいる場合は、アカウント上のゲーム機から選ぶか、IP アドレスを入力してください。</string>
+    <string name="hosts_wizard_discover_vpn_action">VPN 設定を開く</string>
+    <string name="hosts_wizard_discover_network_warning">このスマートフォンは Wi-Fi に接続していません。ローカル接続には、スマートフォンとゲーム機が同じネットワークにある必要があります。</string>
+    <string name="hosts_wizard_discover_network_action">Wi-Fi 設定を開く</string>
+    <string name="hosts_wizard_discover_manual_label">アドレスを入力</string>
+    <string name="hosts_wizard_discover_manual_field">ゲーム機の IP</string>
+    <string name="hosts_wizard_discover_manual_hint">192.168.1.24</string>
+    <string name="hosts_wizard_discover_manual_error">192.168.1.24 のような形式で入力してください。</string>
+    <string name="hosts_wizard_discover_manual_action">このアドレスを使う</string>
+    <string name="hosts_wizard_discover_wake">ゲーム機を起動</string>
+    <string name="hosts_wizard_discover_waking">起動中…</string>
+    <string name="hosts_wizard_host_ready">準備完了</string>
+    <string name="hosts_wizard_host_standby">スタンバイモード</string>
+    <string name="hosts_wizard_host_unknown">応答なし</string>
+    <string name="hosts_wizard_consoles_title">ゲーム機を選ぶ</string>
+    <string name="hosts_wizard_consoles_found_label">あなたのゲーム機</string>
+    <string name="hosts_wizard_consoles_empty_desc">まだ見つかっていません。スマートフォンをゲーム機と同じ Wi‑Fi につなぎ、ゲーム機は電源を入れたままかスタンバイモードにしてください。ログインすると、アカウントに登録されたゲーム機も表示されます。</string>
+    <string name="hosts_wizard_consoles_presence_both">このネットワーク + アカウント</string>
+    <string name="hosts_wizard_consoles_presence_lan">このネットワーク</string>
+    <string name="hosts_wizard_consoles_presence_psn">アカウントのみ</string>
+    <string name="hosts_wizard_consoles_paired">設定済み</string>
+    <string name="hosts_wizard_consoles_remote_off">このゲーム機は Remote Play がオフです</string>
+    <string name="hosts_wizard_consoles_same_name">別のゲーム機と同じ名前のため、自動で対応付けできません</string>
+    <string name="hosts_wizard_consoles_needs_account">アカウントにログインするか、このゲーム機と同じネットワークにつないでください。</string>
+    <string name="hosts_wizard_consoles_rescan">もう一度検索</string>
+    <string name="hosts_wizard_consoles_manual">IP アドレスを入力</string>
+    <string name="hosts_wizard_consoles_manual_generation_hint">入力したアドレスからは機種がわからないので、ご自分で機種を選んでください。</string>
+    <string name="hosts_wizard_consoles_manual_needs_generation">このアドレスを使う前に、ゲーム機の機種を選んでください。</string>
+    <string name="hosts_wizard_consoles_psn_loading">アカウントに登録されたゲーム機を読み込み中…</string>
+    <string name="hosts_wizard_consoles_psn_relogin">PlayStation Network のログインの有効期限が切れたため、アカウントのゲーム機は表示されていません。もう一度ログインすると表示されます。</string>
+    <string name="hosts_wizard_consoles_psn_unreachable">PlayStation Network に接続できなかったため、このネットワークのゲーム機だけを表示しています。</string>
+
+    <!-- ステップ 4 PIN でペアリング -->
+    <string name="hosts_wizard_pair_title">ゲーム機とペアリング</string>
+    <string name="hosts_wizard_pair_intro">ゲーム機で次を開いてください：</string>
+    <string name="hosts_wizard_pair_path_gen5">設定 → システム → Remote Play → 機器を登録する</string>
+    <string name="hosts_wizard_pair_path_gen4">設定 → Remote Play 接続設定 → 機器を追加する</string>
+    <string name="hosts_wizard_pair_code_label">ペアリングコード</string>
+    <string name="hosts_wizard_pair_code_hint">8 桁</string>
+    <string name="hosts_wizard_pair_paste">貼り付け</string>
+    <string name="hosts_wizard_pair_console_pin_label">ゲーム機のパスコード（任意）</string>
+    <string name="hosts_wizard_pair_console_pin_hint">4 桁</string>
+    <string name="hosts_wizard_pair_console_pin_desc">新しい機器を追加するときにゲーム機がパスコードを求める場合にだけ必要です。</string>
+    <string name="hosts_wizard_pair_diagram_console">ゲーム機の画面上</string>
+    <string name="hosts_wizard_pair_hint">ゲーム機に 8 桁のコードが表示されます。5 分以内に下に入力してください。</string>
+    <string name="hosts_wizard_remote_play_hint">ゲーム機で次をオンにしてください：設定 → システム → Remote Play → リモートプレイを有効にする。オフのままだと、ゲーム機にはまったく接続できません。</string>
+    <string name="hosts_wizard_pair_countdown_label">コードの有効期限</string>
+    <string name="hosts_wizard_pair_expired">コードの有効期限が切れました。ゲーム機で新しいコードを取得してください。</string>
+    <string name="hosts_wizard_pair_retry">もう一度試す</string>
+    <string name="hosts_wizard_pair_cancel">ペアリングを中止</string>
+    <string name="hosts_wizard_pair_action">ペアリング</string>
+    <string name="hosts_wizard_pair_running">ペアリング中…</string>
+    <string name="hosts_wizard_register_title">このゲーム機を設定</string>
+    <string name="hosts_wizard_register_method_intro">このスマートフォンをゲーム機に追加する方法を選んでください。どちらの方法でも、設定後の使い方は同じです。</string>
+    <string name="hosts_wizard_register_method_pin_title">ペアリングコードでペアリング</string>
+    <string name="hosts_wizard_register_method_pin_desc">ゲーム機の電源がすでに入っていればいちばん早く、ペアリングは数秒で終わります。ゲーム機の前で機器を登録する画面を開き、表示された 8 桁のコードを入力してください。スマートフォンとゲーム機は同じネットワークにつないでおく必要があります。</string>
+    <string name="hosts_wizard_register_method_pin_unavailable">スマートフォンがゲーム機と同じネットワークにあるときだけ使えます。このゲーム機はアカウント経由でしか見つかっていません。</string>
+    <string name="hosts_wizard_register_method_psn_title">ペアリングコードなしで設定</string>
+    <string name="hosts_wizard_register_method_psn_desc">ゲーム機の前に行く必要はなく、スタンバイモードでもかまいませんが、30 秒ほどかかります。ゲーム機で Remote Play がオンになっていて、インターネットに接続できる必要があります。</string>
+    <string name="hosts_wizard_register_change_method">別の方法を選ぶ</string>
+    <string name="hosts_wizard_register_limits">ゲーム機の電源が入っているかスタンバイモードで、Remote Play がオン、システムソフトウェアが最新、そしてインターネットに接続できる必要があります。</string>
+    <string name="hosts_wizard_register_step_token">アカウント情報を更新中</string>
+    <string name="hosts_wizard_register_step_session">セッションを開始中</string>
+    <string name="hosts_wizard_register_step_addresses">アドレスを交換中</string>
+    <string name="hosts_wizard_register_step_register">ゲーム機に登録中</string>
+    <string name="hosts_wizard_register_cancel">設定を中止</string>
+    <string name="hosts_wizard_register_cancelled">ペアリングコードなしの設定を中止しました。ゲーム機のペアリングコードを使う方法は、そのまま使えます。</string>
+    <string name="hosts_wizard_register_retry_psn">ペアリングコードなしでもう一度試す</string>
+    <string name="hosts_wizard_register_failed_disabled">ペアリングコードなしの設定は、今はオフになっています。ゲーム機のペアリングコードを使ってペアリングしてください。</string>
+    <string name="hosts_wizard_register_failed_account">ペアリングコードなしの設定には、ログイン済みの PlayStation Network アカウントが必要です。ゲーム機のペアリングコードを使ってペアリングしてください。</string>
+    <string name="hosts_wizard_register_failed_relogin">PlayStation Network のログインの有効期限が切れました。もう一度ログインするか、ゲーム機のペアリングコードを使ってペアリングしてください。</string>
+    <string name="hosts_wizard_register_failed_psn">PlayStation Network に接続できませんでした。接続を確認するか、ゲーム機のペアリングコードを使ってペアリングしてください。</string>
+    <string name="hosts_wizard_register_failed_offline">ゲーム機から応答がありません。電源を入れるかスタンバイモードにしてもう一度試すか、ペアリングコードを使ってペアリングしてください。</string>
+    <string name="hosts_wizard_register_failed_punch">ゲーム機への直接の接続を開けませんでした。1 つのアドレスを多くの人で共有する携帯回線など、これを遮断するネットワークがあります。ゲーム機のペアリングコードを使ってペアリングしてください。</string>
+    <string name="hosts_wizard_register_failed_rejected">ゲーム機に要求を断られました。ゲーム機のペアリングコードを使ってペアリングしてください。</string>
+    <string name="hosts_wizard_register_failed_not_primary">このゲーム機はアカウントのメインのゲーム機ではないため、ペアリングコードなしでは設定できません。ゲーム機のペアリングコードを使ってペアリングしてください。</string>
+    <string name="hosts_wizard_register_failed_timeout">ペアリングコードなしの設定に時間がかかりすぎました。ゲーム機のペアリングコードを使ってペアリングしてください。</string>
+    <string name="hosts_wizard_register_needs_address">このゲーム機はアカウント経由でしか見つかっていないため、ペアリングコードを使うためのアドレスがありません。スマートフォンをゲーム機と同じネットワークにつないで、もう一度検索してください。</string>
+    <string name="hosts_wizard_register_failed_unknown">ペアリングコードなしの設定ができませんでした。ゲーム機のペアリングコードを使ってペアリングしてください。</string>
+    <string name="hosts_wizard_register_pin_manual">ペアリングコードなしの設定は、リストから選んだゲーム機だけで使えます。アドレスを入力した場合は、ゲーム機のペアリングコードを使ってペアリングしてください。</string>
+    <string name="hosts_wizard_register_pin_not_signed_in">このアカウントはログインせずに追加されたため、ペアリングコードなしの設定は使えません。ゲーム機のペアリングコードを使ってペアリングしてください。次回コードを省きたい場合は、ログインしてアカウントを追加してください。</string>
+    <string name="hosts_wizard_register_pin_gen4">第4世代のゲーム機は、ゲーム機のペアリングコードでしか設定できません。</string>
+    <string name="hosts_wizard_register_pin_ambiguous">アカウントに同じ名前のゲーム機が複数あるため、このゲーム機を対応付けできません。戻って「ペアリングコードなしで設定」と表示されているものを選ぶか、ゲーム機のペアリングコードを使ってペアリングしてください。</string>
+    <string name="hosts_wizard_register_pin_not_on_account">PlayStation Network アカウントにこのゲーム機が見つからないため、ペアリングコードなしでは設定できません。ゲーム機が同じアカウントでログインしているか確認するか、ゲーム機のペアリングコードを使ってペアリングしてください。</string>
+    <string name="hosts_wizard_register_pin_remote_off">このゲーム機は Remote Play がオフのため、ペアリングコードなしでは設定できません。設定 → システム → Remote Play でオンにするか、ゲーム機のペアリングコードを使ってペアリングしてください。</string>
+
+    <!-- ステップ 5 かんたん診断 -->
+    <string name="hosts_wizard_check_title">かんたん診断</string>
+    <string name="hosts_wizard_check_all_good">問題ありません</string>
+    <string name="hosts_wizard_check_issue_one">問題 1 件</string>
+    <string name="hosts_wizard_check_issues">問題 %1$d 件</string>
+    <string name="hosts_wizard_check_network_title">ローカルネットワーク</string>
+    <string name="hosts_wizard_check_network_pass">スマートフォンは Wi‑Fi または有線ネットワークにつながっています。</string>
+    <string name="hosts_wizard_check_network_fail">スマートフォンがローカルネットワークにつながっていません。</string>
+    <string name="hosts_wizard_check_network_fix">スマートフォンをゲーム機と同じ Wi‑Fi につないでください。モバイルデータ通信では自宅のゲーム機に届きません。</string>
+    <string name="hosts_wizard_check_vpn_title">VPN とフィルタリング</string>
+    <string name="hosts_wizard_check_vpn_pass">ローカルの通信を横取りしているものはありません。</string>
+    <string name="hosts_wizard_check_vpn_fail">VPN またはフィルタリングアプリがオンになっていて、ゲーム機が応答しませんでした。</string>
+    <string name="hosts_wizard_check_vpn_fix">自宅にいる場合は、VPN、プライベート DNS、広告ブロックのアプリをオフにしてから、この診断をもう一度開いてください。自宅の VPN 経由でつないでいる場合は、VPN で自宅のネットワークにアクセスできる設定になっているか確認してください。</string>
+    <string name="hosts_wizard_check_vpn_tunnel">VPN はオンですが、ゲーム機はそれを経由して応答しています。</string>
+    <string name="hosts_wizard_check_console_title">ゲーム機</string>
+    <string name="hosts_wizard_check_console_pass">ゲーム機がこのネットワークで応答しました。</string>
+    <string name="hosts_wizard_check_console_standby">ゲーム機はスタンバイモードです。</string>
+    <string name="hosts_wizard_check_console_standby_fix">「ゲーム機を起動」をタップするか、ゲーム機の電源ボタンを押してください。</string>
+    <string name="hosts_wizard_check_console_pending">このネットワークではまだ見つかっていません。</string>
+    <string name="hosts_wizard_check_console_pending_fix">ゲーム機の電源を入れ、スマートフォンと同じネットワークにつないでおいてください。</string>
+    <string name="hosts_wizard_check_pairing_title">ペアリング</string>
+    <string name="hosts_wizard_check_pairing_pass">このスマートフォンはゲーム機とペアリング済みです。</string>
+    <string name="hosts_wizard_check_pairing_fail">このスマートフォンはまだペアリングされていません。</string>
+    <string name="hosts_wizard_check_pairing_fix">ペアリングの手順に戻り、ゲーム機で取得した新しいコードを入力してください。</string>
+    <string name="hosts_wizard_check_via_psn">ペアリングコードなしで設定しました。</string>
+    <string name="hosts_wizard_check_via_pin">ゲーム機のペアリングコードで設定しました。</string>
+    <string name="hosts_wizard_check_controller">コントローラーを使う</string>
+    <string name="hosts_wizard_check_stream">ストリーミングを開始</string>
+    <string name="hosts_wizard_check_home">ホーム</string>
+</resources>

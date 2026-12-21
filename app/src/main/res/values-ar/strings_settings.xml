@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- الإعدادات والجودة والخصوصية وحول التطبيق والتراخيص (العربية). النص الأصلي في values/strings_settings.xml. -->
+<resources>
+
+    <!-- صفوف صفحة الإعدادات -->
+    <string name="settings_section_pro">Pro</string>
+    <string name="settings_row_pro">الترقية إلى Pro</string>
+    <string name="settings_row_pro_subtitle">1080p · 60 fps · الاتصال عن بُعد · TV</string>
+    <string name="settings_row_pro_unlocked">تم فتح Pro</string>
+    <string name="settings_row_pro_unlocked_subtitle">كل ميزات Pro متاحة على هذا الجهاز.</string>
+    <string name="settings_row_scaling">تحجيم الصورة</string>
+    <string name="settings_row_scaling_subtitle">اضغط لتبديل طريقة ملء الصورة للشاشة</string>
+    <string name="settings_row_mobile_data">بيانات الجوال</string>
+    <string name="settings_row_mobile_data_subtitle">استخدام 720p بمعدل 30 fps على بيانات الجوال</string>
+    <string name="settings_row_pip">صورة داخل صورة</string>
+    <string name="settings_row_pip_subtitle">مواصلة البث في نافذة صغيرة عند مغادرة التطبيق</string>
+    <string name="settings_row_gamepads">تعيين الأزرار</string>
+    <string name="settings_row_gamepads_subtitle">أيدي التحكم الفعلية</string>
+    <string name="settings_row_privacy">الخصوصية</string>
+    <string name="settings_row_privacy_subtitle">ما نجمعه وما لا نجمعه</string>
+    <string name="settings_row_about">حول التطبيق</string>
+
+    <!-- صفحة الجودة -->
+    <string name="quality_title">جودة الفيديو</string>
+    <string name="quality_section_resolution">الدقة</string>
+    <string name="quality_section_fps">معدل الإطارات</string>
+    <string name="quality_section_codec">الترميز</string>
+    <string name="quality_section_scaling">تحجيم الصورة</string>
+    <string name="quality_scaling_fit">ملاءمة الشاشة</string>
+    <string name="quality_scaling_fit_subtitle">يعرض الصورة كاملة، مع أشرطة سوداء عند اختلاف النسبة</string>
+    <string name="quality_scaling_stretch">تمديد للملء</string>
+    <string name="quality_scaling_stretch_subtitle">يملأ الشاشة ويشوّه الصورة</string>
+    <string name="quality_scaling_crop">تكبير للملء</string>
+    <string name="quality_scaling_crop_subtitle">يملأ الشاشة ويقتطع الحواف</string>
+    <string name="quality_section_bitrate">معدل البت</string>
+    <string name="quality_summary_format">%1$s · %2$d fps</string>
+    <string name="quality_fps_format">%1$d fps</string>
+    <string name="quality_bitrate_auto">تلقائي</string>
+    <string name="quality_bitrate_auto_subtitle">يستخدم معدل البت الموصى به للدقة المختارة</string>
+    <string name="quality_bitrate_manual">يدوي</string>
+    <string name="quality_codec_unsupported_device">غير مدعوم على هذا الجهاز</string>
+    <string name="quality_codec_unsupported_screen">هذه الشاشة لا تدعم HDR</string>
+    <string name="quality_codec_unavailable">غير متاح مؤقتًا</string>
+    <string name="quality_codec_ps5_only">PS5 فقط؛ يبث PS4 دائمًا بترميز H.264</string>
+    <string name="quality_section_decoder">فك الترميز</string>
+    <string name="quality_decoder_auto">تلقائي</string>
+    <string name="quality_decoder_auto_desc">يختار وحدة فك ترميز عتادية منخفضة التأخير عند توفرها</string>
+    <string name="quality_decoder_hardware">العتاد فقط</string>
+    <string name="quality_decoder_hardware_desc">لا يعود أبدًا إلى فك الترميز البرمجي</string>
+    <string name="quality_decoder_hw">العتاد</string>
+    <string name="quality_decoder_sw">البرمجيات</string>
+    <string name="quality_decoder_low_latency">تأخير منخفض</string>
+
+    <!-- FSR（Pro، 02 §4）：يتطلب تغيير الإعداد بدء بث جديد، لأن مسار GL خط أنابيب آخر -->
+    <string name="quality_section_enhance">التحسين</string>
+    <string name="quality_fsr">رفع الدقة بـ FSR</string>
+    <string name="quality_fsr_subtitle">يرفع دقة البث ليملأ الشاشة ويزيد حدّته</string>
+    <string name="quality_fsr_sharpening_format">مستوى الحدّة: %1$s</string>
+    <string name="quality_fsr_restart">يسري عند بدء البث في المرة التالية</string>
+    <string name="quality_hint">يبث الإصدار المجاني حتى 720p · 30 fps. الإعدادات الأعلى تحتاج إلى Pro.</string>
+
+    <!-- صفحة الخصوصية -->
+    <string name="privacy_title">الخصوصية</string>
+    <string name="privacy_collect_title">ما نجمعه</string>
+    <string name="privacy_collect_body">أحداث استخدام مجهولة الهوية وإعدادات عن بُعد، لنرى أي الشاشات تتعطل ولنوقف ميزة ما عندما يعطّلها تحديث لجهاز الألعاب. ويمكنك إيقاف الإحصاءات أدناه. لا تحمل الأحداث أبدًا Account ID الخاص بك ولا عنوان IP ولا اسم جهاز الألعاب.</string>
+    <string name="privacy_no_collect_title">ما لا نجمعه</string>
+    <string name="privacy_no_collect_body">لا يوجد حساب في هذا التطبيق ولا خادم لنا بينك وبين جهاز الألعاب. مفاتيح الإقران ورموز تسجيل الدخول مشفّرة بمخزن مفاتيح Android وتبقى على هذا الجهاز. ولا يُرسَل إلينا أي شيء تدخله. والاستثناء الوحيد هو البحث بـ Online ID: إذ يُرسَل الاسم الذي تكتبه إلى خدمة عامة تابعة لجهة خارجية (psn.flipscreen.games) للعثور على Account ID الخاص بك.</string>
+    <string name="privacy_signin_title">لماذا تسجيل الدخول</string>
+    <string name="privacy_signin_body">صفحة تسجيل الدخول تعود للشركة المصنّعة لجهاز الألعاب، لا لنا. ويبقى الرمز المميز لتسجيل الدخول على هذا الجهاز، ولا يُرسَل إلا إلى خدمات الشركة المصنّعة لجهاز الألعاب: لقراءة Account ID الخاص بك، وعرض أجهزة الألعاب في حسابك، وإعداد جهاز ألعاب بدون رمز، والاتصال من خارج شبكتك المنزلية، وتمكين تشخيص الاتصال من التحقق مما إذا كان Remote Play مفعّلًا.</string>
+
+    <!-- صفحة حول التطبيق -->
+    <string name="about_title">حول التطبيق</string>
+    <string name="about_row_source">الشيفرة المصدرية</string>
+    <string name="about_section_help">المساعدة</string>
+    <string name="about_section_app">معلومات التطبيق</string>
+    <string name="about_trademark_title">إشعار العلامات التجارية</string>
+    <string name="about_trademark_notice">العلامات التالية هي علامات تجارية لشركة Sony Interactive Entertainment Inc.: PlayStation®، PS4®، PS5®. Relaypad عميل Remote Play مستقل يعمل مع هذه الأجهزة، ولا يرتبط بشركة Sony ولا يحظى بترخيصها أو موافقتها. وهو مخصّص للاستخدام على أجهزة تملكها، وبحسابك الخاص، ومع محتوى تملكه أو لديك ترخيص باستخدامه. ولا يتجاوز Relaypad الحماية من النسخ، ولا يتخطّى أي تحقق من الحساب أو الترخيص، ولا يتيح القرصنة.</string>
+
+    <!-- صفحة التراخيص -->
+    <string name="licenses_title">تراخيص المصادر المفتوحة</string>
+    <string name="licenses_summary">هذا التطبيق برنامج حر مرخّص بموجب AGPL-3.0.</string>
+    <string name="licenses_summary_with_source">هذا التطبيق برنامج حر مرخّص بموجب AGPL-3.0. المصدر: %1$s</string>
+    <string name="licenses_section_third_party">مكوّنات من أطراف أخرى</string>
+    <string name="licenses_section_license">الترخيص</string>
+    <string name="licenses_loading">جارٍ التحميل…</string>
+
+</resources>

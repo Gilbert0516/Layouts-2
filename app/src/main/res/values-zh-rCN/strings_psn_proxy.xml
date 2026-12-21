@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 设置 → 网络 → PSN 连接代理。「主机」在本 app 指 PS 主机，代理的 Host 字段译作「地址」以免混淆。 -->
+<resources>
+    <string name="settings_row_psn_proxy">PSN 连接代理</string>
+    <string name="settings_row_psn_proxy_subtitle">连不上 PlayStation Network 的地区才需要</string>
+    <string name="settings_psn_proxy_value_auto">自动</string>
+    <string name="settings_psn_proxy_value_off">关闭</string>
+
+    <string name="settings_psn_proxy_dialog_body">所在地区连不上 PlayStation Network 时，可以让 PSN 流量走手机上的代理软件（比如 Clash 的本地端口）；游戏串流本身仍然直连。</string>
+    <string name="settings_psn_proxy_vpn_tip">如果代理软件开的是 VPN 模式，建议把 Relaypad 加进它的绕过列表。</string>
+
+    <string name="settings_psn_proxy_mode_auto">自动（推荐）</string>
+    <string name="settings_psn_proxy_mode_auto_subtitle">系统或 VPN 软件提供了代理就用，没有就直连</string>
+    <string name="settings_psn_proxy_mode_off">关闭</string>
+    <string name="settings_psn_proxy_mode_off_subtitle">始终直连 PlayStation Network</string>
+    <string name="settings_psn_proxy_mode_manual">手动</string>
+    <string name="settings_psn_proxy_mode_manual_subtitle">填写代理软件的本地端口</string>
+
+    <string name="settings_psn_proxy_type">类型</string>
+    <string name="settings_psn_proxy_host">地址</string>
+    <string name="settings_psn_proxy_port">端口</string>
+    <string name="settings_psn_proxy_host_error">请填写地址。</string>
+    <string name="settings_psn_proxy_port_error">端口要在 1 到 65535 之间。</string>
+
+    <string name="settings_psn_proxy_detect">检测本地代理</string>
+    <string name="settings_psn_proxy_detecting">检测中…</string>
+    <string name="settings_psn_proxy_detect_found">找到 %1$s</string>
+    <string name="settings_psn_proxy_detect_none">常用端口上没找到代理软件。确认它正在运行，或者手动填写端口。</string>
+
+    <string name="settings_psn_proxy_test">测试连接</string>
+    <string name="settings_psn_proxy_testing">测试中…</string>
+    <string name="settings_psn_proxy_test_ok">能连上 · %1$d ms</string>
+    <string name="settings_psn_proxy_test_slow">偏慢 · %1$d ms</string>
+    <string name="settings_psn_proxy_test_fail">连不上 PlayStation Network</string>
+
+    <string name="settings_psn_proxy_save">保存</string>
+    <string name="settings_psn_proxy_cancel">取消</string>
+</resources>

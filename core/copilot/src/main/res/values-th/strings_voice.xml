@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 語音指令關鍵詞（docs/23/06 §3.8）。名稱與順序跟 values/strings_voice.xml 一致。泰語口語，含玩家常用的英文音譯（แคป、แมพ、ไมค์）。 -->
+<resources>
+    <string-array name="voice_cmd_map">
+        <item>เปิดแผนที่</item>
+        <item>ดูแผนที่</item>
+        <item>เปิดแมพ</item>
+        <item>แผนที่</item>
+        <item>แมพ</item>
+    </string-array>
+    <string-array name="voice_cmd_pause">
+        <item>หยุดชั่วคราว</item>
+        <item>หยุดเกม</item>
+        <item>พักเกม</item>
+        <item>หยุดก่อน</item>
+        <item>หยุด</item>
+    </string-array>
+    <string-array name="voice_cmd_screenshot">
+        <item>แคปหน้าจอ</item>
+        <item>แคปจอ</item>
+        <item>ถ่ายภาพหน้าจอ</item>
+        <item>ภาพหน้าจอ</item>
+        <item>สกรีนช็อต</item>
+        <item>แคป</item>
+    </string-array>
+    <string-array name="voice_cmd_share">
+        <item>แชร์</item>
+        <item>แชร์หน่อย</item>
+        <item>แชร์อันนี้</item>
+        <item>ปุ่มครีเอท</item>
+        <item>ปุ่ม create</item>
+    </string-array>
+    <string-array name="voice_cmd_home">
+        <item>กลับหน้าหลัก</item>
+        <item>ไปหน้าหลัก</item>
+        <item>หน้าหลัก</item>
+        <item>ปุ่ม ps</item>
+        <item>ปุ่มพีเอส</item>
+        <item>โฮม</item>
+    </string-array>
+    <string-array name="voice_cmd_touchpad">
+        <item>ทัชแพด</item>
+        <item>กดทัชแพด</item>
+        <item>แตะทัชแพด</item>
+        <item>คลิกทัชแพด</item>
+    </string-array>
+    <string-array name="voice_cmd_mic">
+        <item>ปิดไมค์</item>
+        <item>เปิดไมค์</item>
+        <item>ปิดเสียงไมค์</item>
+        <item>มิวท์</item>
+        <item>ไมค์</item>
+        <item>ไมโครโฟน</item>
+    </string-array>
+    <string-array name="voice_cmd_describe">
+        <item>อ่านให้ฟัง</item>
+        <item>อ่านหน้าจอ</item>
+        <item>บรรยายหน้าจอ</item>
+        <item>อธิบายหน้าจอ</item>
+        <item>บนจอมีอะไร</item>
+        <item>อธิบาย</item>
+    </string-array>
+</resources>

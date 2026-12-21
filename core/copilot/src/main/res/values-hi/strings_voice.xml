@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 語音指令關鍵詞（docs/23/06 §3.8）。名稱與順序跟 values/strings_voice.xml 一致。Hinglish 口語為主，含有無 nukta 的常見寫法。 -->
+<resources>
+    <string-array name="voice_cmd_map">
+        <item>मैप खोलो</item>
+        <item>मैप खोलें</item>
+        <item>नक्शा खोलो</item>
+        <item>मैप दिखाओ</item>
+        <item>नक्शा</item>
+        <item>मैप</item>
+    </string-array>
+    <string-array name="voice_cmd_pause">
+        <item>पॉज़</item>
+        <item>पॉज</item>
+        <item>पॉज़ करो</item>
+        <item>गेम पॉज़ करो</item>
+        <item>गेम रोको</item>
+        <item>रोको</item>
+    </string-array>
+    <string-array name="voice_cmd_screenshot">
+        <item>स्क्रीनशॉट</item>
+        <item>स्क्रीनशॉट लो</item>
+        <item>स्क्रीनशॉट लें</item>
+        <item>स्क्रीन कैप्चर करो</item>
+        <item>स्क्रीन सेव करो</item>
+    </string-array>
+    <string-array name="voice_cmd_share">
+        <item>शेयर</item>
+        <item>शेयर करो</item>
+        <item>इसे शेयर करो</item>
+        <item>क्रिएट बटन</item>
+        <item>क्रिएट मेनू खोलो</item>
+    </string-array>
+    <string-array name="voice_cmd_home">
+        <item>होम</item>
+        <item>होम पर जाओ</item>
+        <item>होम स्क्रीन</item>
+        <item>होम स्क्रीन पर जाओ</item>
+        <item>पीएस बटन</item>
+        <item>ps बटन</item>
+    </string-array>
+    <string-array name="voice_cmd_touchpad">
+        <item>टचपैड</item>
+        <item>टचपैड दबाओ</item>
+        <item>टचपैड पर टैप करो</item>
+        <item>टचपैड क्लिक करो</item>
+    </string-array>
+    <string-array name="voice_cmd_mic">
+        <item>म्यूट</item>
+        <item>म्यूट करो</item>
+        <item>अनम्यूट करो</item>
+        <item>माइक बंद करो</item>
+        <item>माइक चालू करो</item>
+        <item>माइक</item>
+    </string-array>
+    <string-array name="voice_cmd_describe">
+        <item>स्क्रीन पढ़ो</item>
+        <item>पढ़कर सुनाओ</item>
+        <item>स्क्रीन पर क्या है</item>
+        <item>क्या दिख रहा है</item>
+        <item>स्क्रीन का वर्णन करो</item>
+        <item>वर्णन करो</item>
+    </string-array>
+</resources>

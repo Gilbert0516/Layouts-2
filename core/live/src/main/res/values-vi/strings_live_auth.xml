@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        一鍵登入開播（docs/28 §6.2）：LoginResult.NotEligible.detailKey 指到這裡的 key，
+        畫面拿到 key 後用一張 key → R.string 的表對照，不要用 getIdentifier（release 開了資源縮減，只靠名字查的字串會被刪）。
+        寫給第一次開播的人看：講清楚是平台那邊的帳號狀態，不是 app 壞了，以及去哪裡處理。
+    -->
+    <string name="live_auth_twitch_not_eligible">Twitch chưa cấp khóa luồng cho tài khoản này. Thường là do chưa bật xác thực hai yếu tố, hoặc tài khoản hiện chưa được phát trực tiếp. Hãy khắc phục trong cài đặt bảo mật của Twitch, rồi đăng nhập lại.</string>
+    <string name="live_auth_youtube_not_enabled">Kênh YouTube này chưa bật tính năng phát trực tiếp. Hãy bật trong YouTube Studio. Lần đầu có thể mất tới 24 giờ, sau đó hãy đăng nhập lại.</string>
+    <string name="live_auth_youtube_blocked">YouTube đã tạm dừng tính năng phát trực tiếp trên kênh này. Hãy kiểm tra trạng thái kênh trong YouTube Studio.</string>
+    <string name="live_auth_youtube_no_channel">Tài khoản Google này chưa có kênh YouTube. Hãy tạo kênh trên YouTube, rồi đăng nhập lại.</string>
+    <!-- 新建 YouTube 直播時的預設標題（使用者還沒改過標題時），觀眾會看到；%1$s 是頻道名稱 -->
+    <string name="live_auth_youtube_default_title">%1$s đang phát trực tiếp</string>
+</resources>

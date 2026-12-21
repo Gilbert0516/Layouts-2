@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_quick_wake_title">ปลุก %1$s</string>
+    <string name="home_quick_wake_hint">อยู่ในโหมดพัก ปลุกก่อน แล้วปุ่มนี้จะเปลี่ยนเป็นสตรีม</string>
+    <string name="home_quick_wake_sending">กำลังส่งคำสั่งปลุก…</string>
+    <string name="home_quick_wake_sent">ส่งคำสั่งปลุกแล้ว รอเครื่องเกมสักครู่</string>
+    <string name="home_quick_wake_failed">ส่งคำสั่งปลุกไม่สำเร็จ แตะเพื่อลองอีกครั้ง</string>
+
+    <string name="widget_name">ทางลัดเครื่องเกม</string>
+    <string name="widget_description">ปลุกเครื่องเกมที่จับคู่ไว้ หรือเข้าโหมดคอนโทรลเลอร์ได้ทันที</string>
+    <string name="widget_action_wake">ปลุก</string>
+    <string name="widget_action_connect">เชื่อมต่อ</string>
+    <string name="widget_status_sending">กำลังส่ง…</string>
+    <string name="widget_status_sent">ส่งคำสั่งปลุกแล้ว</string>
+    <string name="widget_status_failed">ปลุกไม่สำเร็จ</string>
+    <string name="widget_status_no_address">ไม่มีที่อยู่ที่รู้จัก</string>
+    <string name="widget_host_removed">ลบเครื่องเกมแล้ว</string>
+    <string name="widget_host_removed_hint">แตะเพื่อตั้งค่าใหม่</string>
+    <string name="widget_not_configured">ยังไม่ได้เลือกเครื่องเกม</string>
+    <string name="widget_not_configured_hint">แตะเพื่อเลือก</string>
+    <string name="widget_preview_name">ห้องนั่งเล่น</string>
+
+    <string name="widget_config_title">เลือกเครื่องเกม</string>
+    <string name="widget_config_subtitle">วิดเจ็ตจะปลุกและเชื่อมต่อกับเครื่องนี้</string>
+    <string name="widget_config_empty_title">ยังไม่มีเครื่องเกมที่จับคู่ไว้</string>
+    <string name="widget_config_empty_description">จับคู่เครื่องเกมในแอปก่อน แล้วค่อยเพิ่มวิดเจ็ตอีกครั้ง</string>
+    <string name="widget_config_open_app">เปิดแอป</string>
+</resources>

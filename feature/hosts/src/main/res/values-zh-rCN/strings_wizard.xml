@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 首次设置向导五步（简体中文）。共用字符串在 strings.xml。 -->
+
+    <!-- 共用动作 -->
+    <string name="hosts_wizard_next">下一步</string>
+    <string name="hosts_wizard_back">上一步</string>
+    <string name="hosts_wizard_skip">稍后设置</string>
+
+    <!-- 欢迎页 -->
+    <string name="hosts_wizard_welcome_title">设置你的主机</string>
+    <string name="hosts_wizard_welcome_steps_title">三步就能开玩</string>
+    <string name="hosts_wizard_welcome_steps_desc">登录账号、选好主机，再把这台手机连上。只需设置一次。</string>
+    <string name="hosts_wizard_welcome_need_title">你需要一台自己的 PS5 或 PS4</string>
+    <string name="hosts_wizard_welcome_need_desc">Relaypad 连接的是你家里的主机，不含游戏。</string>
+    <string name="hosts_wizard_welcome_ads_title">没有广告，没有订阅</string>
+    <string name="hosts_wizard_welcome_ads_desc">玩的时候不会弹广告，也没有月费。</string>
+    <string name="hosts_wizard_welcome_action">开始</string>
+    <string name="hosts_wizard_welcome_prepare_title">先开启远程游玩</string>
+    <string name="hosts_wizard_welcome_prepare_desc">在主机上开启：设置 → 系统 → Remote Play → 启用远程游玩。之后主机保持开机或留在待机就行。</string>
+
+    <!-- 步 1 主机类型 -->
+    <string name="hosts_wizard_console_title">你的主机是哪一台？</string>
+    <string name="hosts_wizard_console_gen5_title">第 5 代</string>
+    <string name="hosts_wizard_console_gen5_desc">现行世代，包含数字版与轻薄版。</string>
+    <string name="hosts_wizard_console_gen4_title">第 4 代</string>
+    <string name="hosts_wizard_console_gen4_desc">上一世代，包含轻薄版与高端机型。</string>
+    <string name="hosts_wizard_console_firmware_label">系统软件版本</string>
+    <string name="hosts_wizard_console_firmware_hint">在主机的“设置 → 系统 → 系统软件”里可以查看。</string>
+    <string name="hosts_wizard_console_firmware_modern_title">8.0 或更新</string>
+    <string name="hosts_wizard_console_firmware_modern_desc">需要登录才能获取 Account ID。</string>
+    <string name="hosts_wizard_console_firmware_legacy_title">7.x</string>
+    <string name="hosts_wizard_console_firmware_legacy_desc">用你的账号和主机上的配对码配对。</string>
+    <string name="hosts_wizard_console_firmware_ancient_title">7.0 以前</string>
+    <string name="hosts_wizard_console_firmware_ancient_desc">用你的账号和主机上的配对码配对。</string>
+
+    <!-- 步 2 Account ID -->
+    <string name="hosts_wizard_account_title">获取你的 Account ID</string>
+    <string name="hosts_wizard_account_selected">使用 %1$s</string>
+    <string name="hosts_wizard_account_online_id_blocked">你的主机需要通过登录获取的 Account ID，所以 Online ID 选项已关闭。</string>
+
+    <!-- 步 3 发现主机 -->
+    <string name="hosts_wizard_discover_title">找到你的主机</string>
+    <string name="hosts_wizard_discover_scanning">正在扫描这个网络…</string>
+    <string name="hosts_wizard_discover_found_label">这个网络上的主机</string>
+    <string name="hosts_wizard_discover_empty_title">找不到主机</string>
+    <string name="hosts_wizard_discover_empty_desc">让手机和主机连到同一个 Wi‑Fi，并让主机保持开机或待机。也可以直接在下面输入地址。</string>
+    <string name="hosts_wizard_discover_vpn_warning">当前开着 VPN，网络搜索找不到主机。人在家里就先关掉 VPN 再重新扫描；通过家庭 VPN 连接的话，从账号上的主机里选，或者输入 IP 地址。</string>
+    <string name="hosts_wizard_discover_vpn_action">打开 VPN 设置</string>
+    <string name="hosts_wizard_discover_network_warning">手机当前没连 Wi-Fi。本地连接需要手机与主机在同一个网络。</string>
+    <string name="hosts_wizard_discover_network_action">打开 Wi-Fi 设置</string>
+    <string name="hosts_wizard_discover_manual_label">输入地址</string>
+    <string name="hosts_wizard_discover_manual_field">主机 IP</string>
+    <string name="hosts_wizard_discover_manual_hint">192.168.1.24</string>
+    <string name="hosts_wizard_discover_manual_error">请输入像 192.168.1.24 这样的地址。</string>
+    <string name="hosts_wizard_discover_manual_action">使用这个地址</string>
+    <string name="hosts_wizard_discover_wake">唤醒主机</string>
+    <string name="hosts_wizard_discover_waking">唤醒中…</string>
+    <string name="hosts_wizard_host_ready">就绪</string>
+    <string name="hosts_wizard_host_standby">待机中</string>
+    <string name="hosts_wizard_host_unknown">没有响应</string>
+    <string name="hosts_wizard_consoles_title">选择你的主机</string>
+    <string name="hosts_wizard_consoles_found_label">你的主机</string>
+    <string name="hosts_wizard_consoles_empty_desc">还没找到主机。让手机和主机连到同一个 Wi‑Fi，并让主机保持开机或待机；也可以登录账号，把账号下的主机列出来。</string>
+    <string name="hosts_wizard_consoles_presence_both">这个网络 + 账号</string>
+    <string name="hosts_wizard_consoles_presence_lan">在这个网络</string>
+    <string name="hosts_wizard_consoles_presence_psn">仅账号</string>
+    <string name="hosts_wizard_consoles_paired">已设置</string>
+    <string name="hosts_wizard_consoles_remote_off">这台主机没有开启 Remote Play</string>
+    <string name="hosts_wizard_consoles_same_name">和另一台主机同名，没法自动对应</string>
+    <string name="hosts_wizard_consoles_needs_account">登录你的账号，或者让手机连到和这台主机同一个网络。</string>
+    <string name="hosts_wizard_consoles_rescan">重新扫描</string>
+    <string name="hosts_wizard_consoles_manual">输入 IP 地址</string>
+    <string name="hosts_wizard_consoles_manual_generation_hint">手动输入的地址看不出是哪一台主机，请自己选机型。</string>
+    <string name="hosts_wizard_consoles_manual_needs_generation">使用这个地址之前，先选主机机型。</string>
+    <string name="hosts_wizard_consoles_psn_loading">正在加载账号下的主机…</string>
+    <string name="hosts_wizard_consoles_psn_relogin">PlayStation Network 的登录已过期，账号下的主机列不出来。重新登录一次就会回来。</string>
+    <string name="hosts_wizard_consoles_psn_unreachable">连不上 PlayStation Network，只列出这个网络上的主机。</string>
+
+    <!-- 步 4 PIN 配对 -->
+    <string name="hosts_wizard_pair_title">与主机配对</string>
+    <string name="hosts_wizard_pair_intro">在主机上打开：</string>
+    <string name="hosts_wizard_pair_path_gen5">设置 → 系统 → Remote Play → 关联设备</string>
+    <string name="hosts_wizard_pair_path_gen4">设置 → Remote Play 连接设置 → 添加设备</string>
+    <string name="hosts_wizard_pair_code_label">配对码</string>
+    <string name="hosts_wizard_pair_code_hint">8 位数字</string>
+    <string name="hosts_wizard_pair_paste">粘贴</string>
+    <string name="hosts_wizard_pair_console_pin_label">主机密码（选填）</string>
+    <string name="hosts_wizard_pair_console_pin_hint">4 位数字</string>
+    <string name="hosts_wizard_pair_console_pin_desc">只有在主机添加新设备时要求密码，才需要填。</string>
+    <string name="hosts_wizard_pair_diagram_console">主机画面上</string>
+    <string name="hosts_wizard_pair_hint">主机会显示 8 位数字，请在 5 分钟内输入到下面。</string>
+    <string name="hosts_wizard_remote_play_hint">在主机上开启：设置 → 系统 → Remote Play → 启用远程游玩。不开的话完全连不上主机。</string>
+    <string name="hosts_wizard_pair_countdown_label">配对码剩余时间</string>
+    <string name="hosts_wizard_pair_expired">配对码已过期，请到主机上重新获取。</string>
+    <string name="hosts_wizard_pair_retry">再试一次</string>
+    <string name="hosts_wizard_pair_cancel">取消配对</string>
+    <string name="hosts_wizard_pair_action">配对</string>
+    <string name="hosts_wizard_pair_running">配对中…</string>
+    <string name="hosts_wizard_register_title">设置这台主机</string>
+    <string name="hosts_wizard_register_method_intro">选一种方式把这部手机添加到主机上，设置好之后用起来都一样。</string>
+    <string name="hosts_wizard_register_method_pin_title">用配对码配对</string>
+    <string name="hosts_wizard_register_method_pin_desc">主机已经开着的话最快，几秒就能配对完成。走到主机前打开关联设备的界面，把上面显示的 8 位数字输进来；手机和主机要连在同一个网络。</string>
+    <string name="hosts_wizard_register_method_pin_unavailable">手机要和主机连在同一个网络才能用。这台主机目前只是通过账号找到的。</string>
+    <string name="hosts_wizard_register_method_psn_title">免配对码设置</string>
+    <string name="hosts_wizard_register_method_psn_desc">不用走到主机前，主机待机也可以，不过要等 30 秒左右。主机要开启 Remote Play，并且能连上互联网。</string>
+    <string name="hosts_wizard_register_change_method">换一种方式</string>
+    <string name="hosts_wizard_register_limits">主机要开机或待机、开启 Remote Play、系统软件是最新版，并且能连上互联网。</string>
+    <string name="hosts_wizard_register_step_token">正在刷新账号</string>
+    <string name="hosts_wizard_register_step_session">正在建立会话</string>
+    <string name="hosts_wizard_register_step_addresses">正在交换地址</string>
+    <string name="hosts_wizard_register_step_register">正在向主机注册</string>
+    <string name="hosts_wizard_register_cancel">取消设置</string>
+    <string name="hosts_wizard_register_cancelled">已取消免配对码设置。你仍然可以用主机上的配对码来配对。</string>
+    <string name="hosts_wizard_register_retry_psn">再试一次免配对码</string>
+    <string name="hosts_wizard_register_failed_disabled">免配对码设置目前是关闭的。请改用主机上的配对码来配对。</string>
+    <string name="hosts_wizard_register_failed_account">免配对码设置需要一个已登录的 PlayStation Network 账号。请改用主机上的配对码来配对。</string>
+    <string name="hosts_wizard_register_failed_relogin">PlayStation Network 的登录已过期。重新登录，或者用主机上的配对码来配对。</string>
+    <string name="hosts_wizard_register_failed_psn">连不上 PlayStation Network。检查网络连接，或者用主机上的配对码来配对。</string>
+    <string name="hosts_wizard_register_failed_offline">主机没有响应。把它开机或留在待机，然后再试一次，也可以用配对码来配对。</string>
+    <string name="hosts_wizard_register_failed_punch">无法和主机建立直连。有些网络会挡掉，包括多人共用一个地址的移动运营商网络。请改用主机上的配对码来配对。</string>
+    <string name="hosts_wizard_register_failed_rejected">主机拒绝了这次请求。请改用主机上的配对码来配对。</string>
+    <string name="hosts_wizard_register_failed_not_primary">这台主机不是你账号的主要主机，所以没法免配对码设置。请改用主机上的配对码来配对。</string>
+    <string name="hosts_wizard_register_failed_timeout">免配对码设置耗时太久。请改用主机上的配对码来配对。</string>
+    <string name="hosts_wizard_register_needs_address">这台主机只是通过账号找到的，没有可以用配对码去配对的地址。让手机连到和主机同一个网络，然后重新扫描。</string>
+    <string name="hosts_wizard_register_failed_unknown">免配对码设置没有成功。请改用主机上的配对码来配对。</string>
+    <string name="hosts_wizard_register_pin_manual">免配对码设置只适用于列表里选的主机。手动输入地址的话，请用主机上的配对码来配对。</string>
+    <string name="hosts_wizard_register_pin_not_signed_in">这个账号是没有登录就添加的，没法免配对码设置。请用主机上的配对码来配对；下次想省掉这一步，可以改用登录的方式添加账号。</string>
+    <string name="hosts_wizard_register_pin_gen4">第 4 代主机只能用主机上的配对码来设置。</string>
+    <string name="hosts_wizard_register_pin_ambiguous">你的账号下有不止一台同名主机，这台对应不上。请返回选标着“免配对码设置”的那台，或改用主机上的配对码来配对。</string>
+    <string name="hosts_wizard_register_pin_not_on_account">你的 PlayStation Network 账号下找不到这台主机，没法免配对码设置。请确认主机登录的是同一个账号，或改用主机上的配对码来配对。</string>
+    <string name="hosts_wizard_register_pin_remote_off">这台主机没有开启 Remote Play，没法免配对码设置。请到 设置 → 系统 → Remote Play 开启，或改用主机上的配对码来配对。</string>
+
+    <!-- 步 5 快速体检 -->
+    <string name="hosts_wizard_check_title">快速检查</string>
+    <string name="hosts_wizard_check_all_good">一切正常</string>
+    <string name="hosts_wizard_check_issue_one">1 个问题</string>
+    <string name="hosts_wizard_check_issues">%1$d 个问题</string>
+    <string name="hosts_wizard_check_network_title">局域网</string>
+    <string name="hosts_wizard_check_network_pass">手机在 Wi‑Fi 或有线网络上。</string>
+    <string name="hosts_wizard_check_network_fail">手机不在局域网上。</string>
+    <string name="hosts_wizard_check_network_fix">让手机连到和主机同一个 Wi‑Fi。移动数据连不到放在家里的主机。</string>
+    <string name="hosts_wizard_check_vpn_title">VPN 与过滤</string>
+    <string name="hosts_wizard_check_vpn_pass">没有任何东西拦截局域网流量。</string>
+    <string name="hosts_wizard_check_vpn_fail">开着 VPN 或过滤类应用，而且主机没有响应。</string>
+    <string name="hosts_wizard_check_vpn_fix">人在家里就关掉 VPN、私人 DNS 或广告拦截类应用，再重新打开这个检查；通过家庭 VPN 连接的话，确认 VPN 有把家里的网段路由进来。</string>
+    <string name="hosts_wizard_check_vpn_tunnel">VPN 开着，但主机仍能通过它响应。</string>
+    <string name="hosts_wizard_check_console_title">主机</string>
+    <string name="hosts_wizard_check_console_pass">主机已在这个网络上响应。</string>
+    <string name="hosts_wizard_check_console_standby">主机正在待机。</string>
+    <string name="hosts_wizard_check_console_standby_fix">点“唤醒主机”，或者按主机的电源键。</string>
+    <string name="hosts_wizard_check_console_pending">还没在这个网络上看到主机。</string>
+    <string name="hosts_wizard_check_console_pending_fix">打开主机，并让它和手机保持在同一个网络。</string>
+    <string name="hosts_wizard_check_pairing_title">配对</string>
+    <string name="hosts_wizard_check_pairing_pass">这部手机已经和主机配对。</string>
+    <string name="hosts_wizard_check_pairing_fail">这部手机还没有配对。</string>
+    <string name="hosts_wizard_check_pairing_fix">回到配对那一步，输入主机上新的配对码。</string>
+    <string name="hosts_wizard_check_via_psn">已免配对码完成设置。</string>
+    <string name="hosts_wizard_check_via_pin">已用主机上的配对码完成设置。</string>
+    <string name="hosts_wizard_check_controller">用控制器玩</string>
+    <string name="hosts_wizard_check_stream">开始串流</string>
+    <string name="hosts_wizard_check_home">回首页</string>
+</resources>

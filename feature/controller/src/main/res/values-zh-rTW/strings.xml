@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 控制器頁 -->
+    <string name="controller_title">控制器</string>
+    <string name="controller_menu">選單</string>
+    <string name="controller_hold_to_exit">按住退出</string>
+    <string name="controller_hud_battery">電量 %1$d%%</string>
+    <string name="controller_close_menu">關閉</string>
+    <string name="controller_exit">結束</string>
+    <string name="controller_open_doctor">連線醫生</string>
+    <string name="controller_ok">好</string>
+    <string name="controller_cancel">取消</string>
+    <string name="controller_retry">重試</string>
+    <string name="controller_unlock">解鎖</string>
+
+    <string name="controller_phase_loading">載入中</string>
+    <string name="controller_phase_connecting">連線中</string>
+    <string name="controller_phase_waking">第 %1$d 次喚醒</string>
+    <string name="controller_phase_connected">已連線</string>
+    <string name="controller_phase_ended">已結束</string>
+    <string name="controller_phase_failed">失敗</string>
+
+    <string name="controller_section_layout">佈局</string>
+    <string name="controller_remote_layout">遙控佈局</string>
+    <string name="controller_remote_layout_subtitle">大按鍵，給影音 app 用</string>
+    <string name="controller_layout_current">使用中</string>
+    <string name="controller_layout_remote_note">目前使用遙控佈局，關閉後即可選擇其他佈局。</string>
+    <string name="controller_edit_layout">編輯佈局</string>
+
+    <string name="controller_section_input">輸入</string>
+    <string name="controller_gyro">動作感應</string>
+    <string name="controller_gyro_subtitle">送出陀螺儀與加速度</string>
+    <string name="controller_haptics">按鍵震動</string>
+    <string name="controller_mic">麥克風</string>
+    <string name="controller_mic_muted">靜音</string>
+    <string name="controller_mic_live">開啟</string>
+
+    <string name="controller_section_actions">快捷動作</string>
+    <string name="controller_wake">喚醒主機</string>
+    <string name="controller_sleep">讓主機休眠</string>
+    <string name="controller_home">主機主畫面</string>
+    <string name="controller_lock">鎖定螢幕</string>
+    <string name="controller_lock_subtitle">解鎖前忽略所有觸控</string>
+    <string name="controller_switch_stream">切換到串流</string>
+
+    <string name="controller_notice_wake_sent">已送出喚醒封包，請等主機幾秒。</string>
+    <string name="controller_notice_wake_failed">無法送出喚醒封包。</string>
+    <string name="controller_notice_sleep_sent">已送出休眠要求。</string>
+
+    <string name="controller_login_pin_title">登入 PIN</string>
+    <string name="controller_login_pin_hint">輸入主機畫面上的 PIN</string>
+    <string name="controller_login_pin_incorrect">PIN 錯誤，請再試一次。</string>
+
+    <string name="controller_ended_title">會話已結束</string>
+    <string name="controller_failed_title">無法開始</string>
+    <string name="controller_error_not_found">這台主機已不在清單裡。</string>
+    <string name="controller_error_needs_repair">還原備份後配對金鑰已不存在，請重新配對這台主機。</string>
+    <string name="controller_error_no_address">還不知道這台主機的位址，請先掃描。</string>
+    <string name="controller_error_start_failed">無法建立會話。</string>
+
+    <string name="controller_quit_stopped">已停止。</string>
+    <string name="controller_quit_refused">主機拒絕連線。</string>
+    <string name="controller_quit_in_use">主機的 Remote Play 已被其他裝置使用。</string>
+    <string name="controller_quit_crash">主機意外結束了會話。</string>
+    <string name="controller_quit_version">主機系統版本尚未支援，請等待 app 更新。</string>
+    <string name="controller_quit_unreachable">連不到主機。</string>
+    <string name="controller_quit_disconnected">主機已中斷連線。</string>
+    <string name="controller_quit_shutdown">主機已關機。</string>
+    <string name="controller_quit_regist_failed">主機沒辦法用你的帳號登入。確認主機已登入帳號、已開啟遠端遊玩，而且 App 用的是同一個帳號。</string>
+    <string name="controller_quit_remote_play_off">主機關掉了遠端遊玩。請到主機的「設定 → 系統 → 遠端遊玩」打開「啟用遠端遊玩」，再試一次。</string>
+    <string name="controller_quit_unknown">原因不明。</string>
+
+    <!-- 佈局編輯器 -->
+    <string name="editor_section_control">選中的控件</string>
+    <string name="editor_select_hint">點一下選取控件，拖曳移動。</string>
+    <string name="editor_size">大小</string>
+    <string name="editor_opacity">透明度</string>
+    <string name="editor_hide">隱藏這個控件</string>
+    <string name="editor_show">顯示這個控件</string>
+    <string name="editor_section_layout">佈局</string>
+    <string name="editor_presets">預設佈局</string>
+    <string name="editor_presets_text">用一套預設取代目前的佈局。</string>
+    <string name="editor_export">匯出 JSON</string>
+    <string name="editor_export_subtitle">把佈局複製到剪貼簿</string>
+    <string name="editor_import">匯入 JSON</string>
+    <string name="editor_import_subtitle">從剪貼簿讀取佈局</string>
+    <string name="editor_close">關閉</string>
+    <string name="editor_save">儲存</string>
+    <string name="editor_unsaved">尚未儲存</string>
+    <string name="editor_saved">佈局已儲存。</string>
+    <string name="editor_import_failed">剪貼簿裡沒有有效的佈局。</string>
+    <string name="editor_imported">已匯入佈局，儲存後才會保留。</string>
+    <string name="editor_exported">佈局已複製到剪貼簿。</string>
+    <string name="editor_panel_expand">顯示編輯面板</string>
+    <string name="editor_panel_collapse">隱藏編輯面板</string>
+    <string name="editor_panel_swap_side">將面板移到另一側</string>
+    <string name="layouts_title">手柄佈局</string>
+    <string name="layouts_hint">點一套佈局就能編輯。編輯內建佈局時，改動會另存成一份副本。</string>
+    <string name="layouts_tab_landscape">橫向</string>
+    <string name="layouts_tab_portrait">直向</string>
+    <string name="layouts_builtin_tag">內建</string>
+    <string name="layouts_rename">改名</string>
+    <string name="layouts_rename_title">替佈局改名</string>
+    <string name="layouts_rename_hint">這個名稱會顯示在手柄頁的佈局選單裡。</string>
+    <string name="layouts_rename_label">名稱</string>
+    <string name="layouts_delete">刪除</string>
+    <string name="layouts_delete_title">要刪除這套佈局嗎？</string>
+    <string name="layouts_delete_text">「%1$s」會被刪除，刪除後無法復原。</string>
+    <string name="controller_section_gamepad">實體手柄</string>
+    <string name="controller_gamepad_none">沒有連接手柄。藍牙與 USB 手柄會自動轉發。</string>
+    <string name="controller_gamepad_active">使用 %1$s 中。開啟選單可顯示螢幕手柄。</string>
+    <string name="controller_virtual_pad">螢幕手柄</string>
+    <string name="controller_virtual_pad_subtitle">「自動」在這一頁照常顯示螢幕手柄，只有串流時接上手柄才隱藏；「永遠顯示」則兩頁都顯示。</string>
+    <string name="controller_pad_auto">自動</string>
+    <string name="controller_pad_always">永遠顯示</string>
+    <string name="controller_pad_hidden">隱藏</string>
+    <string name="controller_gamepad_connected_hint">已連接 %1$s。想在手機上看遊戲畫面，可以切換到串流。</string>
+    <string name="controller_pad_alpha">螢幕手柄透明度</string>
+    <string name="controller_confirm_end_title">要結束連線嗎？</string>
+    <string name="controller_confirm_end_text">將會中斷與主機的連線。</string>
+    <string name="controller_mic_off">關閉，點一下開啟</string>
+    <string name="controller_notice_mic_denied">沒有麥克風權限。</string>
+    <string name="controller_notice_mic_failed">無法啟動麥克風。</string>
+    <string name="controller_notice_mic_not_connected">請先連上主機。</string>
+    <string name="controller_gamepad_mapping">按鍵映射</string>
+
+    <!-- 手柄映射頁 -->
+    <string name="mapping_title">按鍵映射</string>
+    <string name="mapping_back">返回</string>
+    <string name="mapping_section_devices">手柄</string>
+    <string name="mapping_selected">編輯中</string>
+    <string name="mapping_empty_title">沒有連接手柄</string>
+    <string name="mapping_empty_description">用藍牙或 USB 接上手柄後再回到這裡。</string>
+    <string name="mapping_section_test">即時測試</string>
+    <string name="mapping_section_buttons">按鍵</string>
+    <string name="mapping_unbound">未綁定</string>
+    <string name="mapping_clear">清除</string>
+    <string name="mapping_section_combos">組合鍵</string>
+    <string name="mapping_combos_note">組合鍵是固定的。想用單一按鍵觸發 PS、觸控板或 MIC，請在上方「按鍵」裡綁定。</string>
+    <string name="mapping_section_axes">搖桿</string>
+    <string name="mapping_invert">反向</string>
+    <string name="mapping_reset">重置</string>
+    <string name="mapping_save">儲存</string>
+    <string name="mapping_cancel">取消</string>
+    <string name="mapping_capture_title">綁定 %1$s</string>
+    <string name="mapping_capture_text">請按一下手柄上的按鍵。</string>
+    <string name="mapping_saved">已儲存這支手柄的映射。</string>
+    <string name="mapping_reset_done">已回到預設映射，儲存後才會保留。</string>
+</resources>

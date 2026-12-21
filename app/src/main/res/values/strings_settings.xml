@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  批次 E：設定頁完整版、畫質頁、隱私頁、關於頁與開源授權二級頁。
+  key 前綴 settings_／quality_／privacy_／about_／licenses_。
+  文字不得含商標字樣（04 §5.6）；HEVC、HDR、Account ID 不翻譯（04 §5.1）。
+-->
+<resources>
+
+    <!-- 設定頁新增列（01 §6、04 §5.5） -->
+    <string name="settings_section_pro">Pro</string>
+    <string name="settings_row_pro">Upgrade to Pro</string>
+    <string name="settings_row_pro_subtitle">1080p · 60 fps · Remote connection · TV</string>
+    <string name="settings_row_pro_unlocked">Pro unlocked</string>
+    <string name="settings_row_pro_unlocked_subtitle">Every Pro feature is available on this device.</string>
+    <string name="settings_row_scaling">Scaling</string>
+    <string name="settings_row_scaling_subtitle">Tap to switch how the picture fills the screen</string>
+    <string name="settings_row_mobile_data">Mobile data</string>
+    <string name="settings_row_mobile_data_subtitle">Use 720p at 30 fps on mobile data</string>
+    <string name="settings_row_pip">Picture-in-picture</string>
+    <string name="settings_row_pip_subtitle">Keep streaming in a small window when you leave the app</string>
+    <string name="settings_row_gamepads">Button mapping</string>
+    <string name="settings_row_gamepads_subtitle">Physical gamepads</string>
+    <string name="settings_row_privacy">Privacy</string>
+    <string name="settings_row_privacy_subtitle">What we collect and what we don\'t</string>
+    <string name="settings_row_about">About</string>
+
+    <!-- 畫質頁（01 §4.3、01 §4.10） -->
+    <string name="quality_title">Video quality</string>
+    <string name="quality_section_resolution">Resolution</string>
+    <string name="quality_section_fps">Frame rate</string>
+    <string name="quality_section_codec">Codec</string>
+    <string name="quality_section_scaling">Scaling</string>
+    <string name="quality_scaling_fit">Fit the screen</string>
+    <string name="quality_scaling_fit_subtitle">Shows the whole picture; black bars when the shapes differ</string>
+    <string name="quality_scaling_stretch">Stretch to fill</string>
+    <string name="quality_scaling_stretch_subtitle">Fills the screen and distorts the picture</string>
+    <string name="quality_scaling_crop">Zoom to fill</string>
+    <string name="quality_scaling_crop_subtitle">Fills the screen and cuts off the edges</string>
+    <string name="quality_section_bitrate">Bitrate</string>
+    <string name="quality_summary_format">%1$s · %2$d fps</string>
+    <string name="quality_fps_format">%1$d fps</string>
+    <string name="quality_bitrate_auto">Auto</string>
+    <string name="quality_bitrate_auto_subtitle">Uses the recommended bitrate for the resolution</string>
+    <string name="quality_bitrate_manual">Manual</string>
+    <string name="quality_bitrate_mbps_format" translatable="false">%1$d Mbps</string>
+    <string name="quality_codec_unsupported_device">Not supported on this device</string>
+    <string name="quality_codec_unsupported_screen">This screen doesn\'t support HDR</string>
+    <string name="quality_codec_unavailable">Temporarily unavailable</string>
+    <string name="quality_codec_ps5_only">PS5 only; a PS4 always streams in H.264</string>
+    <!-- 解碼器（02 §4）：清單來自系統列舉，只有「自動／硬體／指定」這三類需要翻譯 -->
+    <string name="quality_section_decoder">Decoder</string>
+    <string name="quality_decoder_auto">Automatic</string>
+    <string name="quality_decoder_auto_desc">Picks a low-latency hardware decoder when one is available</string>
+    <string name="quality_decoder_hardware">Hardware only</string>
+    <string name="quality_decoder_hardware_desc">Never falls back to a software decoder</string>
+    <string name="quality_decoder_hw">Hardware</string>
+    <string name="quality_decoder_sw">Software</string>
+    <string name="quality_decoder_low_latency">low latency</string>
+
+    <!-- FSR（Pro，02 §4）：設定改了要下一場串流才生效，因為 GL 路徑是另一條管線 -->
+    <string name="quality_section_enhance">Enhancement</string>
+    <string name="quality_fsr">FSR upscaling</string>
+    <string name="quality_fsr_subtitle">Upscales the stream to fill your screen and sharpens it</string>
+    <string name="quality_fsr_sharpening_format">Sharpening: %1$s</string>
+    <string name="quality_fsr_restart">Takes effect the next time you start streaming</string>
+    <string name="quality_hint">Free tier streams at up to 720p · 30 fps. Higher settings need Pro.</string>
+
+    <!-- 畫質頁的固定寫法值：規格代號與編碼名稱不翻譯（04 §5.1） -->
+    <string name="quality_resolution_360" translatable="false">360p</string>
+    <string name="quality_resolution_540" translatable="false">540p</string>
+    <string name="quality_resolution_720" translatable="false">720p</string>
+    <string name="quality_resolution_1080" translatable="false">1080p</string>
+    <string name="quality_codec_h264" translatable="false">H.264</string>
+    <string name="quality_codec_hevc" translatable="false">HEVC</string>
+    <string name="quality_codec_hevc_hdr" translatable="false">HEVC · HDR</string>
+
+    <!-- 隱私頁（01 §4.8） -->
+    <string name="privacy_title">Privacy</string>
+    <string name="privacy_collect_title">What we collect</string>
+    <string name="privacy_collect_body">Anonymous usage events and remote settings, so we can see which screens break and turn a feature off when a console update breaks it. You can switch the statistics off below. Events never carry your Account ID, your IP address or your console name.</string>
+    <string name="privacy_no_collect_title">What we don\'t collect</string>
+    <string name="privacy_no_collect_body">There is no account in this app and there is no server of ours between you and your console. Pairing keys and sign-in tokens are encrypted with the Android Keystore and stay on this device. Nothing you enter is sent to us. The one exception is looking up an Online ID: the name you type is sent to a public third-party service (psn.flipscreen.games) to find your Account ID.</string>
+    <string name="privacy_signin_title">Why sign in</string>
+    <string name="privacy_signin_body">The sign-in page belongs to the console maker, not to us. The sign-in token stays on this device and is sent only to the console maker\'s services: to read back your Account ID, list the consoles on your account, set up a console without a code, connect from outside your home network, and let the connection doctor check whether Remote Play is on.</string>
+
+    <!-- 關於頁（02 §2.1） -->
+    <string name="about_title">About</string>
+    <string name="about_row_source">Source code</string>
+    <string name="about_section_help">Help</string>
+    <string name="about_section_app">App info</string>
+    <string name="about_trademark_title">Trademark Notice</string>
+    <!-- 商標聲明：文字與商店長描述 ⚖️ 段落一致（fastlane/metadata/android），
+         是 scripts/check_i18n_release.sh 商標檢查唯一允許出現 Sony 的字串 -->
+    <string name="about_trademark_notice">PlayStation®, PS4® and PS5® are trademarks of Sony Interactive Entertainment Inc. Relaypad is an independent Remote Play client for those consoles, not affiliated with, authorised by or endorsed by Sony. It is for use on hardware you own, with your own account, and with content you own or are licensed to use. Relaypad does not circumvent copy protection, does not bypass any account or licence check, and does not enable piracy.</string>
+    <!-- 原始碼倉庫網址：2026-09-15 定案（04 §1.3、§4.8）。AGPL 的對應原始碼出口，
+         商店長描述末行用的是同一個網址。留空時關於頁與授權頁都不顯示這一段 -->
+    <string name="about_source_url" translatable="false">https://codeberg.org/geektech54/gamec</string>
+
+    <!-- 開源授權二級頁（02 §2.1） -->
+    <string name="licenses_title">Open source licenses</string>
+    <string name="licenses_summary">This app is free software licensed under AGPL-3.0.</string>
+    <string name="licenses_summary_with_source">This app is free software licensed under AGPL-3.0. Source: %1$s</string>
+    <string name="licenses_section_third_party">Third-party components</string>
+    <string name="licenses_section_license">License</string>
+    <string name="licenses_loading">Loading…</string>
+
+    <!-- Debug：只在 debug 包顯示，release 不可見所以不翻譯 -->
+    <string name="settings_section_debug" translatable="false">Debug</string>
+    <string name="settings_debug_lan_bypass" translatable="false">Direct LAN (skip VPN)</string>
+    <string name="settings_debug_lan_bypass_subtitle" translatable="false">Debug builds only. Binds LAN discovery, wake-up and streaming to Wi-Fi/Ethernet instead of the VPN. Off keeps the current route.</string>
+
+    <!-- Debug 模擬身份（corekit README §3.3）：只在 debug 包顯示，release 不可見所以不翻譯 -->
+    <string name="settings_debug_identity" translatable="false">Identity simulation (debug)</string>
+    <string name="settings_debug_identity_current" translatable="false">In use</string>
+    <string name="debug_identity_real" translatable="false">Real identity</string>
+    <string name="debug_identity_free" translatable="false">Simulated free user</string>
+    <string name="debug_identity_pro" translatable="false">Simulated Pro user</string>
+    <string name="debug_identity_billing_unavailable" translatable="false">Free user, billing unavailable</string>
+
+</resources>

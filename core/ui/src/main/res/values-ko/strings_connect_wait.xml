@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rp_connect_wait_estimate">보통 20~40초 걸려요</string>
+    <string name="rp_connect_wait_details_show">상세 정보 보기</string>
+    <string name="rp_connect_wait_details_hide">상세 정보 숨기기</string>
+    <string name="rp_connect_wait_details_empty">아직 기록이 없어요.</string>
+    <string name="rp_connect_wait_tip_label">팁</string>
+    <string name="rp_connect_wait_tip_setup_once">이 설정은 한 번만 하면 돼요. 다음부터는 홈 화면에서 ‘플레이’만 누르면 돼요.</string>
+    <string name="rp_connect_wait_tip_psn_wait">기다리는 시간 대부분은 PlayStation Network가 콘솔에 요청을 전달하는 시간이에요. 멈춘 게 아니에요.</string>
+    <string name="rp_connect_wait_tip_same_wifi">콘솔과 같은 Wi-Fi에 있으면 ‘플레이’를 누르고 몇 초 안에 연결돼요.</string>
+    <string name="rp_connect_wait_tip_wake_settings">밖에서 콘솔을 깨우려면 콘솔의 절전 설정에서 ‘인터넷에 연결 상태 유지’와 ‘네트워크에서 콘솔 켜기 사용’을 켜 주세요.</string>
+    <string name="rp_connect_wait_tip_5ghz">휴대폰은 5 GHz Wi-Fi, 콘솔은 유선으로 연결하면 화면이 가장 매끄러워요.</string>
+    <string name="rp_connect_wait_tip_mobile_data">모바일 데이터로도 쓸 수 있고, 시간당 대략 2~6 GB를 써요. ‘설정 → 모바일 데이터’에서 720p로 낮출 수 있어요.</string>
+</resources>

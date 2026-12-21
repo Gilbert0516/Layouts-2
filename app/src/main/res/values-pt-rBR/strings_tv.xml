@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tv_home_subtitle">Escolha um console para jogar</string>
+    <string name="tv_home_add_host">Adicionar console</string>
+    <string name="tv_home_add_host_subtitle">Pareie com o PIN mostrado no console</string>
+    <string name="tv_home_empty_description">Pareie um console na mesma rede doméstica e depois conecte um controle para começar a transmitir.</string>
+    <string name="tv_home_need_gamepad">Conecte um controle para transmitir. Funciona por Bluetooth ou USB.</string>
+
+    <string name="tv_host_status_standby">Em repouso</string>
+    <string name="tv_host_status_offline">Offline</string>
+    <string name="tv_host_status_searching">Procurando…</string>
+    <string name="tv_host_playing">Jogando %1$s</string>
+
+    <string name="tv_paywall_same_account">Comprou o Pro no celular com a mesma conta do Google? Ele é desbloqueado aqui automaticamente. Se isso não acontecer, pressione “Restaurar compra”.</string>
+    <string name="tv_settings_restore_subtitle">Comprou no celular? Restaure nesta TV.</string>
+</resources>

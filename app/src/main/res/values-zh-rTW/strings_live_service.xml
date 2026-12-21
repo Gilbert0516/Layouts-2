@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  熄屏與背景直播的常駐通知（docs/28 §7.8、L9）。只在 Remote Config live_background_enabled 與使用者開關都開、
+  而且正在直播時才會出現。通知在鎖定畫面上也看得到：不放平台名稱、頻道名、標題。
+  功能名稱沿用 feature-live 的 live_feature_name（docs/28 §14 #1 命名還沒拍板，名稱只集中在那幾個 key）。
+-->
+<resources>
+    <string name="live_service_channel_name">直播</string>
+    <string name="live_service_channel_description">關閉螢幕或切到其他 app 後，直播仍在進行時顯示。</string>
+
+    <string name="live_service_status_live">直播中</string>
+    <string name="live_service_status_live_recording">直播中，同時錄影</string>
+    <string name="live_service_status_recording">錄影中</string>
+    <string name="live_service_status_reconnecting">正在重新連線到直播平台…</string>
+    <string name="live_service_status_host_lost">主機已斷線，觀眾會看到你的「暫離」畫面。</string>
+    <string name="live_service_status_starting">讓直播在背景繼續進行</string>
+
+    <string name="live_service_action_end">收播</string>
+    <string name="live_service_action_open">開啟 app</string>
+</resources>

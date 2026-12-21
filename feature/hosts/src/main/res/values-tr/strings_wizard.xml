@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Ortak eylemler -->
+    <string name="hosts_wizard_next">İleri</string>
+    <string name="hosts_wizard_back">Geri</string>
+    <string name="hosts_wizard_skip">Şimdilik atla</string>
+
+    <!-- Karşılama sayfası -->
+    <string name="hosts_wizard_welcome_title">Konsolunuzu kurun</string>
+    <string name="hosts_wizard_welcome_steps_title">Üç adımda oyuna başlayın</string>
+    <string name="hosts_wizard_welcome_steps_desc">Hesabınıza giriş yapın, konsolunuzu seçin ve bu telefonu bağlayın. Bunu yalnızca bir kez yaparsınız.</string>
+    <string name="hosts_wizard_welcome_need_title">Kendi PS5 ya da PS4 konsolunuz olmalı</string>
+    <string name="hosts_wizard_welcome_need_desc">Relaypad evdeki bir konsola bağlanır. Oyun içermez.</string>
+    <string name="hosts_wizard_welcome_ads_title">Reklam yok, abonelik yok</string>
+    <string name="hosts_wizard_welcome_ads_desc">Oynarken reklam çıkmaz, aylık ücret de yoktur.</string>
+    <string name="hosts_wizard_welcome_action">Başlayın</string>
+    <string name="hosts_wizard_welcome_prepare_title">Önce Remote Play\'i açın</string>
+    <string name="hosts_wizard_welcome_prepare_desc">Konsolda Ayarlar → Sistem → Remote Play → Remote Play\'i Etkinleştir seçeneğini açın. Sonra konsolu açık ya da dinlenme modunda bırakın.</string>
+
+    <!-- Adım 1: konsol türü -->
+    <string name="hosts_wizard_console_title">Hangi konsola sahipsiniz?</string>
+    <string name="hosts_wizard_console_gen5_title">5. nesil</string>
+    <string name="hosts_wizard_console_gen5_desc">Dijital ve ince modeller dahil, güncel nesil.</string>
+    <string name="hosts_wizard_console_gen4_title">4. nesil</string>
+    <string name="hosts_wizard_console_gen4_desc">İnce ve üst seviye modeller dahil, önceki nesil.</string>
+    <string name="hosts_wizard_console_firmware_label">Sistem yazılımı sürümü</string>
+    <string name="hosts_wizard_console_firmware_hint">Konsolda Ayarlar → Sistem → Sistem Yazılımı altından kontrol edin.</string>
+    <string name="hosts_wizard_console_firmware_modern_title">8.0 veya üzeri</string>
+    <string name="hosts_wizard_console_firmware_modern_desc">Account ID almak için giriş yapmak gerekir.</string>
+    <string name="hosts_wizard_console_firmware_legacy_title">7.x</string>
+    <string name="hosts_wizard_console_firmware_legacy_desc">Hesabınız ve konsoldaki kodla eşleştirilir.</string>
+    <string name="hosts_wizard_console_firmware_ancient_title">7.0\'dan eski</string>
+    <string name="hosts_wizard_console_firmware_ancient_desc">Hesabınız ve konsoldaki kodla eşleştirilir.</string>
+
+    <!-- Adım 2: Account ID -->
+    <string name="hosts_wizard_account_title">Account ID\'nizi alın</string>
+    <string name="hosts_wizard_account_selected">%1$s kullanılıyor</string>
+    <string name="hosts_wizard_account_online_id_blocked">Konsolunuz giriş yapılmış bir Account ID istiyor, bu yüzden Online ID seçeneği kapalı.</string>
+
+    <!-- Adım 3: konsolu bulma -->
+    <string name="hosts_wizard_discover_title">Konsolunuzu bulun</string>
+    <string name="hosts_wizard_discover_scanning">Bu ağ taranıyor…</string>
+    <string name="hosts_wizard_discover_found_label">Bu ağdaki konsollar</string>
+    <string name="hosts_wizard_discover_empty_title">Konsol bulunamadı</string>
+    <string name="hosts_wizard_discover_empty_desc">Telefonu konsolla aynı Wi-Fi ağına bağlayın ve konsolu açık ya da dinlenme modunda bırakın. Adresini aşağıya da yazabilirsiniz.</string>
+    <string name="hosts_wizard_discover_vpn_warning">Bir VPN açık, bu yüzden ağ araması konsolu bulamaz. Evdeyseniz VPN\'i kapatıp yeniden tarayın. Ev VPN\'i kullanıyorsanız konsolu hesabınızdan seçin ya da IP adresini yazın.</string>
+    <string name="hosts_wizard_discover_vpn_action">VPN ayarlarını aç</string>
+    <string name="hosts_wizard_discover_network_warning">Bu telefon Wi-Fi ağında değil. Yerel oyun için telefonla konsolun aynı ağda olması gerekir.</string>
+    <string name="hosts_wizard_discover_network_action">Wi-Fi ayarlarını aç</string>
+    <string name="hosts_wizard_discover_manual_label">Adresi yazın</string>
+    <string name="hosts_wizard_discover_manual_field">Konsol IP\'si</string>
+    <string name="hosts_wizard_discover_manual_hint">192.168.1.24</string>
+    <string name="hosts_wizard_discover_manual_error">192.168.1.24 gibi bir adres girin.</string>
+    <string name="hosts_wizard_discover_manual_action">Bu adresi kullan</string>
+    <string name="hosts_wizard_discover_wake">Konsolu uyandır</string>
+    <string name="hosts_wizard_discover_waking">Uyandırılıyor…</string>
+    <string name="hosts_wizard_host_ready">Hazır</string>
+    <string name="hosts_wizard_host_standby">Dinlenme modu</string>
+    <string name="hosts_wizard_host_unknown">Yanıt vermiyor</string>
+    <string name="hosts_wizard_consoles_title">Konsolunuzu seçin</string>
+    <string name="hosts_wizard_consoles_found_label">Konsollarınız</string>
+    <string name="hosts_wizard_consoles_empty_desc">Henüz bir şey bulunamadı. Telefonu konsolla aynı Wi-Fi ağına bağlayıp konsolu açık ya da dinlenme modunda bırakın veya hesabınızdaki konsolları görmek için giriş yapın.</string>
+    <string name="hosts_wizard_consoles_presence_both">Ağ + hesap</string>
+    <string name="hosts_wizard_consoles_presence_lan">Bu ağda</string>
+    <string name="hosts_wizard_consoles_presence_psn">Yalnızca hesap</string>
+    <string name="hosts_wizard_consoles_paired">Zaten kurulmuş</string>
+    <string name="hosts_wizard_consoles_remote_off">Bu konsolda Remote Play kapalı</string>
+    <string name="hosts_wizard_consoles_same_name">Başka bir konsolla aynı ada sahip olduğu için otomatik olarak ilişkilendirilemedi</string>
+    <string name="hosts_wizard_consoles_needs_account">Hesabınıza giriş yapın veya bu konsolla aynı ağa bağlanın.</string>
+    <string name="hosts_wizard_consoles_rescan">Yeniden tara</string>
+    <string name="hosts_wizard_consoles_manual">IP adresi yaz</string>
+    <string name="hosts_wizard_consoles_manual_generation_hint">Yazılan adres konsolun hangisi olduğunu söylemez, bu yüzden modeli kendiniz seçin.</string>
+    <string name="hosts_wizard_consoles_manual_needs_generation">Bu adresi kullanmadan önce konsol modelini seçin.</string>
+    <string name="hosts_wizard_consoles_psn_loading">Hesabınızdaki konsollar yükleniyor…</string>
+    <string name="hosts_wizard_consoles_psn_relogin">PlayStation Network girişinizin süresi doldu, bu yüzden hesabınızdaki konsollar listelenmiyor. Geri getirmek için yeniden giriş yapın.</string>
+    <string name="hosts_wizard_consoles_psn_unreachable">PlayStation Network\'e ulaşılamadı, bu yüzden yalnızca bu ağdaki konsollar listeleniyor.</string>
+
+    <!-- Adım 4: PIN ile eşleştirme -->
+    <string name="hosts_wizard_pair_title">Konsolla eşleştirin</string>
+    <string name="hosts_wizard_pair_intro">Konsolda şunu açın:</string>
+    <string name="hosts_wizard_pair_path_gen5">Ayarlar → Sistem → Remote Play → Cihaz Bağla</string>
+    <string name="hosts_wizard_pair_path_gen4">Ayarlar → Remote Play Bağlantı Ayarları → Cihaz Ekle</string>
+    <string name="hosts_wizard_pair_code_label">Eşleştirme kodu</string>
+    <string name="hosts_wizard_pair_code_hint">8 hane</string>
+    <string name="hosts_wizard_pair_paste">Yapıştır</string>
+    <string name="hosts_wizard_pair_console_pin_label">Konsol şifresi (isteğe bağlı)</string>
+    <string name="hosts_wizard_pair_console_pin_hint">4 hane</string>
+    <string name="hosts_wizard_pair_console_pin_desc">Yalnızca konsol, yeni bir cihaz eklenirken şifre isterse gerekir.</string>
+    <string name="hosts_wizard_pair_diagram_console">Konsol ekranında</string>
+    <string name="hosts_wizard_pair_hint">Konsol 8 haneli bir kod gösterir. Kodu 5 dakika içinde aşağıya girin.</string>
+    <string name="hosts_wizard_remote_play_hint">Konsolda Ayarlar → Sistem → Remote Play → Remote Play\'i Etkinleştir seçeneğini açın. Bu açık değilse konsola hiç ulaşılamaz.</string>
+    <string name="hosts_wizard_pair_countdown_label">Kodun süresinin dolmasına</string>
+    <string name="hosts_wizard_pair_expired">Kodun süresi doldu. Konsolda yeni bir kod alın.</string>
+    <string name="hosts_wizard_pair_retry">Tekrar deneyin</string>
+    <string name="hosts_wizard_pair_cancel">Eşleştirmeyi iptal et</string>
+    <string name="hosts_wizard_pair_action">Eşleştir</string>
+    <string name="hosts_wizard_pair_running">Eşleştiriliyor…</string>
+    <string name="hosts_wizard_register_title">Bu konsolu kur</string>
+    <string name="hosts_wizard_register_method_intro">Bu telefonu konsola nasıl ekleyeceğinizi seçin. Hangisini seçerseniz seçin, sonrasında her şey aynı şekilde çalışır.</string>
+    <string name="hosts_wizard_register_method_pin_title">Kodla eşleştirme</string>
+    <string name="hosts_wizard_register_method_pin_desc">Konsol zaten açıksa en hızlı yol budur: eşleştirme birkaç saniye sürer. Konsolun başına gidin, cihaz bağlama ekranını açın ve gösterilen 8 haneli kodu girin. Telefon ve konsol aynı ağda olmalıdır.</string>
+    <string name="hosts_wizard_register_method_pin_unavailable">Yalnızca telefon konsolla aynı ağdayken çalışır. Bu konsol yalnızca hesabınız üzerinden bulundu.</string>
+    <string name="hosts_wizard_register_method_psn_title">Kodsuz kurulum</string>
+    <string name="hosts_wizard_register_method_psn_desc">Konsolun başına gitmenize gerek yok, dinlenme modunda olması da sorun değil; ancak yaklaşık 30 saniye sürer. Konsolda Remote Play açık olmalı ve konsol internete bağlı olmalıdır.</string>
+    <string name="hosts_wizard_register_change_method">Başka bir yöntem seç</string>
+    <string name="hosts_wizard_register_limits">Konsol açık ya da dinlenme modunda olmalı, Remote Play açık olmalı, en son sistem yazılımını çalıştırmalı ve internete erişebilmelidir.</string>
+    <string name="hosts_wizard_register_step_token">Hesabınız yenileniyor</string>
+    <string name="hosts_wizard_register_step_session">Oturum açılıyor</string>
+    <string name="hosts_wizard_register_step_addresses">Adresler paylaşılıyor</string>
+    <string name="hosts_wizard_register_step_register">Konsola kaydediliyor</string>
+    <string name="hosts_wizard_register_cancel">Kurulumu iptal et</string>
+    <string name="hosts_wizard_register_cancelled">Kodsuz kurulum iptal edildi. Konsoldan alacağınız bir kodla yine de eşleştirebilirsiniz.</string>
+    <string name="hosts_wizard_register_retry_psn">Kodsuz kurulumu tekrar dene</string>
+    <string name="hosts_wizard_register_failed_disabled">Kodsuz kurulum şu anda kapalı. Bunun yerine konsoldaki kodla eşleştirin.</string>
+    <string name="hosts_wizard_register_failed_account">Kodsuz kurulum için giriş yapılmış bir PlayStation Network hesabı gerekir. Bunun yerine konsoldaki kodla eşleştirin.</string>
+    <string name="hosts_wizard_register_failed_relogin">PlayStation Network girişinizin süresi doldu. Yeniden giriş yapın veya konsoldaki kodla eşleştirin.</string>
+    <string name="hosts_wizard_register_failed_psn">PlayStation Network\'e ulaşılamadı. Bağlantıyı kontrol edin veya konsoldaki kodla eşleştirin.</string>
+    <string name="hosts_wizard_register_failed_offline">Konsol yanıt vermedi. Konsolu açın ya da dinlenme modunda bırakıp tekrar deneyin veya kodla eşleştirin.</string>
+    <string name="hosts_wizard_register_failed_punch">Konsola doğrudan bağlantı açılamadı. Bazı ağlar buna izin vermez; tek bir adresi birçok kişi arasında paylaştıran mobil operatörler de buna dahildir. Bunun yerine konsoldaki kodla eşleştirin.</string>
+    <string name="hosts_wizard_register_failed_rejected">Konsol isteği reddetti. Bunun yerine konsoldaki kodla eşleştirin.</string>
+    <string name="hosts_wizard_register_failed_not_primary">Bu konsol hesabınızın birincil konsolu değil, bu yüzden kodsuz kurulamaz. Bunun yerine konsoldaki kodla eşleştirin.</string>
+    <string name="hosts_wizard_register_failed_timeout">Kodsuz kurulum çok uzun sürdü. Bunun yerine konsoldaki kodla eşleştirin.</string>
+    <string name="hosts_wizard_register_needs_address">Bu konsol yalnızca hesabınız üzerinden bulundu, bu yüzden kodla eşleştirmek için bir adres yok. Telefonu konsolla aynı ağa bağlayıp yeniden tarayın.</string>
+    <string name="hosts_wizard_register_failed_unknown">Kodsuz kurulum işe yaramadı. Bunun yerine konsoldaki kodla eşleştirin.</string>
+    <string name="hosts_wizard_register_pin_manual">Kodsuz kurulum yalnızca listeden seçilen konsolda çalışır. Adresi elle girdiyseniz konsoldaki kodla eşleştirin.</string>
+    <string name="hosts_wizard_register_pin_not_signed_in">Bu hesap giriş yapılmadan eklendiği için kodsuz kurulum kullanılamaz. Konsoldaki kodla eşleştirin ya da bir dahaki sefere kodu atlamak için hesabınıza giriş yapın.</string>
+    <string name="hosts_wizard_register_pin_gen4">4. nesil konsollar yalnızca konsoldaki kodla kurulabilir.</string>
+    <string name="hosts_wizard_register_pin_ambiguous">Hesabınızda bu ada sahip birden fazla konsol var, bu yüzden bu konsol ilişkilendirilemedi. Geri dönüp “Kodsuz kurulum” yazan konsolu seçin ya da konsoldaki kodla eşleştirin.</string>
+    <string name="hosts_wizard_register_pin_not_on_account">Bu konsol PlayStation Network hesabınızda bulunamadı, bu yüzden kodsuz kurulamaz. Konsolun aynı hesapla giriş yapmış olduğunu kontrol edin ya da konsoldaki kodla eşleştirin.</string>
+    <string name="hosts_wizard_register_pin_remote_off">Bu konsolda Remote Play kapalı, bu yüzden kodsuz kurulamaz. Ayarlar → Sistem → Remote Play bölümünden açın ya da konsoldaki kodla eşleştirin.</string>
+
+    <!-- Adım 5: hızlı kontrol -->
+    <string name="hosts_wizard_check_title">Hızlı kontrol</string>
+    <string name="hosts_wizard_check_all_good">Her şey yolunda</string>
+    <string name="hosts_wizard_check_issue_one">1 sorun</string>
+    <string name="hosts_wizard_check_issues">%1$d sorun</string>
+    <string name="hosts_wizard_check_network_title">Yerel ağ</string>
+    <string name="hosts_wizard_check_network_pass">Telefon Wi-Fi veya kablolu bir ağda.</string>
+    <string name="hosts_wizard_check_network_fail">Telefon yerel bir ağda değil.</string>
+    <string name="hosts_wizard_check_network_fix">Telefonu konsolla aynı Wi-Fi ağına bağlayın. Mobil veri, evdeki bir konsola ulaşamaz.</string>
+    <string name="hosts_wizard_check_vpn_title">VPN ve filtreler</string>
+    <string name="hosts_wizard_check_vpn_pass">Yerel trafiği kesen bir şey yok.</string>
+    <string name="hosts_wizard_check_vpn_fail">Bir VPN veya filtreleme uygulaması açık ve konsol yanıt vermedi.</string>
+    <string name="hosts_wizard_check_vpn_fix">Evdeyseniz VPN, özel DNS veya reklam engelleyici uygulamaları kapatın, sonra bu kontrolü yeniden açın. Ev VPN\'i kullanıyorsanız ev ağınızı yönlendirdiğinden emin olun.</string>
+    <string name="hosts_wizard_check_vpn_tunnel">Bir VPN açık, ancak konsol yine de onun üzerinden yanıt veriyor.</string>
+    <string name="hosts_wizard_check_console_title">Konsol</string>
+    <string name="hosts_wizard_check_console_pass">Konsol bu ağda yanıt verdi.</string>
+    <string name="hosts_wizard_check_console_standby">Konsol dinlenme modunda.</string>
+    <string name="hosts_wizard_check_console_standby_fix">“Konsolu uyandır” düğmesine dokunun veya konsolun güç düğmesine basın.</string>
+    <string name="hosts_wizard_check_console_pending">Bu ağda henüz görülmedi.</string>
+    <string name="hosts_wizard_check_console_pending_fix">Konsolu açın ve telefonla aynı ağda tutun.</string>
+    <string name="hosts_wizard_check_pairing_title">Eşleştirme</string>
+    <string name="hosts_wizard_check_pairing_pass">Bu telefon konsolla eşleştirildi.</string>
+    <string name="hosts_wizard_check_pairing_fail">Bu telefon henüz eşleştirilmedi.</string>
+    <string name="hosts_wizard_check_pairing_fix">Eşleştirme adımına dönün ve konsoldan aldığınız yeni bir kodu girin.</string>
+    <string name="hosts_wizard_check_via_psn">Eşleştirme kodu olmadan kuruldu.</string>
+    <string name="hosts_wizard_check_via_pin">Konsoldaki eşleştirme koduyla kuruldu.</string>
+    <string name="hosts_wizard_check_controller">Kumandayı kullan</string>
+    <string name="hosts_wizard_check_stream">Akışı başlat</string>
+    <string name="hosts_wizard_check_home">Ana ekran</string>
+</resources>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Account ID 三條路徑 -->
+    <string name="hosts_account_existing">Tài khoản đã lưu</string>
+    <string name="hosts_account_in_use">Đang dùng</string>
+    <string name="hosts_account_masked">%1$s••••••••</string>
+    <string name="hosts_account_paths">Lấy Account ID của bạn</string>
+    <string name="hosts_account_recommended">Nên dùng</string>
+    <string name="hosts_account_path_embedded_title">Đăng nhập ngay trong ứng dụng</string>
+    <string name="hosts_account_path_embedded_desc">Đăng nhập bằng mật khẩu trên trang chính thức mà không cần rời khỏi ứng dụng. Passkey không dùng được ở đây — hãy chọn trình duyệt nếu bạn dùng passkey.</string>
+    <string name="hosts_account_path_browser_title">Đăng nhập bằng trình duyệt</string>
+    <string name="hosts_account_path_browser_desc">Mở trình duyệt của bạn, nên passkey và trình quản lý mật khẩu đều dùng được. Khi bạn quay lại, địa chỉ sẽ được lấy tự động.</string>
+    <string name="hosts_account_path_online_id_title">Dùng Online ID của bạn</string>
+    <string name="hosts_account_path_online_id_desc">Không cần đăng nhập. Chỉ ghép nối nội bộ; kết nối từ xa vẫn cần đăng nhập về sau.</string>
+    <string name="hosts_account_login_notice">Trang đăng nhập thuộc về nhà sản xuất máy chơi game. Ứng dụng này không có máy chủ và không bao giờ thấy mật khẩu của bạn.</string>
+    <string name="hosts_account_try_other_path">Hãy thử một cách khác ở bên dưới.</string>
+    <string name="hosts_account_reopen_login">Mở lại trang đăng nhập</string>
+    <string name="hosts_account_relogin_notice">Phiên đăng nhập của tài khoản này đã hết hạn. Đăng nhập lại để tiếp tục dùng.</string>
+    <string name="hosts_account_back_to_paths">Chọn cách khác</string>
+    <string name="hosts_account_browser_steps">1. Chạm nút bên dưới để mở trang đăng nhập.\n2. Hãy đăng nhập. Sau đó trình duyệt sẽ dừng ở một trang trắng — đó là chuyện bình thường.\n3. Sao chép toàn bộ địa chỉ trên thanh địa chỉ.\n4. Quay lại đây. Địa chỉ sẽ được lấy tự động.</string>
+    <string name="hosts_account_redirect_label">Địa chỉ trông như thế này</string>
+    <string name="hosts_account_redirect_hint">Hãy sao chép toàn bộ, kể cả phần sau code=. Trang đó không hiện gì cả, nên thanh địa chỉ là nơi duy nhất lấy được.</string>
+    <string name="hosts_account_paste_manual">Nếu không tự lấy được, hãy dán vào đây</string>
+    <string name="hosts_account_open_browser">Mở trang đăng nhập</string>
+    <string name="hosts_account_paste_label">Địa chỉ chuyển hướng</string>
+    <string name="hosts_account_paste_hint">https://…/redirect?code=…</string>
+    <string name="hosts_account_paste_from_clipboard">Dán từ khay nhớ tạm</string>
+    <string name="hosts_account_online_id_steps">Hãy nhập Online ID hiển thị trên máy chơi game. Ứng dụng sẽ tra cứu qua một dịch vụ công khai.</string>
+    <string name="hosts_account_online_id_label">Online ID</string>
+    <string name="hosts_account_lookup">Tra cứu</string>
+    <string name="hosts_account_online_id_limit">Online ID chỉ dùng được cho ghép nối nội bộ trên máy thế hệ 4 chạy phiên bản dưới 8.0.</string>
+    <string name="hosts_account_error_no_code">Địa chỉ đó không có mã đăng nhập. Hãy sao chép đầy đủ địa chỉ chuyển hướng.</string>
+    <string name="hosts_account_error_login_page">Không tải được trang đăng nhập.</string>
+    <string name="hosts_account_error_network">Không có mạng. Hãy kiểm tra kết nối và thử lại.</string>
+    <string name="hosts_account_error_service">Dịch vụ tài khoản phản hồi không như mong đợi.</string>
+    <string name="hosts_account_error_expired">Mã đăng nhập đó đã hết hạn. Hãy mở lại trang đăng nhập để lấy mã mới.</string>
+    <string name="hosts_account_error_not_found">Không tìm thấy tài khoản nào với Online ID đó.</string>
+    <string name="hosts_account_error_online_id_service">Dịch vụ tra cứu Online ID hiện không phản hồi. Hãy chuyển sang đăng nhập PlayStation Network.</string>
+    <string name="hosts_account_error_account_id_format">Đó không phải là Account ID hợp lệ. Account ID gồm 12 ký tự và thường kết thúc bằng =.</string>
+    <string name="hosts_account_group_sign_in_title">Đăng nhập PlayStation Network</string>
+    <string name="hosts_account_group_sign_in_desc">Lấy Account ID của bạn và giữ trạng thái đăng nhập, để bạn cũng kết nối được khi ở ngoài mạng nhà.</string>
+    <string name="hosts_account_group_local_title">Chỉ thiết lập nội bộ</string>
+    <string name="hosts_account_group_local_desc">Không cần đăng nhập. Đủ để ghép nối trong mạng nhà bạn; muốn kết nối từ bên ngoài thì phải đăng nhập về sau.</string>
+    <string name="hosts_account_advanced_show">Nâng cao</string>
+    <string name="hosts_account_advanced_hide">Ẩn mục nâng cao</string>
+    <string name="hosts_account_path_account_id_title">Nhập Account ID</string>
+    <string name="hosts_account_path_account_id_desc">Hãy nhập ID 12 ký tự lấy từ một thiết bị bạn đã đăng nhập. Không có gì được gửi đi đâu cả.</string>
+    <string name="hosts_account_account_id_steps">Mở ứng dụng này trên thiết bị đã đăng nhập, sao chép Account ID trong danh sách tài khoản của nó, rồi nhập vào đây.</string>
+    <string name="hosts_account_account_id_label">Account ID</string>
+    <string name="hosts_account_account_id_hint">12 ký tự, thường kết thúc bằng =</string>
+    <string name="hosts_account_account_id_use">Dùng ID này</string>
+    <!-- Account ID 欄打進 Online ID 或 email 時的即時提示（docs/38 B1） -->
+    <string name="hosts_account_account_id_looks_online_id">Đây có vẻ là Online ID, tức tên PlayStation của bạn. Account ID là một mã 12 ký tự khác. Nếu bạn chưa có, hãy chuyển sang đăng nhập.</string>
+    <string name="hosts_account_account_id_looks_email">Đây có vẻ là địa chỉ email. Hãy chuyển sang đăng nhập PlayStation Network.</string>
+    <string name="hosts_account_account_id_sign_in_instead">Chuyển sang đăng nhập</string>
+    <!-- 帳號步選擇器底下的出口：回首頁並打開「沒有主機」面板（docs/38 B2） -->
+    <string name="hosts_account_no_account_exit">Tôi không có tài khoản PlayStation hay máy chơi game</string>
+    <string name="hosts_account_web_error_http">Trang đăng nhập trả về lỗi (HTTP %1$d).</string>
+    <string name="hosts_account_web_error_ssl">Chứng chỉ bảo mật của trang đăng nhập không được thiết bị này tin cậy, nên trang không được mở.</string>
+    <string name="hosts_account_web_error_blank">Trang đăng nhập đã tải nhưng vẫn trống. Một số mạng và thiết bị chặn trang này ở đây.</string>
+    <string name="hosts_account_web_error_network">Không kết nối được tới trang đăng nhập. Hãy kiểm tra kết nối của bạn.</string>
+    <string name="hosts_account_web_error_renderer">Trang đăng nhập ngừng phản hồi nên đã phải tải lại.</string>
+    <string name="hosts_account_web_retry">Thử lại</string>
+    <string name="hosts_account_web_use_browser">Chuyển sang dùng trình duyệt</string>
+    <string name="hosts_accounts_relogin">Đăng nhập lại</string>
+
+    <!-- 探索、喚醒、配對 -->
+    <string name="hosts_discovery_failed">Quét thất bại. Hãy kiểm tra xem Wi‑Fi đã bật chưa.</string>
+    <string name="hosts_wake_sent">Đã gửi lệnh đánh thức. Hãy cho máy chơi game vài giây.</string>
+    <string name="hosts_wake_failed">Không gửi được gói tin đánh thức.</string>
+    <string name="hosts_pair_error_account">Hãy thêm một tài khoản trước khi ghép nối.</string>
+    <string name="hosts_pair_error_failed">Ghép nối thất bại. Hãy kiểm tra mã ghép nối và thử lại.</string>
+</resources>

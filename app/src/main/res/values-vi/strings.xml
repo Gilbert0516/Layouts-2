@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 設定與探索 -->
+    <string name="host_state_ready">Sẵn sàng</string>
+    <string name="console_generation_4">Thế hệ 4</string>
+    <string name="console_generation_5">Thế hệ 5</string>
+
+    <!-- 訊息 -->
+
+    <!-- 會話 -->
+    <string name="action_controller_mode">Tay cầm</string>
+    <string name="action_stream_mode">Stream</string>
+    <string name="action_ok">OK</string>
+
+    <!-- 串流疊層 -->
+
+    <!-- Log 面板 -->
+
+    <!-- 首頁 -->
+    <string name="home_subtitle">// Lobby</string>
+    <string name="home_section_hosts">Máy chơi game</string>
+    <string name="home_notice_dismiss">Ẩn</string>
+    <string name="device_warning_body">Điện thoại này có thể gặp khó khi stream: %1$s. Bạn vẫn có thể thử; 720p / 30 fps là mức an toàn nhất.</string>
+    <string name="device_warning_reason_separator">", "</string>
+    <string name="device_warning_reason_ram">bộ nhớ dưới 4 GB</string>
+    <string name="device_warning_reason_low_ram">chế độ thiết bị ít bộ nhớ</string>
+    <string name="device_warning_reason_decoder">không có bộ giải mã video phần cứng</string>
+    <string name="home_section_modes">Chơi</string>
+    <string name="home_section_doctor">Kết nối</string>
+    <string name="home_empty_title">Chưa có máy chơi game</string>
+    <string name="home_empty_description">Relaypad chơi trên chính máy PS5 hoặc PS4 bạn đang có. App không có sẵn game và cũng không phải dịch vụ chơi game đám mây.</string>
+    <string name="home_empty_action">Thiết lập máy chơi game</string>
+    <string name="home_add_host">Thêm máy chơi game khác</string>
+    <string name="home_manage_hosts">Quản lý</string>
+    <string name="home_host_paired">Đã ghép nối</string>
+    <string name="home_host_never_connected">Chưa từng kết nối</string>
+    <string name="home_host_status_lan_ready">Trên mạng này · Đã bật</string>
+    <string name="home_host_status_lan_standby">Trên mạng này · Chế độ nghỉ</string>
+    <string name="home_host_status_searching">Đang tìm…</string>
+    <string name="home_host_status_away">Không ở trên mạng này</string>
+    <string name="home_host_status_offline">Ngoại tuyến</string>
+    <string name="home_host_running_app">Đang chơi: %1$s</string>
+    <string name="home_play_searching">Đang tìm máy chơi game…</string>
+    <string name="home_play_waking">Đang đánh thức…</string>
+    <string name="home_play_cancel">Hủy</string>
+    <string name="home_mode_stream">Stream</string>
+    <string name="home_mode_remote">Từ xa</string>
+    <string name="home_mode_pad">Tay cầm</string>
+    <string name="home_start_stream">Bắt đầu stream</string>
+    <string name="home_start_remote">Chơi từ xa</string>
+    <string name="home_start_pad">Dùng làm tay cầm</string>
+    <string name="home_hint_stream_ready">Stream qua mạng này để có độ trễ thấp nhất</string>
+    <string name="home_hint_standby_wake">Đang ở chế độ nghỉ. Máy sẽ được đánh thức trước.</string>
+    <string name="home_hint_stream_away">Không tìm thấy trên mạng này. Đang ở xa nhà? Hãy chọn Từ xa.</string>
+    <string name="home_hint_remote_fallback">Không tìm thấy trên mạng này nên đã chọn Từ xa. Chạm để kết nối.</string>
+    <string name="home_hint_pad_away">Chế độ Tay cầm cần điện thoại và máy chơi game ở cùng một mạng</string>
+    <string name="home_controller_subtitle">Dùng điện thoại này làm tay cầm</string>
+    <string name="home_doctor_title">Chẩn đoán kết nối</string>
+    <string name="home_doctor_description">Kiểm tra mạng của bạn và máy chơi game.</string>
+    <string name="home_doctor_action">Chạy</string>
+    <string name="home_footer_unofficial">Ứng dụng không chính thức. Không liên kết với nhà sản xuất máy chơi game.</string>
+    <string name="action_settings">Cài đặt</string>
+    <string name="action_back">Quay lại</string>
+
+    <!-- 設定 -->
+    <string name="settings_title">Cài đặt</string>
+    <string name="settings_section_consoles">Máy chơi game</string>
+    <string name="settings_row_hosts">Máy chơi game</string>
+    <string name="settings_row_hosts_subtitle">Đổi tên, đánh thức, ghép nối lại hoặc quên</string>
+    <string name="settings_row_accounts">Tài khoản</string>
+    <string name="settings_row_accounts_subtitle">Các lần đăng nhập dùng để ghép nối</string>
+    <string name="settings_section_stream">Stream</string>
+    <string name="settings_section_pad">Tay cầm</string>
+    <string name="settings_section_network">Mạng</string>
+    <string name="settings_section_privacy">Quyền riêng tư</string>
+    <string name="settings_section_appearance">Giao diện</string>
+    <string name="settings_section_about">Giới thiệu</string>
+    <string name="settings_row_quality">Chất lượng hình ảnh</string>
+    <string name="settings_row_layouts">Bố cục tay cầm</string>
+    <string name="settings_row_layouts_subtitle">Chỉnh sửa, đổi tên hoặc xóa bố cục tay cầm ảo</string>
+    <string name="settings_row_remote">Kết nối từ xa</string>
+    <string name="settings_row_doctor">Chẩn đoán kết nối</string>
+    <string name="settings_row_doctor_subtitle">Kiểm tra mạng và máy chơi game chỉ với một chạm</string>
+    <string name="settings_row_port_forward">Chuyển tiếp cổng trên router</string>
+    <string name="settings_row_port_forward_subtitle">Ánh xạ hoặc xóa các cổng của máy chơi game trên router</string>
+    <string name="settings_row_port_guessing">Đoán cổng cho kết nối từ xa</string>
+    <string name="settings_row_port_guessing_subtitle">Hữu ích trên điểm phát sóng và các mạng khắt khe. Dùng nhiều socket hơn, nên cứ để tắt trừ khi kết nối đã từng thất bại.</string>
+    <string name="settings_row_analytics">Thống kê sử dụng</string>
+    <string name="settings_row_analytics_subtitle">Chỉ gồm sự kiện ẩn danh. Không có thông tin tài khoản hay mạng.</string>
+    <string name="settings_row_theme">Chủ đề</string>
+    <string name="settings_row_version">Phiên bản</string>
+    <string name="settings_row_licenses">Giấy phép nguồn mở</string>
+
+    <!-- 外觀 -->
+    <string name="appearance_title">Giao diện</string>
+    <string name="theme_hud_name">Arena HUD</string>
+    <string name="theme_hud_description">Nền tối lạnh, các tấm vát góc, ánh sáng xanh.</string>
+    <string name="theme_mecha_name">Mecha Industrial</string>
+    <string name="theme_mecha_description">Tấm carbon, viền chắc, màu cam và vàng cảnh báo.</string>
+    <string name="theme_sunset_name">Sunset Strip</string>
+    <string name="theme_sunset_description">Nền tím đậm, trời hoàng hôn, đèn neon hồng magenta và lục lam.</string>
+    <string name="theme_preview_host">Phòng khách</string>
+
+    <!-- Lab -->
+
+    <string name="home_remote_subtitle">Chơi từ bên ngoài mạng nhà bạn</string>
+    <string name="home_remote_disabled">Tạm thời không khả dụng</string>
+    <string name="home_remote_host_off">Remote Play đang tắt trên máy chơi game</string>
+    <string name="home_remote_local_auto">Máy chơi game ở trên mạng này nên sẽ stream qua mạng nội bộ</string>
+    <string name="home_remote_local_hint">Máy chơi game ở trên mạng này. Stream nhanh hơn</string>
+    <string name="home_remote_needs_match">Cần khớp máy chơi game trước. Chạm để thiết lập.</string>
+    <string name="settings_row_remote_subtitle">Khớp máy chơi game rồi kết nối từ mọi nơi</string>
+    <string name="settings_row_remote_prefer_local">Ở nhà thì stream qua mạng nội bộ</string>
+    <string name="settings_row_remote_prefer_local_subtitle">Khi máy chơi game cùng mạng, kết nối từ xa sẽ chuyển sang stream qua mạng nội bộ. Tắt để luôn kết nối qua PSN.</string>
+
+    <!-- 直播助手（docs/28 §4.3）：設定頁的目的地管理入口。19 語等直播功能做完一次補（docs/28 §15.2） -->
+    <string name="settings_section_live">Phát trực tiếp</string>
+    <string name="settings_row_live_destinations">Nơi phát</string>
+    <string name="settings_row_live_destinations_subtitle">Nền tảng và khóa luồng đã lưu</string>
+    <string name="settings_row_live_scene">Giao diện livestream</string>
+    <string name="settings_row_live_scene_subtitle">Bố cục, camera và hình mờ</string>
+    <!-- 應用內更新（docs/38 A2）：flexible 更新下載完，畫面底部的重新啟動橫條 -->
+    <string name="update_ready_title">Đã tải xong bản cập nhật</string>
+    <string name="update_ready_action">Khởi động lại</string>
+    <!-- 付費牆（docs/38 A4）：Play 在這個地區或裝置不能付款時，價格區與購買失敗提示共用 -->
+    <string name="pro_billing_unavailable">Không thể mua hàng ở khu vực của bạn hoặc trên thiết bị này.</string>
+</resources>

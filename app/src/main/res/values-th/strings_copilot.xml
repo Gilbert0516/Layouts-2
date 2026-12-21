@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AI 副駕駛：設定頁、語音指令表（docs/23/06 §3.6、§3.8、§3.11）。服務商與產品名不翻譯。 -->
+<resources>
+    <!-- 設定頁入口 -->
+    <string name="copilot_section">ผู้ช่วย AI</string>
+    <string name="copilot_settings_row">ผู้ช่วย AI</string>
+    <string name="copilot_settings_row_subtitle">บทสรุปเกมจากการค้นหาเว็บบนหน้าจอสตรีม คำสั่งเสียง การบรรยายหน้าจอ</string>
+
+    <!-- 設定頁 -->
+    <string name="copilot_title">ผู้ช่วย AI</string>
+    <string name="copilot_remote_off">ฟีเจอร์นี้ปิดอยู่ชั่วคราว</string>
+    <string name="copilot_enable">ใช้ผู้ช่วย AI</string>
+    <string name="copilot_enable_subtitle">กดค้างที่ภาพสตรีมเพื่อถามเรื่องที่คุณเห็น</string>
+    <string name="copilot_not_set_up">ยังไม่ได้ตั้งค่า เลือกผู้ให้บริการแล้วเพิ่มคีย์</string>
+
+    <string name="copilot_section_provider">ผู้ให้บริการ</string>
+    <string name="copilot_provider_anthropic">Anthropic</string>
+    <string name="copilot_provider_anthropic_desc">โมเดล Claude ด้วยคีย์ Anthropic ของคุณเอง</string>
+    <string name="copilot_provider_google">Google</string>
+    <string name="copilot_provider_google_desc">โมเดล Gemini ด้วยคีย์ Google AI Studio ของคุณเอง</string>
+    <string name="copilot_provider_deepseek">DeepSeek</string>
+    <string name="copilot_provider_deepseek_desc">โมเดล DeepSeek V4.1 Flash ด้วยคีย์ DeepSeek ของคุณเอง</string>
+    <string name="copilot_provider_openai">เข้ากันได้กับ OpenAI</string>
+    <string name="copilot_provider_openai_desc">OpenAI OpenRouter Ollama หรือเอนด์พอยต์ใดก็ได้ที่เข้ากันได้</string>
+    <string name="copilot_provider_short_anthropic">Anthropic</string>
+    <string name="copilot_provider_short_google">Google</string>
+    <string name="copilot_provider_short_deepseek">DeepSeek</string>
+    <string name="copilot_provider_short_openai">OpenAI</string>
+    <string name="copilot_get_key">รับคีย์</string>
+    <string name="copilot_price_format">ประมาณ $%1$s ต่อคำถาม</string>
+    <string name="copilot_price_unknown">ค่าใช้จ่ายขึ้นอยู่กับเอนด์พอยต์</string>
+
+    <string name="copilot_key_saved">คีย์ที่บันทึกไว้</string>
+    <string name="copilot_key_stored_note">เข้ารหัสและเก็บไว้ในโทรศัพท์เครื่องนี้เท่านั้น</string>
+    <string name="copilot_key_clear">ล้าง</string>
+    <string name="copilot_key_label">คีย์ API</string>
+    <string name="copilot_key_label_replace">เปลี่ยนคีย์</string>
+    <string name="copilot_key_placeholder">วางคีย์ของคุณที่นี่</string>
+    <string name="copilot_key_show">แสดง</string>
+    <string name="copilot_key_hide">ซ่อน</string>
+    <string name="copilot_key_paste">วาง</string>
+    <string name="copilot_key_save">บันทึก</string>
+    <string name="copilot_key_warning_format">ดูเหมือนเป็นคีย์ของ %1$s แต่ยังบันทึกได้</string>
+
+    <string name="copilot_model_label">โมเดล</string>
+    <string name="copilot_model_placeholder_empty">กรอกชื่อโมเดล</string>
+    <string name="copilot_base_url_label">Base URL</string>
+
+    <string name="copilot_probe">ทดสอบการเชื่อมต่อ</string>
+    <string name="copilot_probe_running">กำลังทดสอบ…</string>
+    <string name="copilot_probe_ok_format">เชื่อมต่อแล้วใน %1$d ms คำตอบ: %2$s</string>
+    <string name="copilot_probe_missing_base_url">กรอก Base URL ก่อน</string>
+    <string name="copilot_probe_missing_model">กรอกชื่อโมเดลก่อน</string>
+
+    <string name="copilot_error_no_key">เพิ่มคีย์ก่อน</string>
+    <string name="copilot_error_unauthorized">คีย์ถูกปฏิเสธ ตรวจดูว่าคัดลอกมาครบและเป็นคีย์ของผู้ให้บริการนี้</string>
+    <string name="copilot_error_rate_limited">ส่งคำขอถี่เกินไป หรือเครดิตในบัญชีหมดแล้ว ลองใหม่ภายหลัง</string>
+    <string name="copilot_error_timeout">ไม่ได้รับคำตอบทันเวลา ตรวจสอบการเชื่อมต่อของคุณ</string>
+    <string name="copilot_error_network">ติดต่อผู้ให้บริการไม่ได้ ตรวจสอบการเชื่อมต่อของคุณ</string>
+    <string name="copilot_error_refused">โมเดลปฏิเสธที่จะตอบ</string>
+    <string name="copilot_error_server_format">ผู้ให้บริการมีปัญหา (%1$d) ลองใหม่ภายหลัง</string>
+    <string name="copilot_error_malformed">คำตอบที่ได้รับอยู่ในรูปแบบที่อ่านไม่ได้ ตรวจสอบชื่อโมเดล</string>
+    <string name="copilot_error_unknown">เกิดข้อผิดพลาด ลองอีกครั้ง</string>
+    <string name="copilot_error_search_disabled">องค์กรเจ้าของคีย์นี้ปิดการค้นหาเว็บไว้</string>
+
+    <string name="copilot_section_behavior">การทำงาน</string>
+    <string name="copilot_long_press">กดค้างเพื่อเปิดบทสรุป</string>
+    <string name="copilot_long_press_subtitle">กดค้างที่ภาพสตรีมเพื่อเปิดแผงบทสรุปเกม</string>
+    <string name="copilot_tts">อ่านคำตอบออกเสียง</string>
+    <string name="copilot_tts_subtitle">ใช้เสียงอ่านข้อความของโทรศัพท์</string>
+
+    <string name="copilot_section_guide">บทสรุปเกม</string>
+    <string name="copilot_guide_depth">ความลึกในการค้นหา</string>
+    <string name="copilot_guide_depth_subtitle">จำนวนครั้งที่ค้นหาเว็บได้สูงสุดต่อบทสรุปหนึ่งชุด</string>
+    <string name="copilot_guide_depth_low">เบา (สูงสุด 3 ครั้ง)</string>
+    <string name="copilot_guide_depth_medium">มาตรฐาน (สูงสุด 5 ครั้ง)</string>
+    <string name="copilot_guide_depth_high">ละเอียด (สูงสุด 8 ครั้ง)</string>
+    <string name="copilot_guide_english">ค้นหาเป็นภาษาอังกฤษด้วย</string>
+    <string name="copilot_guide_english_subtitle">แหล่งข้อมูลภาษาอังกฤษมักครบที่สุด แต่บทสรุปยังเขียนเป็นภาษาของคุณ</string>
+    <string name="copilot_guide_price">ค่าใช้จ่ายโดยประมาณต่อบทสรุป</string>
+    <string name="copilot_guide_price_value">ประมาณ $%1$s</string>
+    <string name="copilot_guide_clear">ลบบทสรุปที่บันทึกไว้</string>
+    <plurals name="copilot_guide_clear_subtitle">
+        <item quantity="other">บันทึกบทสรุปไว้ในโทรศัพท์เครื่องนี้ %1$d รายการ</item>
+    </plurals>
+    <string name="copilot_guide_clear_confirm">ลบบทสรุปที่บันทึกไว้ทั้งหมดไหม ลบแล้วกู้คืนไม่ได้</string>
+
+    <string name="copilot_section_voice">คำสั่งเสียง</string>
+    <string name="copilot_voice_row">คำสั่งเสียง</string>
+    <string name="copilot_voice_row_subtitle">พูดว่า “เปิดแผนที่” แล้วระบบจะกดปุ่มให้ทันที ไม่ต้องใช้โมเดล</string>
+
+    <string name="copilot_section_usage">การใช้งาน</string>
+    <string name="copilot_usage_title">เดือนนี้</string>
+    <string name="copilot_usage_subtitle">นับเฉพาะในโทรศัพท์เครื่องนี้ ไม่มีการอัปโหลด ค่าใช้จ่ายเป็นค่าประมาณ</string>
+    <plurals name="copilot_usage_value">
+        <item quantity="other">%1$d คำถาม · ประมาณ $%2$s</item>
+    </plurals>
+    <plurals name="copilot_usage_searches">
+        <item quantity="other">ค้นหาเว็บ %1$d ครั้ง</item>
+    </plurals>
+
+    <string name="copilot_privacy_title">ก่อนบันทึกคีย์</string>
+    <string name="copilot_privacy_body">ภาพบนหน้าจอจะถูกส่งเฉพาะตอนที่คุณถาม และส่งไปยังผู้ให้บริการที่คุณตั้งค่าไว้ที่นี่เท่านั้น เราไม่มีเซิร์ฟเวอร์คั่นกลาง ไม่เคยเห็นคำถามหรือหน้าจอของคุณ และไม่เก็บบันทึกใด ๆ</string>
+    <string name="copilot_privacy_ok">เข้าใจแล้ว</string>
+    <string name="copilot_action_cancel">ยกเลิก</string>
+
+    <!-- 語音指令表 -->
+    <string name="copilot_voice_title">คำสั่งเสียง</string>
+    <string name="copilot_voice_intro">คำสั่งที่ตรงกันจะทำงานทันทีโดยไม่ต้องถามโมเดล แตะคำสั่งเพื่อเปลี่ยนปุ่ม หรือเพิ่มคำพูดของคุณเอง</string>
+    <string name="copilot_voice_off">ปิด</string>
+    <string name="copilot_voice_action_buttons_format">กด %1$s</string>
+    <string name="copilot_voice_action_changed_format">%1$s (เปลี่ยนแล้ว)</string>
+    <string name="copilot_voice_action_screenshot">บันทึกภาพหน้าจอไว้ในโทรศัพท์เครื่องนี้</string>
+    <string name="copilot_voice_action_home">ไปที่หน้าหลักของเครื่องเกม</string>
+    <string name="copilot_voice_action_mic">ปิดหรือเปิดเสียงไมโครโฟนของเครื่องเกม</string>
+    <string name="copilot_voice_action_describe">บรรยายสิ่งที่อยู่บนหน้าจอ</string>
+    <string name="copilot_voice_button">ปุ่ม</string>
+    <string name="copilot_voice_button_default">ค่าเริ่มต้น</string>
+    <string name="copilot_voice_button_picker_title">ปุ่มไหน</string>
+    <string name="copilot_voice_button_picker_text">กดหนึ่งครั้งเมื่อคุณพูดคำสั่งนี้</string>
+    <string name="copilot_voice_synonyms">คำพูดของคุณ</string>
+    <string name="copilot_voice_synonyms_empty">ตอนนี้มีเฉพาะคำพูดในตัว</string>
+    <string name="copilot_voice_synonym_label">เพิ่มคำพูด</string>
+    <string name="copilot_voice_synonym_placeholder">เช่น ดูแผนที่</string>
+    <string name="copilot_voice_synonym_add">เพิ่ม</string>
+    <string name="copilot_voice_synonym_remove">ลบ</string>
+
+    <string name="voice_cmd_name_map">เปิดแผนที่</string>
+    <string name="voice_cmd_name_pause">หยุดชั่วคราว</string>
+    <string name="voice_cmd_name_screenshot">ภาพหน้าจอ</string>
+    <string name="voice_cmd_name_share">แชร์</string>
+    <string name="voice_cmd_name_home">หน้าหลักของเครื่องเกม</string>
+    <string name="voice_cmd_name_touchpad">ทัชแพด</string>
+    <string name="voice_cmd_name_mic">ไมโครโฟนของเครื่องเกม</string>
+    <string name="voice_cmd_name_describe">บรรยายหน้าจอ</string>
+
+    <!-- 改鍵選單的鍵名 -->
+    <string name="copilot_btn_cross">ปุ่ม ✕</string>
+    <string name="copilot_btn_circle">ปุ่ม ○</string>
+    <string name="copilot_btn_square">ปุ่ม □</string>
+    <string name="copilot_btn_triangle">ปุ่ม △</string>
+    <string name="copilot_btn_dpad_up">ปุ่มทิศทางขึ้น</string>
+    <string name="copilot_btn_dpad_down">ปุ่มทิศทางลง</string>
+    <string name="copilot_btn_dpad_left">ปุ่มทิศทางซ้าย</string>
+    <string name="copilot_btn_dpad_right">ปุ่มทิศทางขวา</string>
+    <string name="copilot_btn_share">Create / Share</string>
+    <string name="copilot_btn_touchpad">ทัชแพด</string>
+    <string name="copilot_btn_ps">ปุ่ม PS</string>
+</resources>

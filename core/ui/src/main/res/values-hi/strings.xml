@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- कंपोनेंट के अंदर की एक्सेसिबिलिटी जानकारी -->
+    <string name="rp_expand">फैलाएँ</string>
+    <string name="rp_collapse">समेटें</string>
+    <string name="rp_close">बंद करें</string>
+    <string name="rp_check_passed">पास</string>
+    <string name="rp_check_failed">विफल</string>
+    <string name="rp_step_of">%2$d में से चरण %1$d</string>
+</resources>

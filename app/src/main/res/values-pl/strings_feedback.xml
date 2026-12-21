@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_feedback">Wyślij opinię</string>
+    <string name="settings_feedback_desc">Pytania, błędy lub pomysły — napisz do nas.</string>
+    <string name="feedback_subject">Opinia o Relaypad</string>
+    <string name="feedback_body_hint">Poniższe dane pomagają deweloperowi zdiagnozować problem. Prosimy ich nie usuwać.</string>
+    <string name="feedback_body_prompt">Opisz poniżej swój problem lub sugestię:</string>
+    <string name="feedback_diagnostics_copied">Skopiowano dane diagnostyczne</string>
+    <string name="error_no_app_to_handle">Żadna aplikacja nie obsłuży tej akcji.</string>
+</resources>

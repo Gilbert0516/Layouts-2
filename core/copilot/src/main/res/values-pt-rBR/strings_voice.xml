@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 語音指令關鍵詞（docs/23/06 §3.8）。名稱與順序跟 values/strings_voice.xml 一致。 -->
+<resources>
+    <string-array name="voice_cmd_map">
+        <item>abrir o mapa</item>
+        <item>abre o mapa</item>
+        <item>abrir mapa</item>
+        <item>mostrar o mapa</item>
+        <item>mostra o mapa</item>
+        <item>mapa</item>
+    </string-array>
+    <string-array name="voice_cmd_pause">
+        <item>pausa</item>
+        <item>pausar</item>
+        <item>pausar o jogo</item>
+        <item>pausa o jogo</item>
+        <item>menu do jogo</item>
+    </string-array>
+    <string-array name="voice_cmd_screenshot">
+        <item>captura de tela</item>
+        <item>tirar uma captura de tela</item>
+        <item>tira um print</item>
+        <item>tirar print</item>
+        <item>print da tela</item>
+        <item>print</item>
+    </string-array>
+    <string-array name="voice_cmd_share">
+        <item>compartilhar</item>
+        <item>compartilha isso</item>
+        <item>botão create</item>
+        <item>botão criar</item>
+        <item>abrir o menu criar</item>
+    </string-array>
+    <string-array name="voice_cmd_home">
+        <item>tela inicial</item>
+        <item>ir para a tela inicial</item>
+        <item>voltar para o início</item>
+        <item>início</item>
+        <item>botão ps</item>
+        <item>botão playstation</item>
+    </string-array>
+    <string-array name="voice_cmd_touchpad">
+        <item>touchpad</item>
+        <item>apertar o touchpad</item>
+        <item>aperta o touchpad</item>
+        <item>tocar no touchpad</item>
+        <item>clicar no touchpad</item>
+    </string-array>
+    <string-array name="voice_cmd_mic">
+        <item>mudo</item>
+        <item>tirar o mudo</item>
+        <item>mutar</item>
+        <item>desmutar</item>
+        <item>ligar o microfone</item>
+        <item>microfone</item>
+    </string-array>
+    <string-array name="voice_cmd_describe">
+        <item>descrever a tela</item>
+        <item>descreve a tela</item>
+        <item>ler a tela</item>
+        <item>lê a tela</item>
+        <item>o que tem na tela</item>
+        <item>descrever</item>
+    </string-array>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  熄屏與背景直播的常駐通知（docs/28 §7.8、L9）。只在 Remote Config live_background_enabled 與使用者開關都開、
+  而且正在直播時才會出現。通知在鎖定畫面上也看得到：不放平台名稱、頻道名、標題。
+  功能名稱沿用 feature-live 的 live_feature_name（docs/28 §14 #1 命名還沒拍板，名稱只集中在那幾個 key）。
+-->
+<resources>
+
+    <string name="live_service_channel_name">라이브 방송</string>
+    <string name="live_service_channel_description">화면이 꺼져 있거나 다른 앱을 쓰는 동안 라이브 방송이 계속될 때 표시돼요.</string>
+
+    <string name="live_service_status_live">방송 중이에요</string>
+    <string name="live_service_status_live_recording">방송 중이고 녹화 중이에요</string>
+    <string name="live_service_status_recording">녹화 중</string>
+    <string name="live_service_status_reconnecting">방송 플랫폼에 다시 연결하는 중…</string>
+    <string name="live_service_status_host_lost">콘솔 연결이 끊겼어요. 시청자에게는 ‘자리 비움’ 화면이 보여요.</string>
+    <string name="live_service_status_starting">백그라운드에서 방송을 계속하고 있어요</string>
+
+    <string name="live_service_action_end">방송 종료</string>
+    <string name="live_service_action_open">앱 열기</string>
+</resources>

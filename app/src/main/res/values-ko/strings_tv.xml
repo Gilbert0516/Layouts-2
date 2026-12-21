@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tv_home_subtitle">플레이할 콘솔을 고르세요</string>
+    <string name="tv_home_add_host">콘솔 추가</string>
+    <string name="tv_home_add_host_subtitle">콘솔에 표시된 PIN으로 페어링</string>
+    <string name="tv_home_empty_description">같은 집 네트워크에 있는 콘솔을 페어링하고 컨트롤러를 연결하면 스트리밍을 시작할 수 있어요.</string>
+    <string name="tv_home_need_gamepad">스트리밍하려면 컨트롤러를 연결하세요. 블루투스와 USB 모두 돼요.</string>
+
+    <string name="tv_host_status_standby">대기 모드</string>
+    <string name="tv_host_status_offline">오프라인</string>
+    <string name="tv_host_status_searching">찾는 중…</string>
+    <string name="tv_host_playing">%1$s 플레이 중</string>
+
+    <string name="tv_paywall_same_account">같은 Google 계정으로 휴대폰에서 Pro를 구매했다면 여기서도 자동으로 열려요. 열리지 않으면 ‘구매 복원’을 눌러 주세요.</string>
+    <string name="tv_settings_restore_subtitle">휴대폰에서 구매했나요? 이 TV에서 복원하세요.</string>
+</resources>

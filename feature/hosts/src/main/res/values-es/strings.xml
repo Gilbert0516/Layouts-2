@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Account ID 三條路徑 -->
+    <string name="hosts_account_existing">Cuentas guardadas</string>
+    <string name="hosts_account_in_use">En uso</string>
+    <string name="hosts_account_masked">%1$s••••••••</string>
+    <string name="hosts_account_paths">Consigue tu Account ID</string>
+    <string name="hosts_account_recommended">Recomendado</string>
+    <string name="hosts_account_path_embedded_title">Inicia sesión dentro de la app</string>
+    <string name="hosts_account_path_embedded_desc">Inicia sesión con tu contraseña en la página oficial, sin salir de la app. Aquí no funcionan las claves de acceso: para esas, elige el navegador.</string>
+    <string name="hosts_account_path_browser_title">Inicia sesión con tu navegador</string>
+    <string name="hosts_account_path_browser_desc">Abre tu navegador, así que las claves de acceso y los gestores de contraseñas funcionan. La dirección se detecta sola cuando vuelves.</string>
+    <string name="hosts_account_path_online_id_title">Usa tu Online ID</string>
+    <string name="hosts_account_path_online_id_desc">Sin inicio de sesión. Solo emparejamiento local; la conexión remota necesitará iniciar sesión más adelante.</string>
+    <string name="hosts_account_login_notice">La página de inicio de sesión es del fabricante de la consola. Esta app no tiene servidor y nunca ve tu contraseña.</string>
+    <string name="hosts_account_try_other_path">Prueba otra de las formas de abajo.</string>
+    <string name="hosts_account_reopen_login">Abrir de nuevo la página de inicio de sesión</string>
+    <string name="hosts_account_relogin_notice">La sesión de esa cuenta ha caducado. Inicia sesión de nuevo para seguir usándola.</string>
+    <string name="hosts_account_back_to_paths">Elegir otra forma</string>
+    <string name="hosts_account_browser_steps">1. Toca el botón de abajo para abrir la página de inicio de sesión.\n2. Inicia sesión. Después el navegador se queda en una página en blanco: es normal.\n3. Copia la dirección entera de la barra de direcciones.\n4. Vuelve aquí. La dirección se detecta sola.</string>
+    <string name="hosts_account_redirect_label">La dirección es así</string>
+    <string name="hosts_account_redirect_hint">Cópiala entera, incluida la parte que va después de code=. Esa página no muestra nada, así que la barra de direcciones es el único sitio de donde sacarla.</string>
+    <string name="hosts_account_paste_manual">Si no se ha detectado, pégala aquí</string>
+    <string name="hosts_account_open_browser">Abrir la página de inicio de sesión</string>
+    <string name="hosts_account_paste_label">Dirección de redirección</string>
+    <string name="hosts_account_paste_hint">https://…/redirect?code=…</string>
+    <string name="hosts_account_paste_from_clipboard">Pegar desde el portapapeles</string>
+    <string name="hosts_account_online_id_steps">Escribe el Online ID que aparece en la consola. Se consulta a través de un servicio público.</string>
+    <string name="hosts_account_online_id_label">Online ID</string>
+    <string name="hosts_account_lookup">Buscar</string>
+    <string name="hosts_account_online_id_limit">El Online ID solo funciona para el emparejamiento local en consolas de 4.ª generación con una versión anterior a la 8.0.</string>
+    <string name="hosts_account_error_no_code">Esa dirección no tiene código de inicio de sesión. Copia la dirección de redirección completa.</string>
+    <string name="hosts_account_error_login_page">No se pudo cargar la página de inicio de sesión.</string>
+    <string name="hosts_account_error_network">Sin red. Revisa tu conexión e inténtalo de nuevo.</string>
+    <string name="hosts_account_error_service">El servicio de cuentas no respondió como se esperaba.</string>
+    <string name="hosts_account_error_expired">Ese código de inicio de sesión ha caducado. Abre otra vez la página de inicio de sesión para conseguir uno nuevo.</string>
+    <string name="hosts_account_error_not_found">No se encontró ninguna cuenta con ese Online ID.</string>
+    <string name="hosts_account_error_online_id_service">La búsqueda por Online ID no responde en este momento. Inicia sesión en PlayStation Network en su lugar.</string>
+    <string name="hosts_account_error_account_id_format">Ese Account ID no es válido. Tiene 12 caracteres y suele terminar en =.</string>
+    <string name="hosts_account_group_sign_in_title">Inicia sesión en PlayStation Network</string>
+    <string name="hosts_account_group_sign_in_desc">Consigue tu Account ID y mantiene la sesión abierta, para que también puedas conectarte desde fuera de tu red doméstica.</string>
+    <string name="hosts_account_group_local_title">Solo configuración local</string>
+    <string name="hosts_account_group_local_desc">Sin inicio de sesión. Basta para emparejar en tu propia red; para conectarte desde fuera habrá que iniciar sesión más adelante.</string>
+    <string name="hosts_account_advanced_show">Avanzado</string>
+    <string name="hosts_account_advanced_hide">Ocultar lo avanzado</string>
+    <string name="hosts_account_path_account_id_title">Escribe un Account ID</string>
+    <string name="hosts_account_path_account_id_desc">Escribe el ID de 12 caracteres de un dispositivo en el que ya tengas la sesión iniciada. No se envía a ninguna parte.</string>
+    <string name="hosts_account_account_id_steps">Abre esta app en un dispositivo que ya tenga la sesión iniciada, copia el Account ID de su lista de cuentas y escríbelo aquí.</string>
+    <string name="hosts_account_account_id_label">Account ID</string>
+    <string name="hosts_account_account_id_hint">12 caracteres, normalmente terminados en =</string>
+    <string name="hosts_account_account_id_use">Usar este ID</string>
+    <!-- Account ID 欄打進 Online ID 或 email 時的即時提示（docs/38 B1） -->
+    <string name="hosts_account_account_id_looks_online_id">Parece un Online ID, tu nombre de PlayStation. El Account ID es otro código, de 12 caracteres. Si no lo tienes, inicia sesión en su lugar.</string>
+    <string name="hosts_account_account_id_looks_email">Parece una dirección de correo electrónico. Inicia sesión en PlayStation Network en su lugar.</string>
+    <string name="hosts_account_account_id_sign_in_instead">Iniciar sesión en su lugar</string>
+    <!-- 帳號步選擇器底下的出口：回首頁並打開「沒有主機」面板（docs/38 B2） -->
+    <string name="hosts_account_no_account_exit">No tengo cuenta de PlayStation ni consola</string>
+    <string name="hosts_account_web_error_http">La página de inicio de sesión devolvió un error (HTTP %1$d).</string>
+    <string name="hosts_account_web_error_ssl">La página de inicio de sesión tiene un certificado de seguridad en el que este dispositivo no confía, así que no se abrió.</string>
+    <string name="hosts_account_web_error_blank">La página de inicio de sesión se cargó, pero se quedó en blanco. Algunas redes y algunos dispositivos la bloquean aquí.</string>
+    <string name="hosts_account_web_error_network">No se pudo llegar a la página de inicio de sesión. Revisa tu conexión.</string>
+    <string name="hosts_account_web_error_renderer">La página de inicio de sesión dejó de responder y hubo que recargarla.</string>
+    <string name="hosts_account_web_retry">Inténtalo de nuevo</string>
+    <string name="hosts_account_web_use_browser">Usar el navegador</string>
+    <string name="hosts_accounts_relogin">Iniciar sesión de nuevo</string>
+
+    <!-- 探索、喚醒、配對 -->
+    <string name="hosts_discovery_failed">La búsqueda falló. Comprueba que la Wi-Fi está activada.</string>
+    <string name="hosts_wake_sent">Encendido enviado. Dale unos segundos a la consola.</string>
+    <string name="hosts_wake_failed">No se pudo enviar el paquete de encendido.</string>
+    <string name="hosts_pair_error_account">Añade una cuenta antes de emparejar.</string>
+    <string name="hosts_pair_error_failed">El emparejamiento falló. Revisa el código de emparejamiento e inténtalo de nuevo.</string>
+</resources>

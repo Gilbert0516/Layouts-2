@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Встроенные описания для специальных возможностей -->
+    <string name="rp_expand">Развернуть</string>
+    <string name="rp_collapse">Свернуть</string>
+    <string name="rp_close">Закрыть</string>
+    <string name="rp_check_passed">Пройдено</string>
+    <string name="rp_check_failed">Не пройдено</string>
+    <string name="rp_step_of">Шаг %1$d из %2$d</string>
+</resources>

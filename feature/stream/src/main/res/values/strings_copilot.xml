@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AI 副駕駛：串流頁入口、提問列、字幕條、錯誤文案（docs/23/06 §3.2、§3.3、§3.9）。 -->
+<resources>
+    <!-- HUD 入口（無障礙描述） -->
+    <string name="copilot_hud_voice">Ask AI by voice</string>
+
+    <!-- 提問列 -->
+    <string name="copilot_prompt_listening">Listening…</string>
+    <string name="copilot_prompt_mic">Hold to talk</string>
+    <string name="copilot_prompt_no_speech">Didn\'t catch that. Hold to talk again</string>
+    <string name="copilot_prompt_mic_denied">No microphone access. Type in the guide panel instead</string>
+    <string name="copilot_close">Close</string>
+
+    <!-- 字幕條 -->
+    <string name="copilot_bar_thinking">Thinking…</string>
+    <string name="copilot_bar_guess">Guess</string>
+    <string name="copilot_bar_expand">Show full answer</string>
+    <string name="copilot_bar_collapse">Collapse</string>
+    <string name="copilot_open_settings">Go to Settings</string>
+
+    <!-- 快捷面板 -->
+    <string name="copilot_panel_title">AI copilot</string>
+    <string name="copilot_panel_enabled">Ask about the screen</string>
+    <string name="copilot_panel_enabled_subtitle">The picture is sent to your provider only when you ask</string>
+    <string name="copilot_panel_describe">Describe the screen</string>
+
+    <!-- 錯誤：每一種 CopilotError 一條 -->
+    <string name="copilot_bar_error_no_key">Add an API key in Settings first</string>
+    <string name="copilot_bar_error_unauthorized">This key wasn\'t accepted. Check it in Settings</string>
+    <string name="copilot_bar_error_rate_limited">Too many questions at once. Wait a moment and try again</string>
+    <string name="copilot_bar_error_timeout">The provider didn\'t respond</string>
+    <string name="copilot_bar_error_network">Can\'t reach the provider. Check your connection</string>
+    <string name="copilot_bar_error_refused">I won\'t answer that</string>
+    <string name="copilot_bar_error_server">The provider is having trouble. Try again later</string>
+    <string name="copilot_bar_error_malformed">The reply came back garbled. Try asking again</string>
+    <string name="copilot_bar_error_unknown">Something went wrong. Try again</string>
+    <string name="copilot_bar_error_search_disabled">This key\'s organization has web search turned off.</string>
+
+    <!-- 攻略面板（docs/23/08 §2.2、§2.3） -->
+    <string name="copilot_hud_guide">Game guide</string>
+    <string name="copilot_panel_guide">Game guide panel</string>
+    <string name="copilot_guide_title">Guide</string>
+    <string name="copilot_guide_tab_current">Current</string>
+    <string name="copilot_guide_tab_recent">Recent</string>
+    <string name="copilot_guide_game_hint">Game name (helps accuracy)</string>
+    <string name="copilot_guide_topic_hint">What do you need help with?</string>
+    <string name="copilot_guide_search">Search</string>
+    <string name="copilot_guide_cancel">Cancel</string>
+    <string name="copilot_guide_quick_boss">Boss fight</string>
+    <string name="copilot_guide_quick_stuck">Stuck in the story</string>
+    <string name="copilot_guide_quick_collect">Collectibles</string>
+    <string name="copilot_guide_quick_build">Build &amp; skills</string>
+    <string name="copilot_guide_quick_start">Getting started</string>
+    <string name="copilot_guide_suggest_loading">Looking at your screen to identify the game…</string>
+    <string name="copilot_guide_suggest_refresh">Re-detect</string>
+    <string name="copilot_guide_searching">Searching…</string>
+    <string name="copilot_guide_searching_query">Searching: %1$s</string>
+    <plurals name="copilot_guide_searched_count">
+        <item quantity="one">%1$d search</item>
+        <item quantity="other">%1$d searches</item>
+    </plurals>
+    <string name="copilot_guide_elapsed">%1$ds</string>
+    <string name="copilot_guide_plain_notice">No web search: written from the model\'s own knowledge and may be out of date.</string>
+    <string name="copilot_guide_search_incomplete">Some searches did not complete.</string>
+    <string name="copilot_guide_sources">Sources</string>
+    <string name="copilot_guide_version">v%1$d</string>
+    <string name="copilot_guide_copy">Copy</string>
+    <string name="copilot_guide_copied">Copied</string>
+    <string name="copilot_guide_followup_hint">Ask a follow-up or request a rewrite…</string>
+    <string name="copilot_guide_attach_frame">Attach current screen</string>
+    <string name="copilot_guide_send">Send</string>
+    <string name="copilot_guide_recent_empty">Guides you search for are saved here.</string>
+    <string name="copilot_guide_delete">Delete</string>
+    <string name="copilot_guide_disclaimer">Follow in-game prompts if they differ.</string>
+    <string name="copilot_guide_unknown_game">Unknown game</string>
+    <string name="copilot_guide_section_summary">Summary</string>
+    <string name="copilot_guide_section_prep">Preparation</string>
+    <string name="copilot_guide_section_steps">Steps</string>
+    <string name="copilot_guide_section_pitfalls">Common mistakes</string>
+    <string name="copilot_guide_step_done">Done</string>
+    <string name="copilot_guide_step_todo">To do</string>
+</resources>

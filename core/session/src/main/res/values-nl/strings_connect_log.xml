@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="connect_log_token_refreshed">Accountaanmelding vernieuwd</string>
+    <string name="connect_log_token_reused">Accountaanmelding nog geldig, hergebruikt</string>
+    <string name="connect_log_nat_ok">Netwerktype staat een directe verbinding toe</string>
+    <string name="connect_log_nat_strict">Strikt netwerktype, misschien is een tweede poging nodig</string>
+    <string name="connect_log_upnp_searching">Router vragen naar UPnP…</string>
+    <string name="connect_log_upnp_found">Router ondersteunt UPnP, poort geopend</string>
+    <string name="connect_log_upnp_not_found">Router heeft geen UPnP, overgeslagen</string>
+    <string name="connect_log_upnp_skipped">Dit netwerk had eerder geen UPnP, overgeslagen</string>
+    <string name="connect_log_public_address">Openbaar adres: %1$s</string>
+    <string name="connect_log_public_address_found">Openbaar adres gevonden</string>
+    <string name="connect_log_session_created">Sessie geopend bij PlayStation Network</string>
+    <string name="connect_log_console_notified">PlayStation Network gevraagd de console te waarschuwen</string>
+    <string name="connect_log_waiting_console">Wachten op antwoord van de console…</string>
+    <string name="connect_log_console_answered_from">Console antwoordde vanaf %1$s</string>
+    <string name="connect_log_console_answered">Console antwoordde</string>
+    <string name="connect_log_connected">Directe verbinding gelegd</string>
+    <string name="connect_log_retrying">Eerste poging kwam er niet door, andere manier proberen</string>
+    <string name="connect_log_registering">Deze telefoon registreren bij de console…</string>
+    <string name="connect_log_registered_with">Geregistreerd bij %1$s</string>
+    <string name="connect_log_registered">Geregistreerd bij de console</string>
+    <string name="connect_log_failed">Deze poging kwam er niet door</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ملاحظات عبر البريد (العربية). النص الأصلي في values/strings_feedback.xml. -->
+<resources>
+    <string name="settings_feedback">إرسال ملاحظات</string>
+    <string name="settings_feedback_desc">أسئلة أو أخطاء أو أفكار — راسلنا بالبريد.</string>
+    <string name="feedback_subject">ملاحظات Relaypad</string>
+    <string name="feedback_body_hint">التفاصيل أدناه تساعد المطوّر على تشخيص المشكلة. يرجى الإبقاء عليها.</string>
+    <string name="feedback_body_prompt">يرجى وصف مشكلتك أو اقتراحك أدناه:</string>
+    <string name="feedback_diagnostics_copied">تم نسخ بيانات التشخيص</string>
+    <string name="error_no_app_to_handle">لا يوجد تطبيق يمكنه التعامل مع هذا.</string>
+</resources>

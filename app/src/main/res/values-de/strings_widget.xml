@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Schnellverbindung auf der Startseite -->
+    <string name="home_quick_wake_title">%1$s aufwecken</string>
+    <string name="home_quick_wake_hint">Im Ruhemodus. Wecken Sie die Konsole zuerst auf, dann wechselt diese Schaltfläche zu Stream.</string>
+    <string name="home_quick_wake_sending">Weckbefehl wird gesendet…</string>
+    <string name="home_quick_wake_sent">Weckbefehl gesendet. Geben Sie der Konsole ein paar Sekunden.</string>
+    <string name="home_quick_wake_failed">Weckbefehl konnte nicht gesendet werden. Zum erneuten Versuch tippen.</string>
+
+    <!-- Widget -->
+    <string name="widget_name">Konsolen-Verknüpfung</string>
+    <string name="widget_description">Weckt eine gekoppelte Konsole auf oder startet direkt den Controller-Modus.</string>
+    <string name="widget_action_wake">Aufwecken</string>
+    <string name="widget_action_connect">Verbinden</string>
+    <string name="widget_status_sending">Wird gesendet…</string>
+    <string name="widget_status_sent">Weckbefehl gesendet</string>
+    <string name="widget_status_failed">Aufwecken fehlgeschlagen</string>
+    <string name="widget_status_no_address">Keine Adresse bekannt</string>
+    <string name="widget_host_removed">Konsole entfernt</string>
+    <string name="widget_host_removed_hint">Zum Neueinrichten tippen</string>
+    <string name="widget_not_configured">Keine Konsole gewählt</string>
+    <string name="widget_not_configured_hint">Zum Auswählen tippen</string>
+    <string name="widget_preview_name">Wohnzimmer</string>
+
+    <!-- Widget-Einstellungen -->
+    <string name="widget_config_title">Konsole auswählen</string>
+    <string name="widget_config_subtitle">Das Widget weckt diese Konsole auf und verbindet sich mit ihr.</string>
+    <string name="widget_config_empty_title">Noch keine gekoppelte Konsole</string>
+    <string name="widget_config_empty_description">Koppeln Sie zuerst in der App eine Konsole und fügen Sie das Widget dann erneut hinzu.</string>
+    <string name="widget_config_open_app">App öffnen</string>
+</resources>

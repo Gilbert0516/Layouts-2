@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 設定と検索 -->
+    <string name="host_state_ready">準備完了</string>
+    <string name="console_generation_4">第4世代</string>
+    <string name="console_generation_5">第5世代</string>
+
+    <!-- メッセージ -->
+
+    <!-- セッション -->
+    <string name="action_controller_mode">コントローラー</string>
+    <string name="action_stream_mode">ストリーミング</string>
+    <string name="action_ok">OK</string>
+
+    <!-- ストリーミングのオーバーレイ -->
+
+    <!-- Log パネル -->
+
+    <!-- ホーム -->
+    <string name="home_subtitle">// Lobby</string>
+    <string name="home_section_hosts">ゲーム機</string>
+    <string name="home_notice_dismiss">閉じる</string>
+    <string name="device_warning_body">このスマートフォンはストリーミングに力不足かもしれません：%1$s。試すことはできます。720p / 30 fps がいちばん無理のない設定です。</string>
+    <string name="device_warning_reason_separator">、</string>
+    <string name="device_warning_reason_ram">メモリが 4 GB 未満</string>
+    <string name="device_warning_reason_low_ram">システムが低メモリ端末と判定</string>
+    <string name="device_warning_reason_decoder">ハードウェアの映像デコーダーがない</string>
+    <string name="home_section_modes">プレイ</string>
+    <string name="home_section_doctor">接続</string>
+    <string name="home_empty_title">ゲーム機がありません</string>
+    <string name="home_empty_description">Relaypad は、お持ちの PS5 や PS4 で遊ぶためのアプリです。ゲームやクラウドゲームは含まれていません。</string>
+    <string name="home_empty_action">ゲーム機を設定</string>
+    <string name="home_add_host">別のゲーム機を追加</string>
+    <string name="home_manage_hosts">管理</string>
+    <string name="home_host_paired">ペアリング済み</string>
+    <string name="home_host_never_connected">まだ接続していません</string>
+    <string name="home_host_status_lan_ready">このネットワーク · 電源オン</string>
+    <string name="home_host_status_lan_standby">このネットワーク · スタンバイモード</string>
+    <string name="home_host_status_searching">探しています…</string>
+    <string name="home_host_status_away">このネットワークにありません</string>
+    <string name="home_host_status_offline">オフライン</string>
+    <string name="home_host_running_app">プレイ中：%1$s</string>
+    <string name="home_play_searching">ゲーム機を探しています…</string>
+    <string name="home_play_waking">起動しています…</string>
+    <string name="home_play_cancel">キャンセル</string>
+    <string name="home_mode_stream">ストリーミング</string>
+    <string name="home_mode_remote">リモート</string>
+    <string name="home_mode_pad">パッド</string>
+    <string name="home_start_stream">ストリーミング開始</string>
+    <string name="home_start_remote">リモートでプレイ</string>
+    <string name="home_start_pad">パッドとして使う</string>
+    <string name="home_hint_stream_ready">このネットワーク経由で、最も低遅延でストリーミングします</string>
+    <string name="home_hint_standby_wake">スタンバイモードです。先に起動します。</string>
+    <string name="home_hint_stream_away">このネットワークに見つかりません。外出中ならリモートを選んでください。</string>
+    <string name="home_hint_remote_fallback">このネットワークに見つからないため、リモートを選択しました。タップして接続します。</string>
+    <string name="home_hint_pad_away">パッドモードでは、スマートフォンとゲーム機が同じネットワークにある必要があります</string>
+    <string name="home_controller_subtitle">このスマートフォンをパッドとして使います</string>
+    <string name="home_doctor_title">接続診断</string>
+    <string name="home_doctor_description">ネットワークとゲーム機を確認します。</string>
+    <string name="home_doctor_action">実行</string>
+    <string name="home_footer_unofficial">非公式アプリです。ゲーム機メーカーとは関係ありません。</string>
+    <string name="action_settings">設定</string>
+    <string name="action_back">戻る</string>
+
+    <!-- 設定 -->
+    <string name="settings_title">設定</string>
+    <string name="settings_section_consoles">ゲーム機</string>
+    <string name="settings_row_hosts">ゲーム機</string>
+    <string name="settings_row_hosts_subtitle">名前の変更、起動、再ペアリング、削除</string>
+    <string name="settings_row_accounts">アカウント</string>
+    <string name="settings_row_accounts_subtitle">ペアリングに使うログイン情報</string>
+    <string name="settings_section_stream">ストリーミング</string>
+    <string name="settings_section_pad">コントローラー</string>
+    <string name="settings_section_network">ネットワーク</string>
+    <string name="settings_section_privacy">プライバシー</string>
+    <string name="settings_section_appearance">外観</string>
+    <string name="settings_section_about">このアプリについて</string>
+    <string name="settings_row_quality">映像品質</string>
+    <string name="settings_row_layouts">パッドのレイアウト</string>
+    <string name="settings_row_layouts_subtitle">画面上のパッドのレイアウトの編集、名前の変更、削除</string>
+    <string name="settings_row_remote">リモート接続</string>
+    <string name="settings_row_doctor">接続診断</string>
+    <string name="settings_row_doctor_subtitle">ネットワークとゲーム機をワンタップで確認</string>
+    <string name="settings_row_port_forward">ルーターのポート転送</string>
+    <string name="settings_row_port_forward_subtitle">ルーターでゲーム機のポートを転送・削除</string>
+    <string name="settings_row_port_guessing">リモート接続のポート推測</string>
+    <string name="settings_row_port_guessing_subtitle">テザリングや制限の厳しいネットワークで効果があります。ソケットを多く使うので、接続に失敗したことがなければオフのままにしてください。</string>
+    <string name="settings_row_analytics">利用統計</string>
+    <string name="settings_row_analytics_subtitle">匿名のイベントのみです。アカウントやネットワークの情報は含みません。</string>
+    <string name="settings_row_theme">テーマ</string>
+    <string name="settings_row_version">バージョン</string>
+    <string name="settings_row_licenses">オープンソースライセンス</string>
+
+    <!-- 外観 -->
+    <string name="appearance_title">外観</string>
+    <string name="theme_hud_name">アリーナ HUD</string>
+    <string name="theme_hud_description">寒色系のダークベース、面取りパネル、青い発光。</string>
+    <string name="theme_mecha_name">メカ インダストリアル</string>
+    <string name="theme_mecha_description">カーボンパネル、太いエッジ、オレンジと警告イエロー。</string>
+    <string name="theme_sunset_name">サンセット ストリップ</string>
+    <string name="theme_sunset_description">ディープパープルのベース、夕焼けの空、マゼンタとシアンのネオン。</string>
+    <string name="theme_preview_host">リビング</string>
+
+    <!-- Lab -->
+
+    <string name="home_remote_subtitle">自宅のネットワークの外からプレイ</string>
+    <string name="home_remote_disabled">一時的に利用できません</string>
+    <string name="home_remote_host_off">ゲーム機でリモートプレイがオフになっています</string>
+    <string name="home_remote_local_auto">ゲーム機がこのネットワークにあるので、ローカルでストリーミングします</string>
+    <string name="home_remote_local_hint">ゲーム機がこのネットワークにあります。ストリーミングのほうが速いです</string>
+    <string name="home_remote_needs_match">先にゲーム機の対応付けが必要です。タップして設定できます。</string>
+    <string name="settings_row_remote_subtitle">ゲーム機を対応付ければ、どこからでも接続できます</string>
+    <string name="settings_row_remote_prefer_local">自宅ではローカル接続に切り替える</string>
+    <string name="settings_row_remote_prefer_local_subtitle">ゲーム機が同じネットワークにあるときは、リモート接続の代わりにローカルでストリーミングします。オフにすると常に PSN 経由で接続します。</string>
+
+    <!-- 直播助手（docs/28 §4.3）：設定頁的目的地管理入口。19 語等直播功能做完一次補（docs/28 §15.2） -->
+    <string name="settings_section_live">ライブ配信</string>
+    <string name="settings_row_live_destinations">配信先</string>
+    <string name="settings_row_live_destinations_subtitle">保存したプラットフォームとストリームキー</string>
+    <string name="settings_row_live_scene">配信画面</string>
+    <string name="settings_row_live_scene_subtitle">レイアウト、カメラ、ウォーターマーク</string>
+    <!-- 應用內更新（docs/38 A2）：flexible 更新下載完，畫面底部的重新啟動橫條 -->
+    <string name="update_ready_title">アップデートをダウンロードしました</string>
+    <string name="update_ready_action">再起動</string>
+    <!-- 付費牆（docs/38 A4）：Play 在這個地區或裝置不能付款時，價格區與購買失敗提示共用 -->
+    <string name="pro_billing_unavailable">お住まいの地域またはこの端末では購入できません。</string>
+</resources>

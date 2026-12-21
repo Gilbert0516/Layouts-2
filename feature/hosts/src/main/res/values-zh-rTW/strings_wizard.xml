@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 共用動作 -->
+    <string name="hosts_wizard_next">下一步</string>
+    <string name="hosts_wizard_back">上一步</string>
+    <string name="hosts_wizard_skip">稍後設定</string>
+
+    <!-- 歡迎頁 -->
+    <string name="hosts_wizard_welcome_title">設定你的主機</string>
+    <string name="hosts_wizard_welcome_steps_title">三步就能開玩</string>
+    <string name="hosts_wizard_welcome_steps_desc">登入帳號、選好主機，再把這台手機連上。只要設定一次。</string>
+    <string name="hosts_wizard_welcome_need_title">你需要一台自己的 PS5 或 PS4</string>
+    <string name="hosts_wizard_welcome_need_desc">Relaypad 連的是你家裡的主機，不含遊戲。</string>
+    <string name="hosts_wizard_welcome_ads_title">沒有廣告，沒有訂閱</string>
+    <string name="hosts_wizard_welcome_ads_desc">玩的時候不會跳出廣告，也沒有月費。</string>
+    <string name="hosts_wizard_welcome_action">開始</string>
+    <string name="hosts_wizard_welcome_prepare_title">先開啟遠端遊玩</string>
+    <string name="hosts_wizard_welcome_prepare_desc">主機上要開啟：設定 → 系統 → Remote Play → 啟用遠端遊玩。之後主機保持開機或留在待機就行。</string>
+
+    <!-- 步 1 主機類型 -->
+    <string name="hosts_wizard_console_title">你的主機是哪一台？</string>
+    <string name="hosts_wizard_console_gen5_title">第五代</string>
+    <string name="hosts_wizard_console_gen5_desc">現行世代，包含數位版與輕薄版。</string>
+    <string name="hosts_wizard_console_gen4_title">第四代</string>
+    <string name="hosts_wizard_console_gen4_desc">上一世代，包含輕薄版與高階機型。</string>
+    <string name="hosts_wizard_console_firmware_label">系統軟體版本</string>
+    <string name="hosts_wizard_console_firmware_hint">在主機的「設定 → 系統 → 系統軟體」可以查看。</string>
+    <string name="hosts_wizard_console_firmware_modern_title">8.0 或更新</string>
+    <string name="hosts_wizard_console_firmware_modern_desc">需要登入才能取得 Account ID。</string>
+    <string name="hosts_wizard_console_firmware_legacy_title">7.x</string>
+    <string name="hosts_wizard_console_firmware_legacy_desc">用你的帳號和主機上的配對碼配對。</string>
+    <string name="hosts_wizard_console_firmware_ancient_title">7.0 以前</string>
+    <string name="hosts_wizard_console_firmware_ancient_desc">用你的帳號和主機上的配對碼配對。</string>
+
+    <!-- 步 2 Account ID -->
+    <string name="hosts_wizard_account_title">取得你的 Account ID</string>
+    <string name="hosts_wizard_account_selected">使用 %1$s</string>
+    <string name="hosts_wizard_account_online_id_blocked">你的主機需要登入取得的 Account ID，所以 Online ID 選項已關閉。</string>
+
+    <!-- 步 3 發現主機 -->
+    <string name="hosts_wizard_discover_title">找到你的主機</string>
+    <string name="hosts_wizard_discover_scanning">正在掃描這個網路…</string>
+    <string name="hosts_wizard_discover_found_label">這個網路上的主機</string>
+    <string name="hosts_wizard_discover_empty_title">找不到主機</string>
+    <string name="hosts_wizard_discover_empty_desc">讓手機和主機連到同一個 Wi‑Fi，主機保持開機或待機。也可以直接在下面輸入位址。</string>
+    <string name="hosts_wizard_discover_vpn_warning">目前開著 VPN，網路搜尋找不到主機。人在家裡就先關掉 VPN 再重新搜尋；透過家用 VPN 連線的話，從帳號上的主機選，或輸入 IP 位址。</string>
+    <string name="hosts_wizard_discover_vpn_action">開啟 VPN 設定</string>
+    <string name="hosts_wizard_discover_network_warning">手機目前不在 Wi-Fi 上。區域連線需要手機與主機在同一個網路。</string>
+    <string name="hosts_wizard_discover_network_action">開啟 Wi-Fi 設定</string>
+    <string name="hosts_wizard_discover_manual_label">輸入位址</string>
+    <string name="hosts_wizard_discover_manual_field">主機 IP</string>
+    <string name="hosts_wizard_discover_manual_hint">192.168.1.24</string>
+    <string name="hosts_wizard_discover_manual_error">請輸入像 192.168.1.24 這樣的位址。</string>
+    <string name="hosts_wizard_discover_manual_action">使用這個位址</string>
+    <string name="hosts_wizard_discover_wake">喚醒主機</string>
+    <string name="hosts_wizard_discover_waking">喚醒中…</string>
+    <string name="hosts_wizard_host_ready">就緒</string>
+    <string name="hosts_wizard_host_standby">待機中</string>
+    <string name="hosts_wizard_host_unknown">沒有回應</string>
+    <string name="hosts_wizard_consoles_title">選擇你的主機</string>
+    <string name="hosts_wizard_consoles_found_label">你的主機</string>
+    <string name="hosts_wizard_consoles_empty_desc">還沒找到主機。讓手機和主機連同一個 Wi‑Fi，主機保持開機或待機；或者登入帳號，就能看到帳號底下的主機。</string>
+    <string name="hosts_wizard_consoles_presence_both">同網路＋帳號</string>
+    <string name="hosts_wizard_consoles_presence_lan">在這個網路上</string>
+    <string name="hosts_wizard_consoles_presence_psn">只在帳號裡</string>
+    <string name="hosts_wizard_consoles_paired">已設定過</string>
+    <string name="hosts_wizard_consoles_remote_off">這台主機沒有開啟 Remote Play</string>
+    <string name="hosts_wizard_consoles_same_name">和另一台主機同名，無法自動對應</string>
+    <string name="hosts_wizard_consoles_needs_account">登入你的帳號，或讓手機和這台主機連同一個網路。</string>
+    <string name="hosts_wizard_consoles_rescan">重新掃描</string>
+    <string name="hosts_wizard_consoles_manual">輸入 IP 位址</string>
+    <string name="hosts_wizard_consoles_manual_generation_hint">輸入的位址看不出是哪一款主機，請自己選機型。</string>
+    <string name="hosts_wizard_consoles_manual_needs_generation">使用這個位址前請先選主機機型。</string>
+    <string name="hosts_wizard_consoles_psn_loading">正在載入你帳號底下的主機…</string>
+    <string name="hosts_wizard_consoles_psn_relogin">你的 PlayStation Network 登入已過期，帳號底下的主機沒有列出。重新登入就會回來。</string>
+    <string name="hosts_wizard_consoles_psn_unreachable">連不上 PlayStation Network，只列出這個網路上的主機。</string>
+
+    <!-- 步 4 PIN 配對 -->
+    <string name="hosts_wizard_pair_title">與主機配對</string>
+    <string name="hosts_wizard_pair_intro">在主機上開啟：</string>
+    <string name="hosts_wizard_pair_path_gen5">設定 → 系統 → Remote Play → 連結裝置</string>
+    <string name="hosts_wizard_pair_path_gen4">設定 → Remote Play 連線設定 → 新增裝置</string>
+    <string name="hosts_wizard_pair_code_label">配對碼</string>
+    <string name="hosts_wizard_pair_code_hint">8 位數</string>
+    <string name="hosts_wizard_pair_paste">貼上</string>
+    <string name="hosts_wizard_pair_console_pin_label">主機密碼（選填）</string>
+    <string name="hosts_wizard_pair_console_pin_hint">4 位數</string>
+    <string name="hosts_wizard_pair_console_pin_desc">只有在主機新增裝置時要求密碼才需要填。</string>
+    <string name="hosts_wizard_pair_diagram_console">主機畫面上</string>
+    <string name="hosts_wizard_pair_hint">主機會顯示 8 位數字，請在 5 分鐘內輸入到下面。</string>
+    <string name="hosts_wizard_remote_play_hint">主機上要開啟：設定 → 系統 → Remote Play → 啟用遠端遊玩。沒開的話完全連不上主機。</string>
+    <string name="hosts_wizard_pair_countdown_label">配對碼剩餘時間</string>
+    <string name="hosts_wizard_pair_expired">配對碼已過期，請到主機重新取得。</string>
+    <string name="hosts_wizard_pair_retry">再試一次</string>
+    <string name="hosts_wizard_pair_cancel">取消配對</string>
+    <string name="hosts_wizard_pair_action">配對</string>
+    <string name="hosts_wizard_pair_running">配對中…</string>
+    <string name="hosts_wizard_register_title">設定這台主機</string>
+    <string name="hosts_wizard_register_method_intro">選一種方式把這支手機加到主機上，設定好之後用起來都一樣。</string>
+    <string name="hosts_wizard_register_method_pin_title">用配對碼配對</string>
+    <string name="hosts_wizard_register_method_pin_desc">主機已經開著的話最快，配對幾秒就完成。要走到主機前打開連結裝置的畫面，把上面的 8 位數字輸入進來；手機和主機要連同一個網路。</string>
+    <string name="hosts_wizard_register_method_pin_unavailable">手機要和主機連同一個網路才能用。這台主機目前只在你的帳號裡找到。</string>
+    <string name="hosts_wizard_register_method_psn_title">免配對碼設定</string>
+    <string name="hosts_wizard_register_method_psn_desc">不用走到主機前，主機待機中也可以，但要等 30 秒左右。主機要開啟 Remote Play，而且連得上網際網路。</string>
+    <string name="hosts_wizard_register_change_method">換一種方式</string>
+    <string name="hosts_wizard_register_limits">主機要開機或待機、已開啟 Remote Play、系統軟體為最新版，而且連得上網際網路。</string>
+    <string name="hosts_wizard_register_step_token">更新帳號登入</string>
+    <string name="hosts_wizard_register_step_session">建立連線階段</string>
+    <string name="hosts_wizard_register_step_addresses">交換位址</string>
+    <string name="hosts_wizard_register_step_register">向主機註冊</string>
+    <string name="hosts_wizard_register_cancel">取消設定</string>
+    <string name="hosts_wizard_register_cancelled">已取消免配對碼設定。你仍然可以用主機上的配對碼來配對。</string>
+    <string name="hosts_wizard_register_retry_psn">再試一次免配對碼</string>
+    <string name="hosts_wizard_register_failed_disabled">免配對碼設定目前已關閉，請改用主機上的配對碼配對。</string>
+    <string name="hosts_wizard_register_failed_account">免配對碼設定需要已登入的 PlayStation Network 帳號，請改用主機上的配對碼配對。</string>
+    <string name="hosts_wizard_register_failed_relogin">你的 PlayStation Network 登入已過期。請重新登入，或改用主機上的配對碼配對。</string>
+    <string name="hosts_wizard_register_failed_psn">連不上 PlayStation Network。請檢查網路，或改用主機上的配對碼配對。</string>
+    <string name="hosts_wizard_register_failed_offline">主機沒有回應。請開機或保持待機後再試，或改用配對碼配對。</string>
+    <string name="hosts_wizard_register_failed_punch">無法和主機建立直接連線。有些網路會擋住它，包括多人共用一個位址的行動網路。請改用主機上的配對碼配對。</string>
+    <string name="hosts_wizard_register_failed_rejected">主機拒絕了這次請求，請改用主機上的配對碼配對。</string>
+    <string name="hosts_wizard_register_failed_not_primary">這台主機不是你帳號的主要主機，無法免配對碼設定。請改用主機上的配對碼配對。</string>
+    <string name="hosts_wizard_register_failed_timeout">免配對碼設定花的時間太長，請改用主機上的配對碼配對。</string>
+    <string name="hosts_wizard_register_needs_address">這台主機只在你的帳號裡找到，沒有可用配對碼配對的位址。請讓手機和主機連同一個網路後重新掃描。</string>
+    <string name="hosts_wizard_register_failed_unknown">免配對碼設定沒有成功，請改用主機上的配對碼配對。</string>
+    <string name="hosts_wizard_register_pin_manual">免配對碼設定只適用於清單上選的主機。手動輸入位址的話，請用主機上的配對碼配對。</string>
+    <string name="hosts_wizard_register_pin_not_signed_in">這個帳號是沒有登入就加入的，無法免配對碼設定。請用主機上的配對碼配對；下次想省掉這一步，可以改用登入的方式加入帳號。</string>
+    <string name="hosts_wizard_register_pin_gen4">第四代主機只能用主機上的配對碼設定。</string>
+    <string name="hosts_wizard_register_pin_ambiguous">你的帳號下有不只一台同名主機，這台對應不上。請返回選標著「免配對碼設定」的那台，或改用主機上的配對碼配對。</string>
+    <string name="hosts_wizard_register_pin_not_on_account">你的 PlayStation Network 帳號底下找不到這台主機，無法免配對碼設定。請確認主機登入的是同一個帳號，或改用主機上的配對碼配對。</string>
+    <string name="hosts_wizard_register_pin_remote_off">這台主機沒有開啟 Remote Play，無法免配對碼設定。請到 設定 → 系統 → Remote Play 開啟，或改用主機上的配對碼配對。</string>
+
+    <!-- 步 5 精簡體檢 -->
+    <string name="hosts_wizard_check_title">快速檢查</string>
+    <string name="hosts_wizard_check_all_good">一切正常</string>
+    <string name="hosts_wizard_check_issue_one">1 個問題</string>
+    <string name="hosts_wizard_check_issues">%1$d 個問題</string>
+    <string name="hosts_wizard_check_network_title">區域網路</string>
+    <string name="hosts_wizard_check_network_pass">手機在 Wi‑Fi 或有線網路上。</string>
+    <string name="hosts_wizard_check_network_fail">手機不在區域網路上。</string>
+    <string name="hosts_wizard_check_network_fix">讓手機連到和主機同一個 Wi‑Fi。行動數據無法連到家裡的主機。</string>
+    <string name="hosts_wizard_check_vpn_title">VPN 與過濾</string>
+    <string name="hosts_wizard_check_vpn_pass">沒有任何東西攔截區域網路流量。</string>
+    <string name="hosts_wizard_check_vpn_fail">開著 VPN 或過濾 app，而且主機沒有回應。</string>
+    <string name="hosts_wizard_check_vpn_fix">人在家裡就關掉 VPN、私人 DNS 或廣告攔截 app，再重新開啟這個檢查；透過家用 VPN 連線的話，確認 VPN 有把家裡的網段路由進來。</string>
+    <string name="hosts_wizard_check_vpn_tunnel">VPN 開著，但主機仍透過它回應。</string>
+    <string name="hosts_wizard_check_console_title">主機</string>
+    <string name="hosts_wizard_check_console_pass">主機已在這個網路上回應。</string>
+    <string name="hosts_wizard_check_console_standby">主機正在待機。</string>
+    <string name="hosts_wizard_check_console_standby_fix">點「喚醒主機」，或按主機的電源鍵。</string>
+    <string name="hosts_wizard_check_console_pending">還沒在這個網路上看到主機。</string>
+    <string name="hosts_wizard_check_console_pending_fix">開啟主機，並讓它和手機保持在同一個網路。</string>
+    <string name="hosts_wizard_check_pairing_title">配對</string>
+    <string name="hosts_wizard_check_pairing_pass">這支手機已與主機配對。</string>
+    <string name="hosts_wizard_check_pairing_fail">這支手機還沒配對。</string>
+    <string name="hosts_wizard_check_pairing_fix">回到配對步驟，輸入主機上新的配對碼。</string>
+    <string name="hosts_wizard_check_via_psn">已免配對碼完成設定。</string>
+    <string name="hosts_wizard_check_via_pin">已用主機上的配對碼完成設定。</string>
+    <string name="hosts_wizard_check_controller">用控制器玩</string>
+    <string name="hosts_wizard_check_stream">開始串流</string>
+    <string name="hosts_wizard_check_home">回首頁</string>
+</resources>

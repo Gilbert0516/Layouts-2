@@ -1,0 +1,7 @@
+{
+  "_comment": "Placeholder. Copy to app/google-services.json with your own Firebase project, or leave absent to build without Firebase.",
+  "project_info": { "project_id": "example", "project_number": "0", "storage_bucket": "example.appspot.com" },
+  "client": [{ "client_info": { "mobilesdk_app_id": "1:0:android:0", "android_client_info": { "package_name": "com.relaypad.remoteplay.app" } },
+               "api_key": [{ "current_key": "REPLACE_ME" }] }],
+  "configuration_version": "1"
+}

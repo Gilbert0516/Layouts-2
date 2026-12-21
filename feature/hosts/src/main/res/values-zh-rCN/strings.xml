@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- feature-hosts 共用字符串（简体中文）。原文见 values/strings.xml，key 顺序必须与原文一致。 -->
+
+    <!-- Account ID 三条路径（01 §4.1 步 2） -->
+    <string name="hosts_account_existing">已保存的账号</string>
+    <string name="hosts_account_in_use">使用中</string>
+    <string name="hosts_account_masked">%1$s••••••••</string>
+    <string name="hosts_account_paths">获取你的 Account ID</string>
+    <string name="hosts_account_recommended">推荐</string>
+    <string name="hosts_account_path_embedded_title">在 app 内登录</string>
+    <string name="hosts_account_path_embedded_desc">不用离开 app，在官方页面用密码登录。这里用不了 passkey，要用 passkey 请改选浏览器。</string>
+    <string name="hosts_account_path_browser_title">用浏览器登录</string>
+    <string name="hosts_account_path_browser_desc">会打开浏览器，passkey 和密码管理器都能用。回到这里时会自动读到网址。</string>
+    <string name="hosts_account_path_online_id_title">使用 Online ID</string>
+    <string name="hosts_account_path_online_id_desc">不用登录。只能本地配对；远程连接之后仍需登录。</string>
+    <string name="hosts_account_login_notice">登录页属于主机制造商。这个 app 没有服务器，也永远看不到你的密码。</string>
+    <string name="hosts_account_try_other_path">换下面另一种方式试试。</string>
+    <string name="hosts_account_reopen_login">重新打开登录页</string>
+    <string name="hosts_account_relogin_notice">这个账号的登录已经过期。重新登录一次就能继续使用。</string>
+    <string name="hosts_account_back_to_paths">换一种方式</string>
+    <string name="hosts_account_browser_steps">1. 点下面的按钮打开登录页。\n2. 登录后浏览器会停在一个空白页，这是正常的。\n3. 从地址栏复制整段网址。\n4. 回到这里，网址会自动带入。</string>
+    <string name="hosts_account_redirect_label">网址长这样</string>
+    <string name="hosts_account_redirect_hint">请连同 code= 后面的部分整段复制。那一页不会显示任何内容，地址栏是唯一拿得到的地方。</string>
+    <string name="hosts_account_paste_manual">如果没有自动带入，粘贴到这里</string>
+    <string name="hosts_account_open_browser">打开登录页</string>
+    <string name="hosts_account_paste_label">跳转网址</string>
+    <string name="hosts_account_paste_hint">https://…/redirect?code=…</string>
+    <string name="hosts_account_paste_from_clipboard">从剪贴板粘贴</string>
+    <string name="hosts_account_online_id_steps">输入主机上显示的 Online ID，会通过公开服务查询。</string>
+    <string name="hosts_account_online_id_label">Online ID</string>
+    <string name="hosts_account_lookup">查询</string>
+    <string name="hosts_account_online_id_limit">Online ID 只适用于 8.0 以下的第 4 代主机本地配对。</string>
+    <string name="hosts_account_error_no_code">这个网址里没有登录码，请复制完整的跳转网址。</string>
+    <string name="hosts_account_error_login_page">登录页加载失败。</string>
+    <string name="hosts_account_error_network">没有网络。检查连接后再试一次。</string>
+    <string name="hosts_account_error_service">账号服务的响应不符合预期。</string>
+    <string name="hosts_account_error_expired">这组登录码已经过期。重新打开登录页取一组新的。</string>
+    <string name="hosts_account_error_not_found">找不到使用这个 Online ID 的账号。</string>
+    <string name="hosts_account_error_online_id_service">Online ID 查询暂时没有响应，请改为登录 PlayStation Network。</string>
+    <string name="hosts_account_error_account_id_format">这不是有效的 Account ID。它有 12 个字符，通常以 = 结尾。</string>
+
+    <!-- 两层路径选择器（docs/16 §1.2） -->
+    <string name="hosts_account_group_sign_in_title">登录 PlayStation Network</string>
+    <string name="hosts_account_group_sign_in_desc">拿到你的 Account ID 并保持登录，这样在外面也能连回主机。</string>
+    <string name="hosts_account_group_local_title">只做本地设置</string>
+    <string name="hosts_account_group_local_desc">不用登录。在自己家的网络上配对够用了；要在外面连接，之后仍需登录。</string>
+    <string name="hosts_account_advanced_show">高级</string>
+    <string name="hosts_account_advanced_hide">收起高级</string>
+    <string name="hosts_account_path_account_id_title">输入 Account ID</string>
+    <string name="hosts_account_path_account_id_desc">从一台已经登录的设备上抄来那 12 个字符的 ID。不会上传到任何地方。</string>
+    <string name="hosts_account_account_id_steps">在已经登录的设备上打开这个 app，从账号列表里复制 Account ID，再输入到这里。</string>
+    <string name="hosts_account_account_id_label">Account ID</string>
+    <string name="hosts_account_account_id_hint">12 个字符，通常以 = 结尾</string>
+    <string name="hosts_account_account_id_use">使用这个 ID</string>
+    <!-- Account ID 欄打進 Online ID 或 email 時的即時提示（docs/38 B1） -->
+    <string name="hosts_account_account_id_looks_online_id">这看起来是 Online ID，也就是你的 PlayStation 名称。Account ID 是另一串 12 个字符的代码；没有的话请改用登录。</string>
+    <string name="hosts_account_account_id_looks_email">这看起来是电子邮箱地址。请改为登录 PlayStation Network。</string>
+    <string name="hosts_account_account_id_sign_in_instead">改用登录</string>
+    <!-- 帳號步選擇器底下的出口：回首頁並打開「沒有主機」面板（docs/38 B2） -->
+    <string name="hosts_account_no_account_exit">我没有 PlayStation 账号或主机</string>
+
+    <!-- 内嵌登录页加载不出来时的分类文案（docs/16 §2.3） -->
+    <string name="hosts_account_web_error_http">登录页返回了错误（HTTP %1$d）。</string>
+    <string name="hosts_account_web_error_ssl">登录页的安全证书这台设备不信任，所以没有打开。</string>
+    <string name="hosts_account_web_error_blank">登录页加载了，但一直是空白。有些网络和设备会在这里把它挡下来。</string>
+    <string name="hosts_account_web_error_network">连不上登录页。检查一下你的网络连接。</string>
+    <string name="hosts_account_web_error_renderer">登录页没有响应，已经重新加载。</string>
+    <string name="hosts_account_web_retry">再试一次</string>
+    <string name="hosts_account_web_use_browser">改用浏览器</string>
+
+    <!-- 账号页的重新登录入口 -->
+    <string name="hosts_accounts_relogin">重新登录</string>
+
+    <!-- 探索、唤醒、配对（步 3、步 4） -->
+    <string name="hosts_discovery_failed">扫描失败。确认 Wi‑Fi 已打开。</string>
+    <string name="hosts_wake_sent">已发出唤醒包，请等主机几秒。</string>
+    <string name="hosts_wake_failed">无法发出唤醒包。</string>
+    <string name="hosts_pair_error_account">配对前先添加一个账号。</string>
+    <string name="hosts_pair_error_failed">配对失败。检查配对码后再试一次。</string>
+</resources>

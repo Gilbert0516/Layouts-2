@@ -1,0 +1,69 @@
+Relaypad
+Copyright (C) 2026 the Relaypad authors
+
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU Affero General Public License version 3 as published by the Free Software Foundation. See LICENSE.
+
+Third-party components (versions locked in native/ build scripts and git submodules):
+
+  chiaki-ng      AGPL-3.0 (with OpenSSL exception)  commit 6547d8aed03503646fe1043512616e26c03fa9db   https://github.com/streetpea/chiaki-ng
+  OpenSSL        Apache-2.0  3.5.8 (LTS)     https://github.com/openssl/openssl/releases/download/openssl-3.5.8/openssl-3.5.8.tar.gz
+                                             SHA256 a8f84a39918ec6415ce765d9b429d313ba97b8143169c172e734b9514464f5b2
+  Opus           BSD-3       1.5.2            https://downloads.xiph.org/releases/opus/opus-1.5.2.tar.gz
+                                             SHA256 65c1d2f78b9f2fb20082c38cbe47c951ad5839345876e46941612ee87f9a7ce1
+  miniupnpc      BSD-3       2.2.8            https://github.com/miniupnp/miniupnp/archive/refs/tags/miniupnpc_2_2_8.tar.gz
+  json-c         MIT         0.17-20230812    https://github.com/json-c/json-c/archive/refs/tags/json-c-0.17-20230812.tar.gz
+  nanopb         zlib        0.4.9.1          https://github.com/nanopb/nanopb  commit cad3c18ef15a663e30e3e43e3a752b66378adec1
+  Jerasure       BSD-3       submodule        https://github.com/streetpea/jerasure  commit 505ccb4bc69eee8d7ea40a6089a056b99671134f
+  gf-complete    BSD-3       submodule        https://github.com/streetpea/gf-complete  commit fa54a4670a5705c84abf6c24b92b0cd479625478
+  curl           curl        8.11.0           https://github.com/curl/curl  commit b1ef0e1a01c0bb6ee5367bd9c186a603bde3615a (tag curl-8_11_0)
+  Oboe           Apache-2.0  1.9.3            prefab, com.google.oboe:oboe
+
+OpenSSL, Opus, miniupnpc and json-c are fetched at build time by native/CMakeLists.txt and
+native/cmake/OpenSSLExternalProject.cmake; nanopb, Jerasure, gf-complete and curl come in as
+git submodules of the chiaki-ng submodule.
+
+JVM libraries fetched from Maven Central by core/copilot/build.gradle.kts (AI co-pilot, docs/23):
+
+  openai-kotlin  MIT         4.1.0            https://github.com/aallam/openai-kotlin  (com.aallam.openai:openai-client)
+  Ktor           Apache-2.0  3.0.0            https://github.com/ktorio/ktor  (io.ktor:ktor-client-core, ktor-client-okhttp and the
+                                             content-negotiation / auth / logging / serialization-kotlinx-json plugins)
+  OkHttp         Apache-2.0  via ktor-client-okhttp   https://github.com/square/okhttp
+
+JVM libraries fetched from Maven Central and Google Maven by core/live/build.gradle.kts (live streaming, docs/28):
+
+  OkHttp         Apache-2.0  4.12.0           https://github.com/square/okhttp  (com.squareup.okhttp3:okhttp; platform APIs and chat)
+  CameraX        Apache-2.0  1.4.2            https://developer.android.com/jetpack/androidx/releases/camera
+                                             (androidx.camera:camera-core, camera-camera2, camera-lifecycle)
+
+The RTMP publisher, FLV muxing and the GL compositor in core/live are original code in this repository,
+not derived from a third-party library.
+
+Source code transcribed into this repository (not fetched, not a dependency):
+
+  AMD FidelityFX Super Resolution 1.0 (FSR)   MIT   https://github.com/GPUOpen-Effects/FidelityFX-FSR
+                                                   Copyright (c) 2021 Advanced Micro Devices, Inc.
+    EASU and RCAS, ported to GLSL ES 3.10 as Kotlin string constants in
+    core/media/src/main/kotlin/com/dylan/remotepad/core/media/gl/FsrShaders.kt,
+    with the CPU-side constant setup in the same package's FsrConstants.kt.
+    Transcribed from ffx-fsr/ffx_fsr1.h and ffx-fsr/ffx_a.h at the repository's
+    master branch; the MIT text is reproduced at the top of both Kotlin files.
+
+Fonts bundled in core/ui/src/main/res/font/ (SIL Open Font License 1.1, full text at https://openfontlicense.org):
+
+  Chakra Petch       Cadson Demak       https://github.com/cadsondemak/chakra-petch
+  Barlow             Jeremy Tribby      https://github.com/jpt/barlow
+  Saira, Saira Condensed   Omnibus-Type   https://github.com/Omnibus-Type/Saira
+
+Proprietary SDKs referenced by Gradle coordinates and not included in this repository:
+
+  com.google.firebase:firebase-analytics, firebase-config   Google Firebase terms
+  com.android.billingclient:billing                          Google Play Billing terms
+  com.google.android.gms:play-services-auth                  Google APIs Terms of Service (YouTube sign-in, docs/28)
+
+The build succeeds without these when app/google-services.json is absent.
+
+
+Mozilla CA certificate bundle (core/session/src/main/assets/cacert.pem)
+  MPL-2.0  https://curl.se/docs/caextract.html
+  Extracted from Mozilla NSS by the curl project; used as the trust store for the native
+  libcurl/OpenSSL HTTPS calls (PSN session manager and device list). Not modified.

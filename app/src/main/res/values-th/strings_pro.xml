@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 標題區 -->
+    <string name="pro_title">ปลดล็อก Pro</string>
+    <string name="pro_subtitle">ซื้อครั้งเดียว ปลดล็อกทุกอย่างถาวร ไม่มีการสมัครสมาชิก ไม่มีโฆษณา</string>
+    <string name="pro_close">ปิด</string>
+
+    <!-- 免費與 Pro 對照表 -->
+    <string name="pro_column_free">ฟรี</string>
+    <string name="pro_row_controller">โหมดคอนโทรลเลอร์ทั้งหมด</string>
+    <string name="pro_row_stream_local">การสตรีมภายในเครือข่ายที่ 720p / 30 fps</string>
+    <string name="pro_row_doctor">ตัวตรวจสอบการเชื่อมต่อ</string>
+    <string name="pro_row_hosts">เครื่องเกมและบัญชีได้หลายรายการ</string>
+    <string name="pro_row_resolution">1080p และ 60 fps</string>
+    <string name="pro_row_bitrate">บิตเรตแบบกำหนดเอง</string>
+    <string name="pro_row_hevc">HEVC และ HDR</string>
+    <string name="pro_row_enhance">การเพิ่มความคมด้วย FSR และแผงแสดงประสิทธิภาพ</string>
+    <string name="pro_row_remote">เล่นจากนอกเครือข่ายที่บ้าน</string>
+    <string name="pro_row_tv">Android TV</string>
+    <string name="pro_row_pip">ภาพซ้อนภาพ</string>
+    <string name="pro_row_external_display">เกมอยู่บนทีวี คอนโทรลเลอร์อยู่บนโทรศัพท์</string>
+    <string name="pro_row_haptics">การสั่นผ่าน USB และทริกเกอร์ปรับแรงต้าน</string>
+    <string name="pro_row_soon">จะมาในอัปเดตถัดไป</string>
+    <string name="pro_section_roadmap">จะมาในอัปเดตถัดไป (ซื้อตอนนี้ไม่ได้ปลดล็อกก่อน)</string>
+
+    <!-- 價格卡 -->
+    <string name="pro_discount_label">ราคาเปิดตัว</string>
+    <string name="pro_discount_countdown">เหลืออีก %1$s</string>
+    <string name="pro_countdown_days">%1$d วัน %2$02d:%3$02d</string>
+    <string name="pro_price_original_label">ราคาปกติ</string>
+
+    <!-- 購買區 -->
+    <string name="pro_buy_now">ปลดล็อกเลย</string>
+    <string name="pro_one_time_note">จ่ายครั้งเดียว ใช้ได้ทุกเครื่องที่ลงชื่อเข้าใช้บัญชี Google เดียวกัน</string>
+    <string name="pro_restore">กู้คืนการซื้อ</string>
+    <string name="pro_privacy_policy">ความเป็นส่วนตัว</string>
+    <string name="pro_pending_note">การชำระเงินของคุณยังรอดำเนินการกับ Google Play อยู่ เมื่อชำระเงินเสร็จ Pro จะปลดล็อกให้เอง ไม่ต้องซื้อซ้ำ</string>
+    <string name="pro_refund_note">การคืนเงิน: ขอคืนเงินจาก Google Play ได้ภายใน 48 ชั่วโมงหลังซื้อ หลังจากนั้น ให้ส่งอีเมลหาเราภายใน 7 วันนับจากวันที่ซื้อ แล้วเราจะคืนเงินให้โดยไม่ถามเหตุผล</string>
+
+    <!-- 已解鎖狀態 -->
+    <string name="pro_unlocked_title">ปลดล็อก Pro แล้ว</string>
+    <string name="pro_unlocked_desc">ใช้ฟีเจอร์ Pro ได้ครบทุกอย่างบนอุปกรณ์เครื่องนี้</string>
+
+    <!-- 提示條 -->
+    <string name="pro_purchase_success">ซื้อเรียบร้อย ปลดล็อก Pro แล้ว</string>
+    <string name="pro_purchase_failed">ซื้อไม่สำเร็จ โปรดลองใหม่ภายหลัง</string>
+    <string name="pro_purchase_canceled">ยกเลิกการซื้อแล้ว</string>
+    <string name="pro_restore_success">กู้คืนการซื้อแล้ว ปลดล็อก Pro เรียบร้อย</string>
+    <string name="pro_restore_none">ไม่พบการซื้อในบัญชี Google ที่ลงชื่อเข้าใช้ Google Play อยู่</string>
+    <string name="pro_price_not_ready">กำลังเชื่อมต่อกับ Google Play โปรดลองอีกครั้งในอีกสักครู่</string>
+    <string name="pro_purchase_pending">การชำระเงินอยู่ระหว่างรอดำเนินการ Pro จะปลดล็อกให้เองเมื่อ Google Play ยืนยัน</string>
+    <string name="pro_restore_error">เชื่อมต่อ Google Play ไม่ได้ โปรดตรวจสอบการเชื่อมต่อ และดูว่าลงชื่อเข้าใช้ Google Play แล้ว จากนั้นลองอีกครั้ง</string>
+    <string name="pro_restore_pending">การซื้อของคุณยังรอการชำระเงินกับ Google Play อยู่ Pro จะปลดล็อกเมื่อชำระเงินเสร็จ</string>
+
+</resources>

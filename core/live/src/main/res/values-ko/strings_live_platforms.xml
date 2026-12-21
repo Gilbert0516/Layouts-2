@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        平台目錄的資格門檻與「去哪裡拿金鑰」的教程步驟（docs/28 §4.6、§6.3）。
+        key 名稱必須和 assets/live_platforms.json 的 requirementKey／guideStepKeys 一致（PlatformCatalogResourcesTest 會檢查）。
+        寫給沒用過推流軟體的人看：講在哪個選單拿到伺服器位址與串流金鑰。各平台改版快，選單名稱寫穩定的說法；
+        中日韓平台的介面只有當地語言，括號裡留原文選單名，翻譯時保留括號內原文不要譯。
+        2026-11-16 核實。
+    -->
+
+    <!-- Twitch -->
+    <string name="live_platform_req_twitch">Twitch는 2단계 인증을 켜야 스트림 키를 보여 줘요.</string>
+    <string name="live_platform_guide_twitch_1">브라우저에서 twitch.tv를 열고 로그인하세요. Twitch 앱에서는 키가 보이지 않으니, 휴대폰이라면 브라우저를 데스크톱 사이트로 바꾸세요.</string>
+    <string name="live_platform_guide_twitch_2">프로필 사진을 누른 다음 ‘크리에이터 대시보드’를 누르세요.</string>
+    <string name="live_platform_guide_twitch_3">왼쪽 메뉴에서 ‘설정’ → ‘스트림’을 여세요.</string>
+    <string name="live_platform_guide_twitch_4">‘기본 스트림 키’를 복사해서 여기에 붙여넣으세요. 서버는 이미 채워져 있어요.</string>
+    <string name="live_platform_guide_twitch_5">키는 아무에게도 알려 주지 마세요. 유출됐다면 같은 페이지에서 ‘재설정’을 누르고 새 키를 붙여넣으세요.</string>
+
+    <!-- YouTube -->
+    <string name="live_platform_req_youtube">채널이 전화번호로 인증돼 있어야 해요. 라이브 스트리밍을 처음 켤 때는 사용할 수 있기까지 최대 24시간이 걸릴 수 있어요.</string>
+    <string name="live_platform_guide_youtube_1">브라우저에서 studio.youtube.com을 열고 내 채널로 로그인하세요.</string>
+    <string name="live_platform_guide_youtube_2">오른쪽 위의 ‘만들기’를 누른 다음 ‘라이브 스트리밍 시작’을 누르세요.</string>
+    <string name="live_platform_guide_youtube_3">라이브 방식을 물어보면 스트리밍 소프트웨어(‘스트림’)를 고르세요.</string>
+    <string name="live_platform_guide_youtube_4">‘스트림 키’를 복사해서 여기에 붙여넣으세요. 서버는 이미 채워져 있어요.</string>
+
+    <!-- Kick -->
+    <string name="live_platform_guide_kick_1">브라우저에서 dashboard.kick.com/stream을 열고 로그인하세요.</string>
+    <string name="live_platform_guide_kick_2">‘Channel’ 메뉴를 열고 ‘Stream URL and Key’를 고르세요.</string>
+    <string name="live_platform_guide_kick_3">‘Stream Key’를 복사해서 여기에 붙여넣으세요. 서버는 이미 채워져 있어요. Kick에 다른 ‘Stream URL’이 나와 있다면 그것도 붙여넣으세요.</string>
+    <string name="live_platform_guide_kick_4">방송을 시작하기 전에 Kick에서 제목과 카테고리를 정하세요. 정하지 않으면 방송이 시작되지 않을 수 있어요.</string>
+
+    <!-- TikTok -->
+    <string name="live_platform_req_tiktok">TikTok은 일부 계정에만 스트림 키를 줘요. 만 18세 이상이어야 하고 보통 팔로워가 1,000명 이상이어야 하는데, 그래도 꼭 받을 수 있는 건 아니에요.</string>
+    <string name="live_platform_guide_tiktok_1">컴퓨터에서 livecenter.tiktok.com/producer를 열고 로그인하세요.</string>
+    <string name="live_platform_guide_tiktok_2">‘Go LIVE’를 클릭하고 제목을 입력한 다음 카테고리를 고르세요.</string>
+    <string name="live_platform_guide_tiktok_3">저장하면 스트림 설정에 ‘Server URL’과 ‘Stream Key’가 나와요.</string>
+    <string name="live_platform_guide_tiktok_4">둘 다 여기에 복사하세요. TikTok은 보통 방송마다 새 키를 주니 매번 확인하세요.</string>
+
+    <!-- Facebook -->
+    <string name="live_platform_req_facebook">프로필이나 페이지가 만든 지 60일 이상이고 팔로워가 100명 이상이어야 해요.</string>
+    <string name="live_platform_guide_facebook_1">컴퓨터에서 facebook.com/live/create를 열고 로그인하세요.</string>
+    <string name="live_platform_guide_facebook_2">라이브 방식으로 스트리밍 소프트웨어를 고르세요.</string>
+    <string name="live_platform_guide_facebook_3">선택 사항: 고급 설정에서 고정 스트림 키를 켜면 매번 새 키를 받지 않아도 돼요.</string>
+    <string name="live_platform_guide_facebook_4">스트림 키를 복사해서 여기에 붙여넣으세요. 서버는 이미 채워져 있어요. Facebook에 다른 스트림 URL이 나와 있다면 그것도 붙여넣으세요.</string>
+    <string name="live_platform_guide_facebook_5">Facebook에 미리보기가 나오면 Facebook에서도 방송 시작 버튼을 누르세요.</string>
+
+    <!-- Instagram -->
+    <string name="live_platform_req_instagram">공개 계정이어야 하고 팔로워가 1,000명 이상이어야 해요.</string>
+    <string name="live_platform_guide_instagram_1">컴퓨터에서 instagram.com에 로그인하세요. 스트림 키는 앱이 아니라 웹사이트에만 있어요.</string>
+    <string name="live_platform_guide_instagram_2">‘만들기(+)’를 클릭한 다음 ‘라이브’를 고르세요.</string>
+    <string name="live_platform_guide_instagram_3">제목을 입력하고 공개 대상을 고르세요. ‘Practice(연습)’로 두면 테스트하는 동안 비공개로 유지돼요.</string>
+    <string name="live_platform_guide_instagram_4">스트림 URL과 스트림 키를 여기에 복사하세요. 키는 매번 바뀌어요.</string>
+    <string name="live_platform_guide_instagram_5">여기서 먼저 시작한 다음 Instagram에서 방송 시작 버튼을 누르세요. 끝낼 때는 여기서 멈추기 전에 Instagram에서 라이브 방송을 먼저 종료하세요.</string>
+
+    <!-- X -->
+    <string name="live_platform_req_x">다른 앱에서 X로 방송하려면 X Premium이 필요해요. 비공개(보호된) 계정은 라이브 방송을 할 수 없어요.</string>
+    <string name="live_platform_guide_x_1">컴퓨터에서 x.com/i/live-studio를 열고 로그인하세요.</string>
+    <string name="live_platform_guide_x_2">라이브 섹션으로 가서 새 라이브 방송 소스를 만드세요. RTMP를 고르세요.</string>
+    <string name="live_platform_guide_x_3">RTMP URL은 여기 서버 칸에, 스트림 키는 키 칸에 복사하세요.</string>
+    <string name="live_platform_guide_x_4">여기서 먼저 시작한 다음 X의 같은 페이지에서 방송을 시작하세요.</string>
+
+    <!-- Rumble -->
+    <string name="live_platform_guide_rumble_1">브라우저에서 rumble.com/live를 열고 로그인하세요.</string>
+    <string name="live_platform_guide_rumble_2">오른쪽 위의 카메라 아이콘을 누른 다음 ‘Go Live’를 누르세요.</string>
+    <string name="live_platform_guide_rumble_3">방송 정보를 입력하고 제출하세요.</string>
+    <string name="live_platform_guide_rumble_4">스트리머 설정(streamer configuration)을 열고 ‘Stream URL’과 ‘Stream key’를 여기에 복사하세요.</string>
+    <string name="live_platform_guide_rumble_5">매번 새 키를 받기 싫다면 rumble.com/account/static-stream-key에서 고정 스트림 키(static stream key)를 만들고 그다음부터는 그 키를 쓰세요.</string>
+
+    <!-- Telegram -->
+    <string name="live_platform_guide_telegram_1">Telegram에서 내 채널이나 그룹을 여세요. 소유자나 관리자여야 해요.</string>
+    <string name="live_platform_guide_telegram_2">위쪽의 채널 이름을 누른 다음 ‘Live Stream’을 누르세요. 그룹에서는 ‘Video Chat’이라고 나와요.</string>
+    <string name="live_platform_guide_telegram_3">‘Stream With…’를 고른 다음 ‘Server URL’과 ‘Stream Key’를 여기에 복사하세요.</string>
+    <string name="live_platform_guide_telegram_4">여기서 먼저 시작한 다음 Telegram에서 ‘Start Streaming’을 누르세요.</string>
+
+    <!-- Bilibili -->
+    <string name="live_platform_req_bilibili">Bilibili는 팔로워 5,000명 이상에 실명 인증을 마친 계정만 다른 앱으로 방송할 수 있어요. 중국 본토 밖에서 가입한 계정은 먼저 Bilibili에 방송 권한을 신청해야 해요.</string>
+    <string name="live_platform_guide_bilibili_1">컴퓨터에서 link.bilibili.com에 로그인해 라이브 센터(直播中心)를 여세요.</string>
+    <string name="live_platform_guide_bilibili_2">내 라이브 방(我的直播间) → 방송 설정(开播设置)으로 가세요.</string>
+    <string name="live_platform_guide_bilibili_3">카테고리를 고르고(콘솔 게임은 单机游戏 › 主机游戏에 있어요) 방송 시작(开始直播)을 누르세요. Bilibili에는 방송이 금지된 게임이 있으니 방송 전에 목록을 확인하세요.</string>
+    <string name="live_platform_guide_bilibili_4">서버는 이미 채워져 있어요. 스트림 키(串流密钥)를 복사해서 여기에 붙여넣으세요. 표시된 서버 주소(服务器地址)가 다르다면 그것도 붙여넣으세요. 키는 방송을 시작할 때마다 바뀌어요.</string>
+    <string name="live_platform_guide_bilibili_5">여기서 멈춰도 라이브 방은 닫히지 않아요. Bilibili에서도 방송을 종료하세요.</string>
+
+    <!-- 虎牙 -->
+    <string name="live_platform_req_huya">먼저 Huya의 스트리머 인증을 통과해야 해요.</string>
+    <string name="live_platform_guide_huya_1">브라우저에서 i.huya.com에 로그인하세요.</string>
+    <string name="live_platform_guide_huya_2">스트리머 메뉴(我是主播) → 스트리머 설정(主播设置)을 여세요.</string>
+    <string name="live_platform_guide_huya_3">원격 송출(远程推流)을 고르고 송출 주소를 받으세요.</string>
+    <string name="live_platform_guide_huya_4">그 주소를 여기에 복사하세요. 긴 주소 하나만 받았다면 통째로 서버 칸에 붙여넣으면 알아서 나눠 줘요.</string>
+    <string name="live_platform_guide_huya_5">먼저 VPN을 끄세요. 켜 두면 다른 지역의 서버가 잡힐 수 있어요.</string>
+
+    <!-- 斗鱼 -->
+    <string name="live_platform_req_douyu">Douyu에서 실명 인증을 마쳐야 해요.</string>
+    <string name="live_platform_guide_douyu_1">douyu.com에 로그인하고 크리에이터 센터의 방송 페이지를 여세요.</string>
+    <string name="live_platform_guide_douyu_2">방송 시작(开始直播)을 누르세요.</string>
+    <string name="live_platform_guide_douyu_3">RTMP 주소와 방송 코드(直播码)를 여기에 복사하세요. 5분 정도 안에 방송을 시작하지 않으면 코드가 만료돼서 새로 받아야 해요.</string>
+    <string name="live_platform_guide_douyu_4">먼저 VPN을 끄세요. 켜 두면 다른 지역의 서버가 잡힐 수 있어요.</string>
+
+    <!-- 视频号 -->
+    <string name="live_platform_req_wechat_channels">먼저 외부 프로그램 송출(推流直播)을 열어야 해요. 인증된 계정에 팔로워 500명 이상, 공개 동영상 10개, 지난 라이브 방송 3회가 필요해요. 판호(版号)가 없는 게임은 방송할 수 없어요.</string>
+    <string name="live_platform_guide_wechat_channels_1">컴퓨터에서 channels.weixin.qq.com을 열고 WeChat으로 QR 코드를 스캔해 로그인하세요.</string>
+    <string name="live_platform_guide_wechat_channels_2">왼쪽 메뉴에서 라이브(直播) → 라이브 관리(直播管理)를 여세요.</string>
+    <string name="live_platform_guide_wechat_channels_3">카테고리, 커버, 제목을 입력한 다음 만들기(创建)를 클릭하세요.</string>
+    <string name="live_platform_guide_wechat_channels_4">송출 주소(推流地址)와 송출 키(推流密钥)를 여기에 복사하세요. 주소는 2시간 동안 유효하고, 방송이 끝나면 더 이상 쓸 수 없어요.</string>
+    <string name="live_platform_guide_wechat_channels_5">끝낼 때는 먼저 웹 페이지에서 방송 종료(结束直播)를 클릭한 다음 여기서 멈추세요.</string>
+
+    <!-- ツイキャス -->
+    <string name="live_platform_guide_twitcasting_1">브라우저에서 twitcasting.tv에 로그인하세요.</string>
+    <string name="live_platform_guide_twitcasting_2">방송하기(配信する) → 툴 방송(ツール配信)으로 가세요.</string>
+    <string name="live_platform_guide_twitcasting_3">툴 연동 설정(ツールとの連携設定)을 열고 서버/스트림 키(サーバー/ストリームキー) 탭으로 바꾼 다음, URL과 스트림 키(ストリームキー)를 여기에 복사하세요.</string>
+    <string name="live_platform_guide_twitcasting_4">거기서 화질 설정을 바꾸면 URL도 바뀌니, 바꾼 뒤에는 다시 복사하세요.</string>
+
+    <!-- ニコニコ生放送 -->
+    <string name="live_platform_req_niconico">대부분의 계정은 720p까지 방송할 수 있어요. 1080p는 일부 계정에만 열려 있어요.</string>
+    <string name="live_platform_guide_niconico_1">live.nicovideo.jp에 로그인하고 방송 프로그램(番組)을 만드세요.</string>
+    <string name="live_platform_guide_niconico_2">플레이어 아래에 스트림 URL과 스트림 키가 나와요.</string>
+    <string name="live_platform_guide_niconico_3">둘 다 여기에 복사하세요. 유출됐다면 재발급(再発行)으로 새로 받으세요.</string>
+    <string name="live_platform_guide_niconico_4">여기서 송출을 시작하세요. 화면이 연결되면 브라우저로 돌아가 방송 시작(番組開始)을 누르세요.</string>
+
+    <!-- SOOP -->
+    <string name="live_platform_guide_soop_1">브라우저에서 dashboard.sooplive.com에 로그인하세요.</string>
+    <string name="live_platform_guide_soop_2">‘외부장치 방송 설정’을 여세요. ‘인코더 설정’은 페이지 아래쪽에 있어요.</string>
+    <string name="live_platform_guide_soop_3">‘스트림 이름’을 복사해서 여기에 붙여넣으세요. 이게 스트림 키예요. 서버는 이미 채워져 있어요. 표시된 ‘서버 URL’이 다르다면 그것도 붙여넣으세요.</string>
+
+    <!-- CHZZK -->
+    <string name="live_platform_req_chzzk">네이버 계정이 필요하고, 미성년자는 CHZZK에서 방송할 수 없어요.</string>
+    <string name="live_platform_guide_chzzk_1">네이버 계정으로 studio.chzzk.naver.com에 로그인하세요.</string>
+    <string name="live_platform_guide_chzzk_2">왼쪽 메뉴에서 ‘방송 관리’ → ‘설정’을 여세요.</string>
+    <string name="live_platform_guide_chzzk_3">‘스트림 설정’에서 ‘스트림 키 보기’를 눌러 키를 여기에 복사하세요. 서버는 이미 채워져 있어요. CHZZK에 다른 값이 나와 있다면 그것도 붙여넣으세요.</string>
+    <string name="live_platform_guide_chzzk_4">방송이 연결되면 CHZZK 스튜디오에서 ‘방송 시작’을 누르세요.</string>
+
+    <!-- VK Video Live -->
+    <string name="live_platform_req_vk_live">이메일 인증을 마친 VK ID와 개설된 채널이 필요해요.</string>
+    <string name="live_platform_guide_vk_live_1">VK ID로 live.vkvideo.ru에 로그인하세요.</string>
+    <string name="live_platform_guide_vk_live_2">아바타를 누른 다음 스튜디오(Студия)를 누르세요.</string>
+    <string name="live_platform_guide_vk_live_3">키와 위젯(Ключи и виджеты)을 여세요.</string>
+    <string name="live_platform_guide_vk_live_4">서버 URL과 스트림 키를 여기에 복사하세요.</string>
+
+    <!-- Restream -->
+    <string name="live_platform_guide_restream_1">app.restream.io에 로그인하고 방송할 플랫폼들을 연결하세요.</string>
+    <string name="live_platform_guide_restream_2">새 스트림을 시작하고 인코더(RTMP)로 방송하기를 고르세요.</string>
+    <string name="live_platform_guide_restream_3">스트림 키를 여기에 복사하세요. 서버는 이미 채워져 있어요.</string>
+    <string name="live_platform_guide_restream_4">Restream이 연결된 모든 플랫폼으로 방송을 넘겨 주기 때문에 휴대폰은 한 번만 업로드하면 돼요.</string>
+
+    <!-- Castr -->
+    <string name="live_platform_req_castr">Castr는 무료 체험 후 유료 요금제가 필요해요.</string>
+    <string name="live_platform_guide_castr_1">castr.com에 로그인하고 대시보드를 여세요.</string>
+    <string name="live_platform_guide_castr_2">스트림을 열거나 새로 만든 다음 스트림 소스 설정으로 가세요.</string>
+    <string name="live_platform_guide_castr_3">서버 URL과 스트림 키를 여기에 복사하세요.</string>
+    <string name="live_platform_guide_castr_4">원하는 플랫폼을 Castr에 추가하세요. Castr가 모든 플랫폼으로 방송을 넘겨 줘요.</string>
+
+    <!-- 自訂 -->
+    <string name="live_platform_guide_custom_1">플랫폼의 방송 설정에서 서버 주소(rtmp:// 또는 rtmps://로 시작해요)와 스트림 키를 찾으세요. OBS로 방송하는 방법을 설명하는 부분에 있는 경우가 많아요.</string>
+    <string name="live_platform_guide_custom_2">서버와 키를 붙여넣으세요. 끝에 키가 붙은 긴 주소 하나만 있다면 통째로 붙여넣으면 알아서 나눠 줘요.</string>
+    <string name="live_platform_guide_custom_3">플랫폼이 rtmps://를 지원하면 그걸 쓰세요. 그래야 키가 암호화되지 않은 채로 전송되지 않아요.</string>
+
+    <!--
+        推流錯誤翻成人話（docs/28 §4.6 錯誤頁），每種 PublishError 一條；鍵名對應見 PublishErrorAdvice。
+        動作按鈕的字也在這裡（live_error_action_*）。
+    -->
+    <string name="live_error_bad_url">서버 주소가 올바르지 않은 것 같아요. rtmp:// 또는 rtmps://로 시작해야 해요.</string>
+    <string name="live_error_dns">그 서버를 찾지 못했어요. 주소와 인터넷 연결을 확인하세요.</string>
+    <string name="live_error_connect_timeout">서버가 응답하지 않아요. 연결을 확인하고 다시 시도하세요.</string>
+    <string name="live_error_tls">보안 연결을 만들지 못했어요. 서버 주소를 확인하고, 휴대폰의 날짜와 시간이 맞는지 확인하세요.</string>
+    <string name="live_error_handshake">서버가 연결을 거부했어요. 서버 주소가 틀렸을 가능성이 커요.</string>
+    <string name="live_error_rejected">플랫폼이 스트림 키를 받지 않았어요. 키가 틀렸거나 만료됐을 수 있고, 계정이 아직 방송할 수 없는 상태일 수도 있어요.</string>
+    <string name="live_error_network_lost">플랫폼과의 연결이 끊겼어요.</string>
+    <string name="live_error_closed_by_server">플랫폼이 방송을 종료했어요. 플랫폼 쪽에서 멈췄거나, 같은 키로 다른 곳에서 방송 중일 수 있어요.</string>
+    <string name="live_error_missing_key">이 송출 대상에 저장된 스트림 키가 없어요. 방송하려면 다시 붙여넣으세요.</string>
+    <string name="live_error_unknown">방송 중에 문제가 생겼어요.</string>
+
+    <string name="live_error_action_repaste_key">키 다시 붙여넣기</string>
+    <string name="live_error_action_edit_server">서버 주소 고치기</string>
+    <string name="live_error_action_check_network">연결 확인</string>
+    <string name="live_error_action_see_requirements">조건 보기</string>
+    <string name="live_error_action_retry">다시 시도</string>
+</resources>

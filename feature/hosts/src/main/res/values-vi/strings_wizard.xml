@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 共用動作 -->
+    <string name="hosts_wizard_next">Tiếp</string>
+    <string name="hosts_wizard_back">Quay lại</string>
+    <string name="hosts_wizard_skip">Để sau</string>
+
+    <!-- 歡迎頁 -->
+    <string name="hosts_wizard_welcome_title">Thiết lập máy chơi game của bạn</string>
+    <string name="hosts_wizard_welcome_steps_title">Ba bước là chơi được</string>
+    <string name="hosts_wizard_welcome_steps_desc">Đăng nhập tài khoản, chọn máy chơi game và liên kết điện thoại này. Bạn chỉ cần làm một lần.</string>
+    <string name="hosts_wizard_welcome_need_title">Bạn cần có PS5 hoặc PS4 của riêng mình</string>
+    <string name="hosts_wizard_welcome_need_desc">Relaypad kết nối với máy chơi game ở nhà bạn. App không kèm theo game.</string>
+    <string name="hosts_wizard_welcome_ads_title">Không quảng cáo, không thuê bao</string>
+    <string name="hosts_wizard_welcome_ads_desc">Không có quảng cáo khi đang chơi, cũng không mất phí hằng tháng.</string>
+    <string name="hosts_wizard_welcome_action">Bắt đầu</string>
+    <string name="hosts_wizard_welcome_prepare_title">Bật Remote Play trước</string>
+    <string name="hosts_wizard_welcome_prepare_desc">Trên máy chơi game, hãy bật: Cài đặt → Hệ thống → Remote Play → Bật Remote Play. Sau đó để máy luôn bật hoặc ở chế độ nghỉ.</string>
+
+    <!-- 步 1 主機類型 -->
+    <string name="hosts_wizard_console_title">Bạn đang có máy chơi game nào?</string>
+    <string name="hosts_wizard_console_gen5_title">Thế hệ 5</string>
+    <string name="hosts_wizard_console_gen5_desc">Thế hệ hiện tại, gồm cả bản digital và bản slim.</string>
+    <string name="hosts_wizard_console_gen4_title">Thế hệ 4</string>
+    <string name="hosts_wizard_console_gen4_desc">Thế hệ trước, gồm cả bản slim và bản cao cấp.</string>
+    <string name="hosts_wizard_console_firmware_label">Phiên bản phần mềm hệ thống</string>
+    <string name="hosts_wizard_console_firmware_hint">Xem trên máy chơi game tại Cài đặt → Hệ thống → Phần mềm hệ thống.</string>
+    <string name="hosts_wizard_console_firmware_modern_title">8.0 trở lên</string>
+    <string name="hosts_wizard_console_firmware_modern_desc">Cần đăng nhập để lấy Account ID.</string>
+    <string name="hosts_wizard_console_firmware_legacy_title">7.x</string>
+    <string name="hosts_wizard_console_firmware_legacy_desc">Ghép nối bằng tài khoản của bạn và mã hiện trên máy chơi game.</string>
+    <string name="hosts_wizard_console_firmware_ancient_title">Cũ hơn 7.0</string>
+    <string name="hosts_wizard_console_firmware_ancient_desc">Ghép nối bằng tài khoản của bạn và mã hiện trên máy chơi game.</string>
+
+    <!-- 步 2 Account ID -->
+    <string name="hosts_wizard_account_title">Lấy Account ID của bạn</string>
+    <string name="hosts_wizard_account_selected">Đang dùng %1$s</string>
+    <string name="hosts_wizard_account_online_id_blocked">Máy chơi game của bạn cần Account ID lấy từ một lần đăng nhập, nên lựa chọn Online ID bị tắt.</string>
+
+    <!-- 步 3 發現主機 -->
+    <string name="hosts_wizard_discover_title">Tìm máy chơi game của bạn</string>
+    <string name="hosts_wizard_discover_scanning">Đang quét mạng này…</string>
+    <string name="hosts_wizard_discover_found_label">Máy chơi game trên mạng này</string>
+    <string name="hosts_wizard_discover_empty_title">Không tìm thấy máy chơi game nào</string>
+    <string name="hosts_wizard_discover_empty_desc">Hãy đặt điện thoại vào cùng mạng Wi‑Fi với máy chơi game, và để máy bật hoặc ở chế độ nghỉ. Bạn cũng có thể tự nhập địa chỉ của máy ở bên dưới.</string>
+    <string name="hosts_wizard_discover_vpn_warning">VPN đang bật nên việc tìm kiếm trong mạng không thấy được máy chơi game. Nếu đang ở nhà, hãy tắt VPN rồi quét lại. Nếu dùng VPN về mạng nhà, hãy chọn máy chơi game từ tài khoản của bạn hoặc nhập địa chỉ IP của máy.</string>
+    <string name="hosts_wizard_discover_vpn_action">Mở cài đặt VPN</string>
+    <string name="hosts_wizard_discover_network_warning">Điện thoại này không dùng Wi-Fi. Chơi trong mạng nội bộ cần điện thoại và máy chơi game ở cùng một mạng.</string>
+    <string name="hosts_wizard_discover_network_action">Mở cài đặt Wi-Fi</string>
+    <string name="hosts_wizard_discover_manual_label">Nhập địa chỉ</string>
+    <string name="hosts_wizard_discover_manual_field">IP máy chơi game</string>
+    <string name="hosts_wizard_discover_manual_hint">192.168.1.24</string>
+    <string name="hosts_wizard_discover_manual_error">Hãy nhập địa chỉ dạng 192.168.1.24.</string>
+    <string name="hosts_wizard_discover_manual_action">Dùng địa chỉ này</string>
+    <string name="hosts_wizard_discover_wake">Đánh thức máy chơi game</string>
+    <string name="hosts_wizard_discover_waking">Đang đánh thức…</string>
+    <string name="hosts_wizard_host_ready">Sẵn sàng</string>
+    <string name="hosts_wizard_host_standby">Chế độ nghỉ</string>
+    <string name="hosts_wizard_host_unknown">Không phản hồi</string>
+    <string name="hosts_wizard_consoles_title">Chọn máy chơi game của bạn</string>
+    <string name="hosts_wizard_consoles_found_label">Máy chơi game của bạn</string>
+    <string name="hosts_wizard_consoles_empty_desc">Chưa tìm thấy gì. Hãy đặt điện thoại vào cùng mạng Wi‑Fi với máy chơi game và để máy bật hoặc ở chế độ nghỉ, hoặc đăng nhập để xem các máy trong tài khoản của bạn.</string>
+    <string name="hosts_wizard_consoles_presence_both">Mạng + tài khoản</string>
+    <string name="hosts_wizard_consoles_presence_lan">Trên mạng này</string>
+    <string name="hosts_wizard_consoles_presence_psn">Chỉ trong tài khoản</string>
+    <string name="hosts_wizard_consoles_paired">Đã thiết lập</string>
+    <string name="hosts_wizard_consoles_remote_off">Máy chơi game này chưa bật Remote Play</string>
+    <string name="hosts_wizard_consoles_same_name">Trùng tên với một máy khác nên không tự khớp được</string>
+    <string name="hosts_wizard_consoles_needs_account">Hãy đăng nhập vào tài khoản của bạn, hoặc vào cùng mạng với máy chơi game này.</string>
+    <string name="hosts_wizard_consoles_rescan">Quét lại</string>
+    <string name="hosts_wizard_consoles_manual">Nhập địa chỉ IP</string>
+    <string name="hosts_wizard_consoles_manual_generation_hint">Địa chỉ tự nhập không cho biết đó là máy nào, nên hãy tự chọn mẫu máy.</string>
+    <string name="hosts_wizard_consoles_manual_needs_generation">Hãy chọn mẫu máy chơi game trước khi dùng địa chỉ này.</string>
+    <string name="hosts_wizard_consoles_psn_loading">Đang tải các máy chơi game trong tài khoản của bạn…</string>
+    <string name="hosts_wizard_consoles_psn_relogin">Phiên đăng nhập PlayStation Network của bạn đã hết hạn, nên các máy chơi game trong tài khoản không được liệt kê. Hãy đăng nhập lại để lấy lại danh sách.</string>
+    <string name="hosts_wizard_consoles_psn_unreachable">Không kết nối được tới PlayStation Network, nên chỉ liệt kê các máy chơi game trên mạng này.</string>
+
+    <!-- 步 4 PIN 配對 -->
+    <string name="hosts_wizard_pair_title">Ghép nối với máy chơi game</string>
+    <string name="hosts_wizard_pair_intro">Trên máy chơi game, hãy mở:</string>
+    <string name="hosts_wizard_pair_path_gen5">Cài đặt → Hệ thống → Remote Play → Liên kết thiết bị</string>
+    <string name="hosts_wizard_pair_path_gen4">Cài đặt → Cài đặt kết nối Remote Play → Thêm thiết bị</string>
+    <string name="hosts_wizard_pair_code_label">Mã ghép nối</string>
+    <string name="hosts_wizard_pair_code_hint">8 chữ số</string>
+    <string name="hosts_wizard_pair_paste">Dán</string>
+    <string name="hosts_wizard_pair_console_pin_label">Mật mã máy chơi game (tùy chọn)</string>
+    <string name="hosts_wizard_pair_console_pin_hint">4 chữ số</string>
+    <string name="hosts_wizard_pair_console_pin_desc">Chỉ cần khi máy chơi game hỏi mật mã lúc thêm một thiết bị mới.</string>
+    <string name="hosts_wizard_pair_diagram_console">Trên màn hình máy chơi game</string>
+    <string name="hosts_wizard_pair_hint">Máy chơi game hiển thị mã 8 chữ số. Hãy nhập mã đó vào ô bên dưới trong vòng 5 phút.</string>
+    <string name="hosts_wizard_remote_play_hint">Trên máy chơi game, hãy bật: Cài đặt → Hệ thống → Remote Play → Bật Remote Play. Nếu không bật thì hoàn toàn không kết nối được tới máy.</string>
+    <string name="hosts_wizard_pair_countdown_label">Mã hết hạn sau</string>
+    <string name="hosts_wizard_pair_expired">Mã đã hết hạn. Hãy lấy mã mới trên máy chơi game.</string>
+    <string name="hosts_wizard_pair_retry">Thử lại</string>
+    <string name="hosts_wizard_pair_cancel">Hủy ghép nối</string>
+    <string name="hosts_wizard_pair_action">Ghép nối</string>
+    <string name="hosts_wizard_pair_running">Đang ghép nối…</string>
+    <string name="hosts_wizard_register_title">Thiết lập máy chơi game này</string>
+    <string name="hosts_wizard_register_method_intro">Chọn cách thêm điện thoại này vào máy chơi game. Cách nào thì sau đó dùng cũng như nhau.</string>
+    <string name="hosts_wizard_register_method_pin_title">Ghép nối bằng mã</string>
+    <string name="hosts_wizard_register_method_pin_desc">Nhanh nhất khi máy chơi game đang bật: ghép nối chỉ mất vài giây. Hãy tới chỗ máy chơi game, mở màn hình liên kết thiết bị và nhập mã 8 chữ số hiện trên đó. Điện thoại và máy chơi game phải ở cùng một mạng.</string>
+    <string name="hosts_wizard_register_method_pin_unavailable">Chỉ dùng được khi điện thoại ở cùng mạng với máy chơi game. Máy chơi game này chỉ được tìm thấy qua tài khoản của bạn.</string>
+    <string name="hosts_wizard_register_method_psn_title">Thiết lập không cần mã ghép nối</string>
+    <string name="hosts_wizard_register_method_psn_desc">Không cần tới chỗ máy chơi game, máy ở chế độ nghỉ cũng được, nhưng mất khoảng 30 giây. Máy chơi game cần bật Remote Play và kết nối được Internet.</string>
+    <string name="hosts_wizard_register_change_method">Chọn cách khác</string>
+    <string name="hosts_wizard_register_limits">Máy chơi game phải đang bật hoặc ở chế độ nghỉ, đã bật Remote Play, chạy phần mềm hệ thống mới nhất và kết nối được Internet.</string>
+    <string name="hosts_wizard_register_step_token">Đang làm mới tài khoản của bạn</string>
+    <string name="hosts_wizard_register_step_session">Đang mở phiên kết nối</string>
+    <string name="hosts_wizard_register_step_addresses">Đang trao đổi địa chỉ</string>
+    <string name="hosts_wizard_register_step_register">Đang đăng ký với máy chơi game</string>
+    <string name="hosts_wizard_register_cancel">Hủy thiết lập</string>
+    <string name="hosts_wizard_register_cancelled">Đã hủy thiết lập không cần mã ghép nối. Bạn vẫn có thể ghép nối bằng mã lấy từ máy chơi game.</string>
+    <string name="hosts_wizard_register_retry_psn">Thử lại cách không cần mã</string>
+    <string name="hosts_wizard_register_failed_disabled">Thiết lập không cần mã ghép nối hiện đang tắt. Hãy ghép nối bằng mã lấy từ máy chơi game.</string>
+    <string name="hosts_wizard_register_failed_account">Thiết lập không cần mã ghép nối cần một tài khoản PlayStation Network đã đăng nhập. Hãy ghép nối bằng mã lấy từ máy chơi game.</string>
+    <string name="hosts_wizard_register_failed_relogin">Phiên đăng nhập PlayStation Network của bạn đã hết hạn. Hãy đăng nhập lại, hoặc ghép nối bằng mã lấy từ máy chơi game.</string>
+    <string name="hosts_wizard_register_failed_psn">Không kết nối được tới PlayStation Network. Hãy kiểm tra kết nối, hoặc ghép nối bằng mã lấy từ máy chơi game.</string>
+    <string name="hosts_wizard_register_failed_offline">Máy chơi game không phản hồi. Hãy bật máy hoặc để máy ở chế độ nghỉ rồi thử lại, hoặc ghép nối bằng mã.</string>
+    <string name="hosts_wizard_register_failed_punch">Không mở được kết nối trực tiếp tới máy chơi game. Một số mạng chặn việc này, kể cả mạng di động dùng chung một địa chỉ cho nhiều người. Hãy ghép nối bằng mã lấy từ máy chơi game.</string>
+    <string name="hosts_wizard_register_failed_rejected">Máy chơi game đã từ chối yêu cầu này. Hãy ghép nối bằng mã lấy từ máy chơi game.</string>
+    <string name="hosts_wizard_register_failed_not_primary">Máy chơi game này không phải máy chính của tài khoản bạn, nên không thiết lập được nếu không có mã ghép nối. Hãy ghép nối bằng mã lấy từ máy chơi game.</string>
+    <string name="hosts_wizard_register_failed_timeout">Thiết lập không cần mã ghép nối mất quá nhiều thời gian. Hãy ghép nối bằng mã lấy từ máy chơi game.</string>
+    <string name="hosts_wizard_register_needs_address">Máy chơi game này chỉ được tìm thấy qua tài khoản của bạn, nên không có địa chỉ để ghép nối bằng mã. Hãy đặt điện thoại vào cùng mạng với máy chơi game rồi quét lại.</string>
+    <string name="hosts_wizard_register_failed_unknown">Thiết lập không cần mã ghép nối không thành công. Hãy ghép nối bằng mã lấy từ máy chơi game.</string>
+    <string name="hosts_wizard_register_pin_manual">Thiết lập không cần mã ghép nối chỉ dùng được với máy chọn từ danh sách. Nếu bạn nhập địa chỉ, hãy ghép nối bằng mã lấy từ máy chơi game.</string>
+    <string name="hosts_wizard_register_pin_not_signed_in">Tài khoản này được thêm mà không đăng nhập, nên không thể thiết lập không cần mã ghép nối. Hãy ghép nối bằng mã lấy từ máy chơi game, hoặc đăng nhập tài khoản để lần sau bỏ qua bước nhập mã.</string>
+    <string name="hosts_wizard_register_pin_gen4">Máy chơi game thế hệ 4 chỉ thiết lập được bằng mã lấy từ máy chơi game.</string>
+    <string name="hosts_wizard_register_pin_ambiguous">Tài khoản của bạn có nhiều máy chơi game trùng tên này, nên không khớp được máy này. Hãy quay lại và chọn máy có ghi “Thiết lập không cần mã ghép nối”, hoặc ghép nối bằng mã lấy từ máy chơi game.</string>
+    <string name="hosts_wizard_register_pin_not_on_account">Không tìm thấy máy chơi game này trong tài khoản PlayStation Network của bạn, nên không thiết lập được nếu không có mã ghép nối. Hãy kiểm tra máy đã đăng nhập cùng tài khoản chưa, hoặc ghép nối bằng mã lấy từ máy chơi game.</string>
+    <string name="hosts_wizard_register_pin_remote_off">Máy chơi game này chưa bật Remote Play, nên không thiết lập được nếu không có mã ghép nối. Hãy bật trong Cài đặt → Hệ thống → Remote Play, hoặc ghép nối bằng mã lấy từ máy chơi game.</string>
+
+    <!-- 步 5 精簡體檢 -->
+    <string name="hosts_wizard_check_title">Kiểm tra nhanh</string>
+    <string name="hosts_wizard_check_all_good">Mọi thứ đều ổn</string>
+    <string name="hosts_wizard_check_issue_one">1 vấn đề</string>
+    <string name="hosts_wizard_check_issues">%1$d vấn đề</string>
+    <string name="hosts_wizard_check_network_title">Mạng nội bộ</string>
+    <string name="hosts_wizard_check_network_pass">Điện thoại đang dùng Wi‑Fi hoặc mạng có dây.</string>
+    <string name="hosts_wizard_check_network_fail">Điện thoại không ở trong mạng nội bộ.</string>
+    <string name="hosts_wizard_check_network_fix">Hãy kết nối điện thoại vào cùng mạng Wi‑Fi với máy chơi game. Dữ liệu di động không tới được một máy chơi game đang ở nhà.</string>
+    <string name="hosts_wizard_check_vpn_title">VPN và ứng dụng lọc</string>
+    <string name="hosts_wizard_check_vpn_pass">Không có gì đang chặn lưu lượng nội bộ.</string>
+    <string name="hosts_wizard_check_vpn_fail">Một ứng dụng VPN hoặc lọc lưu lượng đang bật, và máy chơi game không phản hồi.</string>
+    <string name="hosts_wizard_check_vpn_fix">Nếu đang ở nhà, hãy tắt các ứng dụng VPN, DNS riêng tư hoặc chặn quảng cáo, rồi mở lại phần kiểm tra này. Nếu dùng VPN về mạng nhà, hãy đảm bảo VPN có định tuyến tới mạng nhà bạn.</string>
+    <string name="hosts_wizard_check_vpn_tunnel">VPN đang bật, nhưng máy chơi game vẫn phản hồi qua nó.</string>
+    <string name="hosts_wizard_check_console_title">Máy chơi game</string>
+    <string name="hosts_wizard_check_console_pass">Máy chơi game đã phản hồi trên mạng này.</string>
+    <string name="hosts_wizard_check_console_standby">Máy chơi game đang ở chế độ nghỉ.</string>
+    <string name="hosts_wizard_check_console_standby_fix">Hãy chạm “Đánh thức máy chơi game”, hoặc bấm nút nguồn trên máy.</string>
+    <string name="hosts_wizard_check_console_pending">Chưa thấy máy chơi game trên mạng này.</string>
+    <string name="hosts_wizard_check_console_pending_fix">Hãy bật máy chơi game và giữ nó ở cùng mạng với điện thoại.</string>
+    <string name="hosts_wizard_check_pairing_title">Ghép nối</string>
+    <string name="hosts_wizard_check_pairing_pass">Điện thoại này đã ghép nối với máy chơi game.</string>
+    <string name="hosts_wizard_check_pairing_fail">Điện thoại này chưa được ghép nối.</string>
+    <string name="hosts_wizard_check_pairing_fix">Hãy quay lại bước ghép nối và nhập mã mới lấy từ máy chơi game.</string>
+    <string name="hosts_wizard_check_via_psn">Đã thiết lập xong mà không cần mã ghép nối.</string>
+    <string name="hosts_wizard_check_via_pin">Đã thiết lập xong bằng mã ghép nối lấy từ máy chơi game.</string>
+    <string name="hosts_wizard_check_controller">Dùng tay cầm</string>
+    <string name="hosts_wizard_check_stream">Bắt đầu stream</string>
+    <string name="hosts_wizard_check_home">Trang chủ</string>
+</resources>

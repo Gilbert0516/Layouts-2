@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  語音指令關鍵詞（docs/23/06 §3.8）。每條指令一個 string-array，名稱是 voice_cmd_<VoiceCommandId.id>，
+  名稱與順序固定（map、pause、screenshot、share、home、touchpad、mic、describe），各語系同一套。
+  比對前會轉小寫、去掉標點與空白，所以這裡的大小寫與空格不影響；寫當地人真的會說的短句。
+-->
+<resources>
+    <string-array name="voice_cmd_map">
+        <item>open the map</item>
+        <item>open map</item>
+        <item>show the map</item>
+        <item>show map</item>
+        <item>map</item>
+    </string-array>
+    <string-array name="voice_cmd_pause">
+        <item>pause</item>
+        <item>pause the game</item>
+        <item>pause game</item>
+        <item>game menu</item>
+    </string-array>
+    <string-array name="voice_cmd_screenshot">
+        <item>screenshot</item>
+        <item>take a screenshot</item>
+        <item>capture the screen</item>
+        <item>save this screen</item>
+    </string-array>
+    <string-array name="voice_cmd_share">
+        <item>share</item>
+        <item>share this</item>
+        <item>create button</item>
+        <item>open the create menu</item>
+    </string-array>
+    <string-array name="voice_cmd_home">
+        <item>go home</item>
+        <item>home</item>
+        <item>home screen</item>
+        <item>go to home screen</item>
+        <item>ps button</item>
+        <item>playstation button</item>
+    </string-array>
+    <string-array name="voice_cmd_touchpad">
+        <item>touchpad</item>
+        <item>press the touchpad</item>
+        <item>tap the touchpad</item>
+        <item>click the touchpad</item>
+    </string-array>
+    <string-array name="voice_cmd_mic">
+        <item>mute</item>
+        <item>unmute</item>
+        <item>mute mic</item>
+        <item>unmute mic</item>
+        <item>toggle mic</item>
+        <item>microphone</item>
+    </string-array>
+    <string-array name="voice_cmd_describe">
+        <item>describe the screen</item>
+        <item>read the screen</item>
+        <item>what\'s on the screen</item>
+        <item>read it to me</item>
+        <item>describe</item>
+    </string-array>
+</resources>

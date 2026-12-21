@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- 探索、配對、串流 -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!--
+      廣告相關權限一律移除（12 §2 B5）：這三條是 firebase-analytics 依賴鏈自動合併進來的，
+      本 app 沒有廣告也不做歸因，留著只會讓 Play 的資料安全性表單被迫申報「廣告 ID」。
+      移除後 Analytics 只剩不含廣告 ID 的事件，與隱私頁、Data safety 的口徑一致。
+    -->
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID" tools:node="remove" />
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID" tools:node="remove" />
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION" tools:node="remove" />
+    <!-- 主機 rumble 事件轉為手機震動 -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <!--
+      熄屏與背景直播（docs/28 §7.8、L9）的前景服務**刻意還沒宣告**：targetSdk 34 起只要 manifest 帶了
+      前景服務類型，送審就得附 Play 的前景服務宣告與示範影片，跟遠端開關開不開無關。程式碼都在
+      （app 的 live/LiveBackgroundService 等），協調器查不到服務宣告就當作功能不存在。
+      要開放時照 docs/28 §15.5 把權限與 <service> 兩段加回來。
+    -->
+
+    <!--
+      Android TV（docs/11 D1、批次 6）：同一個 AAB 也要上 TV，所以任何被權限或 API 隱含為必需、
+      而 TV 盒可能沒有的硬體，一律宣告非必需。漏一個 Play 就會把整批 TV 裝置過濾掉，
+      而且不會有任何錯誤提示。麥克風是 core-media 的 RECORD_AUDIO 隱含的；
+      Wi‑Fi 與藍牙是 core-net／core-session 的網路與藍牙權限隱含的（很多 TV 盒只接有線網路）。
+    -->
+    <uses-feature android:name="android.software.leanback" android:required="false" />
+    <uses-feature android:name="android.hardware.touchscreen" android:required="false" />
+    <uses-feature android:name="android.hardware.faketouch" android:required="false" />
+    <uses-feature android:name="android.hardware.microphone" android:required="false" />
+    <uses-feature android:name="android.hardware.usb.host" android:required="false" />
+    <uses-feature android:name="android.hardware.bluetooth" android:required="false" />
+
+    <!--
+      導流問卷（21 §2）要查同開發者的兩個 app 裝了沒：Android 11+ 不在這裡宣告，
+      getPackageInfo 一律拋 NameNotFound，已裝的人還會被推、按鈕永遠是「取得」。
+      只列這兩個包名，不用 QUERY_ALL_PACKAGES（Data safety 口徑不變）。
+    -->
+    <queries>
+        <package android:name="com.dylan.gamepad.pro" />
+        <package android:name="com.dylan.dalle3.plus" />
+    </queries>
+    <uses-feature android:name="android.hardware.wifi" android:required="false" />
+    <uses-feature android:name="android.hardware.sensor.accelerometer" android:required="false" />
+    <uses-feature android:name="android.hardware.sensor.gyroscope" android:required="false" />
+
+    <application
+        android:name=".RemotePadApplication"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:banner="@drawable/tv_banner"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.RemotePad"
+        tools:targetApi="s">
+
+        <!-- 單一 Activity；控制器與串流頁以 requestedOrientation 切橫向、ImmersiveMode 隱藏系統列 -->
+        <activity
+            android:name=".MainActivity"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|uiMode"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:launchMode="singleTop"
+            android:supportsPictureInPicture="true"
+            android:theme="@style/Theme.RemotePad.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+                <!-- TV 桌面只列出帶這個 category 的入口；同一個 Activity 依 FEATURE_LEANBACK 切導航圖 -->
+                <category android:name="android.intent.category.LEANBACK_LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!--
+          桌面小工具「主機捷徑」（01 §4.6）。receiver 由桌面呼叫所以必須 exported；
+          設定頁由桌面在放置時帶 APPWIDGET_CONFIGURE 叫起，獨立 task、不進最近使用，
+          選完就結束，不會把 app 本身的返回堆疊弄亂。
+        -->
+        <receiver
+            android:name=".widget.HostWidgetReceiver"
+            android:exported="true"
+            android:label="@string/widget_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/host_widget_info" />
+        </receiver>
+
+        <activity
+            android:name=".widget.HostWidgetConfigActivity"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:taskAffinity=""
+            android:theme="@style/Theme.RemotePad">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" />
+            </intent-filter>
+        </activity>
+
+        <!--
+          串流截圖的分享通道（01 §4.3「可截圖附進反饋郵件」）。
+          只暴露 cacheDir/shots：ACTION_SENDTO（mailto）不能帶附件，所以截圖走 ACTION_SEND，
+          使用者選 Gmail 就能直接把圖附上。
+        -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+    </application>
+</manifest>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Android TV 桌面橫幅（320×180dp，docs/11 批次 6）。沿用圖示方案 A1 的配色與手柄剪影，
+  右側是以線段畫出的 RELAYPAD 字樣：vector 不能放文字，用字型轉 path 又得多帶一份字型授權，
+  所以直接用幾何筆畫。只有自家品牌名，不含任何主機廠商的商標字樣（04 §5.6）。
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+
+    <!-- 底：與圖示背景同一組深藍漸層，改為左上往右下 -->
+    <path android:pathData="M0,0h320v180h-320z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="0"
+                android:startY="0"
+                android:endX="320"
+                android:endY="180">
+                <item android:offset="0" android:color="#FF0D2440" />
+                <item android:offset="1" android:color="#FF07090D" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:strokeColor="#FF13243A"
+        android:strokeWidth="1"
+        android:pathData="M0,30H320M0,60H320M0,90H320M0,120H320M0,150H320M40,0V180M80,0V180M120,0V180M160,0V180M200,0V180M240,0V180M280,0V180" />
+
+    <!-- 圖示前景放大 1.5 倍，中心對齊 (80,90) -->
+    <group
+        android:scaleX="1.5"
+        android:scaleY="1.5"
+        android:translateX="-1"
+        android:translateY="7.5">
+        <path
+            android:strokeColor="#FF3D9BFF"
+            android:strokeWidth="3.2"
+            android:strokeLineCap="round"
+            android:pathData="M43.7,45.7A16,16 0 0 1 64.3,45.7" />
+        <path
+            android:strokeColor="#FF3D9BFF"
+            android:strokeWidth="3.2"
+            android:strokeLineCap="round"
+            android:strokeAlpha="0.72"
+            android:pathData="M39.9,41.1A22,22 0 0 1 68.1,41.1" />
+        <path
+            android:strokeColor="#FF3D9BFF"
+            android:strokeWidth="3.2"
+            android:strokeLineCap="round"
+            android:strokeAlpha="0.45"
+            android:pathData="M36,36.6A28,28 0 0 1 72,36.6" />
+        <path
+            android:fillColor="#FFE8F4F8"
+            android:fillType="evenOdd"
+            android:pathData="M40,52h28a6,6 0 0 1 6,6v2l4,10a5,5 0 0 1 -9,3l-4,-6h-22l-4,6a5,5 0 0 1 -9,-3l4,-10v-2a6,6 0 0 1 6,-6z M41.7,56h2.6v2.7h2.7v2.6h-2.7v2.7h-2.6v-2.7h-2.7v-2.6h2.7z M65,56.2m-1.7,0a1.7,1.7 0 1 1 3.4,0a1.7,1.7 0 1 1 -3.4,0z M65,63.8m-1.7,0a1.7,1.7 0 1 1 3.4,0a1.7,1.7 0 1 1 -3.4,0z M61.2,60m-1.7,0a1.7,1.7 0 1 1 3.4,0a1.7,1.7 0 1 1 -3.4,0z M68.8,60m-1.7,0a1.7,1.7 0 1 1 3.4,0a1.7,1.7 0 1 1 -3.4,0z" />
+    </group>
+
+    <!-- RELAYPAD：字寬 14、字距 6、字高 26（y 77 到 103） -->
+    <path
+        android:strokeColor="#FFE8F4F8"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M138,103V77h8a6.5,6.5 0 0 1 0,13h-8M146,90l6,13 M172,77h-14v26h14M158,90h11 M178,77v26h13 M198,103l7,-26l7,26M200.5,94h9 M218,77l7,13l7,-13M225,90v13 M238,103V77h8a6.5,6.5 0 0 1 0,13h-8 M258,103l7,-26l7,26M260.5,94h9 M278,77v26h5a9,13 0 0 0 0,-26h-5z" />
+    <!-- 字樣下方一道主色短線，呼應圖示的中繼波 -->
+    <path
+        android:strokeColor="#FF3D9BFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M138,114h40" />
+</vector>

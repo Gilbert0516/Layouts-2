@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Trzy ścieżki do Account ID -->
+    <string name="hosts_account_existing">Zapisane konta</string>
+    <string name="hosts_account_in_use">W użyciu</string>
+    <string name="hosts_account_masked">%1$s••••••••</string>
+    <string name="hosts_account_paths">Pobierz Account ID</string>
+    <string name="hosts_account_recommended">Zalecane</string>
+    <string name="hosts_account_path_embedded_title">Zaloguj się w aplikacji</string>
+    <string name="hosts_account_path_embedded_desc">Zaloguj się hasłem na oficjalnej stronie, bez wychodzenia z aplikacji. Klucze dostępu tu nie działają — do nich wybierz przeglądarkę.</string>
+    <string name="hosts_account_path_browser_title">Zaloguj się w przeglądarce</string>
+    <string name="hosts_account_path_browser_desc">Otwiera przeglądarkę, więc klucze dostępu i menedżery haseł działają. Adres zostanie pobrany automatycznie po powrocie.</string>
+    <string name="hosts_account_path_online_id_title">Użyj Online ID</string>
+    <string name="hosts_account_path_online_id_desc">Bez logowania. Tylko parowanie lokalne; połączenie zdalne wymaga późniejszego zalogowania.</string>
+    <string name="hosts_account_login_notice">Strona logowania należy do producenta konsoli. Ta aplikacja nie ma serwera i nigdy nie widzi Twojego hasła.</string>
+    <string name="hosts_account_try_other_path">Spróbuj innego sposobu poniżej.</string>
+    <string name="hosts_account_reopen_login">Otwórz stronę logowania ponownie</string>
+    <string name="hosts_account_relogin_notice">Logowanie tego konta wygasło. Zaloguj się ponownie, aby dalej z niego korzystać.</string>
+    <string name="hosts_account_back_to_paths">Wybierz inny sposób</string>
+    <string name="hosts_account_browser_steps">1. Dotknij przycisku poniżej, aby otworzyć stronę logowania.\n2. Zaloguj się. Przeglądarka trafi potem na pustą stronę — tak ma być.\n3. Skopiuj cały adres z paska adresu.\n4. Wróć tutaj. Adres zostanie pobrany automatycznie.</string>
+    <string name="hosts_account_redirect_label">Adres wygląda tak</string>
+    <string name="hosts_account_redirect_hint">Skopiuj go w całości, razem z częścią po code=. Ta strona nic nie wyświetla, więc pasek adresu to jedyne miejsce, z którego można go wziąć.</string>
+    <string name="hosts_account_paste_manual">Jeśli nie został pobrany, wklej go tutaj</string>
+    <string name="hosts_account_open_browser">Otwórz stronę logowania</string>
+    <string name="hosts_account_paste_label">Adres przekierowania</string>
+    <string name="hosts_account_paste_hint">https://…/redirect?code=…</string>
+    <string name="hosts_account_paste_from_clipboard">Wklej ze schowka</string>
+    <string name="hosts_account_online_id_steps">Wpisz Online ID wyświetlone na konsoli. Zostanie sprawdzone przez publiczną usługę.</string>
+    <string name="hosts_account_online_id_label">Online ID</string>
+    <string name="hosts_account_lookup">Sprawdź</string>
+    <string name="hosts_account_online_id_limit">Online ID działa tylko przy lokalnym parowaniu na konsolach 4. generacji poniżej 8.0.</string>
+    <string name="hosts_account_error_no_code">Ten adres nie zawiera kodu logowania. Skopiuj pełny adres przekierowania.</string>
+    <string name="hosts_account_error_login_page">Nie udało się wczytać strony logowania.</string>
+    <string name="hosts_account_error_network">Brak sieci. Sprawdź połączenie i spróbuj ponownie.</string>
+    <string name="hosts_account_error_service">Usługa kont odpowiedziała inaczej, niż oczekiwano.</string>
+    <string name="hosts_account_error_expired">Ten kod logowania wygasł. Otwórz ponownie stronę logowania, aby uzyskać nowy.</string>
+    <string name="hosts_account_error_not_found">Nie znaleziono konta z takim Online ID.</string>
+    <string name="hosts_account_error_online_id_service">Wyszukiwanie Online ID w tej chwili nie odpowiada. Zamiast tego zaloguj się w PlayStation Network.</string>
+    <string name="hosts_account_error_account_id_format">To nie jest prawidłowe Account ID. Ma 12 znaków i zwykle kończy się na =.</string>
+    <string name="hosts_account_group_sign_in_title">Zaloguj się w PlayStation Network</string>
+    <string name="hosts_account_group_sign_in_desc">Pobiera Twoje Account ID i utrzymuje zalogowanie, dzięki czemu połączysz się też spoza sieci domowej.</string>
+    <string name="hosts_account_group_local_title">Tylko konfiguracja lokalna</string>
+    <string name="hosts_account_group_local_desc">Bez logowania. Wystarczy do parowania we własnej sieci; połączenie z zewnątrz wymaga późniejszego zalogowania.</string>
+    <string name="hosts_account_advanced_show">Zaawansowane</string>
+    <string name="hosts_account_advanced_hide">Ukryj zaawansowane</string>
+    <string name="hosts_account_path_account_id_title">Wpisz Account ID</string>
+    <string name="hosts_account_path_account_id_desc">Przepisz 12-znakowy identyfikator z urządzenia, na którym masz już zalogowane konto. Nic nigdzie nie jest wysyłane.</string>
+    <string name="hosts_account_account_id_steps">Otwórz tę aplikację na urządzeniu z zalogowanym kontem, skopiuj Account ID z listy kont i wpisz je tutaj.</string>
+    <string name="hosts_account_account_id_label">Account ID</string>
+    <string name="hosts_account_account_id_hint">12 znaków, zwykle kończy się na =</string>
+    <string name="hosts_account_account_id_use">Użyj tego ID</string>
+    <!-- Account ID 欄打進 Online ID 或 email 時的即時提示（docs/38 B1） -->
+    <string name="hosts_account_account_id_looks_online_id">To wygląda na Online ID, czyli Twoją nazwę w PlayStation. Account ID to inny, 12-znakowy kod. Jeśli go nie masz, zamiast tego zaloguj się.</string>
+    <string name="hosts_account_account_id_looks_email">To wygląda na adres e-mail. Zamiast tego zaloguj się w PlayStation Network.</string>
+    <string name="hosts_account_account_id_sign_in_instead">Zamiast tego zaloguj się</string>
+    <!-- 帳號步選擇器底下的出口：回首頁並打開「沒有主機」面板（docs/38 B2） -->
+    <string name="hosts_account_no_account_exit">Nie mam konta PlayStation ani konsoli</string>
+    <string name="hosts_account_web_error_http">Strona logowania zwróciła błąd (HTTP %1$d).</string>
+    <string name="hosts_account_web_error_ssl">Strona logowania ma certyfikat bezpieczeństwa, któremu to urządzenie nie ufa, więc nie została otwarta.</string>
+    <string name="hosts_account_web_error_blank">Strona logowania wczytała się, ale pozostała pusta. Niektóre sieci i urządzenia ją tu blokują.</string>
+    <string name="hosts_account_web_error_network">Nie udało się połączyć ze stroną logowania. Sprawdź połączenie.</string>
+    <string name="hosts_account_web_error_renderer">Strona logowania przestała odpowiadać i musiała zostać wczytana ponownie.</string>
+    <string name="hosts_account_web_retry">Spróbuj ponownie</string>
+    <string name="hosts_account_web_use_browser">Użyj zamiast tego przeglądarki</string>
+    <string name="hosts_accounts_relogin">Zaloguj się ponownie</string>
+
+    <!-- Wyszukiwanie, wybudzanie, parowanie -->
+    <string name="hosts_discovery_failed">Skanowanie nie powiodło się. Sprawdź, czy Wi‑Fi jest włączone.</string>
+    <string name="hosts_wake_sent">Wysłano wybudzenie. Daj konsoli kilka sekund.</string>
+    <string name="hosts_wake_failed">Nie udało się wysłać pakietu wybudzającego.</string>
+    <string name="hosts_pair_error_account">Dodaj konto przed parowaniem.</string>
+    <string name="hosts_pair_error_failed">Parowanie nie powiodło się. Sprawdź kod parowania i spróbuj ponownie.</string>
+</resources>

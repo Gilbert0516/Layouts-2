@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="pro_title">Desbloquear o Pro</string>
+    <string name="pro_subtitle">Uma compra só, tudo desbloqueado para sempre. Sem assinatura, sem anúncios.</string>
+    <string name="pro_close">Fechar</string>
+
+    <string name="pro_column_free">Grátis</string>
+    <string name="pro_row_controller">Modo controle, completo</string>
+    <string name="pro_row_stream_local">Transmissão local em 720p / 30 fps</string>
+    <string name="pro_row_doctor">Diagnóstico de conexão</string>
+    <string name="pro_row_hosts">Vários consoles e contas</string>
+    <string name="pro_row_resolution">1080p e 60 fps</string>
+    <string name="pro_row_bitrate">Bitrate manual</string>
+    <string name="pro_row_hevc">HEVC e HDR</string>
+    <string name="pro_row_enhance">Nitidez FSR e sobreposição de desempenho</string>
+    <string name="pro_row_remote">Jogar de fora da sua rede doméstica</string>
+    <string name="pro_row_tv">Android TV</string>
+    <string name="pro_row_pip">Picture-in-picture</string>
+    <string name="pro_row_external_display">O jogo na TV, o controle no celular</string>
+    <string name="pro_row_haptics">Vibração por USB e gatilhos adaptáveis</string>
+    <string name="pro_row_soon">Chega em uma atualização futura</string>
+    <string name="pro_section_roadmap">Chega em uma atualização futura (comprar agora não libera antes)</string>
+
+    <string name="pro_discount_label">Preço de lançamento</string>
+    <string name="pro_discount_countdown">Termina em %1$s</string>
+    <string name="pro_countdown_days">%1$dd %2$02d:%3$02d</string>
+    <string name="pro_price_original_label">Preço normal</string>
+
+    <string name="pro_buy_now">Desbloquear agora</string>
+    <string name="pro_one_time_note">Pagamento único. É seu em todos os aparelhos com a mesma conta do Google.</string>
+    <string name="pro_restore">Restaurar compra</string>
+    <string name="pro_privacy_policy">Privacidade</string>
+    <string name="pro_pending_note">Seu pagamento ainda está pendente na Google Play. O Pro é desbloqueado sozinho assim que ele for aprovado, então não precisa comprar de novo.</string>
+    <string name="pro_refund_note">Reembolsos: peça o reembolso à Google Play em até 48 horas depois da compra. Depois disso, mande um e-mail para nós em até 7 dias a partir da compra e devolvemos o valor, sem perguntas.</string>
+
+    <string name="pro_unlocked_title">Pro desbloqueado</string>
+    <string name="pro_unlocked_desc">Todos os recursos Pro estão disponíveis neste aparelho.</string>
+
+    <string name="pro_purchase_success">Compra concluída, Pro desbloqueado.</string>
+    <string name="pro_purchase_failed">A compra falhou, tente de novo mais tarde.</string>
+    <string name="pro_purchase_canceled">Compra cancelada.</string>
+    <string name="pro_restore_success">Compra restaurada, Pro desbloqueado.</string>
+    <string name="pro_restore_none">Nenhuma compra encontrada na conta do Google conectada à Google Play.</string>
+    <string name="pro_price_not_ready">Conectando à Google Play, tente de novo em instantes.</string>
+    <string name="pro_purchase_pending">Pagamento pendente. O Pro é desbloqueado automaticamente assim que a Google Play confirmar.</string>
+    <string name="pro_restore_error">Não foi possível falar com a Google Play. Confira a conexão e se você está conectado à Google Play, depois tente de novo.</string>
+    <string name="pro_restore_pending">Sua compra ainda está com o pagamento pendente na Google Play. O Pro é desbloqueado assim que o pagamento for aprovado.</string>
+
+</resources>

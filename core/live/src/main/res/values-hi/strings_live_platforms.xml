@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        平台目錄的資格門檻與「去哪裡拿金鑰」的教程步驟（docs/28 §4.6、§6.3）。
+        key 名稱必須和 assets/live_platforms.json 的 requirementKey／guideStepKeys 一致（PlatformCatalogResourcesTest 會檢查）。
+        寫給沒用過推流軟體的人看：講在哪個選單拿到伺服器位址與串流金鑰。各平台改版快，選單名稱寫穩定的說法；
+        中日韓平台的介面只有當地語言，括號裡留原文選單名，翻譯時保留括號內原文不要譯。
+        2026-11-16 核實。
+    -->
+
+    <!-- Twitch -->
+    <string name="live_platform_req_twitch">Twitch आपकी स्ट्रीम की तभी दिखाता है जब आप टू-फ़ैक्टर ऑथेंटिकेशन चालू करते हैं।</string>
+    <string name="live_platform_guide_twitch_1">ब्राउज़र में twitch.tv खोलें और साइन इन करें। Twitch ऐप की नहीं दिखाता, इसलिए फ़ोन पर ब्राउज़र को डेस्कटॉप साइट पर कर दें।</string>
+    <string name="live_platform_guide_twitch_2">अपनी प्रोफ़ाइल फ़ोटो पर टैप करें, फिर Creator Dashboard पर।</string>
+    <string name="live_platform_guide_twitch_3">साइड मेन्यू में Settings खोलें, फिर Stream।</string>
+    <string name="live_platform_guide_twitch_4">Primary Stream key कॉपी करके यहाँ पेस्ट करें। सर्वर पहले से भरा है।</string>
+    <string name="live_platform_guide_twitch_5">की किसी से शेयर न करें। अगर लीक हो जाए, तो उसी पेज पर Reset दबाएँ और नई की पेस्ट करें।</string>
+
+    <!-- YouTube -->
+    <string name="live_platform_req_youtube">आपका चैनल फ़ोन नंबर से वेरिफ़ाई होना चाहिए। पहली बार लाइव स्ट्रीमिंग चालू करने में 24 घंटे तक लग सकते हैं।</string>
+    <string name="live_platform_guide_youtube_1">ब्राउज़र में studio.youtube.com खोलें और अपने चैनल में साइन इन करें।</string>
+    <string name="live_platform_guide_youtube_2">सबसे ऊपर Create पर टैप करें, फिर Go live पर।</string>
+    <string name="live_platform_guide_youtube_3">अगर YouTube पूछे कि आप कैसे लाइव जाना चाहते हैं, तो स्ट्रीमिंग सॉफ़्टवेयर (Stream) चुनें।</string>
+    <string name="live_platform_guide_youtube_4">Stream key कॉपी करके यहाँ पेस्ट करें। सर्वर पहले से भरा है।</string>
+
+    <!-- Kick -->
+    <string name="live_platform_guide_kick_1">ब्राउज़र में dashboard.kick.com/stream खोलें और साइन इन करें।</string>
+    <string name="live_platform_guide_kick_2">Channel मेन्यू खोलें और Stream URL and Key चुनें।</string>
+    <string name="live_platform_guide_kick_3">Stream Key कॉपी करके यहाँ पेस्ट करें। सर्वर पहले से भरा है। अगर Kick कोई दूसरा Stream URL दिखाए, तो उसे भी पेस्ट करें।</string>
+    <string name="live_platform_guide_kick_4">लाइव जाने से पहले Kick पर टाइटल और कैटेगरी सेट करें, वरना स्ट्रीम शायद शुरू न हो।</string>
+
+    <!-- TikTok -->
+    <string name="live_platform_req_tiktok">TikTok सिर्फ़ कुछ अकाउंट को स्ट्रीम की देता है। आपकी उम्र 18 या उससे ज़्यादा होनी चाहिए और आम तौर पर कम से कम 1,000 फ़ॉलोअर चाहिए, फिर भी इसकी गारंटी नहीं है।</string>
+    <string name="live_platform_guide_tiktok_1">कंप्यूटर पर livecenter.tiktok.com/producer खोलें और साइन इन करें।</string>
+    <string name="live_platform_guide_tiktok_2">Go LIVE पर क्लिक करें, टाइटल डालें और कैटेगरी चुनें।</string>
+    <string name="live_platform_guide_tiktok_3">इसे सेव करें। Server URL और Stream Key स्ट्रीम सेटिंग्स में दिखेंगे।</string>
+    <string name="live_platform_guide_tiktok_4">दोनों यहाँ कॉपी करें। TikTok आम तौर पर हर लाइव के लिए नई की देता है, इसलिए हर बार जाँच लें।</string>
+
+    <!-- Facebook -->
+    <string name="live_platform_req_facebook">आपकी प्रोफ़ाइल या पेज कम से कम 60 दिन पुराना होना चाहिए और उसके कम से कम 100 फ़ॉलोअर होने चाहिए।</string>
+    <string name="live_platform_guide_facebook_1">कंप्यूटर पर facebook.com/live/create खोलें और साइन इन करें।</string>
+    <string name="live_platform_guide_facebook_2">लाइव जाने के तरीके के तौर पर स्ट्रीमिंग सॉफ़्टवेयर (Streaming software) चुनें।</string>
+    <string name="live_platform_guide_facebook_3">चाहें तो: एडवांस्ड सेटिंग्स में persistent stream key चालू करें, ताकि हर बार नई की न लेनी पड़े।</string>
+    <string name="live_platform_guide_facebook_4">Stream key कॉपी करके यहाँ पेस्ट करें। सर्वर पहले से भरा है। अगर Facebook कोई दूसरा Stream URL दिखाए, तो उसे भी पेस्ट करें।</string>
+    <string name="live_platform_guide_facebook_5">Facebook पर प्रीव्यू दिखते ही वहाँ भी Go live दबाएँ।</string>
+
+    <!-- Instagram -->
+    <string name="live_platform_req_instagram">आपका अकाउंट पब्लिक होना चाहिए और उसके कम से कम 1,000 फ़ॉलोअर होने चाहिए।</string>
+    <string name="live_platform_guide_instagram_1">कंप्यूटर पर instagram.com में साइन इन करें। स्ट्रीम की सिर्फ़ वेबसाइट पर मिलती है, ऐप में नहीं।</string>
+    <string name="live_platform_guide_instagram_2">Create (+) पर क्लिक करें, फिर Live पर।</string>
+    <string name="live_platform_guide_instagram_3">टाइटल डालें और चुनें कि कौन देख सकता है। टेस्ट करते समय Practice इसे प्राइवेट रखता है।</string>
+    <string name="live_platform_guide_instagram_4">Stream URL और Stream key यहाँ कॉपी करें। की हर बार बदलती है।</string>
+    <string name="live_platform_guide_instagram_5">पहले यहाँ शुरू करें, फिर Instagram पर Go live दबाएँ। ख़त्म करने के लिए, यहाँ रोकने से पहले Instagram पर End live video दबाएँ।</string>
+
+    <!-- X -->
+    <string name="live_platform_req_x">किसी दूसरे ऐप से X पर स्ट्रीम करने के लिए X Premium चाहिए। प्रोटेक्टेड (प्राइवेट) अकाउंट लाइव नहीं जा सकते।</string>
+    <string name="live_platform_guide_x_1">कंप्यूटर पर x.com/i/live-studio खोलें और साइन इन करें।</string>
+    <string name="live_platform_guide_x_2">लाइव सेक्शन में जाएँ और नया livestream source बनाएँ। RTMP चुनें।</string>
+    <string name="live_platform_guide_x_3">RTMP URL को यहाँ सर्वर वाले बॉक्स में और stream key को की वाले बॉक्स में कॉपी करें।</string>
+    <string name="live_platform_guide_x_4">पहले यहाँ शुरू करें, फिर X पर उसी पेज से लाइव जाएँ।</string>
+
+    <!-- Rumble -->
+    <string name="live_platform_guide_rumble_1">ब्राउज़र में rumble.com/live खोलें और साइन इन करें।</string>
+    <string name="live_platform_guide_rumble_2">सबसे ऊपर कैमरा आइकन पर टैप करें, फिर Go Live पर।</string>
+    <string name="live_platform_guide_rumble_3">स्ट्रीम की जानकारी भरें और सबमिट करें।</string>
+    <string name="live_platform_guide_rumble_4">streamer configuration खोलें और Stream URL और Stream key यहाँ कॉपी करें।</string>
+    <string name="live_platform_guide_rumble_5">अगर हर बार नई की नहीं चाहिए, तो rumble.com/account/static-stream-key पर एक static stream key बनाएँ और आगे से वही इस्तेमाल करें।</string>
+
+    <!-- Telegram -->
+    <string name="live_platform_guide_telegram_1">Telegram में अपना चैनल या ग्रुप खोलें। आपका ओनर या एडमिन होना ज़रूरी है।</string>
+    <string name="live_platform_guide_telegram_2">सबसे ऊपर चैनल के नाम पर टैप करें, फिर Live Stream पर। ग्रुप में इसे Video Chat कहते हैं।</string>
+    <string name="live_platform_guide_telegram_3">Stream With… चुनें, फिर Server URL और Stream Key यहाँ कॉपी करें।</string>
+    <string name="live_platform_guide_telegram_4">पहले यहाँ शुरू करें, फिर Telegram में Start Streaming पर टैप करें।</string>
+
+    <!-- Bilibili -->
+    <string name="live_platform_req_bilibili">Bilibili दूसरे ऐप से लाइव जाने की अनुमति सिर्फ़ उन अकाउंट को देता है जिनके कम से कम 5,000 फ़ॉलोअर हों और असली नाम से वेरिफ़िकेशन हो। मेनलैंड चीन के बाहर बने अकाउंट को पहले Bilibili से लाइव स्ट्रीमिंग की अनुमति माँगनी होगी।</string>
+    <string name="live_platform_guide_bilibili_1">कंप्यूटर पर link.bilibili.com में साइन इन करके Live Center (直播中心) खोलें।</string>
+    <string name="live_platform_guide_bilibili_2">My Live Room (我的直播间) में जाएँ, फिर Live Settings (开播设置)।</string>
+    <string name="live_platform_guide_bilibili_3">कैटेगरी चुनें (कंसोल गेम 单机游戏 › 主机游戏 में मिलेंगे) और Start Live (开始直播) दबाएँ। Bilibili पर कुछ गेम की स्ट्रीमिंग पर रोक है, इसलिए लाइव जाने से पहले लिस्ट देख लें।</string>
+    <string name="live_platform_guide_bilibili_4">सर्वर पहले से भरा है। स्ट्रीम की (串流密钥) कॉपी करके यहाँ पेस्ट करें। अगर दिखाया गया सर्वर पता (服务器地址) अलग हो, तो उसे भी पेस्ट करें। हर बार शुरू करने पर की बदलती है।</string>
+    <string name="live_platform_guide_bilibili_5">यहाँ रोकने से आपका लाइव रूम बंद नहीं होता। उसे Bilibili पर भी ख़त्म करें।</string>
+
+    <!-- 虎牙 -->
+    <string name="live_platform_req_huya">पहले आपको Huya का स्ट्रीमर वेरिफ़िकेशन पास करना होगा।</string>
+    <string name="live_platform_guide_huya_1">ब्राउज़र में i.huya.com पर साइन इन करें।</string>
+    <string name="live_platform_guide_huya_2">I\'m a streamer (我是主播) खोलें, फिर Streamer Settings (主播设置)।</string>
+    <string name="live_platform_guide_huya_3">remote push (远程推流) चुनें और पुश पता लें।</string>
+    <string name="live_platform_guide_huya_4">इसे यहाँ कॉपी करें। अगर सिर्फ़ एक लंबा पता मिले, तो पूरा पता सर्वर वाले बॉक्स में पेस्ट करें, वह अपने-आप अलग हो जाएगा।</string>
+    <string name="live_platform_guide_huya_5">पहले कोई भी VPN बंद करें, वरना ग़लत क्षेत्र का सर्वर मिल सकता है।</string>
+
+    <!-- 斗鱼 -->
+    <string name="live_platform_req_douyu">Douyu पर असली नाम से वेरिफ़िकेशन चाहिए।</string>
+    <string name="live_platform_guide_douyu_1">douyu.com पर साइन इन करें और क्रिएटर सेंटर का लाइव पेज खोलें।</string>
+    <string name="live_platform_guide_douyu_2">Start Live (开始直播) दबाएँ।</string>
+    <string name="live_platform_guide_douyu_3">RTMP पता और stream code (直播码) यहाँ कॉपी करें। लगभग 5 मिनट के अंदर स्ट्रीमिंग शुरू करें, वरना कोड की मियाद ख़त्म हो जाएगी और नया लेना पड़ेगा।</string>
+    <string name="live_platform_guide_douyu_4">पहले कोई भी VPN बंद करें, वरना ग़लत क्षेत्र का सर्वर मिल सकता है।</string>
+
+    <!-- 视频号 -->
+    <string name="live_platform_req_wechat_channels">पहले streaming software (推流直播) अनलॉक करना होगा: वेरिफ़ाइड अकाउंट, कम से कम 500 फ़ॉलोअर, 10 पब्लिक वीडियो और पहले की 3 लाइव स्ट्रीम। जिन गेम के पास चीन का पब्लिशिंग लाइसेंस (版号) नहीं है, उन्हें स्ट्रीम नहीं किया जा सकता।</string>
+    <string name="live_platform_guide_wechat_channels_1">कंप्यूटर पर channels.weixin.qq.com खोलें और WeChat से QR कोड स्कैन करके साइन इन करें।</string>
+    <string name="live_platform_guide_wechat_channels_2">साइड मेन्यू में Live (直播) खोलें, फिर Live management (直播管理)।</string>
+    <string name="live_platform_guide_wechat_channels_3">कैटेगरी, कवर और टाइटल भरें, फिर Create (创建) पर क्लिक करें।</string>
+    <string name="live_platform_guide_wechat_channels_4">push address (推流地址) और push key (推流密钥) यहाँ कॉपी करें। पता 2 घंटे तक चलता है और स्ट्रीम ख़त्म होते ही काम करना बंद कर देता है।</string>
+    <string name="live_platform_guide_wechat_channels_5">ख़त्म करने के लिए पहले वेब पेज पर End live (结束直播) पर क्लिक करें, फिर यहाँ रोकें।</string>
+
+    <!-- ツイキャス -->
+    <string name="live_platform_guide_twitcasting_1">ब्राउज़र में twitcasting.tv पर साइन इन करें।</string>
+    <string name="live_platform_guide_twitcasting_2">Broadcast (配信する) में जाएँ, फिर Tool broadcast (ツール配信)।</string>
+    <string name="live_platform_guide_twitcasting_3">tool settings (ツールとの連携設定) खोलें, Server / Stream key टैब (サーバー/ストリームキー) पर जाएँ, और URL और स्ट्रीम की (ストリームキー) यहाँ कॉपी करें।</string>
+    <string name="live_platform_guide_twitcasting_4">वहाँ क्वालिटी सेटिंग बदलने पर URL बदल जाता है, इसलिए कोई भी बदलाव करने के बाद उसे फिर से कॉपी करें।</string>
+
+    <!-- ニコニコ生放送 -->
+    <string name="live_platform_req_niconico">ज़्यादातर अकाउंट 720p तक लाइव जा सकते हैं। 1080p सिर्फ़ कुछ अकाउंट के लिए खुला है।</string>
+    <string name="live_platform_guide_niconico_1">live.nicovideo.jp पर साइन इन करें और एक program (番組) बनाएँ।</string>
+    <string name="live_platform_guide_niconico_2">स्ट्रीम URL और स्ट्रीम की प्लेयर के नीचे दिखते हैं।</string>
+    <string name="live_platform_guide_niconico_3">दोनों यहाँ कॉपी करें। अगर लीक हो जाएँ, तो नए लेने के लिए Reissue (再発行) इस्तेमाल करें।</string>
+    <string name="live_platform_guide_niconico_4">यहाँ स्ट्रीमिंग शुरू करें। तस्वीर दिखने लगे, तो ब्राउज़र पर वापस जाकर Start program (番組開始) दबाएँ।</string>
+
+    <!-- SOOP -->
+    <string name="live_platform_guide_soop_1">ब्राउज़र में dashboard.sooplive.com पर साइन इन करें।</string>
+    <string name="live_platform_guide_soop_2">external device broadcast settings (외부장치 방송 설정) खोलें। encoder settings (인코더 설정) पेज में नीचे की ओर मिलेंगी।</string>
+    <string name="live_platform_guide_soop_3">stream name (스트림 이름) कॉपी करके यहाँ पेस्ट करें। यही आपकी स्ट्रीम की है। सर्वर पहले से भरा है। अगर दिखाया गया server URL (서버 URL) अलग हो, तो उसे भी पेस्ट करें।</string>
+
+    <!-- CHZZK -->
+    <string name="live_platform_req_chzzk">आपको Naver अकाउंट चाहिए, और नाबालिग CHZZK पर लाइव नहीं जा सकते।</string>
+    <string name="live_platform_guide_chzzk_1">अपने Naver अकाउंट से studio.chzzk.naver.com पर साइन इन करें।</string>
+    <string name="live_platform_guide_chzzk_2">साइड मेन्यू में Broadcast management (방송 관리) खोलें, फिर Settings (설정)।</string>
+    <string name="live_platform_guide_chzzk_3">stream settings (스트림 설정) में Show stream key (스트림 키 보기) पर टैप करें और की यहाँ कॉपी करें। सर्वर पहले से भरा है। अगर CHZZK कुछ और दिखाए, तो उसे भी पेस्ट करें।</string>
+    <string name="live_platform_guide_chzzk_4">स्ट्रीम जुड़ने के बाद CHZZK Studio में Start broadcast (방송 시작) दबाएँ।</string>
+
+    <!-- VK Video Live -->
+    <string name="live_platform_req_vk_live">आपको कन्फ़र्म ईमेल वाला VK ID और एक सेट किया हुआ चैनल चाहिए।</string>
+    <string name="live_platform_guide_vk_live_1">अपने VK ID से live.vkvideo.ru पर साइन इन करें।</string>
+    <string name="live_platform_guide_vk_live_2">अपने अवतार पर टैप करें, फिर Studio (Студия) पर।</string>
+    <string name="live_platform_guide_vk_live_3">Keys and widgets (Ключи и виджеты) खोलें।</string>
+    <string name="live_platform_guide_vk_live_4">सर्वर URL और स्ट्रीम की यहाँ कॉपी करें।</string>
+
+    <!-- Restream -->
+    <string name="live_platform_guide_restream_1">app.restream.io पर साइन इन करें और वे प्लेटफ़ॉर्म जोड़ें जिन पर आप लाइव जाना चाहते हैं।</string>
+    <string name="live_platform_guide_restream_2">नई स्ट्रीम शुरू करें और एन्कोडर (RTMP) से स्ट्रीमिंग चुनें।</string>
+    <string name="live_platform_guide_restream_3">स्ट्रीम की यहाँ कॉपी करें। सर्वर पहले से भरा है।</string>
+    <string name="live_platform_guide_restream_4">Restream आपकी स्ट्रीम को आपके जोड़े हुए हर प्लेटफ़ॉर्म तक पहुँचाता है, इसलिए आपका फ़ोन सिर्फ़ एक बार अपलोड करता है।</string>
+
+    <!-- Castr -->
+    <string name="live_platform_req_castr">Castr में मुफ़्त ट्रायल है, उसके बाद पेड प्लान चाहिए।</string>
+    <string name="live_platform_guide_castr_1">castr.com पर साइन इन करें और अपना डैशबोर्ड खोलें।</string>
+    <string name="live_platform_guide_castr_2">अपनी स्ट्रीम खोलें या नई बनाएँ, और स्ट्रीम सोर्स सेटअप पर जाएँ।</string>
+    <string name="live_platform_guide_castr_3">सर्वर URL और स्ट्रीम की यहाँ कॉपी करें।</string>
+    <string name="live_platform_guide_castr_4">Castr में अपने मनचाहे प्लेटफ़ॉर्म जोड़ें। यह आपकी स्ट्रीम उन सब तक पहुँचाता है।</string>
+
+    <!-- 自訂 -->
+    <string name="live_platform_guide_custom_1">अपने प्लेटफ़ॉर्म की स्ट्रीमिंग सेटिंग्स में सर्वर पता (rtmp:// या rtmps:// से शुरू होता है) और स्ट्रीम की ढूँढें। यह अक्सर OBS से स्ट्रीमिंग वाले हिस्से में होता है।</string>
+    <string name="live_platform_guide_custom_2">सर्वर और की पेस्ट करें। अगर आपके पास एक लंबा पता है जिसके आख़िर में की है, तो पूरा पेस्ट करें, वह अपने-आप अलग हो जाएगा।</string>
+    <string name="live_platform_guide_custom_3">अगर प्लेटफ़ॉर्म rtmps:// देता है, तो उसी का इस्तेमाल करें, ताकि आपकी की सादे टेक्स्ट में न भेजी जाए।</string>
+
+    <!--
+        推流錯誤翻成人話（docs/28 §4.6 錯誤頁），每種 PublishError 一條；鍵名對應見 PublishErrorAdvice。
+        動作按鈕的字也在這裡（live_error_action_*）。
+    -->
+    <string name="live_error_bad_url">यह सर्वर पता सही नहीं लगता। यह rtmp:// या rtmps:// से शुरू होना चाहिए।</string>
+    <string name="live_error_dns">वह सर्वर नहीं मिला। पता और अपना इंटरनेट कनेक्शन जाँचें।</string>
+    <string name="live_error_connect_timeout">सर्वर ने जवाब नहीं दिया। अपना कनेक्शन जाँचें और फिर से कोशिश करें।</string>
+    <string name="live_error_tls">सुरक्षित कनेक्शन नहीं बन सका। सर्वर पता जाँचें और पक्का करें कि फ़ोन की तारीख़ और समय सही हैं।</string>
+    <string name="live_error_handshake">सर्वर ने कनेक्शन ठुकरा दिया। शायद सर्वर पता ग़लत है।</string>
+    <string name="live_error_rejected">प्लेटफ़ॉर्म ने स्ट्रीम की स्वीकार नहीं की। हो सकता है वह ग़लत हो या ख़त्म हो चुकी हो, या आपका अकाउंट अभी लाइव न जा सकता हो।</string>
+    <string name="live_error_network_lost">प्लेटफ़ॉर्म से कनेक्शन टूट गया।</string>
+    <string name="live_error_closed_by_server">प्लेटफ़ॉर्म ने लाइव ख़त्म कर दिया। हो सकता है उसे वहीं से रोका गया हो, या वही की कहीं और लाइव हो।</string>
+    <string name="live_error_missing_key">इस डेस्टिनेशन के लिए कोई स्ट्रीम की सेव नहीं है। लाइव जाने के लिए उसे फिर से पेस्ट करें।</string>
+    <string name="live_error_unknown">लाइव के दौरान कुछ गड़बड़ हो गई।</string>
+
+    <string name="live_error_action_repaste_key">की फिर से पेस्ट करें</string>
+    <string name="live_error_action_edit_server">सर्वर पता ठीक करें</string>
+    <string name="live_error_action_check_network">कनेक्शन जाँचें</string>
+    <string name="live_error_action_see_requirements">शर्तें देखें</string>
+    <string name="live_error_action_retry">फिर से कोशिश करें</string>
+</resources>

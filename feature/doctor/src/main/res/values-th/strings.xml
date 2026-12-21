@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 頁面外框 -->
+    <string name="doctor_title">ตัวตรวจสอบการเชื่อมต่อ</string>
+    <string name="doctor_back">ย้อนกลับ</string>
+    <string name="doctor_status_checking">กำลังตรวจ…</string>
+    <string name="doctor_status_all_good">ปกติทั้งหมด</string>
+    <string name="doctor_status_issue_one">1 ปัญหา</string>
+    <string name="doctor_status_issues">%1$d ปัญหา</string>
+    <string name="doctor_how_to_fix">วิธีแก้</string>
+    <string name="doctor_copy_report">คัดลอกรายงาน</string>
+    <string name="doctor_share">แชร์</string>
+    <string name="doctor_run_again">ตรวจอีกครั้ง</string>
+    <string name="doctor_copied">คัดลอกรายงานแล้ว</string>
+    <string name="doctor_dismiss">ปิด</string>
+    <string name="doctor_share_unavailable">อุปกรณ์นี้ไม่มีแอปที่แชร์ข้อความได้</string>
+    <string name="doctor_hint_no_console">ตั้งค่าเครื่องเกมก่อน แล้วรายการตรวจที่ต้องใช้เครื่องเกมจะทำงานด้วย</string>
+
+    <!-- 報告文字 -->
+    <string name="doctor_report_console">เครื่องเกม</string>
+    <string name="doctor_report_generated">สร้างเมื่อ</string>
+    <string name="doctor_report_fix">วิธีแก้</string>
+
+    <!-- 共用 -->
+    <string name="doctor_detail_pending">กำลังตรวจ…</string>
+    <string name="doctor_value_ms">%1$s ms</string>
+    <string name="doctor_value_mb">%1$d MB</string>
+    <string name="doctor_band_unknown">ย่านความถี่ที่ไม่ทราบ</string>
+
+    <!-- 01 手機網路類型與頻段 -->
+    <string name="doctor_check_network_title">เครือข่ายของโทรศัพท์</string>
+    <string name="doctor_check_network_wifi">Wi-Fi %1$s</string>
+    <string name="doctor_check_network_ethernet">เครือข่ายแบบมีสาย</string>
+    <string name="doctor_check_network_cellular">อินเทอร์เน็ตมือถือ</string>
+    <string name="doctor_check_network_other">เชื่อมต่ออยู่ แต่ไม่ใช่ทั้ง Wi-Fi และแบบมีสาย</string>
+    <string name="doctor_check_network_none">ไม่ได้เชื่อมต่อเครือข่ายใดเลย</string>
+    <string name="doctor_check_network_fix_band">ย่าน 2.4 GHz มีสัญญาณหนาแน่นและทำให้เฟรมตก ให้ต่อเครือข่าย 5 GHz หรือ 6 GHz ของเราเตอร์ตัวเดียวกัน</string>
+    <string name="doctor_check_network_fix_cellular">การเล่นภายในเครือข่ายต้องให้โทรศัพท์กับเครื่องเกมอยู่บนเครือข่ายเดียวกัน ปิดอินเทอร์เน็ตมือถือแล้วต่อ Wi-Fi ที่บ้าน</string>
+    <string name="doctor_check_network_fix_none">ต่อโทรศัพท์เข้ากับ Wi-Fi ที่บ้านก่อน แล้วตรวจอีกครั้ง</string>
+    <string name="doctor_check_network_fix_other">ต่อ Wi-Fi ที่บ้าน เพื่อให้โทรศัพท์กับเครื่องเกมเห็นกัน</string>
+
+    <!-- 02 與主機同網段 -->
+    <string name="doctor_check_subnet_title">เครือข่ายเดียวกับเครื่องเกม</string>
+    <string name="doctor_check_subnet_pass">โทรศัพท์ %1$s และเครื่องเกม %2$s อยู่ซับเน็ตเดียวกัน</string>
+    <string name="doctor_check_subnet_fail">โทรศัพท์ %1$s และเครื่องเกม %2$s อยู่คนละซับเน็ต</string>
+    <string name="doctor_check_subnet_no_local">โทรศัพท์เครื่องนี้ไม่มีที่อยู่ IPv4 บนเครือข่ายปัจจุบัน</string>
+    <string name="doctor_check_subnet_skipped">ไม่มีที่อยู่ของเครื่องเกมให้เทียบ</string>
+    <string name="doctor_check_subnet_fix">อุปกรณ์สองเครื่องอยู่หลังเราเตอร์คนละตัว หรือเครื่องหนึ่งอยู่บนเครือข่ายสำหรับผู้มาเยือน ให้ย้ายทั้งคู่มาที่เราเตอร์ตัวเดียวกัน แล้วปิดโหมดผู้มาเยือนและ AP isolation</string>
+
+    <!-- 03 主機狀態 -->
+    <string name="doctor_check_console_title">สถานะเครื่องเกม</string>
+    <string name="doctor_check_console_ready">พร้อมเชื่อมต่อ</string>
+    <string name="doctor_check_console_standby">อยู่ในโหมดพัก</string>
+    <string name="doctor_check_console_missing">ไม่ตอบสนองบนเครือข่ายนี้</string>
+    <string name="doctor_check_console_skipped">ยังไม่ได้ตั้งค่าเครื่องเกม</string>
+    <string name="doctor_check_console_fix_standby">ปลุกเครื่องเกมได้ที่ การตั้งค่า → เครื่องเกม โดยแตะ ปลุก หรือแตะ เริ่มสตรีม ไปเลยก็ได้ ซึ่งจะปลุกเครื่องให้ก่อน และตรวจสอบว่าเครื่องเกมอนุญาตให้อุปกรณ์ในเครือข่ายเปิดเครื่องได้</string>
+    <string name="doctor_check_console_fix_missing">เปิดเครื่องเกม ตรวจสอบว่าเปิดใช้ Remote Play บนเครื่องแล้ว และให้อยู่บนเครือข่ายเดียวกับโทรศัพท์เครื่องนี้</string>
+    <string name="doctor_check_remote_play_title">Remote Play บนเครื่องเกม</string>
+    <string name="doctor_check_remote_play_on">เปิดอยู่ (ตามสถานะในบัญชีของคุณ)</string>
+    <string name="doctor_check_remote_play_off">ปิดอยู่ (ตามสถานะในบัญชีของคุณ)</string>
+    <string name="doctor_check_remote_play_refused">เครื่องเกมปฏิเสธการเชื่อมต่อครั้งล่าสุดเพราะ Remote Play ปิดอยู่</string>
+    <string name="doctor_check_remote_play_unknown">ตอนนี้ยังตรวจสอบจากโทรศัพท์เครื่องนี้ไม่ได้</string>
+    <string name="doctor_check_remote_play_fix">ที่เครื่องเกม ไปที่ การตั้งค่า → ระบบ → การเล่นระยะไกล แล้วเปิด เปิดใช้การเล่นระยะไกล จากนั้นเชื่อมต่ออีกครั้ง</string>
+
+    <!-- 04 主機有線或無線 -->
+
+    <!-- 05 到主機 RTT 與抖動 -->
+    <string name="doctor_check_rtt_title">เวลาไป-กลับและความแกว่ง</string>
+    <string name="doctor_check_rtt_detail">เฉลี่ย %1$s ms ความแกว่ง %2$s ms หายไป %3$d จาก %4$d</string>
+    <string name="doctor_check_rtt_lost">เครื่องเกมไม่ตอบบน TCP 9295</string>
+    <string name="doctor_check_rtt_skipped">ไม่มีที่อยู่ของเครื่องเกมให้ตรวจ</string>
+    <string name="doctor_check_rtt_fix_slow">เกิน 30 ms บนเครือข่ายในบ้านมักหมายถึงสัญญาณ Wi-Fi อ่อน ให้ขยับเข้าใกล้เราเตอร์ เปลี่ยนไปใช้ 5 GHz หรือต่อสายเข้าเครื่องเกม</string>
+    <string name="doctor_check_rtt_fix_lost">ปลุกเครื่องเกม แล้วตรวจว่าไม่มีการตั้งค่าบนเราเตอร์ที่บล็อกทราฟฟิกระหว่างอุปกรณ์</string>
+
+    <!-- 06 上下行頻寬粗估 -->
+    <string name="doctor_check_bandwidth_title">การประเมินความเร็วลิงก์</string>
+    <string name="doctor_check_bandwidth_detail">ดาวน์ %1$s Mbps อัป %2$s Mbps (ค่าประเมินที่ระบบรายงาน)</string>
+    <string name="doctor_check_bandwidth_skipped">ระบบไม่ได้รายงานความเร็วลิงก์บนเครือข่ายนี้</string>
+    <string name="doctor_check_bandwidth_fix">ต่ำกว่า 15 Mbps ภาพจะกระตุก ให้ลดคุณภาพการสตรีมลง หรือขยับเข้าใกล้เราเตอร์</string>
+
+    <!-- 07 VPN 與攔截 app -->
+    <string name="doctor_check_vpn_title">VPN และแอปกรอง</string>
+    <string name="doctor_check_vpn_pass">ไม่มี VPN บนเครือข่ายที่ใช้อยู่</string>
+    <string name="doctor_check_vpn_fail">มี VPN หรือแอปกรองครองเครือข่ายที่ใช้อยู่</string>
+    <string name="doctor_check_vpn_tunnel">VPN เปิดอยู่ แต่เครื่องเกมตอบกลับผ่าน VPN นี่คือวิธีที่รองรับสำหรับเล่นจากนอกเครือข่ายที่บ้าน</string>
+    <string name="doctor_check_vpn_fix">VPN แอป private DNS และแอปบล็อกโฆษณาอาจเปลี่ยนเส้นทางทราฟฟิกภายในและบังเครื่องเกมไว้ ถ้าอยู่บ้าน ให้ปิดไว้ระหว่างเล่น ถ้าใช้ VPN ที่บ้าน ให้ตรวจสอบว่า VPN กำหนดเส้นทางไปยังเครือข่ายที่บ้านของคุณ</string>
+
+    <!-- 08 藍牙干擾 -->
+    <string name="doctor_check_bluetooth_title">สัญญาณรบกวนจากบลูทูธ</string>
+    <string name="doctor_check_bluetooth_off">บลูทูธปิดอยู่</string>
+    <string name="doctor_check_bluetooth_pad">บลูทูธเปิดอยู่และมีคอนโทรลเลอร์เชื่อมต่ออยู่</string>
+    <string name="doctor_check_bluetooth_idle">บลูทูธและ Wi-Fi เปิดอยู่พร้อมกันบน 2.4 GHz ทั้งสองใช้ย่านเดียวกัน จึงอาจทำให้ภาพกระตุก</string>
+    <string name="doctor_check_bluetooth_5ghz">บลูทูธเปิดอยู่ แต่ Wi-Fi ไม่ได้อยู่บน 2.4 GHz จึงไม่มีปัญหา</string>
+    <string name="doctor_check_bluetooth_fix">ถ้าการสตรีมกระตุก ให้เปลี่ยน Wi-Fi ไปที่ 5 GHz ใช้สาย USB กับคอนโทรลเลอร์เฉพาะเมื่อต้องการหลีกเลี่ยงบลูทูธทั้งหมด</string>
+    <!-- 反饋郵件入口 -->
+    <string name="doctor_send_report">ส่งอีเมลถึงเรา</string>
+    <string name="doctor_feedback_subject">รายงานการเชื่อมต่อของ Relaypad</string>
+    <string name="doctor_port_title">พอร์ตของเราเตอร์</string>
+    <string name="doctor_port_back">ย้อนกลับ</string>
+    <string name="doctor_port_open">เปิดการตั้งค่าพอร์ตของเราเตอร์</string>
+    <string name="doctor_port_console_section">เครื่องเกม</string>
+    <string name="doctor_port_no_console">ยังไม่ได้จับคู่เครื่องเกม</string>
+    <string name="doctor_port_generation_5">รุ่นที่ 5</string>
+    <string name="doctor_port_generation_4">รุ่นที่ 4</string>
+    <string name="doctor_port_address_label">ที่อยู่ของเครื่องเกมบนเครือข่ายที่บ้าน</string>
+    <string name="doctor_port_address_hint">192.168.1.20</string>
+    <string name="doctor_port_address_invalid">ยังดูไม่เหมือนที่อยู่ภายในเครือข่าย</string>
+    <string name="doctor_port_upnp_section">อัตโนมัติ (UPnP)</string>
+    <string name="doctor_port_gateway_found">เราเตอร์ของคุณรองรับ UPnP</string>
+    <string name="doctor_port_gateway_missing">ไม่พบเราเตอร์ที่รองรับ UPnP บนเครือข่ายนี้</string>
+    <string name="doctor_port_gateway_checking">กำลังตรวจสอบเราเตอร์…</string>
+    <string name="doctor_port_wan">เราเตอร์รายงานที่อยู่ตอนออกอินเทอร์เน็ตว่า %1$s</string>
+    <string name="doctor_port_map">ส่งต่อพอร์ตให้อัตโนมัติ</string>
+    <string name="doctor_port_renew">ต่ออายุการส่งต่อพอร์ต</string>
+    <string name="doctor_port_remove">นำการส่งต่อพอร์ตออก</string>
+    <string name="doctor_port_mapped">ส่งต่อพอร์ตครบทุกพอร์ตแล้ว</string>
+    <string name="doctor_port_removed">นำการส่งต่อพอร์ตออกแล้ว</string>
+    <string name="doctor_port_failed">เราเตอร์ปฏิเสธคำขอ</string>
+    <string name="doctor_port_no_gateway">เครือข่ายนี้ไม่มีเราเตอร์ที่รองรับ UPnP จึงไม่ได้เปลี่ยนแปลงอะไร ให้ใช้รายการแบบทำเองด้านล่าง</string>
+    <string name="doctor_port_not_same_lan">โทรศัพท์ไม่ได้อยู่บนเครือข่ายเดียวกับเครื่องเกม จึงไม่ได้เปลี่ยนแปลงอะไร ให้เชื่อมต่อ Wi-Fi ที่บ้านแล้วลองอีกครั้ง</string>
+    <string name="doctor_port_partial">มีบางพอร์ตถูกปฏิเสธ ปกติเพราะมีอย่างอื่นใช้พอร์ตนั้นอยู่แล้ว</string>
+    <string name="doctor_port_upnp_disabled">การแมปพอร์ตอัตโนมัติใช้ไม่ได้ชั่วคราว ให้ตั้งพอร์ตเองด้านล่าง</string>
+    <string name="doctor_port_permanent_lease">เราเตอร์ของคุณรับได้เฉพาะการแมปแบบถาวร เมื่อไม่ต้องใช้แล้วให้นำออกที่นี่</string>
+    <string name="doctor_port_entry_ok">ส่งต่อแล้ว</string>
+    <string name="doctor_port_entry_failed">ถูกปฏิเสธ</string>
+    <string name="doctor_port_role_wake">การปลุกเครื่อง</string>
+    <string name="doctor_port_role_control">การควบคุม</string>
+    <string name="doctor_port_role_data">ภาพและเสียง</string>
+    <string name="doctor_port_manual_section">ตั้งค่าเอง</string>
+    <string name="doctor_port_manual_steps">เปิดหน้าผู้ดูแลของเราเตอร์ ค้นหาการส่งต่อพอร์ต แล้วเพิ่มกฎหนึ่งข้อต่อหนึ่งบรรทัดด้านล่าง ชี้ทุกกฎไปที่ที่อยู่เครื่องเกมด้านบน และใช้หมายเลขเดียวกันทั้งพอร์ตภายนอกและภายใน</string>
+    <string name="doctor_port_copy">คัดลอกการตั้งค่าเหล่านี้</string>
+    <string name="doctor_port_router_hint">หน้าผู้ดูแลมักอยู่ที่ที่อยู่ใดที่หนึ่งต่อไปนี้</string>
+    <string name="doctor_port_security_note">การส่งต่อพอร์ตเปิดเครื่องเกมสู่อินเทอร์เน็ต ควรใช้ VPN ที่ทำให้โทรศัพท์อยู่บนเครือข่ายเดียวกับเครื่องเกมจะดีกว่า และนำการส่งต่อออกเมื่อไม่ใช้แล้ว</string>
+    <string name="doctor_check_upnp_title">UPnP ของเราเตอร์</string>
+    <string name="doctor_check_upnp_pass">เราเตอร์ของคุณรองรับการส่งต่อพอร์ตอัตโนมัติ</string>
+    <string name="doctor_check_upnp_warn">ไม่มีเราเตอร์ที่รองรับ UPnP บนเครือข่ายนี้</string>
+    <string name="doctor_check_upnp_unknown">ตรวจสอบเราเตอร์ไม่ได้</string>
+    <string name="doctor_check_upnp_fix">การส่งต่ออัตโนมัติใช้ไม่ได้ ให้ตั้งพอร์ตเองที่ การตั้งค่า → การส่งต่อพอร์ตของเราเตอร์ ส่วนอย่างอื่นยังทำงานได้ตามปกติ</string>
+    <string name="doctor_check_nat_title">การแปลงที่อยู่เครือข่าย</string>
+    <string name="doctor_check_nat_pass">เครือข่ายของคุณเชื่อมต่อโดยตรงได้</string>
+    <string name="doctor_check_nat_cgnat">ผู้ให้บริการของคุณใช้ที่อยู่เดียวร่วมกันหลายบ้าน</string>
+    <string name="doctor_check_nat_symmetric">เครือข่ายของคุณเปลี่ยนพอร์ตให้ทุกปลายทาง</string>
+    <string name="doctor_check_nat_random_ports">พอร์ตถูกสุ่ม จึงต้องเดา</string>
+    <string name="doctor_check_nat_skipped">เชื่อมต่อเซิร์ฟเวอร์ทดสอบไม่ได้</string>
+    <string name="doctor_check_nat_fix">การเชื่อมต่อโดยตรงมักล้มเหลวในกรณีนี้ ลองใช้เครือข่ายอื่น หรือใช้ VPN ที่ทำให้โทรศัพท์อยู่บนเครือข่ายเดียวกับเครื่องเกม</string>
+    <string name="doctor_check_public_ip_title">ที่อยู่ IPv4 สาธารณะ</string>
+    <string name="doctor_check_public_ip_pass">เครือข่ายนี้มีที่อยู่ IPv4 สาธารณะ</string>
+    <string name="doctor_check_public_ip_fail">เครือข่ายนี้ไม่มีที่อยู่ IPv4 สาธารณะ</string>
+    <string name="doctor_check_public_ip_skipped">เชื่อมต่อเซิร์ฟเวอร์ทดสอบไม่ได้</string>
+    <string name="doctor_check_public_ip_fix">การเล่นระยะไกลต้องใช้ IPv4 ให้เปลี่ยนไปใช้เครือข่ายที่ให้ IPv4</string>
+    <string name="doctor_check_account_title">บัญชี</string>
+    <string name="doctor_check_account_ready">โทรศัพท์เครื่องนี้มีบัญชีที่ใช้เล่นระยะไกลได้</string>
+    <string name="doctor_check_account_none">โทรศัพท์เครื่องนี้ไม่มีบัญชีที่บันทึกไว้</string>
+    <string name="doctor_check_account_none_fix">เข้าสู่ระบบจากตัวช่วยตั้งค่าหรือจากการตั้งค่า แล้วตรวจอีกครั้ง</string>
+    <string name="doctor_check_account_needs_relogin">การเข้าสู่ระบบที่บันทึกไว้ใช้เล่นระยะไกลไม่ได้</string>
+    <string name="doctor_check_account_needs_relogin_fix">เข้าสู่ระบบอีกครั้งด้วยบัญชีเดิม การจับคู่ภายในเครือข่ายยังใช้ได้ แต่การเล่นระยะไกลต้องเข้าสู่ระบบใหม่</string>
+    <string name="doctor_check_device_title">ความสามารถของเครื่อง</string>
+    <string name="doctor_check_device_ok">หน่วยความจำ %1$s พร้อมการถอดรหัส H.264 แบบฮาร์ดแวร์</string>
+    <string name="doctor_check_device_warn">โทรศัพท์เครื่องนี้อาจสตรีมได้ไม่ลื่น: %1$s</string>
+    <string name="doctor_check_device_fix">ตั้งภาพเป็น 720p / 30 fps ในการตั้งค่า โทรศัพท์เครื่องนี้ยังสตรีมได้ แต่ถ้าตั้งสูงกว่านี้จะกระตุกหรือหลุด</string>
+    <string name="doctor_check_device_reason_separator">", "</string>
+    <string name="doctor_check_device_reason_ram">หน่วยความจำน้อยกว่า 4 GB</string>
+    <string name="doctor_check_device_reason_low_ram">โหมดอุปกรณ์หน่วยความจำต่ำ</string>
+    <string name="doctor_check_device_reason_decoder">ไม่มีตัวถอดรหัสวิดีโอแบบฮาร์ดแวร์</string>
+
+    <!-- 外接顯示（13 §5.4）：回答「線插了但 app 沒反應」 -->
+    <string name="doctor_check_external_display_title">หน้าจอภายนอก</string>
+    <string name="doctor_check_external_display_ready">มีหน้าจอเชื่อมต่ออยู่ จึงส่งภาพไปแสดงระหว่างสตรีมได้</string>
+    <string name="doctor_check_external_display_none">ตอนนี้ยังไม่มีหน้าจอภายนอกเชื่อมต่ออยู่</string>
+    <string name="doctor_check_external_display_fix">ถ้าต่อสายไว้แล้ว อาจเป็นเพราะโทรศัพท์ของคุณส่งสัญญาณภาพออกทาง USB-C ไม่ได้ โทรศัพท์ระดับกลางหลายรุ่นทำไม่ได้ และไม่มีทางรู้ก่อนลอง การแคสต์แบบไร้สายจากการตั้งค่าระบบก็ใช้ได้เช่นกัน เพียงแต่ดีเลย์สูงกว่า</string>
+
+    <!--
+      2026-10 大陸等地區的遠端連線：PSN 連線、VPN 繞過、主機網路三項、分享遠端診斷記錄。
+      「PlayStation Network」「PSN」屬 app 內敘述性使用（04 §5.6 收窄後允許）。
+      「Settings, PSN connection proxy」引用 app 模組 settings_row_psn_proxy 的字面，各語言要跟著那條走。
+      doctor_check_host_detail_measured 的 %2$s 是系統產生的相對時間（「3 hours ago」），本身已在地化。
+    -->
+    <string name="doctor_action_open_settings">เปิดการตั้งค่า</string>
+    <string name="doctor_share_diagnostics">แชร์บันทึกการเชื่อมต่อระยะไกล</string>
+    <string name="doctor_share_diagnostics_subject">บันทึกการเชื่อมต่อระยะไกลของ Relaypad</string>
+
+    <string name="doctor_check_vpn_bypass_ok">VPN เปิดอยู่ แต่การเล่นระยะไกลส่งการสตรีมเกมเลี่ยง VPN ให้อัตโนมัติ</string>
+    <string name="doctor_check_vpn_bypass_blocked">แอป VPN หรือพร็อกซีนี้ไม่ยอมให้แอปอื่นเลี่ยงผ่าน จึงบล็อกการสตรีมเกมระยะไกล</string>
+    <string name="doctor_check_vpn_bypass_fix">ในแอป VPN หรือพร็อกซี ให้เพิ่ม Relaypad ลงในรายการบายพาส (พร็อกซีแยกตามแอป) แล้วตั้งค่าที่ การตั้งค่า → พร็อกซีการเชื่อมต่อ PSN เพื่อให้ทราฟฟิก PSN ยังผ่านพร็อกซีของคุณ</string>
+
+    <string name="doctor_check_psn_title">การเชื่อมต่อ PlayStation Network</string>
+    <string name="doctor_check_psn_pass">เชื่อมต่อได้จากโทรศัพท์เครื่องนี้</string>
+    <string name="doctor_check_psn_pass_proxy">เชื่อมต่อได้ผ่านพร็อกซีของคุณ</string>
+    <string name="doctor_check_psn_slow">เชื่อมต่อได้แต่ช้า การเข้าสู่ระบบและการเชื่อมต่อระยะไกลจะใช้เวลานานขึ้น</string>
+    <string name="doctor_check_psn_fail">เชื่อมต่อ PlayStation Network จากโทรศัพท์เครื่องนี้ไม่ได้</string>
+    <string name="doctor_check_psn_fail_proxy">เชื่อมต่อ PlayStation Network ผ่านพร็อกซีในการตั้งค่าไม่ได้</string>
+    <string name="doctor_check_psn_skipped">ตรวจไม่เสร็จทันเวลา</string>
+    <string name="doctor_check_psn_fix">ถ้า PlayStation Network ถูกบล็อกหรือช้าในพื้นที่ของคุณ ให้ตั้งค่าที่ การตั้งค่า → พร็อกซีการเชื่อมต่อ PSN เฉพาะทราฟฟิก PSN เท่านั้นที่ผ่านพร็อกซี การสตรีมเกมยังเชื่อมต่อโดยตรง</string>
+    <string name="doctor_check_psn_fix_proxy">ตรวจสอบว่าแอปพร็อกซีเปิดทำงานอยู่ และพอร์ตที่ การตั้งค่า → พร็อกซีการเชื่อมต่อ PSN ตรงกับพอร์ตที่แอปใช้</string>
+
+    <string name="doctor_section_host_network">เครือข่ายที่บ้านของเครื่องเกม</string>
+    <string name="doctor_section_host_network_hint">รายการด้านบนตรวจเครือข่ายที่โทรศัพท์ใช้อยู่ตอนนี้ ส่วนรายการเหล่านี้ตรวจเครือข่ายฝั่งเครื่องเกม</string>
+    <string name="doctor_check_host_detail_measured">%1$s (ตรวจล่าสุด %2$s)</string>
+    <string name="doctor_check_host_unknown">ยังไม่ได้ตรวจ ให้รันตัวตรวจสอบหนึ่งครั้งขณะโทรศัพท์ต่อ Wi-Fi เดียวกับเครื่องเกม หรือเชื่อมต่อระยะไกลหนึ่งครั้ง</string>
+
+    <string name="doctor_check_host_public_title">ที่อยู่สาธารณะของเครื่องเกม</string>
+    <string name="doctor_check_host_public_ok">เครือข่ายของเครื่องเกมมีที่อยู่ IP สาธารณะของตัวเอง</string>
+    <string name="doctor_check_host_public_cgnat">ผู้ให้บริการฝั่งเครื่องเกมใช้ที่อยู่เดียวร่วมกันหลายบ้าน (CGNAT)</string>
+    <string name="doctor_check_host_public_double_nat">เครื่องเกมอยู่หลังเราเตอร์สองตัว (NAT สองชั้น)</string>
+    <string name="doctor_check_host_public_cgnat_fix">เมื่อใช้ที่อยู่ร่วมกัน การเชื่อมต่อโดยตรงจากภายนอกแทบไม่สำเร็จเลย และการส่งต่อพอร์ตก็ช่วยไม่ได้ ให้ขอที่อยู่ IP สาธารณะจากผู้ให้บริการ หรือใช้ VPN ที่บ้าน เช่น Tailscale ที่ทำให้โทรศัพท์อยู่บนเครือข่ายที่บ้าน</string>
+    <string name="doctor_check_host_public_double_nat_fix">ส่วนใหญ่เป็นโมเด็มของผู้ให้บริการต่อกับเราเตอร์ของคุณเอง ให้ตั้งโมเด็มเป็นโหมดบริดจ์ หรือเปิด DMZ ในโมเด็มแล้วชี้ไปที่เราเตอร์ของคุณ</string>
+
+    <string name="doctor_check_host_upnp_title">UPnP ของเราเตอร์ฝั่งเครื่องเกม</string>
+    <string name="doctor_check_host_upnp_ok">เราเตอร์ที่บ้านรองรับการส่งต่อพอร์ตอัตโนมัติ</string>
+    <string name="doctor_check_host_upnp_off">เราเตอร์ที่บ้านปิด UPnP อยู่</string>
+    <string name="doctor_check_host_upnp_fix">เปิด UPnP ในการตั้งค่าเราเตอร์ที่บ้าน หรือส่งต่อพอร์ตเองในหน้า พอร์ตของเราเตอร์ ขณะอยู่ที่บ้าน</string>
+
+    <string name="doctor_check_host_nat_title">ประเภท NAT ฝั่งเครื่องเกม</string>
+    <string name="doctor_check_host_nat_ok">เราเตอร์ที่บ้านใช้พอร์ตคงที่ จึงเชื่อมต่อโดยตรงได้</string>
+    <string name="doctor_check_host_nat_strict">เราเตอร์ที่บ้านเลือกพอร์ตแบบคาดเดาไม่ได้ การเชื่อมต่อโดยตรงจึงมักล้มเหลว</string>
+    <string name="doctor_check_host_nat_fix">เปิด UPnP บนเราเตอร์ที่บ้าน หรือส่งต่อพอร์ตเอง ถ้าการตรวจที่อยู่ด้านบนแสดงว่าเป็นที่อยู่ที่ใช้ร่วมกัน วิธีนี้จะไม่ช่วย ให้ใช้ VPN ที่บ้านแทน</string>
+</resources>

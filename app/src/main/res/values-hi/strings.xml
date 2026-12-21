@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- सेटअप और खोज -->
+    <string name="host_state_ready">तैयार</string>
+    <string name="console_generation_4">चौथी पीढ़ी</string>
+    <string name="console_generation_5">पाँचवीं पीढ़ी</string>
+
+    <!-- संदेश -->
+
+    <!-- सेशन -->
+    <string name="action_controller_mode">कंट्रोलर</string>
+    <string name="action_stream_mode">स्ट्रीम</string>
+    <string name="action_ok">ठीक है</string>
+
+    <!-- स्ट्रीम ओवरले -->
+
+    <!-- लॉग पैनल -->
+
+    <!-- होम -->
+    <string name="home_subtitle">// Lobby</string>
+    <string name="home_section_hosts">कंसोल</string>
+    <string name="home_notice_dismiss">हटाएं</string>
+    <string name="device_warning_body">इस फ़ोन को स्ट्रीमिंग में दिक़्क़त हो सकती है: %1$s। फिर भी आज़मा सकते हैं; 720p / 30 fps सबसे सुरक्षित सेटिंग है।</string>
+    <string name="device_warning_reason_separator">", "</string>
+    <string name="device_warning_reason_ram">4 GB से कम मेमोरी</string>
+    <string name="device_warning_reason_low_ram">लो-मेमोरी डिवाइस मोड</string>
+    <string name="device_warning_reason_decoder">हार्डवेयर वीडियो डिकोडर नहीं</string>
+    <string name="home_section_modes">खेलें</string>
+    <string name="home_section_doctor">कनेक्शन</string>
+    <string name="home_empty_title">अभी कोई कंसोल नहीं</string>
+    <string name="home_empty_description">Relaypad से आप वही PS5 या PS4 खेलते हैं जो पहले से आपके पास है। इसमें अपना कोई गेम या क्लाउड गेमिंग नहीं है।</string>
+    <string name="home_empty_action">कंसोल सेट करें</string>
+    <string name="home_add_host">एक और कंसोल जोड़ें</string>
+    <string name="home_manage_hosts">प्रबंधित करें</string>
+    <string name="home_host_paired">पेयर किया गया</string>
+    <string name="home_host_never_connected">अभी तक कनेक्ट नहीं हुआ</string>
+    <string name="home_host_status_lan_ready">इस नेटवर्क पर · चालू</string>
+    <string name="home_host_status_lan_standby">इस नेटवर्क पर · रेस्ट मोड</string>
+    <string name="home_host_status_searching">ढूँढा जा रहा है…</string>
+    <string name="home_host_status_away">इस नेटवर्क पर नहीं</string>
+    <string name="home_host_status_offline">ऑफ़लाइन</string>
+    <string name="home_host_running_app">चल रहा है: %1$s</string>
+    <string name="home_play_searching">कंसोल ढूँढा जा रहा है…</string>
+    <string name="home_play_waking">जगाया जा रहा है…</string>
+    <string name="home_play_cancel">रद्द करें</string>
+    <string name="home_mode_stream">स्ट्रीम</string>
+    <string name="home_mode_remote">रिमोट</string>
+    <string name="home_mode_pad">गेमपैड</string>
+    <string name="home_start_stream">स्ट्रीम शुरू करें</string>
+    <string name="home_start_remote">रिमोट से खेलें</string>
+    <string name="home_start_pad">गेमपैड की तरह इस्तेमाल करें</string>
+    <string name="home_hint_stream_ready">सबसे कम देरी के लिए इस नेटवर्क से स्ट्रीम होगा</string>
+    <string name="home_hint_standby_wake">रेस्ट मोड में है। पहले इसे जगाया जाएगा।</string>
+    <string name="home_hint_stream_away">इस नेटवर्क पर नहीं मिला। घर से बाहर हैं? रिमोट चुनें।</string>
+    <string name="home_hint_remote_fallback">इस नेटवर्क पर नहीं मिला, इसलिए रिमोट चुना गया है। कनेक्ट करने के लिए टैप करें।</string>
+    <string name="home_hint_pad_away">गेमपैड मोड के लिए फ़ोन और कंसोल का एक ही नेटवर्क पर होना ज़रूरी है</string>
+    <string name="home_controller_subtitle">इस फ़ोन को गेमपैड की तरह इस्तेमाल करें</string>
+    <string name="home_doctor_title">कनेक्शन डॉक्टर</string>
+    <string name="home_doctor_description">आपका नेटवर्क और कंसोल जाँचता है।</string>
+    <string name="home_doctor_action">चलाएँ</string>
+    <string name="home_footer_unofficial">ग़ैर-आधिकारिक ऐप। कंसोल बनाने वाली कंपनी से कोई संबंध नहीं।</string>
+    <string name="action_settings">सेटिंग्स</string>
+    <string name="action_back">वापस</string>
+
+    <!-- सेटिंग्स -->
+    <string name="settings_title">सेटिंग्स</string>
+    <string name="settings_section_consoles">कंसोल</string>
+    <string name="settings_row_hosts">कंसोल</string>
+    <string name="settings_row_hosts_subtitle">नाम बदलें, जगाएँ, दोबारा पेयर करें या हटाएँ</string>
+    <string name="settings_row_accounts">अकाउंट</string>
+    <string name="settings_row_accounts_subtitle">पेयरिंग के लिए इस्तेमाल होने वाले साइन-इन</string>
+    <string name="settings_section_stream">स्ट्रीमिंग</string>
+    <string name="settings_section_pad">कंट्रोलर</string>
+    <string name="settings_section_network">नेटवर्क</string>
+    <string name="settings_section_privacy">प्राइवेसी</string>
+    <string name="settings_section_appearance">दिखावट</string>
+    <string name="settings_section_about">ऐप के बारे में</string>
+    <string name="settings_row_quality">वीडियो क्वालिटी</string>
+    <string name="settings_row_layouts">पैड लेआउट</string>
+    <string name="settings_row_layouts_subtitle">ऑन-स्क्रीन पैड लेआउट बदलें, उनका नाम बदलें या उन्हें हटाएँ</string>
+    <string name="settings_row_remote">रिमोट कनेक्शन</string>
+    <string name="settings_row_doctor">कनेक्शन डॉक्टर</string>
+    <string name="settings_row_doctor_subtitle">एक टैप में नेटवर्क और कंसोल जाँचें</string>
+    <string name="settings_row_port_forward">राउटर पोर्ट फ़ॉरवर्डिंग</string>
+    <string name="settings_row_port_forward_subtitle">अपने राउटर पर कंसोल के पोर्ट मैप करें या हटाएँ</string>
+    <string name="settings_row_port_guessing">रिमोट कनेक्शन के लिए पोर्ट का अंदाज़ा लगाना</string>
+    <string name="settings_row_port_guessing_subtitle">हॉटस्पॉट और सख़्त नेटवर्क पर मदद करता है। इससे ज़्यादा सॉकेट खुलते हैं, इसलिए जब तक कोई कनेक्शन फ़ेल न हुआ हो, इसे बंद ही रहने दें।</string>
+    <string name="settings_row_analytics">उपयोग के आँकड़े</string>
+    <string name="settings_row_analytics_subtitle">सिर्फ़ अनाम इवेंट। कोई अकाउंट या नेटवर्क जानकारी नहीं।</string>
+    <string name="settings_row_theme">थीम</string>
+    <string name="settings_row_version">वर्शन</string>
+    <string name="settings_row_licenses">ओपन सोर्स लाइसेंस</string>
+
+    <!-- दिखावट -->
+    <string name="appearance_title">दिखावट</string>
+    <string name="theme_hud_name">अरीना HUD</string>
+    <string name="theme_hud_description">ठंडा गहरा बेस, कटे किनारों वाले पैनल, नीली चमक।</string>
+    <string name="theme_mecha_name">मेका इंडस्ट्रियल</string>
+    <string name="theme_mecha_description">कार्बन पैनल, ठोस किनारे, नारंगी और चेतावनी वाला पीला।</string>
+    <string name="theme_sunset_name">सनसेट स्ट्रिप</string>
+    <string name="theme_sunset_description">गहरा बैंगनी बेस, ढलते सूरज का आकाश, मैजेंटा और सियान नियॉन।</string>
+    <string name="theme_preview_host">लिविंग रूम</string>
+
+    <!-- लैब -->
+    <string name="home_remote_subtitle">घर के नेटवर्क से बाहर से खेलें</string>
+    <string name="home_remote_disabled">फ़िलहाल उपलब्ध नहीं</string>
+    <string name="home_remote_host_off">कंसोल पर रिमोट प्ले बंद है</string>
+    <string name="home_remote_local_auto">कंसोल इसी नेटवर्क पर है, इसलिए स्ट्रीम लोकल चलेगी</string>
+    <string name="home_remote_local_hint">कंसोल इसी नेटवर्क पर है। स्ट्रीम ज़्यादा तेज़ है</string>
+    <string name="home_remote_needs_match">पहले कंसोल का मिलान ज़रूरी है। सेट अप के लिए टैप करें।</string>
+    <string name="settings_row_remote_subtitle">कंसोल का मिलान करें और कहीं से भी जुड़ें</string>
+    <string name="settings_row_remote_prefer_local">घर पर लोकल स्ट्रीम करें</string>
+    <string name="settings_row_remote_prefer_local_subtitle">कंसोल एक ही नेटवर्क पर हो तो रिमोट कनेक्शन की जगह लोकल स्ट्रीम चलेगी। हमेशा PSN से जोड़ने के लिए इसे बंद करें।</string>
+
+    <!-- 直播助手（docs/28 §4.3）：設定頁的目的地管理入口。19 語等直播功能做完一次補（docs/28 §15.2） -->
+    <string name="settings_section_live">लाइव स्ट्रीमिंग</string>
+    <string name="settings_row_live_destinations">डेस्टिनेशन</string>
+    <string name="settings_row_live_destinations_subtitle">सेव किए गए प्लेटफ़ॉर्म और स्ट्रीम की</string>
+    <string name="settings_row_live_scene">स्ट्रीम का लुक</string>
+    <string name="settings_row_live_scene_subtitle">लेआउट, कैमरा और वॉटरमार्क</string>
+    <!-- 應用內更新（docs/38 A2）：flexible 更新下載完，畫面底部的重新啟動橫條 -->
+    <string name="update_ready_title">अपडेट डाउनलोड हो गया</string>
+    <string name="update_ready_action">रीस्टार्ट करें</string>
+    <!-- 付費牆（docs/38 A4）：Play 在這個地區或裝置不能付款時，價格區與購買失敗提示共用 -->
+    <string name="pro_billing_unavailable">आपके क्षेत्र में या इस डिवाइस पर ख़रीदारी उपलब्ध नहीं है।</string>
+</resources>

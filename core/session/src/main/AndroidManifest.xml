@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!--
+      探索（UDP 廣播）、配對（TCP 9295）、串流（UDP 9296/9297）。
+      探索是往 255.255.255.255 廣播、主機回單播，用不到 MulticastLock，所以不宣告 CHANGE_WIFI_MULTICAST_STATE。
+    -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+</manifest>

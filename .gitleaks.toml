@@ -1,0 +1,8 @@
+# publish-source.sh 推公開快照前會跑 gitleaks。單元測試裡的串流金鑰、token 都是假的
+# （live_123456_SecretKey 之類），會被 generic-api-key 規則誤報，所以只放行 src/test/；其他規則照預設。
+[extend]
+useDefault = true
+
+[allowlist]
+description = "單元測試的假金鑰"
+paths = ['''(^|/)src/test/''']

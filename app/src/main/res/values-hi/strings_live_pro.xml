@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  直播 Pro 的付費牆內容（docs/28 §9.2、§9.3、§9.7）。key 前綴 live_pro_。
+  文案規則（docs/28 §9.3 第 1、2 點）：不寫「沒有訂閱」「永久」「一次付清就是全部」「以後所有功能」，
+  寫的是買斷「目前的」Pro 功能。不得含主機商標字樣（04 §5.6）。
+  這一輪只寫 en，19 語在 docs/28 第四輪統一走 android-strings-sync。
+-->
+<resources>
+
+    <!-- 付費牆標題下的一句（新用戶：進階功能在收費） -->
+    <string name="live_pro_subtitle">एक बार की ख़रीद, जो आज उपलब्ध Pro लाइव फ़ीचर अनलॉक करती है।</string>
+    <!-- 早期用戶（live_paid_since 之前裝的，進階功能免費）：取代上一句，對照表只剩關浮水印那一列。不提試用 -->
+    <string name="live_pro_subtitle_early">लाइव के सारे फ़ीचर आपके पास पहले से हैं। Pro अब सिर्फ़ एक चीज़ जोड़ता है: कोने का वॉटरमार्क बंद करना।</string>
+
+    <!-- 對照表：免費也有的列（只給新用戶看）。畫質不收費：免費就到 1080p60、手調位元率、錄影 -->
+    <string name="live_pro_row_free_live">एक प्लेटफ़ॉर्म पर 1080p60 तक लाइव, बिना समय सीमा</string>
+    <string name="live_pro_row_free_tools">सीन कार्ड और रिकॉर्डिंग</string>
+
+    <!-- 對照表：Pro 列，順序與 ProFeature 的五個 LIVE_* 對應。圖片與文字圖層還沒有介面，不列 -->
+    <string name="live_pro_row_overlays">कैमरा विंडो और उसके लिए जगह छोड़ने वाले लेआउट</string>
+    <string name="live_pro_row_vertical">वर्टिकल 9:16 लेआउट</string>
+    <!-- 程式碼：同一路最多推兩個平台，另可多送一路另一方向的版本到第三個平台 -->
+    <string name="live_pro_row_simulcast">एक साथ दो प्लेटफ़ॉर्म, साथ में दूसरे आकार की एक कॉपी भी</string>
+    <string name="live_pro_row_replay">पिछले 30 सेकंड का इंस्टेंट रीप्ले</string>
+    <string name="live_pro_row_watermark">कोने का वॉटरमार्क बंद करें</string>
+
+    <!-- 對照表下的一行：既有的串流功能本來就免費，Pro 只多直播這一組 -->
+    <string name="live_pro_existing_free">1080p और 60 fps तक कंसोल पर खेलना, कंट्रोलर मोड, घर से बाहर खेलना और Android TV पहले से मुफ़्त हैं। Pro सिर्फ़ ऊपर वाले लाइव फ़ीचर जोड़ता है।</string>
+
+    <!-- 從試用結束的總結頁進來時（PaywallSource.LIVE_TRIAL_END） -->
+    <string name="live_pro_trial_end_note">आपके Pro ट्रायल लाइव ख़त्म हो गए हैं। आपका कैमरा, लेआउट और बाकी सेटिंग्स सेव हैं, और Pro अनलॉक करते ही वापस आ जाती हैं।</string>
+
+    <!-- 已解鎖 -->
+    <string name="live_pro_unlocked_desc">ऊपर वाले Pro लाइव फ़ीचर अनलॉक हैं।</string>
+    <!-- 早期用戶買完：表上只有浮水印，直接說去哪裡關 -->
+    <string name="live_pro_unlocked_desc_early">अब आप लाइव पैनल के “सीन” टैब पर “वॉटरमार्क” में वॉटरमार्क बंद कर सकते हैं।</string>
+
+    <!--
+      設定頁 Pro 入口的副標，取代 settings_row_pro_subtitle（那一句列的是 17 D10 起已經免費的功能）。
+      第一條給新用戶，_early 給早期用戶（進階功能本來就免費，只講浮水印）。
+    -->
+    <string name="live_pro_settings_subtitle">कैमरा · वर्टिकल · दो प्लेटफ़ॉर्म · बिना वॉटरमार्क</string>
+    <string name="live_pro_settings_subtitle_early">कोने का वॉटरमार्क बंद करें</string>
+
+</resources>

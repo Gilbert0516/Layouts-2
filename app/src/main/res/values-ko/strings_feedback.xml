@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 의견 보내기 메일（한국어）。원문은 values/strings_feedback.xml -->
+<resources>
+    <string name="settings_feedback">의견 보내기</string>
+    <string name="settings_feedback_desc">궁금한 점, 오류, 아이디어를 메일로 보내 주세요.</string>
+    <string name="feedback_subject">Relaypad 의견</string>
+    <string name="feedback_body_hint">아래 정보는 개발자가 문제를 파악하는 데 도움이 돼요. 지우지 말고 그대로 두세요.</string>
+    <string name="feedback_body_prompt">아래에 문제나 제안을 적어 주세요:</string>
+    <string name="feedback_diagnostics_copied">진단 정보를 복사했어요</string>
+    <string name="error_no_app_to_handle">이 작업을 처리할 수 있는 앱이 없어요.</string>
+</resources>

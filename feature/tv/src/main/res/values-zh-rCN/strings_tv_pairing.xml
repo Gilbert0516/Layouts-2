@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tv_pairing_step_progress">第 %1$d 步，共 %2$d 步</string>
+    <string name="tv_pairing_method_account_id_title">输入 Account ID</string>
+    <string name="tv_pairing_method_account_id_desc">所有主机都能用。从手机上的 app 里复制过来。</string>
+    <string name="tv_pairing_account_id_where">在手机上打开 Relaypad，进入“设置 → 账号”就能看到 Account ID，照着输入到这里。</string>
+    <string name="tv_pairing_account_id_placeholder">12 个字符，通常以 = 结尾</string>
+    <string name="tv_pairing_discover_empty_desc">让电视和主机连到同一个网络，主机保持开机或待机。也可以直接在下面输入地址。</string>
+    <string name="tv_pairing_discover_network_warning">电视目前不在局域网上。局域网游玩需要电视和主机在同一个网络。</string>
+    <string name="tv_pairing_code_input_hint">先选要输入的输入框，再用数字键盘或遥控器的数字键输入。</string>
+    <string name="tv_pairing_pad_delete">删除</string>
+    <string name="tv_pairing_pad_clear">清空</string>
+    <string name="tv_pairing_saving">正在保存主机…</string>
+</resources>

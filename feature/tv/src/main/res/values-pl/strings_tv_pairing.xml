@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tv_pairing_step_progress">Krok %1$d z %2$d</string>
+    <string name="tv_pairing_method_account_id_title">Wpisz Account ID</string>
+    <string name="tv_pairing_method_account_id_desc">Działa z każdą konsolą. Skopiuj identyfikator z aplikacji na telefonie.</string>
+    <string name="tv_pairing_account_id_where">Na telefonie otwórz Relaypad i przejdź do Ustawienia → Konta, aby zobaczyć swoje Account ID, a potem wpisz je tutaj.</string>
+    <string name="tv_pairing_account_id_placeholder">12 znaków, zwykle kończy się na =</string>
+    <string name="tv_pairing_discover_empty_desc">Podłącz ten telewizor do tej samej sieci co konsola i zostaw konsolę włączoną lub w trybie spoczynku. Adres konsoli możesz też wpisać poniżej.</string>
+    <string name="tv_pairing_discover_network_warning">Ten telewizor nie jest w sieci lokalnej. Gra lokalna wymaga, żeby telewizor i konsola były w tej samej sieci.</string>
+    <string name="tv_pairing_code_input_hint">Wybierz pole, a potem wpisz cyfry klawiaturą ekranową albo przyciskami numerycznymi pilota.</string>
+    <string name="tv_pairing_pad_delete">Usuń</string>
+    <string name="tv_pairing_pad_clear">Wyczyść</string>
+    <string name="tv_pairing_saving">Zapisywanie konsoli…</string>
+</resources>

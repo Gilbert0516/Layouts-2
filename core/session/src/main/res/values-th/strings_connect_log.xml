@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="connect_log_token_refreshed">รีเฟรชการลงชื่อเข้าใช้บัญชีแล้ว</string>
+    <string name="connect_log_token_reused">การลงชื่อเข้าใช้ยังใช้ได้ ใช้ต่อเลย</string>
+    <string name="connect_log_nat_ok">ประเภทเครือข่ายเชื่อมต่อโดยตรงได้</string>
+    <string name="connect_log_nat_strict">ประเภทเครือข่ายเข้มงวด อาจต้องลองอีกครั้ง</string>
+    <string name="connect_log_upnp_searching">กำลังถามเราเตอร์เรื่อง UPnP…</string>
+    <string name="connect_log_upnp_found">เราเตอร์รองรับ UPnP เปิดพอร์ตแล้ว</string>
+    <string name="connect_log_upnp_not_found">เราเตอร์ไม่มี UPnP ข้ามไป</string>
+    <string name="connect_log_upnp_skipped">เครือข่ายนี้เคยตรวจแล้วว่าไม่มี UPnP ข้ามไป</string>
+    <string name="connect_log_public_address">ที่อยู่สาธารณะ: %1$s</string>
+    <string name="connect_log_public_address_found">พบที่อยู่สาธารณะแล้ว</string>
+    <string name="connect_log_session_created">เปิดเซสชันบน PlayStation Network แล้ว</string>
+    <string name="connect_log_console_notified">ขอให้ PlayStation Network แจ้งเครื่องเกมแล้ว</string>
+    <string name="connect_log_waiting_console">กำลังรอเครื่องเกมตอบกลับ…</string>
+    <string name="connect_log_console_answered_from">เครื่องเกมตอบกลับจาก %1$s</string>
+    <string name="connect_log_console_answered">เครื่องเกมตอบกลับแล้ว</string>
+    <string name="connect_log_connected">เชื่อมต่อโดยตรงสำเร็จ</string>
+    <string name="connect_log_retrying">ครั้งแรกไปไม่ถึง กำลังลองวิธีอื่น</string>
+    <string name="connect_log_registering">กำลังลงทะเบียนโทรศัพท์นี้กับเครื่องเกม…</string>
+    <string name="connect_log_registered_with">ลงทะเบียนกับ %1$s แล้ว</string>
+    <string name="connect_log_registered">ลงทะเบียนกับเครื่องเกมแล้ว</string>
+    <string name="connect_log_failed">รอบนี้เชื่อมต่อไม่สำเร็จ</string>
+</resources>

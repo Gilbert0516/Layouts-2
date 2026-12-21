@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Konsol yönetimi listesi -->
+    <string name="hosts_manage_title">Konsollar</string>
+    <string name="hosts_manage_back">Geri</string>
+    <string name="hosts_manage_unit">BİRİM %1$02d</string>
+    <string name="hosts_manage_status_ready">Hazır</string>
+    <string name="hosts_manage_status_rest">Dinlenme modu</string>
+    <string name="hosts_manage_status_offline">Bu ağda değil</string>
+    <string name="hosts_manage_wake">Uyandır</string>
+    <string name="hosts_manage_dismiss">Kapat</string>
+    <string name="hosts_manage_running_now">Oynanıyor: %1$s</string>
+    <string name="hosts_manage_last_connected_at">Son bağlantı %1$s</string>
+    <string name="hosts_manage_never_connected">Hiç bağlanılmadı</string>
+    <string name="hosts_manage_empty_title">Henüz konsol yok</string>
+    <string name="hosts_manage_empty_desc">Bir konsolu bir kez kurun, bu listede kalsın.</string>
+    <string name="hosts_manage_empty_action">Konsol kur</string>
+    <string name="hosts_manage_add_another">Başka bir konsol ekle</string>
+    <string name="hosts_manage_wake_no_address">Bu konsol için henüz adres yok. Önce tarama yapın.</string>
+
+    <!-- Konsol ayrıntıları -->
+    <string name="hosts_manage_detail_untitled">Konsol</string>
+    <string name="hosts_manage_section_console">Konsol</string>
+    <string name="hosts_manage_section_account">Hesap</string>
+    <string name="hosts_manage_section_actions">Eylemler</string>
+    <string name="hosts_manage_row_name">Ad</string>
+    <string name="hosts_manage_row_generation">Nesil</string>
+    <string name="hosts_manage_row_system">Sistem sürümü</string>
+    <string name="hosts_manage_row_address">Adres</string>
+    <string name="hosts_manage_row_paired">Eşleştirildi</string>
+    <string name="hosts_manage_row_last_connected">Son bağlantı</string>
+    <string name="hosts_manage_generation_4">4. nesil</string>
+    <string name="hosts_manage_generation_5">5. nesil</string>
+    <string name="hosts_manage_value_unknown">Bilinmiyor</string>
+    <string name="hosts_manage_value_never">Hiç</string>
+    <string name="hosts_manage_cancel">İptal</string>
+    <string name="hosts_manage_rename_title">Konsolu yeniden adlandır</string>
+    <string name="hosts_manage_rename_desc">Bu ad yalnızca bu uygulamanın içinde kullanılır.</string>
+    <string name="hosts_manage_rename_label">Ad</string>
+    <string name="hosts_manage_rename_confirm">Kaydet</string>
+    <string name="hosts_manage_account_none">Yok</string>
+    <string name="hosts_manage_account_title">Konsol hesabı</string>
+    <string name="hosts_manage_account_desc">Bu konsolun eşleştirildiği hesabı seçin.</string>
+    <string name="hosts_manage_account_empty">Ayarlar → Hesaplar bölümünden bir hesap ekleyin</string>
+    <string name="hosts_manage_account_done">Bitti</string>
+    <string name="hosts_manage_repair">Yeniden eşleştir</string>
+    <string name="hosts_manage_repair_notice">Geri yükleme sonrasında eşleştirme anahtarları eksik. Yeniden eşleştirin.</string>
+    <string name="hosts_manage_forget">Bu konsolu unut</string>
+    <string name="hosts_manage_forget_title">Bu konsol unutulsun mu?</string>
+    <string name="hosts_manage_forget_desc">Bir sonraki oturumdan önce yeniden eşleştirmeniz gerekecek.</string>
+    <string name="hosts_manage_forget_confirm">Unut</string>
+
+    <!-- Hesaplar sayfası -->
+    <string name="hosts_accounts_title">Hesaplar</string>
+    <string name="hosts_accounts_back">Geri</string>
+    <string name="hosts_accounts_empty_title">Henüz hesap yok</string>
+    <string name="hosts_accounts_empty_desc">Bir konsolu eşleştirmek ve ev ağınızın dışından bağlanmak için hesap gerekir.</string>
+    <string name="hosts_accounts_add">Hesap ekle</string>
+    <string name="hosts_accounts_cancel">İptal</string>
+    <string name="hosts_accounts_signed_in">Giriş yapıldı</string>
+    <string name="hosts_accounts_online_id_only">Yalnızca Online ID</string>
+    <string name="hosts_accounts_expired">%1$s · Girişin süresi doldu</string>
+    <string name="hosts_accounts_needs_relogin">%1$s · Uzaktan bağlantı için yeniden giriş yapın</string>
+    <string name="hosts_accounts_remove">Kaldır</string>
+    <string name="hosts_accounts_remove_title">Bu hesap kaldırılsın mı?</string>
+    <string name="hosts_accounts_remove_desc">Bu hesaba bağlı konsollar yerel olarak çalışmayı sürdürür, ancak siz yenisini seçene kadar hesapsız kalır.</string>
+    <string name="hosts_accounts_remove_confirm">Kaldır</string>
+    <string name="hosts_accounts_account_id_copy">Kopyala</string>
+    <string name="hosts_accounts_account_id_copied">Account ID kopyalandı</string>
+
+    <string name="hosts_psn_match_title">Hesabınızdaki konsollar</string>
+    <string name="hosts_psn_match_back">Geri</string>
+    <string name="hosts_psn_match_subtitle">Hesabınızdaki hangi konsolun bu telefonda zaten eşleştirilmiş olan konsol olduğunu seçin. Eşleme hatırlanır; sonradan konsolun adını değiştirmek ya da ikinci bir konsol eşleştirmek onu bozmaz.</string>
+    <plurals name="hosts_psn_match_auto">
+        <item quantity="one">%1$d konsol ada göre otomatik eşlendi.</item>
+        <item quantity="other">%1$d konsol ada göre otomatik eşlendi.</item>
+    </plurals>
+    <string name="hosts_psn_match_unbound">Henüz eşlenmedi · seçmek için dokunun</string>
+    <string name="hosts_psn_match_bound">%1$s ile eşlendi</string>
+    <string name="hosts_psn_match_disabled">Uzaktan bağlantı bu konsolun kendisinde kapalı; orada açılana kadar bağlanma başarısız olur.</string>
+    <string name="hosts_psn_match_pick_title">Bu, eşleştirilmiş konsollardan hangisi?</string>
+    <string name="hosts_psn_match_pick_desc">Bu telefondaki karşılık gelen konsolu seçin. Uzaktan bağlantı için konsolun en az bir kez burada eşleştirilmiş olması gerekir.</string>
+    <string name="hosts_psn_match_pick_empty">Bu telefonda henüz hiç konsol eşleştirilmedi. Önce ana ekrandan bir konsol eşleştirin.</string>
+    <string name="hosts_psn_match_current">Geçerli</string>
+    <string name="hosts_psn_match_choose">Seç</string>
+    <string name="hosts_psn_match_unbind">Bu eşlemeyi temizle</string>
+    <string name="hosts_psn_match_cancel">İptal</string>
+    <string name="hosts_psn_match_none_title">Konsol bulunamadı</string>
+    <string name="hosts_psn_match_none_desc">Bu hesapta uzaktan bağlantı için kullanılabilecek bir konsol yok. Konsolda uzaktan bağlantının açık olduğunu kontrol edin.</string>
+    <string name="hosts_psn_match_needs_relogin">Uzaktan bağlantı için kullanmak üzere hesabınıza yeniden giriş yapın.</string>
+    <string name="hosts_psn_match_no_account">Önce bir hesap ekleyin. Uygulama içinden ya da tarayıcıyla giriş yapmak olur; Online ID ile arama olmaz, çünkü uzaktan bağlantı tam bir giriş gerektirir.</string>
+</resources>

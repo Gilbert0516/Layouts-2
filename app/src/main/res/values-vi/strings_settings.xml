@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 設定頁新增列 -->
+    <string name="settings_section_pro">Pro</string>
+    <string name="settings_row_pro">Nâng cấp lên Pro</string>
+    <string name="settings_row_pro_subtitle">1080p · 60 fps · Kết nối từ xa · TV</string>
+    <string name="settings_row_pro_unlocked">Đã mở khóa Pro</string>
+    <string name="settings_row_pro_unlocked_subtitle">Mọi tính năng Pro đều đã sẵn sàng trên thiết bị này.</string>
+    <string name="settings_row_scaling">Tỷ lệ hiển thị</string>
+    <string name="settings_row_scaling_subtitle">Chạm để đổi cách hình lấp đầy màn hình</string>
+    <string name="settings_row_mobile_data">Dữ liệu di động</string>
+    <string name="settings_row_mobile_data_subtitle">Dùng 720p ở 30 fps khi dùng dữ liệu di động</string>
+    <string name="settings_row_pip">Cửa sổ nổi</string>
+    <string name="settings_row_pip_subtitle">Tiếp tục stream trong cửa sổ nhỏ khi bạn rời ứng dụng</string>
+    <string name="settings_row_gamepads">Gán phím</string>
+    <string name="settings_row_gamepads_subtitle">Tay cầm vật lý</string>
+    <string name="settings_row_privacy">Quyền riêng tư</string>
+    <string name="settings_row_privacy_subtitle">Chúng tôi thu thập gì và không thu thập gì</string>
+    <string name="settings_row_about">Giới thiệu</string>
+
+    <!-- 畫質頁 -->
+    <string name="quality_title">Chất lượng hình ảnh</string>
+    <string name="quality_section_resolution">Độ phân giải</string>
+    <string name="quality_section_fps">Tốc độ khung hình</string>
+    <string name="quality_section_codec">Codec</string>
+    <string name="quality_section_scaling">Tỷ lệ hiển thị</string>
+    <string name="quality_scaling_fit">Vừa màn hình</string>
+    <string name="quality_scaling_fit_subtitle">Hiện trọn hình; có viền đen khi tỷ lệ khác nhau</string>
+    <string name="quality_scaling_stretch">Kéo giãn cho đầy</string>
+    <string name="quality_scaling_stretch_subtitle">Lấp đầy màn hình và làm hình bị méo</string>
+    <string name="quality_scaling_crop">Phóng to cho đầy</string>
+    <string name="quality_scaling_crop_subtitle">Lấp đầy màn hình và cắt mất phần rìa</string>
+    <string name="quality_section_bitrate">Bitrate</string>
+    <string name="quality_summary_format">%1$s · %2$d fps</string>
+    <string name="quality_fps_format">%1$d fps</string>
+    <string name="quality_bitrate_auto">Tự động</string>
+    <string name="quality_bitrate_auto_subtitle">Dùng bitrate đề xuất cho độ phân giải đang chọn</string>
+    <string name="quality_bitrate_manual">Thủ công</string>
+    <string name="quality_codec_unsupported_device">Thiết bị này không hỗ trợ</string>
+    <string name="quality_codec_unsupported_screen">Màn hình này không hỗ trợ HDR</string>
+    <string name="quality_codec_unavailable">Tạm thời không dùng được</string>
+    <string name="quality_codec_ps5_only">Chỉ PS5; PS4 luôn stream bằng H.264</string>
+    <string name="quality_section_decoder">Bộ giải mã</string>
+    <string name="quality_decoder_auto">Tự động</string>
+    <string name="quality_decoder_auto_desc">Tự chọn bộ giải mã phần cứng có độ trễ thấp khi có sẵn</string>
+    <string name="quality_decoder_hardware">Chỉ dùng phần cứng</string>
+    <string name="quality_decoder_hardware_desc">Không bao giờ chuyển sang bộ giải mã phần mềm</string>
+    <string name="quality_decoder_hw">Phần cứng</string>
+    <string name="quality_decoder_sw">Phần mềm</string>
+    <string name="quality_decoder_low_latency">độ trễ thấp</string>
+
+    <!-- FSR（Pro，02 §4）：設定改了要下一場串流才生效，因為 GL 路徑是另一條管線 -->
+    <string name="quality_section_enhance">Tăng cường</string>
+    <string name="quality_fsr">Nâng cấp FSR</string>
+    <string name="quality_fsr_subtitle">Nâng cấp hình ảnh từ stream để lấp đầy màn hình và làm nét hơn</string>
+    <string name="quality_fsr_sharpening_format">Mức làm nét: %1$s</string>
+    <string name="quality_fsr_restart">Có hiệu lực từ lần bắt đầu stream tiếp theo</string>
+    <string name="quality_hint">Bản miễn phí stream ở mức tối đa 720p · 30 fps. Các mức cao hơn cần Pro.</string>
+
+    <!-- 隱私頁 -->
+    <string name="privacy_title">Quyền riêng tư</string>
+    <string name="privacy_collect_title">Chúng tôi thu thập gì</string>
+    <string name="privacy_collect_body">Các sự kiện sử dụng ẩn danh và cấu hình từ xa, để chúng tôi biết màn hình nào đang hỏng và tắt được một tính năng khi bản cập nhật của máy chơi game làm nó hỏng. Bạn có thể tắt phần thống kê ở bên dưới. Sự kiện không bao giờ mang theo Account ID, địa chỉ IP hay tên máy chơi game của bạn.</string>
+    <string name="privacy_no_collect_title">Chúng tôi không thu thập gì</string>
+    <string name="privacy_no_collect_body">Ứng dụng này không có tài khoản, và giữa bạn với máy chơi game không có máy chủ nào của chúng tôi. Khóa ghép nối và token đăng nhập được mã hóa bằng Android Keystore và ở lại trên thiết bị này. Không có gì bạn nhập được gửi cho chúng tôi. Ngoại lệ duy nhất là khi tra Online ID: tên bạn gõ sẽ được gửi tới một dịch vụ công khai của bên thứ ba (psn.flipscreen.games) để tìm Account ID của bạn.</string>
+    <string name="privacy_signin_title">Vì sao phải đăng nhập</string>
+    <string name="privacy_signin_body">Trang đăng nhập thuộc về nhà sản xuất máy chơi game, không phải của chúng tôi. Token đăng nhập ở lại trên thiết bị này và chỉ được gửi tới các dịch vụ của nhà sản xuất máy chơi game: để đọc về Account ID của bạn, liệt kê các máy chơi game trên tài khoản, thiết lập máy chơi game mà không cần mã, kết nối từ bên ngoài mạng nhà bạn, và để Chẩn đoán kết nối kiểm tra xem Remote Play có đang bật hay không.</string>
+
+    <!-- 關於頁 -->
+    <string name="about_title">Giới thiệu</string>
+    <string name="about_row_source">Mã nguồn</string>
+    <string name="about_section_help">Trợ giúp</string>
+    <string name="about_section_app">Thông tin ứng dụng</string>
+    <string name="about_trademark_title">Thông báo về nhãn hiệu</string>
+    <string name="about_trademark_notice">PlayStation®, PS4® và PS5® là nhãn hiệu của Sony Interactive Entertainment Inc. Relaypad là ứng dụng Remote Play độc lập dành cho các máy chơi game đó, không liên kết với Sony, không được Sony cấp phép hay chứng thực. Ứng dụng này dành để dùng trên phần cứng bạn sở hữu, với tài khoản của chính bạn và với nội dung bạn sở hữu hoặc được cấp phép sử dụng. Relaypad không phá vỡ biện pháp chống sao chép, không vượt qua bất kỳ khâu kiểm tra tài khoản hay giấy phép nào, và không tiếp tay cho vi phạm bản quyền.</string>
+
+    <!-- 開源授權二級頁 -->
+    <string name="licenses_title">Giấy phép nguồn mở</string>
+    <string name="licenses_summary">Ứng dụng này là phần mềm tự do, phát hành theo giấy phép AGPL-3.0.</string>
+    <string name="licenses_summary_with_source">Ứng dụng này là phần mềm tự do, phát hành theo giấy phép AGPL-3.0. Mã nguồn: %1$s</string>
+    <string name="licenses_section_third_party">Thành phần của bên thứ ba</string>
+    <string name="licenses_section_license">Giấy phép</string>
+    <string name="licenses_loading">Đang tải…</string>
+
+</resources>

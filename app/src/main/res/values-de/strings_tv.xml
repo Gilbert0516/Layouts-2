@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="tv_home_subtitle">Konsole zum Spielen wählen</string>
+    <string name="tv_home_add_host">Konsole hinzufügen</string>
+    <string name="tv_home_add_host_subtitle">Mit der PIN von der Konsole koppeln</string>
+    <string name="tv_home_empty_description">Koppeln Sie eine Konsole im selben Heimnetzwerk und verbinden Sie dann einen Controller, um mit dem Streaming zu beginnen.</string>
+    <string name="tv_home_need_gamepad">Verbinden Sie zum Streamen einen Controller. Bluetooth und USB funktionieren beide.</string>
+
+    <string name="tv_host_status_standby">Ruhemodus</string>
+    <string name="tv_host_status_offline">Offline</string>
+    <string name="tv_host_status_searching">Suche…</string>
+    <string name="tv_host_playing">Spielt %1$s</string>
+
+    <string name="tv_paywall_same_account">Pro auf dem Telefon mit demselben Google-Konto gekauft? Dann wird es hier automatisch freigeschaltet. Falls nicht, drücken Sie „Kauf wiederherstellen“.</string>
+    <string name="tv_settings_restore_subtitle">Auf dem Telefon gekauft? Stellen Sie den Kauf auf diesem Fernseher wieder her.</string>
+
+</resources>

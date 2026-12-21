@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tv_stream_pro_title">ปลดล็อกการสตรีมบนทีวี</string>
+    <string name="tv_stream_pro_body">การสตรีมบน Android TV เป็นส่วนหนึ่งของ Pro ถ้าคุณซื้อ Pro บนโทรศัพท์ด้วยบัญชี Google เดียวกันไว้แล้ว ที่นี่ก็จะปลดล็อกด้วย</string>
+    <string name="tv_stream_pro_action">ปลดล็อก Pro</string>
+    <string name="tv_stream_back">ย้อนกลับ</string>
+    <string name="tv_stream_gamepad_title">เชื่อมต่อคอนโทรลเลอร์เพื่อเริ่ม</string>
+    <string name="tv_stream_gamepad_body">จับคู่คอนโทรลเลอร์กับทีวีเครื่องนี้ผ่านบลูทูธ หรือเสียบด้วยสาย USB การสตรีมจะเริ่มเองเมื่อเชื่อมต่อแล้ว</string>
+    <string name="tv_stream_gamepad_lost">คอนโทรลเลอร์หลุดการเชื่อมต่อ เชื่อมต่อใหม่เพื่อเล่นต่อ</string>
+    <string name="tv_stream_back_again">กดย้อนกลับอีกครั้งเพื่อจบเซสชัน</string>
+    <string name="tv_stream_panel_hint">กด OK บนรีโมท หรือกด L1 + R1 + L3 + R3 ค้างไว้ เพื่อเปิดแผงลัด</string>
+    <string name="tv_stream_waking">กำลังปลุกเครื่องเกม (ครั้งที่ %1$d)</string>
+    <string name="tv_stream_waking_body">เครื่องเกมยังไม่ตอบสนอง ส่งสัญญาณปลุกไปแล้ว และจะลองต่อไปอีกราว 30 วินาที</string>
+    <string name="tv_stream_on">เปิด</string>
+    <string name="tv_stream_off">ปิด</string>
+</resources>

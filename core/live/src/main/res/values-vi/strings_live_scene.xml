@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 直播場景卡片上的預設大字（docs/28 §5.1）。觀眾看得到，使用者沒自訂時才用。保持一行內能放完 -->
+    <string name="live_card_starting">Sắp bắt đầu</string>
+    <string name="live_card_brb">Quay lại ngay</string>
+    <string name="live_card_ended">Cảm ơn đã xem</string>
+    <!-- 主機不允許顯示目前畫面時（例如系統選單、部分過場），蓋在遊戲區給觀眾看 -->
+    <string name="live_scene_blocked">Phần này không được hiện trên livestream</string>
+    <!-- 主播開了隱私遮罩（輸入密碼、看訊息時），蓋在遊戲區給觀眾看 -->
+    <string name="live_scene_privacy">Màn hình tạm ẩn</string>
+</resources>

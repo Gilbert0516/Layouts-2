@@ -1,0 +1,150 @@
+#
+# Version Catalog：全專案唯一版本來源。
+#
+# 工具鏈：本機 JDK 17，AGP 9.x 需要 JDK 21，因此鎖 AGP 8.13.x（要求 Gradle >= 8.13）。
+# compileSdk / targetSdk 36 依 Play 2026 年要求；minSdk 26 依 01 §7。
+#
+[versions]
+compileSdk = "36"
+targetSdk = "36"
+minSdk = "26"
+
+agp = "8.13.2"
+kotlin = "2.2.21"
+# NDK r28 預設 16KB 對齊；CMake 用 SDK 內建 3.22.1（02 §13）
+ndk = "28.2.13676358"
+cmake = "3.22.1"
+
+coreKtx = "1.16.0"
+# 冷啟動品牌 splash（docs/14 §5）；1.2.0 修掉 1.0.x 在 edge-to-edge 下退場時的位移
+splashscreen = "1.2.0"
+lifecycle = "2.9.4"
+activityCompose = "1.10.1"
+composeBom = "2025.10.01"
+coroutines = "1.10.2"
+# Oboe 以 prefab 引入，原生層 CMake 用 find_package(oboe CONFIG)
+oboe = "1.9.3"
+
+# --- DI / 導航 / 資料 ---
+# KSP 版本前段必須等於 Kotlin 版本
+ksp = "2.2.21-2.0.5"
+# Hilt 2.59 起要求 AGP 9.x；本專案鎖 AGP 8.13（JDK 17），停在 2.58
+hilt = "2.58"
+hiltNavigationCompose = "1.3.0"
+navigationCompose = "2.9.8"
+room = "2.8.4"
+# DataStore 停在 1.1.x：1.2.x 要求更新的 KMP 工具鏈
+datastore = "1.1.7"
+# Chrome Custom Tabs（帳號路徑 B）
+browser = "1.9.0"
+# WebView 的相容 API（內嵌登入頁的 UA Client Hints 與 WebView 版本查詢，docs/16 §2.3）
+webkit = "1.14.0"
+# 佈局與映射的 JSON（純 Kotlin，JVM 可測）
+kotlinxSerialization = "1.9.0"
+# --- AI 副駕駛（docs/23/06 §3.3）：openai-kotlin 一個庫配三個 OpenAI 相容 base URL；
+# Ktor 鎖在 openai-kotlin 4.1.0 自己相依的 3.0.0，兩邊版本不一致會在執行期找不到 engine API
+openaiKotlin = "4.1.0"
+ktor = "3.0.0"
+
+# --- 直播助手（docs/28）---
+# 平台 API 與聊天室的 HTTP／WebSocket。鎖在 Ktor 3.0.0 自己帶的 4.12.0，依賴樹裡只留一個版本
+okhttp = "4.12.0"
+# 鏡頭小窗（docs/28 §7.5）
+camerax = "1.4.2"
+
+# --- 變現與統計（corekit）---
+firebaseBom = "33.9.0"
+firebaseConfig = "22.1.0"
+playBilling = "8.3.0"
+androidxAnnotation = "1.7.1"
+googleServices = "4.4.3"
+
+# --- M3 形態擴展（docs/11）---
+# 視窗尺寸與摺疊狀態（平板與摺疊機分割佈局）
+androidxWindow = "1.4.0"
+# 桌面小工具
+glance = "1.1.1"
+# Play In-App Review（好評引導）
+playReview = "2.0.2"
+playAppUpdate = "2.1.0"
+# Android TV 介面（M3b，docs/11 D2：Compose for TV，不用 Leanback）
+tvMaterial = "1.0.1"
+# 直播助手 YouTube 一鍵登入（docs/28 §6.2）：Google Identity Services 的 AuthorizationClient。
+# Android 上新建的 OAuth client 已不支援自訂 scheme 回跳，這是唯一不需要 client secret 的做法
+playServicesAuth = "21.6.0"
+# 直播助手掃 QR 匯入金鑰（docs/33 §4.4）：Google Code Scanner，掃描畫面由 Play 服務提供，不用宣告相機權限
+playServicesCodeScanner = "16.1.0"
+
+junit = "4.13.2"
+# instrumented test（只有 core-data 的 migration 測試用到）
+androidxTestJunit = "1.3.0"
+androidxTestRunner = "1.7.0"
+
+[libraries]
+androidx-core-ktx = { module = "androidx.core:core-ktx", version.ref = "coreKtx" }
+androidx-core-splashscreen = { module = "androidx.core:core-splashscreen", version.ref = "splashscreen" }
+androidx-lifecycle-runtime-ktx = { module = "androidx.lifecycle:lifecycle-runtime-ktx", version.ref = "lifecycle" }
+androidx-lifecycle-runtime-compose = { module = "androidx.lifecycle:lifecycle-runtime-compose", version.ref = "lifecycle" }
+androidx-lifecycle-viewmodel-compose = { module = "androidx.lifecycle:lifecycle-viewmodel-compose", version.ref = "lifecycle" }
+androidx-activity-compose = { module = "androidx.activity:activity-compose", version.ref = "activityCompose" }
+kotlinx-coroutines-android = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-android", version.ref = "coroutines" }
+kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "coroutines" }
+
+androidx-compose-bom = { module = "androidx.compose:compose-bom", version.ref = "composeBom" }
+androidx-compose-ui = { module = "androidx.compose.ui:ui" }
+androidx-compose-ui-graphics = { module = "androidx.compose.ui:ui-graphics" }
+androidx-compose-ui-tooling = { module = "androidx.compose.ui:ui-tooling" }
+androidx-compose-ui-tooling-preview = { module = "androidx.compose.ui:ui-tooling-preview" }
+androidx-compose-material3 = { module = "androidx.compose.material3:material3" }
+
+google-oboe = { module = "com.google.oboe:oboe", version.ref = "oboe" }
+
+androidx-compose-foundation = { module = "androidx.compose.foundation:foundation" }
+androidx-navigation-compose = { module = "androidx.navigation:navigation-compose", version.ref = "navigationCompose" }
+hilt-android = { module = "com.google.dagger:hilt-android", version.ref = "hilt" }
+hilt-compiler = { module = "com.google.dagger:hilt-android-compiler", version.ref = "hilt" }
+androidx-hilt-navigation-compose = { module = "androidx.hilt:hilt-navigation-compose", version.ref = "hiltNavigationCompose" }
+androidx-room-runtime = { module = "androidx.room:room-runtime", version.ref = "room" }
+androidx-room-ktx = { module = "androidx.room:room-ktx", version.ref = "room" }
+androidx-room-compiler = { module = "androidx.room:room-compiler", version.ref = "room" }
+androidx-datastore-preferences = { module = "androidx.datastore:datastore-preferences", version.ref = "datastore" }
+androidx-browser = { module = "androidx.browser:browser", version.ref = "browser" }
+androidx-webkit = { module = "androidx.webkit:webkit", version.ref = "webkit" }
+kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "kotlinxSerialization" }
+androidx-annotation = { module = "androidx.annotation:annotation", version.ref = "androidxAnnotation" }
+openai-client = { module = "com.aallam.openai:openai-client", version.ref = "openaiKotlin" }
+ktor-client-okhttp = { module = "io.ktor:ktor-client-okhttp", version.ref = "ktor" }
+ktor-client-core = { module = "io.ktor:ktor-client-core", version.ref = "ktor" }
+okhttp = { module = "com.squareup.okhttp3:okhttp", version.ref = "okhttp" }
+androidx-camera-core = { module = "androidx.camera:camera-core", version.ref = "camerax" }
+androidx-camera-camera2 = { module = "androidx.camera:camera-camera2", version.ref = "camerax" }
+androidx-camera-lifecycle = { module = "androidx.camera:camera-lifecycle", version.ref = "camerax" }
+firebase-bom = { module = "com.google.firebase:firebase-bom", version.ref = "firebaseBom" }
+firebase-analytics = { module = "com.google.firebase:firebase-analytics" }
+firebase-config = { module = "com.google.firebase:firebase-config", version.ref = "firebaseConfig" }
+play-billing = { module = "com.android.billingclient:billing", version.ref = "playBilling" }
+androidx-window = { module = "androidx.window:window", version.ref = "androidxWindow" }
+androidx-glance-appwidget = { module = "androidx.glance:glance-appwidget", version.ref = "glance" }
+play-review-ktx = { module = "com.google.android.play:review-ktx", version.ref = "playReview" }
+play-app-update-ktx = { module = "com.google.android.play:app-update-ktx", version.ref = "playAppUpdate" }
+androidx-tv-material = { module = "androidx.tv:tv-material", version.ref = "tvMaterial" }
+play-services-auth = { module = "com.google.android.gms:play-services-auth", version.ref = "playServicesAuth" }
+play-services-code-scanner = { module = "com.google.android.gms:play-services-code-scanner", version.ref = "playServicesCodeScanner" }
+
+junit = { module = "junit:junit", version.ref = "junit" }
+kotlin-test-junit = { module = "org.jetbrains.kotlin:kotlin-test-junit", version.ref = "kotlin" }
+# Room 的 migration 測試（MigrationTestHelper）走 instrumented test，需要真機或模擬器
+androidx-room-testing = { module = "androidx.room:room-testing", version.ref = "room" }
+androidx-test-ext-junit = { module = "androidx.test.ext:junit", version.ref = "androidxTestJunit" }
+androidx-test-runner = { module = "androidx.test:runner", version.ref = "androidxTestRunner" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+android-library = { id = "com.android.library", version.ref = "agp" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
+google-services = { id = "com.google.gms.google-services", version.ref = "googleServices" }
+ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
+hilt = { id = "com.google.dagger.hilt.android", version.ref = "hilt" }
+room = { id = "androidx.room", version.ref = "room" }

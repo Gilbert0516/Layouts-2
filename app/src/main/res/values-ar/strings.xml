@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="host_state_ready">جاهز</string>
+    <string name="console_generation_4">الجيل الرابع</string>
+    <string name="console_generation_5">الجيل الخامس</string>
+
+
+    <string name="action_controller_mode">يد التحكم</string>
+    <string name="action_stream_mode">البث</string>
+    <string name="action_ok">موافق</string>
+
+
+
+    <!-- الصفحة الرئيسية -->
+    <string name="home_subtitle">// Lobby</string>
+    <string name="home_section_hosts">أجهزة الألعاب</string>
+    <string name="home_notice_dismiss">إخفاء</string>
+    <string name="device_warning_body">قد يجد هذا الهاتف صعوبة في البث: %1$s. ما زال يمكنك المحاولة؛ و720p / 30 fps هو الإعداد الأكثر أمانًا.</string>
+    <string name="device_warning_reason_separator">"، "</string>
+    <string name="device_warning_reason_ram">ذاكرة أقل من 4 GB</string>
+    <string name="device_warning_reason_low_ram">وضع الأجهزة منخفضة الذاكرة</string>
+    <string name="device_warning_reason_decoder">بلا وحدة فك ترميز فيديو عتادية</string>
+    <string name="home_section_modes">اللعب</string>
+    <string name="home_section_doctor">الاتصال</string>
+    <string name="home_empty_title">لا يوجد جهاز ألعاب بعد</string>
+    <string name="home_empty_description">يتيح لك Relaypad اللعب على جهاز PS5 أو PS4 الذي تملكه بالفعل. لا يتضمن ألعابًا ولا لعبًا سحابيًا خاصًا به.</string>
+    <string name="home_empty_action">إعداد جهاز ألعاب</string>
+    <string name="home_add_host">إضافة جهاز ألعاب آخر</string>
+    <string name="home_manage_hosts">إدارة</string>
+    <string name="home_host_paired">مقترن</string>
+    <string name="home_host_never_connected">لم يتم الاتصال به بعد</string>
+    <string name="home_host_status_lan_ready">على هذه الشبكة · مشغّل</string>
+    <string name="home_host_status_lan_standby">على هذه الشبكة · وضع السكون</string>
+    <string name="home_host_status_searching">جارٍ البحث عنه…</string>
+    <string name="home_host_status_away">ليس على هذه الشبكة</string>
+    <string name="home_host_status_offline">غير متصل</string>
+    <string name="home_host_running_app">قيد اللعب: %1$s</string>
+    <string name="home_play_searching">جارٍ البحث عن جهاز الألعاب…</string>
+    <string name="home_play_waking">جارٍ إيقاظه…</string>
+    <string name="home_play_cancel">إلغاء</string>
+    <string name="home_mode_stream">البث</string>
+    <string name="home_mode_remote">عن بُعد</string>
+    <string name="home_mode_pad">يد التحكم</string>
+    <string name="home_start_stream">ابدأ البث</string>
+    <string name="home_start_remote">العب عن بُعد</string>
+    <string name="home_start_pad">استخدمه كيد تحكم</string>
+    <string name="home_hint_stream_ready">البث عبر هذه الشبكة بأقل تأخير</string>
+    <string name="home_hint_standby_wake">في وضع السكون. سيتم إيقاظه أولًا.</string>
+    <string name="home_hint_stream_away">غير موجود على هذه الشبكة. هل أنت خارج المنزل؟ اختر «عن بُعد».</string>
+    <string name="home_hint_remote_fallback">تعذّر العثور عليه على هذه الشبكة، لذا تم اختيار «عن بُعد». اضغط للاتصال.</string>
+    <string name="home_hint_pad_away">وضع يد التحكم يتطلب أن يكون الهاتف وجهاز الألعاب على الشبكة نفسها</string>
+    <string name="home_controller_subtitle">استخدم هذا الهاتف كيد تحكم</string>
+    <string name="home_doctor_title">تشخيص الاتصال</string>
+    <string name="home_doctor_description">يفحص شبكتك وجهاز الألعاب.</string>
+    <string name="home_doctor_action">فحص</string>
+    <string name="home_footer_unofficial">تطبيق غير رسمي، ولا صلة له بالشركة المصنّعة لجهاز الألعاب.</string>
+    <string name="action_settings">الإعدادات</string>
+    <string name="action_back">رجوع</string>
+
+    <!-- الإعدادات -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_section_consoles">أجهزة الألعاب</string>
+    <string name="settings_row_hosts">أجهزة الألعاب</string>
+    <string name="settings_row_hosts_subtitle">إعادة التسمية والإيقاظ وإعادة الإقران أو الإزالة</string>
+    <string name="settings_row_accounts">الحسابات</string>
+    <string name="settings_row_accounts_subtitle">حسابات الدخول المستخدمة في الإقران</string>
+    <string name="settings_section_stream">البث</string>
+    <string name="settings_section_pad">يد التحكم</string>
+    <string name="settings_section_network">الشبكة</string>
+    <string name="settings_section_privacy">الخصوصية</string>
+    <string name="settings_section_appearance">المظهر</string>
+    <string name="settings_section_about">حول التطبيق</string>
+    <string name="settings_row_quality">جودة الفيديو</string>
+    <string name="settings_row_layouts">تخطيطات يد التحكم</string>
+    <string name="settings_row_layouts_subtitle">تعديل تخطيطات يد التحكم على الشاشة أو إعادة تسميتها أو حذفها</string>
+    <string name="settings_row_remote">الاتصال عن بُعد</string>
+    <string name="settings_row_doctor">تشخيص الاتصال</string>
+    <string name="settings_row_doctor_subtitle">افحص الشبكة وجهاز الألعاب بنقرة واحدة</string>
+    <string name="settings_row_port_forward">تمرير منافذ الراوتر</string>
+    <string name="settings_row_port_forward_subtitle">مرِّر منافذ جهاز الألعاب على الراوتر أو أزلها</string>
+    <string name="settings_row_port_guessing">تخمين المنافذ للاتصال عن بُعد</string>
+    <string name="settings_row_port_guessing_subtitle">يفيد على نقاط الاتصال والشبكات المتشددة. يفتح عددًا أكبر من المقابس (sockets)، لذا اتركه مغلقًا ما لم يسبق أن فشل اتصال.</string>
+    <string name="settings_row_analytics">إحصاءات الاستخدام</string>
+    <string name="settings_row_analytics_subtitle">أحداث مجهولة الهوية فقط. بدون بيانات الحساب أو الشبكة.</string>
+    <string name="settings_row_theme">السمة</string>
+    <string name="settings_row_version">الإصدار</string>
+    <string name="settings_row_licenses">تراخيص المصادر المفتوحة</string>
+
+    <!-- المظهر -->
+    <string name="appearance_title">المظهر</string>
+    <string name="theme_hud_name">واجهة الحلبة</string>
+    <string name="theme_hud_description">قاعدة داكنة باردة، لوحات مشطوفة الحواف، وتوهج أزرق.</string>
+    <string name="theme_mecha_name">صناعي ميكانيكي</string>
+    <string name="theme_mecha_description">لوحات كربونية، حواف صلبة، برتقالي وأصفر تحذيري.</string>
+    <string name="theme_sunset_name">شريط الغروب</string>
+    <string name="theme_sunset_description">قاعدة أرجوانية داكنة، سماء الغروب، نيون أرجواني وسماوي.</string>
+    <string name="theme_preview_host">غرفة المعيشة</string>
+
+    <!-- Lab -->
+    <string name="home_remote_subtitle">العب من خارج شبكتك المنزلية</string>
+    <string name="home_remote_disabled">غير متاح مؤقتًا</string>
+    <string name="home_remote_host_off">اللعب عن بُعد معطّل على جهاز الألعاب</string>
+    <string name="home_remote_local_auto">جهاز الألعاب على هذه الشبكة، لذا سيكون البث محليًا</string>
+    <string name="home_remote_local_hint">جهاز الألعاب على هذه الشبكة. البث أسرع</string>
+    <string name="home_remote_needs_match">يلزم أولًا مطابقة جهاز الألعاب. المس للإعداد.</string>
+    <string name="settings_row_remote_subtitle">طابِق جهاز الألعاب واتصل من أي مكان</string>
+    <string name="settings_row_remote_prefer_local">البث المحلي في المنزل</string>
+    <string name="settings_row_remote_prefer_local_subtitle">عندما يكون جهاز الألعاب على الشبكة نفسها، يتحول الاتصال عن بُعد إلى البث المحلي. أوقفه للاتصال دائمًا عبر PSN.</string>
+
+    <!-- 直播助手（docs/28 §4.3）：設定頁的目的地管理入口。19 語等直播功能做完一次補（docs/28 §15.2） -->
+    <string name="settings_section_live">البث المباشر</string>
+    <string name="settings_row_live_destinations">الوجهات</string>
+    <string name="settings_row_live_destinations_subtitle">المنصات ومفاتيح البث المحفوظة</string>
+    <string name="settings_row_live_scene">مظهر البث</string>
+    <string name="settings_row_live_scene_subtitle">التخطيط والكاميرا والعلامة المائية</string>
+    <!-- 應用內更新（docs/38 A2）：flexible 更新下載完，畫面底部的重新啟動橫條 -->
+    <string name="update_ready_title">تم تنزيل التحديث</string>
+    <string name="update_ready_action">إعادة التشغيل</string>
+    <!-- 付費牆（docs/38 A4）：Play 在這個地區或裝置不能付款時，價格區與購買失敗提示共用 -->
+    <string name="pro_billing_unavailable">لا تتوفر عمليات الشراء في منطقتك أو على هذا الجهاز.</string>
+</resources>

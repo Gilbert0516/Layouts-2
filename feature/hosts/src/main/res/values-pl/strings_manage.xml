@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Lista konsol -->
+    <string name="hosts_manage_title">Konsole</string>
+    <string name="hosts_manage_back">Wstecz</string>
+    <string name="hosts_manage_unit">UNIT %1$02d</string>
+    <string name="hosts_manage_status_ready">Gotowa</string>
+    <string name="hosts_manage_status_rest">Tryb spoczynku</string>
+    <string name="hosts_manage_status_offline">Poza tą siecią</string>
+    <string name="hosts_manage_wake">Wybudź</string>
+    <string name="hosts_manage_dismiss">Odrzuć</string>
+    <string name="hosts_manage_running_now">W grze: %1$s</string>
+    <string name="hosts_manage_last_connected_at">Ostatnie połączenie %1$s</string>
+    <string name="hosts_manage_never_connected">Nigdy nie połączono</string>
+    <string name="hosts_manage_empty_title">Brak konsoli</string>
+    <string name="hosts_manage_empty_desc">Skonfiguruj konsolę raz, a zostanie na tej liście.</string>
+    <string name="hosts_manage_empty_action">Skonfiguruj konsolę</string>
+    <string name="hosts_manage_add_another">Dodaj kolejną konsolę</string>
+    <string name="hosts_manage_wake_no_address">Brak adresu tej konsoli. Najpierw ją wyszukaj.</string>
+
+    <!-- Szczegóły konsoli -->
+    <string name="hosts_manage_detail_untitled">Konsola</string>
+    <string name="hosts_manage_section_console">Konsola</string>
+    <string name="hosts_manage_section_account">Konto</string>
+    <string name="hosts_manage_section_actions">Akcje</string>
+    <string name="hosts_manage_row_name">Nazwa</string>
+    <string name="hosts_manage_row_generation">Generacja</string>
+    <string name="hosts_manage_row_system">Wersja systemu</string>
+    <string name="hosts_manage_row_address">Adres</string>
+    <string name="hosts_manage_row_paired">Sparowana</string>
+    <string name="hosts_manage_row_last_connected">Ostatnie połączenie</string>
+    <string name="hosts_manage_generation_4">4. generacja</string>
+    <string name="hosts_manage_generation_5">5. generacja</string>
+    <string name="hosts_manage_value_unknown">Nieznana</string>
+    <string name="hosts_manage_value_never">Nigdy</string>
+    <string name="hosts_manage_cancel">Anuluj</string>
+    <string name="hosts_manage_rename_title">Zmień nazwę konsoli</string>
+    <string name="hosts_manage_rename_desc">Ta nazwa jest używana tylko w tej aplikacji.</string>
+    <string name="hosts_manage_rename_label">Nazwa</string>
+    <string name="hosts_manage_rename_confirm">Zapisz</string>
+    <string name="hosts_manage_account_none">Brak</string>
+    <string name="hosts_manage_account_title">Konto konsoli</string>
+    <string name="hosts_manage_account_desc">Wybierz konto, z którym ta konsola jest sparowana.</string>
+    <string name="hosts_manage_account_empty">Dodaj konto w Ustawienia → Konta</string>
+    <string name="hosts_manage_account_done">Gotowe</string>
+    <string name="hosts_manage_repair">Sparuj ponownie</string>
+    <string name="hosts_manage_repair_notice">Po przywróceniu kopii brakuje kluczy parowania. Sparuj ponownie.</string>
+    <string name="hosts_manage_forget">Usuń tę konsolę</string>
+    <string name="hosts_manage_forget_title">Usunąć tę konsolę?</string>
+    <string name="hosts_manage_forget_desc">Przed kolejną sesją trzeba będzie sparować ją ponownie.</string>
+    <string name="hosts_manage_forget_confirm">Usuń</string>
+
+    <!-- Konta -->
+    <string name="hosts_accounts_title">Konta</string>
+    <string name="hosts_accounts_back">Wstecz</string>
+    <string name="hosts_accounts_empty_title">Brak konta</string>
+    <string name="hosts_accounts_empty_desc">Konto jest potrzebne do sparowania konsoli i do łączenia spoza sieci domowej.</string>
+    <string name="hosts_accounts_add">Dodaj konto</string>
+    <string name="hosts_accounts_cancel">Anuluj</string>
+    <string name="hosts_accounts_signed_in">Zalogowane</string>
+    <string name="hosts_accounts_online_id_only">Tylko Online ID</string>
+    <string name="hosts_accounts_expired">%1$s · Logowanie wygasło</string>
+
+    <string name="hosts_accounts_needs_relogin">%1$s · Zaloguj się ponownie do połączenia zdalnego</string>
+    <string name="hosts_accounts_remove">Usuń</string>
+    <string name="hosts_accounts_remove_title">Usunąć to konto?</string>
+    <string name="hosts_accounts_remove_desc">Powiązane z nim konsole nadal działają lokalnie, ale zostaną bez konta, dopóki nie wybierzesz nowego.</string>
+    <string name="hosts_accounts_remove_confirm">Usuń</string>
+    <string name="hosts_accounts_account_id_copy">Kopiuj</string>
+    <string name="hosts_accounts_account_id_copied">Skopiowano Account ID</string>
+
+    <!-- Dopasowanie konsoli (07 §3.5): usługa online podaje tylko nazwę, lokalnym kluczem jest znaleziony host id, oba trzeba raz dopasować -->
+    <string name="hosts_psn_match_title">Konsole na Twoim koncie</string>
+    <string name="hosts_psn_match_back">Wstecz</string>
+    <string name="hosts_psn_match_subtitle">Wskaż, która konsola na Twoim koncie to ta już sparowana z tym telefonem. Dopasowanie zostaje zapamiętane, więc zmiana nazwy konsoli albo późniejsze sparowanie drugiej niczego nie psuje.</string>
+    <plurals name="hosts_psn_match_auto">
+        <item quantity="one">Dopasowano automatycznie po nazwie %1$d konsolę.</item>
+        <item quantity="few">Dopasowano automatycznie po nazwie %1$d konsole.</item>
+        <item quantity="many">Dopasowano automatycznie po nazwie %1$d konsol.</item>
+        <item quantity="other">Dopasowano automatycznie po nazwie %1$d konsoli.</item>
+    </plurals>
+    <string name="hosts_psn_match_unbound">Jeszcze nie dopasowano · dotknij, aby wybrać</string>
+    <string name="hosts_psn_match_bound">Dopasowano do %1$s</string>
+    <string name="hosts_psn_match_disabled">Połączenie zdalne jest wyłączone w samej konsoli, więc łączenie będzie się nie udawać, dopóki nie włączysz go na konsoli.</string>
+    <string name="hosts_psn_match_pick_title">Która sparowana konsola to ta?</string>
+    <string name="hosts_psn_match_pick_desc">Wybierz konsolę na tym telefonie, która jej odpowiada. Połączenie zdalne wymaga, aby konsola była tu sparowana co najmniej raz.</string>
+    <string name="hosts_psn_match_pick_empty">Na tym telefonie nie sparowano jeszcze żadnej konsoli. Najpierw sparuj jedną, z ekranu głównego.</string>
+    <string name="hosts_psn_match_current">Bieżąca</string>
+    <string name="hosts_psn_match_choose">Wybierz</string>
+    <string name="hosts_psn_match_unbind">Usuń to dopasowanie</string>
+    <string name="hosts_psn_match_cancel">Anuluj</string>
+    <string name="hosts_psn_match_none_title">Nie znaleziono konsoli</string>
+    <string name="hosts_psn_match_none_desc">To konto nie ma konsoli, której można użyć do połączenia zdalnego. Sprawdź, czy połączenie zdalne jest włączone na konsoli.</string>
+    <string name="hosts_psn_match_needs_relogin">Zaloguj się ponownie do tego konta, aby użyć go do połączenia zdalnego.</string>
+    <string name="hosts_psn_match_no_account">Najpierw dodaj konto. Logowanie w aplikacji i logowanie w przeglądarce działają oba, wyszukiwanie po Online ID nie, bo połączenie zdalne wymaga pełnego logowania.</string>
+</resources>

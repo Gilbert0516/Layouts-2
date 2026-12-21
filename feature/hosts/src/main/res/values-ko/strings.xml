@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- feature-hosts 공용 문자열（계정 경로, 검색, 페어링, 깨우기） -->
+
+    <!-- Account ID 세 가지 경로 -->
+    <string name="hosts_account_existing">저장된 계정</string>
+    <string name="hosts_account_in_use">사용 중</string>
+    <string name="hosts_account_masked">%1$s••••••••</string>
+    <string name="hosts_account_paths">Account ID 가져오기</string>
+    <string name="hosts_account_recommended">추천</string>
+    <string name="hosts_account_path_embedded_title">앱 안에서 로그인</string>
+    <string name="hosts_account_path_embedded_desc">앱을 벗어나지 않고 공식 페이지에서 비밀번호로 로그인해요. 여기서는 패스키가 동작하지 않으니, 패스키를 쓰려면 브라우저를 선택하세요.</string>
+    <string name="hosts_account_path_browser_title">브라우저로 로그인</string>
+    <string name="hosts_account_path_browser_desc">브라우저가 열려서 패스키와 비밀번호 관리자를 쓸 수 있어요. 돌아오면 주소를 자동으로 읽어 와요.</string>
+    <string name="hosts_account_path_online_id_title">Online ID 사용</string>
+    <string name="hosts_account_path_online_id_desc">로그인이 필요 없어요. 로컬 페어링만 되고, 원격 연결에는 나중에 로그인이 필요해요.</string>
+    <string name="hosts_account_login_notice">로그인 페이지는 콘솔 제조사의 것이에요. 이 앱에는 서버가 없고 비밀번호를 볼 수도 없어요.</string>
+    <string name="hosts_account_try_other_path">아래에서 다른 방법을 시도해 보세요.</string>
+    <string name="hosts_account_reopen_login">로그인 페이지 다시 열기</string>
+    <string name="hosts_account_relogin_notice">이 계정의 로그인이 만료됐어요. 다시 로그인하면 계속 사용할 수 있어요.</string>
+    <string name="hosts_account_back_to_paths">다른 방법 선택</string>
+    <string name="hosts_account_browser_steps">1. 아래 버튼을 눌러 로그인 페이지를 여세요.\n2. 로그인하면 브라우저가 빈 페이지에 머물러요. 정상이에요.\n3. 주소창에서 주소 전체를 복사하세요.\n4. 여기로 돌아오면 주소를 자동으로 읽어 와요.</string>
+    <string name="hosts_account_redirect_label">주소는 이런 모양이에요</string>
+    <string name="hosts_account_redirect_hint">code= 뒤에 붙은 부분까지 포함해서 전체를 복사하세요. 그 페이지에는 아무것도 표시되지 않으니 주소창이 유일한 방법이에요.</string>
+    <string name="hosts_account_paste_manual">자동으로 읽어 오지 못했다면 여기에 붙여 넣으세요</string>
+    <string name="hosts_account_open_browser">로그인 페이지 열기</string>
+    <string name="hosts_account_paste_label">리디렉션 주소</string>
+    <string name="hosts_account_paste_hint">https://…/redirect?code=…</string>
+    <string name="hosts_account_paste_from_clipboard">클립보드에서 붙여넣기</string>
+    <string name="hosts_account_online_id_steps">콘솔에 표시된 Online ID를 입력하세요. 공개 서비스를 통해 조회해요.</string>
+    <string name="hosts_account_online_id_label">Online ID</string>
+    <string name="hosts_account_lookup">조회</string>
+    <string name="hosts_account_online_id_limit">Online ID는 8.0 미만 4세대 콘솔의 로컬 페어링에서만 동작해요.</string>
+    <string name="hosts_account_error_no_code">이 주소에는 로그인 코드가 없어요. 리디렉션 주소 전체를 복사해 주세요.</string>
+    <string name="hosts_account_error_login_page">로그인 페이지를 불러오지 못했어요.</string>
+    <string name="hosts_account_error_network">네트워크에 연결돼 있지 않아요. 연결을 확인하고 다시 시도해 주세요.</string>
+    <string name="hosts_account_error_service">계정 서비스가 예상과 다르게 응답했어요.</string>
+    <string name="hosts_account_error_expired">로그인 코드가 만료됐어요. 로그인 페이지를 다시 열어 새 코드를 받아 주세요.</string>
+    <string name="hosts_account_error_not_found">그 Online ID를 쓰는 계정을 찾지 못했어요.</string>
+    <string name="hosts_account_error_online_id_service">지금은 Online ID 조회가 응답하지 않아요. 대신 PlayStation Network에 로그인하세요.</string>
+    <string name="hosts_account_error_account_id_format">올바른 Account ID가 아니에요. 12자이고 보통 =로 끝나요.</string>
+
+    <!-- 두 단계 경로 선택 -->
+    <string name="hosts_account_group_sign_in_title">PlayStation Network에 로그인</string>
+    <string name="hosts_account_group_sign_in_desc">Account ID를 받고 로그인 상태를 유지해요. 집 밖에서도 콘솔에 연결할 수 있어요.</string>
+    <string name="hosts_account_group_local_title">로컬 설정만</string>
+    <string name="hosts_account_group_local_desc">로그인이 필요 없어요. 집 네트워크에서 페어링하기에는 충분하지만, 밖에서 연결하려면 나중에 로그인이 필요해요.</string>
+    <string name="hosts_account_advanced_show">고급</string>
+    <string name="hosts_account_advanced_hide">고급 숨기기</string>
+    <string name="hosts_account_path_account_id_title">Account ID 입력</string>
+    <string name="hosts_account_path_account_id_desc">이미 로그인돼 있는 기기에서 12자 ID를 옮겨 적으세요. 어디로도 전송되지 않아요.</string>
+    <string name="hosts_account_account_id_steps">이미 로그인돼 있는 기기에서 이 앱을 열고, 계정 목록에서 Account ID를 복사해 여기에 입력하세요.</string>
+    <string name="hosts_account_account_id_label">Account ID</string>
+    <string name="hosts_account_account_id_hint">12자, 보통 =로 끝나요</string>
+    <string name="hosts_account_account_id_use">이 ID 사용</string>
+    <!-- Account ID 欄打進 Online ID 或 email 時的即時提示（docs/38 B1） -->
+    <string name="hosts_account_account_id_looks_online_id">PlayStation 이름인 Online ID 같아요. Account ID는 이와 다른 12자 코드예요. Account ID가 없다면 대신 로그인하세요.</string>
+    <string name="hosts_account_account_id_looks_email">이메일 주소 같아요. 대신 PlayStation Network에 로그인하세요.</string>
+    <string name="hosts_account_account_id_sign_in_instead">대신 로그인하기</string>
+    <!-- 帳號步選擇器底下的出口：回首頁並打開「沒有主機」面板（docs/38 B2） -->
+    <string name="hosts_account_no_account_exit">PlayStation 계정이나 콘솔이 없어요</string>
+
+    <!-- 앱 안 로그인 페이지를 불러오지 못했을 때 -->
+    <string name="hosts_account_web_error_http">로그인 페이지가 오류를 반환했어요(HTTP %1$d).</string>
+    <string name="hosts_account_web_error_ssl">이 기기가 신뢰하지 않는 보안 인증서라서 로그인 페이지를 열지 않았어요.</string>
+    <string name="hosts_account_web_error_blank">로그인 페이지를 불러왔지만 빈 화면이에요. 일부 네트워크나 기기에서는 여기서 막혀요.</string>
+    <string name="hosts_account_web_error_network">로그인 페이지에 닿지 못했어요. 연결을 확인해 주세요.</string>
+    <string name="hosts_account_web_error_renderer">로그인 페이지가 응답하지 않아 다시 불러왔어요.</string>
+    <string name="hosts_account_web_retry">다시 시도</string>
+    <string name="hosts_account_web_use_browser">브라우저로 열기</string>
+
+    <!-- 계정 화면의 다시 로그인 -->
+    <string name="hosts_accounts_relogin">다시 로그인</string>
+
+    <!-- 검색, 깨우기, 페어링 -->
+    <string name="hosts_discovery_failed">스캔에 실패했어요. Wi-Fi가 켜져 있는지 확인해 주세요.</string>
+    <string name="hosts_wake_sent">깨우기 신호를 보냈어요. 콘솔이 켜질 때까지 몇 초 기다려 주세요.</string>
+    <string name="hosts_wake_failed">깨우기 신호를 보내지 못했어요.</string>
+    <string name="hosts_pair_error_account">페어링하기 전에 계정을 추가해 주세요.</string>
+    <string name="hosts_pair_error_failed">페어링에 실패했어요. 페어링 코드를 확인하고 다시 시도해 주세요.</string>
+</resources>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  導流問卷（in／印尼語）。translatable="false" 的產品名 key 不在此檔。
+  Relaypad、Gamepad Pro、JoyLink、PS5、PS4、PC、Mac、Android TV、Bluetooth 不翻譯（04 §5.1）。
+-->
+<resources>
+
+    <!-- 頁首 -->
+    <string name="promo_welcome_title">Sebelum mulai</string>
+    <string name="promo_welcome_subtitle">Satu pertanyaan singkat</string>
+    <string name="promo_welcome_body">Relaypad terhubung ke PS5 atau PS4 milik Anda sendiri. Apa yang Anda punya saat ini?</string>
+    <string name="promo_welcome_section">Pilih satu</string>
+
+    <!-- 選項一 -->
+    <string name="promo_option_console_title">Konsol PS5 atau PS4</string>
+    <string name="promo_option_console_body">Konsol Anda ada di rumah dan bisa Anda nyalakan. Streaming konsol ke ponsel ini, atau pakai ponsel sebagai gamepad konsol.</string>
+    <string name="promo_option_console_action">Lanjut</string>
+
+    <!-- 選項二 -->
+    <string name="promo_option_gamepad_title">Punya gamepad, belum punya konsol</string>
+    <string name="promo_option_gamepad_body">Gamepad Pro memetakan gamepad yang sudah Anda miliki ke layar sentuh, jadi Anda bisa main game Android apa pun dengan tombol, stik dan trigger asli. Tanpa root.</string>
+
+    <!-- 選項三 -->
+    <string name="promo_option_joylink_title">Tidak punya keduanya</string>
+    <string name="promo_option_joylink_body">JoyLink mengubah ponsel ini menjadi gamepad Bluetooth, touchpad dan remote TV untuk PC, Mac dan Android TV. Tanpa perangkat tambahan.</string>
+
+    <!-- 導流按鈕 -->
+    <string name="promo_action_get">Dapatkan %1$s</string>
+    <string name="promo_action_open">Buka %1$s</string>
+    <string name="promo_from_developer">Dari pengembang yang sama dengan Relaypad.</string>
+    <string name="promo_skip">Lewati dulu</string>
+
+    <!-- 首頁空狀態的「我沒有主機」面板（27 B1） -->
+    <string name="promo_no_console_action">Saya tidak punya konsol</string>
+    <string name="promo_no_console_title">Tidak punya konsol? Aplikasi ini tidak perlu konsol</string>
+    <string name="promo_no_console_body">Relaypad hanya bisa dipakai dengan PS5 atau PS4.</string>
+</resources>

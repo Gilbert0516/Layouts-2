@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="controller_title">Controle</string>
+    <string name="controller_menu">Menu</string>
+    <string name="controller_hold_to_exit">Segure para sair</string>
+    <string name="controller_hud_battery">Bateria %1$d%%</string>
+    <string name="controller_close_menu">Fechar</string>
+    <string name="controller_exit">Sair</string>
+    <string name="controller_open_doctor">Diagnóstico de conexão</string>
+    <string name="controller_ok">OK</string>
+    <string name="controller_cancel">Cancelar</string>
+    <string name="controller_retry">Tentar de novo</string>
+    <string name="controller_unlock">Desbloquear</string>
+
+    <string name="controller_phase_loading">Carregando</string>
+    <string name="controller_phase_connecting">Conectando</string>
+    <string name="controller_phase_waking">Tentativa de ativação %1$d</string>
+    <string name="controller_phase_connected">Conectado</string>
+    <string name="controller_phase_ended">Encerrado</string>
+    <string name="controller_phase_failed">Falhou</string>
+
+    <string name="controller_section_layout">Layout</string>
+    <string name="controller_remote_layout">Layout de controle remoto</string>
+    <string name="controller_remote_layout_subtitle">Teclas grandes para apps de mídia</string>
+    <string name="controller_layout_current">Atual</string>
+    <string name="controller_layout_remote_note">O layout de controle remoto está ativo. Desative-o para escolher outro.</string>
+    <string name="controller_edit_layout">Editar layout</string>
+
+    <string name="controller_section_input">Entrada</string>
+    <string name="controller_gyro">Sensor de movimento</string>
+    <string name="controller_gyro_subtitle">Envia giroscópio e acelerômetro</string>
+    <string name="controller_haptics">Vibração dos botões</string>
+    <string name="controller_mic">Microfone</string>
+    <string name="controller_mic_muted">Mudo</string>
+    <string name="controller_mic_live">Ativo</string>
+
+    <string name="controller_section_actions">Ações</string>
+    <string name="controller_wake">Ativar o console</string>
+    <string name="controller_sleep">Colocar o console em repouso</string>
+    <string name="controller_home">Tela inicial do console</string>
+    <string name="controller_lock">Bloquear a tela</string>
+    <string name="controller_lock_subtitle">Ignora os toques até desbloquear</string>
+    <string name="controller_switch_stream">Mudar para transmissão</string>
+
+    <string name="controller_notice_wake_sent">Pacote de ativação enviado. Dê alguns segundos ao console.</string>
+    <string name="controller_notice_wake_failed">Não foi possível enviar o pacote de ativação.</string>
+    <string name="controller_notice_sleep_sent">Pedido de repouso enviado.</string>
+
+    <string name="controller_login_pin_title">PIN de login</string>
+    <string name="controller_login_pin_hint">Digite o PIN mostrado no console</string>
+    <string name="controller_login_pin_incorrect">PIN incorreto, tente de novo.</string>
+
+    <string name="controller_ended_title">Sessão encerrada</string>
+    <string name="controller_failed_title">Não foi possível iniciar</string>
+    <string name="controller_error_not_found">Este console não está mais salvo.</string>
+    <string name="controller_error_needs_repair">As chaves de pareamento se perderam na restauração. Pareie o console de novo.</string>
+    <string name="controller_error_no_address">Nenhum endereço conhecido para este console. Faça uma busca primeiro.</string>
+    <string name="controller_error_start_failed">Não foi possível iniciar a sessão.</string>
+
+    <string name="controller_quit_stopped">Encerrada.</string>
+    <string name="controller_quit_refused">O console recusou a conexão.</string>
+    <string name="controller_quit_in_use">O Remote Play já está em uso no console.</string>
+    <string name="controller_quit_crash">O console encerrou a sessão de forma inesperada.</string>
+    <string name="controller_quit_version">A versão do sistema do console ainda não é compatível. Aguarde uma atualização do app.</string>
+    <string name="controller_quit_unreachable">Não foi possível alcançar o console.</string>
+    <string name="controller_quit_disconnected">O console desconectou.</string>
+    <string name="controller_quit_shutdown">O console foi desligado.</string>
+    <string name="controller_quit_regist_failed">O console não conseguiu entrar na sua conta. Verifique se ele está conectado a uma conta, se o Remote Play está ativado e se o app usa a mesma conta.</string>
+    <string name="controller_quit_remote_play_off">O Remote Play está desligado no console. No console, abra Configurações, Sistema, Remote Play, ative Ativar Remote Play e tente de novo.</string>
+    <string name="controller_quit_unknown">Motivo desconhecido.</string>
+
+    <string name="editor_section_control">Controle selecionado</string>
+    <string name="editor_select_hint">Toque em um controle para selecioná-lo, arraste para mover.</string>
+    <string name="editor_size">Tamanho</string>
+    <string name="editor_opacity">Opacidade</string>
+    <string name="editor_hide">Ocultar este controle</string>
+    <string name="editor_show">Mostrar este controle</string>
+    <string name="editor_section_layout">Layout</string>
+    <string name="editor_presets">Predefinições</string>
+    <string name="editor_presets_text">Substitui o layout atual por uma predefinição.</string>
+    <string name="editor_export">Exportar JSON</string>
+    <string name="editor_export_subtitle">Copia o layout para a área de transferência</string>
+    <string name="editor_import">Importar JSON</string>
+    <string name="editor_import_subtitle">Lê um layout da área de transferência</string>
+    <string name="editor_close">Fechar</string>
+    <string name="editor_save">Salvar</string>
+    <string name="editor_unsaved">Alterações não salvas</string>
+    <string name="editor_saved">Layout salvo.</string>
+    <string name="editor_import_failed">A área de transferência não contém um layout válido.</string>
+    <string name="editor_imported">Layout importado. Salve para mantê-lo.</string>
+    <string name="editor_exported">Layout copiado para a área de transferência.</string>
+    <string name="editor_panel_expand">Mostrar o painel de edição</string>
+    <string name="editor_panel_collapse">Ocultar o painel de edição</string>
+    <string name="editor_panel_swap_side">Mover o painel para o outro lado</string>
+
+    <!-- 佈局清單頁（19 B2c） -->
+    <string name="layouts_title">Layouts do controle</string>
+    <string name="layouts_hint">Toque em um layout para editar. Editar um layout integrado salva as suas alterações como cópia.</string>
+    <string name="layouts_tab_landscape">Paisagem</string>
+    <string name="layouts_tab_portrait">Retrato</string>
+    <string name="layouts_builtin_tag">Integrado</string>
+    <string name="layouts_rename">Renomear</string>
+    <string name="layouts_rename_title">Renomear layout</string>
+    <string name="layouts_rename_hint">Esse nome aparece no menu de layouts da tela do controle.</string>
+    <string name="layouts_rename_label">Nome</string>
+    <string name="layouts_delete">Excluir</string>
+    <string name="layouts_delete_title">Excluir este layout?</string>
+    <string name="layouts_delete_text">“%1$s” será excluído. Não dá para desfazer.</string>
+    <string name="controller_section_gamepad">Controle físico</string>
+    <string name="controller_gamepad_none">Nenhum controle conectado. Controles Bluetooth e USB são repassados automaticamente.</string>
+    <string name="controller_gamepad_active">Usando %1$s. Abra o menu para mostrar o controle na tela.</string>
+    <string name="controller_virtual_pad">Controle na tela</string>
+    <string name="controller_virtual_pad_subtitle">“Auto” mantém o controle na tela nesta página e só o oculta na transmissão quando há um controle conectado. “Sempre” mostra nas duas.</string>
+    <string name="controller_pad_auto">Auto</string>
+    <string name="controller_pad_always">Sempre</string>
+    <string name="controller_pad_hidden">Oculto</string>
+    <string name="controller_gamepad_connected_hint">%1$s conectado. Para ver o jogo neste celular, mude para transmissão.</string>
+    <string name="controller_pad_alpha">Opacidade do controle na tela</string>
+    <string name="controller_confirm_end_title">Encerrar a sessão?</string>
+    <string name="controller_confirm_end_text">A conexão com o console será encerrada.</string>
+    <string name="controller_mic_off">Desligado. Toque para ligar</string>
+    <string name="controller_notice_mic_denied">A permissão do microfone foi negada.</string>
+    <string name="controller_notice_mic_failed">Não foi possível iniciar o microfone.</string>
+    <string name="controller_notice_mic_not_connected">Conecte-se ao console primeiro.</string>
+    <string name="controller_gamepad_mapping">Mapeamento de botões</string>
+
+    <string name="mapping_title">Mapeamento de botões</string>
+    <string name="mapping_back">Voltar</string>
+    <string name="mapping_section_devices">Controles</string>
+    <string name="mapping_selected">Editando</string>
+    <string name="mapping_empty_title">Nenhum controle conectado</string>
+    <string name="mapping_empty_description">Conecte um controle por Bluetooth ou USB e volte aqui.</string>
+    <string name="mapping_section_test">Teste ao vivo</string>
+    <string name="mapping_section_buttons">Botões</string>
+    <string name="mapping_unbound">Sem atribuição</string>
+    <string name="mapping_clear">Limpar</string>
+    <string name="mapping_section_combos">Combinações</string>
+    <string name="mapping_combos_note">As combinações de botões são fixas. Para acionar PS, touchpad ou MIC com um único botão, mapeie em “Botões”, logo acima.</string>
+    <string name="mapping_section_axes">Analógicos</string>
+    <string name="mapping_invert">Inverter</string>
+    <string name="mapping_reset">Redefinir</string>
+    <string name="mapping_save">Salvar</string>
+    <string name="mapping_cancel">Cancelar</string>
+    <string name="mapping_capture_title">Atribuir %1$s</string>
+    <string name="mapping_capture_text">Pressione um botão no controle.</string>
+    <string name="mapping_saved">Mapeamento salvo para este controle.</string>
+    <string name="mapping_reset_done">Voltou ao mapeamento padrão. Salve para manter.</string>
+</resources>

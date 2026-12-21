@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 設定與探索 -->
+    <string name="host_state_ready">Lista</string>
+    <string name="console_generation_4">4.ª generación</string>
+    <string name="console_generation_5">5.ª generación</string>
+
+    <!-- 訊息 -->
+
+    <!-- 會話 -->
+    <string name="action_controller_mode">Mando</string>
+    <string name="action_stream_mode">Transmisión</string>
+    <string name="action_ok">Aceptar</string>
+
+    <!-- 串流疊層 -->
+
+    <!-- Log 面板 -->
+
+    <!-- 首頁 -->
+    <string name="home_subtitle">// Lobby</string>
+    <string name="home_section_hosts">Consolas</string>
+    <string name="home_notice_dismiss">Ocultar</string>
+    <string name="device_warning_body">Puede que este teléfono no dé la talla con la transmisión: %1$s. Aun así puedes probar; 720p / 30 fps es el ajuste más seguro.</string>
+    <string name="device_warning_reason_separator">", "</string>
+    <string name="device_warning_reason_ram">menos de 4 GB de memoria</string>
+    <string name="device_warning_reason_low_ram">modo de dispositivo de poca memoria</string>
+    <string name="device_warning_reason_decoder">sin decodificador de vídeo por hardware</string>
+    <string name="home_section_modes">Jugar</string>
+    <string name="home_section_doctor">Conexión</string>
+    <string name="home_empty_title">Todavía no hay consolas</string>
+    <string name="home_empty_description">Relaypad usa la PS5 o PS4 que ya tienes. No incluye juegos ni ofrece juego en la nube.</string>
+    <string name="home_empty_action">Configurar una consola</string>
+    <string name="home_add_host">Añadir otra consola</string>
+    <string name="home_manage_hosts">Gestionar</string>
+    <string name="home_host_paired">Emparejada</string>
+    <string name="home_host_never_connected">Aún sin conexión</string>
+    <string name="home_host_status_lan_ready">En esta red · Encendida</string>
+    <string name="home_host_status_lan_standby">En esta red · En reposo</string>
+    <string name="home_host_status_searching">Buscándola…</string>
+    <string name="home_host_status_away">No está en esta red</string>
+    <string name="home_host_status_offline">Desconectada</string>
+    <string name="home_host_running_app">Jugando a: %1$s</string>
+    <string name="home_play_searching">Buscando la consola…</string>
+    <string name="home_play_waking">Encendiéndola…</string>
+    <string name="home_play_cancel">Cancelar</string>
+    <string name="home_mode_stream">Transmisión</string>
+    <string name="home_mode_remote">Remoto</string>
+    <string name="home_mode_pad">Mando</string>
+    <string name="home_start_stream">Iniciar transmisión</string>
+    <string name="home_start_remote">Jugar en remoto</string>
+    <string name="home_start_pad">Usar como mando</string>
+    <string name="home_hint_stream_ready">Transmite por esta red con el menor retraso</string>
+    <string name="home_hint_standby_wake">Está en reposo. Primero se encenderá.</string>
+    <string name="home_hint_stream_away">No está en esta red. ¿Estás fuera de casa? Elige Remoto.</string>
+    <string name="home_hint_remote_fallback">No se encontró en esta red, así que se ha elegido Remoto. Toca para conectar.</string>
+    <string name="home_hint_pad_away">El modo mando necesita que el teléfono y la consola estén en la misma red</string>
+    <string name="home_controller_subtitle">Usa este teléfono como mando</string>
+    <string name="home_doctor_title">Diagnóstico de conexión</string>
+    <string name="home_doctor_description">Revisa tu red y la consola.</string>
+    <string name="home_doctor_action">Ejecutar</string>
+    <string name="home_footer_unofficial">App no oficial. Sin relación con el fabricante de la consola.</string>
+    <string name="action_settings">Ajustes</string>
+    <string name="action_back">Atrás</string>
+
+    <!-- 設定 -->
+    <string name="settings_title">Ajustes</string>
+    <string name="settings_section_consoles">Consolas</string>
+    <string name="settings_row_hosts">Consolas</string>
+    <string name="settings_row_hosts_subtitle">Renombrar, encender, volver a emparejar u olvidar</string>
+    <string name="settings_row_accounts">Cuentas</string>
+    <string name="settings_row_accounts_subtitle">Inicios de sesión usados para emparejar</string>
+    <string name="settings_section_stream">Transmisión</string>
+    <string name="settings_section_pad">Mando</string>
+    <string name="settings_section_network">Red</string>
+    <string name="settings_section_privacy">Privacidad</string>
+    <string name="settings_section_appearance">Apariencia</string>
+    <string name="settings_section_about">Acerca de</string>
+    <string name="settings_row_quality">Calidad de imagen</string>
+    <string name="settings_row_layouts">Diseños del mando</string>
+    <string name="settings_row_layouts_subtitle">Edita, cambia de nombre o elimina diseños del mando en pantalla</string>
+    <string name="settings_row_remote">Conexión remota</string>
+    <string name="settings_row_doctor">Diagnóstico de conexión</string>
+    <string name="settings_row_doctor_subtitle">Revisa la red y la consola con un toque</string>
+    <string name="settings_row_port_forward">Redirección de puertos del router</string>
+    <string name="settings_row_port_forward_subtitle">Redirige o quita los puertos de la consola en tu router</string>
+    <string name="settings_row_port_guessing">Búsqueda de puertos para la conexión remota</string>
+    <string name="settings_row_port_guessing_subtitle">Ayuda en puntos de acceso móviles y redes restrictivas. Usa más sockets, así que déjala desactivada salvo que una conexión haya fallado.</string>
+    <string name="settings_row_analytics">Estadísticas de uso</string>
+    <string name="settings_row_analytics_subtitle">Solo eventos anónimos. Sin datos de la cuenta ni de la red.</string>
+    <string name="settings_row_theme">Tema</string>
+    <string name="settings_row_version">Versión</string>
+    <string name="settings_row_licenses">Licencias de código abierto</string>
+
+    <!-- 外觀 -->
+    <string name="appearance_title">Apariencia</string>
+    <string name="theme_hud_name">Arena HUD</string>
+    <string name="theme_hud_description">Base oscura y fría, paneles biselados, brillo azul.</string>
+    <string name="theme_mecha_name">Mecha Industrial</string>
+    <string name="theme_mecha_description">Paneles de carbono, bordes marcados, naranja y amarillo de advertencia.</string>
+    <string name="theme_sunset_name">Sunset Strip</string>
+    <string name="theme_sunset_description">Base violeta intenso, cielo de atardecer, neón magenta y cian.</string>
+    <string name="theme_preview_host">Sala de estar</string>
+
+    <!-- Lab -->
+
+    <string name="home_remote_subtitle">Juega desde fuera de tu red doméstica</string>
+    <string name="home_remote_disabled">No disponible temporalmente</string>
+    <string name="home_remote_host_off">La conexión remota está desactivada en la consola</string>
+    <string name="home_remote_local_auto">Tu consola está en esta red, así que se transmitirá en local</string>
+    <string name="home_remote_local_hint">Tu consola está en esta red. Con Transmisión va más rápido</string>
+    <string name="home_remote_needs_match">Primero hay que asociar una consola. Toca para configurarlo.</string>
+    <string name="settings_row_remote_subtitle">Asocia una consola y conéctate desde cualquier lugar</string>
+    <string name="settings_row_remote_prefer_local">Transmitir en local en casa</string>
+    <string name="settings_row_remote_prefer_local_subtitle">Si la consola está en la misma red, la conexión remota transmite en local. Desactívalo para conectar siempre a través de PSN.</string>
+
+    <!-- 直播助手（docs/28 §4.3）：設定頁的目的地管理入口。19 語等直播功能做完一次補（docs/28 §15.2） -->
+    <string name="settings_section_live">Directos</string>
+    <string name="settings_row_live_destinations">Destinos</string>
+    <string name="settings_row_live_destinations_subtitle">Plataformas y claves de transmisión guardadas</string>
+    <string name="settings_row_live_scene">Aspecto del directo</string>
+    <string name="settings_row_live_scene_subtitle">Diseño, cámara y marca de agua</string>
+    <!-- 應用內更新（docs/38 A2）：flexible 更新下載完，畫面底部的重新啟動橫條 -->
+    <string name="update_ready_title">Actualización descargada</string>
+    <string name="update_ready_action">Reiniciar</string>
+    <!-- 付費牆（docs/38 A4）：Play 在這個地區或裝置不能付款時，價格區與購買失敗提示共用 -->
+    <string name="pro_billing_unavailable">Las compras no están disponibles en tu región o en este dispositivo.</string>
+</resources>

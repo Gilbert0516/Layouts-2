@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 設定與探索 -->
+    <string name="host_state_ready">พร้อมใช้งาน</string>
+    <string name="console_generation_4">รุ่นที่ 4</string>
+    <string name="console_generation_5">รุ่นที่ 5</string>
+
+    <!-- 訊息 -->
+
+    <!-- 會話 -->
+    <string name="action_controller_mode">คอนโทรลเลอร์</string>
+    <string name="action_stream_mode">สตรีม</string>
+    <string name="action_ok">ตกลง</string>
+
+    <!-- 串流疊層 -->
+
+    <!-- Log 面板 -->
+
+    <!-- 首頁 -->
+    <string name="home_subtitle">// Lobby</string>
+    <string name="home_section_hosts">เครื่องเกม</string>
+    <string name="home_notice_dismiss">ปิด</string>
+    <string name="device_warning_body">โทรศัพท์เครื่องนี้อาจสตรีมได้ไม่ลื่น: %1$s ยังลองได้ และ 720p / 30 fps คือค่าที่ปลอดภัยที่สุด</string>
+    <string name="device_warning_reason_separator">", "</string>
+    <string name="device_warning_reason_ram">หน่วยความจำน้อยกว่า 4 GB</string>
+    <string name="device_warning_reason_low_ram">โหมดอุปกรณ์หน่วยความจำต่ำ</string>
+    <string name="device_warning_reason_decoder">ไม่มีตัวถอดรหัสวิดีโอแบบฮาร์ดแวร์</string>
+    <string name="home_section_modes">เล่น</string>
+    <string name="home_section_doctor">การเชื่อมต่อ</string>
+    <string name="home_empty_title">ยังไม่มีเครื่องเกม</string>
+    <string name="home_empty_description">Relaypad ใช้เล่น PS5 หรือ PS4 ที่คุณมีอยู่แล้ว ตัวแอปไม่มีเกมและไม่ใช่คลาวด์เกมมิ่ง</string>
+    <string name="home_empty_action">ตั้งค่าเครื่องเกม</string>
+    <string name="home_add_host">เพิ่มเครื่องเกมอีกเครื่อง</string>
+    <string name="home_manage_hosts">จัดการ</string>
+    <string name="home_host_paired">จับคู่แล้ว</string>
+    <string name="home_host_never_connected">ยังไม่เคยเชื่อมต่อ</string>
+    <string name="home_host_status_lan_ready">อยู่บนเครือข่ายนี้ · เปิดอยู่</string>
+    <string name="home_host_status_lan_standby">อยู่บนเครือข่ายนี้ · โหมดพัก</string>
+    <string name="home_host_status_searching">กำลังค้นหา…</string>
+    <string name="home_host_status_away">ไม่ได้อยู่บนเครือข่ายนี้</string>
+    <string name="home_host_status_offline">ออฟไลน์</string>
+    <string name="home_host_running_app">กำลังเล่น: %1$s</string>
+    <string name="home_play_searching">กำลังค้นหาเครื่องเกม…</string>
+    <string name="home_play_waking">กำลังปลุกเครื่อง…</string>
+    <string name="home_play_cancel">ยกเลิก</string>
+    <string name="home_mode_stream">สตรีม</string>
+    <string name="home_mode_remote">ระยะไกล</string>
+    <string name="home_mode_pad">แป้นควบคุม</string>
+    <string name="home_start_stream">เริ่มสตรีม</string>
+    <string name="home_start_remote">เล่นระยะไกล</string>
+    <string name="home_start_pad">ใช้เป็นแป้นควบคุม</string>
+    <string name="home_hint_stream_ready">สตรีมผ่านเครือข่ายนี้ หน่วงต่ำที่สุด</string>
+    <string name="home_hint_standby_wake">อยู่ในโหมดพัก จะปลุกเครื่องก่อน</string>
+    <string name="home_hint_stream_away">ไม่พบบนเครือข่ายนี้ ถ้าไม่ได้อยู่บ้าน ให้เลือก “ระยะไกล”</string>
+    <string name="home_hint_remote_fallback">ไม่พบบนเครือข่ายนี้ จึงเลือก “ระยะไกล” ไว้ให้แล้ว แตะเพื่อเชื่อมต่อ</string>
+    <string name="home_hint_pad_away">โหมดแป้นควบคุมต้องให้โทรศัพท์และเครื่องเกมอยู่บนเครือข่ายเดียวกัน</string>
+    <string name="home_controller_subtitle">ใช้โทรศัพท์เครื่องนี้เป็นแป้นควบคุม</string>
+    <string name="home_doctor_title">ตัวตรวจสอบการเชื่อมต่อ</string>
+    <string name="home_doctor_description">ตรวจเครือข่ายของคุณและเครื่องเกม</string>
+    <string name="home_doctor_action">เริ่มตรวจ</string>
+    <string name="home_footer_unofficial">แอปที่ไม่เป็นทางการ ไม่มีส่วนเกี่ยวข้องกับผู้ผลิตเครื่องเกม</string>
+    <string name="action_settings">การตั้งค่า</string>
+    <string name="action_back">ย้อนกลับ</string>
+
+    <!-- 設定 -->
+    <string name="settings_title">การตั้งค่า</string>
+    <string name="settings_section_consoles">เครื่องเกม</string>
+    <string name="settings_row_hosts">เครื่องเกม</string>
+    <string name="settings_row_hosts_subtitle">เปลี่ยนชื่อ ปลุก จับคู่ใหม่ หรือลืมเครื่อง</string>
+    <string name="settings_row_accounts">บัญชี</string>
+    <string name="settings_row_accounts_subtitle">การเข้าสู่ระบบที่ใช้สำหรับจับคู่</string>
+    <string name="settings_section_stream">การสตรีม</string>
+    <string name="settings_section_pad">คอนโทรลเลอร์</string>
+    <string name="settings_section_network">เครือข่าย</string>
+    <string name="settings_section_privacy">ความเป็นส่วนตัว</string>
+    <string name="settings_section_appearance">รูปลักษณ์</string>
+    <string name="settings_section_about">เกี่ยวกับ</string>
+    <string name="settings_row_quality">คุณภาพวิดีโอ</string>
+    <string name="settings_row_layouts">ผังปุ่ม</string>
+    <string name="settings_row_layouts_subtitle">แก้ไข เปลี่ยนชื่อ หรือลบผังปุ่มบนหน้าจอ</string>
+    <string name="settings_row_remote">การเชื่อมต่อระยะไกล</string>
+    <string name="settings_row_doctor">ตัวตรวจสอบการเชื่อมต่อ</string>
+    <string name="settings_row_doctor_subtitle">ตรวจเครือข่ายและเครื่องเกมได้ในแตะเดียว</string>
+    <string name="settings_row_port_forward">การส่งต่อพอร์ตของเราเตอร์</string>
+    <string name="settings_row_port_forward_subtitle">ส่งต่อหรือนำพอร์ตของเครื่องเกมบนเราเตอร์ออก</string>
+    <string name="settings_row_port_guessing">การเดาพอร์ตสำหรับการเชื่อมต่อระยะไกล</string>
+    <string name="settings_row_port_guessing_subtitle">ช่วยได้เมื่อใช้ฮอตสปอตหรือเครือข่ายที่เข้มงวด แต่จะเปิด socket มากขึ้น จึงควรปิดไว้ก่อนจนกว่าจะเชื่อมต่อไม่สำเร็จ</string>
+    <string name="settings_row_analytics">สถิติการใช้งาน</string>
+    <string name="settings_row_analytics_subtitle">เก็บเฉพาะเหตุการณ์แบบไม่ระบุตัวตน ไม่มีข้อมูลบัญชีหรือเครือข่าย</string>
+    <string name="settings_row_theme">ธีม</string>
+    <string name="settings_row_version">เวอร์ชัน</string>
+    <string name="settings_row_licenses">สัญญาอนุญาตโอเพนซอร์ส</string>
+
+    <!-- 外觀 -->
+    <string name="appearance_title">รูปลักษณ์</string>
+    <string name="theme_hud_name">อารีน่า HUD</string>
+    <string name="theme_hud_description">พื้นมืดโทนเย็น แผงตัดมุม เรืองแสงสีน้ำเงิน</string>
+    <string name="theme_mecha_name">เมคาอินดัสเทรียล</string>
+    <string name="theme_mecha_description">แผงคาร์บอน ขอบหนาแน่น สีส้มและเหลืองเตือนภัย</string>
+    <string name="theme_sunset_name">ซันเซ็ตสตริป</string>
+    <string name="theme_sunset_description">พื้นม่วงเข้ม ท้องฟ้ายามพระอาทิตย์ตก นีออนสีม่วงแดงและฟ้าน้ำเงิน</string>
+    <string name="theme_preview_host">ห้องนั่งเล่น</string>
+
+    <!-- Lab -->
+    <string name="home_remote_subtitle">เล่นจากนอกเครือข่ายที่บ้าน</string>
+    <string name="home_remote_disabled">ใช้ไม่ได้ชั่วคราว</string>
+    <string name="home_remote_host_off">การเล่นระยะไกลถูกปิดไว้ที่เครื่องเกม</string>
+    <string name="home_remote_local_auto">เครื่องเกมอยู่บนเครือข่ายนี้ จึงสตรีมผ่านเครือข่ายในบ้าน</string>
+    <string name="home_remote_local_hint">เครื่องเกมอยู่บนเครือข่ายนี้ สตรีมเร็วกว่า</string>
+    <string name="home_remote_needs_match">ต้องผูกเครื่องเกมก่อน แตะเพื่อตั้งค่า</string>
+    <string name="settings_row_remote_subtitle">ผูกเครื่องเกมแล้วเชื่อมต่อได้จากทุกที่</string>
+    <string name="settings_row_remote_prefer_local">อยู่บ้านให้สตรีมผ่านเครือข่ายในบ้าน</string>
+    <string name="settings_row_remote_prefer_local_subtitle">เมื่อเครื่องเกมอยู่บนเครือข่ายเดียวกัน การเชื่อมต่อระยะไกลจะเปลี่ยนไปสตรีมผ่านเครือข่ายในบ้านแทน ปิดไว้หากต้องการเชื่อมต่อผ่าน PSN เสมอ</string>
+
+    <!-- 直播助手（docs/28 §4.3）：設定頁的目的地管理入口。19 語等直播功能做完一次補（docs/28 §15.2） -->
+    <string name="settings_section_live">ไลฟ์สด</string>
+    <string name="settings_row_live_destinations">ปลายทาง</string>
+    <string name="settings_row_live_destinations_subtitle">แพลตฟอร์มและสตรีมคีย์ที่บันทึกไว้</string>
+    <string name="settings_row_live_scene">ตั้งค่าภาพไลฟ์</string>
+    <string name="settings_row_live_scene_subtitle">เลย์เอาต์ กล้อง และลายน้ำ</string>
+    <!-- 應用內更新（docs/38 A2）：flexible 更新下載完，畫面底部的重新啟動橫條 -->
+    <string name="update_ready_title">ดาวน์โหลดอัปเดตแล้ว</string>
+    <string name="update_ready_action">รีสตาร์ท</string>
+    <!-- 付費牆（docs/38 A4）：Play 在這個地區或裝置不能付款時，價格區與購買失敗提示共用 -->
+    <string name="pro_billing_unavailable">ไม่สามารถซื้อได้ในภูมิภาคของคุณหรือบนอุปกรณ์นี้</string>
+</resources>

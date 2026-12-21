@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 設定ページの追加行 -->
+    <string name="settings_section_pro">Pro</string>
+    <string name="settings_row_pro">Pro にアップグレード</string>
+    <string name="settings_row_pro_subtitle">1080p・60 fps・リモート接続・テレビ</string>
+    <string name="settings_row_pro_unlocked">Pro 解除済み</string>
+    <string name="settings_row_pro_unlocked_subtitle">この端末で Pro のすべての機能を使えます。</string>
+    <string name="settings_row_scaling">表示モード</string>
+    <string name="settings_row_scaling_subtitle">タップして映像の画面への収め方を切り替えます</string>
+    <string name="settings_row_mobile_data">モバイルデータ通信</string>
+    <string name="settings_row_mobile_data_subtitle">モバイルデータ通信のときは 720p・30 fps を使います</string>
+    <string name="settings_row_pip">ピクチャーインピクチャー</string>
+    <string name="settings_row_pip_subtitle">アプリを離れても小さなウィンドウでストリーミングを続けます</string>
+    <string name="settings_row_gamepads">ボタン割り当て</string>
+    <string name="settings_row_gamepads_subtitle">実物のコントローラー</string>
+    <string name="settings_row_privacy">プライバシー</string>
+    <string name="settings_row_privacy_subtitle">収集するもの、収集しないもの</string>
+    <string name="settings_row_about">このアプリについて</string>
+
+    <!-- 映像品質ページ -->
+    <string name="quality_title">映像品質</string>
+    <string name="quality_section_resolution">解像度</string>
+    <string name="quality_section_fps">フレームレート</string>
+    <string name="quality_section_codec">コーデック</string>
+    <string name="quality_section_scaling">表示モード</string>
+    <string name="quality_scaling_fit">画面に合わせる</string>
+    <string name="quality_scaling_fit_subtitle">映像全体を表示します。比率が違うと黒帯が出ます</string>
+    <string name="quality_scaling_stretch">引き伸ばして全画面</string>
+    <string name="quality_scaling_stretch_subtitle">画面いっぱいに広げます。映像は歪みます</string>
+    <string name="quality_scaling_crop">拡大して全画面</string>
+    <string name="quality_scaling_crop_subtitle">画面いっぱいに広げます。端が切れます</string>
+    <string name="quality_section_bitrate">ビットレート</string>
+    <string name="quality_summary_format">%1$s · %2$d fps</string>
+    <string name="quality_fps_format">%1$d fps</string>
+    <string name="quality_bitrate_auto">自動</string>
+    <string name="quality_bitrate_auto_subtitle">解像度に合った推奨ビットレートを使います</string>
+    <string name="quality_bitrate_manual">手動</string>
+    <string name="quality_codec_unsupported_device">この端末は非対応</string>
+    <string name="quality_codec_unsupported_screen">この画面は HDR 非対応</string>
+    <string name="quality_codec_unavailable">一時的に利用できません</string>
+    <string name="quality_codec_ps5_only">PS5 のみ。PS4 は常に H.264 でストリーミングします</string>
+    <string name="quality_section_decoder">デコーダー</string>
+    <string name="quality_decoder_auto">自動</string>
+    <string name="quality_decoder_auto_desc">低遅延のハードウェアデコーダーがあればそれを使います。</string>
+    <string name="quality_decoder_hardware">ハードウェアのみ</string>
+    <string name="quality_decoder_hardware_desc">ソフトウェアデコーダーには切り替えません。</string>
+    <string name="quality_decoder_hw">ハードウェア</string>
+    <string name="quality_decoder_sw">ソフトウェア</string>
+    <string name="quality_decoder_low_latency">低遅延</string>
+
+    <!-- FSR（Pro、02 §4）：設定の変更は次回のストリーミング開始時から有効です（GL 経路は別パイプラインのため） -->
+    <string name="quality_section_enhance">画質強化</string>
+    <string name="quality_fsr">FSR アップスケーリング</string>
+    <string name="quality_fsr_subtitle">映像を画面いっぱいまで拡大し、くっきり表示します</string>
+    <string name="quality_fsr_sharpening_format">シャープ強度：%1$s</string>
+    <string name="quality_fsr_restart">次回ストリーミングを開始したときから有効になります</string>
+    <string name="quality_hint">無料版のストリーミングは 720p・30 fps までです。それより上の設定には Pro が必要です。</string>
+
+    <!-- プライバシーページ -->
+    <string name="privacy_title">プライバシー</string>
+    <string name="privacy_collect_title">収集するもの</string>
+    <string name="privacy_collect_body">匿名の利用イベントとリモート設定だけです。どの画面で問題が起きているかを把握し、ゲーム機の更新で動かなくなった機能をオフにするために使います。統計は下のスイッチでオフにできます。イベントに Account ID、IP アドレス、ゲーム機の名前が含まれることはありません。</string>
+    <string name="privacy_no_collect_title">収集しないもの</string>
+    <string name="privacy_no_collect_body">このアプリにアカウントの仕組みはなく、あなたとゲーム機のあいだに開発者のサーバーもありません。ペアリングキーとログイントークンは Android キーストアで暗号化され、この端末の中だけに保存されます。入力した内容が開発者に送信されることはありません。唯一の例外は Online ID の照会で、入力した名前は Account ID を調べるために、公開されている第三者のサービス（psn.flipscreen.games）に送信されます。</string>
+    <string name="privacy_signin_title">ログインが必要な理由</string>
+    <string name="privacy_signin_body">ログインページは開発者のものではなく、ゲーム機メーカーのものです。ログイントークンはこの端末に保存され、ゲーム機メーカーのサービスにだけ送信されます。使い道は、Account ID の読み取り、アカウント上のゲーム機の一覧表示、ペアリングコードなしでのゲーム機の設定、自宅のネットワークの外からの接続、そして接続診断で Remote Play がオンになっているかを確認することです。</string>
+
+    <!-- このアプリについて -->
+    <string name="about_title">このアプリについて</string>
+    <string name="about_row_source">ソースコード</string>
+    <string name="about_section_help">ヘルプ</string>
+    <string name="about_section_app">アプリ情報</string>
+    <string name="about_trademark_title">商標について</string>
+    <string name="about_trademark_notice">PlayStation®、PS4® および PS5® は Sony Interactive Entertainment Inc. の商標です。Relaypad はこれらのゲーム機向けの独立したリモートプレイ用クライアントアプリであり、Sony と提携しておらず、Sony による承認も推奨も受けていません。本アプリは、お客様が所有するハードウェア上で、お客様ご自身のアカウントにより、お客様が所有またはライセンスを受けたコンテンツにご利用いただくものです。Relaypad はコピープロテクトを回避せず、アカウントやライセンスの確認を迂回せず、著作権侵害を可能にするものでもありません。</string>
+
+    <!-- オープンソースライセンス -->
+    <string name="licenses_title">オープンソースライセンス</string>
+    <string name="licenses_summary">このアプリは AGPL-3.0 のもとで公開されているフリーソフトウェアです。</string>
+    <string name="licenses_summary_with_source">このアプリは AGPL-3.0 のもとで公開されているフリーソフトウェアです。ソース：%1$s</string>
+    <string name="licenses_section_third_party">サードパーティのコンポーネント</string>
+    <string name="licenses_section_license">ライセンス</string>
+    <string name="licenses_loading">読み込み中…</string>
+
+</resources>

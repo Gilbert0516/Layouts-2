@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="tv_home_subtitle">เลือกเครื่องเกมเพื่อเริ่มเล่น</string>
+    <string name="tv_home_add_host">เพิ่มเครื่องเกม</string>
+    <string name="tv_home_add_host_subtitle">จับคู่ด้วย PIN ที่แสดงบนเครื่องเกม</string>
+    <string name="tv_home_empty_description">จับคู่เครื่องเกมที่อยู่บนเครือข่ายในบ้านเดียวกัน แล้วเชื่อมต่อเกมแพดเพื่อเริ่มสตรีม</string>
+    <string name="tv_home_need_gamepad">เชื่อมต่อเกมแพดเพื่อสตรีม ใช้ได้ทั้งบลูทูธและ USB</string>
+
+    <string name="tv_host_status_standby">โหมดพัก</string>
+    <string name="tv_host_status_offline">ออฟไลน์</string>
+    <string name="tv_host_status_searching">กำลังค้นหา…</string>
+    <string name="tv_host_playing">กำลังเล่น %1$s</string>
+
+    <string name="tv_paywall_same_account">เคยซื้อ Pro บนโทรศัพท์ด้วยบัญชี Google เดียวกันใช่ไหม ที่นี่จะปลดล็อกให้อัตโนมัติ ถ้ายังไม่ปลดล็อก ให้กด กู้คืนการซื้อ</string>
+    <string name="tv_settings_restore_subtitle">ซื้อไว้บนโทรศัพท์แล้วใช่ไหม กู้คืนบนทีวีเครื่องนี้ได้เลย</string>
+
+</resources>

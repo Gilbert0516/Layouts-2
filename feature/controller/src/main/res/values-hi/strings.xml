@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- कंट्रोलर पेज -->
+    <string name="controller_title">कंट्रोलर</string>
+    <string name="controller_menu">मेन्यू</string>
+    <string name="controller_hold_to_exit">बाहर निकलने के लिए दबाए रखें</string>
+    <string name="controller_hud_battery">बैटरी %1$d%%</string>
+    <string name="controller_close_menu">बंद करें</string>
+    <string name="controller_exit">बाहर निकलें</string>
+    <string name="controller_open_doctor">कनेक्शन डॉक्टर</string>
+    <string name="controller_ok">ठीक है</string>
+    <string name="controller_cancel">रद्द करें</string>
+    <string name="controller_retry">फिर कोशिश करें</string>
+    <string name="controller_unlock">अनलॉक करें</string>
+
+    <string name="controller_phase_loading">लोड हो रहा है</string>
+    <string name="controller_phase_connecting">कनेक्ट हो रहा है</string>
+    <string name="controller_phase_waking">जगाने का प्रयास %1$d</string>
+    <string name="controller_phase_connected">कनेक्ट हो गया</string>
+    <string name="controller_phase_ended">ख़त्म हुआ</string>
+    <string name="controller_phase_failed">विफल</string>
+
+    <string name="controller_section_layout">लेआउट</string>
+    <string name="controller_remote_layout">रिमोट लेआउट</string>
+    <string name="controller_remote_layout_subtitle">मीडिया ऐप के लिए बड़े बटन</string>
+    <string name="controller_layout_current">अभी चालू</string>
+    <string name="controller_layout_remote_note">रिमोट लेआउट चालू है। दूसरा लेआउट चुनने के लिए इसे बंद करें।</string>
+    <string name="controller_edit_layout">लेआउट में बदलाव करें</string>
+
+    <string name="controller_section_input">इनपुट</string>
+    <string name="controller_gyro">मोशन सेंसिंग</string>
+    <string name="controller_gyro_subtitle">जायरोस्कोप और एक्सेलेरोमीटर भेजें</string>
+    <string name="controller_haptics">बटन का हैप्टिक फ़ीडबैक</string>
+    <string name="controller_mic">माइक्रोफ़ोन</string>
+    <string name="controller_mic_muted">म्यूट</string>
+    <string name="controller_mic_live">चालू</string>
+
+    <string name="controller_section_actions">कार्रवाइयाँ</string>
+    <string name="controller_wake">कंसोल जगाएँ</string>
+    <string name="controller_sleep">कंसोल को रेस्ट मोड में डालें</string>
+    <string name="controller_home">कंसोल का होम</string>
+    <string name="controller_lock">स्क्रीन लॉक करें</string>
+    <string name="controller_lock_subtitle">अनलॉक होने तक टच अनदेखा करें</string>
+    <string name="controller_switch_stream">स्ट्रीमिंग पर जाएँ</string>
+
+    <string name="controller_notice_wake_sent">वेक-अप पैकेट भेज दिया गया। कंसोल को कुछ सेकंड दें।</string>
+    <string name="controller_notice_wake_failed">वेक-अप पैकेट नहीं भेजा जा सका।</string>
+    <string name="controller_notice_sleep_sent">रेस्ट मोड का अनुरोध भेज दिया गया।</string>
+
+    <string name="controller_login_pin_title">लॉगिन PIN</string>
+    <string name="controller_login_pin_hint">कंसोल पर दिख रहा PIN डालें</string>
+    <string name="controller_login_pin_incorrect">PIN ग़लत है, फिर से कोशिश करें।</string>
+
+    <string name="controller_ended_title">सेशन ख़त्म हुआ</string>
+    <string name="controller_failed_title">शुरू नहीं हो सका</string>
+    <string name="controller_error_not_found">यह कंसोल अब सेव नहीं है।</string>
+    <string name="controller_error_needs_repair">रीस्टोर के बाद पेयरिंग कीज़ मौजूद नहीं हैं। कंसोल के साथ दोबारा पेयर करें।</string>
+    <string name="controller_error_no_address">इस कंसोल का कोई पता मालूम नहीं है। पहले उसे स्कैन करें।</string>
+    <string name="controller_error_start_failed">सेशन शुरू नहीं किया जा सका।</string>
+
+    <string name="controller_quit_stopped">रोक दिया गया।</string>
+    <string name="controller_quit_refused">कंसोल ने कनेक्शन स्वीकार नहीं किया।</string>
+    <string name="controller_quit_in_use">कंसोल पर Remote Play पहले से इस्तेमाल में है।</string>
+    <string name="controller_quit_crash">कंसोल ने सेशन अचानक ख़त्म कर दिया।</string>
+    <string name="controller_quit_version">कंसोल के सिस्टम का यह वर्शन अभी समर्थित नहीं है। कृपया ऐप के अपडेट का इंतज़ार करें।</string>
+    <string name="controller_quit_unreachable">कंसोल तक नहीं पहुँचा जा सका।</string>
+    <string name="controller_quit_disconnected">कंसोल ने कनेक्शन तोड़ दिया।</string>
+    <string name="controller_quit_shutdown">कंसोल बंद हो गया।</string>
+    <string name="controller_quit_regist_failed">कंसोल आपके अकाउंट में साइन इन नहीं कर सका। जाँचें कि कंसोल अकाउंट में साइन इन है, Remote Play चालू है, और ऐप उसी अकाउंट का इस्तेमाल करता है।</string>
+    <string name="controller_quit_remote_play_off">कंसोल पर रिमोट प्ले बंद है। कंसोल पर सेटिंग्स → सिस्टम → रिमोट प्ले में जाकर रिमोट प्ले चालू करें, फिर दोबारा कोशिश करें।</string>
+    <string name="controller_quit_unknown">कारण अज्ञात है।</string>
+
+    <!-- लेआउट एडिटर -->
+    <string name="editor_section_control">चुना गया कंट्रोल</string>
+    <string name="editor_select_hint">चुनने के लिए किसी कंट्रोल पर टैप करें, खिसकाने के लिए खींचें।</string>
+    <string name="editor_size">आकार</string>
+    <string name="editor_opacity">ओपेसिटी</string>
+    <string name="editor_hide">यह कंट्रोल छिपाएँ</string>
+    <string name="editor_show">यह कंट्रोल दिखाएँ</string>
+    <string name="editor_section_layout">लेआउट</string>
+    <string name="editor_presets">प्रीसेट</string>
+    <string name="editor_presets_text">मौजूदा लेआउट की जगह कोई प्रीसेट लगाएँ।</string>
+    <string name="editor_export">JSON एक्सपोर्ट करें</string>
+    <string name="editor_export_subtitle">लेआउट को क्लिपबोर्ड पर कॉपी करता है</string>
+    <string name="editor_import">JSON इम्पोर्ट करें</string>
+    <string name="editor_import_subtitle">क्लिपबोर्ड से लेआउट पढ़ता है</string>
+    <string name="editor_close">बंद करें</string>
+    <string name="editor_save">सेव करें</string>
+    <string name="editor_unsaved">बिना सेव किए बदलाव</string>
+    <string name="editor_saved">लेआउट सेव हो गया।</string>
+    <string name="editor_import_failed">क्लिपबोर्ड में कोई मान्य लेआउट नहीं है।</string>
+    <string name="editor_imported">लेआउट इम्पोर्ट हो गया। रखने के लिए सेव करें।</string>
+    <string name="editor_exported">लेआउट क्लिपबोर्ड पर कॉपी हो गया।</string>
+    <string name="editor_panel_expand">संपादन पैनल दिखाएँ</string>
+    <string name="editor_panel_collapse">संपादन पैनल छिपाएँ</string>
+    <string name="editor_panel_swap_side">पैनल को दूसरी ओर ले जाएँ</string>
+
+    <!-- 佈局清單頁（19 B2c） -->
+    <string name="layouts_title">पैड लेआउट</string>
+    <string name="layouts_hint">किसी लेआउट को बदलने के लिए उस पर टैप करें। बिल्ट-इन लेआउट बदलने पर आपके बदलाव एक कॉपी के रूप में सेव होते हैं।</string>
+    <string name="layouts_tab_landscape">लैंडस्केप</string>
+    <string name="layouts_tab_portrait">पोर्ट्रेट</string>
+    <string name="layouts_builtin_tag">बिल्ट-इन</string>
+    <string name="layouts_rename">नाम बदलें</string>
+    <string name="layouts_rename_title">लेआउट का नाम बदलें</string>
+    <string name="layouts_rename_hint">यह नाम पैड स्क्रीन के लेआउट मेन्यू में दिखता है।</string>
+    <string name="layouts_rename_label">नाम</string>
+    <string name="layouts_delete">हटाएँ</string>
+    <string name="layouts_delete_title">यह लेआउट हटाएँ?</string>
+    <string name="layouts_delete_text">“%1$s” हटा दिया जाएगा। इसे वापस नहीं लाया जा सकता।</string>
+    <string name="controller_section_gamepad">फ़िज़िकल कंट्रोलर</string>
+    <string name="controller_gamepad_none">कोई कंट्रोलर जुड़ा नहीं है। ब्लूटूथ और USB कंट्रोलर अपने आप आगे भेज दिए जाते हैं।</string>
+    <string name="controller_gamepad_active">%1$s इस्तेमाल हो रहा है। ऑन-स्क्रीन पैड दिखाने के लिए मेन्यू खोलें।</string>
+    <string name="controller_virtual_pad">ऑन-स्क्रीन पैड</string>
+    <string name="controller_virtual_pad_subtitle">“ऑटो” इस पेज पर ऑन-स्क्रीन पैड दिखाता रहता है और सिर्फ़ स्ट्रीमिंग में कंट्रोलर जुड़े होने पर उसे छिपाता है। “हमेशा” दोनों जगह दिखाता है।</string>
+    <string name="controller_pad_auto">ऑटो</string>
+    <string name="controller_pad_always">हमेशा</string>
+    <string name="controller_pad_hidden">छिपा</string>
+    <string name="controller_gamepad_connected_hint">%1$s जुड़ गया। इस फ़ोन पर गेम देखने के लिए स्ट्रीमिंग पर जाएँ।</string>
+    <string name="controller_pad_alpha">ऑन-स्क्रीन पैड की ओपेसिटी</string>
+    <string name="controller_confirm_end_title">सेशन ख़त्म करें?</string>
+    <string name="controller_confirm_end_text">कंसोल से कनेक्शन बंद हो जाएगा।</string>
+    <string name="controller_mic_off">बंद। चालू करने के लिए टैप करें</string>
+    <string name="controller_notice_mic_denied">माइक्रोफ़ोन की अनुमति नहीं मिली।</string>
+    <string name="controller_notice_mic_failed">माइक्रोफ़ोन शुरू नहीं किया जा सका।</string>
+    <string name="controller_notice_mic_not_connected">पहले कंसोल से कनेक्ट करें।</string>
+    <string name="controller_gamepad_mapping">बटन मैपिंग</string>
+
+    <!-- बटन मैपिंग पेज -->
+    <string name="mapping_title">बटन मैपिंग</string>
+    <string name="mapping_back">वापस</string>
+    <string name="mapping_section_devices">कंट्रोलर</string>
+    <string name="mapping_selected">बदलाव किया जा रहा है</string>
+    <string name="mapping_empty_title">कोई कंट्रोलर जुड़ा नहीं है</string>
+    <string name="mapping_empty_description">ब्लूटूथ या USB से कोई कंट्रोलर जोड़ें, फिर यहाँ वापस आएँ।</string>
+    <string name="mapping_section_test">लाइव टेस्ट</string>
+    <string name="mapping_section_buttons">बटन</string>
+    <string name="mapping_unbound">तय नहीं</string>
+    <string name="mapping_clear">हटाएँ</string>
+    <string name="mapping_section_combos">कॉम्बो</string>
+    <string name="mapping_combos_note">बटन कॉम्बो तय हैं और बदले नहीं जा सकते। PS, टचपैड या MIC को एक ही बटन से चलाने के लिए ऊपर “बटन” में उसे मैप करें।</string>
+    <string name="mapping_section_axes">स्टिक</string>
+    <string name="mapping_invert">उलटा करें</string>
+    <string name="mapping_reset">रीसेट</string>
+    <string name="mapping_save">सेव करें</string>
+    <string name="mapping_cancel">रद्द करें</string>
+    <string name="mapping_capture_title">%1$s के लिए बटन तय करें</string>
+    <string name="mapping_capture_text">कंट्रोलर पर कोई बटन दबाएँ।</string>
+    <string name="mapping_saved">इस कंट्रोलर की मैपिंग सेव हो गई।</string>
+    <string name="mapping_reset_done">डिफ़ॉल्ट मैपिंग वापस आ गई। रखने के लिए सेव करें।</string>
+</resources>

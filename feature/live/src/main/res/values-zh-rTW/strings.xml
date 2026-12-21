@@ -1,0 +1,542 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  直播助手的畫面字串（docs/28 §4）。英文定稿，19 語等功能做完一次補（docs/28 §15.2）。
+  功能名稱還沒拍板（docs/28 §14 #1）：名稱只寫在 live_feature_name 與 live_capture_mode_name，
+  其他句子需要名稱時用佔位符帶進來，改名只動這兩條。
+  key 前綴避開平台代理的 live_platform_* 與 live_error_*（core-live 的 strings_live_platforms.xml）。
+-->
+<resources>
+    <!-- 名稱（暫定，集中在這兩條） -->
+    <string name="live_feature_name">直播</string>
+    <string name="live_capture_mode_name">直播模式</string>
+
+    <!-- 通用動作 -->
+    <string name="live_action_go_live">開播</string>
+    <string name="live_action_start_recording">開始錄影</string>
+    <string name="live_action_next">下一步</string>
+    <string name="live_action_back">返回</string>
+    <string name="live_action_close">關閉</string>
+    <string name="live_action_cancel">取消</string>
+    <string name="live_action_change">更改</string>
+    <string name="live_action_save">儲存</string>
+    <string name="live_action_delete">刪除</string>
+    <string name="live_action_open">開啟</string>
+    <string name="live_action_share">分享</string>
+    <string name="live_action_paste">貼上</string>
+    <string name="live_action_use_it">使用</string>
+    <string name="live_action_no_thanks">不用了</string>
+    <string name="live_action_see_pro">看看 Pro</string>
+    <string name="live_action_open_settings">開啟設定</string>
+    <string name="live_step_back_cd">上一步</string>
+    <string name="live_state_on">開</string>
+    <string name="live_state_off">關</string>
+
+    <!-- 第 0 步：怎麼玩 -->
+    <string name="live_mode_title">你在哪裡玩？</string>
+    <!-- 兩個選項都會開播，只差在人在哪裡玩；「直播模式」這個名字容易讓人以為另一個不是直播 -->
+    <string name="live_mode_body">兩種都會開播。點一下你要玩的地方，之後還可以改。</string>
+    <string name="live_mode_phone_title">在這支手機上玩</string>
+    <string name="live_mode_phone_body">照平常一樣在手機上玩。直播在背後同時進行，直播面板從右邊滑出來。</string>
+    <string name="live_mode_tv_title">在電視上玩</string>
+    <string name="live_mode_tv_body">看著電視玩，手柄連在這支手機上。手機放在旁邊只負責直播，就像一張擷取卡。</string>
+
+    <!-- 第 1 步：選平台 -->
+    <string name="live_pick_title">要直播到哪裡？</string>
+    <string name="live_pick_saved">已儲存</string>
+    <string name="live_pick_group_one_click">熱門</string>
+    <string name="live_pick_group_template">更多平台</string>
+    <string name="live_pick_group_relay">多平台轉播服務</string>
+    <string name="live_pick_group_custom">其他</string>
+    <string name="live_pick_requirement_tag">有門檻</string>
+    <!-- 一鍵登入的平台格子上的小標：不用貼金鑰 -->
+    <string name="live_pick_one_tap_tag">登入就好</string>
+    <string name="live_pick_requirement_cd">%1$s，帳號有門檻</string>
+    <string name="live_pick_record_only_title">只錄影，不直播</string>
+    <string name="live_pick_record_only_body">影片存在這支手機上。</string>
+    <string name="live_pick_saved_edit">編輯</string>
+    <string name="live_pick_loading">正在載入平台…</string>
+    <string name="live_pick_configured_tag">已設定</string>
+    <string name="live_pick_missing_note">找不到你的平台？抖音、快手不提供個人帳號推流碼，任何第三方 app 都推不了。其他平台只要後台有給 RTMP 伺服器位址與金鑰，選「自訂伺服器」就能推。</string>
+    <!-- 目錄裡 custom 那一格的名稱（目錄的 name 是英文寫死的，這格要翻） -->
+    <string name="live_custom_platform_name">自訂伺服器</string>
+
+    <!-- 第 2 步：位址與金鑰 -->
+    <string name="live_key_title">連接 %1$s</string>
+    <string name="live_key_requirement_label">開播前要知道</string>
+    <string name="live_key_guide_label">串流金鑰在哪裡</string>
+    <string name="live_key_guide_show">顯示步驟</string>
+    <string name="live_key_guide_hide">隱藏步驟</string>
+    <string name="live_key_open_page">開啟 %1$s 頁面</string>
+    <string name="live_key_url_label">伺服器位址</string>
+    <string name="live_key_url_hint">rtmp://…</string>
+    <string name="live_key_url_fixed">已經幫你填好。平台給的位址不一樣時再改。</string>
+    <string name="live_key_key_label">串流金鑰</string>
+    <string name="live_key_key_hint">貼上你的串流金鑰</string>
+    <string name="live_key_key_saved_hint">已儲存。留空就沿用。</string>
+    <string name="live_key_show_cd">顯示串流金鑰</string>
+    <string name="live_key_hide_cd">隱藏串流金鑰</string>
+    <string name="live_key_clipboard_offer">剪貼簿裡的內容看起來是串流位址或金鑰，要用嗎？</string>
+    <string name="live_key_paste_none">剪貼簿裡沒有像是串流位址或金鑰的內容。</string>
+    <string name="live_key_private">金鑰加密存在這支手機上。拿到金鑰的人就能用你的頻道直播，別給任何人。</string>
+    <string name="live_key_err_url_empty">請輸入伺服器位址。</string>
+    <string name="live_key_err_url_not_rtmp">開頭應該是 rtmp:// 或 rtmps://。</string>
+    <string name="live_key_err_url_needs_rtmps">%1$s 只接受 rtmps:// 開頭的位址。</string>
+    <string name="live_key_err_url_spaces">把位址裡的空格拿掉。</string>
+    <string name="live_key_err_key">貼上串流金鑰，裡面不能有空格。</string>
+    <string name="live_key_save_failed">沒能儲存，再試一次。</string>
+    <!-- 每場換金鑰的平台（TikTok、Instagram、B站、斗鱼） -->
+    <string name="live_key_fresh_note">%1$s 每次開播都會給新的串流金鑰，請貼上這一場的金鑰。</string>
+    <string name="live_key_add_another">改成新增另一個帳號</string>
+
+    <string name="live_key_note_label_account">帳號門檻</string>
+    <string name="live_key_note_label_access">金鑰在哪拿</string>
+    <string name="live_key_note_label_life">金鑰多久有效</string>
+    <string name="live_key_note_label_cap">畫質上限</string>
+    <string name="live_key_note_access_app">在 %1$s app 裡就拿得到。</string>
+    <string name="live_key_note_access_browser">要用瀏覽器開網頁拿；手機上版面不對就切成電腦版網站。</string>
+    <string name="live_key_note_access_computer">金鑰頁是給電腦用的。在電腦上拿到後，用下面的「掃描 QR」傳過來。</string>
+    <string name="live_key_note_access_computer_paste">金鑰頁是給電腦用的。在電腦上拿到後傳到這支手機，再貼到這裡。</string>
+    <string name="live_key_note_life_long">金鑰長期有效，存一次以後都不用再貼。</string>
+    <string name="live_key_note_life_each">每次開播都要重新拿金鑰。</string>
+    <string name="live_key_note_life_opt_in">預設每次開播都會換；在 %1$s 開啟固定金鑰後就不用每次貼。</string>
+    <string name="live_key_note_life_opt_in_saved">%1$s 沒開固定金鑰時，每次開播都會換一把。請到 %1$s 開啟固定金鑰，存在這裡的金鑰才能一直用。</string>
+    <plurals name="live_key_note_life_window_minutes">
+        <item quantity="other">每次開播都要重新拿，拿到後 %1$d 分鐘內要開始推。</item>
+    </plurals>
+    <plurals name="live_key_note_life_window_hours">
+        <item quantity="other">每次開播都要重新拿，拿到後 %1$d 小時內要開始推。</item>
+    </plurals>
+    <string name="live_key_note_cap">最高 %1$s、%2$d kbps</string>
+    <plurals name="live_key_go_live_within_minutes">
+        <item quantity="other">%1$d 分鐘內要開播，不然這把金鑰就失效了。</item>
+    </plurals>
+    <plurals name="live_key_go_live_within_hours">
+        <item quantity="other">%1$d 小時內要開播，不然這把金鑰就失效了。</item>
+    </plurals>
+
+    <string name="live_key_scan">掃描 QR</string>
+    <string name="live_key_computer_scan_note">在電腦上開 dapplebyte.com/key，貼上伺服器位址與金鑰，再用這裡的「掃描 QR」掃畫面上的 QR。金鑰只在你的電腦瀏覽器裡用來畫 QR，不會上傳。</string>
+    <string name="live_key_scan_unavailable">掃描器還沒準備好，稍後再試，或直接貼上。</string>
+    <string name="live_key_scan_unrecognized">這個 QR 不是推流位址或金鑰。</string>
+
+    <!-- 第 3 步：開播前檢查 -->
+    <string name="live_check_title">準備開播</string>
+    <string name="live_check_title_record">準備錄影</string>
+    <string name="live_check_running">正在檢查網路…</string>
+    <string name="live_check_destination">直播到 %1$s</string>
+    <string name="live_check_record_only">只錄在這支手機上</string>
+    <string name="live_check_uplink">上傳速度：約 %1$s Mbps</string>
+    <string name="live_check_uplink_unknown">量不到上傳速度，直播時會自動調整。</string>
+    <string name="live_check_quality_label">畫質</string>
+    <string name="live_check_quality_recommended">依你的網路建議：%1$s</string>
+    <string name="live_check_quality_use_recommended">使用建議值</string>
+    <string name="live_check_orientation_label">方向</string>
+    <string name="live_check_landscape">橫向</string>
+    <string name="live_check_portrait">直向 9:16</string>
+    <string name="live_scene_settings_label">畫面設定</string>
+    <string name="live_scene_settings_hint">版面、鏡頭與浮水印。開播後也能在「場景」分頁調整。</string>
+    <string name="live_scene_settings_open">調整</string>
+    <string name="live_scene_settings_close">收起</string>
+    <string name="live_scene_orientation_hint">橫向與直向各記一份鏡頭位置，選要調整哪一個。</string>
+    <string name="live_check_record_title">同時在這支手機存一份影片</string>
+    <string name="live_check_record_subtitle">存到 Movies 資料夾。</string>
+    <string name="live_check_warnings_label">注意</string>
+    <string name="live_check_capture_on">「%1$s」已開啟：手機變成直播導播台，遊戲到電視上玩。</string>
+    <string name="live_check_probe_label">連線測試</string>
+    <string name="live_check_probe_running">正在測試連線…</string>
+    <string name="live_check_probe_reachable">伺服器連得上</string>
+    <string name="live_check_probe_reachable_note">金鑰要到開播才驗得到。</string>
+    <string name="live_check_probe_key_ok">伺服器連得上，金鑰有效</string>
+    <string name="live_check_probe_failed">連不上伺服器。</string>
+    <string name="live_check_probe_fix">修正</string>
+    <string name="live_check_probe_retry">再測一次</string>
+    <string name="live_check_probe_named">%1$s：%2$s</string>
+    <string name="live_warn_not_charging">接上充電器，直播很耗電。</string>
+    <string name="live_warn_on_cellular">你正在用行動數據。直播的上傳量很大，用 Wi-Fi 比較保險。</string>
+    <string name="live_warn_already_hot">手機已經有點熱了。拿掉手機殼、放在通風的地方；太熱時會自動降低畫質。</string>
+    <string name="live_warn_low_battery">電量不足，開始前先接上充電器。</string>
+    <string name="live_warn_uplink_too_low">以這個畫質來說，上傳速度太慢。選低一點的畫質，或靠近路由器一點。</string>
+    <string name="live_warn_remote">你是透過網際網路連到主機的，畫面和延遲都會比在家差。</string>
+
+    <!-- 第 1 步：從第 3 步「再加一個平台」走進來時的標題 -->
+    <string name="live_pick_title_second">再加一個平台</string>
+    <string name="live_pick_title_dual_vertical">直向版本要送到哪裡？</string>
+    <string name="live_pick_title_dual_landscape">橫向版本要送到哪裡？</string>
+    <!-- 一鍵目的地的帳號被登出了 -->
+    <string name="live_pick_saved_signin_needed">需要重新登入</string>
+
+    <!-- 第 2 步：一鍵登入（docs/28 §6.2）；%1$s 是平台名 -->
+    <string name="live_login_body">不用複製串流金鑰。登入一次，其他的我們來設定。</string>
+    <string name="live_login_with">用 %1$s 登入</string>
+    <string name="live_login_continue_as">以 %1$s 繼續</string>
+    <string name="live_login_other_account">改用其他帳號</string>
+    <string name="live_login_use_key">改用串流金鑰</string>
+    <string name="live_login_use_login">改用 %1$s 登入</string>
+    <string name="live_login_starting">正在開啟 %1$s…</string>
+    <string name="live_login_signing_in">登入中…</string>
+    <string name="live_login_code_title">到 %1$s 核准</string>
+    <!-- %2$s 是不含 https:// 的網址，例如 twitch.tv/activate -->
+    <string name="live_login_code_body">已經幫你開啟 %1$s。確認上面顯示的是這組代碼，再點「授權」（Authorize）。用的是別的裝置？前往 %2$s 輸入代碼。</string>
+    <!-- 讀給 TalkBack：碼一個字一個字念，%1$s 是用空格隔開的碼 -->
+    <string name="live_login_code_cd">登入代碼：%1$s</string>
+    <string name="live_login_copy_code">複製代碼</string>
+    <string name="live_login_code_copied">已複製</string>
+    <string name="live_login_open_page">開啟 %1$s</string>
+    <!-- %1$s 是剩餘時間，例如 9:52 -->
+    <string name="live_login_expires">代碼 %1$s 後失效</string>
+    <string name="live_login_browser_waiting">在 %1$s 完成登入後，再回到這裡。</string>
+    <string name="live_login_browser_reopen">重新開啟登入頁</string>
+    <string name="live_login_cancelled">登入已取消，或代碼已經過期。再試一次。</string>
+    <string name="live_login_failed">無法登入。檢查網路連線後再試一次。</string>
+    <string name="live_login_unavailable">目前無法登入，請改用串流金鑰。</string>
+    <string name="live_login_not_eligible_title">這個帳號還不能直播</string>
+    <string name="live_login_not_eligible_generic">%1$s 目前還不讓這個帳號直播。到 %1$s 檢查帳號設定，再重新登入。</string>
+    <string name="live_login_try_again">重新登入</string>
+    <string name="live_login_relogin_note">你已經登出 %1$s。重新登入才能繼續在那裡直播。</string>
+
+    <!-- 第 3 步：標題與分類（只對一鍵平台） -->
+    <string name="live_broadcast_section">標題與分類</string>
+    <string name="live_broadcast_loading">正在載入目前的標題…</string>
+    <string name="live_category_label">分類</string>
+    <string name="live_category_hint">搜尋遊戲</string>
+    <!-- %1$s 是平台上現在的分類（遊戲名） -->
+    <string name="live_category_current">分類：%1$s</string>
+    <string name="live_category_undo">復原</string>
+    <string name="live_category_searching">搜尋中…</string>
+    <string name="live_category_none">找不到，試試短一點的名稱。</string>
+    <string name="live_broadcast_update">更新</string>
+    <string name="live_broadcast_updated">已更新</string>
+    <string name="live_broadcast_update_failed">沒能更新，稍後再試一次。</string>
+    <string name="live_broadcast_failed">沒能更新直播標題。直播照常進行，可以到「狀態」分頁改。</string>
+    <!-- 開播鍵按下後、正在存金鑰與送標題 -->
+    <string name="live_check_going_live">準備中…</string>
+
+    <!-- 第 3 步：同播與雙格式（Pro） -->
+    <string name="live_extra_section">同時直播到</string>
+    <string name="live_extra_locked">同時直播到第二個平台</string>
+    <string name="live_extra_hint">同一個畫面同時送到兩個平台。</string>
+    <string name="live_extra_setup_new">設定另一個平台</string>
+    <!-- %1$s 是目的地名稱 -->
+    <string name="live_dual_vertical_to">同時送一份直向版本到 %1$s</string>
+    <string name="live_dual_landscape_to">同時送一份橫向版本到 %1$s</string>
+    <string name="live_dual_locked_vertical">同時送一份直向版本</string>
+    <string name="live_dual_locked_landscape">同時送一份橫向版本</string>
+    <string name="live_dual_setup_vertical">設定直向版本要用的平台</string>
+    <string name="live_dual_setup_landscape">設定橫向版本要用的平台</string>
+    <string name="live_dual_hint">這會多編碼一個畫面，手機負擔更重，也會更熱。</string>
+    <string name="live_kick_simulcast_note">Kick 合作夥伴注意：同時在其他平台直播，可能會降低你在 Kick 的分潤比例。先看一下 Kick 的規定。</string>
+    <plurals name="live_warn_uplink_multi">
+        <item quantity="other">以這個畫質，你的上傳速度可能撐不起 %1$d 路直播。拿掉一個平台，或選低一點的畫質。</item>
+    </plurals>
+
+    <!-- 第 3 步：進階 -->
+    <string name="live_advanced_label">進階</string>
+    <string name="live_advanced_show">顯示</string>
+    <string name="live_bitrate_manual">自己設定位元率</string>
+    <string name="live_bitrate_label">位元率（kbps）</string>
+    <!-- %1$s 平台名、%2$d 上限 -->
+    <string name="live_bitrate_limit">%1$s 最高接受 %2$d kbps。</string>
+    <string name="live_bitrate_limit_generic">最高 %1$d kbps。</string>
+    <string name="live_bitrate_err">請輸入 %1$d 到 %2$d 之間的數字。</string>
+
+    <!-- 首頁 -->
+    <string name="live_home_confirm_title">要再開播一次嗎？</string>
+    <string name="live_home_confirm_body">跟上次一樣：%1$s。</string>
+    <string name="live_home_title_label">直播標題</string>
+    <string name="live_home_title_hint">留空就沿用目前的標題</string>
+    <string name="live_list_separator">、</string>
+    <string name="live_home_fresh_key_label">%1$s 串流金鑰</string>
+    <string name="live_home_fresh_key_note">這些平台每場都會換金鑰，貼上這一場的金鑰才能開播。</string>
+    <string name="live_home_server_current">伺服器：%1$s</string>
+    <string name="live_home_server_changed">伺服器已換成 %1$s</string>
+    <string name="live_home_server_invalid">這個伺服器位址不適用這個平台，請貼上平台給你的位址。</string>
+    <string name="live_home_card_title">直播主機遊戲</string>
+    <string name="live_home_card_body">把遊戲畫面播到 Twitch、YouTube、Kick 等平台，不用電腦，也不用擷取卡。</string>
+    <string name="live_home_card_last">上次播到：%1$s</string>
+    <string name="live_home_card_host">開播主機：%1$s</string>
+    <!-- 還沒有主機時從首頁進開播精靈，最後一步改成去設定主機（docs/38 B5） -->
+    <string name="live_setup_no_host_note">平台和金鑰已經存好。接著設定你的 PS5 或 PS4，再回首頁按「開播」。</string>
+    <string name="live_setup_no_host_action">設定主機</string>
+
+    <!-- 目的地管理 -->
+    <string name="live_dest_title">直播目的地</string>
+    <string name="live_dest_empty_title">還沒有目的地</string>
+    <string name="live_dest_empty_body">可以在下面新增，或下次開播時再設定。</string>
+    <string name="live_dest_add">新增目的地</string>
+    <string name="live_dest_add_title">新增目的地</string>
+    <string name="live_dest_key_saved">已存金鑰</string>
+    <string name="live_dest_key_missing">沒有金鑰</string>
+    <string name="live_dest_rename">改名</string>
+    <string name="live_dest_change_key">更換金鑰</string>
+    <string name="live_dest_rename_title">改名</string>
+    <string name="live_dest_name_label">名稱</string>
+    <string name="live_dest_key_title">%1$s 的新串流金鑰</string>
+    <string name="live_dest_delete_title">要刪除 %1$s 嗎？</string>
+    <string name="live_dest_delete_body">存在這支手機上的串流金鑰也會一起刪除。</string>
+    <string name="live_dest_subtitle">%1$s · %2$s</string>
+    <string name="live_dest_accounts_section">已登入的帳號</string>
+    <string name="live_dest_section">目的地</string>
+    <!-- %1$s 是平台名 -->
+    <string name="live_dest_account_subtitle">%1$s 帳號</string>
+    <string name="live_dest_sign_out">登出</string>
+    <string name="live_dest_sign_out_title">要登出 %1$s 嗎？</string>
+    <string name="live_dest_sign_out_body">這支手機上存的對應目的地也會一起刪除。之後開播時隨時可以再登入。</string>
+    <string name="live_dest_signed_in">已登入</string>
+    <string name="live_dest_signed_out">已登出。下次開播時再登入。</string>
+
+    <!-- 膠囊 -->
+    <string name="live_capsule_starting">啟動中…</string>
+    <string name="live_capsule_cd">已直播 %1$s。開啟直播面板。</string>
+    <string name="live_capsule_starting_cd">正在啟動直播。開啟直播面板。</string>
+    <string name="live_capsule_weak">不穩</string>
+    <string name="live_capsule_down">中斷</string>
+    <plurals name="live_viewers_cd">
+        <item quantity="other">%1$d 位觀眾</item>
+    </plurals>
+
+    <!-- 面板 -->
+    <string name="live_panel_close_cd">關閉直播面板</string>
+    <plurals name="live_panel_trial">
+        <item quantity="other">Pro 試用：還剩 %1$d 場</item>
+    </plurals>
+    <string name="live_panel_starting_title">準備中…</string>
+    <string name="live_panel_starting_body">遊戲畫面一進來就會開始直播。</string>
+    <string name="live_panel_ending">正在收播…</string>
+    <string name="live_quick_mic">麥克風</string>
+    <string name="live_quick_camera">鏡頭</string>
+    <string name="live_quick_privacy">遮畫面</string>
+    <string name="live_quick_brb">暫離</string>
+    <string name="live_quick_end">收播</string>
+    <!-- 精彩回放：存最近 30 秒 -->
+    <string name="live_quick_clip">片段</string>
+    <string name="live_clip_saving">正在儲存最近 30 秒…</string>
+    <string name="live_clip_saved">片段已儲存</string>
+    <string name="live_clip_saved_folder">片段已存到 Movies 資料夾。</string>
+    <string name="live_clip_failed">沒能儲存片段。即時重播要先累積幾秒的直播畫面。</string>
+    <string name="live_end_confirm_title">要收播嗎？</string>
+    <string name="live_end_confirm_body">觀眾會看到直播結束。</string>
+    <string name="live_end_confirm_body_recording">觀眾會看到直播結束，錄影會保留下來。</string>
+    <string name="live_end_confirm_action">收播</string>
+    <string name="live_tab_status">狀態</string>
+    <string name="live_tab_scene">場景</string>
+    <string name="live_tab_audio">聲音</string>
+    <string name="live_tab_chat">聊天室</string>
+
+    <!-- 狀態分頁 -->
+    <string name="live_verdict_smooth">一切正常，直播很順。</string>
+    <string name="live_verdict_connecting">正在連線到平台…</string>
+    <string name="live_verdict_reconnecting">連線斷了，正在重新連線；錄影不會中斷。</string>
+    <string name="live_verdict_some_failed">有一個目的地失敗了，另一個還在直播。</string>
+    <string name="live_verdict_only_recording">直播停了，但錄影還在繼續。</string>
+    <string name="live_verdict_host_away">跟主機斷線了。重新連線期間，觀眾會看到「暫離」卡片。</string>
+    <string name="live_verdict_network_bitrate">上傳吃緊，已降低位元率。</string>
+    <string name="live_verdict_network_fps">上傳還是吃緊，已把幀率減半。</string>
+    <string name="live_verdict_thermal_fps">手機過熱，已把幀率減半。</string>
+    <string name="live_verdict_thermal_camera_slow">手機過熱，鏡頭改用 15 fps。</string>
+    <string name="live_verdict_thermal_camera_off">手機過熱，已關閉鏡頭。</string>
+    <string name="live_verdict_thermal_second_off">手機過熱，已停掉第二路畫面。</string>
+    <string name="live_verdict_overheated">手機非常燙。考慮早點收播，或把手機殼拿掉。</string>
+    <string name="live_verdict_quality_lowered">為了讓直播穩定，已改用較低的畫質。</string>
+    <string name="live_verdict_encoder_behind">手機跟不上，已降低負載。</string>
+    <string name="live_status_not_live">還沒開播。這裡的設定一開播就會套用。</string>
+    <string name="live_status_outputs">目的地</string>
+    <string name="live_status_recording">錄到這支手機</string>
+    <!-- 雙格式那一路；%1$s 是目的地名稱 -->
+    <string name="live_status_output_vertical">%1$s（直向）</string>
+    <string name="live_status_output_landscape">%1$s（橫向）</string>
+    <string name="live_settings_section">設定</string>
+    <string name="live_replay_toggle">即時重播</string>
+    <string name="live_replay_subtitle">保留最近 30 秒，隨時可以存成片段。</string>
+    <!-- 熄屏繼續直播（docs/28 L9）；%1$s 是 live_console_saver（省電黑屏）的名稱 -->
+    <string name="live_background_toggle">關閉螢幕也繼續直播</string>
+    <string name="live_background_subtitle">關閉螢幕後，連在手機上的手柄就不能用了。想省電又要繼續玩，請改用「%1$s」。</string>
+    <string name="live_background_notify">允許通知，關閉螢幕時才看得到直播時間和「收播」按鈕。</string>
+    <string name="live_background_allow">允許</string>
+    <string name="live_stat_bitrate">位元率</string>
+    <string name="live_stat_fps">幀率</string>
+    <string name="live_stat_dropped">丟幀</string>
+    <string name="live_stat_queue">佇列</string>
+    <string name="live_stat_temp">溫度</string>
+    <string name="live_stat_quality">畫質</string>
+    <string name="live_thermal_normal">正常</string>
+    <string name="live_thermal_warm">微熱</string>
+    <string name="live_thermal_hot">偏熱</string>
+    <string name="live_thermal_critical">過熱</string>
+    <string name="live_phase_idle">等待中</string>
+    <string name="live_phase_connecting">連線中</string>
+    <string name="live_phase_publishing">直播中</string>
+    <string name="live_phase_reconnecting">重新連線中（%1$d）</string>
+    <string name="live_phase_failed">失敗</string>
+    <string name="live_phase_closed">已停止</string>
+    <string name="live_err_bad_url">伺服器位址不對。</string>
+    <string name="live_err_dns">找不到伺服器，檢查一下網路連線。</string>
+    <string name="live_err_timeout">伺服器沒有回應，檢查一下網路連線。</string>
+    <string name="live_err_tls">安全連線失敗，確認位址是 rtmps:// 開頭。</string>
+    <string name="live_err_handshake">伺服器拒絕了連線，檢查一下伺服器位址。</string>
+    <string name="live_err_rejected">平台不接受這個串流金鑰。可能是金鑰錯了或過期，也可能是帳號還不能直播。</string>
+    <string name="live_err_network">連線中斷了。</string>
+    <string name="live_err_closed">平台結束了直播。可能是同一個金鑰正在別處直播，或帳號收到了警告。</string>
+    <string name="live_err_missing_key">這個目的地沒有存串流金鑰，請重新貼上。</string>
+    <string name="live_err_unknown">出了點問題，會繼續重試。</string>
+    <string name="live_fix_new_key">取得新金鑰</string>
+    <string name="live_fix_check_url">檢查位址</string>
+    <string name="live_fix_wifi">Wi-Fi 設定</string>
+    <string name="live_fix_requirements">查看門檻</string>
+    <string name="live_fix_retry">再試一次</string>
+    <string name="live_fix_dialog_title_server">修正 %1$s 的伺服器位址</string>
+    <string name="live_fix_dialog_saving">正在儲存…</string>
+
+    <!-- 畫面分頁 -->
+    <string name="live_scene_section">場景</string>
+    <string name="live_scene_live">直播中</string>
+    <string name="live_scene_starting">開場</string>
+    <string name="live_scene_brb">暫離</string>
+    <string name="live_scene_ended">結束</string>
+    <string name="live_sketch_title">觀眾看到的畫面（示意）</string>
+    <string name="live_sketch_game">遊戲</string>
+    <string name="live_sketch_cd">遊戲、鏡頭與浮水印在直播畫面上的位置示意</string>
+    <string name="live_layout_section">版面</string>
+    <string name="live_layout_full">全螢幕</string>
+    <string name="live_layout_pip">角落鏡頭</string>
+    <string name="live_layout_side">側欄</string>
+    <string name="live_layout_stack">上下疊</string>
+    <string name="live_layout_center">置中</string>
+    <string name="live_layout_fullcrop">填滿</string>
+    <string name="live_camera_section">鏡頭</string>
+    <string name="live_camera_toggle">顯示我的鏡頭</string>
+    <string name="live_camera_front">前鏡頭</string>
+    <string name="live_camera_back">後鏡頭</string>
+    <string name="live_camera_mirror">鏡像</string>
+    <string name="live_camera_shape">形狀</string>
+    <string name="live_shape_rect">方形</string>
+    <string name="live_shape_rounded">圓角</string>
+    <string name="live_shape_circle">圓形</string>
+    <string name="live_camera_border">外框</string>
+    <string name="live_camera_position">位置</string>
+    <string name="live_camera_size">大小</string>
+    <string name="live_camera_drag_hint">拖動方框來移動鏡頭，放開會貼到最近的角落。</string>
+    <string name="live_camera_pad_cd">鏡頭在直播畫面上的位置</string>
+    <string name="live_camera_denied">相機權限沒開。到系統設定允許，才能在直播上露臉。</string>
+    <string name="live_corner_top_left">左上</string>
+    <string name="live_corner_top_right">右上</string>
+    <string name="live_corner_bottom_left">左下</string>
+    <string name="live_corner_bottom_right">右下</string>
+    <string name="live_watermark_section">浮水印</string>
+    <string name="live_watermark_toggle">顯示浮水印</string>
+    <!-- 沒買 Pro 時（含試用場、早期用戶）開關鎖著，點了開付費牆 -->
+    <string name="live_watermark_free">浮水印要買 Pro 才能關。選一個最不擋畫面的角落。</string>
+    <string name="live_cards_section">場景卡片</string>
+    <string name="live_cards_starting">開場文字</string>
+    <string name="live_cards_brb">暫離文字</string>
+    <string name="live_cards_ended">結束文字</string>
+    <string name="live_cards_hint">留空就用預設文字。</string>
+    <string name="live_privacy_section">隱私</string>
+    <string name="live_privacy_toggle">遮住遊戲畫面</string>
+    <string name="live_chat_overlay_section">畫面上的聊天室</string>
+    <string name="live_chat_overlay_toggle">在直播畫面顯示聊天室</string>
+    <string name="live_chat_overlay_opacity">背景</string>
+    <string name="live_chat_overlay_pad_cd">聊天室在直播畫面上的位置</string>
+    <string name="live_chat_overlay_twitch_only">這場直播有 Twitch，所以畫面上只放 Twitch 的訊息（Twitch 的多平台直播規定）。這裡的「聊天室」分頁還是會顯示全部訊息。</string>
+    <string name="live_alerts_toggle">畫面提醒</string>
+    <string name="live_alerts_subtitle">追蹤、訂閱、小奇點和突襲會跳出在直播畫面上。</string>
+    <string name="live_privacy_subtitle">蓋住遊戲畫面並靜音。輸入密碼或看訊息時用。</string>
+
+    <!-- 聲音分頁 -->
+    <string name="live_audio_game">遊戲音量</string>
+    <string name="live_audio_mic">麥克風音量</string>
+    <string name="live_audio_mic_to_live">麥克風進直播</string>
+    <string name="live_audio_mic_to_live_subtitle">觀眾聽得到你的麥克風。這跟主機的語音聊天是分開的。</string>
+    <string name="live_audio_noise">降噪</string>
+    <string name="live_audio_levels">音量表</string>
+    <string name="live_audio_level_game">遊戲</string>
+    <string name="live_audio_level_mic">麥克風</string>
+    <string name="live_audio_mic_denied">麥克風權限沒開。到系統設定允許，觀眾才聽得到你。</string>
+    <string name="live_audio_capture_tip">電視的聲音也會傳進麥克風。戴耳機，或讓手機離喇叭遠一點，會好很多。</string>
+    <string name="live_percent">%1$d%%</string>
+
+    <!-- 聊天分頁（docs/28 L7） -->
+    <string name="live_chat_empty_title">開播後，聊天室會顯示在這裡</string>
+    <string name="live_chat_empty_body">設定直播時登入 Twitch，就能直接在這裡看聊天室、回訊息。</string>
+    <!-- 第一次開聊天的使用條款（docs/28 §10 UGC）：三句，各自一行 -->
+    <string name="live_chat_terms_title">開啟聊天室之前</string>
+    <string name="live_chat_terms_others">聊天室的訊息是平台上其他人寫的，不是我們。</string>
+    <string name="live_chat_terms_tools">你可以從這裡隱藏、禁言、封鎖或檢舉任何人。</string>
+    <string name="live_chat_terms_storage">我們不保存聊天內容。訊息只在直播期間留在這支手機上。</string>
+    <string name="live_chat_terms_accept">同意並開啟聊天室</string>
+    <string name="live_chat_waiting">還沒有訊息。</string>
+    <string name="live_chat_state_disconnected">未連線</string>
+    <string name="live_chat_state_connecting">連線中</string>
+    <string name="live_chat_state_connected">已連線</string>
+    <string name="live_chat_state_unauthorized">已登出</string>
+    <string name="live_chat_state_unsupported">不支援</string>
+    <string name="live_chat_unsupported">這個平台的聊天室需要一鍵登入（目前只有 Twitch）。</string>
+    <!-- %1$s 是平台名 -->
+    <string name="live_chat_unauthorized">%1$s 的聊天室登入已失效。</string>
+    <string name="live_chat_relogin">重新登入</string>
+    <string name="live_chat_relogin_done">已重新登入。下次開播時，聊天室會重新連線。</string>
+    <string name="live_chat_jump_latest">跳到最新</string>
+    <!-- 訊息前的小標記：主播本人、版主、訂閱者 -->
+    <string name="live_chat_badge_host">你</string>
+    <string name="live_chat_badge_mod">管理員</string>
+    <string name="live_chat_badge_sub">訂閱者</string>
+    <!-- 讀給 TalkBack：%1$s 作者、%2$s 訊息 -->
+    <string name="live_chat_message_cd">%1$s：%2$s。點兩下開啟動作。</string>
+    <string name="live_chat_input_label">訊息</string>
+    <string name="live_chat_input_hint">在聊天室說點什麼</string>
+    <string name="live_chat_send">傳送</string>
+    <string name="live_chat_send_failed">沒能送出，再試一次。</string>
+    <string name="live_chat_read_aloud">朗讀聊天室</string>
+    <string name="live_chat_read_aloud_subtitle">只有你聽得到，不會進直播。沒戴耳機的話，麥克風可能會收到。</string>
+    <!-- 點一則訊息後的動作；%1$s 是作者 -->
+    <string name="live_chat_actions_title">%1$s 的訊息</string>
+    <string name="live_chat_action_delete">刪除訊息</string>
+    <string name="live_chat_action_timeout">禁言 10 分鐘</string>
+    <string name="live_chat_action_ban">封鎖</string>
+    <string name="live_chat_action_hide">隱藏這個人</string>
+    <string name="live_chat_action_hide_subtitle">只在這支手機上。對方的訊息不再顯示、不再朗讀，也不會上直播畫面。</string>
+    <!-- 平台沒有「檢舉這一則」的網址：開的是對方的頁面，在那裡檢舉 -->
+    <string name="live_chat_action_report">開啟對方的頁面檢舉</string>
+    <string name="live_chat_ban_confirm_title">要封鎖 %1$s 嗎？</string>
+    <string name="live_chat_ban_confirm_body">在平台上解除封鎖之前，對方都不能在你的頻道聊天。</string>
+    <!-- %1$s 是平台名 -->
+    <string name="live_chat_action_failed">沒能在 %1$s 上完成這個動作，可能需要重新登入。</string>
+
+    <!-- 總結 -->
+    <string name="live_summary_title">直播結束</string>
+    <string name="live_summary_title_record">錄影完成</string>
+    <string name="live_summary_duration">時長</string>
+    <string name="live_summary_bitrate">平均位元率</string>
+    <string name="live_summary_dropped">丟幀</string>
+    <string name="live_summary_peak">最高觀看人數</string>
+    <string name="live_summary_degrade">降畫質次數</string>
+    <string name="live_summary_recording">錄影</string>
+    <string name="live_summary_recording_missing">影片已經存好，但沒辦法從這裡開啟。到 Movies 資料夾找找看。</string>
+    <plurals name="live_summary_trial_left">
+        <item quantity="other">這場用掉了一次 Pro 試用，還剩 %1$d 場試用。</item>
+    </plurals>
+    <!-- 試用只蓋進階功能；畫質不收費、浮水印試用場本來就有，兩者都不在這裡講 -->
+    <string name="live_summary_trial_last">這是最後一場 Pro 試用。從下一場開始，鏡頭、直向、第二個平台和即時重播都需要 Pro。你的設定都會保留，買了 Pro 就會馬上回來。</string>
+    <string name="live_summary_trial_after">試用場次用完後，鏡頭、直向、第二個平台和即時重播都需要 Pro。你的設定都會保留。</string>
+    <string name="live_failed_title">無法開播</string>
+    <string name="live_ended_pipeline">這支手機沒能啟動影片編碼器。重新開啟 app 再試一次；一直發生的話，改用 720p30 試試。</string>
+    <string name="live_ended_all_failed">所有目的地都失敗了，直播已停止。</string>
+    <string name="live_ended_destination_missing">找不到存好的目的地或它的金鑰，請重新設定。</string>
+    <string name="live_ended_no_host">先連上主機，再開播。</string>
+    <string name="live_ended_host_gone">主機斷線太久，直播已停止。</string>
+    <string name="live_ended_backgrounded">串流畫面離開了螢幕，直播因此停止。直播時請讓它保持開著，或縮成小視窗。</string>
+    <string name="live_ended_storage_full">手機儲存空間不足。清出空間後再試一次。</string>
+    <string name="live_ended_unknown">直播意外停止了。</string>
+
+    <!-- 直播模式的導播台 -->
+    <string name="live_console_to">直播到 %1$s</string>
+    <string name="live_console_pad_title">把手柄連到這支手機</string>
+    <string name="live_console_pad_body">在「%1$s」下，你拿著連在手機上的手柄，看著電視玩。</string>
+    <string name="live_console_pad_bt">藍牙：同時按住 PS 鍵和 Create 鍵（PS4 手柄是 SHARE 鍵），等燈條開始閃爍，再到藍牙設定選這支手柄。</string>
+    <string name="live_console_pad_usb">USB：用線把手柄接到手機，這是最穩的方式。</string>
+    <string name="live_console_pad_bt_action">藍牙設定</string>
+    <string name="live_console_saver">黑畫面省電</string>
+    <string name="live_console_saver_subtitle">把螢幕變黑並調暗，直播照常進行。點任何地方喚醒。</string>
+    <string name="live_console_saver_wake_cd">點一下喚醒螢幕</string>
+    <string name="live_console_exit">離開「%1$s」</string>
+    <string name="live_console_exit_subtitle">回到在手機上玩。</string>
+</resources>

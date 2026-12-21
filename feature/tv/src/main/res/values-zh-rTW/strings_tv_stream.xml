@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tv_stream_pro_title">解鎖電視串流</string>
+    <string name="tv_stream_pro_body">在 Android TV 上串流屬於 Pro 功能。若已用同一個 Google 帳號在手機上購買 Pro，這裡也會一併解鎖。</string>
+    <string name="tv_stream_pro_action">解鎖 Pro</string>
+    <string name="tv_stream_back">返回</string>
+    <string name="tv_stream_gamepad_title">接上手柄後開始</string>
+    <string name="tv_stream_gamepad_body">用藍牙把手柄與這台電視配對，或用 USB 線接上。連上之後會自動開始串流。</string>
+    <string name="tv_stream_gamepad_lost">手柄已中斷連線，重新接上即可繼續玩。</string>
+    <string name="tv_stream_back_again">再按一次返回鍵即結束會話</string>
+    <string name="tv_stream_panel_hint">按遙控器的確認鍵，或同時按住 L1 + R1 + L3 + R3，即可開啟快捷面板</string>
+    <string name="tv_stream_waking">正在喚醒主機（第 %1$d 次）</string>
+    <string name="tv_stream_waking_body">主機還沒有回應。已送出喚醒訊號，會持續重試約 30 秒。</string>
+    <string name="tv_stream_on">開啟</string>
+    <string name="tv_stream_off">關閉</string>
+</resources>

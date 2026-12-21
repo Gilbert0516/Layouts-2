@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="connect_log_token_refreshed">Kontoanmeldung aufgefrischt</string>
+    <string name="connect_log_token_reused">Kontoanmeldung noch gültig, wird weiterverwendet</string>
+    <string name="connect_log_nat_ok">Netzwerktyp erlaubt eine direkte Verbindung</string>
+    <string name="connect_log_nat_strict">Strenger Netzwerktyp, eventuell ist ein zweiter Versuch nötig</string>
+    <string name="connect_log_upnp_searching">Router wird nach UPnP gefragt…</string>
+    <string name="connect_log_upnp_found">Router unterstützt UPnP, Port geöffnet</string>
+    <string name="connect_log_upnp_not_found">Router ohne UPnP, übersprungen</string>
+    <string name="connect_log_upnp_skipped">In diesem Netzwerk gab es schon zuvor kein UPnP, übersprungen</string>
+    <string name="connect_log_public_address">Öffentliche Adresse: %1$s</string>
+    <string name="connect_log_public_address_found">Öffentliche Adresse ermittelt</string>
+    <string name="connect_log_session_created">Sitzung bei PlayStation Network geöffnet</string>
+    <string name="connect_log_console_notified">PlayStation Network gebeten, die Konsole zu benachrichtigen</string>
+    <string name="connect_log_waiting_console">Warten auf Antwort der Konsole…</string>
+    <string name="connect_log_console_answered_from">Konsole hat von %1$s geantwortet</string>
+    <string name="connect_log_console_answered">Konsole hat geantwortet</string>
+    <string name="connect_log_connected">Direkte Verbindung steht</string>
+    <string name="connect_log_retrying">Erster Versuch kam nicht durch, neuer Versuch auf anderem Weg</string>
+    <string name="connect_log_registering">Dieses Telefon wird bei der Konsole registriert…</string>
+    <string name="connect_log_registered_with">Bei %1$s registriert</string>
+    <string name="connect_log_registered">Bei der Konsole registriert</string>
+    <string name="connect_log_failed">Dieser Versuch kam nicht durch</string>
+</resources>

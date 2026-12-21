@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ページ枠 -->
+    <string name="doctor_title">接続診断</string>
+    <string name="doctor_back">戻る</string>
+    <string name="doctor_status_checking">確認中…</string>
+    <string name="doctor_status_all_good">問題ありません</string>
+    <string name="doctor_status_issue_one">問題 1 件</string>
+    <string name="doctor_status_issues">問題 %1$d 件</string>
+    <string name="doctor_how_to_fix">対処方法</string>
+    <string name="doctor_copy_report">レポートをコピー</string>
+    <string name="doctor_share">共有</string>
+    <string name="doctor_run_again">もう一度実行</string>
+    <string name="doctor_copied">レポートをコピーしました</string>
+    <string name="doctor_dismiss">閉じる</string>
+    <string name="doctor_share_unavailable">この端末にはテキストを共有できるアプリがありません</string>
+    <string name="doctor_hint_no_console">先にゲーム機を設定すると、ゲーム機が必要な項目も確認できます。</string>
+
+    <!-- レポート本文（コピーと共有用） -->
+    <string name="doctor_report_console">ゲーム機</string>
+    <string name="doctor_report_generated">作成日時</string>
+    <string name="doctor_report_fix">対処</string>
+
+    <!-- 共通 -->
+    <string name="doctor_detail_pending">確認中…</string>
+    <string name="doctor_value_ms">%1$s ms</string>
+    <string name="doctor_value_mb">%1$d MB</string>
+    <string name="doctor_band_unknown">周波数帯不明</string>
+
+    <!-- 01 スマートフォンのネットワークの種類と周波数帯 -->
+    <string name="doctor_check_network_title">スマートフォンのネットワーク</string>
+    <string name="doctor_check_network_wifi">Wi-Fi、%1$s</string>
+    <string name="doctor_check_network_ethernet">有線ネットワーク</string>
+    <string name="doctor_check_network_cellular">モバイルデータ通信</string>
+    <string name="doctor_check_network_other">接続済みですが、Wi-Fi でも有線でもありません</string>
+    <string name="doctor_check_network_none">どのネットワークにも接続していません</string>
+    <string name="doctor_check_network_fix_band">2.4 GHz は混雑しやすく、コマ落ちの原因になります。同じルーターの 5 GHz または 6 GHz のネットワークにつないでください。</string>
+    <string name="doctor_check_network_fix_cellular">ローカルでのプレイには、スマートフォンとゲーム機が同じネットワークにある必要があります。モバイルデータ通信をオフにして、自宅の Wi-Fi につないでください。</string>
+    <string name="doctor_check_network_fix_none">まずスマートフォンを自宅の Wi-Fi につないでから、もう一度確認してください。</string>
+    <string name="doctor_check_network_fix_other">スマートフォンとゲーム機が互いを見つけられるよう、自宅の Wi-Fi につないでください。</string>
+
+    <!-- 02 ゲーム機と同じサブネット -->
+    <string name="doctor_check_subnet_title">ゲーム機と同じネットワーク</string>
+    <string name="doctor_check_subnet_pass">スマートフォン %1$s とゲーム機 %2$s は同じサブネットにあります</string>
+    <string name="doctor_check_subnet_fail">スマートフォン %1$s とゲーム機 %2$s は別のサブネットにあります</string>
+    <string name="doctor_check_subnet_no_local">このスマートフォンには現在のネットワークでの IPv4 アドレスがありません</string>
+    <string name="doctor_check_subnet_skipped">比較できるゲーム機のアドレスがありません</string>
+    <string name="doctor_check_subnet_fix">2 台が別々のルーターの下にあるか、どちらかがゲストネットワークにつながっています。両方を同じルーターにつなぎ、ゲストモードと AP アイソレーションをオフにしてください。</string>
+
+    <!-- 03 ゲーム機の状態 -->
+    <string name="doctor_check_console_title">ゲーム機の状態</string>
+    <string name="doctor_check_console_ready">接続できます</string>
+    <string name="doctor_check_console_standby">スタンバイモード</string>
+    <string name="doctor_check_console_missing">このネットワークで応答がありません</string>
+    <string name="doctor_check_console_skipped">ゲーム機がまだ設定されていません</string>
+    <string name="doctor_check_console_fix_standby">「設定 → ゲーム機」で「起動」をタップするか、そのまま「ストリーミング開始」をタップしてください（先にゲーム機を起動します）。あわせて、ネットワーク機器からの起動が許可されているか確認してください。</string>
+    <string name="doctor_check_console_fix_missing">ゲーム機の電源を入れ、Remote Play が有効になっているか、このスマートフォンと同じネットワークにあるかを確認してください。</string>
+    <string name="doctor_check_remote_play_title">ゲーム機の Remote Play</string>
+    <string name="doctor_check_remote_play_on">オン（アカウントで確認した状態）</string>
+    <string name="doctor_check_remote_play_off">オフ（アカウントで確認した状態）</string>
+    <string name="doctor_check_remote_play_refused">前回の接続は、Remote Play がオフのためゲーム機に拒否されました</string>
+    <string name="doctor_check_remote_play_unknown">このスマートフォンからは今は確認できません</string>
+    <string name="doctor_check_remote_play_fix">ゲーム機の「設定 → システム → リモートプレイ」で「リモートプレイを有効にする」をオンにしてから、もう一度接続してください。</string>
+
+    <!-- 04 ゲーム機が有線か無線か -->
+
+    <!-- 05 ゲーム機までの往復遅延とジッター -->
+    <string name="doctor_check_rtt_title">往復遅延とジッター</string>
+    <string name="doctor_check_rtt_detail">平均 %1$s ms、ジッター %2$s ms、%4$d 回中 %3$d 回が消失</string>
+    <string name="doctor_check_rtt_lost">TCP 9295 でゲーム機からの応答がありません</string>
+    <string name="doctor_check_rtt_skipped">測定できるゲーム機のアドレスがありません</string>
+    <string name="doctor_check_rtt_fix_slow">自宅のネットワークで 30 ms を超える場合、ほとんどは Wi-Fi が弱いことが原因です。ルーターに近づく、5 GHz に切り替える、またはゲーム機を有線でつないでください。</string>
+    <string name="doctor_check_rtt_fix_lost">ゲーム機を起動し、ルーターで機器どうしの通信がブロックされていないか確認してください。</string>
+
+    <!-- 06 上り下りの回線速度の概算 -->
+    <string name="doctor_check_bandwidth_title">回線速度の推定値</string>
+    <string name="doctor_check_bandwidth_detail">下り %1$s Mbps、上り %2$s Mbps（システムが報告する推定値）</string>
+    <string name="doctor_check_bandwidth_skipped">このネットワークではシステムが回線速度を報告していません</string>
+    <string name="doctor_check_bandwidth_fix">15 Mbps を下回ると映像がカクつきます。ストリーミングの画質を下げるか、ルーターに近づいてください。</string>
+
+    <!-- 07 VPN とフィルタリングアプリ -->
+    <string name="doctor_check_vpn_title">VPN とフィルタリングアプリ</string>
+    <string name="doctor_check_vpn_pass">使用中のネットワークに VPN はありません</string>
+    <string name="doctor_check_vpn_fail">VPN またはフィルタリングアプリが使用中のネットワークをつかんでいます</string>
+
+    <string name="doctor_check_vpn_tunnel">VPN はオンですが、ゲーム機はそれを経由して応答しています。これが自宅のネットワークの外からプレイする際の推奨方法です。</string>
+    <string name="doctor_check_vpn_fix">VPN、プライベート DNS、広告ブロックのアプリはローカルの通信を迂回させ、ゲーム機を見えなくすることがあります。自宅では、プレイ中はオフにしてください。自宅の VPN を使う場合は、VPN で自宅のネットワークにアクセスできる設定になっているか確認してください。</string>
+
+    <!-- 08 Bluetooth の干渉 -->
+    <string name="doctor_check_bluetooth_title">Bluetooth の干渉</string>
+    <string name="doctor_check_bluetooth_off">Bluetooth はオフです</string>
+    <string name="doctor_check_bluetooth_pad">Bluetooth がオンで、コントローラーが接続されています</string>
+    <string name="doctor_check_bluetooth_idle">Bluetooth と Wi-Fi がどちらも 2.4 GHz を使っています。同じ帯域を共有するため、カクつきの原因になることがあります。</string>
+    <string name="doctor_check_bluetooth_5ghz">Bluetooth はオンですが、Wi-Fi が 2.4 GHz ではないため、問題ありません。</string>
+    <string name="doctor_check_bluetooth_fix">ストリーミングがカクつく場合は、Wi-Fi を 5 GHz に切り替えてください。Bluetooth を完全に避けたい場合だけ、コントローラーを USB ケーブルでつないでください。</string>
+    <!-- ご意見メールの入口 -->
+    <string name="doctor_send_report">メールで問い合わせる</string>
+    <string name="doctor_feedback_subject">Relaypad 接続レポート</string>
+
+    <string name="doctor_port_title">ルーターのポート設定</string>
+    <string name="doctor_port_back">戻る</string>
+    <string name="doctor_port_open">ルーターのポート設定を開く</string>
+    <string name="doctor_port_console_section">ゲーム機</string>
+    <string name="doctor_port_no_console">ペアリング済みのゲーム機はありません</string>
+    <string name="doctor_port_generation_5">第5世代</string>
+    <string name="doctor_port_generation_4">第4世代</string>
+    <string name="doctor_port_address_label">自宅ネットワークでのゲーム機のアドレス</string>
+    <string name="doctor_port_address_hint">192.168.1.20</string>
+    <string name="doctor_port_address_invalid">これはまだローカルアドレスに見えません。</string>
+    <string name="doctor_port_upnp_section">自動（UPnP）</string>
+    <string name="doctor_port_gateway_found">お使いのルーターは UPnP に対応しています</string>
+    <string name="doctor_port_gateway_missing">このネットワークには UPnP 対応のルーターがありません</string>
+    <string name="doctor_port_gateway_checking">ルーターを確認しています…</string>
+    <string name="doctor_port_wan">ルーターがインターネット側のアドレスとして報告しているのは %1$s です</string>
+    <string name="doctor_port_map">ポートを自動で転送する</string>
+    <string name="doctor_port_renew">ポート転送を更新する</string>
+    <string name="doctor_port_remove">ポート転送を削除する</string>
+    <string name="doctor_port_mapped">すべてのポートを転送しました。</string>
+    <string name="doctor_port_removed">ポート転送を削除しました。</string>
+    <string name="doctor_port_failed">ルーターが要求を拒否しました。</string>
+    <string name="doctor_port_no_gateway">このネットワークには UPnP 対応のルーターがないため、何も変更していません。下の手動リストをお使いください。</string>
+    <string name="doctor_port_not_same_lan">スマートフォンがゲーム機と同じネットワークにないため、何も変更していません。自宅の Wi-Fi に接続してから、もう一度お試しください。</string>
+    <string name="doctor_port_partial">一部のポートが拒否されました。多くの場合、すでに別の用途で使われています。</string>
+    <string name="doctor_port_upnp_disabled">自動での転送は一時的に利用できません。下のリストを見ながら手動で設定してください。</string>
+    <string name="doctor_port_permanent_lease">お使いのルーターは永続的な転送しか受け付けません。不要になったら、ここから削除してください。</string>
+    <string name="doctor_port_entry_ok">転送済み</string>
+    <string name="doctor_port_entry_failed">拒否</string>
+    <string name="doctor_port_role_wake">起動</string>
+    <string name="doctor_port_role_control">制御</string>
+    <string name="doctor_port_role_data">映像と音声</string>
+    <string name="doctor_port_manual_section">手動で設定する</string>
+    <string name="doctor_port_manual_steps">ルーターの管理ページを開き、ポート転送（ポートフォワーディング）を見つけて、下の 1 行につき 1 つのルールを追加します。各ルールの転送先は上のゲーム機のアドレスにし、外側と内側のポート番号は同じにしてください。</string>
+    <string name="doctor_port_copy">これらの設定をコピー</string>
+    <string name="doctor_port_router_hint">管理ページは通常、次のいずれかのアドレスにあります。</string>
+    <string name="doctor_port_security_note">ポートを転送すると、ゲーム機がインターネットに公開されます。スマートフォンとゲーム機を同じネットワークにつなぐ VPN の使用を優先し、不要になった転送は削除してください。</string>
+
+    <string name="doctor_check_upnp_title">ルーターの UPnP</string>
+    <string name="doctor_check_upnp_pass">ルーターが自動のポート転送に対応しています</string>
+    <string name="doctor_check_upnp_warn">このネットワークに UPnP 対応のルーターがありません</string>
+    <string name="doctor_check_upnp_unknown">ルーターを確認できませんでした</string>
+    <string name="doctor_check_upnp_fix">自動転送が使えないため、「設定 → ルーターのポート転送」で手動設定してください。ほかの機能はそのまま使えます。</string>
+    <string name="doctor_check_nat_title">ネットワークアドレス変換</string>
+    <string name="doctor_check_nat_pass">このネットワークは直接接続できます</string>
+    <string name="doctor_check_nat_cgnat">プロバイダーが複数の家庭で 1 つのアドレスを共有しています</string>
+    <string name="doctor_check_nat_symmetric">接続先ごとに別のポートが割り当てられるネットワークです</string>
+    <string name="doctor_check_nat_random_ports">ポートがランダムに割り当てられるため、推測が必要です</string>
+    <string name="doctor_check_nat_skipped">テストサーバーに接続できませんでした</string>
+    <string name="doctor_check_nat_fix">このようなネットワークでは通常、直接接続に失敗します。別のネットワークを試すか、スマートフォンとゲーム機を同じネットワークにつなぐ VPN をお使いください。</string>
+    <string name="doctor_check_public_ip_title">グローバル IPv4 アドレス</string>
+    <string name="doctor_check_public_ip_pass">このネットワークにはグローバル IPv4 アドレスがあります</string>
+    <string name="doctor_check_public_ip_fail">このネットワークにはグローバル IPv4 アドレスがありません</string>
+    <string name="doctor_check_public_ip_skipped">テストサーバーに接続できませんでした</string>
+    <string name="doctor_check_public_ip_fix">リモートプレイには IPv4 が必要です。IPv4 を提供するネットワークに切り替えてください。</string>
+    <string name="doctor_check_account_title">アカウント</string>
+    <string name="doctor_check_account_ready">このスマートフォンには、リモートプレイに使えるアカウントがあります</string>
+    <string name="doctor_check_account_none">このスマートフォンにはアカウントが保存されていません</string>
+    <string name="doctor_check_account_none_fix">初回セットアップまたは「設定 → アカウント」からログインして、もう一度この確認を実行してください。</string>
+    <string name="doctor_check_account_needs_relogin">保存されているログイン情報はリモートプレイに使えません</string>
+    <string name="doctor_check_account_needs_relogin_fix">同じアカウントでもう一度ログインしてください。ローカルでのペアリングはそのまま使えますが、リモートプレイには新しいログインが必要です。</string>
+    <string name="doctor_check_device_title">端末の性能</string>
+    <string name="doctor_check_device_ok">メモリ %1$s、ハードウェア H.264 デコードあり</string>
+    <string name="doctor_check_device_warn">このスマートフォンはストリーミングに力不足かもしれません：%1$s</string>
+    <string name="doctor_check_device_fix">設定で映像品質を 720p / 30 fps にしてください。このスマートフォンでもストリーミングはできますが、これより高い設定ではカクついたり切断したりします。</string>
+    <string name="doctor_check_device_reason_separator">、</string>
+    <string name="doctor_check_device_reason_ram">メモリが 4 GB 未満</string>
+    <string name="doctor_check_device_reason_low_ram">システムが低メモリ端末と判定</string>
+    <string name="doctor_check_device_reason_decoder">ハードウェアの映像デコーダーがない</string>
+
+    <!-- 外接顯示（13 §5.4）：回答「線插了但 app 沒反應」 -->
+    <string name="doctor_check_external_display_title">外部ディスプレイ</string>
+    <string name="doctor_check_external_display_ready">外部ディスプレイに接続済みです。ストリーミング中に映像をそちらへ送れます</string>
+    <string name="doctor_check_external_display_none">現在、外部ディスプレイは接続されていません</string>
+    <string name="doctor_check_external_display_fix">ケーブルがすでに挿さっている場合、このスマートフォンが USB-C からの映像出力に対応していない可能性があります。ミドルレンジの機種では対応しないものが多く、試す前に確認する方法はありません。システム設定からのワイヤレスキャストでも使えますが、遅延は大きくなります。</string>
+
+    <!-- 2026-10 中国本土などからのリモート接続：PSN 接続、VPN のバイパス、ゲーム機側ネットワーク 3 項目、リモート接続ログの共有 -->
+    <string name="doctor_action_open_settings">設定を開く</string>
+    <string name="doctor_share_diagnostics">リモート接続ログを共有</string>
+    <string name="doctor_share_diagnostics_subject">Relaypad リモート接続ログ</string>
+
+    <string name="doctor_check_vpn_bypass_ok">VPN がオンですが、リモートプレイのゲームストリームは自動的に VPN を迂回します</string>
+    <string name="doctor_check_vpn_bypass_blocked">この VPN／プロキシアプリはほかのアプリの迂回を許可していないため、リモートのゲームストリームが遮られます</string>
+    <string name="doctor_check_vpn_bypass_fix">VPN またはプロキシアプリで Relaypad をバイパスリストに追加し（アプリごとのプロキシ）、PSN の通信は引き続きプロキシを通るように「設定 → PSN 接続プロキシ」を設定してください。</string>
+
+    <string name="doctor_check_psn_title">PlayStation Network 接続</string>
+    <string name="doctor_check_psn_pass">このスマートフォンから接続できます</string>
+    <string name="doctor_check_psn_pass_proxy">プロキシ経由で接続できます</string>
+    <string name="doctor_check_psn_slow">接続できますが遅いため、ログインとリモート接続に時間がかかります</string>
+    <string name="doctor_check_psn_fail">このスマートフォンから PlayStation Network に接続できません</string>
+    <string name="doctor_check_psn_fail_proxy">設定のプロキシ経由では PlayStation Network に接続できません</string>
+    <string name="doctor_check_psn_skipped">時間内に確認が終わりませんでした</string>
+    <string name="doctor_check_psn_fix">お住まいの地域で PlayStation Network がブロックされている、または遅い場合は、「設定 → PSN 接続プロキシ」で設定してください。プロキシを通るのは PSN の通信だけで、ゲームのストリームはこれまでどおり直接接続します。</string>
+    <string name="doctor_check_psn_fix_proxy">プロキシアプリが起動していること、そして「設定 → PSN 接続プロキシ」のポートがそのアプリのポートと一致していることを確認してください。</string>
+
+    <string name="doctor_section_host_network">ゲーム機側のネットワーク</string>
+    <string name="doctor_section_host_network_hint">上の項目は、スマートフォンが今つながっているネットワークについての確認です。ここではゲーム機側のネットワークを確認します。</string>
+    <string name="doctor_check_host_detail_measured">%1$s（最終確認：%2$s）</string>
+    <string name="doctor_check_host_unknown">まだ確認していません。スマートフォンをゲーム機と同じ Wi-Fi につないだ状態で一度診断を実行するか、一度リモート接続してください。</string>
+
+    <string name="doctor_check_host_public_title">ゲーム機のグローバルアドレス</string>
+    <string name="doctor_check_host_public_ok">ゲーム機側のネットワークに専用のグローバル IP アドレスがあります</string>
+    <string name="doctor_check_host_public_cgnat">ゲーム機側のプロバイダーが 1 つのアドレスを複数の家庭で共有しています（CGNAT）</string>
+    <string name="doctor_check_host_public_double_nat">ゲーム機が 2 台のルーターの内側にあります（二重 NAT）</string>
+    <string name="doctor_check_host_public_cgnat_fix">共有アドレスでは外部からの直接接続はほぼ成功せず、ポート転送も効果がありません。プロバイダーにグローバル IP アドレスを申し込むか、スマートフォンを自宅のネットワークに参加させる Tailscale などの自宅の VPN をお使いください。</string>
+    <string name="doctor_check_host_public_double_nat_fix">多くの場合、プロバイダーのモデムと自分のルーターが二重になっています。モデムをブリッジモードにするか、モデムで DMZ をオンにして自分のルーターを指定してください。</string>
+
+    <string name="doctor_check_host_upnp_title">ゲーム機側ルーターの UPnP</string>
+    <string name="doctor_check_host_upnp_ok">自宅のルーターが自動のポート転送を受け付けています</string>
+    <string name="doctor_check_host_upnp_off">自宅のルーターで UPnP がオフになっています</string>
+    <string name="doctor_check_host_upnp_fix">自宅のルーターの設定で UPnP をオンにするか、自宅にいるときに「ルーターのポート設定」画面で手動でポートを転送してください。</string>
+
+    <string name="doctor_check_host_nat_title">ゲーム機側の NAT タイプ</string>
+    <string name="doctor_check_host_nat_ok">自宅のルーターはポートが固定されるため、直接接続できます</string>
+    <string name="doctor_check_host_nat_strict">自宅のルーターはポートを予測できない形で割り当てるため、直接接続に失敗しやすくなります</string>
+    <string name="doctor_check_host_nat_fix">自宅のルーターで UPnP をオンにするか、手動でポートを転送してください。上のアドレスの確認で共有アドレスと表示されている場合は効果がないので、自宅の VPN をお使いください。</string>
+</resources>

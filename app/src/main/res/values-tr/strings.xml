@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Kurulum ve arama -->
+    <string name="host_state_ready">Hazır</string>
+    <string name="console_generation_4">4. nesil</string>
+    <string name="console_generation_5">5. nesil</string>
+
+    <!-- Mesajlar -->
+
+    <!-- Oturum -->
+    <string name="action_controller_mode">Kumanda</string>
+    <string name="action_stream_mode">Akış</string>
+    <string name="action_ok">Tamam</string>
+
+    <!-- Akış bindirmesi -->
+
+    <!-- Günlük paneli -->
+
+    <!-- Ana ekran -->
+    <string name="home_subtitle">// Lobi</string>
+    <string name="home_section_hosts">Konsollar</string>
+    <string name="home_notice_dismiss">Kapat</string>
+    <string name="device_warning_body">Bu telefon akışta zorlanabilir: %1$s. Yine de deneyebilirsiniz; en güvenli ayar 720p / 30 fps.</string>
+    <string name="device_warning_reason_separator">", "</string>
+    <string name="device_warning_reason_ram">4 GB\'den az bellek</string>
+    <string name="device_warning_reason_low_ram">düşük bellekli cihaz modu</string>
+    <string name="device_warning_reason_decoder">donanımsal video kod çözücü yok</string>
+    <string name="home_section_modes">Oyna</string>
+    <string name="home_section_doctor">Bağlantı</string>
+    <string name="home_empty_title">Henüz konsol yok</string>
+    <string name="home_empty_description">Relaypad, zaten sahip olduğunuz PS5 ya da PS4 konsolunda oynamanızı sağlar. Kendi oyunları ya da bulut oyun hizmeti yoktur.</string>
+    <string name="home_empty_action">Konsol kur</string>
+    <string name="home_add_host">Başka bir konsol ekle</string>
+    <string name="home_manage_hosts">Yönet</string>
+    <string name="home_host_paired">Eşleştirildi</string>
+    <string name="home_host_never_connected">Henüz bağlanılmadı</string>
+    <string name="home_host_status_lan_ready">Bu ağda · Açık</string>
+    <string name="home_host_status_lan_standby">Bu ağda · Dinlenme modu</string>
+    <string name="home_host_status_searching">Aranıyor…</string>
+    <string name="home_host_status_away">Bu ağda değil</string>
+    <string name="home_host_status_offline">Çevrimdışı</string>
+    <string name="home_host_running_app">Oynanıyor: %1$s</string>
+    <string name="home_play_searching">Konsol aranıyor…</string>
+    <string name="home_play_waking">Uyandırılıyor…</string>
+    <string name="home_play_cancel">İptal</string>
+    <string name="home_mode_stream">Akış</string>
+    <string name="home_mode_remote">Uzaktan</string>
+    <string name="home_mode_pad">Kumanda</string>
+    <string name="home_start_stream">Akışı başlat</string>
+    <string name="home_start_remote">Uzaktan oyna</string>
+    <string name="home_start_pad">Kumanda olarak kullan</string>
+    <string name="home_hint_stream_ready">En düşük gecikme için bu ağ üzerinden akış yapılır</string>
+    <string name="home_hint_standby_wake">Dinlenme modunda. Önce uyandırılacak.</string>
+    <string name="home_hint_stream_away">Bu ağda bulunamadı. Evde değil misiniz? Uzaktan modunu seçin.</string>
+    <string name="home_hint_remote_fallback">Bu ağda bulunamadı, bu yüzden Uzaktan seçildi. Bağlanmak için dokunun.</string>
+    <string name="home_hint_pad_away">Kumanda modu için telefon ile konsolun aynı ağda olması gerekir</string>
+    <string name="home_controller_subtitle">Bu telefonu kumanda olarak kullanın</string>
+    <string name="home_doctor_title">Bağlantı doktoru</string>
+    <string name="home_doctor_description">Ağınızı ve konsolu kontrol eder.</string>
+    <string name="home_doctor_action">Çalıştır</string>
+    <string name="home_footer_unofficial">Resmi olmayan uygulama. Konsol üreticisiyle bir bağlantısı yoktur.</string>
+    <string name="action_settings">Ayarlar</string>
+    <string name="action_back">Geri</string>
+
+    <!-- Ayarlar -->
+    <string name="settings_title">Ayarlar</string>
+    <string name="settings_section_consoles">Konsollar</string>
+    <string name="settings_row_hosts">Konsollar</string>
+    <string name="settings_row_hosts_subtitle">Yeniden adlandırın, uyandırın, yeniden eşleştirin veya unutun</string>
+    <string name="settings_row_accounts">Hesaplar</string>
+    <string name="settings_row_accounts_subtitle">Eşleştirmede kullanılan girişler</string>
+    <string name="settings_section_stream">Akış</string>
+    <string name="settings_section_pad">Kumanda</string>
+    <string name="settings_section_network">Ağ</string>
+    <string name="settings_section_privacy">Gizlilik</string>
+    <string name="settings_section_appearance">Görünüm</string>
+    <string name="settings_section_about">Hakkında</string>
+    <string name="settings_row_quality">Görüntü kalitesi</string>
+    <string name="settings_row_layouts">Kumanda yerleşimleri</string>
+    <string name="settings_row_layouts_subtitle">Ekran kumandası yerleşimlerini düzenleyin, yeniden adlandırın veya silin</string>
+    <string name="settings_row_remote">Uzaktan bağlantı</string>
+    <string name="settings_row_doctor">Bağlantı doktoru</string>
+    <string name="settings_row_doctor_subtitle">Ağı ve konsolu tek dokunuşla kontrol edin</string>
+    <string name="settings_row_port_forward">Modem port yönlendirme</string>
+    <string name="settings_row_port_forward_subtitle">Konsolun portlarını modeminizde yönlendirin ya da kaldırın</string>
+    <string name="settings_row_port_guessing">Uzaktan bağlantı için port tahmini</string>
+    <string name="settings_row_port_guessing_subtitle">Mobil etkin nokta ve katı ağlarda işe yarar. Daha fazla soket açar; bu yüzden bir bağlantı başarısız olmadıkça kapalı bırakın.</string>
+    <string name="settings_row_analytics">Kullanım istatistikleri</string>
+    <string name="settings_row_analytics_subtitle">Yalnızca anonim olaylar. Hesap veya ağ bilgisi yok.</string>
+    <string name="settings_row_theme">Tema</string>
+    <string name="settings_row_version">Sürüm</string>
+    <string name="settings_row_licenses">Açık kaynak lisansları</string>
+
+    <!-- Görünüm -->
+    <string name="appearance_title">Görünüm</string>
+    <string name="theme_hud_name">Arena HUD</string>
+    <string name="theme_hud_description">Soğuk koyu zemin, pahlı paneller, mavi parıltı.</string>
+    <string name="theme_mecha_name">Mecha Industrial</string>
+    <string name="theme_mecha_description">Karbon paneller, keskin kenarlar, turuncu ve uyarı sarısı.</string>
+    <string name="theme_sunset_name">Sunset Strip</string>
+    <string name="theme_sunset_description">Koyu mor zemin, gün batımı göğü, magenta ve camgöbeği neon.</string>
+    <string name="theme_preview_host">Oturma odası</string>
+
+    <!-- Lab -->
+
+    <string name="home_remote_subtitle">Ev ağınızın dışından oynayın</string>
+    <string name="home_remote_disabled">Geçici olarak kullanılamıyor</string>
+    <string name="home_remote_host_off">Uzaktan bağlantı konsolda kapalı</string>
+    <string name="home_remote_local_auto">Konsolunuz bu ağda, bu yüzden yerel akış kullanılır</string>
+    <string name="home_remote_local_hint">Konsolunuz bu ağda. Akış daha hızlı</string>
+    <string name="home_remote_needs_match">Önce bir konsol eşlemesi gerekir. Ayarlamak için dokunun.</string>
+    <string name="settings_row_remote_subtitle">Bir konsol eşleyin ve her yerden bağlanın</string>
+    <string name="settings_row_remote_prefer_local">Evdeyken yerel akışa geç</string>
+    <string name="settings_row_remote_prefer_local_subtitle">Konsol aynı ağdaysa uzaktan bağlantı yerel akışa geçer. Her zaman PSN üzerinden bağlanmak için kapatın.</string>
+    <!-- 直播助手（docs/28 §4.3）：設定頁的目的地管理入口。19 語等直播功能做完一次補（docs/28 §15.2） -->
+    <string name="settings_section_live">Canlı yayın</string>
+    <string name="settings_row_live_destinations">Hedefler</string>
+    <string name="settings_row_live_destinations_subtitle">Kayıtlı platformlar ve yayın anahtarları</string>
+    <string name="settings_row_live_scene">Yayın görünümü</string>
+    <string name="settings_row_live_scene_subtitle">Yerleşim, kamera ve filigran</string>
+    <!-- 應用內更新（docs/38 A2）：flexible 更新下載完，畫面底部的重新啟動橫條 -->
+    <string name="update_ready_title">Güncelleme indirildi</string>
+    <string name="update_ready_action">Yeniden başlat</string>
+    <!-- 付費牆（docs/38 A4）：Play 在這個地區或裝置不能付款時，價格區與購買失敗提示共用 -->
+    <string name="pro_billing_unavailable">Satın alma işlemleri bölgenizde veya bu cihazda kullanılamıyor.</string>
+</resources>

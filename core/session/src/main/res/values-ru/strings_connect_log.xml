@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="connect_log_token_refreshed">Вход в аккаунт обновлён</string>
+    <string name="connect_log_token_reused">Вход в аккаунт ещё действует, используем его</string>
+    <string name="connect_log_nat_ok">Тип сети допускает прямое подключение</string>
+    <string name="connect_log_nat_strict">Строгий тип сети, может понадобиться вторая попытка</string>
+    <string name="connect_log_upnp_searching">Спрашиваем роутер про UPnP…</string>
+    <string name="connect_log_upnp_found">Роутер поддерживает UPnP, порт открыт</string>
+    <string name="connect_log_upnp_not_found">У роутера нет UPnP, пропущено</string>
+    <string name="connect_log_upnp_skipped">В этой сети UPnP не было и раньше, пропущено</string>
+    <string name="connect_log_public_address">Внешний адрес: %1$s</string>
+    <string name="connect_log_public_address_found">Внешний адрес найден</string>
+    <string name="connect_log_session_created">Сессия в PlayStation Network открыта</string>
+    <string name="connect_log_console_notified">Попросили PlayStation Network уведомить консоль</string>
+    <string name="connect_log_waiting_console">Ждём ответа консоли…</string>
+    <string name="connect_log_console_answered_from">Консоль ответила с адреса %1$s</string>
+    <string name="connect_log_console_answered">Консоль ответила</string>
+    <string name="connect_log_connected">Прямое подключение установлено</string>
+    <string name="connect_log_retrying">Первая попытка не прошла, пробуем иначе</string>
+    <string name="connect_log_registering">Регистрируем этот телефон на консоли…</string>
+    <string name="connect_log_registered_with">Зарегистрировано на %1$s</string>
+    <string name="connect_log_registered">Зарегистрировано на консоли</string>
+    <string name="connect_log_failed">Эта попытка не удалась</string>
+</resources>

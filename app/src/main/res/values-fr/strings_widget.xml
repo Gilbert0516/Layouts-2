@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_quick_wake_title">Réveiller %1$s</string>
+    <string name="home_quick_wake_hint">En mode repos. Réveillez-la d\'abord, ce bouton passera ensuite en Streaming.</string>
+    <string name="home_quick_wake_sending">Envoi du réveil…</string>
+    <string name="home_quick_wake_sent">Réveil envoyé. Laissez quelques secondes à la console.</string>
+    <string name="home_quick_wake_failed">Impossible d\'envoyer le réveil. Touchez pour réessayer.</string>
+
+    <string name="widget_name">Raccourci console</string>
+    <string name="widget_description">Réveillez une console appairée ou passez directement en mode manette.</string>
+    <string name="widget_action_wake">Réveiller</string>
+    <string name="widget_action_connect">Connecter</string>
+    <string name="widget_status_sending">Envoi…</string>
+    <string name="widget_status_sent">Réveil envoyé</string>
+    <string name="widget_status_failed">Échec du réveil</string>
+    <string name="widget_status_no_address">Adresse inconnue</string>
+    <string name="widget_host_removed">Console supprimée</string>
+    <string name="widget_host_removed_hint">Touchez pour reconfigurer</string>
+    <string name="widget_not_configured">Aucune console choisie</string>
+    <string name="widget_not_configured_hint">Touchez pour en choisir une</string>
+    <string name="widget_preview_name">Salon</string>
+
+    <string name="widget_config_title">Choisir une console</string>
+    <string name="widget_config_subtitle">Le widget réveille cette console et s\'y connecte.</string>
+    <string name="widget_config_empty_title">Aucune console appairée</string>
+    <string name="widget_config_empty_description">Appairez d\'abord une console dans l\'application, puis ajoutez à nouveau le widget.</string>
+    <string name="widget_config_open_app">Ouvrir l\'application</string>
+</resources>

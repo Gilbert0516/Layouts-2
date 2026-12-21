@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 连接诊断（简体中文）。原文见 values/strings.xml，key 顺序必须与原文一致。 -->
+
+    <!-- 页面外框 -->
+    <string name="doctor_title">连接诊断</string>
+    <string name="doctor_back">返回</string>
+    <string name="doctor_status_checking">检测中…</string>
+    <string name="doctor_status_all_good">一切正常</string>
+    <string name="doctor_status_issue_one">1 个问题</string>
+    <string name="doctor_status_issues">%1$d 个问题</string>
+    <string name="doctor_how_to_fix">怎么修</string>
+    <string name="doctor_copy_report">复制报告</string>
+    <string name="doctor_share">分享</string>
+    <string name="doctor_run_again">重新检测</string>
+    <string name="doctor_copied">报告已复制</string>
+    <string name="doctor_dismiss">关闭</string>
+    <string name="doctor_share_unavailable">这台设备上没有可以分享文字的应用</string>
+    <string name="doctor_hint_no_console">先设置一台主机，需要主机的检测项目也会一起跑。</string>
+
+    <!-- 报告文字（复制与分享用） -->
+    <string name="doctor_report_console">主机</string>
+    <string name="doctor_report_generated">生成时间</string>
+    <string name="doctor_report_fix">解决办法</string>
+
+    <!-- 共用 -->
+    <string name="doctor_detail_pending">检测中…</string>
+    <string name="doctor_value_ms">%1$s ms</string>
+    <string name="doctor_value_mb">%1$d MB</string>
+    <string name="doctor_band_unknown">未知频段</string>
+
+    <!-- 01 手机网络类型与频段 -->
+    <string name="doctor_check_network_title">手机网络</string>
+    <string name="doctor_check_network_wifi">Wi-Fi，%1$s</string>
+    <string name="doctor_check_network_ethernet">有线网络</string>
+    <string name="doctor_check_network_cellular">移动数据</string>
+    <string name="doctor_check_network_other">已连接，但既不是 Wi-Fi 也不是有线</string>
+    <string name="doctor_check_network_none">没有连上任何网络</string>
+    <string name="doctor_check_network_fix_band">2.4 GHz 很拥挤，容易掉帧。改连同一台路由器的 5 GHz 或 6 GHz 网络。</string>
+    <string name="doctor_check_network_fix_cellular">本地游玩需要手机和主机在同一个网络。关掉移动数据，改连家里的 Wi-Fi。</string>
+    <string name="doctor_check_network_fix_none">先把手机连上家里的 Wi-Fi，再重新检测。</string>
+    <string name="doctor_check_network_fix_other">改连家里的 Wi-Fi，手机和主机才能看到彼此。</string>
+
+    <!-- 02 与主机同网段 -->
+    <string name="doctor_check_subnet_title">与主机在同一个网络</string>
+    <string name="doctor_check_subnet_pass">手机 %1$s 与主机 %2$s 在同一个子网</string>
+    <string name="doctor_check_subnet_fail">手机 %1$s 与主机 %2$s 在不同子网</string>
+    <string name="doctor_check_subnet_no_local">手机在当前网络上没有 IPv4 地址</string>
+    <string name="doctor_check_subnet_skipped">没有可比对的主机地址</string>
+    <string name="doctor_check_subnet_fix">两台设备在不同路由器后面，或者其中一台连的是访客网络。把两台都接到同一台路由器，并关闭访客模式与 AP 隔离。</string>
+
+    <!-- 03 主机状态 -->
+    <string name="doctor_check_console_title">主机状态</string>
+    <string name="doctor_check_console_ready">可以连接</string>
+    <string name="doctor_check_console_standby">待机中</string>
+    <string name="doctor_check_console_missing">在这个网络上没有响应</string>
+    <string name="doctor_check_console_skipped">还没有设置主机</string>
+    <string name="doctor_check_console_fix_standby">到“设置 → 主机”点“唤醒”，或者直接点“开始串流”（会先唤醒主机）；另外确认主机允许网络设备将其开机。</string>
+    <string name="doctor_check_console_fix_missing">打开主机，确认主机端已启用 Remote Play，并且和这部手机在同一个网络。</string>
+    <string name="doctor_check_remote_play_title">主机的 Remote Play</string>
+    <string name="doctor_check_remote_play_on">已开启（按账号查到的状态）</string>
+    <string name="doctor_check_remote_play_off">已关闭（按账号查到的状态）</string>
+    <string name="doctor_check_remote_play_refused">上次连接时，主机因为 Remote Play 没开而拒绝了连接</string>
+    <string name="doctor_check_remote_play_unknown">这部手机目前查不到</string>
+    <string name="doctor_check_remote_play_fix">到主机的“设置 → 系统 → 远程游玩”打开“启用远程游玩”，再重新连接。</string>
+
+    <!-- 04 主机有线或无线 -->
+
+    <!-- 05 到主机 RTT 与抖动 -->
+    <string name="doctor_check_rtt_title">往返时间与抖动</string>
+    <string name="doctor_check_rtt_detail">平均 %1$s ms，抖动 %2$s ms，%4$d 次里丢了 %3$d 次</string>
+    <string name="doctor_check_rtt_lost">主机的 TCP 9295 没有响应</string>
+    <string name="doctor_check_rtt_skipped">没有可探测的主机地址</string>
+    <string name="doctor_check_rtt_fix_slow">家庭网络里高于 30 ms 几乎都是 Wi-Fi 太弱。靠近路由器、改用 5 GHz，或者给主机接上网线。</string>
+    <string name="doctor_check_rtt_fix_lost">先唤醒主机，再确认路由器没有拦住设备之间的流量。</string>
+
+    <!-- 06 上下行带宽粗估 -->
+    <string name="doctor_check_bandwidth_title">连接速度估算</string>
+    <string name="doctor_check_bandwidth_detail">下行 %1$s Mbps，上行 %2$s Mbps（系统上报的估算值）</string>
+    <string name="doctor_check_bandwidth_skipped">系统没有上报这个网络的连接速度</string>
+    <string name="doctor_check_bandwidth_fix">低于 15 Mbps 画面会卡顿。调低串流画质，或者靠近路由器。</string>
+
+    <!-- 07 VPN 与拦截应用 -->
+    <string name="doctor_check_vpn_title">VPN 与过滤类应用</string>
+    <string name="doctor_check_vpn_pass">当前网络没有 VPN</string>
+    <string name="doctor_check_vpn_fail">有 VPN 或过滤类应用占用着当前网络</string>
+
+    <string name="doctor_check_vpn_tunnel">VPN 开着，但主机能通过它连上。这正是从家庭网络之外游玩的推荐做法。</string>
+    <string name="doctor_check_vpn_fix">VPN、私人 DNS 与广告拦截类应用可能会改变局域网流量的路由，把主机挡住。人在家里就在游玩时先关掉；通过家庭 VPN 连接的话，确认 VPN 有把家里的网段路由进来。</string>
+
+    <!-- 08 蓝牙干扰 -->
+    <string name="doctor_check_bluetooth_title">蓝牙干扰</string>
+    <string name="doctor_check_bluetooth_off">蓝牙已关闭</string>
+    <string name="doctor_check_bluetooth_pad">蓝牙已开启，并且接着手柄</string>
+    <string name="doctor_check_bluetooth_idle">蓝牙和 Wi-Fi 都在 2.4 GHz，共用同一个频段，可能造成卡顿。</string>
+    <string name="doctor_check_bluetooth_5ghz">蓝牙开着，但 Wi-Fi 不在 2.4 GHz，这样没问题。</string>
+    <string name="doctor_check_bluetooth_fix">如果串流会卡，把 Wi-Fi 换到 5 GHz。想完全避开蓝牙再考虑用 USB 线接手柄。</string>
+    <!-- 反馈邮件入口 -->
+    <string name="doctor_send_report">给我们写信</string>
+    <string name="doctor_feedback_subject">Relaypad 连接报告</string>
+
+    <string name="doctor_port_title">路由器端口设置</string>
+    <string name="doctor_port_back">返回</string>
+    <string name="doctor_port_open">打开路由器端口设置</string>
+    <string name="doctor_port_console_section">主机</string>
+    <string name="doctor_port_no_console">还没有配对过主机</string>
+    <string name="doctor_port_generation_5">第 5 代</string>
+    <string name="doctor_port_generation_4">第 4 代</string>
+    <string name="doctor_port_address_label">主机在家庭网络上的地址</string>
+    <string name="doctor_port_address_hint">192.168.1.20</string>
+    <string name="doctor_port_address_invalid">这看起来还不像局域网地址。</string>
+    <string name="doctor_port_upnp_section">自动（UPnP）</string>
+    <string name="doctor_port_gateway_found">你的路由器支持 UPnP</string>
+    <string name="doctor_port_gateway_missing">这个网络上找不到支持 UPnP 的路由器</string>
+    <string name="doctor_port_gateway_checking">正在检查路由器…</string>
+    <string name="doctor_port_wan">路由器报告的对外地址是 %1$s</string>
+    <string name="doctor_port_map">自动转发这些端口</string>
+    <string name="doctor_port_renew">续期端口转发</string>
+    <string name="doctor_port_remove">移除端口转发</string>
+    <string name="doctor_port_mapped">所有端口都已转发。</string>
+    <string name="doctor_port_removed">已移除端口转发。</string>
+    <string name="doctor_port_failed">路由器拒绝了这个请求。</string>
+    <string name="doctor_port_no_gateway">这个网络没有支持 UPnP 的路由器，所以什么都没改。请用下面的手动清单。</string>
+    <string name="doctor_port_not_same_lan">手机和主机不在同一个网络，所以什么都没改。请先连上家里的 Wi-Fi 再试。</string>
+    <string name="doctor_port_partial">有几个端口被拒绝，通常是因为已经被其他用途占用。</string>
+    <string name="doctor_port_upnp_disabled">自动映射暂时停用，请照下面的清单手动设置。</string>
+    <string name="doctor_port_permanent_lease">你的路由器只接受永久映射。不再需要时请回到这里移除。</string>
+    <string name="doctor_port_entry_ok">已转发</string>
+    <string name="doctor_port_entry_failed">被拒绝</string>
+    <string name="doctor_port_role_wake">唤醒</string>
+    <string name="doctor_port_role_control">控制</string>
+    <string name="doctor_port_role_data">音视频</string>
+    <string name="doctor_port_manual_section">自己动手设置</string>
+    <string name="doctor_port_manual_steps">打开路由器的管理页，找到“端口转发”，照下面每一行加一条规则。每条规则都指向上面那个主机地址，外部端口和内部端口填同一个号码。</string>
+    <string name="doctor_port_copy">复制这些设置</string>
+    <string name="doctor_port_router_hint">管理页通常在下面其中一个地址：</string>
+    <string name="doctor_port_security_note">把端口开到公网等于把主机暴露在互联网上。建议优先改用能让手机和主机在同一个网络的 VPN，不用时就移除转发。</string>
+
+    <string name="doctor_check_upnp_title">路由器 UPnP</string>
+    <string name="doctor_check_upnp_pass">路由器支持自动端口转发</string>
+    <string name="doctor_check_upnp_warn">这个网络上没有支持 UPnP 的路由器</string>
+    <string name="doctor_check_upnp_unknown">无法检查路由器</string>
+    <string name="doctor_check_upnp_fix">自动转发不可用，请到“设置 → 路由器端口转发”手动设置。其他功能不受影响。</string>
+    <string name="doctor_check_nat_title">网络地址转换</string>
+    <string name="doctor_check_nat_pass">你的网络可以直连</string>
+    <string name="doctor_check_nat_cgnat">你的运营商让多户共用一个对外地址</string>
+    <string name="doctor_check_nat_symmetric">你的网络对每个目的地都换一个端口</string>
+    <string name="doctor_check_nat_random_ports">端口是随机分配的，需要靠猜</string>
+    <string name="doctor_check_nat_skipped">连不上测试服务器</string>
+    <string name="doctor_check_nat_fix">这种网络通常无法直连。换一个网络，或者改用能让手机和主机在同一个网络的 VPN。</string>
+    <string name="doctor_check_public_ip_title">公网 IPv4 地址</string>
+    <string name="doctor_check_public_ip_pass">这个网络有公网 IPv4 地址</string>
+    <string name="doctor_check_public_ip_fail">这个网络没有公网 IPv4 地址</string>
+    <string name="doctor_check_public_ip_skipped">连不上测试服务器</string>
+    <string name="doctor_check_public_ip_fix">远程游玩需要 IPv4。请换到提供 IPv4 的网络。</string>
+    <string name="doctor_check_account_title">账号</string>
+    <string name="doctor_check_account_ready">这部手机有可以用于远程游玩的账号</string>
+    <string name="doctor_check_account_none">这部手机没有保存任何账号</string>
+    <string name="doctor_check_account_none_fix">从设置向导或“设置 → 账号”登录一次，再回来跑这项检查。</string>
+    <string name="doctor_check_account_needs_relogin">保存的登录信息不能用于远程游玩</string>
+    <string name="doctor_check_account_needs_relogin_fix">用同一个账号重新登录一次。本地配对不受影响，但远程游玩需要重新登录才能用。</string>
+    <string name="doctor_check_device_title">设备能力</string>
+    <string name="doctor_check_device_ok">内存 %1$s，具备硬件 H.264 解码</string>
+    <string name="doctor_check_device_warn">这部手机串流可能会吃力：%1$s</string>
+    <string name="doctor_check_device_fix">到设置把画质设成 720p / 30 fps。这部手机仍然可以串流，但更高的设置会卡顿或断流。</string>
+    <string name="doctor_check_device_reason_separator">、</string>
+    <string name="doctor_check_device_reason_ram">内存不到 4 GB</string>
+    <string name="doctor_check_device_reason_low_ram">系统标记为低内存设备</string>
+    <string name="doctor_check_device_reason_decoder">没有硬件视频解码器</string>
+
+    <!-- 外接顯示（13 §5.4）：回答「線插了但 app 沒反應」 -->
+    <string name="doctor_check_external_display_title">外接屏幕</string>
+    <string name="doctor_check_external_display_ready">已接上外接屏幕，串流时画面可以送过去</string>
+    <string name="doctor_check_external_display_none">当前没有接上外接屏幕</string>
+    <string name="doctor_check_external_display_fix">如果线已经插好了，可能是这部手机没法从 USB-C 输出画面。不少中端机做不到，而且插上之前查不出来。从系统设置用无线投屏也可以，只是延迟更高。</string>
+
+    <!-- 2026-10 大陆等地区的远程连接：PSN 连接、VPN 绕过、主机网络三项、分享远程连接日志 -->
+    <string name="doctor_action_open_settings">打开设置</string>
+    <string name="doctor_share_diagnostics">分享远程连接日志</string>
+    <string name="doctor_share_diagnostics_subject">Relaypad 远程连接日志</string>
+
+    <string name="doctor_check_vpn_bypass_ok">VPN 开着，但远程游玩的游戏串流会自动绕过它</string>
+    <string name="doctor_check_vpn_bypass_blocked">这个 VPN 或代理软件不允许其他应用绕过，远程串流会被它拦住</string>
+    <string name="doctor_check_vpn_bypass_fix">在 VPN 或代理软件里把 Relaypad 加进绕过列表（分应用代理），再到“设置 → PSN 连接代理”配好，PSN 流量照样走代理。</string>
+
+    <string name="doctor_check_psn_title">PlayStation Network 连接</string>
+    <string name="doctor_check_psn_pass">这部手机能连上</string>
+    <string name="doctor_check_psn_pass_proxy">通过代理能连上</string>
+    <string name="doctor_check_psn_slow">能连上但很慢，登录和远程连接会等比较久</string>
+    <string name="doctor_check_psn_fail">这部手机连不上 PlayStation Network</string>
+    <string name="doctor_check_psn_fail_proxy">通过设置里的代理连不上 PlayStation Network</string>
+    <string name="doctor_check_psn_skipped">检查没能及时完成</string>
+    <string name="doctor_check_psn_fix">所在地区连不上或连得很慢时，到“设置 → PSN 连接代理”里设置。只有 PSN 流量走代理，游戏串流照样直连。</string>
+    <string name="doctor_check_psn_fix_proxy">确认代理软件正在运行，并且“设置 → PSN 连接代理”里填的端口和它实际用的一致。</string>
+
+    <string name="doctor_section_host_network">主机网络</string>
+    <string name="doctor_section_host_network_hint">上面几项看的是手机当前所在的网络，这里看的是主机那一端的网络。</string>
+    <string name="doctor_check_host_detail_measured">%1$s（上次检测：%2$s）</string>
+    <string name="doctor_check_host_unknown">还没检测过：手机连上主机所在的 Wi-Fi 时跑一次诊断，或者从外面远程连接一次。</string>
+
+    <string name="doctor_check_host_public_title">主机的公网地址</string>
+    <string name="doctor_check_host_public_ok">主机那边有独立的公网 IP</string>
+    <string name="doctor_check_host_public_cgnat">主机那边是运营商共享地址（CGNAT）</string>
+    <string name="doctor_check_host_public_double_nat">主机那边有两层路由（双层 NAT）</string>
+    <string name="doctor_check_host_public_cgnat_fix">共享地址几乎没法从外面直连，端口转发也没用。可以找运营商申请公网 IP，或者改用 Tailscale 这类家庭 VPN，让手机直接进到家里的网络。</string>
+    <string name="doctor_check_host_public_double_nat_fix">通常是运营商的光猫加上自己的路由器。把光猫改成桥接模式，或者在光猫上开 DMZ 指向你的路由器。</string>
+
+    <string name="doctor_check_host_upnp_title">主机路由器 UPnP</string>
+    <string name="doctor_check_host_upnp_ok">家里的路由器支持自动端口转发</string>
+    <string name="doctor_check_host_upnp_off">家里的路由器没开 UPnP</string>
+    <string name="doctor_check_host_upnp_fix">到家里路由器的设置里打开 UPnP，或者人在家时到“路由器端口设置”页手动转发。</string>
+
+    <string name="doctor_check_host_nat_title">主机的 NAT 类型</string>
+    <string name="doctor_check_host_nat_ok">家里的路由器端口固定，直连容易成功</string>
+    <string name="doctor_check_host_nat_strict">家里的路由器端口不固定，直连成功率低</string>
+    <string name="doctor_check_host_nat_fix">在家里的路由器上开 UPnP，或者手动转发端口。如果上面的地址检测显示是共享地址，这招没用，改用家庭 VPN。</string>
+</resources>

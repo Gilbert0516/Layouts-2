@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 元件內建的無障礙描述 -->
+    <string name="rp_expand">Perluas</string>
+    <string name="rp_collapse">Ciutkan</string>
+    <string name="rp_close">Tutup</string>
+    <string name="rp_check_passed">Lolos</string>
+    <string name="rp_check_failed">Gagal</string>
+    <string name="rp_step_of">Langkah %1$d dari %2$d</string>
+</resources>

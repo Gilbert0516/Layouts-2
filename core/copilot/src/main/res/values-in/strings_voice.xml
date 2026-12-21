@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 語音指令關鍵詞（docs/23/06 §3.8）。名稱與順序跟 values/strings_voice.xml 一致。 -->
+<resources>
+    <string-array name="voice_cmd_map">
+        <item>buka peta</item>
+        <item>peta</item>
+        <item>tampilkan peta</item>
+        <item>lihat peta</item>
+        <item>buka map</item>
+        <item>map</item>
+    </string-array>
+    <string-array name="voice_cmd_pause">
+        <item>jeda</item>
+        <item>jeda game</item>
+        <item>pause</item>
+        <item>berhenti sebentar</item>
+        <item>menu game</item>
+    </string-array>
+    <string-array name="voice_cmd_screenshot">
+        <item>tangkapan layar</item>
+        <item>screenshot</item>
+        <item>ambil screenshot</item>
+        <item>ambil tangkapan layar</item>
+        <item>foto layar</item>
+    </string-array>
+    <string-array name="voice_cmd_share">
+        <item>bagikan</item>
+        <item>bagikan ini</item>
+        <item>share</item>
+        <item>tombol create</item>
+        <item>buka menu create</item>
+    </string-array>
+    <string-array name="voice_cmd_home">
+        <item>ke beranda</item>
+        <item>beranda</item>
+        <item>layar beranda</item>
+        <item>home</item>
+        <item>tombol ps</item>
+        <item>tombol playstation</item>
+    </string-array>
+    <string-array name="voice_cmd_touchpad">
+        <item>touchpad</item>
+        <item>tekan touchpad</item>
+        <item>ketuk touchpad</item>
+        <item>klik touchpad</item>
+    </string-array>
+    <string-array name="voice_cmd_mic">
+        <item>mute</item>
+        <item>bisukan</item>
+        <item>matikan mic</item>
+        <item>nyalakan mic</item>
+        <item>mikrofon</item>
+        <item>mic</item>
+    </string-array>
+    <string-array name="voice_cmd_describe">
+        <item>jelaskan layar</item>
+        <item>bacakan layar</item>
+        <item>apa yang ada di layar</item>
+        <item>ada apa di layar</item>
+        <item>bacakan</item>
+        <item>jelaskan</item>
+    </string-array>
+</resources>

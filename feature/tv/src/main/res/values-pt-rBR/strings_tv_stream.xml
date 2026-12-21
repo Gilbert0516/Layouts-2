@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tv_stream_pro_title">Desbloqueie a transmissão na TV</string>
+    <string name="tv_stream_pro_body">A transmissão no Android TV faz parte do Pro. Se você já comprou o Pro no celular com a mesma conta do Google, ele também é desbloqueado aqui.</string>
+    <string name="tv_stream_pro_action">Desbloquear o Pro</string>
+    <string name="tv_stream_back">Voltar</string>
+    <string name="tv_stream_gamepad_title">Conecte um controle para começar</string>
+    <string name="tv_stream_gamepad_body">Pareie um controle com esta TV por Bluetooth ou conecte um com cabo USB. A transmissão começa sozinha assim que ele estiver conectado.</string>
+    <string name="tv_stream_gamepad_lost">Controle desconectado. Conecte de novo para continuar jogando.</string>
+    <string name="tv_stream_back_again">Pressione Voltar de novo para encerrar a sessão</string>
+    <string name="tv_stream_panel_hint">Pressione OK no controle remoto ou segure L1 + R1 + L3 + R3 para abrir o painel rápido</string>
+    <string name="tv_stream_waking">Ativando o console (tentativa %1$d)</string>
+    <string name="tv_stream_waking_body">O console ainda não está respondendo. Um sinal de ativação foi enviado, e vamos continuar tentando por cerca de 30 segundos.</string>
+    <string name="tv_stream_on">Ligado</string>
+    <string name="tv_stream_off">Desligado</string>
+</resources>

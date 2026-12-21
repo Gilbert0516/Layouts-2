@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tv_pairing_step_progress">Bước %1$d / %2$d</string>
+    <string name="tv_pairing_method_account_id_title">Nhập Account ID</string>
+    <string name="tv_pairing_method_account_id_desc">Dùng được với mọi máy chơi game. Lấy từ ứng dụng trên điện thoại của bạn.</string>
+    <string name="tv_pairing_account_id_where">Trên điện thoại, mở Relaypad và vào Cài đặt → Tài khoản để xem Account ID, rồi nhập vào đây.</string>
+    <string name="tv_pairing_account_id_placeholder">12 ký tự, thường kết thúc bằng =</string>
+    <string name="tv_pairing_discover_empty_desc">Hãy kết nối TV này vào cùng mạng với máy chơi game, và để máy chơi game bật hoặc ở chế độ nghỉ. Bạn cũng có thể nhập địa chỉ của máy ở bên dưới.</string>
+    <string name="tv_pairing_discover_network_warning">TV này không ở trong mạng nội bộ. Chơi nội bộ cần TV và máy chơi game ở cùng một mạng.</string>
+    <string name="tv_pairing_code_input_hint">Chọn một ô, rồi nhập các chữ số bằng bàn phím số trên màn hình hoặc phím số trên điều khiển.</string>
+    <string name="tv_pairing_pad_delete">Xóa</string>
+    <string name="tv_pairing_pad_clear">Xóa hết</string>
+    <string name="tv_pairing_saving">Đang lưu máy chơi game…</string>
+</resources>

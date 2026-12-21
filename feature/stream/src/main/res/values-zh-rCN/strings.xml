@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 串流页（简体中文）。原文见 values/strings.xml，key 顺序必须与原文一致。 -->
+<resources>
+    <!-- 连接与重连 -->
+    <string name="stream_connecting">连接中…</string>
+    <string name="stream_reconnecting">重连中（%1$d/%2$d）</string>
+
+    <!-- 快捷面板 -->
+    <string name="stream_panel_title">快捷面板</string>
+    <string name="stream_panel_quality">画质</string>
+    <string name="stream_quality_value">%1$dp · %2$d fps · %3$s</string>
+    <string name="stream_quality_live">%1$d fps · %2$dp</string>
+    <string name="stream_quality_unknown">还没开始</string>
+    <string name="stream_quality_resolution">分辨率</string>
+    <string name="stream_quality_fps">帧率</string>
+    <string name="stream_quality_fps_format">%1$d fps</string>
+    <string name="stream_quality_apply">重新连接以应用</string>
+    <string name="stream_quality_apply_note">重连期间画面会停几秒。</string>
+    <string name="stream_quality_remote_note">远程连接无法中途切换，下次连接时生效。</string>
+    <string name="stream_quality_more_note">1080p 与 60 fps 是 Pro 功能。编码、码率和解码器请到设置里调整。</string>
+    <string name="stream_quality_more_note_free">编码、码率和解码器请到设置里调整。</string>
+    <string name="stream_panel_scaling">画面比例</string>
+    <string name="stream_scaling_fit">完整显示</string>
+    <string name="stream_scaling_stretch">拉伸铺满</string>
+    <string name="stream_scaling_crop">放大铺满</string>
+    <string name="stream_panel_layout">布局</string>
+    <string name="stream_layout_auto">自动</string>
+    <string name="stream_layout_overlay">叠加</string>
+    <string name="stream_layout_split">分屏</string>
+    <string name="stream_layout_subtitle">“分屏”会把画面和屏幕手柄分开摆放，互不遮挡。“自动”会在屏幕竖放或折叠屏半开时分屏。</string>
+    <string name="stream_pad_preset_compact">精简</string>
+    <string name="stream_pad_preset_standard">标准</string>
+    <string name="stream_pad_preset_subtitle">“精简”用更小、更淡的按键，少挡一点画面。“标准”是完整尺寸的手柄。“自定义”用你自己做的布局。</string>
+    <string name="stream_pad_preset_custom">自定义</string>
+    <string name="stream_pad_preset_custom_empty">还没有自定义布局。到“设置 → 手柄布局”里建一套。</string>
+    <string name="stream_panel_pad">手柄</string>
+    <string name="stream_pad_visible_subtitle">“自动”会在接上实体手柄时隐藏屏幕手柄，“始终显示”则两套同时可用。</string>
+    <string name="stream_pad_auto">自动</string>
+    <string name="stream_pad_always">始终显示</string>
+    <string name="stream_pad_hidden">隐藏</string>
+    <string name="stream_pad_alpha">叠加层不透明度</string>
+    <string name="stream_pad_scrim">画面遮罩</string>
+    <string name="stream_pad_scrim_subtitle">把画面调暗，让屏幕上的按键更清楚。调到 0% 即为关闭。</string>
+    <string name="stream_pad_coexist_hint">检测到实体手柄。要同时显示屏幕手柄吗？</string>
+    <string name="stream_pad_coexist_action">两个都显示</string>
+    <string name="stream_pad_coexist_dismiss">先不要</string>
+    <string name="stream_panel_actions">快捷操作</string>
+    <string name="stream_screenshot">截图</string>
+    <string name="stream_screenshot_saved">截图已保存到相册。</string>
+    <string name="stream_screenshot_failed">无法保存截图。</string>
+    <string name="stream_key_frame">修复画面</string>
+    <string name="stream_key_frame_requested">已请求主机重新发一帧完整画面。</string>
+    <string name="stream_switch_controller">切换到控制器模式</string>
+    <string name="stream_close_panel">关闭</string>
+    <string name="stream_end_session">结束会话</string>
+    <string name="stream_hold_to_exit">按住退出</string>
+
+    <!-- 共用按钮 -->
+    <string name="stream_ok">确定</string>
+    <string name="stream_cancel">取消</string>
+    <string name="stream_back_home">回到首页</string>
+    <string name="stream_open_doctor">连接诊断</string>
+
+    <!-- 结束确认 -->
+    <string name="stream_confirm_end_title">要结束会话吗？</string>
+    <string name="stream_confirm_end_text">游戏会继续在主机上运行。</string>
+
+    <!-- 登录 PIN -->
+    <string name="stream_login_pin_title">登录 PIN</string>
+    <string name="stream_login_pin_text">主机要求输入你为远程访问设置的 PIN。</string>
+    <string name="stream_login_pin_hint">4 位数字 PIN</string>
+    <string name="stream_login_pin_incorrect">这个 PIN 不对，请再试一次。</string>
+
+    <!-- 主機要求輸入文字（19 B1） -->
+
+    <!-- 结束原因 -->
+    <string name="stream_end_stopped_title">会话已结束</string>
+    <string name="stream_end_stopped_body">你结束了这次会话。</string>
+    <string name="stream_end_in_use_title">主机正忙</string>
+    <string name="stream_end_in_use_body">已经有人在从这台主机串流。结束那个会话后再试一次。</string>
+    <string name="stream_end_shutdown_title">主机已关机</string>
+    <string name="stream_end_shutdown_body">主机已经关机。唤醒它之后重新开始。</string>
+    <string name="stream_end_version_title">需要更新 app</string>
+    <string name="stream_end_version_body">主机系统已更新。请等待支持该版本的 app 更新。</string>
+    <string name="stream_end_unreachable_title">连不上主机</string>
+    <string name="stream_end_unreachable_body">确认手机和主机在同一个 Wi-Fi 网络下，并且主机上已打开远程游玩。</string>
+    <string name="stream_end_unreachable_remote_body">到主机的数据通道没有打通。如果开着 VPN 或代理软件，请把 Relaypad 加进它的绕过列表；也可以到连接诊断里查一下主机那边的网络。</string>
+    <string name="stream_end_vpn_hint">这次连接时开着 VPN。如果是 VPN 或代理软件，请把 Relaypad 加进它的绕过列表后再试。</string>
+    <string name="stream_end_setup_failed_title">主机没有开始会话</string>
+    <string name="stream_end_setup_failed_body">已经连上主机，但主机在会话启动过程中停了下来。请稍等片刻再试一次。如果一直这样，请点“分享诊断日志”发给我们。</string>
+    <string name="stream_share_diagnostics">分享诊断日志</string>
+    <string name="stream_end_disconnected_title">连接已断开</string>
+    <string name="stream_end_disconnected_body">主机断开了连接。这通常是 Wi-Fi 信号太弱。</string>
+    <string name="stream_end_unknown_title">会话已结束</string>
+    <string name="stream_end_unknown_body">会话因未知原因结束。</string>
+    <string name="stream_end_regist_title">主机拒绝连接</string>
+    <string name="stream_end_regist_body">主机没办法用你的账号登录。确认主机已登录账号、已开启远程游玩，而且 app 用的是同一个账号。</string>
+    <string name="stream_end_remote_play_off_title">主机没开远程游玩</string>
+    <string name="stream_end_remote_play_off_body">主机是开着的，但不接受远程游玩连接。请到主机的“设置 → 系统 → 远程游玩”打开“启用远程游玩”，再试一次。</string>
+    <string name="stream_end_not_found_title">主机未保存</string>
+    <string name="stream_end_not_found_body">这台主机已不在你的列表里。重新添加后才能串流。</string>
+    <string name="stream_end_repair_title">配对需要修复</string>
+    <string name="stream_end_repair_body">这台主机保存的密钥无法读取，请重新与它配对。</string>
+    <string name="stream_end_no_address_title">没有保存地址</string>
+    <string name="stream_end_no_address_body">先在网络上找到这台主机，再开始串流。</string>
+
+    <string name="stream_share">分享</string>
+    <string name="stream_usb_pad_title">USB 连接的手柄</string>
+    <string name="stream_usb_pad_permission">允许 USB 访问，才能使用自适应扳机与触觉反馈</string>
+    <string name="stream_usb_pad_grant">允许</string>
+    <string name="stream_usb_pad_busy_title">USB 访问被阻止</string>
+    <string name="stream_usb_pad_busy_body">这部手机上有其他驱动占用了手柄，所以无法发送扳机与触觉效果。请改用蓝牙连接。</string>
+
+    <string name="stream_minimal_mode">精简模式</string>
+    <string name="stream_minimal_mode_subtitle">隐藏屏幕手柄，只保留画面</string>
+
+    <string name="stream_perf_overlay">性能叠加层</string>
+    <string name="stream_perf_overlay_subtitle">在画面上实时显示视频与网络数据</string>
+    <string name="stream_perf_style_compact">精简</string>
+    <string name="stream_perf_style_detailed">详细</string>
+    <string name="stream_stats_video">视频</string>
+    <string name="stream_stats_fps">帧数</string>
+    <string name="stream_stats_bitrate">码率</string>
+    <string name="stream_stats_rtt">往返时延</string>
+    <string name="stream_stats_loss">丢包率</string>
+    <string name="stream_stats_decode">解码</string>
+    <string name="stream_stats_render">渲染</string>
+    <string name="stream_stats_total">合计 ≈ 往返时延 + 解码 + 渲染</string>
+    <string name="stream_stats_latency_short">延迟</string>
+    <string name="stream_stats_loss_short">丢包</string>
+
+    <string name="stream_notice_hevc_unavailable">这台设备无法解码 HEVC，已改用 H.264 串流。</string>
+    <string name="stream_notice_hdr_unavailable">这台设备或屏幕不支持 HDR，已改用 SDR 串流。</string>
+    <string name="stream_notice_codec_ps4_h264">PS4 只能用 H.264 串流，这台主机已关闭 HEVC。</string>
+    <string name="stream_notice_fsr_unavailable">这台设备无法运行 FSR，已改为直接输出画面。</string>
+    <string name="stream_notice_mic_denied">麦克风权限被拒绝。</string>
+    <string name="stream_notice_mic_failed">无法启动麦克风。</string>
+    <string name="stream_notice_mic_not_connected">请先连上主机。</string>
+    <string name="stream_cant_display">主机当前显示的内容无法串流，离开那个画面后就会恢复。</string>
+
+    <string name="stream_remote_title">远程连接</string>
+    <string name="stream_remote_back">返回</string>
+    <string name="stream_remote_cancel">取消</string>
+    <string name="stream_remote_retry">重试</string>
+    <string name="stream_remote_open_doctor">打开连接诊断</string>
+    <string name="stream_remote_failed_section">连不上</string>
+    <string name="stream_remote_retrying">第一次没打通，正在用更宽的端口范围重试。</string>
+    <string name="stream_remote_step_token">登录你的账号</string>
+    <string name="stream_remote_step_session">建立远程会话</string>
+    <string name="stream_remote_step_addresses">交换网络地址</string>
+    <string name="stream_remote_step_direct">建立直连</string>
+    <string name="stream_remote_fail_no_account">请先添加账号。用 App 内登录或浏览器登录都可以，Online ID 查询不行。</string>
+    <string name="stream_remote_fail_needs_relogin">这个账号的登录已过期，或者是在远程连接功能出现之前登录的。请重新登录一次再试。</string>
+    <string name="stream_remote_fail_needs_match">这台主机还没对应到账号上的主机。到“账号上的主机”指定一次就好。</string>
+    <string name="stream_remote_fail_needs_pairing">这部手机上没有这台主机的配对密钥。请先在家里配对一次。</string>
+    <string name="stream_remote_fail_host_remote_off">主机自己关掉了远程游玩。请到主机的“设置 → 系统 → 远程游玩 → 启用远程游玩”打开。</string>
+    <string name="stream_remote_fail_check_remote_play">也确认一下主机的远程游玩还开着：“设置 → 系统 → 远程游玩 → 启用远程游玩”。</string>
+    <string name="stream_remote_fail_psn">账号服务没有响应。确认网络后稍后重试。所在地区连不上 PlayStation Network 的话，可以到“设置 → PSN 连接代理”让 PSN 流量走手机上的代理软件。</string>
+    <string name="stream_remote_fail_host_offline">主机没有响应。确认主机已开机或处于待机模式，并在节能设置里打开“保持连接互联网”和“可从网络启动主机”。</string>
+    <string name="stream_remote_fail_nat_symmetric">当前网络不允许直连。换一个网络、在设置里打开端口猜测，或者改用能把你和主机放在同一个网络的 VPN。</string>
+    <string name="stream_remote_fail_cgnat">你的运营商让很多用户共用一个公网地址，主机没法直接连到你。这种情况手动端口转发也没用，请换个网络或者改用 VPN。</string>
+    <string name="stream_remote_fail_signaling_timeout">主机收到请求了，但它的回复经 PSN 传回来太慢。请再试一次；所在地区 PSN 慢或不稳的话，到“设置 → PSN 连接代理”配好代理。另外确认主机节能设置里的“保持连接互联网”已打开。</string>
+    <string name="stream_remote_fail_host_network_strict">手机这边没问题，但主机那边套了不止一层 NAT（光猫没改桥接，或者运营商用了 CGNAT），很难直连成功。可以把光猫改成桥接、在路由器上打开 UPnP、找运营商申请公网 IP，或者改用 Tailscale 这类家庭 VPN。</string>
+    <string name="stream_remote_fail_vpn_blocking">手机上的 VPN 或代理软件把游戏串流拦住了。请把 Relaypad 加进它的绕过列表（分应用代理），再到“设置 → PSN 连接代理”填它的本地端口，比如 127.0.0.1:7890。</string>
+    <string name="stream_remote_fail_punch">无法直接连到主机。通常是网络挡住了：换一个网络，或者改用能把你和主机放在同一个网络的 VPN。</string>
+    <string name="stream_remote_fail_cancelled">已取消。</string>
+    <string name="stream_remote_fail_unknown">连不上。跑一次连接诊断能看出是网络哪一段的问题。</string>
+    <string name="stream_remote_fail_disabled">远程连接暂时停用，请更新 App 或稍后重试。</string>
+    <string name="stream_remote_open_accounts">前往账号</string>
+    <string name="stream_remote_open_match">前往账号上的主机</string>
+    <string name="stream_remote_open_pairing">前往配对</string>
+    <string name="stream_remote_open_psn_proxy">PSN 连接代理设置</string>
+
+    <!-- 外接顯示（13）：手機接上電視，畫面過去、手柄留下 -->
+    <string name="stream_external_stage_title">画面在电视上</string>
+    <string name="stream_external_stage_body">这块屏幕就是你的手柄。拔掉线或停止投屏，画面就会回到这里。</string>
+    <string name="stream_external_locked">检测到外接屏幕。Pro 可以只把游戏画面送过去，手柄留在手机这一侧。</string>
+    <string name="stream_external_locked_action">解锁</string>
+    <string name="stream_external_hint_title">记得把电视切到游戏模式</string>
+    <string name="stream_external_hint_body">多数电视在普通画面模式下会多出 60 到 120 毫秒延迟，切到游戏模式只剩 10 到 30 毫秒，这是你能做的调整里影响最大的一项。接线也比无线投屏快，无线投屏会再多出 100 毫秒以上。</string>
+    <string name="stream_external_hint_dismiss">知道了</string>
+
+    <!-- 直播助手（docs/28 §4.1、§7.2）：QuickPanel 入口、HDR 提示、返回確認多的一句 -->
+    <string name="stream_live_entry">开播</string>
+    <string name="stream_live_entry_subtitle">把这局游戏直播到你的直播间</string>
+    <string name="stream_live_entry_active">正在直播，点这里打开直播控制。</string>
+    <string name="stream_live_hdr_notice">HDR 已开启，直播画面的颜色可能会发灰。想要颜色准确，请在设置里关闭 HDR 后重新连接。</string>
+    <string name="stream_confirm_end_live">你正在直播，离开这个页面会结束直播。</string>
+</resources>

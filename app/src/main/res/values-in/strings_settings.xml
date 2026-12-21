@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 設定頁新增列 -->
+    <string name="settings_section_pro">Pro</string>
+    <string name="settings_row_pro">Tingkatkan ke Pro</string>
+    <string name="settings_row_pro_subtitle">1080p · 60 fps · Koneksi jarak jauh · TV</string>
+    <string name="settings_row_pro_unlocked">Pro sudah terbuka</string>
+    <string name="settings_row_pro_unlocked_subtitle">Semua fitur Pro tersedia di perangkat ini.</string>
+    <string name="settings_row_scaling">Penskalaan</string>
+    <string name="settings_row_scaling_subtitle">Ketuk untuk mengganti cara gambar memenuhi layar</string>
+    <string name="settings_row_mobile_data">Data seluler</string>
+    <string name="settings_row_mobile_data_subtitle">Pakai 720p dengan 30 fps saat memakai data seluler</string>
+    <string name="settings_row_pip">Picture-in-picture</string>
+    <string name="settings_row_pip_subtitle">Tetap streaming di jendela kecil saat Anda keluar dari aplikasi</string>
+    <string name="settings_row_gamepads">Pemetaan tombol</string>
+    <string name="settings_row_gamepads_subtitle">Gamepad fisik</string>
+    <string name="settings_row_privacy">Privasi</string>
+    <string name="settings_row_privacy_subtitle">Apa yang kami kumpulkan dan apa yang tidak</string>
+    <string name="settings_row_about">Tentang</string>
+
+    <!-- 畫質頁 -->
+    <string name="quality_title">Kualitas video</string>
+    <string name="quality_section_resolution">Resolusi</string>
+    <string name="quality_section_fps">Kecepatan frame</string>
+    <string name="quality_section_codec">Codec</string>
+    <string name="quality_section_scaling">Penskalaan</string>
+    <string name="quality_scaling_fit">Pas di layar</string>
+    <string name="quality_scaling_fit_subtitle">Menampilkan gambar utuh; ada bilah hitam kalau bentuknya berbeda</string>
+    <string name="quality_scaling_stretch">Regangkan penuh</string>
+    <string name="quality_scaling_stretch_subtitle">Memenuhi layar dan membuat gambar berubah bentuk</string>
+    <string name="quality_scaling_crop">Perbesar penuh</string>
+    <string name="quality_scaling_crop_subtitle">Memenuhi layar dan memotong bagian tepi</string>
+    <string name="quality_section_bitrate">Bitrate</string>
+    <string name="quality_summary_format">%1$s · %2$d fps</string>
+    <string name="quality_fps_format">%1$d fps</string>
+    <string name="quality_bitrate_auto">Otomatis</string>
+    <string name="quality_bitrate_auto_subtitle">Memakai bitrate yang disarankan untuk resolusinya</string>
+    <string name="quality_bitrate_manual">Manual</string>
+    <string name="quality_codec_unsupported_device">Tidak didukung di perangkat ini</string>
+    <string name="quality_codec_unsupported_screen">Layar ini tidak mendukung HDR</string>
+    <string name="quality_codec_unavailable">Untuk sementara tidak tersedia</string>
+    <string name="quality_codec_ps5_only">Hanya PS5; PS4 selalu streaming dalam H.264</string>
+    <string name="quality_section_decoder">Dekoder</string>
+    <string name="quality_decoder_auto">Otomatis</string>
+    <string name="quality_decoder_auto_desc">Memilih dekoder hardware latensi rendah saat tersedia</string>
+    <string name="quality_decoder_hardware">Hanya hardware</string>
+    <string name="quality_decoder_hardware_desc">Tidak pernah beralih ke dekoder software</string>
+    <string name="quality_decoder_hw">Hardware</string>
+    <string name="quality_decoder_sw">Software</string>
+    <string name="quality_decoder_low_latency">latensi rendah</string>
+
+    <!-- FSR（Pro，02 §4）：設定改了要下一場串流才生效，因為 GL 路徑是另一條管線 -->
+    <string name="quality_section_enhance">Peningkatan</string>
+    <string name="quality_fsr">Peningkatan FSR</string>
+    <string name="quality_fsr_subtitle">Meningkatkan resolusi streaming agar memenuhi layar dan menajamkannya</string>
+    <string name="quality_fsr_sharpening_format">Penajaman: %1$s</string>
+    <string name="quality_fsr_restart">Berlaku saat Anda memulai streaming berikutnya</string>
+    <string name="quality_hint">Versi gratis melakukan streaming hingga 720p · 30 fps. Setelan yang lebih tinggi membutuhkan Pro.</string>
+
+    <!-- 隱私頁 -->
+    <string name="privacy_title">Privasi</string>
+    <string name="privacy_collect_title">Yang kami kumpulkan</string>
+    <string name="privacy_collect_body">Peristiwa penggunaan anonim dan setelan jarak jauh, supaya kami bisa melihat layar mana yang bermasalah dan mematikan sebuah fitur ketika pembaruan konsol merusaknya. Anda bisa mematikan statistik ini di bawah. Peristiwa tidak pernah membawa Account ID, alamat IP atau nama konsol Anda.</string>
+    <string name="privacy_no_collect_title">Yang tidak kami kumpulkan</string>
+    <string name="privacy_no_collect_body">Tidak ada akun di aplikasi ini dan tidak ada server milik kami di antara Anda dan konsol Anda. Kunci penyandingan dan token masuk dienkripsi dengan Android Keystore dan tetap berada di perangkat ini. Apa pun yang Anda masukkan tidak dikirim ke kami. Satu-satunya pengecualian adalah pencarian Online ID: nama yang Anda ketik dikirim ke layanan publik pihak ketiga (psn.flipscreen.games) untuk menemukan Account ID Anda.</string>
+    <string name="privacy_signin_title">Kenapa perlu masuk</string>
+    <string name="privacy_signin_body">Halaman masuk itu milik pembuat konsol, bukan milik kami. Token masuk tetap berada di perangkat ini dan hanya dikirim ke layanan milik pembuat konsol: untuk membaca kembali Account ID Anda, menampilkan konsol di akun Anda, menyiapkan konsol tanpa kode, menyambung dari luar jaringan rumah, dan memungkinkan Dokter Koneksi memeriksa apakah Remote Play aktif.</string>
+
+    <!-- 關於頁 -->
+    <string name="about_title">Tentang</string>
+    <string name="about_row_source">Kode sumber</string>
+    <string name="about_section_help">Bantuan</string>
+    <string name="about_section_app">Info aplikasi</string>
+    <string name="about_trademark_title">Pemberitahuan Merek Dagang</string>
+    <string name="about_trademark_notice">PlayStation®, PS4®, dan PS5® adalah merek dagang Sony Interactive Entertainment Inc. Relaypad adalah klien Remote Play independen untuk konsol tersebut, tidak berafiliasi dengan Sony serta tidak diizinkan atau didukung oleh Sony. Aplikasi ini ditujukan untuk digunakan pada perangkat keras milik Anda sendiri, dengan akun Anda sendiri, dan dengan konten yang Anda miliki atau Anda memiliki lisensinya. Relaypad tidak mengakali proteksi salinan, tidak melewati pemeriksaan akun atau lisensi apa pun, dan tidak memfasilitasi pembajakan.</string>
+
+    <!-- 開源授權二級頁 -->
+    <string name="licenses_title">Lisensi sumber terbuka</string>
+    <string name="licenses_summary">Aplikasi ini adalah perangkat lunak bebas berlisensi AGPL-3.0.</string>
+    <string name="licenses_summary_with_source">Aplikasi ini adalah perangkat lunak bebas berlisensi AGPL-3.0. Sumber: %1$s</string>
+    <string name="licenses_section_third_party">Komponen pihak ketiga</string>
+    <string name="licenses_section_license">Lisensi</string>
+    <string name="licenses_loading">Memuat…</string>
+
+</resources>

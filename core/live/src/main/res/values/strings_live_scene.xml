@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 直播場景卡片上的預設大字（docs/28 §5.1）。觀眾看得到，使用者沒自訂時才用。保持一行內能放完 -->
+    <!-- 卡片上的大字用 live_card_ 前綴：feature-live 的場景選單有 live_scene_starting 等同名的短標籤，
+         兩個模組的資源合併後同名只會留一份，所以這裡不能撞名。 -->
+    <string name="live_card_starting">Starting soon</string>
+    <string name="live_card_brb">Be right back</string>
+    <string name="live_card_ended">Thanks for watching</string>
+    <!-- 主機不允許顯示目前畫面時（例如系統選單、部分過場），蓋在遊戲區給觀眾看 -->
+    <string name="live_scene_blocked">This part can\'t be shown on stream</string>
+    <!-- 主播開了隱私遮罩（輸入密碼、看訊息時），蓋在遊戲區給觀眾看 -->
+    <string name="live_scene_privacy">Screen hidden for a moment</string>
+</resources>

@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      連線醫生 v1（01 §4.5 的本地項目、05 §9 連線醫生列）。
+      UPnP、NAT、公網 IPv4 屬於 v2，這裡沒有對應字串。
+      不翻譯詞（04 §5.1）：Wi-Fi、HEVC、HDR、FSR、UPnP、NAT、STUN、Remote Play。
+    -->
+
+    <!-- 頁面外框 -->
+    <string name="doctor_title">Connection doctor</string>
+    <string name="doctor_back">Back</string>
+    <string name="doctor_status_checking">Checking…</string>
+    <string name="doctor_status_all_good">All good</string>
+    <string name="doctor_status_issue_one">1 issue</string>
+    <string name="doctor_status_issues">%1$d issues</string>
+    <string name="doctor_how_to_fix">How to fix</string>
+    <string name="doctor_copy_report">Copy report</string>
+    <string name="doctor_share">Share</string>
+    <string name="doctor_run_again">Run again</string>
+    <string name="doctor_copied">Report copied</string>
+    <string name="doctor_dismiss">Dismiss</string>
+    <string name="doctor_share_unavailable">No app can share text on this device</string>
+    <string name="doctor_hint_no_console">Set up a console first and the checks that need one will run too.</string>
+
+    <!-- 報告文字（複製與分享用） -->
+    <string name="doctor_report_console">Console</string>
+    <string name="doctor_report_generated">Generated</string>
+    <string name="doctor_report_fix">Fix</string>
+
+    <!-- 共用 -->
+    <string name="doctor_detail_pending">Checking…</string>
+    <string name="doctor_value_ms">%1$s ms</string>
+    <string name="doctor_value_mb">%1$d MB</string>
+    <string name="doctor_band_2_4" translatable="false">2.4 GHz</string>
+    <string name="doctor_band_5" translatable="false">5 GHz</string>
+    <string name="doctor_band_6" translatable="false">6 GHz</string>
+    <string name="doctor_band_unknown">unknown band</string>
+
+    <!-- 01 手機網路類型與頻段 -->
+    <string name="doctor_check_network_title">Phone network</string>
+    <string name="doctor_check_network_wifi">Wi-Fi, %1$s</string>
+    <string name="doctor_check_network_ethernet">Wired network</string>
+    <string name="doctor_check_network_cellular">Mobile data</string>
+    <string name="doctor_check_network_other">Connected, but neither Wi-Fi nor wired</string>
+    <string name="doctor_check_network_none">Not connected to any network</string>
+    <string name="doctor_check_network_fix_band">2.4 GHz is crowded and drops frames. Join the 5 GHz or 6 GHz network of the same router.</string>
+    <string name="doctor_check_network_fix_cellular">Local play needs the phone and the console on the same network. Turn mobile data off and join the home Wi-Fi.</string>
+    <string name="doctor_check_network_fix_none">Connect the phone to the home Wi-Fi first, then run the check again.</string>
+    <string name="doctor_check_network_fix_other">Join the home Wi-Fi so the phone and the console can see each other.</string>
+
+    <!-- 02 與主機同網段 -->
+    <string name="doctor_check_subnet_title">Same network as the console</string>
+    <string name="doctor_check_subnet_pass">Phone %1$s and console %2$s share one subnet</string>
+    <string name="doctor_check_subnet_fail">Phone %1$s and console %2$s are on different subnets</string>
+    <string name="doctor_check_subnet_no_local">This phone has no IPv4 address on the current network</string>
+    <string name="doctor_check_subnet_skipped">No console address to compare against</string>
+    <string name="doctor_check_subnet_fix">The two devices are behind different routers, or one of them is on a guest network. Put both on the same router and turn off guest mode and AP isolation.</string>
+
+    <!-- 03 主機狀態 -->
+    <string name="doctor_check_console_title">Console status</string>
+    <string name="doctor_check_console_ready">Ready to connect</string>
+    <string name="doctor_check_console_standby">In rest mode</string>
+    <string name="doctor_check_console_missing">No answer on this network</string>
+    <string name="doctor_check_console_skipped">No console set up yet</string>
+    <string name="doctor_check_console_fix_standby">Wake the console under Settings, Consoles, or just tap Start streaming, which wakes it first. Also make sure the console is allowed to start up from a network device.</string>
+    <string name="doctor_check_console_fix_missing">Turn the console on, check that Remote Play is enabled on it, and make sure it is on the same network as this phone.</string>
+    <string name="doctor_check_remote_play_title">Remote Play on the console</string>
+    <string name="doctor_check_remote_play_on">Turned on, according to your account</string>
+    <string name="doctor_check_remote_play_off">Turned off, according to your account</string>
+    <string name="doctor_check_remote_play_refused">The last connection was refused because Remote Play was off</string>
+    <string name="doctor_check_remote_play_unknown">Cannot be checked from this phone right now</string>
+    <string name="doctor_check_remote_play_fix">On the console, open Settings, System, Remote Play, turn on Enable Remote Play, then connect again.</string>
+
+    <!-- 04 主機有線或無線 -->
+
+    <!-- 05 到主機 RTT 與抖動 -->
+    <string name="doctor_check_rtt_title">Round trip time and jitter</string>
+    <string name="doctor_check_rtt_detail">Average %1$s ms, jitter %2$s ms, %3$d of %4$d lost</string>
+    <string name="doctor_check_rtt_lost">No answer from the console on TCP 9295</string>
+    <string name="doctor_check_rtt_skipped">No console address to probe</string>
+    <string name="doctor_check_rtt_fix_slow">Above 30 ms on a home network almost always means weak Wi-Fi. Move closer to the router, switch to 5 GHz, or wire the console.</string>
+    <string name="doctor_check_rtt_fix_lost">Wake the console, then check that nothing on the router blocks traffic between devices.</string>
+
+    <!-- 06 上下行頻寬粗估 -->
+    <string name="doctor_check_bandwidth_title">Link speed estimate</string>
+    <string name="doctor_check_bandwidth_detail">Down %1$s Mbps, up %2$s Mbps (estimate reported by the system)</string>
+    <string name="doctor_check_bandwidth_skipped">The system reports no link speed on this network</string>
+    <string name="doctor_check_bandwidth_fix">Below 15 Mbps the picture will stutter. Lower the stream quality, or move closer to the router.</string>
+
+    <!-- 07 VPN 與攔截 app -->
+    <string name="doctor_check_vpn_title">VPN and filtering apps</string>
+    <string name="doctor_check_vpn_pass">No VPN on the active network</string>
+    <string name="doctor_check_vpn_fail">A VPN or filtering app holds the active network</string>
+    <string name="doctor_check_vpn_tunnel">A VPN is on, but the console answers through it. That is the supported way to play from outside your home network.</string>
+    <string name="doctor_check_vpn_fix">VPN, private DNS and ad-blocking apps can reroute local traffic and hide the console. At home, turn them off while playing. With a home VPN, make sure it routes your home network.</string>
+
+    <!-- 08 藍牙干擾 -->
+    <string name="doctor_check_bluetooth_title">Bluetooth interference</string>
+    <string name="doctor_check_bluetooth_off">Bluetooth is off</string>
+    <string name="doctor_check_bluetooth_pad">Bluetooth is on with a controller connected</string>
+    <string name="doctor_check_bluetooth_idle">Bluetooth and Wi-Fi are both on 2.4 GHz. They share the band, which can cause stutter.</string>
+    <string name="doctor_check_bluetooth_5ghz">Bluetooth is on, but Wi-Fi is not on 2.4 GHz, so this is fine.</string>
+    <string name="doctor_check_bluetooth_fix">If streaming stutters, switch Wi-Fi to 5 GHz. Only use a USB cable for the controller if you want to avoid Bluetooth altogether.</string>
+    <!-- 反饋郵件入口（01 §4.9）：支援信箱未定案時整顆按鈕不出現 -->
+    <string name="doctor_send_report">Email us</string>
+    <string name="doctor_feedback_subject">Relaypad connection report</string>
+
+    <!-- 埠轉發（07 §4）：UPnP 一鍵映射與手動說明共用同一份埠清單 -->
+    <string name="doctor_port_title">Router ports</string>
+    <string name="doctor_port_back">Back</string>
+    <string name="doctor_port_open">Open router port settings</string>
+    <string name="doctor_port_console_section">Console</string>
+    <string name="doctor_port_no_console">No console paired yet</string>
+    <string name="doctor_port_generation_5">5th gen</string>
+    <string name="doctor_port_generation_4">4th gen</string>
+    <string name="doctor_port_address_label">Console address on your home network</string>
+    <string name="doctor_port_address_hint">192.168.1.20</string>
+    <string name="doctor_port_address_invalid">That does not look like a local address yet.</string>
+    <string name="doctor_port_upnp_section">Automatic (UPnP)</string>
+    <string name="doctor_port_gateway_found">Your router accepts UPnP</string>
+    <string name="doctor_port_gateway_missing">No UPnP router found on this network</string>
+    <string name="doctor_port_gateway_checking">Checking your router…</string>
+    <string name="doctor_port_wan">Router reports %1$s as its internet address</string>
+    <string name="doctor_port_map">Forward the ports automatically</string>
+    <string name="doctor_port_renew">Renew the port forwards</string>
+    <string name="doctor_port_remove">Remove the port forwards</string>
+    <string name="doctor_port_mapped">All ports forwarded.</string>
+    <string name="doctor_port_removed">Port forwards removed.</string>
+    <string name="doctor_port_failed">The router refused the request.</string>
+    <string name="doctor_port_no_gateway">This network has no UPnP router, so nothing was changed. Use the manual list below.</string>
+    <string name="doctor_port_not_same_lan">Your phone is not on the same network as the console, so nothing was changed. Connect to your home Wi-Fi and try again.</string>
+    <string name="doctor_port_partial">Some ports were refused, usually because something else already uses them.</string>
+    <string name="doctor_port_upnp_disabled">Automatic mapping is temporarily unavailable. Set the ports by hand below.</string>
+    <string name="doctor_port_permanent_lease">Your router only accepts permanent mappings. Remove them here when you no longer need them.</string>
+    <string name="doctor_port_entry_ok">Forwarded</string>
+    <string name="doctor_port_entry_failed">Refused</string>
+    <string name="doctor_port_role_wake">Wake-up</string>
+    <string name="doctor_port_role_control">Control</string>
+    <string name="doctor_port_role_data">Video and audio</string>
+    <string name="doctor_port_manual_section">Set it up by hand</string>
+    <string name="doctor_port_manual_steps">Open your router admin page, find port forwarding, and add one rule per line below. Point each rule at the console address above, and use the same number for the outside and inside port.</string>
+    <string name="doctor_port_copy">Copy these settings</string>
+    <string name="doctor_port_router_hint">The admin page is usually at one of these addresses:</string>
+    <string name="doctor_port_security_note">Forwarding ports opens the console to the internet. Prefer a VPN that puts your phone on the same network as the console, and remove the forwards when you no longer need them.</string>
+
+    <!-- v2：UPnP、NAT 類型、公網 IPv4（07 §6）。前面三項服務遠端連線 -->
+    <string name="doctor_check_upnp_title">Router UPnP</string>
+    <string name="doctor_check_upnp_pass">Your router accepts automatic port forwarding</string>
+    <string name="doctor_check_upnp_warn">No router with UPnP on this network</string>
+    <string name="doctor_check_upnp_unknown">Could not check the router</string>
+    <string name="doctor_check_upnp_fix">Automatic forwarding is unavailable, so set the ports by hand under Settings, Router port forwarding. Everything else keeps working.</string>
+    <string name="doctor_check_nat_title">Network address translation</string>
+    <string name="doctor_check_nat_pass">Your network allows a direct connection</string>
+    <string name="doctor_check_nat_cgnat">Your provider shares one address between many homes</string>
+    <string name="doctor_check_nat_symmetric">Your network assigns a different port for every destination</string>
+    <string name="doctor_check_nat_random_ports">Ports are assigned randomly, so guessing them is needed</string>
+    <string name="doctor_check_nat_skipped">Could not reach a test server</string>
+    <string name="doctor_check_nat_fix">Direct connections usually fail here. Try another network, or use a VPN that puts your phone on the same network as the console.</string>
+    <string name="doctor_check_public_ip_title">Public IPv4 address</string>
+    <string name="doctor_check_public_ip_pass">This network has a public IPv4 address</string>
+    <string name="doctor_check_public_ip_fail">This network has no public IPv4 address</string>
+    <string name="doctor_check_public_ip_skipped">Could not reach a test server</string>
+    <string name="doctor_check_public_ip_fix">Remote play needs IPv4. Switch to a network that provides one.</string>
+    <string name="doctor_check_account_title">Account</string>
+    <string name="doctor_check_account_ready">This phone has an account that works for remote play</string>
+    <string name="doctor_check_account_none">No account is saved on this phone</string>
+    <string name="doctor_check_account_none_fix">Sign in from the setup wizard or from Settings, then run this check again.</string>
+    <string name="doctor_check_account_needs_relogin">The saved sign-in cannot be used for remote play</string>
+    <string name="doctor_check_account_needs_relogin_fix">Sign in again with the same account. Local pairing keeps working, but remote play needs a fresh sign-in.</string>
+
+    <!--
+      裝置能力（17 D4）：記憶體與硬體 H.264 解碼器，本地即判。WARN 不是 FAIL——門檻軟提示不硬鎖。
+      warn 的 %1$s 由命中的原因短語串成，分隔符走 doctor_check_device_reason_separator，
+      各語言照自己的習慣改（中日韓用「、」，拉丁語系用「, 」）。
+      不翻譯詞（04 §5.1）：H.264、fps。
+    -->
+    <string name="doctor_check_device_title">Device capability</string>
+    <string name="doctor_check_device_ok">%1$s of memory, with hardware H.264 decoding</string>
+    <string name="doctor_check_device_warn">This phone may struggle with streaming: %1$s</string>
+    <string name="doctor_check_device_fix">Set the picture to 720p / 30 fps in Settings. Streaming still works on this phone, but higher settings will stutter or drop out.</string>
+    <string name="doctor_check_device_reason_separator">", "</string>
+    <string name="doctor_check_device_reason_ram">less than 4 GB of memory</string>
+    <string name="doctor_check_device_reason_low_ram">low-memory device mode</string>
+    <string name="doctor_check_device_reason_decoder">no hardware video decoder</string>
+
+    <!-- 外接顯示（13 §5.4）：回答「線插了但 app 沒反應」 -->
+    <string name="doctor_check_external_display_title">External screen</string>
+    <string name="doctor_check_external_display_ready">A screen is connected, so the picture can be sent to it while you stream</string>
+    <string name="doctor_check_external_display_none">No external screen is connected right now</string>
+    <string name="doctor_check_external_display_fix">If a cable is already plugged in, your phone may not be able to send video over USB-C. Many mid-range phones cannot, and there is no way to check before trying. Wireless casting from the system settings works too, with more delay.</string>
+
+    <!--
+      2026-10 大陸等地區的遠端連線：PSN 連線、VPN 繞過、主機網路三項、分享遠端診斷記錄。
+      「PlayStation Network」「PSN」屬 app 內敘述性使用（04 §5.6 收窄後允許）。
+      「Settings, PSN connection proxy」引用 app 模組 settings_row_psn_proxy 的字面，各語言要跟著那條走。
+      doctor_check_host_detail_measured 的 %2$s 是系統產生的相對時間（「3 hours ago」），本身已在地化。
+    -->
+    <string name="doctor_action_open_settings">Open Settings</string>
+    <string name="doctor_share_diagnostics">Share remote connection log</string>
+    <string name="doctor_share_diagnostics_subject">Relaypad remote connection log</string>
+
+    <string name="doctor_check_vpn_bypass_ok">A VPN is on, but remote play sends the game stream around it automatically</string>
+    <string name="doctor_check_vpn_bypass_blocked">This VPN or proxy app won\'t let other apps go around it, so it blocks the remote game stream</string>
+    <string name="doctor_check_vpn_bypass_fix">In your VPN or proxy app, add Relaypad to its bypass list (per-app proxy), then set up Settings, PSN connection proxy so PSN traffic still goes through your proxy.</string>
+
+    <string name="doctor_check_psn_title">PlayStation Network connection</string>
+    <string name="doctor_check_psn_pass">Reachable from this phone</string>
+    <string name="doctor_check_psn_pass_proxy">Reachable through your proxy</string>
+    <string name="doctor_check_psn_slow">Reachable, but slow, so sign-in and remote connections will take longer</string>
+    <string name="doctor_check_psn_fail">Can\'t reach PlayStation Network from this phone</string>
+    <string name="doctor_check_psn_fail_proxy">Can\'t reach PlayStation Network through the proxy in Settings</string>
+    <string name="doctor_check_psn_skipped">The check didn\'t finish in time</string>
+    <string name="doctor_check_psn_fix">If PlayStation Network is blocked or slow where you are, set it up under Settings, PSN connection proxy. Only PSN traffic goes through the proxy; the game stream still connects directly.</string>
+    <string name="doctor_check_psn_fix_proxy">Make sure your proxy app is running, and that the port under Settings, PSN connection proxy matches the one it uses.</string>
+
+    <string name="doctor_section_host_network">Console\'s home network</string>
+    <string name="doctor_section_host_network_hint">The checks above are about the network your phone is on right now. These are about the network at the console\'s end.</string>
+    <string name="doctor_check_host_detail_measured">%1$s (last checked %2$s)</string>
+    <string name="doctor_check_host_unknown">Not checked yet. Run the doctor once while your phone is on the console\'s Wi-Fi, or connect remotely once.</string>
+
+    <string name="doctor_check_host_public_title">Console\'s public address</string>
+    <string name="doctor_check_host_public_ok">The console\'s network has its own public IP address</string>
+    <string name="doctor_check_host_public_cgnat">The console\'s provider shares one address between many homes (CGNAT)</string>
+    <string name="doctor_check_host_public_double_nat">The console sits behind two routers (double NAT)</string>
+    <string name="doctor_check_host_public_cgnat_fix">With a shared address, direct connections from outside almost never work, and port forwarding can\'t help. Ask your provider for a public IP address, or use a home VPN such as Tailscale that puts your phone on your home network.</string>
+    <string name="doctor_check_host_public_double_nat_fix">This is usually the provider\'s modem plus your own router. Set the modem to bridge mode, or turn on DMZ in the modem and point it at your router.</string>
+
+    <string name="doctor_check_host_upnp_title">Console\'s router UPnP</string>
+    <string name="doctor_check_host_upnp_ok">The router at home accepts automatic port forwarding</string>
+    <string name="doctor_check_host_upnp_off">The router at home has UPnP turned off</string>
+    <string name="doctor_check_host_upnp_fix">Turn on UPnP in your home router\'s settings, or forward the ports by hand on the Router ports page while you\'re at home.</string>
+
+    <string name="doctor_check_host_nat_title">Console\'s NAT type</string>
+    <string name="doctor_check_host_nat_ok">The router at home keeps ports stable, so direct connections work</string>
+    <string name="doctor_check_host_nat_strict">The router at home picks ports unpredictably, so direct connections often fail</string>
+    <string name="doctor_check_host_nat_fix">Turn on UPnP on your home router or forward the ports by hand. If the address check above shows a shared address, that won\'t help, so use a home VPN instead.</string>
+</resources>

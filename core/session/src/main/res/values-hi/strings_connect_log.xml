@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="connect_log_token_refreshed">अकाउंट का साइन इन रिफ़्रेश हो गया</string>
+    <string name="connect_log_token_reused">अकाउंट का साइन इन अभी वैध है, वही इस्तेमाल हो रहा है</string>
+    <string name="connect_log_nat_ok">नेटवर्क का प्रकार सीधे कनेक्शन की अनुमति देता है</string>
+    <string name="connect_log_nat_strict">नेटवर्क का प्रकार सख़्त है, दूसरी कोशिश लग सकती है</string>
+    <string name="connect_log_upnp_searching">राउटर से UPnP के बारे में पूछा जा रहा है…</string>
+    <string name="connect_log_upnp_found">राउटर UPnP सपोर्ट करता है, पोर्ट खोल दिया</string>
+    <string name="connect_log_upnp_not_found">राउटर में UPnP नहीं है, छोड़ दिया</string>
+    <string name="connect_log_upnp_skipped">इस नेटवर्क पर पहले भी UPnP नहीं था, छोड़ दिया</string>
+    <string name="connect_log_public_address">पब्लिक पता: %1$s</string>
+    <string name="connect_log_public_address_found">पब्लिक पता मिल गया</string>
+    <string name="connect_log_session_created">PlayStation Network पर सेशन खुल गया</string>
+    <string name="connect_log_console_notified">PlayStation Network से कंसोल को सूचना भेजने को कहा</string>
+    <string name="connect_log_waiting_console">कंसोल के जवाब का इंतज़ार…</string>
+    <string name="connect_log_console_answered_from">कंसोल ने %1$s से जवाब दिया</string>
+    <string name="connect_log_console_answered">कंसोल ने जवाब दिया</string>
+    <string name="connect_log_connected">सीधा कनेक्शन बन गया</string>
+    <string name="connect_log_retrying">पहली कोशिश पार नहीं गई, दूसरे तरीके से फिर कोशिश</string>
+    <string name="connect_log_registering">इस फ़ोन को कंसोल पर रजिस्टर किया जा रहा है…</string>
+    <string name="connect_log_registered_with">%1$s पर रजिस्टर हो गया</string>
+    <string name="connect_log_registered">कंसोल पर रजिस्टर हो गया</string>
+    <string name="connect_log_failed">यह कोशिश सफल नहीं हुई</string>
+</resources>

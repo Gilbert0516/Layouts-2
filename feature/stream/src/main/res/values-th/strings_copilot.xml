@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AI 副駕駛：串流頁入口、提問列、字幕條、錯誤文案（docs/23/06 §3.2、§3.3、§3.9）。 -->
+<resources>
+    <!-- HUD 入口（無障礙描述） -->
+    <string name="copilot_hud_voice">ถาม AI ด้วยเสียง</string>
+
+    <!-- 提問列 -->
+    <string name="copilot_prompt_listening">กำลังฟัง…</string>
+    <string name="copilot_prompt_mic">กดค้างไว้เพื่อพูด</string>
+    <string name="copilot_prompt_no_speech">ฟังไม่ชัด กดค้างแล้วพูดอีกครั้ง</string>
+    <string name="copilot_prompt_mic_denied">ไม่มีสิทธิ์ใช้ไมโครโฟน พิมพ์ในแผงบทสรุปเกมแทนได้</string>
+    <string name="copilot_close">ปิด</string>
+
+    <!-- 字幕條 -->
+    <string name="copilot_bar_thinking">กำลังคิด…</string>
+    <string name="copilot_bar_guess">คาดเดา</string>
+    <string name="copilot_bar_expand">แสดงคำตอบทั้งหมด</string>
+    <string name="copilot_bar_collapse">ย่อ</string>
+    <string name="copilot_open_settings">ไปที่การตั้งค่า</string>
+
+    <!-- 快捷面板 -->
+    <string name="copilot_panel_title">ผู้ช่วย AI</string>
+    <string name="copilot_panel_enabled">ถามเรื่องบนหน้าจอ</string>
+    <string name="copilot_panel_enabled_subtitle">ภาพจะถูกส่งไปยังผู้ให้บริการของคุณเฉพาะตอนที่คุณถาม</string>
+    <string name="copilot_panel_describe">บรรยายหน้าจอ</string>
+
+    <!-- 錯誤：每一種 CopilotError 一條 -->
+    <string name="copilot_bar_error_no_key">เพิ่มคีย์ API ในการตั้งค่าก่อน</string>
+    <string name="copilot_bar_error_unauthorized">คีย์นี้ใช้ไม่ได้ ตรวจสอบในการตั้งค่า</string>
+    <string name="copilot_bar_error_rate_limited">ถามถี่เกินไป รอสักครู่แล้วลองใหม่</string>
+    <string name="copilot_bar_error_timeout">ผู้ให้บริการไม่ตอบสนอง</string>
+    <string name="copilot_bar_error_network">ติดต่อผู้ให้บริการไม่ได้ ตรวจสอบการเชื่อมต่อของคุณ</string>
+    <string name="copilot_bar_error_refused">เรื่องนี้ขอไม่ตอบ</string>
+    <string name="copilot_bar_error_server">ผู้ให้บริการมีปัญหา ลองใหม่ภายหลัง</string>
+    <string name="copilot_bar_error_malformed">คำตอบที่ได้มาอ่านไม่ออก ลองถามใหม่อีกครั้ง</string>
+    <string name="copilot_bar_error_unknown">เกิดข้อผิดพลาด ลองอีกครั้ง</string>
+    <string name="copilot_bar_error_search_disabled">องค์กรเจ้าของคีย์นี้ปิดการค้นหาเว็บไว้</string>
+
+    <!-- 攻略面板（docs/23/08 §2.2、§2.3） -->
+    <string name="copilot_hud_guide">บทสรุปเกม</string>
+    <string name="copilot_panel_guide">แผงบทสรุปเกม</string>
+    <string name="copilot_guide_title">บทสรุป</string>
+    <string name="copilot_guide_tab_current">ปัจจุบัน</string>
+    <string name="copilot_guide_tab_recent">ล่าสุด</string>
+    <string name="copilot_guide_game_hint">ชื่อเกม (ช่วยให้แม่นขึ้น)</string>
+    <string name="copilot_guide_topic_hint">อยากให้ช่วยเรื่องอะไร</string>
+    <string name="copilot_guide_search">ค้นหา</string>
+    <string name="copilot_guide_cancel">ยกเลิก</string>
+    <string name="copilot_guide_quick_boss">วิธีตีบอส</string>
+    <string name="copilot_guide_quick_stuck">ติดเนื้อเรื่อง</string>
+    <string name="copilot_guide_quick_collect">ไอเทมสะสม</string>
+    <string name="copilot_guide_quick_build">บิลด์และสกิล</string>
+    <string name="copilot_guide_quick_start">แนะนำมือใหม่</string>
+    <string name="copilot_guide_suggest_loading">กำลังดูหน้าจอเพื่อระบุเกม…</string>
+    <string name="copilot_guide_suggest_refresh">ระบุใหม่</string>
+    <string name="copilot_guide_searching">กำลังค้นหา…</string>
+    <string name="copilot_guide_searching_query">กำลังค้นหา: %1$s</string>
+    <plurals name="copilot_guide_searched_count">
+        <item quantity="other">ค้นหาแล้ว %1$d ครั้ง</item>
+    </plurals>
+    <string name="copilot_guide_elapsed">%1$d วิ</string>
+    <string name="copilot_guide_plain_notice">ไม่ได้ค้นหาเว็บ: เขียนจากความรู้ของโมเดลเอง ข้อมูลอาจไม่เป็นปัจจุบัน</string>
+    <string name="copilot_guide_search_incomplete">การค้นหาบางรายการไม่สำเร็จ</string>
+    <string name="copilot_guide_sources">แหล่งที่มา</string>
+    <string name="copilot_guide_version">v%1$d</string>
+    <string name="copilot_guide_copy">คัดลอก</string>
+    <string name="copilot_guide_copied">คัดลอกแล้ว</string>
+    <string name="copilot_guide_followup_hint">ถามต่อหรือขอให้เขียนใหม่…</string>
+    <string name="copilot_guide_attach_frame">แนบหน้าจอปัจจุบัน</string>
+    <string name="copilot_guide_send">ส่ง</string>
+    <string name="copilot_guide_recent_empty">บทสรุปที่คุณค้นหาจะถูกบันทึกไว้ที่นี่</string>
+    <string name="copilot_guide_delete">ลบ</string>
+    <string name="copilot_guide_disclaimer">ถ้าไม่ตรงกับคำแนะนำในเกม ให้ยึดตามในเกม</string>
+    <string name="copilot_guide_unknown_game">ไม่ทราบชื่อเกม</string>
+    <string name="copilot_guide_section_summary">ภาพรวม</string>
+    <string name="copilot_guide_section_prep">การเตรียมตัว</string>
+    <string name="copilot_guide_section_steps">ขั้นตอน</string>
+    <string name="copilot_guide_section_pitfalls">ข้อผิดพลาดที่พบบ่อย</string>
+    <string name="copilot_guide_step_done">เสร็จแล้ว</string>
+    <string name="copilot_guide_step_todo">ยังไม่ได้ทำ</string>
+</resources>

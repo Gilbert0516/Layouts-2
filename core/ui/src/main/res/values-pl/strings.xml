@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Wbudowane opisy dostępności komponentów -->
+    <string name="rp_expand">Rozwiń</string>
+    <string name="rp_collapse">Zwiń</string>
+    <string name="rp_close">Zamknij</string>
+    <string name="rp_check_passed">Zaliczone</string>
+    <string name="rp_check_failed">Niezaliczone</string>
+    <string name="rp_step_of">Krok %1$d z %2$d</string>
+</resources>

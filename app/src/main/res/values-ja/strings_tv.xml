@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tv_home_subtitle">プレイするゲーム機を選択</string>
+    <string name="tv_home_add_host">ゲーム機を追加</string>
+    <string name="tv_home_add_host_subtitle">ゲーム機に表示された PIN でペアリング</string>
+    <string name="tv_home_empty_description">同じ自宅のネットワークにあるゲーム機をペアリングし、コントローラーをつなぐとストリーミングを始められます。</string>
+    <string name="tv_home_need_gamepad">ストリーミングにはコントローラーの接続が必要です。Bluetooth でも USB でも使えます。</string>
+
+    <string name="tv_host_status_standby">スタンバイモード</string>
+    <string name="tv_host_status_offline">オフライン</string>
+    <string name="tv_host_status_searching">検索中…</string>
+    <string name="tv_host_playing">%1$s をプレイ中</string>
+
+    <string name="tv_paywall_same_account">スマートフォンで同じ Google アカウントを使って Pro を購入済みなら、ここでも自動でロックが解除されます。解除されない場合は「購入を復元」を押してください。</string>
+    <string name="tv_settings_restore_subtitle">スマートフォンで購入済みなら、このテレビで復元できます。</string>
+</resources>

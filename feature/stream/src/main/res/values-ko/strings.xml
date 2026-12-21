@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 스트리밍 화면（한국어） -->
+<resources>
+    <!-- 연결과 재연결 -->
+    <string name="stream_connecting">연결 중…</string>
+    <string name="stream_reconnecting">다시 연결 중(%1$d/%2$d)</string>
+
+    <!-- 퀵 패널 -->
+    <string name="stream_panel_title">퀵 패널</string>
+    <string name="stream_panel_quality">화질</string>
+    <string name="stream_quality_value">%1$dp · %2$d fps · %3$s</string>
+    <string name="stream_quality_live">%1$d fps · %2$dp</string>
+    <string name="stream_quality_unknown">아직 시작되지 않음</string>
+    <string name="stream_quality_resolution">해상도</string>
+    <string name="stream_quality_fps">프레임 레이트</string>
+    <string name="stream_quality_fps_format">%1$d fps</string>
+    <string name="stream_quality_apply">다시 연결해서 적용</string>
+    <string name="stream_quality_apply_note">다시 연결하는 동안 화면이 몇 초 멈춰요.</string>
+    <string name="stream_quality_remote_note">원격 연결 중에는 바꿀 수 없어요. 다음 연결부터 적용돼요.</string>
+    <string name="stream_quality_more_note">1080p와 60 fps는 Pro 기능이에요. 코덱, 비트레이트, 디코더는 설정에서 바꿀 수 있어요.</string>
+    <string name="stream_quality_more_note_free">코덱, 비트레이트, 디코더는 설정에서 바꿀 수 있어요.</string>
+    <string name="stream_panel_scaling">화면 비율</string>
+    <string name="stream_scaling_fit">화면에 맞추기</string>
+    <string name="stream_scaling_stretch">늘여서 채우기</string>
+    <string name="stream_scaling_crop">확대해서 채우기</string>
+    <string name="stream_panel_layout">레이아웃</string>
+    <string name="stream_layout_auto">자동</string>
+    <string name="stream_layout_overlay">오버레이</string>
+    <string name="stream_layout_split">분할</string>
+    <string name="stream_layout_subtitle">‘분할’은 게임 화면과 화면 게임패드를 따로 배치해서 서로 가리지 않아요. ‘자동’은 화면이 세로일 때나 폴더블 기기를 반쯤 펼쳤을 때 분할해요.</string>
+    <string name="stream_pad_preset_compact">컴팩트</string>
+    <string name="stream_pad_preset_standard">표준</string>
+    <string name="stream_pad_preset_subtitle">‘컴팩트’는 버튼을 더 작고 옅게 만들어 게임 화면을 덜 가려요. ‘표준’은 원래 크기의 게임패드예요. ‘사용자 지정’은 직접 만든 레이아웃을 써요.</string>
+    <string name="stream_pad_preset_custom">사용자 지정</string>
+    <string name="stream_pad_preset_custom_empty">아직 사용자 지정 레이아웃이 없어요. 설정 → 패드 레이아웃에서 만들어 보세요.</string>
+    <string name="stream_panel_pad">게임패드</string>
+    <string name="stream_pad_visible_subtitle">‘자동’은 물리 게임패드가 연결되면 화면 게임패드를 숨겨요. ‘항상 표시’는 둘 다 동시에 쓸 수 있어요.</string>
+    <string name="stream_pad_auto">자동</string>
+    <string name="stream_pad_always">항상 표시</string>
+    <string name="stream_pad_hidden">숨김</string>
+    <string name="stream_pad_alpha">오버레이 투명도</string>
+    <string name="stream_pad_scrim">화면 어둡게</string>
+    <string name="stream_pad_scrim_subtitle">게임 화면을 어둡게 해서 화면 버튼이 더 잘 보이게 해요. 0%로 두면 꺼져요.</string>
+    <string name="stream_pad_coexist_hint">컨트롤러가 연결됐어요. 화면 패드도 함께 표시할까요?</string>
+    <string name="stream_pad_coexist_action">둘 다 표시</string>
+    <string name="stream_pad_coexist_dismiss">나중에</string>
+    <string name="stream_panel_actions">동작</string>
+    <string name="stream_screenshot">스크린샷</string>
+    <string name="stream_screenshot_saved">스크린샷을 사진에 저장했어요.</string>
+    <string name="stream_screenshot_failed">스크린샷을 저장하지 못했어요.</string>
+    <string name="stream_key_frame">화면 복구</string>
+    <string name="stream_key_frame_requested">콘솔에 새 화면을 요청했어요.</string>
+    <string name="stream_switch_controller">컨트롤러 모드로 전환</string>
+    <string name="stream_close_panel">닫기</string>
+    <string name="stream_end_session">세션 종료</string>
+    <string name="stream_hold_to_exit">길게 눌러 종료</string>
+
+    <!-- 공용 버튼 -->
+    <string name="stream_ok">확인</string>
+    <string name="stream_cancel">취소</string>
+    <string name="stream_back_home">홈으로 돌아가기</string>
+    <string name="stream_open_doctor">연결 진단</string>
+
+    <!-- 종료 확인 -->
+    <string name="stream_confirm_end_title">세션을 끝낼까요?</string>
+    <string name="stream_confirm_end_text">게임은 콘솔에서 계속 실행돼요.</string>
+
+    <!-- 로그인 PIN -->
+    <string name="stream_login_pin_title">로그인 PIN</string>
+    <string name="stream_login_pin_text">콘솔이 원격 접속용으로 설정한 PIN을 요구하고 있어요.</string>
+    <string name="stream_login_pin_hint">4자리 PIN</string>
+    <string name="stream_login_pin_incorrect">PIN이 맞지 않아요. 다시 시도해 주세요.</string>
+
+    <!-- 主機要求輸入文字（19 B1） -->
+
+    <!-- 종료 사유 -->
+    <string name="stream_end_stopped_title">세션이 종료됐어요</string>
+    <string name="stream_end_stopped_body">세션을 직접 끝냈어요.</string>
+    <string name="stream_end_in_use_title">콘솔이 사용 중이에요</string>
+    <string name="stream_end_in_use_body">이미 다른 곳에서 이 콘솔을 스트리밍하고 있어요. 그 세션을 끝내고 다시 시도해 주세요.</string>
+    <string name="stream_end_shutdown_title">콘솔이 꺼졌어요</string>
+    <string name="stream_end_shutdown_body">콘솔이 종료됐어요. 깨운 다음 다시 시작해 주세요.</string>
+    <string name="stream_end_version_title">앱 업데이트가 필요해요</string>
+    <string name="stream_end_version_body">콘솔 시스템이 업데이트됐어요. 이를 지원하는 앱 업데이트를 기다려 주세요.</string>
+    <string name="stream_end_unreachable_title">콘솔에 연결할 수 없어요</string>
+    <string name="stream_end_unreachable_body">휴대폰과 콘솔이 같은 Wi-Fi 네트워크에 있는지, 콘솔에서 리모트 플레이가 켜져 있는지 확인해 주세요.</string>
+    <string name="stream_end_unreachable_remote_body">콘솔과의 데이터 채널이 연결되지 않았어요. VPN이나 프록시 앱을 쓰고 있다면 Relaypad를 그 앱의 우회 목록에 추가해 주세요. 연결 진단에서 콘솔 쪽 네트워크를 확인할 수도 있어요.</string>
+    <string name="stream_end_vpn_hint">이번 연결 중에 VPN이 켜져 있었어요. VPN이나 프록시 앱이라면 Relaypad를 그 앱의 우회 목록에 추가한 뒤 다시 시도해 주세요.</string>
+    <string name="stream_end_setup_failed_title">콘솔이 세션을 시작하지 않았어요</string>
+    <string name="stream_end_setup_failed_body">콘솔에는 연결됐지만 세션을 시작하는 도중에 콘솔이 멈췄어요. 잠시 후 다시 시도해 주세요. 계속 이런다면 진단 기록 공유를 눌러 보내 주세요.</string>
+    <string name="stream_share_diagnostics">진단 기록 공유</string>
+    <string name="stream_end_disconnected_title">연결이 끊겼어요</string>
+    <string name="stream_end_disconnected_body">콘솔이 연결을 끊었어요. 보통은 Wi-Fi 신호가 약할 때 생겨요.</string>
+    <string name="stream_end_unknown_title">세션이 종료됐어요</string>
+    <string name="stream_end_unknown_body">알 수 없는 이유로 세션이 끝났어요.</string>
+    <string name="stream_end_regist_title">콘솔이 연결을 거부했어요</string>
+    <string name="stream_end_regist_body">콘솔이 계정으로 로그인하지 못했어요. 콘솔이 로그인돼 있는지, 리모트 플레이가 켜져 있는지, 앱이 같은 계정을 쓰는지 확인해 주세요.</string>
+    <string name="stream_end_remote_play_off_title">콘솔의 리모트 플레이가 꺼져 있어요</string>
+    <string name="stream_end_remote_play_off_body">콘솔은 켜져 있지만 리모트 플레이 연결을 받지 않고 있어요. 콘솔의 설정 → 시스템 → 리모트 플레이에서 리모트 플레이 활성화를 켠 다음 다시 시도해 주세요.</string>
+    <string name="stream_end_not_found_title">저장되지 않은 콘솔</string>
+    <string name="stream_end_not_found_body">이 콘솔은 목록에 없어요. 스트리밍하려면 다시 추가해 주세요.</string>
+    <string name="stream_end_repair_title">페어링을 복구해야 해요</string>
+    <string name="stream_end_repair_body">이 콘솔에 저장된 키를 읽을 수 없어요. 다시 페어링해 주세요.</string>
+    <string name="stream_end_no_address_title">저장된 주소가 없어요</string>
+    <string name="stream_end_no_address_body">먼저 네트워크에서 콘솔을 찾은 다음 스트리밍을 시작하세요.</string>
+
+    <string name="stream_share">공유</string>
+    <string name="stream_usb_pad_title">USB로 연결한 게임패드</string>
+    <string name="stream_usb_pad_permission">USB 접근을 허용하면 적응형 트리거와 햅틱을 사용할 수 있어요</string>
+    <string name="stream_usb_pad_grant">허용</string>
+    <string name="stream_usb_pad_busy_title">USB 접근이 차단됐어요</string>
+    <string name="stream_usb_pad_busy_body">이 휴대폰의 다른 드라이버가 게임패드를 점유하고 있어서 트리거와 햅틱 효과를 보낼 수 없어요. Bluetooth로 연결해 주세요.</string>
+
+    <string name="stream_minimal_mode">미니멀 모드</string>
+    <string name="stream_minimal_mode_subtitle">화면 게임패드를 숨기고 영상만 표시해요</string>
+
+    <string name="stream_perf_overlay">성능 오버레이</string>
+    <string name="stream_perf_overlay_subtitle">화면 위에 영상과 네트워크 수치를 실시간으로 표시해요</string>
+    <string name="stream_perf_style_compact">컴팩트</string>
+    <string name="stream_perf_style_detailed">상세</string>
+    <string name="stream_stats_video">영상</string>
+    <string name="stream_stats_fps">프레임</string>
+    <string name="stream_stats_bitrate">비트레이트</string>
+    <string name="stream_stats_rtt">왕복 시간</string>
+    <string name="stream_stats_loss">패킷 손실</string>
+    <string name="stream_stats_decode">디코딩</string>
+    <string name="stream_stats_render">렌더링</string>
+    <string name="stream_stats_total">합계 ≈ 왕복 시간 + 디코딩 + 렌더링</string>
+    <string name="stream_stats_latency_short">지연</string>
+    <string name="stream_stats_loss_short">손실</string>
+
+    <string name="stream_notice_hevc_unavailable">이 기기는 HEVC를 디코딩할 수 없어서 H.264로 스트리밍해요.</string>
+    <string name="stream_notice_hdr_unavailable">이 기기나 화면이 HDR을 표시할 수 없어서 SDR로 스트리밍해요.</string>
+    <string name="stream_notice_codec_ps4_h264">PS4는 H.264로만 스트리밍할 수 있어서 이 콘솔에서는 HEVC를 끄고 있어요.</string>
+    <string name="stream_notice_fsr_unavailable">이 기기는 FSR을 실행할 수 없어서 화면을 그대로 출력해요.</string>
+    <string name="stream_notice_mic_denied">마이크 권한이 거부됐어요.</string>
+    <string name="stream_notice_mic_failed">마이크를 시작하지 못했어요.</string>
+    <string name="stream_notice_mic_not_connected">먼저 콘솔에 연결해 주세요.</string>
+    <string name="stream_cant_display">콘솔에 스트리밍할 수 없는 화면이 나오고 있어요. 그 화면에서 나가면 영상이 다시 나와요.</string>
+
+    <string name="stream_remote_title">원격 연결</string>
+    <string name="stream_remote_back">뒤로</string>
+    <string name="stream_remote_cancel">취소</string>
+    <string name="stream_remote_retry">다시 시도</string>
+    <string name="stream_remote_open_doctor">연결 진단 열기</string>
+    <string name="stream_remote_failed_section">연결하지 못했어요</string>
+    <string name="stream_remote_retrying">첫 시도가 통하지 않았어요. 더 넓은 범위로 포트를 추측하며 다시 시도하고 있어요.</string>
+    <string name="stream_remote_step_token">계정에 로그인</string>
+    <string name="stream_remote_step_session">원격 세션 여는 중</string>
+    <string name="stream_remote_step_addresses">네트워크 주소 교환 중</string>
+    <string name="stream_remote_step_direct">직접 연결 수립 중</string>
+    <string name="stream_remote_fail_no_account">먼저 계정을 추가해 주세요. 앱 안에서 로그인하거나 브라우저로 로그인하는 방법 모두 되고, Online ID 조회는 안 돼요.</string>
+    <string name="stream_remote_fail_needs_relogin">이 계정의 로그인이 만료됐거나, 원격 연결 기능이 생기기 전에 로그인한 상태예요. 한 번 더 로그인하고 다시 시도해 주세요.</string>
+    <string name="stream_remote_fail_needs_match">이 콘솔은 아직 계정의 콘솔과 매칭되지 않았어요. ‘계정의 콘솔’에서 한 번 지정해 주세요.</string>
+    <string name="stream_remote_fail_needs_pairing">이 휴대폰에는 이 콘솔의 페어링 키가 없어요. 먼저 집에서 한 번 페어링해 주세요.</string>
+    <string name="stream_remote_fail_host_remote_off">콘솔 자체에서 리모트 플레이가 꺼져 있어요. 설정 → 시스템 → 리모트 플레이 → 리모트 플레이 활성화에서 켜 주세요.</string>
+    <string name="stream_remote_fail_check_remote_play">콘솔의 리모트 플레이가 아직 켜져 있는지도 확인해 주세요: 설정 → 시스템 → 리모트 플레이 → 리모트 플레이 활성화.</string>
+    <string name="stream_remote_fail_psn">계정 서비스가 응답하지 않았어요. 연결을 확인하고 잠시 후 다시 시도해 주세요. 지금 있는 곳에서 PlayStation Network 접속이 어렵다면 설정 → PSN 연결 프록시에서 PSN 트래픽을 휴대폰의 프록시 앱으로 보내도록 설정하세요.</string>
+    <string name="stream_remote_fail_host_offline">콘솔이 응답하지 않았어요. 콘솔이 켜져 있거나 대기 모드인지, 그리고 절전 설정에서 ‘인터넷에 연결 상태 유지’와 ‘네트워크에서 콘솔 켜기 사용’이 켜져 있는지 확인해 주세요.</string>
+    <string name="stream_remote_fail_nat_symmetric">지금 쓰는 네트워크에서는 직접 연결할 수 없어요. 다른 네트워크를 써 보거나, 설정에서 포트 추측을 켜거나, 휴대폰과 콘솔을 같은 네트워크에 놓아 주는 VPN을 사용하세요.</string>
+    <string name="stream_remote_fail_cgnat">통신사가 공인 주소 하나를 여러 사용자와 함께 쓰고 있어서 콘솔이 여기로 직접 연결하지 못해요. 이럴 때는 수동 포트 전달도 소용이 없으니, 다른 네트워크를 쓰거나 VPN을 사용하세요.</string>
+    <string name="stream_remote_fail_signaling_timeout">콘솔이 요청은 받았지만, PlayStation Network를 거쳐 돌아오는 응답이 너무 늦었어요. 다시 시도해 주세요. 지금 있는 곳에서 PSN이 느리거나 불안정하다면 설정 → PSN 연결 프록시를 설정하세요. 콘솔의 절전 설정에서 ‘인터넷에 연결 상태 유지’가 켜져 있는지도 확인해 주세요.</string>
+    <string name="stream_remote_fail_host_network_strict">휴대폰 쪽은 문제없어 보이지만, 콘솔이 NAT를 여러 겹 거치고 있어서(모뎀이 브리지 모드가 아니거나 통신사가 CGNAT를 쓰는 경우) 직접 연결이 거의 되지 않아요. 모뎀을 브리지 모드로 바꾸거나 공유기에서 UPnP를 켜 보세요. 통신사에 공인 IP 주소를 요청하거나 Tailscale 같은 집 VPN을 써도 돼요.</string>
+    <string name="stream_remote_fail_vpn_blocking">이 휴대폰의 VPN이나 프록시 앱이 게임 스트림을 가로채고 있어요. Relaypad를 그 앱의 우회 목록(앱별 프록시)에 추가한 다음, 설정 → PSN 연결 프록시에 그 앱의 로컬 포트를 입력하세요(예: 127.0.0.1:7890).</string>
+    <string name="stream_remote_fail_punch">콘솔에 직접 연결하지 못했어요. 보통 네트워크가 막고 있다는 뜻이에요. 다른 네트워크를 써 보거나, 휴대폰과 콘솔을 같은 네트워크에 놓아 주는 VPN을 사용하세요.</string>
+    <string name="stream_remote_fail_cancelled">취소했어요.</string>
+    <string name="stream_remote_fail_unknown">연결하지 못했어요. 연결 진단을 실행하면 네트워크 어느 구간이 문제인지 알 수 있어요.</string>
+    <string name="stream_remote_fail_disabled">원격 연결을 지금은 사용할 수 없어요. 앱을 업데이트하거나 잠시 후 다시 시도해 주세요.</string>
+    <string name="stream_remote_open_accounts">계정 열기</string>
+    <string name="stream_remote_open_match">계정의 콘솔 열기</string>
+    <string name="stream_remote_open_pairing">콘솔 페어링</string>
+    <string name="stream_remote_open_psn_proxy">PSN 연결 프록시 설정</string>
+
+    <!-- 外接顯示（13）：手機接上電視，畫面過去、手柄留下 -->
+    <string name="stream_external_stage_title">화면은 TV에 나오고 있어요</string>
+    <string name="stream_external_stage_body">이 화면이 컨트롤러예요. 케이블을 뽑거나 캐스팅을 멈추면 화면이 다시 여기로 돌아와요.</string>
+    <string name="stream_external_locked">외부 화면이 연결됐어요. Pro면 게임 화면만 TV로 보내고 컨트롤러는 휴대폰에 남겨 둘 수 있어요.</string>
+    <string name="stream_external_locked_action">잠금 해제</string>
+    <string name="stream_external_hint_title">TV를 게임 모드로 바꿔 주세요</string>
+    <string name="stream_external_hint_body">대부분의 TV는 일반 화면 모드에서 60~120 ms의 지연이 더해져요. 게임 모드로 바꾸면 10~30 ms까지 내려가고, 직접 할 수 있는 조정 중에 이만한 게 없어요. 케이블도 캐스팅보다 빨라요. 캐스팅은 100 ms 이상이 더 붙어요.</string>
+    <string name="stream_external_hint_dismiss">알겠어요</string>
+
+    <!-- 直播助手（docs/28 §4.1、§7.2）：QuickPanel 入口、HDR 提示、返回確認多的一句 -->
+    <string name="stream_live_entry">방송 시작</string>
+    <string name="stream_live_entry_subtitle">이 게임을 내 채널로 방송해요</string>
+    <string name="stream_live_entry_active">방송 중이에요. 눌러서 방송을 조작하세요.</string>
+    <string name="stream_live_hdr_notice">HDR이 켜져 있어서 방송 색이 바래 보일 수 있어요. 정확한 색으로 방송하려면 설정에서 HDR을 끄고 다시 연결하세요.</string>
+    <string name="stream_confirm_end_live">방송 중이에요. 이 화면을 나가면 방송이 종료돼요.</string>
+</resources>

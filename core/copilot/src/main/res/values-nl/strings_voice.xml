@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 語音指令關鍵詞（docs/23/06 §3.8）。名稱與順序跟 values/strings_voice.xml 一致。 -->
+<resources>
+    <string-array name="voice_cmd_map">
+        <item>kaart openen</item>
+        <item>open de kaart</item>
+        <item>laat de kaart zien</item>
+        <item>toon de kaart</item>
+        <item>kaart</item>
+    </string-array>
+    <string-array name="voice_cmd_pause">
+        <item>pauze</item>
+        <item>pauzeren</item>
+        <item>pauzeer</item>
+        <item>spel pauzeren</item>
+        <item>game pauzeren</item>
+    </string-array>
+    <string-array name="voice_cmd_screenshot">
+        <item>screenshot</item>
+        <item>schermafbeelding</item>
+        <item>maak een screenshot</item>
+        <item>screenshot maken</item>
+        <item>maak een schermafbeelding</item>
+    </string-array>
+    <string-array name="voice_cmd_share">
+        <item>delen</item>
+        <item>deel dit</item>
+        <item>create knop</item>
+        <item>create menu openen</item>
+    </string-array>
+    <string-array name="voice_cmd_home">
+        <item>beginscherm</item>
+        <item>naar het beginscherm</item>
+        <item>home</item>
+        <item>naar home</item>
+        <item>ps knop</item>
+        <item>playstation knop</item>
+    </string-array>
+    <string-array name="voice_cmd_touchpad">
+        <item>touchpad</item>
+        <item>druk op de touchpad</item>
+        <item>tik op de touchpad</item>
+        <item>klik op de touchpad</item>
+    </string-array>
+    <string-array name="voice_cmd_mic">
+        <item>dempen</item>
+        <item>mute</item>
+        <item>dempen opheffen</item>
+        <item>microfoon aan</item>
+        <item>microfoon uit</item>
+        <item>microfoon</item>
+    </string-array>
+    <string-array name="voice_cmd_describe">
+        <item>beschrijf het scherm</item>
+        <item>scherm beschrijven</item>
+        <item>wat staat er op het scherm</item>
+        <item>lees het voor</item>
+        <item>voorlezen</item>
+        <item>beschrijf</item>
+    </string-array>
+</resources>

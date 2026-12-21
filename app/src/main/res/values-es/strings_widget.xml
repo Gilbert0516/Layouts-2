@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_quick_wake_title">Encender %1$s</string>
+    <string name="home_quick_wake_hint">En reposo. Enciéndela primero y este botón cambiará a Transmisión.</string>
+    <string name="home_quick_wake_sending">Enviando el encendido…</string>
+    <string name="home_quick_wake_sent">Encendido enviado. Dale unos segundos a la consola.</string>
+    <string name="home_quick_wake_failed">No se pudo enviar el encendido. Toca para reintentar.</string>
+
+    <string name="widget_name">Acceso a la consola</string>
+    <string name="widget_description">Enciende una consola emparejada o entra directo en el modo mando.</string>
+    <string name="widget_action_wake">Encender</string>
+    <string name="widget_action_connect">Conectar</string>
+    <string name="widget_status_sending">Enviando…</string>
+    <string name="widget_status_sent">Encendido enviado</string>
+    <string name="widget_status_failed">Error al encender</string>
+    <string name="widget_status_no_address">Sin dirección conocida</string>
+    <string name="widget_host_removed">Consola eliminada</string>
+    <string name="widget_host_removed_hint">Toca para configurar</string>
+    <string name="widget_not_configured">Sin consola elegida</string>
+    <string name="widget_not_configured_hint">Toca para elegir una</string>
+    <string name="widget_preview_name">Sala de estar</string>
+
+    <string name="widget_config_title">Elige una consola</string>
+    <string name="widget_config_subtitle">El widget enciende esta consola y se conecta a ella.</string>
+    <string name="widget_config_empty_title">Aún no hay consolas emparejadas</string>
+    <string name="widget_config_empty_description">Primero empareja una consola en la app y luego vuelve a añadir el widget.</string>
+    <string name="widget_config_open_app">Abrir la app</string>
+</resources>

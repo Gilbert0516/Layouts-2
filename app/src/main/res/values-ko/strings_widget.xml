@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_quick_wake_title">%1$s 깨우기</string>
+    <string name="home_quick_wake_hint">대기 모드예요. 먼저 깨우면 이 버튼이 스트리밍으로 바뀌어요.</string>
+    <string name="home_quick_wake_sending">깨우기 신호를 보내는 중…</string>
+    <string name="home_quick_wake_sent">깨우기 신호를 보냈어요. 콘솔이 켜질 때까지 몇 초 기다려 주세요.</string>
+    <string name="home_quick_wake_failed">깨우기 신호를 보내지 못했어요. 눌러서 다시 시도해 주세요.</string>
+
+    <string name="widget_name">콘솔 바로가기</string>
+    <string name="widget_description">페어링한 콘솔을 깨우거나 바로 컨트롤러 모드로 들어가요.</string>
+    <string name="widget_action_wake">깨우기</string>
+    <string name="widget_action_connect">연결</string>
+    <string name="widget_status_sending">보내는 중…</string>
+    <string name="widget_status_sent">깨우기 보냄</string>
+    <string name="widget_status_failed">깨우기 실패</string>
+    <string name="widget_status_no_address">알려진 주소 없음</string>
+    <string name="widget_host_removed">삭제된 콘솔</string>
+    <string name="widget_host_removed_hint">눌러서 다시 설정</string>
+    <string name="widget_not_configured">선택한 콘솔 없음</string>
+    <string name="widget_not_configured_hint">눌러서 선택</string>
+    <string name="widget_preview_name">거실</string>
+
+    <string name="widget_config_title">콘솔 선택</string>
+    <string name="widget_config_subtitle">위젯이 이 콘솔을 깨우고 연결해요.</string>
+    <string name="widget_config_empty_title">아직 페어링한 콘솔이 없어요</string>
+    <string name="widget_config_empty_description">먼저 앱에서 콘솔을 페어링한 다음 위젯을 다시 추가해 주세요.</string>
+    <string name="widget_config_open_app">앱 열기</string>
+</resources>

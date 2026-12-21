@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 主机管理页、主机详情页与账号页（简体中文）。共用字符串在 strings.xml。 -->
+
+    <!-- 主机管理列表 -->
+    <string name="hosts_manage_title">主机</string>
+    <string name="hosts_manage_back">返回</string>
+    <string name="hosts_manage_unit">UNIT %1$02d</string>
+    <string name="hosts_manage_status_ready">就绪</string>
+    <string name="hosts_manage_status_rest">待机中</string>
+    <string name="hosts_manage_status_offline">不在这个网络上</string>
+    <string name="hosts_manage_wake">唤醒</string>
+    <string name="hosts_manage_dismiss">关闭</string>
+    <string name="hosts_manage_running_now">正在玩：%1$s</string>
+    <string name="hosts_manage_last_connected_at">上次连接 %1$s</string>
+    <string name="hosts_manage_never_connected">从未连接</string>
+    <string name="hosts_manage_empty_title">还没有主机</string>
+    <string name="hosts_manage_empty_desc">设置一次主机，它就会一直留在这个列表里。</string>
+    <string name="hosts_manage_empty_action">设置主机</string>
+    <string name="hosts_manage_add_another">添加另一台主机</string>
+    <string name="hosts_manage_wake_no_address">还不知道这台主机的地址，请先扫描。</string>
+
+    <!-- 主机详情 -->
+    <string name="hosts_manage_detail_untitled">主机</string>
+    <string name="hosts_manage_section_console">主机</string>
+    <string name="hosts_manage_section_account">账号</string>
+    <string name="hosts_manage_section_actions">操作</string>
+    <string name="hosts_manage_row_name">名称</string>
+    <string name="hosts_manage_row_generation">世代</string>
+    <string name="hosts_manage_row_system">系统版本</string>
+    <string name="hosts_manage_row_address">地址</string>
+    <string name="hosts_manage_row_paired">已配对</string>
+    <string name="hosts_manage_row_last_connected">上次连接</string>
+    <string name="hosts_manage_generation_4">第 4 代</string>
+    <string name="hosts_manage_generation_5">第 5 代</string>
+    <string name="hosts_manage_value_unknown">未知</string>
+    <string name="hosts_manage_value_never">从未</string>
+    <string name="hosts_manage_cancel">取消</string>
+    <string name="hosts_manage_rename_title">重命名主机</string>
+    <string name="hosts_manage_rename_desc">这个名称只在这个 app 里使用。</string>
+    <string name="hosts_manage_rename_label">名称</string>
+    <string name="hosts_manage_rename_confirm">保存</string>
+    <string name="hosts_manage_account_none">无</string>
+    <string name="hosts_manage_account_title">主机账号</string>
+    <string name="hosts_manage_account_desc">选择这台主机配对时使用的账号。</string>
+    <string name="hosts_manage_account_empty">先在“设置 → 账号”里添加一个账号</string>
+    <string name="hosts_manage_account_done">完成</string>
+    <string name="hosts_manage_repair">重新配对</string>
+    <string name="hosts_manage_repair_notice">恢复备份后配对密钥已不存在，请重新配对。</string>
+    <string name="hosts_manage_forget">移除这台主机</string>
+    <string name="hosts_manage_forget_title">要移除这台主机吗？</string>
+    <string name="hosts_manage_forget_desc">下次开始会话前需要重新配对。</string>
+    <string name="hosts_manage_forget_confirm">移除</string>
+
+    <!-- 账号页 -->
+    <string name="hosts_accounts_title">账号</string>
+    <string name="hosts_accounts_back">返回</string>
+    <string name="hosts_accounts_empty_title">还没有账号</string>
+    <string name="hosts_accounts_empty_desc">配对主机需要账号，从家庭网络之外连接也需要。</string>
+    <string name="hosts_accounts_add">添加账号</string>
+    <string name="hosts_accounts_cancel">取消</string>
+    <string name="hosts_accounts_signed_in">已登录</string>
+    <string name="hosts_accounts_online_id_only">仅 Online ID</string>
+    <string name="hosts_accounts_expired">%1$s · 登录已过期</string>
+
+    <string name="hosts_accounts_needs_relogin">%1$s · 远程连接需重新登录一次</string>
+    <string name="hosts_accounts_remove">移除</string>
+    <string name="hosts_accounts_remove_title">要移除这个账号吗？</string>
+    <string name="hosts_accounts_remove_desc">绑定它的主机在本地仍然能用，但在你重新指定之前会处于没有账号的状态。</string>
+    <string name="hosts_accounts_remove_confirm">移除</string>
+    <string name="hosts_accounts_account_id_copy">复制</string>
+    <string name="hosts_accounts_account_id_copied">已复制 Account ID</string>
+
+    <string name="hosts_psn_match_title">账号上的主机</string>
+    <string name="hosts_psn_match_back">返回</string>
+    <string name="hosts_psn_match_subtitle">指定账号下的哪一台主机，就是这部手机已经配对过的那一台。对应结果会记住，之后改主机名称或再配对一台都不会失效。</string>
+    <plurals name="hosts_psn_match_auto">
+        <item quantity="other">已按名称自动对应 %1$d 台主机。</item>
+    </plurals>
+    <string name="hosts_psn_match_unbound">尚未对应 · 点一下选择</string>
+    <string name="hosts_psn_match_bound">已对应到 %1$s</string>
+    <string name="hosts_psn_match_disabled">这台主机自己关掉了远程游玩，在主机上打开之前连接都会失败。</string>
+    <string name="hosts_psn_match_pick_title">这是哪一台已配对的主机？</string>
+    <string name="hosts_psn_match_pick_desc">选出这部手机上对应的那一台。远程连接要求主机至少在这里配对过一次。</string>
+    <string name="hosts_psn_match_pick_empty">这部手机还没配对过任何主机。先从首页完成一次配对。</string>
+    <string name="hosts_psn_match_current">当前</string>
+    <string name="hosts_psn_match_choose">选择</string>
+    <string name="hosts_psn_match_unbind">清除这条对应</string>
+    <string name="hosts_psn_match_cancel">取消</string>
+    <string name="hosts_psn_match_none_title">找不到主机</string>
+    <string name="hosts_psn_match_none_desc">这个账号下面没有可以远程游玩的主机。请确认主机上已打开远程游玩。</string>
+    <string name="hosts_psn_match_needs_relogin">要用远程连接，请重新登录一次这个账号。</string>
+    <string name="hosts_psn_match_no_account">请先添加账号。用 App 内登录或浏览器登录都可以，Online ID 查询不行，因为远程连接需要完整登录。</string>
+</resources>

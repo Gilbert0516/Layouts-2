@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rp_connect_wait_estimate">Dauert meist 20–40 Sekunden</string>
+    <string name="rp_connect_wait_details_show">Details anzeigen</string>
+    <string name="rp_connect_wait_details_hide">Details ausblenden</string>
+    <string name="rp_connect_wait_details_empty">Noch nichts aufgezeichnet.</string>
+    <string name="rp_connect_wait_tip_label">Tipp</string>
+    <string name="rp_connect_wait_tip_setup_once">Das richten Sie nur einmal ein. Danach genügt „Spielen“ auf dem Startbildschirm.</string>
+    <string name="rp_connect_wait_tip_psn_wait">Den Großteil dieser Wartezeit leitet PlayStation Network die Anfrage an Ihre Konsole weiter. Es hängt nichts.</string>
+    <string name="rp_connect_wait_tip_same_wifi">Im selben Wi-Fi wie die Konsole verbindet „Spielen“ in wenigen Sekunden.</string>
+    <string name="rp_connect_wait_tip_wake_settings">Damit Sie die Konsole unterwegs aufwecken können, schalten Sie in ihren Energiespar-Einstellungen „Mit dem Internet verbunden bleiben“ und „Einschalten der Konsole über Netzwerk aktivieren“ ein.</string>
+    <string name="rp_connect_wait_tip_5ghz">Am flüssigsten wird das Bild mit 5-GHz-Wi-Fi am Telefon und einem Kabel an der Konsole.</string>
+    <string name="rp_connect_wait_tip_mobile_data">Mobile Daten gehen auch, bei grob 2 bis 6 GB pro Stunde. Unter „Einstellungen → Mobile Daten“ lässt sich der Stream auf 720p senken.</string>
+</resources>

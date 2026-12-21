@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 設定 → ネットワーク → PSN 接続プロキシ。 -->
+<resources>
+    <string name="settings_row_psn_proxy">PSN 接続プロキシ</string>
+    <string name="settings_row_psn_proxy_subtitle">PlayStation Network につながりにくい地域でのみ必要です</string>
+    <string name="settings_psn_proxy_value_auto">自動</string>
+    <string name="settings_psn_proxy_value_off">オフ</string>
+
+    <string name="settings_psn_proxy_dialog_body">お住まいの地域で PlayStation Network につながらない場合は、PSN の通信をスマートフォンのプロキシアプリ（Clash のローカルポートなど）経由にできます。ゲームのストリーミング自体はこれまでどおり直接接続します。</string>
+    <string name="settings_psn_proxy_vpn_tip">プロキシアプリを VPN モードで使っている場合は、Relaypad をそのアプリのバイパスリストに追加してください。</string>
+
+    <string name="settings_psn_proxy_mode_auto">自動（推奨）</string>
+    <string name="settings_psn_proxy_mode_auto_subtitle">システムや VPN アプリが提供するプロキシがあれば使い、なければ直接接続します</string>
+    <string name="settings_psn_proxy_mode_off">オフ</string>
+    <string name="settings_psn_proxy_mode_off_subtitle">PlayStation Network には常に直接接続します</string>
+    <string name="settings_psn_proxy_mode_manual">手動</string>
+    <string name="settings_psn_proxy_mode_manual_subtitle">プロキシアプリのローカルポートを使います</string>
+
+    <string name="settings_psn_proxy_type">種類</string>
+    <string name="settings_psn_proxy_host">ホスト</string>
+    <string name="settings_psn_proxy_port">ポート</string>
+    <string name="settings_psn_proxy_host_error">ホストを入力してください。</string>
+    <string name="settings_psn_proxy_port_error">ポートは 1〜65535 の範囲で入力してください。</string>
+
+    <string name="settings_psn_proxy_detect">ローカルプロキシを検出</string>
+    <string name="settings_psn_proxy_detecting">検出中…</string>
+    <string name="settings_psn_proxy_detect_found">%1$s が見つかりました</string>
+    <string name="settings_psn_proxy_detect_none">よく使われるポートにプロキシアプリが見つかりませんでした。アプリが起動しているか確認するか、ポートを手動で入力してください。</string>
+
+    <string name="settings_psn_proxy_test">接続をテスト</string>
+    <string name="settings_psn_proxy_testing">テスト中…</string>
+    <string name="settings_psn_proxy_test_ok">接続できます · %1$d ms</string>
+    <string name="settings_psn_proxy_test_slow">低速 · %1$d ms</string>
+    <string name="settings_psn_proxy_test_fail">PlayStation Network に接続できません</string>
+
+    <string name="settings_psn_proxy_save">保存</string>
+    <string name="settings_psn_proxy_cancel">キャンセル</string>
+</resources>

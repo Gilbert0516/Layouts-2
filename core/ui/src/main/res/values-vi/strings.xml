@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 元件內建的無障礙描述 -->
+    <string name="rp_expand">Mở rộng</string>
+    <string name="rp_collapse">Thu gọn</string>
+    <string name="rp_close">Đóng</string>
+    <string name="rp_check_passed">Đạt</string>
+    <string name="rp_check_failed">Không đạt</string>
+    <string name="rp_step_of">Bước %1$d trên %2$d</string>
+</resources>

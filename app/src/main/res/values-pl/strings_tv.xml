@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="tv_home_subtitle">Wybierz konsolę do gry</string>
+    <string name="tv_home_add_host">Dodaj konsolę</string>
+    <string name="tv_home_add_host_subtitle">Sparuj za pomocą PIN-u z konsoli</string>
+    <string name="tv_home_empty_description">Sparuj konsolę w tej samej sieci domowej, a potem podłącz kontroler, aby zacząć strumieniowanie.</string>
+    <string name="tv_home_need_gamepad">Podłącz kontroler, aby strumieniować. Działa zarówno Bluetooth, jak i USB.</string>
+
+    <string name="tv_host_status_standby">Tryb spoczynku</string>
+    <string name="tv_host_status_offline">Offline</string>
+    <string name="tv_host_status_searching">Szukanie…</string>
+    <string name="tv_host_playing">W grze: %1$s</string>
+
+    <string name="tv_paywall_same_account">Pro kupione na telefonie na tym samym koncie Google? Odblokuje się tu automatycznie. Jeśli nie, naciśnij Przywróć zakup.</string>
+    <string name="tv_settings_restore_subtitle">Kupione na telefonie? Przywróć zakup na tym telewizorze.</string>
+
+</resources>

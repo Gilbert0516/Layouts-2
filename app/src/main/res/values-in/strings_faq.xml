@@ -1,0 +1,417 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ============================== 頁面框架 ============================== -->
+    <string name="faq_title">FAQ</string>
+    <string name="faq_intro">Pertanyaan yang paling sering kami terima, beserta cara mengatasinya. Ketuk sebuah pertanyaan untuk membukanya.</string>
+    <string name="faq_footer_title">Masih buntu?</string>
+    <string name="faq_footer_body">Kirim email ke kami dan ceritakan apa yang terjadi. Model ponsel, versi aplikasi dan ringkasan Dokter Koneksi terbaru ikut terlampir otomatis, jadi kami bisa langsung menelusurinya.</string>
+
+    <!-- 入口：首頁頂欄與設定 → 關於 -->
+    <string name="home_faq">FAQ</string>
+    <string name="settings_faq">FAQ</string>
+    <string name="settings_faq_desc">Cara bermain, koneksi, penyiapan, streaming, kontroler dan Pro</string>
+    <string name="settings_faq_desc_paid">Cara bermain, koneksi, penyiapan, streaming dan kontroler</string>
+
+    <!-- 行動按鈕：其餘沿用既有動作字串，只有這兩條是 FAQ 專用的 -->
+    <string name="faq_action_settings">Buka setelan</string>
+    <string name="faq_action_email">Kirim email ke kami</string>
+
+    <!-- ============================== 分區 ============================== -->
+    <string name="faq_section_modes">Cara bermain</string>
+    <string name="faq_section_connection">Koneksi</string>
+    <string name="faq_section_login">Penyiapan dan masuk akun</string>
+    <string name="faq_section_quality">Streaming dan gambar</string>
+    <string name="faq_section_gamepad">Kontroler</string>
+    <string name="faq_section_live">Siaran langsung</string>
+    <string name="faq_section_copilot">Asisten AI</string>
+    <string name="faq_section_purchase">Pro, pembelian dan pengembalian dana</string>
+    <string name="faq_section_purchase_paid">Pembelian dan pengembalian dana</string>
+    <string name="faq_section_other">Lainnya</string>
+
+    <!-- ============================== 0. 玩法 ============================== -->
+    <string name="faq_q_home_card_modes">Apa bedanya Streaming, Jarak jauh dan Gamepad di kartu konsol?</string>
+    <string name="faq_a_home_card_modes">Streaming memutar konsol di ponsel ini lewat jaringan rumah Anda. Fitur ini gratis, dan konsol dibangunkan dulu jika sedang dalam mode istirahat. Jarak jauh melakukan hal yang sama dari mana saja lewat akun Anda yang sudah masuk, dan termasuk dalam Pro. Gamepad menjadikan ponsel kontroler tanpa gambar, untuk saat Anda menonton game di TV, dan juga gratis. Kartu mengingat pilihan terakhir untuk setiap konsol.</string>
+    <string name="faq_a_home_card_modes_paid">Streaming memutar konsol di ponsel ini lewat jaringan rumah Anda, dan konsol dibangunkan dulu jika sedang dalam mode istirahat. Jarak jauh melakukan hal yang sama dari mana saja lewat akun Anda yang sudah masuk. Gamepad menjadikan ponsel kontroler tanpa gambar, untuk saat Anda menonton game di TV. Kartu mengingat pilihan terakhir untuk setiap konsol.</string>
+
+    <string name="faq_q_pad_mode_what">Kenapa tidak ada gambar di Mode Gamepad?</string>
+    <string name="faq_a_pad_mode_what">Mode Gamepad hanya mengirim input Anda ke konsol, jadi game-nya Anda tonton di TV. Ponsel dan konsol harus berada di jaringan yang sama, dan jika konsol dalam mode istirahat, aplikasi membangunkannya lalu terus mencoba selama sekitar 30 detik. Untuk melihat game di ponsel, buka menu lalu ketuk Beralih ke streaming.</string>
+
+    <string name="faq_q_extra_controller">Bisakah ponsel jadi kontroler kedua di samping kontroler yang tersambung ke konsol?</string>
+    <string name="faq_a_extra_controller">Tidak. Ponsel tersambung sebagai kontroler Remote Play milik akun yang dipakai saat penyiapan, jadi ponsel menggantikan kontroler Anda, bukan ikut bergabung di sampingnya. Kontroler yang tersambung langsung ke konsol tidak bisa dipakai bermain bersamaan: konsol memindahkannya ke pengguna lain, misalnya tamu, lalu keduanya terus saling merebut kendali. Pakai ponsel saat tidak ada kontroler di dekat Anda, bukan sebagai pemain tambahan.</string>
+
+    <string name="faq_q_stream_switched_to_remote">Saya mengetuk Mulai streaming, tapi kartunya pindah ke Jarak jauh.</string>
+    <string name="faq_a_stream_switched_to_remote">Aplikasi mencari konsol di jaringan Anda saat ini selama beberapa detik. Jika tidak ditemukan, kartu pindah ke Jarak jauh tanpa menyambung, supaya Anda sendiri yang memutuskan apakah mau lewat akun. Di rumah, biasanya ini berarti ada VPN, jaringan tamu, atau konsol yang benar-benar mati. Dokter Koneksi menunjukkan penyebabnya.</string>
+
+    <string name="faq_q_remote_goes_local">Saya memilih Jarak jauh di rumah, tapi yang berjalan streaming lokal.</string>
+    <string name="faq_a_remote_goes_local">Jika konsol ada di jaringan yang sama, Jarak jauh beralih ke streaming lokal karena lebih cepat, dan tidak butuh Pro. Matikan Streaming lokal saat di rumah di Setelan jika Anda ingin Jarak jauh selalu lewat akun, misalnya untuk mencobanya sebelum keluar rumah.</string>
+    <string name="faq_a_remote_goes_local_paid">Jika konsol ada di jaringan yang sama, Jarak jauh beralih ke streaming lokal karena lebih cepat. Matikan Streaming lokal saat di rumah di Setelan jika Anda ingin Jarak jauh selalu lewat akun, misalnya untuk mencobanya sebelum keluar rumah.</string>
+
+    <!-- ============================== A. 連線 ============================== -->
+    <string name="faq_q_no_console_found">Pemindaian tidak menemukan konsol.</string>
+    <string name="faq_a_no_console_found">Konsol bisa muncul dengan dua cara: ditemukan di jaringan Wi-Fi yang sama dengan ponsel, atau tercantum dari akun Anda setelah masuk. Pencarian jaringan tidak bisa menembus jaringan tamu, router kedua atau VPN, jadi periksa itu dulu dan biarkan konsol menyala atau dalam mode istirahat. Jika tetap tidak muncul, ketuk Ketik alamat IP pada langkah Pilih konsol Anda lalu masukkan alamat konsol. Alamat yang diketik harus disandingkan dengan kode.</string>
+
+    <string name="faq_q_same_network_but_not">Muncul Tidak di jaringan ini, padahal ponsel memakai Wi-Fi yang sama.</string>
+    <string name="faq_a_same_network_but_not">Ada beberapa penyebab pada jaringan yang tampak sama. Jaringan tamu terpisah dari jaringan utama meskipun routernya sama. Router yang memberi nama berbeda untuk pita 2.4 GHz dan 5 GHz bisa menempatkan kedua perangkat di subnet yang berbeda, dan sebagian router mencegah perangkat nirkabel saling melihat. Aplikasi VPN atau DNS pribadi juga bisa mengambil alih rutenya. Jalankan Dokter Koneksi lalu baca baris Jaringan sama dengan konsol, yang menampilkan kedua alamat.</string>
+
+    <string name="faq_q_wake_from_rest">Konsol dalam mode istirahat dan tidak mau tersambung, atau membangunkannya tidak berpengaruh.</string>
+    <string name="faq_a_wake_from_rest">Mulai streaming membangunkan konsol dari mode istirahat secara otomatis dan menunggu hingga sekitar 25 detik, sedangkan Mode Gamepad terus mencoba selama sekitar 30 detik. Anda juga bisa membangunkannya secara manual lewat Setelan, Konsol, dengan Bangunkan konsol di menu Mode Gamepad, atau dengan widget layar utama. Semua cara ini hanya berfungsi di jaringan yang sama, dan hanya jika konsol mengizinkannya: di setelan daya konsol, nyalakan Tetap Terhubung ke Internet dan Aktifkan Menyalakan Konsol dari Jaringan.</string>
+
+    <string name="faq_q_console_in_use">Muncul pesan Konsol sedang sibuk.</string>
+    <string name="faq_a_console_in_use">Konsol hanya menjalankan satu sesi jarak jauh dalam satu waktu, dan ponsel, tablet atau komputer lain masih memakainya. Mode Gamepad di ponsel lain juga terhitung. Akhiri sesi di perangkat tersebut, atau langsung dari konsol, lalu coba lagi.</string>
+
+    <string name="faq_q_busy_wait_on_switch">Setelah ganti mode atau mengubah kualitas, aplikasi lama tertahan di tahap menyambung.</string>
+    <string name="faq_a_busy_wait_on_switch">Konsol butuh beberapa detik untuk melepas sesi sebelumnya. Sementara itu aplikasi diam-diam mencoba lagi setiap 2 detik hingga 20 detik, dan langsung menyambung begitu konsol siap. Baru jika setelah itu konsol masih dipakai, muncul pesan Konsol sedang sibuk.</string>
+
+    <string name="faq_q_remote_play_off">Muncul pesan Remote Play mati di konsol.</string>
+    <string name="faq_a_remote_play_off">Konsol menyala, tapi menolak koneksi jarak jauh. Di konsol, buka Setelan, Sistem, Remote Play, nyalakan Aktifkan Remote Play, lalu sambungkan lagi. Baris Remote Play di konsol pada Dokter Koneksi menampilkan status terakhir yang diketahui.</string>
+
+    <string name="faq_q_reconnect_three">Apakah aplikasi menyambung ulang sendiri jika streaming terputus?</string>
+    <string name="faq_a_reconnect_three">Untuk streaming lokal, ya. Aplikasi mencoba lagi sampai tiga kali dengan jeda yang makin panjang dan berhenti setelah sekitar 30 detik, lalu menawarkan Dokter Koneksi. Koneksi Jarak jauh tidak mencoba ulang, jadi sambungkan lagi dari kartu konsol. Aplikasi juga tidak mencoba ulang saat konsol sibuk, mati, Remote Play-nya dimatikan, atau aplikasi perlu diperbarui, karena mencoba lagi tidak akan membantu.</string>
+
+    <string name="faq_q_doctor_what">Apa saja yang diperiksa Dokter Koneksi?</string>
+    <string name="faq_a_doctor_what">Delapan belas hal di ponsel ini, di sepanjang jalur menuju konsol, di jalur keluar ke internet, dan di jaringan rumah konsol: kemampuan perangkat, jaringan ponsel, jaringan sama dengan konsol, status konsol, Remote Play di konsol, waktu bolak-balik dan jitter, perkiraan kecepatan koneksi, aplikasi VPN dan penyaring, gangguan Bluetooth, UPnP router, penerjemahan alamat jaringan, alamat IPv4 publik, koneksi PlayStation Network, akun, layar eksternal, serta alamat publik konsol, UPnP router konsol, dan jenis NAT konsol. Item merah dan kuning disertai cara memperbaikinya, dan laporannya bisa disalin, dibagikan, atau dikirim lewat email ke kami.</string>
+
+    <string name="faq_q_away_from_home">Berfungsi di rumah tetapi tidak saat saya sedang di luar.</string>
+    <string name="faq_a_away_from_home">Saat di luar rumah, pilih Jarak jauh di kartu konsol lalu ketuk Main jarak jauh. Fitur ini termasuk dalam Pro dan menyambung lewat akun Anda, jadi akun harus ditambahkan dengan masuk dan konsolnya harus dicocokkan sekali. Koneksi biasanya butuh 20 sampai 40 detik, dan aplikasi otomatis mencoba UPnP di router rumah Anda. Jika gagal, pesannya menyebutkan alasannya; pertanyaan berikutnya membahas penyebab yang umum, dan VPN ke rumah adalah cara gratis untuk mengatasinya.</string>
+    <string name="faq_a_away_from_home_paid">Saat di luar rumah, pilih Jarak jauh di kartu konsol lalu ketuk Main jarak jauh. Fitur ini menyambung lewat akun Anda, jadi akun harus ditambahkan dengan masuk dan konsolnya harus dicocokkan sekali. Koneksi biasanya butuh 20 sampai 40 detik, dan aplikasi otomatis mencoba UPnP di router rumah Anda. Jika gagal, pesannya menyebutkan alasannya; pertanyaan berikutnya membahas penyebab yang umum, dan VPN ke rumah adalah cara lain untuk mengatasinya.</string>
+
+    <string name="faq_q_remote_needs_match">Jarak jauh meminta konsol dicocokkan dulu.</string>
+    <string name="faq_a_remote_needs_match">Jarak jauh perlu tahu konsol mana di akun Anda yang sudah disandingkan di ponsel ini. Ketuk kartunya, atau buka Setelan, Koneksi jarak jauh, lalu pilih sekali di bawah Konsol di akun Anda. Konsol harus sudah disandingkan di ponsel ini, dan akunnya harus ditambahkan dengan masuk, bukan dengan Online ID.</string>
+
+    <string name="faq_q_remote_failed">Koneksi jarak jauh gagal. Apa penyebab yang biasa?</string>
+    <string name="faq_a_remote_failed">Pesan di layar menyebutkan penyebabnya. Konsol tidak menjawab: biarkan konsol menyala atau dalam mode istirahat, dengan Tetap Terhubung ke Internet dan Aktifkan Menyalakan Konsol dari Jaringan aktif di setelan dayanya. Jaringan tidak mengizinkan koneksi langsung: coba jaringan lain, nyalakan Tebakan port untuk koneksi jarak jauh di Setelan, atau pakai VPN ke rumah. Operator Anda memakai satu alamat publik bersama untuk banyak pengguna: penerusan port tidak akan membantu, jadi ganti jaringan atau pakai VPN. Sesi masuk kedaluwarsa: masuk lagi ke akun tersebut.</string>
+
+    <!-- 2026-10 新增：PSN 不穩地區的代理設定（設定 → PSN 連線代理）。Clash、v2rayNG、HTTP 不翻譯，埠號照抄 -->
+    <string name="faq_q_psn_proxy_drops">PSN tidak mau tersambung, atau koneksi langsung putus begitu proxy dinyalakan?</string>
+    <string name="faq_a_psn_proxy_drops">Di tempat yang sulit menjangkau PSN, koneksi jarak jauh butuh dua jalur berbeda: stream game harus tersambung langsung, sedangkan proses masuk dan koneksi PSN boleh lewat proxy. Aplikasi proxy dalam mode VPN ikut menarik stream game ke dalam terowongannya, sehingga sesi terputus. Ubah aplikasi proxy Anda ke mode proxy per aplikasi dan tambahkan Relaypad ke daftar pengecualiannya. Lalu buka Setelan, Proxy koneksi PSN dan pilih Otomatis, atau pilih Manual lalu masukkan port lokal aplikasi proxy Anda (jenis HTTP, host 127.0.0.1; Clash biasanya memakai 7890, v2rayNG 10809). Baris Koneksi PlayStation Network di Dokter Koneksi memberi tahu apakah cara ini berhasil.</string>
+
+    <string name="faq_q_port_forward_when">Apakah saya perlu mengatur penerusan port?</string>
+    <string name="faq_a_port_forward_when">Biasanya tidak. Jarak jauh mencoba UPnP sendiri, dan penerusan port hanya membantu jika router rumah Anda yang memblokir koneksi, bukan jika operator memakai satu alamat bersama untuk banyak pengguna. Jika memang perlu, Setelan, Penerusan port router bisa memetakan port secara otomatis atau menampilkan daftarnya untuk diatur manual. Port yang diteruskan membuka konsol ke internet, jadi VPN ke rumah adalah pilihan yang lebih aman.</string>
+
+    <!-- 2026-10 新增：連線醫生「主機網路」區的三種狀況與解法。CGNAT、NAT、DMZ、Tailscale 不翻譯 -->
+    <string name="faq_q_console_cgnat">Bagaimana jika jaringan konsol memakai CGNAT atau NAT ganda?</string>
+    <string name="faq_a_console_cgnat">Buka Dokter Koneksi dan lihat bagian Jaringan rumah konsol. Bagian ini diukur saat ponsel Anda tersambung ke Wi-Fi konsol, atau saat Anda menyambung jarak jauh. NAT ganda berarti ada dua router berurutan, biasanya modem dari penyedia ditambah router Anda sendiri: pasang modem ke mode bridge, atau nyalakan DMZ di modem dan arahkan ke router Anda. CGNAT berarti penyedia Anda berbagi satu alamat publik untuk banyak rumah, jadi penerusan port tidak bisa membantu: minta alamat IP publik ke penyedia Anda. Dalam kedua kasus, VPN ke rumah seperti Tailscale juga bisa dipakai, karena tidak bergantung pada koneksi langsung dari luar.</string>
+
+    <string name="faq_q_away_vpn">Bisakah saya main dari luar jaringan rumah lewat VPN?</string>
+    <string name="faq_a_away_vpn">Bisa, dengan VPN ke rumah. Taruh perangkat yang selalu menyala di jaringan konsol, lalu hubungkan ponsel Anda ke jaringan itu: Tailscale di NAS, Raspberry Pi atau PC cukup dengan satu perintah (tailscale up --advertise-routes=subnet.rumah.anda, lalu setujui rutenya di panel admin), dan router dengan server WireGuard atau OpenVPN bawaan bekerja dengan cara yang sama. Setelah VPN tersambung, ketuk Mulai streaming di kartu konsol seperti biasa: pencarian jaringan tidak melintasi VPN, jadi aplikasi juga mencoba alamat konsol saat di rumah. Konsol harus sudah disandingkan di rumah terlebih dulu, dan kecepatan unggah rumah Anda menjadi batasnya.</string>
+
+    <string name="faq_q_multiple_hosts">Bisakah saya menyimpan lebih dari satu konsol, atau lebih dari satu akun?</string>
+    <string name="faq_a_multiple_hosts">Keduanya bisa, dan tidak dipungut biaya. Setiap konsol yang Anda sandingkan tetap ada di daftar, dan masing-masing bisa ditautkan ke akun yang berbeda lewat Setelan, Konsol. Akunnya sendiri dikelola di Setelan, Akun.</string>
+
+    <string name="faq_q_restore_lost_keys">Saya pindah ke ponsel baru dan konsol saya hilang atau tidak mau tersambung.</string>
+    <string name="faq_a_restore_lost_keys">Konsol, akun dan kunci penyandingan tidak ikut dicadangkan ke cloud, jadi di ponsel baru Anda perlu menyiapkan ulang: tambahkan akun Anda dan sandingkan setiap konsol sekali. Jika transfer antarponsel ikut membawa daftar konsol, kuncinya tetap tertinggal karena terkunci ke ponsel lama: buka Setelan, Konsol, pilih konsolnya lalu ketuk Sandingkan lagi. Akun yang ditambahkan dengan masuk mungkin juga meminta Anda masuk lagi.</string>
+
+    <!-- ============================== B. 設定與登入 ============================== -->
+    <string name="faq_q_account_id_why">Kenapa aplikasi membutuhkan Account ID?</string>
+    <string name="faq_a_account_id_why">Konsol hanya mau disandingkan dengan perangkat yang menyebutkan akun pemiliknya, jadi Account ID adalah bagian dari proses penyandingan itu sendiri. Ini adalah ID 12 karakter yang terikat ke akun Anda, bukan kata sandi. Penyiapan memintanya pertama kali, dan Anda bisa menambahkan akun lain nanti lewat Setelan, Akun. Akun yang ditambahkan dengan masuk juga bisa menampilkan konsol di akun Anda, menyiapkannya tanpa kode, dan memakai Jarak jauh.</string>
+
+    <string name="faq_q_login_paths">Apa saja cara menambahkan akun?</string>
+    <string name="faq_a_login_paths">Dapatkan Account ID Anda menawarkan dua kelompok. Kelompok masuk akun, yang direkomendasikan, berisi Masuk di dalam aplikasi, yang memakai kata sandi Anda di halaman resmi, dan Masuk lewat browser, yang mendukung passkey dan pengelola kata sandi. Hanya penyiapan lokal tidak perlu masuk: buka Lanjutan dan pilih Masukkan Account ID, lalu ketik ID 12 karakter dari ponsel lain yang sudah masuk di aplikasi ini. Tanpa masuk, Anda tetap bisa menyandingkan dan main di rumah, tetapi tidak bisa menyiapkan tanpa kode atau memakai Jarak jauh.</string>
+
+    <string name="faq_q_passkey_login">Akun saya memakai passkey. Bagaimana cara masuk?</string>
+    <string name="faq_a_passkey_login">Pilih Masuk lewat browser. Passkey tidak berfungsi di halaman masuk di dalam aplikasi, tetapi berfungsi normal di browser Anda, dan alamatnya otomatis terambil saat Anda kembali ke aplikasi.</string>
+
+    <string name="faq_q_browser_paste">Apa yang harus saya lakukan setelah masuk lewat browser?</string>
+    <string name="faq_a_browser_paste">Setelah proses masuk selesai, browser berhenti di halaman kosong. Itu memang wajar. Salin seluruh alamat dari bilah alamat lalu kembali ke aplikasi, dan alamat itu akan terambil otomatis. Jika tidak terjadi apa-apa, tempelkan ke kolom di bawah dan pastikan salinannya memuat semua bagian setelah code=.</string>
+
+    <string name="faq_q_embedded_login_blank">Halaman masuk di dalam aplikasi tetap kosong atau tidak mau dimuat.</string>
+    <string name="faq_a_embedded_login_blank">Sebagian jaringan dan ponsel memblokir halaman itu di dalam aplikasi. Aplikasi mendeteksi saat halaman tetap kosong atau gagal, menjelaskan alasannya, dan menawarkan Coba lagi serta Pakai browser saja. Masuk lewat browser memberi hasil yang sama, jadi beralihlah ke sana jika mencoba lagi tidak membantu. Verifikasi dua langkah ditangani langsung di halaman masuk.</string>
+
+    <string name="faq_q_sign_in_code_expired">Muncul pesan bahwa kode masuk sudah kedaluwarsa.</string>
+    <string name="faq_a_sign_in_code_expired">Kode di alamat itu hanya berlaku sebentar. Buka lagi halaman masuk, masuk, lalu segera kembali ke aplikasi. Jika memakai browser, ketuk Buka lagi halaman masuk dan salin alamat yang baru.</string>
+
+    <string name="faq_q_local_setup_limits">Bisakah saya menyiapkannya tanpa masuk akun?</string>
+    <string name="faq_a_local_setup_limits">Bisa, dengan Hanya penyiapan lokal. Buka Lanjutan, pilih Masukkan Account ID, lalu ketik ID 12 karakter yang tampil di Setelan, Akun pada ponsel lain yang sudah masuk di aplikasi ini. Itu cukup untuk menyandingkan dan main di jaringan rumah, tetapi penyiapan tanpa kode, konsol di akun Anda, dan Jarak jauh semuanya butuh akun yang sudah masuk. Jika tidak ada ponsel lain yang sudah masuk, pakai Masuk di dalam aplikasi atau Masuk lewat browser.</string>
+
+    <string name="faq_q_account_relogin">Akun saya menampilkan Sesi masuk kedaluwarsa.</string>
+    <string name="faq_a_account_relogin">Ketuk Masuk lagi di sebelahnya pada Setelan, Akun; proses masuk terbuka dengan cara yang sama seperti sebelumnya. Sesi masuk hanya dipakai untuk Jarak jauh, penyiapan tanpa kode, dan menampilkan konsol di akun Anda, jadi konsol yang sudah disandingkan tetap berfungsi di rumah.</string>
+
+    <string name="faq_q_pin_vs_no_pin">Sebaiknya pilih Sandingkan dengan kode atau Siapkan tanpa kode penyandingan?</string>
+    <string name="faq_a_pin_vs_no_pin">Sandingkan dengan kode hanya butuh beberapa detik, tetapi Anda harus berada di dekat konsol dan ponsel harus di jaringan yang sama. Siapkan tanpa kode penyandingan bisa dilakukan dari mana saja, bahkan saat konsol dalam mode istirahat, dan butuh sekitar 30 detik. Cara ini membutuhkan konsol generasi ke-5 yang masuk ke akun yang sama, akun yang ditambahkan dengan masuk, Remote Play yang menyala, dan perangkat lunak sistem terbaru. Cara mana pun yang dipilih, konsol berfungsi sama setelahnya.</string>
+
+    <string name="faq_q_pair_failed">Penyandingan gagal, atau kode penyandingan kedaluwarsa.</string>
+    <string name="faq_a_pair_failed">Kode penyandingan berlaku 300 detik dan hanya bisa dipakai sekali. Ambil kode baru di konsol lewat Setelan, Sistem, Remote Play, Tautkan Perangkat, atau Setelan, Setelan Koneksi Remote Play, Tambah Perangkat pada konsol generasi ke-4, lalu langsung masukkan. Kode sandi konsol (opsional) adalah angka yang berbeda, yaitu kode sandi empat digit yang disetel di konsol, dan biarkan kosong kecuali konsol memintanya. Pada konsol generasi ke-5, Anda juga bisa mengetuk Pilih cara lain dan mencoba Siapkan tanpa kode penyandingan.</string>
+
+    <string name="faq_q_no_pin_failed">Siapkan tanpa kode penyandingan gagal.</string>
+    <string name="faq_a_no_pin_failed">Pesannya menyebutkan penyebabnya: konsol tidak ada di akun Anda atau bukan konsol utamanya, Remote Play mati, konsol tidak menjawab, dua konsol memakai nama yang sama, jaringan tidak mengizinkan koneksi langsung, atau sesi masuk kedaluwarsa. Perbaiki penyebabnya lalu coba lagi tanpa kode, atau ketuk Pilih cara lain dan sandingkan dengan kode di dekat konsol, yang membutuhkan ponsel di jaringan yang sama.</string>
+
+    <string name="faq_q_remove_account">Apa yang terjadi jika saya menghapus akun?</string>
+    <string name="faq_a_remove_account">Hanya ponsel ini yang melupakannya, beserta sesi masuknya. Konsol yang tertaut ke akun itu tetap berfungsi di rumah, tetapi tidak punya akun sampai Anda memilihnya lewat Setelan, Konsol, konsol tersebut, Akun konsol. Tidak ada yang berubah di konsol maupun di akunnya sendiri.</string>
+
+    <string name="faq_q_login_privacy">Apakah pengembang bisa melihat kata sandi saya?</string>
+    <string name="faq_a_login_privacy">Tidak. Anda mengetik kata sandi di halaman masuk resmi, dan aplikasi ini tidak punya server sendiri, jadi apa pun yang Anda ketik di sana tidak melewati kami. Aplikasi menyimpan Account ID, Online ID dan token masuk di ponsel ini, dan token serta kunci penyandingan dienkripsi dengan Android keystore. Pencarian Online ID dilakukan lewat layanan publik.</string>
+
+    <!-- ============================== C. 串流與畫面 ============================== -->
+    <string name="faq_q_hud_panel_where">Di mana kontrol saat streaming?</string>
+    <string name="faq_a_hud_panel_where">Bilah atas memudar setelah beberapa detik. Ketuk bagian kosong pada gambar untuk memunculkannya lagi: ikon slider membuka panel cepat, dan Tahan untuk keluar mengakhiri streaming. Tekan lama pada bagian kosong juga membuka panel cepat.</string>
+
+    <string name="faq_q_free_720p">Apa saja batasan versi gratis?</string>
+    <string name="faq_a_free_720p">Streaming di jaringan rumah Anda hingga 720p dan 30 fps dengan H.264, tanpa batas waktu dan tanpa iklan. Batas ini diterapkan setiap kali sesi dimulai. Mode Gamepad gratis sepenuhnya tanpa batasan. Streaming di Android TV membutuhkan Pro.</string>
+
+    <string name="faq_q_pro_quality">Bagaimana cara mengaktifkan 1080p dan 60 fps?</string>
+    <string name="faq_a_pro_quality">Keduanya membutuhkan Pro, yaitu pembelian sekali bayar. Pilih lewat Setelan, Kualitas video: halaman pembelian akan terbuka, dan pilihan Anda diterapkan saat Anda kembali. Anda juga bisa memilihnya di bagian Kualitas video pada panel cepat saat streaming; setelah membeli dari sana, pilih lagi setelannya lalu ketuk Sambung ulang untuk menerapkan.</string>
+    <string name="faq_a_pro_quality_paid">Pilih lewat Setelan, Kualitas video. Anda juga bisa memilihnya di bagian Kualitas video pada panel cepat saat streaming, lalu ketuk Sambung ulang untuk menerapkan. Ponsel Anda juga harus sanggup mengikutinya, jadi Dokter Koneksi layak dijalankan sekali kalau gambar tersendat di 1080p.</string>
+
+    <string name="faq_q_change_quality_mid_stream">Bisakah saya mengubah resolusi atau kecepatan frame saat streaming?</string>
+    <string name="faq_a_change_quality_mid_stream">Bisa. Buka panel cepat, pilih di bagian Kualitas video lalu ketuk Sambung ulang untuk menerapkan; gambar berhenti beberapa detik. Koneksi Jarak jauh tidak bisa berganti di tengah streaming, jadi pilihan Anda berlaku saat menyambung berikutnya. Codec, bitrate dan decoder ada di Setelan, Kualitas video.</string>
+
+    <string name="faq_q_aspect_modes">Apa bedanya Pas di layar, Regangkan penuh dan Perbesar penuh?</string>
+    <string name="faq_a_aspect_modes">Pas di layar mempertahankan proporsi dan menyisakan bilah hitam. Regangkan penuh memenuhi layar dan sedikit menarik gambar. Perbesar penuh memenuhi layar dengan memotong bagian tepinya, dan biasanya jadi pilihan di ponsel yang tinggi. Ubah lewat Setelan, Penskalaan, atau di bagian Penskalaan pada panel cepat.</string>
+
+    <string name="faq_q_split_layout">Di tablet atau ponsel lipat, gamepad layar menutupi gambar.</string>
+    <string name="faq_a_split_layout">Buka panel cepat lalu setel Tata letak ke Terbagi: gambar dan gamepad layar ditempatkan terpisah sehingga tidak saling menutupi. Otomatis sudah melakukannya saat layar tegak atau ponsel lipat setengah terbuka. Opsi ini hanya muncul di tablet dan ponsel lipat, dan gratis.</string>
+
+    <string name="faq_q_screen_dim">Gambar terlihat lebih gelap dari seharusnya.</string>
+    <string name="faq_a_screen_dim">Itu karena Peredup layar di panel cepat. Setelan ini menggelapkan gambar supaya tombol di layar lebih menonjol; turunkan sampai paling rendah untuk mematikannya. Setelan ini berbeda dari Opasitas overlay, yang menyamarkan tombolnya sendiri.</string>
+
+    <string name="faq_q_stutter">Gambar tersendat atau kehilangan frame.</string>
+    <string name="faq_a_stutter">Hampir selalu karena sambungan nirkabel, bukan ponselnya. Gabung ke jaringan 5 GHz dari router yang sama, dekatkan ponsel ke router, dan sambungkan konsol dengan kabel jika memungkinkan. Jalankan Dokter Koneksi lalu lihat waktu bolak-balik dan perkiraan kecepatan koneksi: di atas 30 ms atau di bawah 15 Mbps gambar tidak akan stabil. Saat streaming, menurunkan resolusi atau kecepatan frame di panel cepat langsung membantu.</string>
+
+    <string name="faq_q_picture_glitch_fix">Gambar rusak atau membeku, tapi suaranya tetap berjalan.</string>
+    <string name="faq_a_picture_glitch_fix">Buka panel cepat lalu ketuk Perbaiki gambar di bagian Aksi: aplikasi meminta gambar baru dari konsol. Jika terus terjadi, turunkan resolusi dan jalankan Dokter Koneksi.</string>
+
+    <string name="faq_q_perf_overlay_numbers">Apa arti angka di Overlay performa?</string>
+    <string name="faq_a_perf_overlay_numbers">Latensi menjumlahkan waktu bolak-balik dan waktu yang dipakai ponsel ini untuk mendekode dan menggambar satu frame, jadi angkanya adalah perkiraan yang tidak menghitung konsol dan layar Anda. Warnanya hijau di bawah 60 ms dan merah di atas 100 ms. Jika bitrate jauh di bawah yang Anda setel, jaringan yang menahannya; jika bitrate baik tetapi dekode lama, ponselnya yang lambat. Pilih Ringkas atau Detail di panel cepat. Overlay ini termasuk dalam Pro.</string>
+    <string name="faq_a_perf_overlay_numbers_paid">Latensi menjumlahkan waktu bolak-balik dan waktu yang dipakai ponsel ini untuk mendekode dan menggambar satu frame, jadi angkanya adalah perkiraan yang tidak menghitung konsol dan layar Anda. Warnanya hijau di bawah 60 ms dan merah di atas 100 ms. Jika bitrate jauh di bawah yang Anda setel, jaringan yang menahannya; jika bitrate baik tetapi dekode lama, ponselnya yang lambat. Pilih Ringkas atau Detail di panel cepat.</string>
+
+    <string name="faq_q_hevc_hdr_unavailable">HEVC atau HDR tidak bisa dipilih, atau streaming malah memakai H.264.</string>
+    <string name="faq_a_hevc_hdr_unavailable">Keduanya termasuk dalam Pro. HEVC juga membutuhkan decoder yang mendukungnya di ponsel ini, dan HDR membutuhkan layar yang mendukungnya; halaman kualitas menjelaskan kenapa sebuah opsi tidak tersedia. Jika ponsel tidak bisa mendekode formatnya saat streaming dimulai, streaming otomatis beralih ke H.264 atau SDR dan memberi tahu Anda.</string>
+    <string name="faq_a_hevc_hdr_unavailable_paid">HEVC membutuhkan decoder yang mendukungnya di ponsel ini, dan HDR membutuhkan layar yang mendukungnya; halaman kualitas menjelaskan kenapa sebuah opsi tidak tersedia. Jika ponsel tidak bisa mendekode formatnya saat streaming dimulai, streaming otomatis beralih ke H.264 atau SDR dan memberi tahu Anda.</string>
+
+    <string name="faq_q_ps4_hevc">Apakah HEVC atau HDR bisa dipakai dengan PS4?</string>
+    <string name="faq_a_ps4_hevc">Tidak. Semua PS4, termasuk Slim dan Pro, hanya mengirim H.264; HEVC dan HDR adalah fitur PS5. Pengaturan codec berlaku untuk semua konsol Anda: di PS5 dipakai apa adanya, dan streaming ke PS4 otomatis beralih ke H.264 lalu memberi tahu Anda, jadi HEVC boleh tetap aktif kalau Anda juga punya PS5.</string>
+
+    <string name="faq_q_pip">Bisakah streaming tetap berjalan saat saya pindah ke aplikasi lain?</string>
+    <string name="faq_a_pip">Bisa, dengan Pro. Tinggalkan aplikasi saat streaming dan gambar mengecil menjadi jendela kecil yang tetap berjalan. Ketuk jendela itu untuk kembali ke layar penuh tanpa menyambung ulang, atau tutup untuk mengakhiri streaming. Fitur ini tidak aktif saat gambar sedang tampil di TV, dan bisa dimatikan lewat Setelan, Picture-in-picture.</string>
+    <string name="faq_a_pip_paid">Bisa. Tinggalkan aplikasi saat streaming dan gambar mengecil menjadi jendela kecil yang tetap berjalan. Ketuk jendela itu untuk kembali ke layar penuh tanpa menyambung ulang, atau tutup untuk mengakhiri streaming. Fitur ini tidak aktif saat gambar sedang tampil di TV, dan bisa dimatikan lewat Setelan, Picture-in-picture.</string>
+
+    <string name="faq_q_mobile_data">Berapa banyak kuota yang dipakai streaming?</string>
+    <string name="faq_a_mobile_data">Tergantung resolusinya: hingga sekitar 1 GB per jam di 360p, 2,7 GB di 540p, 4,5 GB di 720p dan 6,8 GB di 1080p, dan lebih banyak dengan bitrate manual. Pemakaian sebenarnya sering lebih rendah. Di data seluler, aplikasi memakai 720p dengan 30 fps secara bawaan, baik untuk streaming ke rumah lewat VPN maupun untuk Jarak jauh. Untuk mempertahankan kualitas pilihan Anda sendiri, matikan Setelan, Data seluler.</string>
+
+    <!-- 外接顯示（13）：手機接電視，畫面過去、手柄留下 -->
+    <string name="faq_q_external_display">Bisakah gambarnya ditampilkan di TV?</string>
+    <string name="faq_a_external_display">Bisa. Saat streaming, sambungkan ponsel ke TV dengan kabel USB-C ke HDMI, atau mulai transmisi layar dari setelan sistem. TV lalu hanya menampilkan game-nya dan ponsel Anda menjadi kontroler. Ini bagian dari Pro; tanpa Pro, TV tetap mencerminkan seluruh layar ponsel berikut tombol virtualnya. Tidak ada yang perlu dipasang di TV dan Anda tidak perlu masuk akun di sana, jadi TV hotel atau TV teman pun aman dipakai.</string>
+    <string name="faq_a_external_display_paid">Bisa. Saat streaming, sambungkan ponsel ke TV dengan kabel USB-C ke HDMI, atau mulai transmisi layar dari setelan sistem. TV lalu hanya menampilkan game-nya dan ponsel Anda menjadi kontroler. Tidak ada yang perlu dipasang di TV dan Anda tidak perlu masuk akun di sana, jadi TV hotel atau TV teman pun aman dipakai.</string>
+
+    <string name="faq_q_external_lag">Gambar di TV terasa tertunda</string>
+    <string name="faq_a_external_lag">Pertama, pindahkan TV ke mode game. Di mode gambar biasa, kebanyakan TV menambah 60 sampai 120 ms penundaan; mode game menurunkannya jadi 10 sampai 30 ms, dan tidak ada pengaturan lain yang sebanding. Setelah itu, kabel mengalahkan transmisi layar: transmisi nirkabel harus mengodekan gambarnya sekali lagi, yang menambah 100 ms atau lebih. Terakhir baru streaming-nya sendiri, yang lebih cepat di jaringan bagus dan jauh lebih cepat di rumah daripada lewat internet.</string>
+
+    <string name="faq_q_external_not_working">Kabel sudah dicolok tetapi tidak terjadi apa-apa</string>
+    <string name="faq_a_external_not_working">Tidak semua ponsel bisa mengeluarkan video dari port USB-C-nya. Ponsel flagship biasanya bisa, ponsel kelas menengah sering tidak, dan tidak ada cara memastikannya sebelum dicoba. Jalankan Dokter Koneksi dengan kabel tercolok: baris “Layar eksternal” memberi tahu apakah sistem melihat TV-nya sama sekali. Kalau tidak, penyebabnya ada di ponsel atau adaptornya, dan transmisi layar nirkabel dari setelan sistem adalah jalan memutarnya.</string>
+
+    <string name="faq_q_external_power">Bisakah mengisi daya sambil kabel HDMI tersambung?</string>
+    <string name="faq_a_external_power">Hanya dengan adaptor yang punya colokan daya sendiri. Port USB-C sudah dipakai sinyal video, sementara streaming plus dekode menguras baterai dengan cepat, jadi hub USB-C bertenaga dengan HDMI dan pengisian daya pass-through layak dimiliki untuk sesi panjang.</string>
+
+    <string name="faq_q_external_hotel_tv">TV di kamar hotel saya tidak berfungsi</string>
+    <string name="faq_a_external_hotel_tv">Sebagian TV hotel port HDMI-nya dinonaktifkan atau tersembunyi di balik panel, dan aplikasi tidak bisa berbuat apa-apa soal itu. Kalau TV-nya punya port yang bisa Anda jangkau, kabelnya bekerja seperti di TV mana pun. Kalau tidak, streaming-nya tetap berjalan di ponsel seperti biasa.</string>
+
+    <string name="faq_q_external_hdcp">Apakah proteksi salinan membuat gambarnya jadi hitam?</string>
+    <string name="faq_a_external_hdcp">Tidak. Yang didekode aplikasi adalah aliran video biasa, bukan konten terproteksi, jadi TV menampilkannya secara normal lewat HDMI. Anda tidak akan mendapat layar hitam seperti pada sebagian aplikasi video saat memakai layar eksternal.</string>
+
+    <!-- ============================== D. 手柄 ============================== -->
+    <string name="faq_q_virtual_pad_layout">Bisakah saya memindahkan tombol di layar?</string>
+    <string name="faq_a_virtual_pad_layout">Bisa, dan gratis. Buka Setelan, Tata letak gamepad untuk melihat semua tata letak, mengganti nama atau menghapus tata letak milik Anda, dan ketuk salah satunya untuk menggeser, mengubah ukuran, menyamarkan atau menyembunyikan kontrol mana pun. Preset menyediakan Standard, Compact, Remote, Fighting dan Racing sebagai titik awal, dan Ekspor JSON serta Impor JSON memindahkan tata letak ke ponsel lain lewat papan klip. Di ponsel, Anda mengubah tata letak lanskap; tablet juga punya tab Potret untuk tata letak yang dipakai dalam tampilan terbagi.</string>
+
+    <string name="faq_q_custom_layout_in_stream">Bisakah saya memakai tata letak sendiri saat streaming?</string>
+    <string name="faq_a_custom_layout_in_stream">Bisa. Di panel cepat, pada bagian Tata letak, ketuk Kustom lalu pilih salah satu tata letak lanskap Anda. Ringkas dan Standar adalah pilihan bawaan, yang dibuat agar menutupi gambar sesedikit mungkin. Jika tata letak yang Anda pilih dihapus, streaming kembali ke Ringkas. Mengubah tata letak bawaan menyimpan versi Anda sebagai salinan, jadi versi aslinya tetap tersedia.</string>
+
+    <string name="faq_q_pad_in_stream">Gamepad layar hilang atau samar saat streaming.</string>
+    <string name="faq_a_pad_in_stream">Periksa Gamepad di panel cepat: Otomatis menyembunyikan gamepad layar selama kontroler fisik tersambung, Tersembunyi selalu menyembunyikannya, dan Selalu membuatnya tetap tampil. Mode minimal juga menyembunyikannya. Streaming dimulai dengan tata letak Ringkas yang tombolnya lebih kecil dan samar, jadi ubah Tata letak ke Standar atau naikkan Opasitas overlay jika tombolnya sulit dilihat.</string>
+
+    <string name="faq_q_stick_dpad_toggle">Bagaimana cara beralih antara stik dan D-pad di tata letak Ringkas?</string>
+    <string name="faq_a_stick_dpad_toggle">Ketuk tab kecil di tepi bawah kontrol bundar. Tab itu beralih antara stik dan D-pad, dan sisi kiri serta kanan beralih secara terpisah.</string>
+
+    <string name="faq_q_touchpad_onscreen">Bagaimana cara kerja touchpad di layar?</string>
+    <string name="faq_a_touchpad_onscreen">Geser satu atau dua jari di atasnya untuk mengirim sentuhan, dan ketuk cepat untuk klik touchpad. Menahan klik tidak didukung.</string>
+
+    <string name="faq_q_physical_gamepad">Bisakah saya memakai kontroler fisik?</string>
+    <string name="faq_a_physical_gamepad">Bisa. Kontroler apa pun yang dikenali Android lewat Bluetooth atau USB akan diteruskan, dengan pemetaan bawaan yang dipilih berdasarkan pembuatnya. Di Mode Gamepad, gamepad layar tetap bisa dipakai berdampingan. Saat streaming, aplikasi bertanya sekali apakah gamepad layar juga ditampilkan, dan Gamepad di panel cepat bisa mengubahnya nanti. Beberapa kontroler dan gamepad layar semuanya dihitung sebagai satu kontroler di konsol.</string>
+
+    <string name="faq_q_remap_buttons">Tombol pada kontroler saya berada di posisi yang salah.</string>
+    <string name="faq_a_remap_buttons">Buka Setelan, Pemetaan tombol dengan kontroler tersambung lalu pilih kontrolernya. Ketuk sebuah aksi dan tekan tombol yang Anda inginkan; arah stik bisa dibalik, dan Uji langsung menampilkan apa yang dikirim setiap tombol. Ketuk Simpan untuk menyimpan perubahan. Pemetaan disimpan per model kontroler, jadi dua kontroler dengan model yang sama memakai pemetaan yang sama, dan Reset mengembalikan pemetaan bawaan.</string>
+
+    <string name="faq_q_missing_ps_button">Kontroler saya tidak punya tombol PS atau touchpad, atau keduanya tidak berfungsi.</string>
+    <string name="faq_a_missing_ps_button">Sebagian besar kontroler mendapat kombinasi: Select dan Start bersamaan berfungsi sebagai tombol PS, dan Select dan L3 sebagai klik touchpad. Kontroler yang sudah punya tombol PS hanya mendapat kombinasi touchpad. Kombinasi ini tidak bisa diubah, tetapi di Setelan, Pemetaan tombol Anda bisa memasang PS, touchpad atau MIC ke satu tombol mana pun. Tata letak standar gamepad layar juga punya semua tombol.</string>
+
+    <string name="faq_q_console_controller_phone">Apakah kontroler buatan untuk konsol berfungsi penuh di ponsel?</string>
+    <string name="faq_a_console_controller_phone">Lewat Bluetooth, tombol dan stiknya diteruskan, tetapi usapan touchpad, sensor gerak dan mikrofonnya tidak. Jika tersambung lewat USB saat streaming, ketuk Izinkan di panel cepat untuk mendapatkan trigger adaptif, light bar dan getaran kontroler, gratis untuk semua orang. Jika muncul Akses USB diblokir, driver lain di ponsel sedang memegang kontroler itu, jadi sambungkan lewat Bluetooth saja.</string>
+
+    <string name="faq_q_vibration">Bagaimana cara kerja getaran dan Getaran tombol?</string>
+    <string name="faq_a_vibration">Getaran dari game dikirim ke kontroler fisik jika punya motor, dan ke ponsel jika tidak. Getaran singkat saat Anda menekan tombol di layar adalah Getaran tombol di bagian Input pada menu Mode Gamepad: setiap ketukan naik ke level berikutnya, dari mati sampai 3, dan level yang Anda pilih akan diingat.</string>
+
+    <string name="faq_q_mic_gyro">Di mana mikrofon dan sensor gerak?</string>
+    <string name="faq_a_mic_gyro">Di Mode Gamepad, keduanya ada di bagian Input pada menu. Sensor gerak mengirim giroskop dan akselerometer ponsel, dan selalu mati di awal setiap kali Anda menyambung. Mikrofon meminta izin terlebih dulu; setelah itu, mengetuknya beralih antara Aktif dan Dibisukan. Saat streaming tidak ada sensor gerak, dan mikrofonnya adalah tombol MIC di gamepad layar. Keduanya gratis.</string>
+
+    <string name="faq_q_quick_actions">Bagaimana cara mengistirahatkan konsol atau membuka beranda konsol?</string>
+    <string name="faq_a_quick_actions">Di Mode Gamepad, bagian Aksi pada menu berisi Bangunkan konsol, Istirahatkan konsol, Beranda konsol, dan Kunci layar, yang mengabaikan sentuhan sampai Anda membukanya. Tombol PS di gamepad layar juga bisa dipakai.</string>
+
+    <string name="faq_q_remote_layout">Bisakah saya memakainya untuk mengontrol aplikasi video di konsol?</string>
+    <string name="faq_a_remote_layout">Bisa. Di Mode Gamepad, nyalakan Tata letak remote di bagian Tata letak pada menu untuk tombol besar yang dibuat untuk aplikasi media. Matikan lagi untuk memilih tata letak lain.</string>
+
+    <!-- ============================== D1. 直播（docs/28 §4.7、L10）============================== -->
+    <string name="faq_q_live_what_needed">Apa yang saya perlukan untuk live?</string>
+    <string name="faq_a_live_what_needed">Konsol milik Anda sendiri yang sudah disiapkan di aplikasi ini, dan akun di platform tujuan siaran. Tanpa komputer dan tanpa capture card. Ketuk Mulai live di kartu konsol lalu ikuti langkahnya: cara Anda bermain, tujuan siaran, menghubungkan platform, dan pemeriksaan akhir. Jika Anda sedang bermain, buka panel cepat lalu ketuk Mulai live di sana. Selama live, ketuk lencana di sudut untuk membuka panel live.</string>
+
+    <string name="faq_q_live_platforms">Ke platform mana saja saya bisa live?</string>
+    <string name="faq_a_live_platforms">Twitch, YouTube, dan Kick, serta TikTok LIVE, Facebook, Instagram, X, Rumble, Telegram, Bilibili, Huya, Douyu, TwitCasting, niconico, SOOP, CHZZK, dan VK Video Live. Layanan multistream seperti Restream dan Castr meneruskan satu siaran ke lebih banyak platform lagi, dan Server kustom menerima alamat RTMP atau RTMPS apa pun. Platform berlabel Ada syarat hanya mengizinkan sebagian akun untuk live; pilih platformnya untuk melihat syaratnya.</string>
+
+    <string name="faq_q_live_no_pc_quality">Benarkah bisa tanpa komputer atau capture card? Hasilnya seperti apa?</string>
+    <string name="faq_a_live_no_pc_quality">Bisa. Ponsel mengerjakan keduanya: menerima game dari konsol, menambahkan apa yang Anda pasang di atasnya, lalu mengirim hasilnya ke platform. Gambarnya berasal dari kiriman Remote Play, maksimal 1080p tanpa HDR dan sudah dikompresi sekali oleh konsol, jadi capture card akan terlihat lebih tajam. Untuk hasil terbaik, streaming konsol di 1080p lewat Wi-Fi rumah. Jika streaming konsol memakai HDR saat Anda live, warna di siaran bisa terlihat pudar, jadi matikan HDR di Setelan, Kualitas video lalu sambung ulang.</string>
+
+    <string name="faq_q_live_capture_mode">Apa itu Mode Live, dan ke mana kontroler disambungkan?</string>
+    <string name="faq_a_live_capture_mode">Mode ini untuk bermain di TV sementara ponsel mengurus siaran, seperti capture card. Pilih Di TV di langkah pertama. Ponsel lalu menampilkan apa yang dilihat penonton, tanpa gamepad layar dan tanpa suara game, karena suaranya sudah keluar dari TV. Sambungkan kontroler ke ponsel lewat Bluetooth atau USB, dengan USB yang paling stabil, lalu bermain sambil melihat TV. Kontroler yang tersambung langsung ke konsol tidak bisa dipakai bermain bersamaan: konsol menganggapnya pengguna lain, dan keduanya terus saling merebut kendali. Pakai headphone, atau jauhkan ponsel dari speaker TV, supaya suara TV tidak masuk ke mikrofon.</string>
+
+    <string name="faq_q_live_stream_key">Di mana saya mendapat URL server dan stream key?</string>
+    <string name="faq_a_live_stream_key">Setelah Anda memilih platform, langkah penghubungan punya bagian Cara menemukan stream key: ketuk Lihat langkahnya untuk petunjuk platform itu, atau tombol di bawahnya untuk membuka halamannya. Salin stream key-nya, dan URL server juga jika platform memberikannya. Saat papan klip Anda berisi alamat atau key, aplikasi menawarkan untuk memakainya dan memisahkan alamat lengkap ke dua kolom. Untuk Twitch dan YouTube, tombol Masuk dengan bisa ditawarkan sebagai gantinya, dan key-nya diambilkan untuk Anda. Key disimpan terenkripsi di ponsel ini; ubah atau hapus di Setelan, Tujuan siaran.</string>
+
+    <string name="faq_q_live_key_rejected">Muncul pesan bahwa platform menolak stream key.</string>
+    <string name="faq_a_live_key_rejected">Key-nya mungkin salah ketik, kedaluwarsa, atau sudah diganti yang lebih baru, atau akunnya belum diizinkan untuk live. Salin key baru dari platform lalu tempel di Setelan, Tujuan siaran, Ganti key. Jika key-nya benar, periksa syarat platform: Twitch baru menampilkan key setelah Anda mengaktifkan autentikasi dua faktor, channel YouTube harus diverifikasi dan pertama kali bisa memakan waktu hingga 24 jam, sedangkan TikTok dan Facebook punya batas jumlah pengikut. Jika platform mengakhiri siaran yang sudah berjalan, key yang sama mungkin sedang live di tempat lain.</string>
+
+    <string name="faq_q_live_tiktok_key">TikTok tidak mau memberi saya stream key. Lalu bagaimana?</string>
+    <string name="faq_a_live_tiktok_key">TikTok yang menentukan akun mana yang mendapatkannya: Anda harus berusia 18 tahun ke atas dan biasanya punya minimal 1.000 pengikut, dan itu pun tidak dijamin. Setelah akun Anda mendapatkannya, key ada di LIVE Center TikTok di komputer, setelah Anda mengatur judul dan kategori. TikTok biasanya memberi key baru untuk setiap siaran, jadi aplikasi meminta Anda menempel key baru setiap kali live; Instagram, Bilibili, dan Douyu juga begitu. Instagram juga butuh 1.000 pengikut di akun publik, dan Bilibili 5.000 pengikut dengan verifikasi nama asli.</string>
+
+    <string name="faq_q_live_mic_voice">Apakah penonton bisa mendengar mikrofon saya dan rekan tim saya?</string>
+    <string name="faq_a_live_mic_voice">Mikrofon Anda baru masuk ke siaran saat Anda menyalakannya, lewat Mik di bagian atas panel live atau Mikrofon di siaran di tab Audio; awalnya mati. Itu terpisah dari obrolan suara dengan konsol, yaitu tombol MIC di gamepad layar, jadi Anda bisa bicara ke penonton, ke rekan tim, ke keduanya, atau tidak ke siapa pun. Rekan tim hanya masuk ke siaran jika konsol mencampur suara mereka ke suara game yang dikirim ke ponsel ini: apa pun yang Anda dengar dari ponsel saat streaming biasa, itulah yang didengar penonton.</string>
+
+    <string name="faq_q_live_viewers_see">Apakah penonton akan melihat notifikasi atau tombol di layar saya?</string>
+    <string name="faq_a_live_viewers_see">Tidak. Siaran dibangun dari gambar dan suara game yang dikirim konsol, ditambah kamera, kartu adegan, dan tanda kecil di sudut jika aktif. Gamepad layar, panel cepat, panel live beserta lencananya, notifikasi, dan apa pun lainnya di ponsel tidak pernah ikut masuk. Untuk menutupi game sebentar, misalnya saat mengetik kata sandi di konsol, ketuk Tutupi di bagian atas panel live: gambar dan suara game diganti kartu sampai Anda mengetuknya lagi.</string>
+
+    <string name="faq_q_live_camera">Bagaimana cara menambahkan kamera saya?</string>
+    <string name="faq_a_live_camera">Buka panel live, lalu di tab Adegan, nyalakan Tampilkan kamera saya di bagian Kamera. Pilih tata letak yang punya ruang untuk kamera, seperti Kamera di sudut atau Bilah samping; Layar penuh tidak punya ruang itu. Seret kotaknya untuk memindahkan kamera dan kotak akan menempel ke sudut terdekat, dan tab yang sama punya kamera depan atau belakang, cermin, bentuk, bingkai, dan ukuran. Aplikasi meminta akses kamera saat pertama kali, dan semua yang lain tetap berfungsi jika Anda menolaknya.</string>
+
+    <string name="faq_q_live_vertical">Bagaimana cara live dalam format vertikal?</string>
+    <string name="faq_a_live_vertical">Di langkah terakhir sebelum live, atur Bentuk ke Potret 9:16. Tata letak vertikal di tab Adegan adalah Di tengah, dengan game di tengah di atas latar yang diburamkan, Bertumpuk, dengan game di atas dan ruang untuk kamera di bawah, serta Penuh, dengan game dipotong agar memenuhi layar. Memilih platform yang ditonton tegak, seperti TikTok atau Instagram, otomatis beralih ke potret jika memungkinkan.</string>
+
+    <string name="faq_q_live_two_platforms">Bisakah saya live ke dua platform sekaligus?</string>
+    <string name="faq_a_live_two_platforms">Bisa. Siaran yang sama bisa dikirim ke dua platform, dan Anda juga bisa mengirim satu versi lagi dalam bentuk lain ke platform ketiga, misalnya lanskap ke Twitch dan YouTube ditambah vertikal ke TikTok. Atur di Live juga ke pada langkah terakhir sebelum live. Setiap siaran diunggah dari ponsel Anda, jadi masing-masing memakai bagian kecepatan unggahnya sendiri, dan bentuk kedua juga membuat ponsel bekerja lebih berat. Jika satu tujuan siaran gagal, yang lain tetap live. Untuk menjangkau lebih banyak platform, live sekali ke layanan multistream seperti Restream lalu hubungkan platform Anda di sana.</string>
+
+    <string name="faq_q_live_stutter">Siaran patah-patah atau terus terputus.</string>
+    <string name="faq_a_live_stutter">Penyebab yang paling umum adalah kecepatan unggah, karena siaran keluar lewat Wi-Fi yang sama dengan jalur masuk game. Saat unggahan tersendat, aplikasi menurunkan bitrate dulu lalu kecepatan frame, dan menaikkannya lagi setelah pulih; resolusi tidak diubah selama siaran. Jika koneksi terputus, aplikasi menyambung ulang sendiri dan rekaman tetap berjalan. Live dari Wi-Fi rumah, sebaiknya 5 GHz dan dekat router, pilih kualitas yang lebih rendah sebelum live, dan lihat tab Status di panel live untuk tahu apa yang terjadi. Data seluler dan bermain dari luar rumah tetap bisa, tetapi gambarnya jadi kurang bagus.</string>
+
+    <string name="faq_q_live_phone_hot">Ponsel jadi panas saat saya live.</string>
+    <string name="faq_a_live_phone_hot">Menerima game, menyusun siaran, dan mengenkodenya sekaligus adalah kerja berat bagi ponsel. Saat ponsel memanas, aplikasi menurunkan beban sendiri secara bertahap: pertama kecepatan frame, lalu kamera ke 15 fps, lalu kamera dimatikan, lalu siaran kedua jika ada, dan tab Status menjelaskan alasannya. Resolusi tetap sama selama siaran, jadi jika ponsel terus panas, mulai di 720p30 lain kali. Lepas casing ponsel dan letakkan di tempat terbuka; di Mode Live, Hemat daya layar gelap juga membantu.</string>
+
+    <string name="faq_q_live_screen_off">Bisakah saya mematikan layar atau berpindah aplikasi saat live?</string>
+    <string name="faq_a_live_screen_off">Tidak. Siaran berjalan di halaman streaming. Dengan Picture-in-picture aktif di Setelan, keluar dari aplikasi akan mengecilkan game ke jendela kecil dan siaran tetap berjalan. Jika halaman streaming tidak tampil di layar lebih dari sekitar 15 detik, misalnya tertutup aplikasi lain atau layar mati, siaran berhenti, dan keluar dari halaman streaming langsung mengakhirinya. Di Mode Live, Hemat daya layar gelap menghitamkan dan meredupkan layar sementara siaran tetap berjalan; ketuk di mana saja untuk membangunkannya.</string>
+
+    <string name="faq_q_live_console_drop">Apa yang terjadi jika konsol terputus saat saya live?</string>
+    <string name="faq_a_live_console_drop">Siaran tetap berjalan dan penonton melihat kartu Segera kembali. Saat koneksi ke konsol pulih, game kembali dengan sendirinya; setelah sekitar 3 menit tanpa koneksi, siaran berakhir. Ini hanya berlaku saat koneksi putus sendiri: mengakhiri sesi sendiri juga mengakhiri siaran. Anda juga bisa menampilkan kartu itu sendiri dengan BRB di bagian atas panel live.</string>
+
+    <string name="faq_q_live_blocked_card">Penonton melihat kartu yang bilang bagian ini tidak bisa ditampilkan di siaran.</string>
+    <string name="faq_a_live_blocked_card">Beberapa game dan layar konsol tidak mengizinkan tampilan jarak jauh, jadi konsol berhenti mengirim gambarnya. Alih-alih gambar hitam atau membeku, penonton melihat kartu itu, dan game kembali dengan sendirinya begitu konsol mengirimnya lagi. Tidak ada setelan yang bisa mengubah ini; semuanya tergantung game-nya.</string>
+
+    <string name="faq_q_live_recordings">Di mana rekaman saya disimpan?</string>
+    <string name="faq_a_live_recordings">Nyalakan Simpan juga video di ponsel ini di langkah terakhir sebelum live, atau pilih Rekam saja, tanpa live. Di Android 10 ke atas, video yang selesai masuk ke Movies/Relaypad, jadi muncul di galeri dan pengelola file Anda. Di versi yang lebih lama, video tetap ada di folder milik aplikasi, Android/data/com.relaypad.remoteplay.app/files/Movies, dan terhapus saat Anda meng-uninstal aplikasi. Ringkasan setelah siaran punya Buka dan Bagikan untuk videonya.</string>
+
+    <!-- 人人都有這一題。關浮水印不收費（live_watermark_paid 關著）時用這一版：任何人都能關，答案不提 Pro -->
+    <string name="faq_q_live_watermark">Bisakah saya memindahkan atau mematikan tanda di sudut siaran?</string>
+    <string name="faq_a_live_watermark">Bisa. Di tab Adegan pada panel live, bagian Watermark punya Tampilkan watermark dan pilihan sudut.</string>
+    <!-- 關浮水印收費時（live_watermark_paid 預設開）用這一版。早期用戶也看得到，所以不提試用。預設角落照 LiveSettings.watermarkCorner -->
+    <string name="faq_a_live_watermark_pro">Bisa dipindahkan, tetapi untuk mematikannya perlu Pro. Setiap siaran menampilkan tanda kecil Relaypad di sudut, mulai dari siaran pertama Anda. Pilih salah satu dari empat sudut di bagian Watermark pada tab Adegan di panel live; awalnya di kanan atas. Dengan Pro, matikan Tampilkan watermark di tempat yang sama.</string>
+
+    <!-- 只給新用戶（進階功能收費）。清單不在這裡重寫，指到購買區 faq_q_pro_contents 的題目原文，兩邊不會講得不一樣 -->
+    <string name="faq_q_live_pro_trial">Apa saja isi siaran uji coba Pro, dan apa yang terjadi setelahnya?</string>
+    <string name="faq_a_live_pro_trial">Beberapa siaran pertama Anda bisa memakai jendela kamera, vertikal 9:16, platform kedua, serta putar ulang instan. Panel live menunjukkan sisa siaran uji coba; siaran yang lebih pendek dari 5 menit tidak dihitung. Uji coba tidak termasuk mematikan watermark di sudut. Setelah itu Anda tetap bisa live gratis tanpa batas waktu, ke satu platform hingga 1080p60, termasuk rekaman; sisanya butuh Pro, yang tercantum di Apa yang ditambahkan Pro?. Kamera, tata letak, dan setelan Anda yang lain tetap disimpan, jadi begitu membeli Pro semuanya langsung kembali.</string>
+
+    <!-- 只給早期用戶（live_paid_since 有設、這支手機在那之前就裝了，FaqLiveOffer.earlyAccess）。
+         比的是首次安裝時間：換新手機或解除安裝重裝才算新安裝，清除資料不算 -->
+    <string name="faq_q_live_early_access">Apakah saya perlu Pro untuk kamera, vertikal, atau platform kedua?</string>
+    <string name="faq_a_live_early_access">Tidak. Relaypad sudah terpasang di ponsel ini sebelum fitur-fitur itu mulai membutuhkan Pro, jadi jendela kamera, vertikal 9:16, platform kedua, serta putar ulang instan gratis di sini, tanpa jatah uji coba yang perlu dihabiskan. Memasang di ponsel baru, atau meng-uninstal lalu memasang lagi, dihitung sebagai pemasangan baru.</string>
+
+    <string name="faq_q_live_console_broadcast">Bisakah saya memakai fitur siaran bawaan konsol pada saat yang sama?</string>
+    <string name="faq_a_live_console_broadcast">Biasanya tidak: konsol umumnya tidak menyiarkan selama sesi Remote Play berjalan, dan aplikasi ini tidak pernah menyentuh fitur itu. Anda juga tidak membutuhkannya, karena ponsel bisa live sendiri dan ke lebih banyak platform daripada yang disediakan konsol.</string>
+
+    <!-- ============================== D2. AI 副駕駛 ============================== -->
+    <string name="faq_q_copilot_cost">Apakah Asisten AI berbayar?</string>
+    <string name="faq_a_copilot_cost">Tidak dari kami. Fitur ini berjalan dengan API key milik Anda sendiri: kami tidak pernah menyentuhnya dan tidak menambahkan biaya apa pun, dan penyedia menagih Anda langsung sesuai pemakaian. Bagian Panduan game di Setelan, Asisten AI menampilkan perkiraan biaya per panduan untuk penyedia yang Anda pilih, dan Penggunaan mencatat perkiraan untuk bulan ini, termasuk berapa kali pencarian web dilakukan.</string>
+
+    <string name="faq_q_copilot_privacy">Layar saya dikirim ke mana?</string>
+    <string name="faq_a_copilot_privacy">Hanya saat Anda bertanya: topik panduan, nama game, dan jika Anda melampirkannya, satu frame stream yang diperkecil dikirim langsung ke penyedia yang Anda siapkan, yang menjalankan pencarian web. Tidak ada server kami di antaranya, dan kami tidak menyimpan log; panduan hanya disimpan di ponsel ini. Key Anda disimpan terenkripsi di ponsel ini, dan tanpa key tidak ada apa pun yang dikirim.</string>
+
+    <string name="faq_q_copilot_guide">Dari mana panduan game berasal?</string>
+    <string name="faq_a_copilot_guide">Saat Anda mencari panduan, model yang Anda siapkan mencari di web sendiri: Anthropic, Google, OpenAI, dan DeepSeek semuanya menjalankan pencarian di sisi mereka. Model membaca hasilnya lalu menulis panduan langkah demi langkah dalam bahasa Anda, dengan daftar sumber di bawahnya. Panduan hanya disimpan di ponsel ini, jadi membukanya lagi tidak dikenai biaya.</string>
+
+    <string name="faq_q_copilot_guide_nosearch">Kenapa panduan saya bertuliskan Tanpa pencarian web?</string>
+    <string name="faq_a_copilot_guide_nosearch">Hanya Anthropic, Google, DeepSeek, dan endpoint resmi OpenAI yang bisa mencari di web. Endpoint kompatibel OpenAI yang di-host sendiri atau milik pihak ketiga, seperti OpenRouter atau Ollama, menjawab dari pengetahuan model sendiri, yang mungkin sudah usang untuk game baru. Untuk panduan hasil pencarian web, pilih kartu Anthropic, Google, atau DeepSeek, atau masukkan endpoint resmi OpenAI di kartu Kompatibel OpenAI.</string>
+
+    <string name="faq_q_copilot_guide_cost">Berapa biaya satu panduan?</string>
+    <string name="faq_a_copilot_guide_cost">Anthropic dan OpenAI mengenakan sekitar satu sen dolar AS per pencarian web di luar biaya token, jadi satu panduan kira-kira 8 sampai 15 sen. Google memberi ribuan pencarian gratis per bulan. DeepSeek hanya menagih token, jauh di bawah satu sen. Kedalaman pencarian di Setelan membatasi jumlah pencarian, dan Penggunaan menampilkan perkiraan bulan ini.</string>
+
+    <string name="faq_q_copilot_get_key">Bagaimana cara mendapatkan API key?</string>
+    <string name="faq_a_copilot_get_key">Anthropic: buat di bagian API keys di Anthropic Console. Google: ketuk Get API key di Google AI Studio. DeepSeek: buat di bagian API keys di platform DeepSeek. Kompatibel OpenAI: pakai key dari dasbor penyedia Anda, seperti OpenAI atau OpenRouter; untuk Ollama di komputer Anda sendiri, masukkan alamatnya sebagai Base URL, isi key dengan apa saja, dan pilih model yang bisa membaca gambar. Kartu Anthropic, Google, dan DeepSeek di Setelan, Asisten AI punya tautan Dapatkan key.</string>
+
+    <string name="faq_q_copilot_wrong">Kenapa panduannya salah?</string>
+    <string name="faq_a_copilot_wrong">Sumbernya bisa sudah usang atau membahas versi maupun platform lain; panduan menyebutkan versinya jika sumbernya mencantumkan. Ajukan pertanyaan lanjutan dengan menyebut bab, nama bos, atau build Anda, dan panduan akan ditulis ulang untuk Anda. Jika nama game kosong atau salah, perbaiki di panel sebelum mencari, atau coba model lain di Setelan.</string>
+
+    <string name="faq_q_copilot_voice">Bagaimana cara mengubah perintah suara?</string>
+    <string name="faq_a_copilot_voice">Ada 8 perintah bawaan, seperti Buka peta, Jeda dan Tangkapan layar. Buka Setelan, Asisten AI, Perintah suara lalu ketuk salah satu untuk mengganti tombol yang ditekannya atau menambahkan frasa Anda sendiri; ucapan yang bukan perintah masuk ke panel panduan game, sebagai topik atau pertanyaan lanjutan. Di ponsel tanpa layanan pengenalan suara, atau tanpa izin mikrofon, ketik saja di panel.</string>
+
+    <string name="faq_q_copilot_region">Asisten AI tidak bisa menjangkau penyedia?</string>
+    <string name="faq_a_copilot_region">Permintaan AI tidak lewat Proxy koneksi PSN milik aplikasi; permintaan itu keluar lewat koneksi ponsel Anda sendiri. Jika Anthropic, Google, atau DeepSeek tidak bisa dijangkau dari tempat Anda, beralihlah ke penyedia lain atau ke Kompatibel OpenAI dan masukkan endpoint yang bisa Anda jangkau, atau Ollama di komputer Anda sendiri. Uji koneksi di halaman yang sama memberi tahu apakah sudah berfungsi.</string>
+
+    <string name="faq_q_copilot_off">Bagaimana cara mematikan Asisten AI?</string>
+    <string name="faq_a_copilot_off">Matikan Gunakan Asisten AI di Setelan, Asisten AI. Setelah itu, tekan lama pada stream kembali membuka panel cepat, dan tombol AI hilang dari bilah atas. Untuk ikut menghapus key Anda, ketuk Hapus di sebelahnya; salinan terenkripsinya langsung dihapus.</string>
+
+    <string name="faq_q_copilot_accessibility">Bisakah saya memakainya jika tidak bisa melihat layar dengan jelas?</string>
+    <string name="faq_a_copilot_accessibility">Bisa. Jelaskan layar di panel cepat, atau mengucapkan Bacakan layar ke tombol suara, menyebutkan hal terpenting lebih dulu lalu membacakan teks di layar. Panduan di panel bisa dipakai dengan TalkBack, dan setiap langkah bisa dicentang. Saat TalkBack aktif, deskripsi layar di bilah teks dibacakan oleh TalkBack; tanpa TalkBack, nyalakan Bacakan jawaban di Setelan.</string>
+
+    <!-- ============================== E. 付費與退款 ============================== -->
+    <string name="faq_q_controller_free">Apakah saya harus membayar untuk memakai ponsel sebagai kontroler?</string>
+    <string name="faq_a_controller_free">Tidak. Mode Gamepad gratis sepenuhnya, tanpa batas waktu dan tanpa iklan: gamepad layar, editor tata letak, kontroler fisik, pemetaan tombol, getaran, sensor gerak, touchpad, mikrofon, membangunkan dan mengistirahatkan konsol, serta sebanyak apa pun konsol dan akun yang Anda mau. Tidak ada apa pun di Mode Gamepad yang meminta pembelian.</string>
+
+    <string name="faq_q_pro_not_subscription">Apakah Pro berbentuk langganan?</string>
+    <string name="faq_a_pro_not_subscription">Saat ini Pro adalah pembelian sekali bayar yang terikat ke akun Google Anda. Anda membayar sekali untuk fitur Pro yang tersedia saat membeli, tanpa biaya per siaran, dan yang Anda bayar adalah harga yang tertera di jendela pembayaran Google Play. Jika dana pembelian dikembalikan, Pro dicabut saat aplikasi memeriksa ke Google Play berikutnya.</string>
+
+    <string name="faq_q_pro_contents">Apa yang ditambahkan Pro?</string>
+    <string name="faq_a_pro_contents">Pro menambahkan untuk live: jendela kamera beserta tata letak yang memberi ruang untuknya, tata letak vertikal 9:16, dua platform sekaligus plus satu versi lagi dalam bentuk lain ke platform ketiga, putar ulang instan 30 detik terakhir, dan mematikan watermark di sudut. Anda bisa mencoba semuanya di beberapa siaran pertama, kecuali mematikan watermark. Semua yang lain gratis: Mode Gamepad sepenuhnya, streaming hingga 1080p dan 60 fps dengan HEVC dan HDR, main dari luar jaringan rumah, Android TV, picture-in-picture, Dokter Koneksi, dan live ke satu platform hingga 1080p60 tanpa batas waktu, termasuk bitrate manual dan rekaman.</string>
+    <!-- 早期用戶（進階功能免費、只賣關浮水印）用這一版。不提試用 -->
+    <string name="faq_a_pro_contents_watermark">Di ponsel ini, Pro menambahkan satu hal: mematikan watermark di sudut siaran Anda. Semua fitur live, termasuk kamera, vertikal, dua platform, dan putar ulang instan, sudah gratis di sini, begitu juga Mode Gamepad, streaming hingga 1080p dan 60 fps, main dari luar jaringan rumah, dan Android TV.</string>
+
+    <string name="faq_q_pro_restore">Saya ganti ponsel dan Pro hilang.</string>
+    <string name="faq_a_pro_restore">Pembelian mengikuti akun Google, bukan ponselnya. Saat dibuka, aplikasi memeriksa ke Google Play dan membuka Pro secara otomatis, selama Google Play di ponsel ini memakai akun yang Anda pakai untuk membeli. Jika tidak, buka Setelan, Tingkatkan ke Pro lalu ketuk Pulihkan pembelian. Jika Google Play tidak bisa dijangkau, aplikasi akan langsung memberi tahu Anda; periksa koneksi dan pastikan Anda sudah masuk ke Google Play, lalu coba lagi.</string>
+
+    <string name="faq_q_purchase_pending_failed">Saya sudah bayar, tapi Pro belum terbuka.</string>
+    <string name="faq_a_purchase_pending_failed">Beberapa metode pembayaran, misalnya bayar tunai di toko, berstatus tertunda sampai pembayarannya selesai. Pro terbuka begitu Google Play mengonfirmasinya: langsung jika aplikasi sedang terbuka, atau saat Anda membukanya lagi. Jika pembelian gagal, periksa metode pembayaran di Google Play lalu coba lagi nanti.</string>
+    <string name="faq_q_legacy_paid_locked">Saya membeli aplikasi ini waktu masih berbayar, dan sekarang beberapa fiturnya terkunci.</string>
+    <string name="faq_a_legacy_paid_locked">Semua yang sudah Anda miliki tetap milik Anda. Ini biasanya terjadi setelah data aplikasi dihapus atau aplikasinya dipasang ulang di ponsel baru, yang membuat tanggal pemasangan yang dipakai aplikasi untuk mengenali Anda ikut direset. Kirim email ke kami beserta nomor pesanan dari struk Google Play untuk aplikasinya sendiri, dan kami akan mengirimkan kode promo yang membuka semuanya kembali.</string>
+
+    <string name="faq_q_refund">Bagaimana cara mendapatkan pengembalian dana?</string>
+    <string name="faq_a_refund">Dalam 48 jam setelah membeli, ajukan sendiri pengembalian dana dari riwayat pesanan di Google Play, dan itu jalur tercepat. Setelah itu, kirim email ke kami dalam 7 hari sejak tanggal pembelian dan kami kembalikan dananya tanpa banyak tanya. Sertakan nomor pesanan dari struk Google Play supaya kami bisa menemukan pembelian Anda.</string>
+    <string name="faq_q_paid_not_subscription">Apakah ini langganan?</string>
+    <string name="faq_a_paid_not_subscription">Bukan. Anda membeli aplikasinya sekali di Google Play dan hanya itu: tanpa langganan, tanpa pembelian dalam aplikasi, tanpa iklan, dan tidak ada fitur yang meminta pembayaran kedua di kemudian hari. Pembeliannya terikat ke akun Google Anda, bukan ke ponselnya.</string>
+    <string name="faq_q_paid_promo_forever">Saya memasangnya saat promo gratis. Apakah fiturnya akan dikunci nanti?</string>
+    <string name="faq_a_paid_promo_forever">Tidak. Memasang aplikasi saat promo dihitung sebagai membelinya dengan harga tersebut, jadi aplikasinya milik Anda selamanya beserta semua fiturnya. Setelah promonya berakhir pun tetap begitu, dan akun Google yang sama bisa memasangnya lagi di ponsel baru tanpa biaya.</string>
+    <string name="faq_q_paid_reinstall">Bagaimana cara memasangnya di ponsel baru?</string>
+    <string name="faq_a_paid_reinstall">Buka halaman aplikasi di toko dengan akun Google yang sama dengan akun pembelian Anda, dan tombolnya akan menampilkan Instal, bukan harga. Konsol tidak ikut berpindah, jadi sandingkan lagi setiap konsol di ponsel baru; kunci penyandingan tetap tinggal di ponsel tempat kunci itu dibuat.</string>
+    <string name="faq_q_paid_included">Apa saja yang termasuk?</string>
+    <string name="faq_a_paid_included">Semuanya, sejak pertama kali dibuka: streaming di 1080p dan 60 fps, bitrate manual, HEVC dan HDR, penajaman FSR dan overlay performa, main dari luar jaringan rumah, streaming di Android TV, picture-in-picture, serta game di TV dengan ponsel sebagai kontroler. Mode kontroler, Dokter Koneksi, widget pintasan konsol, dan konsol serta akun sebanyak yang Anda mau juga sudah ada semua.</string>
+    <string name="faq_q_paid_bought_before_sale">Saya membayar harga penuh tepat sebelum diskon dimulai.</string>
+    <string name="faq_a_paid_bought_before_sale">Hubungi kami. Dalam 48 jam setelah membeli, jalur tercepat adalah mengajukan sendiri pengembalian dana dari riwayat pesanan di Google Play lalu membeli lagi dengan harga diskon. Setelah itu, kirim email ke kami dengan nomor pesanan dari struk Google Play dan kami kembalikan selisihnya.</string>
+
+    <!-- ============================== F. 其他 ============================== -->
+    <string name="faq_q_widget">Bisakah saya membangunkan konsol dari layar utama ponsel?</string>
+    <string name="faq_a_widget">Bisa. Tambahkan widget Pintasan konsol dari daftar widget launcher Anda lalu pilih konsol. Bangunkan mengirim sinyal bangun tanpa membuka aplikasi. Sambungkan membuka Mode Gamepad jika terakhir kali widget menemukan konsol di jaringan Anda, dan membuka aplikasi jika tidak. Keduanya hanya berfungsi di jaringan yang sama, dan widget ini gratis.</string>
+
+    <string name="faq_q_android_tv">Apakah ada versi Android TV?</string>
+    <string name="faq_a_android_tv">Ada, aplikasi yang sama bisa dipasang di Android TV dan Google TV. Streaming di TV termasuk dalam Pro, dan pembelian di ponsel dengan akun Google yang sama juga membukanya di TV. TV membutuhkan kontroler Bluetooth atau USB untuk bermain; remote hanya untuk berpindah di menu. Saat streaming, tekan OK atau Menu di remote, atau tahan L1, R1, L3 dan R3 bersamaan di kontroler, untuk membuka panel cepat.</string>
+    <string name="faq_a_android_tv_paid">Ada, aplikasi yang sama bisa dipasang di Android TV dan Google TV. Buka toko di TV dengan akun Google yang sama dengan akun pembelian Anda, dan aplikasinya terpasang tanpa biaya tambahan. TV membutuhkan kontroler Bluetooth atau USB untuk bermain; remote hanya untuk berpindah di menu. Saat streaming, tekan OK atau Menu di remote, atau tahan L1, R1, L3 dan R3 bersamaan di kontroler, untuk membuka panel cepat.</string>
+    <string name="faq_a_android_tv_free">Ada, aplikasi yang sama bisa dipasang di Android TV dan Google TV, dan streaming di TV gratis. TV membutuhkan kontroler Bluetooth atau USB untuk bermain; remote hanya untuk berpindah di menu. Saat streaming, tekan OK atau Menu di remote, atau tahan L1, R1, L3 dan R3 bersamaan di kontroler, untuk membuka panel cepat.</string>
+
+    <string name="faq_q_tv_pairing">Bagaimana cara menyandingkan konsol di TV?</string>
+    <string name="faq_a_tv_pairing">Pilih Tambah konsol di layar beranda TV lalu pilih model konsol Anda. Pada langkah akun, buka aplikasi ini di ponsel, masuk ke Setelan, Akun, salin Account ID yang tampil di sana lalu ketik di TV; panjangnya 12 karakter dan biasanya diakhiri =. Setelah itu pilih konsolnya dan masukkan kode penyandingan dari konsol dengan keypad di layar TV. TV hanya bisa menyandingkan dengan kode.</string>
+
+    <string name="faq_q_version_mismatch">Muncul pesan bahwa sistem konsol sudah diperbarui dan saya harus menunggu.</string>
+    <string name="faq_a_version_mismatch">Pembaruan sistem konsol mengubah versi protokol Remote Play yang dipakainya, dan tidak ada yang bisa dilakukan dari sisi ponsel. Perbaikannya adalah pembaruan aplikasi, yang kami tangani sebagai hal mendesak. Jika sudah lewat beberapa hari, tulis kepada kami dan sertakan versi perangkat lunak sistem konsol Anda.</string>
+
+    <string name="faq_q_language">Bisakah saya mengganti bahasa aplikasi?</string>
+    <string name="faq_a_language">Aplikasi mengikuti bahasa ponsel Anda dan mendukung 19 bahasa. Di Android 13 dan yang lebih baru, Anda bisa memilih bahasa khusus untuk aplikasi ini di setelan sistem, pada Aplikasi, Relaypad, Bahasa. Di versi yang lebih lama, ubah bahasa ponsel.</string>
+
+    <string name="faq_q_privacy_data">Data apa yang dikumpulkan aplikasi ini?</string>
+    <string name="faq_a_privacy_data">Peristiwa penggunaan anonim, supaya kami bisa melihat layar mana yang bermasalah, dan setelan jarak jauh, yang menyalakan atau mematikan fitur. Peristiwa tidak pernah membawa Account ID, alamat IP atau nama konsol Anda, dan tidak ada server milik kami di antara Anda dan konsol Anda. Statistik penggunaan bisa dimatikan lewat Setelan, Privasi; setelan jarak jauh tetap diambil.</string>
+
+    <string name="faq_q_feedback">Bagaimana cara melaporkan masalah atau mengusulkan sesuatu?</string>
+    <string name="faq_a_feedback">Pakai Kirim masukan di Setelan, Tentang, tombol di bagian bawah halaman ini, atau Kirim email ke kami di Dokter Koneksi. Email sudah terisi model ponsel, versi sistem dan aplikasi, bahasa, ringkasan Dokter Koneksi terbaru dan status Pro Anda, yaitu hal-hal yang kami perlukan untuk mencocokkan laporan Anda dengan apa yang kami lihat. Cukup tuliskan apa yang Anda lakukan dan apa yang terjadi.</string>
+    <string name="faq_a_feedback_paid">Pakai Kirim masukan di Setelan, Tentang, tombol di bagian bawah halaman ini, atau Kirim email ke kami di Dokter Koneksi. Email sudah terisi model ponsel, versi sistem dan aplikasi, bahasa serta ringkasan Dokter Koneksi terbaru, yaitu hal-hal yang kami perlukan untuk mencocokkan laporan Anda dengan apa yang kami lihat. Cukup tuliskan apa yang Anda lakukan dan apa yang terjadi.</string>
+
+</resources>

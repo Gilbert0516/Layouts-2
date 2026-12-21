@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tv_pairing_step_progress">Étape %1$d sur %2$d</string>
+    <string name="tv_pairing_method_account_id_title">Saisir l\'Account ID</string>
+    <string name="tv_pairing_method_account_id_desc">Fonctionne avec toutes les consoles. Copiez-le depuis l\'application sur votre téléphone.</string>
+    <string name="tv_pairing_account_id_where">Sur votre téléphone, ouvrez Relaypad et allez dans Paramètres → Comptes pour voir votre Account ID, puis saisissez-le ici.</string>
+    <string name="tv_pairing_account_id_placeholder">12 caractères, se termine souvent par =</string>
+    <string name="tv_pairing_discover_empty_desc">Connectez ce téléviseur au même réseau que la console, et laissez la console allumée ou en mode repos. Vous pouvez aussi saisir son adresse ci-dessous.</string>
+    <string name="tv_pairing_discover_network_warning">Ce téléviseur n\'est pas sur un réseau local. Pour jouer en local, le téléviseur et la console doivent être sur le même réseau.</string>
+    <string name="tv_pairing_code_input_hint">Choisissez un champ, puis saisissez les chiffres avec le pavé numérique ou les touches numériques de la télécommande.</string>
+    <string name="tv_pairing_pad_delete">Effacer</string>
+    <string name="tv_pairing_pad_clear">Tout effacer</string>
+    <string name="tv_pairing_saving">Enregistrement de la console…</string>
+</resources>

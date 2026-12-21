@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tv_stream_pro_title">TV\'de akışın kilidini açın</string>
+    <string name="tv_stream_pro_body">Android TV\'de akış Pro\'ya dahildir. Pro\'yu telefonunuzda aynı Google hesabıyla zaten satın aldıysanız burada da açılır.</string>
+    <string name="tv_stream_pro_action">Pro\'yu aç</string>
+    <string name="tv_stream_back">Geri</string>
+    <string name="tv_stream_gamepad_title">Başlamak için oyun kumandası bağlayın</string>
+    <string name="tv_stream_gamepad_body">Bir oyun kumandasını Bluetooth ile bu TV\'ye eşleştirin ya da USB kablosuyla takın. Bağlandığında akış kendiliğinden başlar.</string>
+    <string name="tv_stream_gamepad_lost">Oyun kumandasının bağlantısı kesildi. Oynamaya devam etmek için yeniden bağlayın.</string>
+    <string name="tv_stream_back_again">Oturumu sonlandırmak için Geri tuşuna tekrar basın</string>
+    <string name="tv_stream_panel_hint">Hızlı paneli açmak için uzaktan kumandada OK tuşuna basın ya da L1 + R1 + L3 + R3 tuşlarını basılı tutun</string>
+    <string name="tv_stream_waking">Konsol uyandırılıyor (%1$d. deneme)</string>
+    <string name="tv_stream_waking_body">Konsol henüz yanıt vermiyor. Uyandırma sinyali gönderildi; yaklaşık 30 saniye boyunca denemeye devam edeceğiz.</string>
+    <string name="tv_stream_on">Açık</string>
+    <string name="tv_stream_off">Kapalı</string>
+</resources>

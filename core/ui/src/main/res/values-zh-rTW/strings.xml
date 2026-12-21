@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rp_expand">展開</string>
+    <string name="rp_collapse">收合</string>
+    <string name="rp_close">關閉</string>
+    <string name="rp_check_passed">通過</string>
+    <string name="rp_check_failed">未通過</string>
+    <string name="rp_step_of">第 %1$d 步，共 %2$d 步</string>
+</resources>

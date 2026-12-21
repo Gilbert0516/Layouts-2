@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Общие строки feature-hosts (аккаунты, поиск, сопряжение, пробуждение). -->
+
+    <!-- Три способа получить Account ID -->
+    <string name="hosts_account_existing">Сохранённые аккаунты</string>
+    <string name="hosts_account_in_use">Используется</string>
+    <string name="hosts_account_masked">%1$s••••••••</string>
+    <string name="hosts_account_paths">Получите свой Account ID</string>
+    <string name="hosts_account_recommended">Рекомендуем</string>
+    <string name="hosts_account_path_embedded_title">Войти в приложении</string>
+    <string name="hosts_account_path_embedded_desc">Вход по паролю на официальной странице, не выходя из приложения. Ключи доступа здесь не работают — для них выберите браузер.</string>
+    <string name="hosts_account_path_browser_title">Войти через браузер</string>
+    <string name="hosts_account_path_browser_desc">Откроется ваш браузер, поэтому ключи доступа и менеджеры паролей работают. Когда вы вернётесь, адрес подставится автоматически.</string>
+    <string name="hosts_account_path_online_id_title">Использовать Online ID</string>
+    <string name="hosts_account_path_online_id_desc">Без входа. Только локальное сопряжение; для удалённого подключения вход понадобится позже.</string>
+    <string name="hosts_account_login_notice">Страница входа принадлежит производителю консоли. У приложения нет сервера, и оно никогда не видит ваш пароль.</string>
+    <string name="hosts_account_try_other_path">Попробуйте другой способ ниже.</string>
+    <string name="hosts_account_reopen_login">Открыть страницу входа заново</string>
+    <string name="hosts_account_relogin_notice">Срок входа в этот аккаунт истёк. Войдите снова, чтобы продолжить им пользоваться.</string>
+    <string name="hosts_account_back_to_paths">Выбрать другой способ</string>
+    <string name="hosts_account_browser_steps">1. Нажмите кнопку ниже, чтобы открыть страницу входа.\n2. Войдите. Браузер после этого окажется на пустой странице — так и должно быть.\n3. Скопируйте весь адрес из адресной строки.\n4. Вернитесь сюда. Адрес подставится автоматически.</string>
+    <string name="hosts_account_redirect_label">Адрес выглядит так</string>
+    <string name="hosts_account_redirect_hint">Скопируйте его целиком, вместе с частью после code=. На той странице ничего не отображается, поэтому взять адрес можно только из адресной строки.</string>
+    <string name="hosts_account_paste_manual">Если он не подставился, вставьте его сюда</string>
+    <string name="hosts_account_open_browser">Открыть страницу входа</string>
+    <string name="hosts_account_paste_label">Адрес перенаправления</string>
+    <string name="hosts_account_paste_hint">https://…/redirect?code=…</string>
+    <string name="hosts_account_paste_from_clipboard">Вставить из буфера</string>
+    <string name="hosts_account_online_id_steps">Введите Online ID, показанный на консоли. Он проверяется через открытый сервис.</string>
+    <string name="hosts_account_online_id_label">Online ID</string>
+    <string name="hosts_account_lookup">Найти</string>
+    <string name="hosts_account_online_id_limit">Online ID подходит только для локального сопряжения с консолями 4-го поколения ниже 8.0.</string>
+    <string name="hosts_account_error_no_code">В этом адресе нет кода входа. Скопируйте адрес перенаправления целиком.</string>
+    <string name="hosts_account_error_login_page">Не удалось загрузить страницу входа.</string>
+    <string name="hosts_account_error_network">Нет сети. Проверьте подключение и попробуйте ещё раз.</string>
+    <string name="hosts_account_error_service">Сервис аккаунтов ответил не так, как ожидалось.</string>
+    <string name="hosts_account_error_expired">Этот код входа истёк. Откройте страницу входа снова, чтобы получить новый.</string>
+    <string name="hosts_account_error_not_found">Аккаунт с таким Online ID не найден.</string>
+    <string name="hosts_account_error_online_id_service">Поиск по Online ID сейчас не отвечает. Вместо этого войдите в PlayStation Network.</string>
+    <string name="hosts_account_error_account_id_format">Это недействительный Account ID. Он состоит из 12 символов и обычно заканчивается на =.</string>
+    <!-- Двухуровневый выбор способа -->
+    <string name="hosts_account_group_sign_in_title">Вход в PlayStation Network</string>
+    <string name="hosts_account_group_sign_in_desc">Даёт ваш Account ID и сохраняет вход, чтобы вы могли подключаться и вне домашней сети.</string>
+    <string name="hosts_account_group_local_title">Только локальная настройка</string>
+    <string name="hosts_account_group_local_desc">Без входа. Достаточно для сопряжения в своей сети; для подключения извне вход понадобится позже.</string>
+    <string name="hosts_account_advanced_show">Дополнительно</string>
+    <string name="hosts_account_advanced_hide">Скрыть дополнительное</string>
+    <string name="hosts_account_path_account_id_title">Ввести Account ID</string>
+    <string name="hosts_account_path_account_id_desc">Введите ID из 12 символов с устройства, где вход уже выполнен. Никуда не отправляется.</string>
+    <string name="hosts_account_account_id_steps">Откройте это приложение на устройстве, где вход уже выполнен, скопируйте Account ID из списка аккаунтов и введите его здесь.</string>
+    <string name="hosts_account_account_id_label">Account ID</string>
+    <string name="hosts_account_account_id_hint">12 символов, обычно заканчивается на =</string>
+    <string name="hosts_account_account_id_use">Использовать этот ID</string>
+    <!-- Account ID 欄打進 Online ID 或 email 時的即時提示（docs/38 B1） -->
+    <string name="hosts_account_account_id_looks_online_id">Похоже, это Online ID — ваше имя в PlayStation. Account ID — это другой код из 12 символов. Если у вас его нет, лучше войдите в аккаунт.</string>
+    <string name="hosts_account_account_id_looks_email">Похоже, это адрес электронной почты. Вместо этого войдите в PlayStation Network.</string>
+    <string name="hosts_account_account_id_sign_in_instead">Войти в аккаунт</string>
+    <!-- 帳號步選擇器底下的出口：回首頁並打開「沒有主機」面板（docs/38 B2） -->
+    <string name="hosts_account_no_account_exit">У меня нет аккаунта PlayStation или консоли</string>
+
+    <!-- Встроенная страница входа не загрузилась -->
+    <string name="hosts_account_web_error_http">Страница входа вернула ошибку (HTTP %1$d).</string>
+    <string name="hosts_account_web_error_ssl">Сертификату безопасности страницы входа это устройство не доверяет, поэтому она не была открыта.</string>
+    <string name="hosts_account_web_error_blank">Страница входа загрузилась, но осталась пустой. Некоторые сети и устройства блокируют её здесь.</string>
+    <string name="hosts_account_web_error_network">Не удалось открыть страницу входа. Проверьте подключение.</string>
+    <string name="hosts_account_web_error_renderer">Страница входа перестала отвечать, её пришлось перезагрузить.</string>
+    <string name="hosts_account_web_retry">Попробовать снова</string>
+    <string name="hosts_account_web_use_browser">Войти через браузер</string>
+    <string name="hosts_accounts_relogin">Войти снова</string>
+
+    <!-- Поиск, пробуждение, сопряжение -->
+    <string name="hosts_discovery_failed">Не удалось выполнить поиск. Проверьте, включён ли Wi‑Fi.</string>
+    <string name="hosts_wake_sent">Пробуждение отправлено. Дайте консоли несколько секунд.</string>
+    <string name="hosts_wake_failed">Не удалось отправить пакет пробуждения.</string>
+    <string name="hosts_pair_error_account">Перед сопряжением добавьте аккаунт.</string>
+    <string name="hosts_pair_error_failed">Сопряжение не удалось. Проверьте код сопряжения и попробуйте ещё раз.</string>
+</resources>

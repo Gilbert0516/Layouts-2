@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AI 副駕駛：串流頁入口、提問列、字幕條、錯誤文案（docs/23/06 §3.2、§3.3、§3.9）。 -->
+<resources>
+    <!-- HUD 入口（無障礙描述） -->
+    <string name="copilot_hud_voice">用語音問 AI</string>
+
+    <!-- 提問列 -->
+    <string name="copilot_prompt_listening">正在聽…</string>
+    <string name="copilot_prompt_mic">按住說話</string>
+    <string name="copilot_prompt_no_speech">沒聽到，再按住說一次</string>
+    <string name="copilot_prompt_mic_denied">沒有麥克風權限，改在攻略面板打字</string>
+    <string name="copilot_close">關閉</string>
+
+    <!-- 字幕條 -->
+    <string name="copilot_bar_thinking">想一下…</string>
+    <string name="copilot_bar_guess">推測</string>
+    <string name="copilot_bar_expand">展開完整回答</string>
+    <string name="copilot_bar_collapse">收起</string>
+    <string name="copilot_open_settings">去設定</string>
+
+    <!-- 快捷面板 -->
+    <string name="copilot_panel_title">AI 副駕駛</string>
+    <string name="copilot_panel_enabled">問畫面</string>
+    <string name="copilot_panel_enabled_subtitle">只在你提問時，才把畫面送到你設定的服務商</string>
+    <string name="copilot_panel_describe">口述畫面</string>
+
+    <!-- 錯誤：每一種 CopilotError 一條 -->
+    <string name="copilot_bar_error_no_key">先到設定填 API key</string>
+    <string name="copilot_bar_error_unauthorized">這把 key 不被接受，到設定檢查</string>
+    <string name="copilot_bar_error_rate_limited">問得太密了，等一下再問</string>
+    <string name="copilot_bar_error_timeout">服務商沒回應</string>
+    <string name="copilot_bar_error_network">連不到服務商，檢查一下網路</string>
+    <string name="copilot_bar_error_refused">我不回答這個</string>
+    <string name="copilot_bar_error_server">服務商那邊出了問題，晚點再試</string>
+    <string name="copilot_bar_error_malformed">回覆亂掉了，再問一次</string>
+    <string name="copilot_bar_error_unknown">出了點問題，再試一次</string>
+    <string name="copilot_bar_error_search_disabled">這把 key 所屬的組織關閉了網路搜尋。</string>
+
+    <!-- 攻略面板（docs/23/08 §2.2、§2.3） -->
+    <string name="copilot_hud_guide">攻略</string>
+    <string name="copilot_panel_guide">攻略面板</string>
+    <string name="copilot_guide_title">攻略</string>
+    <string name="copilot_guide_tab_current">目前</string>
+    <string name="copilot_guide_tab_recent">最近</string>
+    <string name="copilot_guide_game_hint">遊戲名（填了更準）</string>
+    <string name="copilot_guide_topic_hint">你卡在哪裡？</string>
+    <string name="copilot_guide_search">搜尋</string>
+    <string name="copilot_guide_cancel">取消</string>
+    <string name="copilot_guide_quick_boss">Boss 打法</string>
+    <string name="copilot_guide_quick_stuck">主線卡關</string>
+    <string name="copilot_guide_quick_collect">收集品</string>
+    <string name="copilot_guide_quick_build">配裝與加點</string>
+    <string name="copilot_guide_quick_start">新手開局</string>
+    <string name="copilot_guide_suggest_loading">正在看畫面判斷遊戲…</string>
+    <string name="copilot_guide_suggest_refresh">重新判斷</string>
+    <string name="copilot_guide_searching">搜尋中…</string>
+    <string name="copilot_guide_searching_query">搜尋：%1$s</string>
+    <plurals name="copilot_guide_searched_count">
+        <item quantity="other">已搜尋 %1$d 次</item>
+    </plurals>
+    <string name="copilot_guide_elapsed">%1$d 秒</string>
+    <string name="copilot_guide_plain_notice">未搜尋網路：內容來自模型知識，可能過時。</string>
+    <string name="copilot_guide_search_incomplete">部分搜尋未完成。</string>
+    <string name="copilot_guide_sources">來源</string>
+    <string name="copilot_guide_version">v%1$d</string>
+    <string name="copilot_guide_copy">複製</string>
+    <string name="copilot_guide_copied">已複製</string>
+    <string name="copilot_guide_followup_hint">追問或要求改寫…</string>
+    <string name="copilot_guide_attach_frame">附上目前畫面</string>
+    <string name="copilot_guide_send">送出</string>
+    <string name="copilot_guide_recent_empty">搜過的攻略會存在這裡。</string>
+    <string name="copilot_guide_delete">刪除</string>
+    <string name="copilot_guide_disclaimer">若與遊戲內提示不同，以遊戲內為準。</string>
+    <string name="copilot_guide_unknown_game">未知遊戲</string>
+    <string name="copilot_guide_section_summary">概要</string>
+    <string name="copilot_guide_section_prep">準備</string>
+    <string name="copilot_guide_section_steps">步驟</string>
+    <string name="copilot_guide_section_pitfalls">常見失敗</string>
+    <string name="copilot_guide_step_done">已完成</string>
+    <string name="copilot_guide_step_todo">待完成</string>
+</resources>

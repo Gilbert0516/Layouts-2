@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_feedback">ส่งความคิดเห็น</string>
+    <string name="settings_feedback_desc">มีคำถาม พบข้อผิดพลาด หรือมีไอเดีย ส่งอีเมลมาหาเราได้เลย</string>
+    <string name="feedback_subject">ความคิดเห็นเกี่ยวกับ Relaypad</string>
+    <string name="feedback_body_hint">รายละเอียดด้านล่างช่วยให้นักพัฒนาวิเคราะห์ปัญหาได้ กรุณาอย่าลบออก</string>
+    <string name="feedback_body_prompt">กรุณาอธิบายปัญหาหรือข้อเสนอแนะของคุณด้านล่างนี้:</string>
+    <string name="feedback_diagnostics_copied">คัดลอกข้อมูลวินิจฉัยแล้ว</string>
+    <string name="error_no_app_to_handle">ไม่มีแอปที่รองรับการทำงานนี้</string>
+</resources>

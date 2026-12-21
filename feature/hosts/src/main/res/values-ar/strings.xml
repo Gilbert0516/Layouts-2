@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- نصوص feature-hosts المشتركة (مسارات الحساب، الاكتشاف، الإقران، الإيقاظ). -->
+
+    <!-- الطرق الثلاث للحصول على Account ID -->
+    <string name="hosts_account_existing">الحسابات المحفوظة</string>
+    <string name="hosts_account_in_use">قيد الاستخدام</string>
+    <string name="hosts_account_masked">%1$s••••••••</string>
+    <string name="hosts_account_paths">احصل على Account ID</string>
+    <string name="hosts_account_recommended">موصى به</string>
+    <string name="hosts_account_path_embedded_title">سجّل الدخول داخل التطبيق</string>
+    <string name="hosts_account_path_embedded_desc">سجّل الدخول بكلمة مرورك في الصفحة الرسمية دون مغادرة التطبيق. مفاتيح المرور لا تعمل هنا، فاختر المتصفح إذا كنت تستخدمها.</string>
+    <string name="hosts_account_path_browser_title">سجّل الدخول عبر المتصفح</string>
+    <string name="hosts_account_path_browser_desc">يفتح متصفحك، فتعمل مفاتيح المرور ومديرو كلمات المرور. ويُلتقط العنوان تلقائيًا عند عودتك.</string>
+    <string name="hosts_account_path_online_id_title">استخدم Online ID</string>
+    <string name="hosts_account_path_online_id_desc">بلا تسجيل دخول. للإقران المحلي فقط؛ ويحتاج الاتصال عن بُعد إلى تسجيل دخول لاحقًا.</string>
+    <string name="hosts_account_login_notice">صفحة تسجيل الدخول تعود للشركة المصنّعة لجهاز الألعاب. هذا التطبيق ليس له خادم ولا يرى كلمة مرورك أبدًا.</string>
+    <string name="hosts_account_try_other_path">جرّب طريقة أخرى أدناه.</string>
+    <string name="hosts_account_reopen_login">افتح صفحة تسجيل الدخول مرة أخرى</string>
+    <string name="hosts_account_relogin_notice">انتهت صلاحية تسجيل الدخول لهذا الحساب. سجّل الدخول مرة أخرى لمتابعة استخدامه.</string>
+    <string name="hosts_account_back_to_paths">اختر طريقة أخرى</string>
+    <string name="hosts_account_browser_steps">1. اضغط الزر أدناه لفتح صفحة تسجيل الدخول.\n2. سجّل الدخول. سينتهي بك المتصفح عند صفحة فارغة، وهذا أمر طبيعي.\n3. انسخ العنوان كاملًا من شريط العنوان.\n4. عُد إلى هنا، وسيُلتقط العنوان تلقائيًا.</string>
+    <string name="hosts_account_redirect_label">شكل العنوان هكذا</string>
+    <string name="hosts_account_redirect_hint">انسخه كاملًا بما في ذلك الجزء الذي يلي code=. لا تعرض تلك الصفحة أي محتوى، لذا فإن شريط العنوان هو المكان الوحيد للحصول عليه.</string>
+    <string name="hosts_account_paste_manual">إذا لم يُلتقط تلقائيًا، الصقه هنا</string>
+    <string name="hosts_account_open_browser">فتح صفحة تسجيل الدخول</string>
+    <string name="hosts_account_paste_label">عنوان إعادة التوجيه</string>
+    <string name="hosts_account_paste_hint">https://…/redirect?code=…</string>
+    <string name="hosts_account_paste_from_clipboard">لصق من الحافظة</string>
+    <string name="hosts_account_online_id_steps">أدخل Online ID الظاهر على جهاز الألعاب. يتم الاستعلام عنه عبر خدمة عامة.</string>
+    <string name="hosts_account_online_id_label">Online ID</string>
+    <string name="hosts_account_lookup">استعلام</string>
+    <string name="hosts_account_online_id_limit">يصلح Online ID للإقران المحلي فقط على أجهزة الجيل الرابع الأقدم من 8.0.</string>
+    <string name="hosts_account_error_no_code">هذا العنوان لا يحتوي على رمز تسجيل دخول. انسخ عنوان إعادة التوجيه كاملًا.</string>
+    <string name="hosts_account_error_login_page">تعذّر تحميل صفحة تسجيل الدخول.</string>
+    <string name="hosts_account_error_network">لا توجد شبكة. تحقق من اتصالك وحاول مرة أخرى.</string>
+    <string name="hosts_account_error_service">لم تستجب خدمة الحسابات بالشكل المتوقع.</string>
+    <string name="hosts_account_error_expired">انتهت صلاحية رمز تسجيل الدخول هذا. افتح صفحة تسجيل الدخول من جديد للحصول على رمز جديد.</string>
+    <string name="hosts_account_error_not_found">لم يُعثر على أي حساب بمعرّف Online ID هذا.</string>
+    <string name="hosts_account_error_online_id_service">خدمة البحث عن Online ID لا تستجيب حاليًا. سجّل الدخول إلى PlayStation Network بدلًا من ذلك.</string>
+    <string name="hosts_account_error_account_id_format">هذا ليس Account ID صالحًا. يتكوّن من 12 حرفًا وينتهي عادةً بـ =.</string>
+
+    <!-- محدِّد المسار بمستويين -->
+    <string name="hosts_account_group_sign_in_title">تسجيل الدخول إلى PlayStation Network</string>
+    <string name="hosts_account_group_sign_in_desc">يجلب Account ID الخاص بك ويبقيك مسجّل الدخول، لتتمكن أيضًا من الاتصال من خارج شبكتك المنزلية.</string>
+    <string name="hosts_account_group_local_title">إعداد محلي فقط</string>
+    <string name="hosts_account_group_local_desc">بلا تسجيل دخول. يكفي للإقران على شبكتك الخاصة؛ أما الاتصال من الخارج فيحتاج إلى تسجيل دخول لاحقًا.</string>
+    <string name="hosts_account_advanced_show">خيارات متقدمة</string>
+    <string name="hosts_account_advanced_hide">إخفاء الخيارات المتقدمة</string>
+    <string name="hosts_account_path_account_id_title">أدخل Account ID</string>
+    <string name="hosts_account_path_account_id_desc">اكتب المعرّف المكوّن من 12 حرفًا من جهاز سبق أن سجّلت الدخول عليه. لا يُرسَل أي شيء إلى أي مكان.</string>
+    <string name="hosts_account_account_id_steps">افتح هذا التطبيق على جهاز سبق أن سجّلت الدخول عليه، وانسخ Account ID من قائمة الحسابات فيه، ثم اكتبه هنا.</string>
+    <string name="hosts_account_account_id_label">Account ID</string>
+    <string name="hosts_account_account_id_hint">12 حرفًا، وينتهي عادةً بـ =</string>
+    <string name="hosts_account_account_id_use">استخدم هذا المعرّف</string>
+    <!-- Account ID 欄打進 Online ID 或 email 時的即時提示（docs/38 B1） -->
+    <string name="hosts_account_account_id_looks_online_id">يبدو أن هذا Online ID، أي اسمك على PlayStation. أما Account ID فهو رمز مختلف من 12 حرفًا. إن لم يكن لديك، فسجّل الدخول بدلًا من ذلك.</string>
+    <string name="hosts_account_account_id_looks_email">يبدو أن هذا عنوان بريد إلكتروني. سجّل الدخول إلى PlayStation Network بدلًا من ذلك.</string>
+    <string name="hosts_account_account_id_sign_in_instead">سجّل الدخول بدلًا من ذلك</string>
+    <!-- 帳號步選擇器底下的出口：回首頁並打開「沒有主機」面板（docs/38 B2） -->
+    <string name="hosts_account_no_account_exit">ليس لديّ حساب PlayStation ولا جهاز ألعاب</string>
+
+    <!-- رسائل تعذّر تحميل صفحة تسجيل الدخول المضمّنة -->
+    <string name="hosts_account_web_error_http">أعادت صفحة تسجيل الدخول خطأ (HTTP %1$d).</string>
+    <string name="hosts_account_web_error_ssl">شهادة أمان صفحة تسجيل الدخول غير موثوقة على هذا الجهاز، لذا لم تُفتح.</string>
+    <string name="hosts_account_web_error_blank">حُمِّلت صفحة تسجيل الدخول لكنها بقيت فارغة. بعض الشبكات والأجهزة تحجبها هنا.</string>
+    <string name="hosts_account_web_error_network">تعذّر الوصول إلى صفحة تسجيل الدخول. تحقق من اتصالك.</string>
+    <string name="hosts_account_web_error_renderer">توقفت صفحة تسجيل الدخول عن الاستجابة، فأُعيد تحميلها.</string>
+    <string name="hosts_account_web_retry">حاول مرة أخرى</string>
+    <string name="hosts_account_web_use_browser">استخدم المتصفح بدلًا من ذلك</string>
+    <!-- مدخل «تسجيل الدخول مرة أخرى» في صفحة الحسابات -->
+    <string name="hosts_accounts_relogin">سجّل الدخول مرة أخرى</string>
+
+    <!-- الاكتشاف والإيقاظ والإقران -->
+    <string name="hosts_discovery_failed">فشل البحث. تأكد من تشغيل Wi-Fi.</string>
+    <string name="hosts_wake_sent">تم إرسال أمر الإيقاظ. امنح جهاز الألعاب بضع ثوانٍ.</string>
+    <string name="hosts_wake_failed">تعذّر إرسال حزمة الإيقاظ.</string>
+    <string name="hosts_pair_error_account">أضف حسابًا قبل الإقران.</string>
+    <string name="hosts_pair_error_failed">فشل الإقران. تحقق من رمز الإقران وحاول مرة أخرى.</string>
+</resources>

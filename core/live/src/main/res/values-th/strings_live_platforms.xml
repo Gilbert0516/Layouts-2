@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        平台目錄的資格門檻與「去哪裡拿金鑰」的教程步驟（docs/28 §4.6、§6.3）。
+        key 名稱必須和 assets/live_platforms.json 的 requirementKey／guideStepKeys 一致（PlatformCatalogResourcesTest 會檢查）。
+        寫給沒用過推流軟體的人看：講在哪個選單拿到伺服器位址與串流金鑰。各平台改版快，選單名稱寫穩定的說法；
+        中日韓平台的介面只有當地語言，括號裡留原文選單名，翻譯時保留括號內原文不要譯。
+        2026-11-16 核實。
+    -->
+
+    <!-- Twitch -->
+    <string name="live_platform_req_twitch">Twitch จะแสดงสตรีมคีย์ก็ต่อเมื่อคุณเปิดการยืนยันตัวตนแบบสองขั้นตอนแล้ว</string>
+    <string name="live_platform_guide_twitch_1">เปิด twitch.tv ในเบราว์เซอร์แล้วเข้าสู่ระบบ แอป Twitch ไม่แสดงคีย์ ถ้าใช้โทรศัพท์ให้สลับเบราว์เซอร์เป็นเว็บไซต์เวอร์ชันเดสก์ท็อป</string>
+    <string name="live_platform_guide_twitch_2">แตะรูปโปรไฟล์ แล้วแตะ Creator Dashboard</string>
+    <string name="live_platform_guide_twitch_3">ในเมนูด้านข้าง เปิด Settings แล้วเลือก Stream</string>
+    <string name="live_platform_guide_twitch_4">คัดลอก Primary Stream key แล้ววางที่นี่ เซิร์ฟเวอร์กรอกไว้ให้แล้ว</string>
+    <string name="live_platform_guide_twitch_5">อย่าแชร์คีย์กับใคร ถ้าคีย์หลุด ให้กด Reset ในหน้าเดียวกันแล้ววางคีย์ใหม่</string>
+
+    <!-- YouTube -->
+    <string name="live_platform_req_youtube">ช่องของคุณต้องยืนยันด้วยหมายเลขโทรศัพท์ และการเปิดใช้ไลฟ์สตรีมครั้งแรกอาจใช้เวลาถึง 24 ชั่วโมง</string>
+    <string name="live_platform_guide_youtube_1">เปิด studio.youtube.com ในเบราว์เซอร์แล้วเข้าสู่ระบบช่องของคุณ</string>
+    <string name="live_platform_guide_youtube_2">แตะ Create ที่ด้านบน แล้วแตะ Go live</string>
+    <string name="live_platform_guide_youtube_3">ถ้า YouTube ถามว่าจะไลฟ์แบบไหน ให้เลือกซอฟต์แวร์สตรีมมิง (Stream)</string>
+    <string name="live_platform_guide_youtube_4">คัดลอก Stream key แล้ววางที่นี่ เซิร์ฟเวอร์กรอกไว้ให้แล้ว</string>
+
+    <!-- Kick -->
+    <string name="live_platform_guide_kick_1">เปิด dashboard.kick.com/stream ในเบราว์เซอร์แล้วเข้าสู่ระบบ</string>
+    <string name="live_platform_guide_kick_2">เปิดเมนู Channel แล้วเลือก Stream URL and Key</string>
+    <string name="live_platform_guide_kick_3">คัดลอก Stream Key แล้ววางที่นี่ เซิร์ฟเวอร์กรอกไว้ให้แล้ว ถ้า Kick แสดง Stream URL อื่น ให้วางอันนั้นด้วย</string>
+    <string name="live_platform_guide_kick_4">ตั้งชื่อไลฟ์และหมวดหมู่บน Kick ก่อนเริ่มไลฟ์ ไม่อย่างนั้นสตรีมอาจไม่เริ่ม</string>
+
+    <!-- TikTok -->
+    <string name="live_platform_req_tiktok">TikTok ให้สตรีมคีย์กับบางบัญชีเท่านั้น คุณต้องอายุ 18 ปีขึ้นไป และปกติต้องมีผู้ติดตามอย่างน้อย 1,000 คน แต่ถึงอย่างนั้นก็ไม่รับประกัน</string>
+    <string name="live_platform_guide_tiktok_1">บนคอมพิวเตอร์ เปิด livecenter.tiktok.com/producer แล้วเข้าสู่ระบบ</string>
+    <string name="live_platform_guide_tiktok_2">คลิก Go LIVE ใส่ชื่อไลฟ์ แล้วเลือกหมวดหมู่</string>
+    <string name="live_platform_guide_tiktok_3">บันทึก แล้ว Server URL กับ Stream Key จะแสดงในการตั้งค่าสตรีม</string>
+    <string name="live_platform_guide_tiktok_4">คัดลอกทั้งสองอย่างมาที่นี่ ปกติ TikTok จะให้คีย์ใหม่ทุกครั้งที่ไลฟ์ จึงควรตรวจสอบทุกครั้ง</string>
+
+    <!-- Facebook -->
+    <string name="live_platform_req_facebook">โปรไฟล์หรือเพจของคุณต้องมีอายุอย่างน้อย 60 วัน และมีผู้ติดตามอย่างน้อย 100 คน</string>
+    <string name="live_platform_guide_facebook_1">บนคอมพิวเตอร์ เปิด facebook.com/live/create แล้วเข้าสู่ระบบ</string>
+    <string name="live_platform_guide_facebook_2">เลือกซอฟต์แวร์สตรีมมิง (Streaming software) เป็นวิธีเริ่มไลฟ์</string>
+    <string name="live_platform_guide_facebook_3">ไม่บังคับ: ในการตั้งค่าขั้นสูง เปิดใช้ persistent stream key เพื่อจะได้ไม่ต้องใช้คีย์ใหม่ทุกครั้ง</string>
+    <string name="live_platform_guide_facebook_4">คัดลอก Stream key แล้ววางที่นี่ เซิร์ฟเวอร์กรอกไว้ให้แล้ว ถ้า Facebook แสดง Stream URL อื่น ให้วางอันนั้นด้วย</string>
+    <string name="live_platform_guide_facebook_5">เมื่อภาพตัวอย่างขึ้นบน Facebook แล้ว ให้กด Go live ที่นั่นด้วย</string>
+
+    <!-- Instagram -->
+    <string name="live_platform_req_instagram">บัญชีของคุณต้องเป็นสาธารณะ และมีผู้ติดตามอย่างน้อย 1,000 คน</string>
+    <string name="live_platform_guide_instagram_1">บนคอมพิวเตอร์ เข้าสู่ระบบที่ instagram.com สตรีมคีย์มีเฉพาะบนเว็บไซต์ ไม่มีในแอป</string>
+    <string name="live_platform_guide_instagram_2">คลิก Create (+) แล้วคลิก Live</string>
+    <string name="live_platform_guide_instagram_3">ใส่ชื่อไลฟ์และเลือกว่าใครดูได้ Practice จะทำให้ไลฟ์เป็นส่วนตัวระหว่างทดสอบ</string>
+    <string name="live_platform_guide_instagram_4">คัดลอก Stream URL และ Stream key มาที่นี่ คีย์จะเปลี่ยนทุกครั้ง</string>
+    <string name="live_platform_guide_instagram_5">เริ่มที่นี่ก่อน แล้วกด Go live บน Instagram เมื่อจะจบ ให้กด End live video บน Instagram ก่อนหยุดที่นี่</string>
+
+    <!-- X -->
+    <string name="live_platform_req_x">ถ้าจะสตรีมไป X จากแอปอื่น ต้องมี X Premium บัญชีที่ล็อกไว้ (ส่วนตัว) ไลฟ์ไม่ได้</string>
+    <string name="live_platform_guide_x_1">บนคอมพิวเตอร์ เปิด x.com/i/live-studio แล้วเข้าสู่ระบบ</string>
+    <string name="live_platform_guide_x_2">ไปที่ส่วนไลฟ์ แล้วสร้าง livestream source ใหม่ เลือก RTMP</string>
+    <string name="live_platform_guide_x_3">คัดลอก RTMP URL ไปใส่ช่องเซิร์ฟเวอร์ที่นี่ และ stream key ไปใส่ช่องคีย์</string>
+    <string name="live_platform_guide_x_4">เริ่มที่นี่ก่อน แล้วเริ่มไลฟ์จากหน้าเดียวกันบน X</string>
+
+    <!-- Rumble -->
+    <string name="live_platform_guide_rumble_1">เปิด rumble.com/live ในเบราว์เซอร์แล้วเข้าสู่ระบบ</string>
+    <string name="live_platform_guide_rumble_2">แตะไอคอนกล้องที่ด้านบน แล้วแตะ Go Live</string>
+    <string name="live_platform_guide_rumble_3">กรอกรายละเอียดสตรีมแล้วส่ง</string>
+    <string name="live_platform_guide_rumble_4">เปิด streamer configuration แล้วคัดลอก Stream URL และ Stream key มาที่นี่</string>
+    <string name="live_platform_guide_rumble_5">ถ้าไม่อยากได้คีย์ใหม่ทุกครั้ง ให้สร้าง static stream key ที่ rumble.com/account/static-stream-key แล้วใช้อันนั้นต่อไปเลย</string>
+
+    <!-- Telegram -->
+    <string name="live_platform_guide_telegram_1">เปิดช่องหรือกลุ่มของคุณใน Telegram คุณต้องเป็นเจ้าของหรือแอดมิน</string>
+    <string name="live_platform_guide_telegram_2">แตะชื่อช่องที่ด้านบน แล้วแตะ Live Stream ในกลุ่มจะเรียกว่า Video Chat</string>
+    <string name="live_platform_guide_telegram_3">เลือก Stream With… แล้วคัดลอก Server URL และ Stream Key มาที่นี่</string>
+    <string name="live_platform_guide_telegram_4">เริ่มที่นี่ก่อน แล้วแตะ Start Streaming ใน Telegram</string>
+
+    <!-- Bilibili -->
+    <string name="live_platform_req_bilibili">Bilibili อนุญาตให้ไลฟ์จากแอปอื่นได้เฉพาะบัญชีที่มีผู้ติดตามอย่างน้อย 5,000 คนและยืนยันตัวตนด้วยชื่อจริงแล้ว บัญชีที่สมัครนอกจีนแผ่นดินใหญ่ต้องยื่นขอสิทธิ์ไลฟ์กับ Bilibili ก่อน</string>
+    <string name="live_platform_guide_bilibili_1">บนคอมพิวเตอร์ เข้าสู่ระบบที่ link.bilibili.com เพื่อเปิด Live Center (直播中心)</string>
+    <string name="live_platform_guide_bilibili_2">ไปที่ My Live Room (我的直播间) แล้วไปที่ Live Settings (开播设置)</string>
+    <string name="live_platform_guide_bilibili_3">เลือกหมวดหมู่ (เกมคอนโซลอยู่ใน 单机游戏 › 主机游戏) แล้วกด Start Live (开始直播) Bilibili ห้ามไลฟ์บางเกม เช็กรายชื่อก่อนเริ่มไลฟ์ด้วย</string>
+    <string name="live_platform_guide_bilibili_4">เซิร์ฟเวอร์กรอกไว้ให้แล้ว คัดลอกสตรีมคีย์ (串流密钥) แล้ววางที่นี่ ถ้าที่อยู่เซิร์ฟเวอร์ (服务器地址) ที่แสดงไม่ตรงกัน ให้วางอันนั้นด้วย คีย์จะเปลี่ยนทุกครั้งที่เริ่ม</string>
+    <string name="live_platform_guide_bilibili_5">การหยุดที่นี่ไม่ได้ปิดห้องไลฟ์ของคุณ ต้องจบบน Bilibili ด้วย</string>
+
+    <!-- 虎牙 -->
+    <string name="live_platform_req_huya">คุณต้องผ่านการยืนยันสตรีมเมอร์ของ Huya ก่อน</string>
+    <string name="live_platform_guide_huya_1">เข้าสู่ระบบที่ i.huya.com ในเบราว์เซอร์</string>
+    <string name="live_platform_guide_huya_2">เปิด I\'m a streamer (我是主播) แล้วไปที่ Streamer Settings (主播设置)</string>
+    <string name="live_platform_guide_huya_3">เลือก remote push (远程推流) แล้วรับที่อยู่สำหรับพุชสตรีม</string>
+    <string name="live_platform_guide_huya_4">คัดลอกมาที่นี่ ถ้าได้ที่อยู่ยาวมาแค่อันเดียว ให้วางทั้งหมดลงในช่องเซิร์ฟเวอร์ แอปจะแยกให้เอง</string>
+    <string name="live_platform_guide_huya_5">ปิด VPN ก่อน ไม่อย่างนั้นอาจได้เซิร์ฟเวอร์ผิดภูมิภาค</string>
+
+    <!-- 斗鱼 -->
+    <string name="live_platform_req_douyu">คุณต้องยืนยันตัวตนด้วยชื่อจริงบน Douyu</string>
+    <string name="live_platform_guide_douyu_1">เข้าสู่ระบบที่ douyu.com แล้วเปิดหน้าไลฟ์ในศูนย์ครีเอเตอร์</string>
+    <string name="live_platform_guide_douyu_2">กด Start Live (开始直播)</string>
+    <string name="live_platform_guide_douyu_3">คัดลอกที่อยู่ RTMP และ stream code (直播码) มาที่นี่ ต้องเริ่มสตรีมภายในประมาณ 5 นาที ไม่อย่างนั้นรหัสจะหมดอายุและต้องขอใหม่</string>
+    <string name="live_platform_guide_douyu_4">ปิด VPN ก่อน ไม่อย่างนั้นอาจได้เซิร์ฟเวอร์ผิดภูมิภาค</string>
+
+    <!-- 视频号 -->
+    <string name="live_platform_req_wechat_channels">ต้องปลดล็อก streaming software (推流直播) ก่อน: บัญชีที่ยืนยันแล้ว มีผู้ติดตามอย่างน้อย 500 คน วิดีโอสาธารณะ 10 คลิป และเคยไลฟ์มาแล้ว 3 ครั้ง เกมที่ไม่มีใบอนุญาตจัดจำหน่ายในจีน (版号) ไลฟ์ไม่ได้</string>
+    <string name="live_platform_guide_wechat_channels_1">บนคอมพิวเตอร์ เปิด channels.weixin.qq.com แล้วเข้าสู่ระบบโดยสแกนคิวอาร์โค้ดด้วย WeChat</string>
+    <string name="live_platform_guide_wechat_channels_2">ในเมนูด้านข้าง เปิด Live (直播) แล้วเลือก Live management (直播管理)</string>
+    <string name="live_platform_guide_wechat_channels_3">กรอกหมวดหมู่ ภาพปก และชื่อไลฟ์ แล้วคลิก Create (创建)</string>
+    <string name="live_platform_guide_wechat_channels_4">คัดลอก push address (推流地址) และ push key (推流密钥) มาที่นี่ ที่อยู่นี้ใช้ได้ 2 ชั่วโมง และใช้ไม่ได้อีกเมื่อจบไลฟ์</string>
+    <string name="live_platform_guide_wechat_channels_5">เมื่อจะจบ ให้คลิก End live (结束直播) บนหน้าเว็บก่อน แล้วค่อยหยุดที่นี่</string>
+
+    <!-- ツイキャス -->
+    <string name="live_platform_guide_twitcasting_1">เข้าสู่ระบบที่ twitcasting.tv ในเบราว์เซอร์</string>
+    <string name="live_platform_guide_twitcasting_2">ไปที่ Broadcast (配信する) แล้วไปที่ Tool broadcast (ツール配信)</string>
+    <string name="live_platform_guide_twitcasting_3">เปิด tool settings (ツールとの連携設定) สลับไปที่แท็บ Server / Stream key (サーバー/ストリームキー) แล้วคัดลอก URL และสตรีมคีย์ (ストリームキー) มาที่นี่</string>
+    <string name="live_platform_guide_twitcasting_4">URL จะเปลี่ยนเมื่อคุณเปลี่ยนการตั้งค่าคุณภาพที่นั่น จึงต้องคัดลอกใหม่ทุกครั้งที่เปลี่ยน</string>
+
+    <!-- ニコニコ生放送 -->
+    <string name="live_platform_req_niconico">บัญชีส่วนใหญ่ไลฟ์ได้สูงสุด 720p ส่วน 1080p เปิดให้เฉพาะบางบัญชี</string>
+    <string name="live_platform_guide_niconico_1">เข้าสู่ระบบที่ live.nicovideo.jp แล้วสร้างรายการ (番組)</string>
+    <string name="live_platform_guide_niconico_2">Stream URL และสตรีมคีย์จะแสดงอยู่ใต้เครื่องเล่น</string>
+    <string name="live_platform_guide_niconico_3">คัดลอกทั้งสองอย่างมาที่นี่ ถ้าหลุดออกไป ให้ใช้ Reissue (再発行) เพื่อขอชุดใหม่</string>
+    <string name="live_platform_guide_niconico_4">เริ่มสตรีมที่นี่ เมื่อภาพขึ้นแล้ว ให้กลับไปที่เบราว์เซอร์แล้วกด Start program (番組開始)</string>
+
+    <!-- SOOP -->
+    <string name="live_platform_guide_soop_1">เข้าสู่ระบบที่ dashboard.sooplive.com ในเบราว์เซอร์</string>
+    <string name="live_platform_guide_soop_2">เปิด external device broadcast settings (외부장치 방송 설정) ส่วน encoder settings (인코더 설정) อยู่ด้านล่างของหน้า</string>
+    <string name="live_platform_guide_soop_3">คัดลอก stream name (스트림 이름) แล้ววางที่นี่ นี่คือสตรีมคีย์ของคุณ เซิร์ฟเวอร์กรอกไว้ให้แล้ว ถ้า server URL (서버 URL) ที่แสดงไม่ตรงกัน ให้วางอันนั้นด้วย</string>
+
+    <!-- CHZZK -->
+    <string name="live_platform_req_chzzk">คุณต้องมีบัญชี Naver และผู้เยาว์ไลฟ์บน CHZZK ไม่ได้</string>
+    <string name="live_platform_guide_chzzk_1">เข้าสู่ระบบที่ studio.chzzk.naver.com ด้วยบัญชี Naver</string>
+    <string name="live_platform_guide_chzzk_2">ในเมนูด้านข้าง เปิด Broadcast management (방송 관리) แล้วเลือก Settings (설정)</string>
+    <string name="live_platform_guide_chzzk_3">ใน stream settings (스트림 설정) แตะ Show stream key (스트림 키 보기) แล้วคัดลอกคีย์มาที่นี่ เซิร์ฟเวอร์กรอกไว้ให้แล้ว ถ้า CHZZK แสดงค่าอื่น ให้วางอันนั้นด้วย</string>
+    <string name="live_platform_guide_chzzk_4">หลังสตรีมเชื่อมต่อแล้ว ให้กด Start broadcast (방송 시작) ใน CHZZK Studio</string>
+
+    <!-- VK Video Live -->
+    <string name="live_platform_req_vk_live">คุณต้องมี VK ID ที่ยืนยันอีเมลแล้ว และตั้งค่าช่องไว้แล้ว</string>
+    <string name="live_platform_guide_vk_live_1">เข้าสู่ระบบที่ live.vkvideo.ru ด้วย VK ID</string>
+    <string name="live_platform_guide_vk_live_2">แตะรูปโปรไฟล์ แล้วแตะ Studio (Студия)</string>
+    <string name="live_platform_guide_vk_live_3">เปิด Keys and widgets (Ключи и виджеты)</string>
+    <string name="live_platform_guide_vk_live_4">คัดลอก URL เซิร์ฟเวอร์และสตรีมคีย์มาที่นี่</string>
+
+    <!-- Restream -->
+    <string name="live_platform_guide_restream_1">เข้าสู่ระบบที่ app.restream.io แล้วเชื่อมต่อแพลตฟอร์มที่คุณอยากไลฟ์</string>
+    <string name="live_platform_guide_restream_2">เริ่มสตรีมใหม่แล้วเลือกสตรีมด้วยเอ็นโค้ดเดอร์ (RTMP)</string>
+    <string name="live_platform_guide_restream_3">คัดลอกสตรีมคีย์มาที่นี่ เซิร์ฟเวอร์กรอกไว้ให้แล้ว</string>
+    <string name="live_platform_guide_restream_4">Restream จะส่งต่อสตรีมของคุณไปทุกแพลตฟอร์มที่เชื่อมไว้ โทรศัพท์จึงอัปโหลดแค่ครั้งเดียว</string>
+
+    <!-- Castr -->
+    <string name="live_platform_req_castr">Castr มีช่วงทดลองใช้ฟรี หลังจากนั้นต้องใช้แพ็กเกจแบบเสียเงิน</string>
+    <string name="live_platform_guide_castr_1">เข้าสู่ระบบที่ castr.com แล้วเปิดแดชบอร์ด</string>
+    <string name="live_platform_guide_castr_2">เปิดสตรีมของคุณหรือสร้างใหม่ แล้วไปที่การตั้งค่าแหล่งสตรีม</string>
+    <string name="live_platform_guide_castr_3">คัดลอก URL เซิร์ฟเวอร์และสตรีมคีย์มาที่นี่</string>
+    <string name="live_platform_guide_castr_4">เพิ่มแพลตฟอร์มที่ต้องการใน Castr แล้ว Castr จะส่งต่อสตรีมไปให้ทั้งหมด</string>
+
+    <!-- 自訂 -->
+    <string name="live_platform_guide_custom_1">ในการตั้งค่าสตรีมของแพลตฟอร์ม หาที่อยู่เซิร์ฟเวอร์ (ขึ้นต้นด้วย rtmp:// หรือ rtmps://) และสตรีมคีย์ มักอยู่ในส่วนที่พูดถึงการสตรีมด้วย OBS</string>
+    <string name="live_platform_guide_custom_2">วางเซิร์ฟเวอร์และคีย์ ถ้ามีที่อยู่ยาวอันเดียวที่มีคีย์ต่อท้าย ให้วางทั้งหมด แอปจะแยกให้เอง</string>
+    <string name="live_platform_guide_custom_3">ถ้าแพลตฟอร์มมี rtmps:// ให้ใช้อันนั้น คีย์จะได้ไม่ถูกส่งเป็นข้อความธรรมดา</string>
+
+    <!--
+        推流錯誤翻成人話（docs/28 §4.6 錯誤頁），每種 PublishError 一條；鍵名對應見 PublishErrorAdvice。
+        動作按鈕的字也在這裡（live_error_action_*）。
+    -->
+    <string name="live_error_bad_url">ที่อยู่เซิร์ฟเวอร์นี้ดูไม่ถูกต้อง ต้องขึ้นต้นด้วย rtmp:// หรือ rtmps://</string>
+    <string name="live_error_dns">ไม่พบเซิร์ฟเวอร์นั้น ตรวจสอบที่อยู่และการเชื่อมต่ออินเทอร์เน็ต</string>
+    <string name="live_error_connect_timeout">เซิร์ฟเวอร์ไม่ตอบสนอง ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง</string>
+    <string name="live_error_tls">สร้างการเชื่อมต่อที่ปลอดภัยไม่ได้ ตรวจสอบที่อยู่เซิร์ฟเวอร์ และดูให้แน่ใจว่าวันที่และเวลาในโทรศัพท์ถูกต้อง</string>
+    <string name="live_error_handshake">เซิร์ฟเวอร์ปฏิเสธการเชื่อมต่อ ที่อยู่เซิร์ฟเวอร์น่าจะผิด</string>
+    <string name="live_error_rejected">แพลตฟอร์มไม่ยอมรับสตรีมคีย์ คีย์อาจผิดหรือหมดอายุ หรือบัญชีของคุณยังไลฟ์ไม่ได้</string>
+    <string name="live_error_network_lost">ขาดการเชื่อมต่อกับแพลตฟอร์ม</string>
+    <string name="live_error_closed_by_server">แพลตฟอร์มจบไลฟ์แล้ว อาจถูกหยุดจากฝั่งแพลตฟอร์ม หรือคีย์เดียวกันกำลังไลฟ์อยู่ที่อื่น</string>
+    <string name="live_error_missing_key">ไม่มีสตรีมคีย์ที่บันทึกไว้สำหรับปลายทางนี้ วางคีย์อีกครั้งเพื่อเริ่มไลฟ์</string>
+    <string name="live_error_unknown">เกิดข้อผิดพลาดระหว่างไลฟ์</string>
+
+    <string name="live_error_action_repaste_key">วางคีย์อีกครั้ง</string>
+    <string name="live_error_action_edit_server">แก้ไขที่อยู่เซิร์ฟเวอร์</string>
+    <string name="live_error_action_check_network">ตรวจสอบการเชื่อมต่อ</string>
+    <string name="live_error_action_see_requirements">ดูเงื่อนไข</string>
+    <string name="live_error_action_retry">ลองอีกครั้ง</string>
+</resources>

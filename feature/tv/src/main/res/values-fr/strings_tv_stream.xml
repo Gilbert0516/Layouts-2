@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tv_stream_pro_title">Débloquer le streaming sur TV</string>
+    <string name="tv_stream_pro_body">Le streaming sur Android TV fait partie de Pro. Si vous avez déjà acheté Pro sur votre téléphone avec le même compte Google, il se débloque ici aussi.</string>
+    <string name="tv_stream_pro_action">Débloquer Pro</string>
+    <string name="tv_stream_back">Retour</string>
+    <string name="tv_stream_gamepad_title">Connectez une manette pour commencer</string>
+    <string name="tv_stream_gamepad_body">Appairez une manette avec ce téléviseur en Bluetooth, ou branchez-la avec un câble USB. Le streaming démarre tout seul dès qu\'elle est connectée.</string>
+    <string name="tv_stream_gamepad_lost">Manette déconnectée. Reconnectez-la pour continuer à jouer.</string>
+    <string name="tv_stream_back_again">Appuyez de nouveau sur Retour pour terminer la session</string>
+    <string name="tv_stream_panel_hint">Appuyez sur OK sur la télécommande, ou maintenez L1 + R1 + L3 + R3, pour ouvrir le panneau rapide</string>
+    <string name="tv_stream_waking">Réveil de la console (essai %1$d)</string>
+    <string name="tv_stream_waking_body">La console ne répond pas encore. Un signal de réveil a été envoyé, et nous réessaierons pendant environ 30 secondes.</string>
+    <string name="tv_stream_on">Activé</string>
+    <string name="tv_stream_off">Désactivé</string>
+</resources>

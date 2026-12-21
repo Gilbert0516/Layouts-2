@@ -1,0 +1,539 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  直播助手的畫面字串（docs/28 §4）。英文定稿，19 語等功能做完一次補（docs/28 §15.2）。
+  功能名稱還沒拍板（docs/28 §14 #1）：名稱只寫在 live_feature_name 與 live_capture_mode_name，
+  其他句子需要名稱時用佔位符帶進來，改名只動這兩條。
+  key 前綴避開平台代理的 live_platform_* 與 live_error_*（core-live 的 strings_live_platforms.xml）。
+-->
+<resources>
+    <!-- 名稱（暫定，集中在這兩條） -->
+    <string name="live_feature_name">ライブ配信</string>
+    <string name="live_capture_mode_name">配信モード</string>
+
+    <!-- 通用動作 -->
+    <string name="live_action_go_live">配信を開始</string>
+    <string name="live_action_start_recording">録画を開始</string>
+    <string name="live_action_next">次へ</string>
+    <string name="live_action_back">戻る</string>
+    <string name="live_action_close">閉じる</string>
+    <string name="live_action_cancel">キャンセル</string>
+    <string name="live_action_change">変更</string>
+    <string name="live_action_save">保存</string>
+    <string name="live_action_delete">削除</string>
+    <string name="live_action_open">開く</string>
+    <string name="live_action_share">共有</string>
+    <string name="live_action_paste">貼り付け</string>
+    <string name="live_action_use_it">使う</string>
+    <string name="live_action_no_thanks">使わない</string>
+    <string name="live_action_see_pro">Pro を見る</string>
+    <string name="live_action_open_settings">設定を開く</string>
+    <string name="live_step_back_cd">前のステップ</string>
+    <string name="live_state_on">オン</string>
+    <string name="live_state_off">オフ</string>
+
+    <!-- 第 0 步：怎麼玩 -->
+    <string name="live_mode_title">どこでプレイしますか？</string>
+    <string name="live_mode_body">どちらを選んでも配信されます。プレイする場所をタップしてください。あとから切り替えられます。</string>
+    <string name="live_mode_phone_title">このスマートフォンで</string>
+    <string name="live_mode_phone_body">いつもどおりスマートフォンでプレイします。配信は並行して行われ、配信パネルは右からスライドして表示されます。</string>
+    <string name="live_mode_tv_title">テレビで</string>
+    <string name="live_mode_tv_body">このスマートフォンにつないだコントローラーで、テレビを見ながらプレイします。スマートフォンはそばに置いて配信だけを担当し、キャプチャーボードのように働きます。</string>
+
+    <!-- 第 1 步：選平台 -->
+    <string name="live_pick_title">どこで配信しますか？</string>
+    <string name="live_pick_saved">保存済み</string>
+    <string name="live_pick_group_one_click">人気</string>
+    <string name="live_pick_group_template">ほかのプラットフォーム</string>
+    <string name="live_pick_group_relay">マルチ配信サービス</string>
+    <string name="live_pick_group_custom">その他</string>
+    <string name="live_pick_requirement_tag">条件あり</string>
+    <!-- 一鍵登入的平台格子上的小標：不用貼金鑰 -->
+    <string name="live_pick_one_tap_tag">ログインだけ</string>
+    <string name="live_pick_requirement_cd">%1$s、アカウントの条件あり</string>
+    <string name="live_pick_record_only_title">配信せずに録画だけする</string>
+    <string name="live_pick_record_only_body">このスマートフォンに動画を保存します。</string>
+    <string name="live_pick_saved_edit">編集</string>
+    <string name="live_pick_loading">プラットフォームを読み込み中…</string>
+    <string name="live_pick_configured_tag">設定済み</string>
+    <string name="live_pick_missing_note">お使いのプラットフォームが見つかりませんか？抖音（Douyin）と快手（Kuaishou）は個人アカウントにストリームキーを発行しないため、他社製アプリからは配信できません。それ以外で RTMP サーバーとキーがもらえるプラットフォームなら、「カスタムサーバー」で配信できます。</string>
+    <!-- 目錄裡 custom 那一格的名稱（目錄的 name 是英文寫死的，這格要翻） -->
+    <string name="live_custom_platform_name">カスタムサーバー</string>
+
+    <!-- 第 2 步：位址與金鑰 -->
+    <string name="live_key_title">%1$s に接続</string>
+    <string name="live_key_requirement_label">配信前に知っておきたいこと</string>
+    <string name="live_key_guide_label">ストリームキーの確認方法</string>
+    <string name="live_key_guide_show">手順を表示</string>
+    <string name="live_key_guide_hide">手順を隠す</string>
+    <string name="live_key_open_page">%1$s のページを開く</string>
+    <string name="live_key_url_label">サーバー URL</string>
+    <string name="live_key_url_hint">rtmp://…</string>
+    <string name="live_key_url_fixed">入力済みです。プラットフォームから別の URL を指定された場合だけ変更してください。</string>
+    <string name="live_key_key_label">ストリームキー</string>
+    <string name="live_key_key_hint">ストリームキーを貼り付け</string>
+    <string name="live_key_key_saved_hint">保存済みです。変えない場合は空欄のままにしてください。</string>
+    <string name="live_key_show_cd">ストリームキーを表示</string>
+    <string name="live_key_hide_cd">ストリームキーを隠す</string>
+    <string name="live_key_clipboard_offer">クリップボードに配信用のアドレスかキーがあるようです。使いますか？</string>
+    <string name="live_key_paste_none">クリップボードに配信用のアドレスやキーは見つかりませんでした。</string>
+    <string name="live_key_private">キーは暗号化され、このスマートフォンにだけ保存されます。キーを知っている人は誰でもあなたのチャンネルで配信できるので、ほかの人には教えないでください。</string>
+    <string name="live_key_err_url_empty">サーバー URL を入力してください。</string>
+    <string name="live_key_err_url_not_rtmp">rtmp:// か rtmps:// で始まるアドレスを入力してください。</string>
+    <string name="live_key_err_url_needs_rtmps">%1$s は rtmps:// で始まるアドレスにしか対応していません。</string>
+    <string name="live_key_err_url_spaces">アドレスからスペースを取り除いてください。</string>
+    <string name="live_key_err_key">ストリームキーを貼り付けてください。スペースは含められません。</string>
+    <string name="live_key_save_failed">保存できませんでした。もう一度お試しください。</string>
+    <!-- 每場換金鑰的平台（TikTok、Instagram、B站、斗鱼） -->
+    <string name="live_key_fresh_note">%1$s では配信のたびに新しいストリームキーが発行されます。今回の配信のキーを貼り付けてください。</string>
+    <string name="live_key_add_another">別のアカウントとして追加</string>
+
+    <string name="live_key_note_label_account">アカウント</string>
+    <string name="live_key_note_label_access">キーの入手</string>
+    <string name="live_key_note_label_life">有効期間</string>
+    <string name="live_key_note_label_cap">画質の上限</string>
+    <string name="live_key_note_access_app">%1$s アプリで確認できます。</string>
+    <string name="live_key_note_access_browser">ブラウザでページを開いて確認してください。スマートフォンで表示が崩れる場合は、PC 版サイトに切り替えてください。</string>
+    <string name="live_key_note_access_computer">キーのページはパソコン向けです。パソコンでキーを確認してから、下の「QR を読み取る」で取り込んでください。</string>
+    <string name="live_key_note_access_computer_paste">キーのページはパソコン向けです。パソコンでキーを確認したら、このスマートフォンに送ってここに貼り付けてください。</string>
+    <string name="live_key_note_life_long">キーは変わりません。一度保存すれば、もう貼り付ける必要はありません。</string>
+    <string name="live_key_note_life_each">配信のたびに新しいキーが必要です。</string>
+    <string name="live_key_note_life_opt_in">初期設定では配信ごとに変わります。%1$s で固定キーをオンにすれば、毎回貼り付ける必要はありません。</string>
+    <string name="live_key_note_life_opt_in_saved">%1$s では、固定キーをオンにしないと配信のたびに新しいキーが発行されます。ここに保存したキーを使い続けられるよう、オンにしてください。</string>
+    <plurals name="live_key_note_life_window_minutes">
+        <item quantity="other">配信のたびに新しいキーが必要で、取得してから %1$d 分以内に配信を始める必要があります。</item>
+    </plurals>
+    <plurals name="live_key_note_life_window_hours">
+        <item quantity="other">配信のたびに新しいキーが必要で、取得してから %1$d 時間以内に配信を始める必要があります。</item>
+    </plurals>
+    <string name="live_key_note_cap">最大 %1$s、%2$d kbps</string>
+    <plurals name="live_key_go_live_within_minutes">
+        <item quantity="other">%1$d 分以内に配信を開始してください。過ぎるとこのキーは使えなくなります。</item>
+    </plurals>
+    <plurals name="live_key_go_live_within_hours">
+        <item quantity="other">%1$d 時間以内に配信を開始してください。過ぎるとこのキーは使えなくなります。</item>
+    </plurals>
+
+    <string name="live_key_scan">QR を読み取る</string>
+    <string name="live_key_computer_scan_note">パソコンで dapplebyte.com/key を開いてサーバーとキーを貼り付け、画面に出た QR をここの「QR を読み取る」で読み取ってください。キーは QR を作るためにパソコンのブラウザ内で使われるだけで、アップロードされることはありません。</string>
+    <string name="live_key_scan_unavailable">読み取りの準備がまだできていません。少し待ってからもう一度試すか、そのまま貼り付けてください。</string>
+    <string name="live_key_scan_unrecognized">この QR コードは配信用のアドレスやキーではありません。</string>
+
+    <!-- 第 3 步：開播前檢查 -->
+    <string name="live_check_title">配信の準備ができました</string>
+    <string name="live_check_title_record">録画の準備ができました</string>
+    <string name="live_check_running">回線を確認しています…</string>
+    <string name="live_check_destination">配信先：%1$s</string>
+    <string name="live_check_record_only">このスマートフォンに録画するだけ</string>
+    <string name="live_check_uplink">アップロード速度：約 %1$s Mbps</string>
+    <string name="live_check_uplink_unknown">アップロード速度を測定できませんでした。配信中に自動で調整します。</string>
+    <string name="live_check_quality_label">画質</string>
+    <string name="live_check_quality_recommended">お使いの回線へのおすすめ：%1$s</string>
+    <string name="live_check_quality_use_recommended">おすすめを使う</string>
+    <string name="live_check_orientation_label">向き</string>
+    <string name="live_check_landscape">横向き</string>
+    <string name="live_check_portrait">縦向き 9:16</string>
+    <string name="live_scene_settings_label">配信画面</string>
+    <string name="live_scene_settings_hint">レイアウト、カメラ、ウォーターマーク。配信中も「シーン」タブで変更できます。</string>
+    <string name="live_scene_settings_open">調整</string>
+    <string name="live_scene_settings_close">完了</string>
+    <string name="live_scene_orientation_hint">カメラの位置は横向きと縦向きで別々に保存されます。調整する方を選んでください。</string>
+    <string name="live_check_record_title">このスマートフォンにも動画を保存</string>
+    <string name="live_check_record_subtitle">Movies フォルダに保存されます。</string>
+    <string name="live_check_warnings_label">ご注意</string>
+    <string name="live_check_capture_on">「%1$s」がオンです。スマートフォンは配信の操作画面になるので、テレビでプレイしてください。</string>
+    <string name="live_check_probe_label">接続テスト</string>
+    <string name="live_check_probe_running">接続をテスト中…</string>
+    <string name="live_check_probe_reachable">サーバーに接続できます</string>
+    <string name="live_check_probe_reachable_note">キーは配信を始めるまで確認できません。</string>
+    <string name="live_check_probe_key_ok">サーバーに接続でき、キーも有効です</string>
+    <string name="live_check_probe_failed">サーバーに接続できませんでした。</string>
+    <string name="live_check_probe_fix">修正</string>
+    <string name="live_check_probe_retry">再テスト</string>
+    <string name="live_check_probe_named">%1$s：%2$s</string>
+    <string name="live_warn_not_charging">充電器をつないでください。配信中はバッテリーの減りが早くなります。</string>
+    <string name="live_warn_on_cellular">モバイルデータ通信を使っています。配信は大量のデータをアップロードするので、Wi-Fi のほうが安心です。</string>
+    <string name="live_warn_already_hot">スマートフォンがすでに温かくなっています。ケースを外すか、風通しのよい場所に置いてください。熱くなったら画質を下げます。</string>
+    <string name="live_warn_low_battery">バッテリー残量が少なくなっています。始める前に充電器をつないでください。</string>
+    <string name="live_warn_uplink_too_low">この画質にはアップロード速度が足りません。画質を下げるか、ルーターの近くに移動してください。</string>
+    <string name="live_warn_remote">インターネット経由でゲーム機に接続しています。自宅で接続するときより画質と遅延が悪くなります。</string>
+
+    <!-- 第 1 步：從第 3 步「再加一個平台」走進來時的標題 -->
+    <string name="live_pick_title_second">2 つ目のプラットフォームを追加</string>
+    <string name="live_pick_title_dual_vertical">縦向き版はどこに配信しますか？</string>
+    <string name="live_pick_title_dual_landscape">横向き版はどこに配信しますか？</string>
+    <!-- 一鍵目的地的帳號被登出了 -->
+    <string name="live_pick_saved_signin_needed">もう一度ログイン</string>
+
+    <!-- 第 2 步：一鍵登入（docs/28 §6.2）；%1$s 是平台名 -->
+    <string name="live_login_body">ストリームキーをコピーする必要はありません。一度ログインすれば、あとはこちらで設定します。</string>
+    <string name="live_login_with">%1$s でログイン</string>
+    <string name="live_login_continue_as">%1$s として続ける</string>
+    <string name="live_login_other_account">別のアカウントを使う</string>
+    <string name="live_login_use_key">ストリームキーで設定する</string>
+    <string name="live_login_use_login">%1$s でのログインに切り替える</string>
+    <string name="live_login_starting">%1$s を開いています…</string>
+    <string name="live_login_signing_in">ログインしています…</string>
+    <string name="live_login_code_title">%1$s で承認</string>
+    <!-- %2$s 是不含 https:// 的網址，例如 twitch.tv/activate -->
+    <string name="live_login_code_body">%1$s を開きました。このコードが表示されていることを確認してから、「許可（Authorize）」をタップしてください。別の端末で操作する場合は、%2$s にアクセスしてコードを入力してください。</string>
+    <!-- 讀給 TalkBack：碼一個字一個字念，%1$s 是用空格隔開的碼 -->
+    <string name="live_login_code_cd">ログインコード：%1$s</string>
+    <string name="live_login_copy_code">コードをコピー</string>
+    <string name="live_login_code_copied">コピーしました</string>
+    <string name="live_login_open_page">%1$s を開く</string>
+    <!-- %1$s 是剩餘時間，例如 9:52 -->
+    <string name="live_login_expires">コードの有効期限：あと %1$s</string>
+    <string name="live_login_browser_waiting">%1$s へのログインを済ませてから、ここに戻ってください。</string>
+    <string name="live_login_browser_reopen">ログイン画面をもう一度開く</string>
+    <string name="live_login_cancelled">ログインがキャンセルされたか、コードの有効期限が切れました。もう一度お試しください。</string>
+    <string name="live_login_failed">ログインできませんでした。インターネット接続を確認して、もう一度お試しください。</string>
+    <string name="live_login_unavailable">現在ログインを利用できません。ストリームキーで設定してください。</string>
+    <string name="live_login_not_eligible_title">このアカウントはまだ配信できません</string>
+    <string name="live_login_not_eligible_generic">%1$s では、このアカウントでの配信がまだ許可されていません。%1$s のアカウント設定を確認してから、もう一度ログインしてください。</string>
+    <string name="live_login_try_again">もう一度ログイン</string>
+    <string name="live_login_relogin_note">%1$s からログアウトされました。続けて配信するには、もう一度ログインしてください。</string>
+
+    <!-- 第 3 步：標題與分類（只對一鍵平台） -->
+    <string name="live_broadcast_section">タイトルとカテゴリー</string>
+    <string name="live_broadcast_loading">現在のタイトルを読み込み中…</string>
+    <string name="live_category_label">カテゴリー</string>
+    <string name="live_category_hint">ゲームを検索</string>
+    <!-- %1$s 是平台上現在的分類（遊戲名） -->
+    <string name="live_category_current">カテゴリー：%1$s</string>
+    <string name="live_category_undo">元に戻す</string>
+    <string name="live_category_searching">検索中…</string>
+    <string name="live_category_none">見つかりませんでした。短い名前で試してください。</string>
+    <string name="live_broadcast_update">更新</string>
+    <string name="live_broadcast_updated">更新しました</string>
+    <string name="live_broadcast_update_failed">更新できませんでした。少し待ってからもう一度お試しください。</string>
+    <string name="live_broadcast_failed">配信タイトルを更新できませんでした。配信は続いています。「ステータス」タブから変更してください。</string>
+    <!-- 開播鍵按下後、正在存金鑰與送標題 -->
+    <string name="live_check_going_live">準備しています…</string>
+
+    <!-- 第 3 步：同播與雙格式（Pro） -->
+    <string name="live_extra_section">同時配信先</string>
+    <string name="live_extra_locked">2 つ目のプラットフォームにも配信</string>
+    <string name="live_extra_hint">同じ映像を 2 つのプラットフォームに同時に配信します。</string>
+    <string name="live_extra_setup_new">ほかのプラットフォームを設定</string>
+    <!-- %1$s 是目的地名稱 -->
+    <string name="live_dual_vertical_to">縦向き版を %1$s にも配信</string>
+    <string name="live_dual_landscape_to">横向き版を %1$s にも配信</string>
+    <string name="live_dual_locked_vertical">縦向き版も配信</string>
+    <string name="live_dual_locked_landscape">横向き版も配信</string>
+    <string name="live_dual_setup_vertical">縦向き版の配信先を設定</string>
+    <string name="live_dual_setup_landscape">横向き版の配信先を設定</string>
+    <string name="live_dual_hint">2 つ目の映像もエンコードするため、スマートフォンの負荷が上がり、熱くなりやすくなります。</string>
+    <string name="live_kick_simulcast_note">Kick パートナーの方へ：ほかのプラットフォームで同時配信すると、Kick の収益分配が減る場合があります。先に Kick の規約を確認してください。</string>
+    <plurals name="live_warn_uplink_multi">
+        <item quantity="other">%1$d か所への同時配信には、アップロード速度が足りない可能性があります。プラットフォームを減らすか、画質を下げてください。</item>
+    </plurals>
+
+    <!-- 第 3 步：進階 -->
+    <string name="live_advanced_label">詳細設定</string>
+    <string name="live_advanced_show">表示</string>
+    <string name="live_bitrate_manual">ビットレートを手動で設定</string>
+    <string name="live_bitrate_label">ビットレート（kbps）</string>
+    <!-- %1$s 平台名、%2$d 上限 -->
+    <string name="live_bitrate_limit">%1$s の上限は %2$d kbps です。</string>
+    <string name="live_bitrate_limit_generic">上限は %1$d kbps です。</string>
+    <string name="live_bitrate_err">%1$d～%2$d の数値を入力してください。</string>
+
+    <!-- 首頁 -->
+    <string name="live_home_confirm_title">もう一度配信しますか？</string>
+    <string name="live_home_confirm_body">前回と同じ：%1$s</string>
+    <string name="live_home_title_label">配信タイトル</string>
+    <string name="live_home_title_hint">空欄なら現在のタイトルのまま</string>
+    <string name="live_list_separator">、</string>
+    <string name="live_home_fresh_key_label">%1$s のストリームキー</string>
+    <string name="live_home_fresh_key_note">これらのプラットフォームは配信ごとにキーが変わります。今回の配信のキーを貼り付けてから配信を開始してください。</string>
+    <string name="live_home_server_current">サーバー：%1$s</string>
+    <string name="live_home_server_changed">サーバーを %1$s に変更しました</string>
+    <string name="live_home_server_invalid">このサーバーアドレスはこのプラットフォームでは使えません。プラットフォームに表示されたアドレスを貼り付けてください。</string>
+    <string name="live_home_card_title">ゲーム機のプレイをライブ配信</string>
+    <string name="live_home_card_body">プレイ画面を Twitch、YouTube、Kick などに配信できます。PC もキャプチャーボードも不要です。</string>
+    <string name="live_home_card_last">前回の配信先：%1$s</string>
+    <string name="live_home_card_host">配信するゲーム機：%1$s</string>
+    <!-- 還沒有主機時從首頁進開播精靈，最後一步改成去設定主機（docs/38 B5） -->
+    <string name="live_setup_no_host_note">プラットフォームとストリームキーを保存しました。次に PS5 または PS4 を設定し、ホーム画面で「配信を開始」をタップしてください。</string>
+    <string name="live_setup_no_host_action">ゲーム機を設定</string>
+
+    <!-- 目的地管理 -->
+    <string name="live_dest_title">配信先</string>
+    <string name="live_dest_empty_title">配信先はまだありません</string>
+    <string name="live_dest_empty_body">下から追加するか、次に配信するときに設定してください。</string>
+    <string name="live_dest_add">配信先を追加</string>
+    <string name="live_dest_add_title">新しい配信先</string>
+    <string name="live_dest_key_saved">キー保存済み</string>
+    <string name="live_dest_key_missing">キーなし</string>
+    <string name="live_dest_rename">名前を変更</string>
+    <string name="live_dest_change_key">キーを変更</string>
+    <string name="live_dest_rename_title">名前を変更</string>
+    <string name="live_dest_name_label">名前</string>
+    <string name="live_dest_key_title">%1$s の新しいストリームキー</string>
+    <string name="live_dest_delete_title">%1$s を削除しますか？</string>
+    <string name="live_dest_delete_body">保存されたストリームキーもこのスマートフォンから削除されます。</string>
+    <string name="live_dest_subtitle">%1$s · %2$s</string>
+    <string name="live_dest_accounts_section">ログイン中のアカウント</string>
+    <string name="live_dest_section">配信先</string>
+    <!-- %1$s 是平台名 -->
+    <string name="live_dest_account_subtitle">%1$s アカウント</string>
+    <string name="live_dest_sign_out">ログアウト</string>
+    <string name="live_dest_sign_out_title">%1$s からログアウトしますか？</string>
+    <string name="live_dest_sign_out_body">保存された配信先もこのスマートフォンから削除されます。配信を始めるときに、いつでもログインし直せます。</string>
+    <string name="live_dest_signed_in">ログイン済み</string>
+    <string name="live_dest_signed_out">ログアウトしました。配信を始めるときにもう一度ログインしてください。</string>
+
+    <!-- 膠囊 -->
+    <string name="live_capsule_starting">開始中…</string>
+    <string name="live_capsule_cd">配信中、%1$s 経過。配信パネルを開く</string>
+    <string name="live_capsule_starting_cd">配信を開始しています。配信パネルを開く</string>
+    <string name="live_capsule_weak">不安定</string>
+    <string name="live_capsule_down">切断</string>
+    <plurals name="live_viewers_cd">
+        <item quantity="other">視聴者 %1$d 人</item>
+    </plurals>
+
+    <!-- 面板 -->
+    <string name="live_panel_close_cd">配信パネルを閉じる</string>
+    <plurals name="live_panel_trial">
+        <item quantity="other">Pro お試し：残り %1$d 回</item>
+    </plurals>
+    <string name="live_panel_starting_title">準備しています…</string>
+    <string name="live_panel_starting_body">ゲームの映像が届きしだい配信が始まります。</string>
+    <string name="live_panel_ending">配信を終了しています…</string>
+    <string name="live_quick_mic">マイク</string>
+    <string name="live_quick_camera">カメラ</string>
+    <string name="live_quick_privacy">隠す</string>
+    <string name="live_quick_brb">離席</string>
+    <string name="live_quick_end">終了</string>
+    <!-- 精彩回放：存最近 30 秒 -->
+    <string name="live_quick_clip">クリップ</string>
+    <string name="live_clip_saving">直前の 30 秒を保存しています…</string>
+    <string name="live_clip_saved">クリップを保存しました</string>
+    <string name="live_clip_saved_folder">クリップを Movies フォルダに保存しました。</string>
+    <string name="live_clip_failed">クリップを保存できませんでした。インスタントリプレイには、まず数秒分の配信が必要です。</string>
+    <string name="live_end_confirm_title">配信を終了しますか？</string>
+    <string name="live_end_confirm_body">視聴者には配信の終了が表示されます。</string>
+    <string name="live_end_confirm_body_recording">視聴者には配信の終了が表示されます。録画はそのまま残ります。</string>
+    <string name="live_end_confirm_action">配信を終了</string>
+    <string name="live_tab_status">ステータス</string>
+    <string name="live_tab_scene">シーン</string>
+    <string name="live_tab_audio">音声</string>
+    <string name="live_tab_chat">チャット</string>
+
+    <!-- 狀態分頁 -->
+    <string name="live_verdict_smooth">問題ありません。配信は安定しています。</string>
+    <string name="live_verdict_connecting">プラットフォームに接続しています…</string>
+    <string name="live_verdict_reconnecting">接続が切れました。再接続しています。録画は続いています。</string>
+    <string name="live_verdict_some_failed">1 つの配信先でエラーが起きました。もう一方は配信を続けています。</string>
+    <string name="live_verdict_only_recording">配信は止まりましたが、録画は続いています。</string>
+    <string name="live_verdict_host_away">ゲーム機との接続が切れました。再接続するあいだ、視聴者には「離席中」カードが表示されます。</string>
+    <string name="live_verdict_network_bitrate">アップロードが不安定なため、ビットレートを下げました。</string>
+    <string name="live_verdict_network_fps">アップロードがまだ不安定なため、フレームレートを半分にしました。</string>
+    <string name="live_verdict_thermal_fps">スマートフォンが熱くなったため、フレームレートを半分にしました。</string>
+    <string name="live_verdict_thermal_camera_slow">スマートフォンが熱くなったため、カメラを 15 fps にしました。</string>
+    <string name="live_verdict_thermal_camera_off">スマートフォンが熱くなったため、カメラをオフにしました。</string>
+    <string name="live_verdict_thermal_second_off">スマートフォンが熱くなったため、2 つ目のレイアウトを止めました。</string>
+    <string name="live_verdict_overheated">スマートフォンがかなり熱くなっています。早めに配信を終えるか、ケースから出してください。</string>
+    <string name="live_verdict_quality_lowered">配信を安定させるため、画質を下げました。</string>
+    <string name="live_verdict_encoder_behind">スマートフォンの処理が追いつかないため、負荷を下げました。</string>
+    <string name="live_status_not_live">まだ配信していません。ここでの変更は配信を始めるとすぐに反映されます。</string>
+    <string name="live_status_outputs">配信先</string>
+    <string name="live_status_recording">このスマートフォンに録画中</string>
+    <!-- 雙格式那一路；%1$s 是目的地名稱 -->
+    <string name="live_status_output_vertical">%1$s（縦向き）</string>
+    <string name="live_status_output_landscape">%1$s（横向き）</string>
+    <string name="live_settings_section">設定</string>
+    <string name="live_replay_toggle">インスタントリプレイ</string>
+    <string name="live_replay_subtitle">直前の 30 秒を保持し、クリップとして保存できます。</string>
+    <!-- 熄屏繼續直播（docs/28 L9）；%1$s 是 live_console_saver（省電黑屏）的名稱 -->
+    <string name="live_background_toggle">画面オフでも配信を続ける</string>
+    <string name="live_background_subtitle">画面をオフにすると、スマートフォンにつないだコントローラーは使えなくなります。節電しながらプレイを続けるなら、代わりに「%1$s」を使ってください。</string>
+    <string name="live_background_notify">通知を許可すると、画面オフのあいだも配信時間と「終了」ボタンが表示されます。</string>
+    <string name="live_background_allow">許可</string>
+    <string name="live_stat_bitrate">ビットレート</string>
+    <string name="live_stat_fps">フレームレート</string>
+    <string name="live_stat_dropped">ドロップ</string>
+    <string name="live_stat_queue">キュー</string>
+    <string name="live_stat_temp">温度</string>
+    <string name="live_stat_quality">画質</string>
+    <string name="live_thermal_normal">正常</string>
+    <string name="live_thermal_warm">やや高温</string>
+    <string name="live_thermal_hot">高温</string>
+    <string name="live_thermal_critical">非常に高温</string>
+    <string name="live_phase_idle">待機中</string>
+    <string name="live_phase_connecting">接続中</string>
+    <string name="live_phase_publishing">配信中</string>
+    <string name="live_phase_reconnecting">再接続中（%1$d）</string>
+    <string name="live_phase_failed">失敗</string>
+    <string name="live_phase_closed">停止</string>
+    <string name="live_err_bad_url">サーバーのアドレスが正しくありません。</string>
+    <string name="live_err_dns">サーバーが見つかりませんでした。インターネット接続を確認してください。</string>
+    <string name="live_err_timeout">サーバーから応答がありません。インターネット接続を確認してください。</string>
+    <string name="live_err_tls">暗号化接続に失敗しました。アドレスが rtmps:// で始まっているか確認してください。</string>
+    <string name="live_err_handshake">サーバーに接続を拒否されました。サーバーのアドレスを確認してください。</string>
+    <string name="live_err_rejected">プラットフォームがストリームキーを受け付けませんでした。キーが間違っているか期限切れか、アカウントがまだ配信できない状態です。</string>
+    <string name="live_err_network">接続が切れました。</string>
+    <string name="live_err_closed">プラットフォーム側で配信が終了されました。同じキーでほかの場所から配信しているか、アカウントに警告が出ている可能性があります。</string>
+    <string name="live_err_missing_key">この配信先にはストリームキーが保存されていません。もう一度貼り付けてください。</string>
+    <string name="live_err_unknown">問題が発生しました。再試行を続けます。</string>
+    <string name="live_fix_new_key">新しいキーを取得</string>
+    <string name="live_fix_check_url">アドレスを確認</string>
+    <string name="live_fix_wifi">Wi-Fi 設定</string>
+    <string name="live_fix_requirements">条件を見る</string>
+    <string name="live_fix_retry">再試行</string>
+    <string name="live_fix_dialog_title_server">%1$s のサーバーを修正</string>
+    <string name="live_fix_dialog_saving">保存中…</string>
+
+    <!-- 畫面分頁 -->
+    <string name="live_scene_section">シーン</string>
+    <string name="live_scene_live">配信中</string>
+    <string name="live_scene_starting">開始前</string>
+    <string name="live_scene_brb">離席中</string>
+    <string name="live_scene_ended">終了</string>
+    <string name="live_sketch_title">視聴者に見える画面（イメージ）</string>
+    <string name="live_sketch_game">ゲーム</string>
+    <string name="live_sketch_cd">配信画面でのゲーム、カメラ、ウォーターマークの配置イメージ</string>
+    <string name="live_layout_section">レイアウト</string>
+    <string name="live_layout_full">全画面</string>
+    <string name="live_layout_pip">カメラを隅に</string>
+    <string name="live_layout_side">サイドバー</string>
+    <string name="live_layout_stack">上下分割</string>
+    <string name="live_layout_center">中央</string>
+    <string name="live_layout_fullcrop">画面いっぱい</string>
+    <string name="live_camera_section">カメラ</string>
+    <string name="live_camera_toggle">カメラを表示</string>
+    <string name="live_camera_front">前面</string>
+    <string name="live_camera_back">背面</string>
+    <string name="live_camera_mirror">左右反転</string>
+    <string name="live_camera_shape">形</string>
+    <string name="live_shape_rect">四角</string>
+    <string name="live_shape_rounded">角丸</string>
+    <string name="live_shape_circle">円</string>
+    <string name="live_camera_border">枠線</string>
+    <string name="live_camera_position">位置</string>
+    <string name="live_camera_size">サイズ</string>
+    <string name="live_camera_drag_hint">枠をドラッグするとカメラが移動し、いちばん近い隅にぴったり合わせます。</string>
+    <string name="live_camera_pad_cd">配信画面上のカメラの位置</string>
+    <string name="live_camera_denied">カメラへのアクセスがオフになっています。配信に自分を映すには、システム設定で許可してください。</string>
+    <string name="live_corner_top_left">左上</string>
+    <string name="live_corner_top_right">右上</string>
+    <string name="live_corner_bottom_left">左下</string>
+    <string name="live_corner_bottom_right">右下</string>
+    <string name="live_watermark_section">ウォーターマーク</string>
+    <string name="live_watermark_toggle">ウォーターマークを表示</string>
+    <string name="live_watermark_free">ウォーターマークは Pro にするまで表示されます。いちばん邪魔にならない隅を選んでください。</string>
+    <string name="live_cards_section">シーンカード</string>
+    <string name="live_cards_starting">開始前の文字</string>
+    <string name="live_cards_brb">離席中の文字</string>
+    <string name="live_cards_ended">終了時の文字</string>
+    <string name="live_cards_hint">空欄のときは既定の文字を使います。</string>
+    <string name="live_privacy_section">プライバシー</string>
+    <string name="live_privacy_toggle">ゲーム画面を隠す</string>
+    <string name="live_chat_overlay_section">配信画面のチャット</string>
+    <string name="live_chat_overlay_toggle">チャットを配信画面に表示</string>
+    <string name="live_chat_overlay_opacity">背景</string>
+    <string name="live_chat_overlay_pad_cd">配信画面上のチャットの位置</string>
+    <string name="live_chat_overlay_twitch_only">この配信には Twitch が含まれているため、画面に表示するのは Twitch のメッセージだけです（Twitch のマルチ配信ルール）。この「チャット」タブにはすべて表示されます。</string>
+    <string name="live_alerts_toggle">配信画面のアラート</string>
+    <string name="live_alerts_subtitle">フォロー、サブスク、ビッツ、レイドを画面に表示します。</string>
+    <string name="live_privacy_subtitle">ゲーム映像を隠して音も消します。パスワードを入力するときやメッセージを読むときに使ってください。</string>
+
+    <!-- 聲音分頁 -->
+    <string name="live_audio_game">ゲーム音量</string>
+    <string name="live_audio_mic">マイク音量</string>
+    <string name="live_audio_mic_to_live">マイクを配信に乗せる</string>
+    <string name="live_audio_mic_to_live_subtitle">視聴者にマイクの音声が聞こえます。ゲーム機とのボイスチャットとは別の設定です。</string>
+    <string name="live_audio_noise">ノイズ抑制</string>
+    <string name="live_audio_levels">レベル</string>
+    <string name="live_audio_level_game">ゲーム</string>
+    <string name="live_audio_level_mic">マイク</string>
+    <string name="live_audio_mic_denied">マイクへのアクセスがオフになっています。視聴者に声を届けるには、システム設定で許可してください。</string>
+    <string name="live_audio_capture_tip">テレビの音もマイクに入ります。ヘッドホンを使うか、スマートフォンをスピーカーから離すと改善します。</string>
+    <string name="live_percent">%1$d%%</string>
+
+    <!-- 聊天分頁（docs/28 L7） -->
+    <string name="live_chat_empty_title">配信を始めると、ここにチャットが表示されます</string>
+    <string name="live_chat_empty_body">配信の設定時に Twitch にログインすると、ここでチャットを読んで返信できます。</string>
+    <!-- 第一次開聊天的使用條款（docs/28 §10 UGC）：三句，各自一行 -->
+    <string name="live_chat_terms_title">チャットを開く前に</string>
+    <string name="live_chat_terms_others">チャットのメッセージは、プラットフォーム上のほかの人が書いたもので、当アプリが書いたものではありません。</string>
+    <string name="live_chat_terms_tools">ここから誰でも非表示、タイムアウト、BAN、報告ができます。</string>
+    <string name="live_chat_terms_storage">チャットは保存しません。メッセージは配信中のあいだだけ、このスマートフォンに残ります。</string>
+    <string name="live_chat_terms_accept">同意してチャットを開く</string>
+    <string name="live_chat_waiting">まだメッセージはありません。</string>
+    <string name="live_chat_state_disconnected">未接続</string>
+    <string name="live_chat_state_connecting">接続中</string>
+    <string name="live_chat_state_connected">接続済み</string>
+    <string name="live_chat_state_unauthorized">ログアウト済み</string>
+    <string name="live_chat_state_unsupported">利用不可</string>
+    <string name="live_chat_unsupported">このプラットフォームのチャットにはワンタップログインが必要です（現在は Twitch のみ）。</string>
+    <!-- %1$s 是平台名 -->
+    <string name="live_chat_unauthorized">%1$s のチャットからログアウトされました。</string>
+    <string name="live_chat_relogin">もう一度ログイン</string>
+    <string name="live_chat_relogin_done">ログインし直しました。次の配信からチャットに再接続します。</string>
+    <string name="live_chat_jump_latest">最新へ</string>
+    <!-- 訊息前的小標記：主播本人、版主、訂閱者 -->
+    <string name="live_chat_badge_host">あなた</string>
+    <string name="live_chat_badge_mod">モデ</string>
+    <string name="live_chat_badge_sub">サブスク</string>
+    <!-- 讀給 TalkBack：%1$s 作者、%2$s 訊息 -->
+    <string name="live_chat_message_cd">%1$s：%2$s。ダブルタップで操作を表示</string>
+    <string name="live_chat_input_label">メッセージ</string>
+    <string name="live_chat_input_hint">チャットに書き込む</string>
+    <string name="live_chat_send">送信</string>
+    <string name="live_chat_send_failed">送信できませんでした。もう一度お試しください。</string>
+    <string name="live_chat_read_aloud">チャットを読み上げ</string>
+    <string name="live_chat_read_aloud_subtitle">読み上げはあなたにだけ聞こえ、配信には乗りません。ヘッドホンを使わないと、マイクが拾うことがあります。</string>
+    <!-- 點一則訊息後的動作；%1$s 是作者 -->
+    <string name="live_chat_actions_title">%1$s のメッセージ</string>
+    <string name="live_chat_action_delete">メッセージを削除</string>
+    <string name="live_chat_action_timeout">10 分間タイムアウト</string>
+    <string name="live_chat_action_ban">BAN</string>
+    <string name="live_chat_action_hide">この人を非表示</string>
+    <string name="live_chat_action_hide_subtitle">このスマートフォンでのみ有効です。この人のメッセージは表示されず、読み上げも配信画面への表示もされなくなります。</string>
+    <!-- 平台沒有「檢舉這一則」的網址：開的是對方的頁面，在那裡檢舉 -->
+    <string name="live_chat_action_report">相手のページを開いて報告</string>
+    <string name="live_chat_ban_confirm_title">%1$s を BAN しますか？</string>
+    <string name="live_chat_ban_confirm_body">プラットフォームで BAN を解除するまで、この人はあなたのチャンネルでチャットできません。</string>
+    <!-- %1$s 是平台名 -->
+    <string name="live_chat_action_failed">%1$s で操作できませんでした。もう一度ログインする必要があるかもしれません。</string>
+
+    <!-- 總結 -->
+    <string name="live_summary_title">配信終了</string>
+    <string name="live_summary_title_record">録画完了</string>
+    <string name="live_summary_duration">時間</string>
+    <string name="live_summary_bitrate">平均ビットレート</string>
+    <string name="live_summary_dropped">ドロップ</string>
+    <string name="live_summary_peak">最大視聴者数</string>
+    <string name="live_summary_degrade">画質の低下</string>
+    <string name="live_summary_recording">録画</string>
+    <string name="live_summary_recording_missing">動画は保存されましたが、ここからは開けません。Movies フォルダを確認してください。</string>
+    <plurals name="live_summary_trial_left">
+        <item quantity="other">この配信では Pro のお試しを使いました。お試し配信は残り %1$d 回です。</item>
+    </plurals>
+    <string name="live_summary_trial_last">今回が最後の Pro お試し配信でした。次回からは、カメラ、縦向き、2 つ目のプラットフォーム、インスタントリプレイに Pro が必要になります。設定は残っているので、Pro にすればすぐに元どおり使えます。</string>
+    <string name="live_summary_trial_after">お試し配信を使い切ると、カメラ、縦向き、2 つ目のプラットフォーム、インスタントリプレイには Pro が必要になります。設定は残ります。</string>
+    <string name="live_failed_title">配信を開始できませんでした</string>
+    <string name="live_ended_pipeline">このスマートフォンで映像エンコーダーを起動できませんでした。アプリを再起動してもう一度お試しください。何度も起きる場合は 720p30 を試してください。</string>
+    <string name="live_ended_all_failed">すべての配信先でエラーが起きたため、停止しました。</string>
+    <string name="live_ended_destination_missing">保存した配信先またはそのキーが見つかりません。もう一度設定してください。</string>
+    <string name="live_ended_no_host">先にゲーム機に接続してから、配信を開始してください。</string>
+    <string name="live_ended_host_gone">ゲーム機との接続が長いあいだ切れたままだったため、停止しました。</string>
+    <string name="live_ended_backgrounded">ストリーミング画面が閉じられたため、配信が止まりました。配信中は画面を開いたままにするか、小さなウィンドウで表示しておいてください。</string>
+    <string name="live_ended_storage_full">スマートフォンのストレージがいっぱいになりました。空き容量を増やしてもう一度お試しください。</string>
+    <string name="live_ended_unknown">配信が予期せず止まりました。</string>
+
+    <!-- 純淨模式的導播台 -->
+    <string name="live_console_to">%1$s へ配信</string>
+    <string name="live_console_pad_title">このスマートフォンにコントローラーをつなぐ</string>
+    <string name="live_console_pad_body">「%1$s」では、スマートフォンにつないだコントローラーを使ってテレビでプレイします。</string>
+    <string name="live_console_pad_bt">Bluetooth：PS ボタンとクリエイトボタン（または SHARE ボタン）をランプが点滅するまで長押しし、Bluetooth 設定でコントローラーを選びます。</string>
+    <string name="live_console_pad_usb">USB：ケーブルでコントローラーをスマートフォンにつなぎます。いちばん安定する方法です。</string>
+    <string name="live_console_pad_bt_action">Bluetooth 設定</string>
+    <string name="live_console_saver">画面オフ節電</string>
+    <string name="live_console_saver_subtitle">画面を黒くして暗くします。配信は続きます。どこかをタップすると元に戻ります。</string>
+    <string name="live_console_saver_wake_cd">タップして画面を戻す</string>
+    <string name="live_console_exit">「%1$s」を終了</string>
+    <string name="live_console_exit_subtitle">スマートフォンでのプレイに戻ります。</string>
+</resources>

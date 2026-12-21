@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_feedback">Enviar feedback</string>
+    <string name="settings_feedback_desc">Dúvidas, erros ou ideias — mande um e-mail para a gente.</string>
+    <string name="feedback_subject">Feedback do Relaypad</string>
+    <string name="feedback_body_hint">Os dados abaixo ajudam o desenvolvedor a diagnosticar o problema. Não apague.</string>
+    <string name="feedback_body_prompt">Descreva abaixo o seu problema ou a sua sugestão:</string>
+    <string name="feedback_diagnostics_copied">Dados de diagnóstico copiados</string>
+    <string name="error_no_app_to_handle">Nenhum app consegue abrir isso.</string>
+</resources>

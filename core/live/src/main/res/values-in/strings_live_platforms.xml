@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        平台目錄的資格門檻與「去哪裡拿金鑰」的教程步驟（docs/28 §4.6、§6.3）。
+        key 名稱必須和 assets/live_platforms.json 的 requirementKey／guideStepKeys 一致（PlatformCatalogResourcesTest 會檢查）。
+        寫給沒用過推流軟體的人看：講在哪個選單拿到伺服器位址與串流金鑰。各平台改版快，選單名稱寫穩定的說法；
+        中日韓平台的介面只有當地語言，括號裡留原文選單名，翻譯時保留括號內原文不要譯。
+        2026-11-16 核實。
+    -->
+
+    <!-- Twitch -->
+    <string name="live_platform_req_twitch">Twitch baru menampilkan stream key setelah Anda mengaktifkan autentikasi dua faktor.</string>
+    <string name="live_platform_guide_twitch_1">Buka twitch.tv di browser lalu masuk. Aplikasi Twitch tidak menampilkan key-nya, jadi di ponsel ubah browser ke mode situs desktop.</string>
+    <string name="live_platform_guide_twitch_2">Ketuk foto profil Anda, lalu Creator Dashboard.</string>
+    <string name="live_platform_guide_twitch_3">Di menu sebelah kiri, buka Settings, lalu Stream.</string>
+    <string name="live_platform_guide_twitch_4">Salin Primary Stream key dan tempel di sini. Server sudah diisi.</string>
+    <string name="live_platform_guide_twitch_5">Jangan bagikan key ini ke siapa pun. Jika bocor, tekan Reset di halaman yang sama lalu tempel key barunya.</string>
+
+    <!-- YouTube -->
+    <string name="live_platform_req_youtube">Channel Anda harus diverifikasi dengan nomor telepon. Saat pertama kali mengaktifkan live streaming, prosesnya bisa memakan waktu hingga 24 jam.</string>
+    <string name="live_platform_guide_youtube_1">Buka studio.youtube.com di browser dan masuk ke channel Anda.</string>
+    <string name="live_platform_guide_youtube_2">Ketuk Create di kanan atas, lalu Go live.</string>
+    <string name="live_platform_guide_youtube_3">Jika YouTube bertanya bagaimana Anda ingin live, pilih software streaming (Stream).</string>
+    <string name="live_platform_guide_youtube_4">Salin Stream key dan tempel di sini. Server sudah diisi.</string>
+
+    <!-- Kick -->
+    <string name="live_platform_guide_kick_1">Buka dashboard.kick.com/stream di browser lalu masuk.</string>
+    <string name="live_platform_guide_kick_2">Buka menu Channel dan pilih Stream URL and Key.</string>
+    <string name="live_platform_guide_kick_3">Salin Stream Key lalu tempel di sini. Server sudah diisi. Jika Kick menampilkan Stream URL yang berbeda, tempel juga URL itu.</string>
+    <string name="live_platform_guide_kick_4">Atur judul dan kategori di Kick sebelum live, kalau tidak siaran mungkin tidak dimulai.</string>
+
+    <!-- TikTok -->
+    <string name="live_platform_req_tiktok">TikTok hanya memberi stream key ke sebagian akun. Anda harus berusia 18 tahun ke atas dan biasanya punya minimal 1.000 pengikut, dan itu pun tidak dijamin.</string>
+    <string name="live_platform_guide_tiktok_1">Di komputer, buka livecenter.tiktok.com/producer lalu masuk.</string>
+    <string name="live_platform_guide_tiktok_2">Klik Go LIVE, tambahkan judul, dan pilih kategori.</string>
+    <string name="live_platform_guide_tiktok_3">Simpan. Server URL dan Stream Key muncul di pengaturan siaran.</string>
+    <string name="live_platform_guide_tiktok_4">Salin keduanya ke sini. TikTok biasanya memberi key baru untuk setiap siaran, jadi periksa setiap kali.</string>
+
+    <!-- Facebook -->
+    <string name="live_platform_req_facebook">Profil atau Halaman Anda harus berumur minimal 60 hari dan punya minimal 100 pengikut.</string>
+    <string name="live_platform_guide_facebook_1">Di komputer, buka facebook.com/live/create lalu masuk.</string>
+    <string name="live_platform_guide_facebook_2">Pilih software streaming sebagai cara untuk live.</string>
+    <string name="live_platform_guide_facebook_3">Opsional: di pengaturan lanjutan, aktifkan stream key permanen supaya tidak perlu key baru setiap kali.</string>
+    <string name="live_platform_guide_facebook_4">Salin Stream key lalu tempel di sini. Server sudah diisi. Jika Facebook menampilkan Stream URL yang berbeda, tempel juga URL itu.</string>
+    <string name="live_platform_guide_facebook_5">Setelah pratinjau muncul di Facebook, tekan juga Go live di sana.</string>
+
+    <!-- Instagram -->
+    <string name="live_platform_req_instagram">Akun Anda harus publik dan punya minimal 1.000 pengikut.</string>
+    <string name="live_platform_guide_instagram_1">Di komputer, masuk ke instagram.com. Stream key hanya ada di situs web, tidak di aplikasi.</string>
+    <string name="live_platform_guide_instagram_2">Klik Create (+), lalu Live.</string>
+    <string name="live_platform_guide_instagram_3">Tambahkan judul dan pilih siapa yang bisa menonton. Practice membuatnya tetap privat selama Anda mencoba.</string>
+    <string name="live_platform_guide_instagram_4">Salin Stream URL dan Stream key ke sini. Key-nya berganti setiap kali.</string>
+    <string name="live_platform_guide_instagram_5">Mulai di sini dulu, lalu tekan Go live di Instagram. Untuk selesai, tekan End live video di Instagram sebelum Anda berhenti di sini.</string>
+
+    <!-- X -->
+    <string name="live_platform_req_x">Untuk streaming ke X dari aplikasi lain, Anda perlu X Premium. Akun yang dilindungi (privat) tidak bisa live.</string>
+    <string name="live_platform_guide_x_1">Di komputer, buka x.com/i/live-studio lalu masuk.</string>
+    <string name="live_platform_guide_x_2">Buka bagian live dan buat sumber livestream baru. Pilih RTMP.</string>
+    <string name="live_platform_guide_x_3">Salin RTMP URL ke kolom server di sini dan stream key ke kolom key.</string>
+    <string name="live_platform_guide_x_4">Mulai di sini dulu, lalu live dari halaman yang sama di X.</string>
+
+    <!-- Rumble -->
+    <string name="live_platform_guide_rumble_1">Buka rumble.com/live di browser lalu masuk.</string>
+    <string name="live_platform_guide_rumble_2">Ketuk ikon kamera di kanan atas, lalu Go Live.</string>
+    <string name="live_platform_guide_rumble_3">Isi detail siaran lalu kirim.</string>
+    <string name="live_platform_guide_rumble_4">Buka streamer configuration dan salin Stream URL serta Stream key ke sini.</string>
+    <string name="live_platform_guide_rumble_5">Jika tidak ingin key baru setiap kali, buat static stream key di rumble.com/account/static-stream-key dan pakai itu seterusnya.</string>
+
+    <!-- Telegram -->
+    <string name="live_platform_guide_telegram_1">Buka channel atau grup Anda di Telegram. Anda harus pemilik atau admin.</string>
+    <string name="live_platform_guide_telegram_2">Ketuk nama channel di bagian atas, lalu Live Stream. Di grup, namanya Video Chat.</string>
+    <string name="live_platform_guide_telegram_3">Pilih Stream With…, lalu salin Server URL dan Stream Key ke sini.</string>
+    <string name="live_platform_guide_telegram_4">Mulai di sini dulu, lalu ketuk Start Streaming di Telegram.</string>
+
+    <!-- Bilibili -->
+    <string name="live_platform_req_bilibili">Bilibili hanya mengizinkan live dari aplikasi lain untuk akun dengan minimal 5.000 pengikut dan verifikasi nama asli. Akun yang didaftarkan di luar Tiongkok daratan harus mengajukan akses live ke Bilibili terlebih dulu.</string>
+    <string name="live_platform_guide_bilibili_1">Di komputer, masuk di link.bilibili.com untuk membuka Pusat Live (直播中心).</string>
+    <string name="live_platform_guide_bilibili_2">Buka Ruang Live Saya (我的直播间), lalu Pengaturan Live (开播设置).</string>
+    <string name="live_platform_guide_bilibili_3">Pilih kategori (game konsol ada di 单机游戏 › 主机游戏) dan tekan Mulai Live (开始直播). Bilibili melarang beberapa game untuk disiarkan, jadi cek daftarnya sebelum mulai live.</string>
+    <string name="live_platform_guide_bilibili_4">Server sudah diisi. Salin stream key (串流密钥) lalu tempel di sini. Jika alamat server (服务器地址) yang tampil berbeda, tempel juga. Key-nya berganti setiap kali Anda mulai.</string>
+    <string name="live_platform_guide_bilibili_5">Berhenti di sini tidak menutup ruang live Anda. Akhiri juga di Bilibili.</string>
+
+    <!-- 虎牙 -->
+    <string name="live_platform_req_huya">Anda harus lolos verifikasi streamer Huya terlebih dulu.</string>
+    <string name="live_platform_guide_huya_1">Masuk di i.huya.com lewat browser.</string>
+    <string name="live_platform_guide_huya_2">Buka Saya Streamer (我是主播), lalu Pengaturan Streamer (主播设置).</string>
+    <string name="live_platform_guide_huya_3">Pilih push jarak jauh (远程推流) dan ambil alamat push-nya.</string>
+    <string name="live_platform_guide_huya_4">Salin ke sini. Jika Anda hanya mendapat satu alamat panjang, tempel semuanya ke kolom server dan alamat itu akan dipisahkan otomatis.</string>
+    <string name="live_platform_guide_huya_5">Matikan VPN dulu, kalau tidak Anda bisa mendapat server di wilayah yang salah.</string>
+
+    <!-- 斗鱼 -->
+    <string name="live_platform_req_douyu">Anda perlu verifikasi nama asli di Douyu.</string>
+    <string name="live_platform_guide_douyu_1">Masuk di douyu.com dan buka halaman live di pusat kreator.</string>
+    <string name="live_platform_guide_douyu_2">Tekan Mulai Live (开始直播).</string>
+    <string name="live_platform_guide_douyu_3">Salin alamat RTMP dan kode siaran (直播码) ke sini. Mulai streaming dalam sekitar 5 menit, kalau tidak kodenya kedaluwarsa dan Anda perlu yang baru.</string>
+    <string name="live_platform_guide_douyu_4">Matikan VPN dulu, kalau tidak Anda bisa mendapat server di wilayah yang salah.</string>
+
+    <!-- 视频号 -->
+    <string name="live_platform_req_wechat_channels">Anda harus membuka fitur streaming lewat software (推流直播) dulu: akun terverifikasi dengan minimal 500 pengikut, 10 video publik, dan sudah 3 kali live. Game tanpa izin terbit Tiongkok (版号) tidak boleh disiarkan.</string>
+    <string name="live_platform_guide_wechat_channels_1">Di komputer, buka channels.weixin.qq.com lalu masuk dengan memindai kode QR pakai WeChat.</string>
+    <string name="live_platform_guide_wechat_channels_2">Di menu sebelah kiri, buka Live (直播), lalu Kelola live (直播管理).</string>
+    <string name="live_platform_guide_wechat_channels_3">Isi kategori, sampul, dan judul, lalu klik Buat (创建).</string>
+    <string name="live_platform_guide_wechat_channels_4">Salin alamat push (推流地址) dan push key (推流密钥) ke sini. Alamatnya berlaku 2 jam dan tidak bisa dipakai lagi setelah live selesai.</string>
+    <string name="live_platform_guide_wechat_channels_5">Untuk selesai, klik Akhiri live (结束直播) di halaman web dulu, lalu berhenti di sini.</string>
+
+    <!-- ツイキャス -->
+    <string name="live_platform_guide_twitcasting_1">Masuk di twitcasting.tv lewat browser.</string>
+    <string name="live_platform_guide_twitcasting_2">Buka Siaran (配信する), lalu Siaran tool (ツール配信).</string>
+    <string name="live_platform_guide_twitcasting_3">Buka pengaturan tool (ツールとの連携設定), pindah ke tab Server / Stream key (サーバー/ストリームキー), lalu salin URL dan stream key (ストリームキー) ke sini.</string>
+    <string name="live_platform_guide_twitcasting_4">URL-nya berubah saat Anda mengubah setelan kualitas di sana, jadi salin lagi setiap kali ada perubahan.</string>
+
+    <!-- ニコニコ生放送 -->
+    <string name="live_platform_req_niconico">Sebagian besar akun bisa live hingga 720p. 1080p hanya terbuka untuk sebagian akun.</string>
+    <string name="live_platform_guide_niconico_1">Masuk di live.nicovideo.jp dan buat program (番組).</string>
+    <string name="live_platform_guide_niconico_2">Stream URL dan stream key muncul di bawah pemutar.</string>
+    <string name="live_platform_guide_niconico_3">Salin keduanya ke sini. Jika bocor, pakai Terbitkan ulang (再発行) untuk mendapat yang baru.</string>
+    <string name="live_platform_guide_niconico_4">Mulai streaming di sini. Setelah gambarnya muncul, kembali ke browser dan tekan Mulai program (番組開始).</string>
+
+    <!-- SOOP -->
+    <string name="live_platform_guide_soop_1">Masuk di dashboard.sooplive.com lewat browser.</string>
+    <string name="live_platform_guide_soop_2">Buka pengaturan siaran perangkat eksternal (외부장치 방송 설정). Pengaturan encoder (인코더 설정) ada di bagian bawah halaman.</string>
+    <string name="live_platform_guide_soop_3">Salin nama stream (스트림 이름) lalu tempel di sini. Itulah stream key Anda. Server sudah diisi. Jika URL server (서버 URL) yang tampil berbeda, tempel juga.</string>
+
+    <!-- CHZZK -->
+    <string name="live_platform_req_chzzk">Anda perlu akun Naver, dan anak di bawah umur tidak bisa live di CHZZK.</string>
+    <string name="live_platform_guide_chzzk_1">Masuk di studio.chzzk.naver.com dengan akun Naver Anda.</string>
+    <string name="live_platform_guide_chzzk_2">Di menu sebelah kiri, buka Manajemen siaran (방송 관리), lalu Pengaturan (설정).</string>
+    <string name="live_platform_guide_chzzk_3">Di pengaturan stream (스트림 설정), ketuk Lihat stream key (스트림 키 보기) lalu salin key-nya ke sini. Server sudah diisi. Jika CHZZK menampilkan yang berbeda, tempel juga.</string>
+    <string name="live_platform_guide_chzzk_4">Setelah siaran tersambung, tekan Mulai siaran (방송 시작) di CHZZK Studio.</string>
+
+    <!-- VK Video Live -->
+    <string name="live_platform_req_vk_live">Anda perlu VK ID dengan email yang sudah dikonfirmasi dan channel yang sudah disiapkan.</string>
+    <string name="live_platform_guide_vk_live_1">Masuk di live.vkvideo.ru dengan VK ID Anda.</string>
+    <string name="live_platform_guide_vk_live_2">Ketuk avatar Anda, lalu Studio (Студия).</string>
+    <string name="live_platform_guide_vk_live_3">Buka Kunci dan widget (Ключи и виджеты).</string>
+    <string name="live_platform_guide_vk_live_4">Salin URL server dan stream key ke sini.</string>
+
+    <!-- Restream -->
+    <string name="live_platform_guide_restream_1">Masuk di app.restream.io dan hubungkan platform yang ingin Anda tuju.</string>
+    <string name="live_platform_guide_restream_2">Mulai siaran baru dan pilih streaming dengan encoder (RTMP).</string>
+    <string name="live_platform_guide_restream_3">Salin stream key ke sini. Server sudah diisi.</string>
+    <string name="live_platform_guide_restream_4">Restream meneruskan siaran Anda ke setiap platform yang terhubung, jadi ponsel Anda cukup mengunggah sekali.</string>
+
+    <!-- Castr -->
+    <string name="live_platform_req_castr">Castr punya uji coba gratis, setelah itu perlu paket berbayar.</string>
+    <string name="live_platform_guide_castr_1">Masuk di castr.com dan buka dashboard Anda.</string>
+    <string name="live_platform_guide_castr_2">Buka siaran Anda, atau buat yang baru, lalu masuk ke pengaturan sumber siaran.</string>
+    <string name="live_platform_guide_castr_3">Salin URL server dan stream key ke sini.</string>
+    <string name="live_platform_guide_castr_4">Tambahkan platform yang Anda inginkan di Castr. Castr meneruskan siaran Anda ke semuanya.</string>
+
+    <!-- 自訂 -->
+    <string name="live_platform_guide_custom_1">Di pengaturan streaming platform Anda, cari alamat server (diawali rtmp:// atau rtmps://) dan stream key. Biasanya ada di bagian tentang streaming dengan OBS.</string>
+    <string name="live_platform_guide_custom_2">Tempel server dan key-nya. Jika Anda punya satu alamat panjang dengan key di ujungnya, tempel semuanya dan alamat itu akan dipisahkan otomatis.</string>
+    <string name="live_platform_guide_custom_3">Jika platform menyediakan rtmps://, pakai itu supaya key Anda tidak dikirim sebagai teks biasa.</string>
+
+    <!--
+        推流錯誤翻成人話（docs/28 §4.6 錯誤頁），每種 PublishError 一條；鍵名對應見 PublishErrorAdvice。
+        動作按鈕的字也在這裡（live_error_action_*）。
+    -->
+    <string name="live_error_bad_url">Alamat server itu sepertinya tidak benar. Alamatnya harus diawali rtmp:// atau rtmps://.</string>
+    <string name="live_error_dns">Server itu tidak ditemukan. Periksa alamatnya dan koneksi internet Anda.</string>
+    <string name="live_error_connect_timeout">Server tidak menjawab. Periksa koneksi Anda lalu coba lagi.</string>
+    <string name="live_error_tls">Tidak bisa membuat koneksi aman. Periksa alamat server dan pastikan tanggal serta jam di ponsel Anda benar.</string>
+    <string name="live_error_handshake">Server menolak koneksi. Kemungkinan besar alamat servernya salah.</string>
+    <string name="live_error_rejected">Platform tidak menerima stream key. Key mungkin salah atau kedaluwarsa, atau akun Anda belum bisa live.</string>
+    <string name="live_error_network_lost">Koneksi ke platform terputus.</string>
+    <string name="live_error_closed_by_server">Platform mengakhiri siaran. Siaran mungkin dihentikan di sana, atau key yang sama sedang live di tempat lain.</string>
+    <string name="live_error_missing_key">Tidak ada stream key yang tersimpan untuk tujuan siaran ini. Tempel lagi untuk mulai live.</string>
+    <string name="live_error_unknown">Terjadi kesalahan saat siaran.</string>
+
+    <string name="live_error_action_repaste_key">Tempel key lagi</string>
+    <string name="live_error_action_edit_server">Perbaiki alamat server</string>
+    <string name="live_error_action_check_network">Periksa koneksi</string>
+    <string name="live_error_action_see_requirements">Lihat syarat</string>
+    <string name="live_error_action_retry">Coba lagi</string>
+</resources>

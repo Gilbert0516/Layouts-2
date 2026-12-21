@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Ayarlar sayfasına eklenen satırlar -->
+    <string name="settings_section_pro">Pro</string>
+    <string name="settings_row_pro">Pro\'ya yükseltin</string>
+    <string name="settings_row_pro_subtitle">1080p · 60 fps · Uzaktan bağlantı · TV</string>
+    <string name="settings_row_pro_unlocked">Pro açıldı</string>
+    <string name="settings_row_pro_unlocked_subtitle">Bu cihazda tüm Pro özellikleri kullanılabilir.</string>
+    <string name="settings_row_scaling">Ölçekleme</string>
+    <string name="settings_row_scaling_subtitle">Görüntünün ekranı nasıl dolduracağını değiştirmek için dokunun</string>
+    <string name="settings_row_mobile_data">Mobil veri</string>
+    <string name="settings_row_mobile_data_subtitle">Mobil veride 720p ve 30 fps kullan</string>
+    <string name="settings_row_pip">Pencere içinde pencere</string>
+    <string name="settings_row_pip_subtitle">Uygulamadan çıktığınızda akışı küçük bir pencerede sürdürün</string>
+    <string name="settings_row_gamepads">Tuş eşlemesi</string>
+    <string name="settings_row_gamepads_subtitle">Fiziksel kumandalar</string>
+    <string name="settings_row_privacy">Gizlilik</string>
+    <string name="settings_row_privacy_subtitle">Neleri topluyoruz, neleri toplamıyoruz</string>
+    <string name="settings_row_about">Hakkında</string>
+
+    <!-- Görüntü kalitesi sayfası -->
+    <string name="quality_title">Görüntü kalitesi</string>
+    <string name="quality_section_resolution">Çözünürlük</string>
+    <string name="quality_section_fps">Kare hızı</string>
+    <string name="quality_section_codec">Kodek</string>
+    <string name="quality_section_scaling">Ölçekleme</string>
+    <string name="quality_scaling_fit">Ekrana sığdır</string>
+    <string name="quality_scaling_fit_subtitle">Görüntünün tamamını gösterir; oranlar farklıysa siyah çubuklar kalır</string>
+    <string name="quality_scaling_stretch">Uzatarak doldur</string>
+    <string name="quality_scaling_stretch_subtitle">Ekranı doldurur ve görüntüyü bozar</string>
+    <string name="quality_scaling_crop">Yakınlaştırarak doldur</string>
+    <string name="quality_scaling_crop_subtitle">Ekranı doldurur ve kenarları kırpar</string>
+    <string name="quality_section_bitrate">Bit hızı</string>
+    <string name="quality_summary_format">%1$s · %2$d fps</string>
+    <string name="quality_fps_format">%1$d fps</string>
+    <string name="quality_bitrate_auto">Otomatik</string>
+    <string name="quality_bitrate_auto_subtitle">Çözünürlük için önerilen bit hızını kullanır</string>
+    <string name="quality_bitrate_manual">Elle</string>
+    <string name="quality_codec_unsupported_device">Bu cihazda desteklenmiyor</string>
+    <string name="quality_codec_unsupported_screen">Bu ekran HDR desteklemiyor</string>
+    <string name="quality_codec_unavailable">Şu anda kullanılamıyor</string>
+    <string name="quality_codec_ps5_only">Yalnızca PS5; PS4 her zaman H.264 ile akış yapar</string>
+    <string name="quality_section_decoder">Kod çözücü</string>
+    <string name="quality_decoder_auto">Otomatik</string>
+    <string name="quality_decoder_auto_desc">Varsa düşük gecikmeli bir donanım kod çözücü seçer</string>
+    <string name="quality_decoder_hardware">Yalnızca donanım</string>
+    <string name="quality_decoder_hardware_desc">Hiçbir zaman yazılım kod çözücüye dönmez</string>
+    <string name="quality_decoder_hw">Donanım</string>
+    <string name="quality_decoder_sw">Yazılım</string>
+    <string name="quality_decoder_low_latency">düşük gecikme</string>
+
+    <!-- FSR (Pro, 02 §4): ayar bir sonraki akışta geçerli olur, çünkü GL yolu ayrı bir işlem hattı -->
+    <string name="quality_section_enhance">İyileştirme</string>
+    <string name="quality_fsr">FSR ölçekleme</string>
+    <string name="quality_fsr_subtitle">Akışı ekranı dolduracak şekilde ölçekler ve keskinleştirir</string>
+    <string name="quality_fsr_sharpening_format">Keskinleştirme: %1$s</string>
+    <string name="quality_fsr_restart">Bir sonraki akış başlatmanızda geçerli olur</string>
+    <string name="quality_hint">Ücretsiz sürüm en fazla 720p · 30 fps akış yapar. Daha yüksek ayarlar Pro gerektirir.</string>
+
+    <!-- Gizlilik sayfası -->
+    <string name="privacy_title">Gizlilik</string>
+    <string name="privacy_collect_title">Neleri topluyoruz</string>
+    <string name="privacy_collect_body">Hangi ekranların bozulduğunu görebilmemiz ve bir konsol güncellemesi bir özelliği bozduğunda o özelliği kapatabilmemiz için anonim kullanım olayları ile uzaktan ayarlar. İstatistikleri aşağıdan kapatabilirsiniz. Olaylar hiçbir zaman Account ID\'nizi, IP adresinizi veya konsol adınızı taşımaz.</string>
+    <string name="privacy_no_collect_title">Neleri toplamıyoruz</string>
+    <string name="privacy_no_collect_body">Bu uygulamada hesap yoktur ve sizinle konsolunuz arasında bize ait bir sunucu yoktur. Eşleştirme anahtarları ile giriş belirteçleri Android Keystore ile şifrelenir ve bu cihazda kalır. Girdiğiniz hiçbir şey bize gönderilmez. Tek istisna Online ID aramasıdır: Account ID\'nizi bulmak için yazdığınız ad, herkese açık bir üçüncü taraf hizmetine (psn.flipscreen.games) gönderilir.</string>
+    <string name="privacy_signin_title">Neden giriş yapılıyor</string>
+    <string name="privacy_signin_body">Giriş sayfası bize değil konsol üreticisine aittir. Giriş belirteci bu cihazda kalır ve yalnızca konsol üreticisinin hizmetlerine gönderilir: Account ID\'nizi geri okumak, hesabınızdaki konsolları listelemek, bir konsolu kod olmadan kurmak, ev ağınızın dışından bağlanmak ve bağlantı doktorunun Remote Play\'in açık olup olmadığını denetlemesini sağlamak için.</string>
+
+    <!-- Hakkında sayfası -->
+    <string name="about_title">Hakkında</string>
+    <string name="about_row_source">Kaynak kodu</string>
+    <string name="about_section_help">Yardım</string>
+    <string name="about_section_app">Uygulama bilgisi</string>
+    <string name="about_trademark_title">Ticari Marka Bildirimi</string>
+    <string name="about_trademark_notice">PlayStation®, PS4® ve PS5®, Sony Interactive Entertainment Inc. şirketinin ticari markalarıdır. Relaypad, bu konsollar için bağımsız bir Remote Play istemcisidir; Sony ile bağlantılı değildir, Sony tarafından yetkilendirilmemiş ve onaylanmamıştır. Yalnızca sahibi olduğunuz donanımda, kendi hesabınızla ve sahip olduğunuz ya da kullanma lisansınız bulunan içeriklerle kullanılmak üzere tasarlanmıştır. Relaypad kopya korumasını aşmaz, herhangi bir hesap veya lisans denetimini atlatmaz ve korsanlığa imkân vermez.</string>
+
+    <!-- Açık kaynak lisansları sayfası -->
+    <string name="licenses_title">Açık kaynak lisansları</string>
+    <string name="licenses_summary">Bu uygulama, AGPL-3.0 lisansı altında özgür yazılımdır.</string>
+    <string name="licenses_summary_with_source">Bu uygulama, AGPL-3.0 lisansı altında özgür yazılımdır. Kaynak: %1$s</string>
+    <string name="licenses_section_third_party">Üçüncü taraf bileşenler</string>
+    <string name="licenses_section_license">Lisans</string>
+    <string name="licenses_loading">Yükleniyor…</string>
+
+</resources>

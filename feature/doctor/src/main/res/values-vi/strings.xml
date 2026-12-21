@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 頁面外框 -->
+    <string name="doctor_title">Chẩn đoán kết nối</string>
+    <string name="doctor_back">Quay lại</string>
+    <string name="doctor_status_checking">Đang kiểm tra…</string>
+    <string name="doctor_status_all_good">Mọi thứ đều ổn</string>
+    <string name="doctor_status_issue_one">1 vấn đề</string>
+    <string name="doctor_status_issues">%1$d vấn đề</string>
+    <string name="doctor_how_to_fix">Cách khắc phục</string>
+    <string name="doctor_copy_report">Sao chép báo cáo</string>
+    <string name="doctor_share">Chia sẻ</string>
+    <string name="doctor_run_again">Chạy lại</string>
+    <string name="doctor_copied">Đã sao chép báo cáo</string>
+    <string name="doctor_dismiss">Bỏ qua</string>
+    <string name="doctor_share_unavailable">Thiết bị này không có ứng dụng nào chia sẻ được văn bản</string>
+    <string name="doctor_hint_no_console">Hãy thiết lập một máy chơi game trước, khi đó các mục kiểm tra cần đến máy cũng sẽ chạy.</string>
+
+    <!-- 報告文字 -->
+    <string name="doctor_report_console">Máy chơi game</string>
+    <string name="doctor_report_generated">Tạo lúc</string>
+    <string name="doctor_report_fix">Khắc phục</string>
+
+    <!-- 共用 -->
+    <string name="doctor_detail_pending">Đang kiểm tra…</string>
+    <string name="doctor_value_ms">%1$s ms</string>
+    <string name="doctor_value_mb">%1$d MB</string>
+    <string name="doctor_band_unknown">băng tần không rõ</string>
+
+    <!-- 01 手機網路類型與頻段 -->
+    <string name="doctor_check_network_title">Mạng của điện thoại</string>
+    <string name="doctor_check_network_wifi">Wi-Fi, %1$s</string>
+    <string name="doctor_check_network_ethernet">Mạng có dây</string>
+    <string name="doctor_check_network_cellular">Dữ liệu di động</string>
+    <string name="doctor_check_network_other">Đã kết nối, nhưng không phải Wi-Fi cũng không phải mạng có dây</string>
+    <string name="doctor_check_network_none">Chưa kết nối vào mạng nào</string>
+    <string name="doctor_check_network_fix_band">Băng tần 2.4 GHz đông đúc và gây rớt khung hình. Hãy vào mạng 5 GHz hoặc 6 GHz của cùng router.</string>
+    <string name="doctor_check_network_fix_cellular">Chơi nội bộ cần điện thoại và máy chơi game ở cùng một mạng. Hãy tắt dữ liệu di động và vào Wi-Fi ở nhà.</string>
+    <string name="doctor_check_network_fix_none">Hãy kết nối điện thoại vào Wi-Fi ở nhà trước, rồi chạy lại phần kiểm tra.</string>
+    <string name="doctor_check_network_fix_other">Hãy vào Wi-Fi ở nhà để điện thoại và máy chơi game thấy được nhau.</string>
+
+    <!-- 02 與主機同網段 -->
+    <string name="doctor_check_subnet_title">Cùng mạng với máy chơi game</string>
+    <string name="doctor_check_subnet_pass">Điện thoại %1$s và máy chơi game %2$s cùng một mạng con</string>
+    <string name="doctor_check_subnet_fail">Điện thoại %1$s và máy chơi game %2$s ở hai mạng con khác nhau</string>
+    <string name="doctor_check_subnet_no_local">Điện thoại này không có địa chỉ IPv4 trên mạng hiện tại</string>
+    <string name="doctor_check_subnet_skipped">Không có địa chỉ máy chơi game để đối chiếu</string>
+    <string name="doctor_check_subnet_fix">Hai thiết bị đang nằm sau hai router khác nhau, hoặc một trong hai đang ở mạng khách. Hãy đưa cả hai về cùng một router rồi tắt chế độ mạng khách và tính năng cách ly AP.</string>
+
+    <!-- 03 主機狀態 -->
+    <string name="doctor_check_console_title">Trạng thái máy chơi game</string>
+    <string name="doctor_check_console_ready">Sẵn sàng kết nối</string>
+    <string name="doctor_check_console_standby">Đang ở chế độ nghỉ</string>
+    <string name="doctor_check_console_missing">Không có phản hồi trên mạng này</string>
+    <string name="doctor_check_console_skipped">Chưa thiết lập máy chơi game nào</string>
+    <string name="doctor_check_console_fix_standby">Hãy đánh thức máy chơi game bằng nút “Đánh thức” tại Cài đặt → Máy chơi game, hoặc chỉ cần chạm “Bắt đầu stream”, máy sẽ được đánh thức trước. Đồng thời đảm bảo máy được phép khởi động từ một thiết bị trong mạng.</string>
+    <string name="doctor_check_console_fix_missing">Hãy bật máy chơi game, kiểm tra xem Remote Play đã được bật trên máy chưa, và đảm bảo máy ở cùng mạng với điện thoại này.</string>
+    <string name="doctor_check_remote_play_title">Remote Play trên máy chơi game</string>
+    <string name="doctor_check_remote_play_on">Đang bật (theo tài khoản của bạn)</string>
+    <string name="doctor_check_remote_play_off">Đang tắt (theo tài khoản của bạn)</string>
+    <string name="doctor_check_remote_play_refused">Máy chơi game đã từ chối lần kết nối gần nhất vì Remote Play đang tắt</string>
+    <string name="doctor_check_remote_play_unknown">Hiện chưa thể kiểm tra từ điện thoại này</string>
+    <string name="doctor_check_remote_play_fix">Trên máy, vào Cài đặt → Hệ thống → Remote Play, bật Bật Remote Play rồi kết nối lại.</string>
+
+    <!-- 04 主機有線或無線 -->
+
+    <!-- 05 到主機 RTT 與抖動 -->
+    <string name="doctor_check_rtt_title">Thời gian phản hồi và độ dao động</string>
+    <string name="doctor_check_rtt_detail">Trung bình %1$s ms, dao động %2$s ms, mất %3$d trên %4$d gói</string>
+    <string name="doctor_check_rtt_lost">Máy chơi game không phản hồi trên cổng TCP 9295</string>
+    <string name="doctor_check_rtt_skipped">Không có địa chỉ máy chơi game để dò</string>
+    <string name="doctor_check_rtt_fix_slow">Trên 30 ms trong mạng gia đình gần như luôn là do Wi-Fi yếu. Hãy lại gần router hơn, chuyển sang 5 GHz, hoặc nối dây cho máy chơi game.</string>
+    <string name="doctor_check_rtt_fix_lost">Hãy đánh thức máy chơi game, rồi kiểm tra xem có thứ gì trên router đang chặn lưu lượng giữa các thiết bị không.</string>
+
+    <!-- 06 上下行頻寬粗估 -->
+    <string name="doctor_check_bandwidth_title">Ước tính tốc độ đường truyền</string>
+    <string name="doctor_check_bandwidth_detail">Tải xuống %1$s Mbps, tải lên %2$s Mbps (ước tính do hệ thống báo về)</string>
+    <string name="doctor_check_bandwidth_skipped">Hệ thống không báo tốc độ đường truyền trên mạng này</string>
+    <string name="doctor_check_bandwidth_fix">Dưới 15 Mbps thì hình sẽ giật. Hãy hạ chất lượng stream, hoặc lại gần router hơn.</string>
+
+    <!-- 07 VPN 與攔截 app -->
+    <string name="doctor_check_vpn_title">VPN và ứng dụng lọc lưu lượng</string>
+    <string name="doctor_check_vpn_pass">Không có VPN trên mạng đang dùng</string>
+    <string name="doctor_check_vpn_fail">Một ứng dụng VPN hoặc lọc lưu lượng đang giữ mạng hiện tại</string>
+    <string name="doctor_check_vpn_tunnel">VPN đang bật, nhưng máy chơi game vẫn phản hồi qua nó. Đây chính là cách chơi từ bên ngoài mạng nhà được hỗ trợ.</string>
+    <string name="doctor_check_vpn_fix">Các ứng dụng VPN, DNS riêng tư và chặn quảng cáo có thể định tuyến lại lưu lượng nội bộ và che mất máy chơi game. Nếu đang ở nhà, hãy tắt chúng khi chơi. Nếu dùng VPN về mạng nhà, hãy đảm bảo VPN có định tuyến tới mạng nhà bạn.</string>
+
+    <!-- 08 藍牙干擾 -->
+    <string name="doctor_check_bluetooth_title">Nhiễu Bluetooth</string>
+    <string name="doctor_check_bluetooth_off">Bluetooth đang tắt</string>
+    <string name="doctor_check_bluetooth_pad">Bluetooth đang bật và có tay cầm kết nối</string>
+    <string name="doctor_check_bluetooth_idle">Bluetooth và Wi-Fi đều đang bật trên 2.4 GHz. Cả hai dùng chung băng tần nên có thể gây giật hình.</string>
+    <string name="doctor_check_bluetooth_5ghz">Bluetooth đang bật, nhưng Wi-Fi không ở 2.4 GHz nên không có vấn đề gì.</string>
+    <string name="doctor_check_bluetooth_fix">Nếu stream bị giật, hãy chuyển Wi-Fi sang 5 GHz. Chỉ dùng cáp USB cho tay cầm nếu bạn muốn tránh hoàn toàn Bluetooth.</string>
+    <!-- 反饋郵件入口 -->
+    <string name="doctor_send_report">Gửi email cho chúng tôi</string>
+    <string name="doctor_feedback_subject">Báo cáo kết nối Relaypad</string>
+
+    <string name="doctor_port_title">Cổng trên router</string>
+    <string name="doctor_port_back">Quay lại</string>
+    <string name="doctor_port_open">Mở phần cài đặt cổng trên router</string>
+    <string name="doctor_port_console_section">Máy chơi game</string>
+    <string name="doctor_port_no_console">Chưa ghép nối máy chơi game nào</string>
+    <string name="doctor_port_generation_5">Thế hệ 5</string>
+    <string name="doctor_port_generation_4">Thế hệ 4</string>
+    <string name="doctor_port_address_label">Địa chỉ máy chơi game trên mạng nhà của bạn</string>
+    <string name="doctor_port_address_hint">192.168.1.20</string>
+    <string name="doctor_port_address_invalid">Địa chỉ này có vẻ chưa phải là địa chỉ mạng nội bộ.</string>
+    <string name="doctor_port_upnp_section">Tự động (UPnP)</string>
+    <string name="doctor_port_gateway_found">Router của bạn chấp nhận UPnP</string>
+    <string name="doctor_port_gateway_missing">Không tìm thấy router hỗ trợ UPnP trên mạng này</string>
+    <string name="doctor_port_gateway_checking">Đang kiểm tra router của bạn…</string>
+    <string name="doctor_port_wan">Router báo địa chỉ Internet của nó là %1$s</string>
+    <string name="doctor_port_map">Tự động chuyển tiếp các cổng</string>
+    <string name="doctor_port_renew">Gia hạn chuyển tiếp cổng</string>
+    <string name="doctor_port_remove">Xóa chuyển tiếp cổng</string>
+    <string name="doctor_port_mapped">Đã chuyển tiếp tất cả các cổng.</string>
+    <string name="doctor_port_removed">Đã xóa chuyển tiếp cổng.</string>
+    <string name="doctor_port_failed">Router đã từ chối yêu cầu.</string>
+    <string name="doctor_port_no_gateway">Mạng này không có router hỗ trợ UPnP nên không có gì bị thay đổi. Hãy dùng danh sách thủ công bên dưới.</string>
+    <string name="doctor_port_not_same_lan">Điện thoại không ở cùng mạng với máy chơi game nên không có gì bị thay đổi. Hãy kết nối Wi-Fi ở nhà rồi thử lại.</string>
+    <string name="doctor_port_partial">Một số cổng bị từ chối, thường là vì đã có thứ khác dùng chúng.</string>
+    <string name="doctor_port_upnp_disabled">Ánh xạ tự động tạm thời không khả dụng. Hãy đặt các cổng thủ công bên dưới.</string>
+    <string name="doctor_port_permanent_lease">Router của bạn chỉ chấp nhận ánh xạ vĩnh viễn. Khi không còn cần nữa, hãy quay lại đây để xóa.</string>
+    <string name="doctor_port_entry_ok">Đã chuyển tiếp</string>
+    <string name="doctor_port_entry_failed">Bị từ chối</string>
+    <string name="doctor_port_role_wake">Đánh thức</string>
+    <string name="doctor_port_role_control">Điều khiển</string>
+    <string name="doctor_port_role_data">Hình ảnh và âm thanh</string>
+    <string name="doctor_port_manual_section">Thiết lập thủ công</string>
+    <string name="doctor_port_manual_steps">Hãy mở trang quản trị router, tìm mục chuyển tiếp cổng, rồi thêm mỗi dòng bên dưới thành một quy tắc. Mỗi quy tắc trỏ tới địa chỉ máy chơi game ở trên, và dùng cùng một số cho cổng ngoài lẫn cổng trong.</string>
+    <string name="doctor_port_copy">Sao chép các cài đặt này</string>
+    <string name="doctor_port_router_hint">Trang quản trị thường nằm ở một trong các địa chỉ sau:</string>
+    <string name="doctor_port_security_note">Chuyển tiếp cổng sẽ mở máy chơi game ra Internet. Nên ưu tiên dùng VPN đưa điện thoại vào cùng mạng với máy chơi game, và xóa các chuyển tiếp khi không còn cần nữa.</string>
+
+    <string name="doctor_check_upnp_title">UPnP của router</string>
+    <string name="doctor_check_upnp_pass">Router của bạn chấp nhận chuyển tiếp cổng tự động</string>
+    <string name="doctor_check_upnp_warn">Không có router hỗ trợ UPnP trên mạng này</string>
+    <string name="doctor_check_upnp_unknown">Không kiểm tra được router</string>
+    <string name="doctor_check_upnp_fix">Tính năng chuyển tiếp tự động không khả dụng, nên hãy đặt cổng thủ công tại Cài đặt → Chuyển tiếp cổng trên router. Mọi thứ khác vẫn hoạt động bình thường.</string>
+    <string name="doctor_check_nat_title">Chuyển đổi địa chỉ mạng</string>
+    <string name="doctor_check_nat_pass">Mạng của bạn cho phép kết nối trực tiếp</string>
+    <string name="doctor_check_nat_cgnat">Nhà mạng của bạn dùng chung một địa chỉ cho nhiều hộ gia đình</string>
+    <string name="doctor_check_nat_symmetric">Mạng của bạn cấp một cổng khác nhau cho mỗi đích đến</string>
+    <string name="doctor_check_nat_random_ports">Cổng được cấp ngẫu nhiên nên cần phải đoán</string>
+    <string name="doctor_check_nat_skipped">Không kết nối được tới máy chủ kiểm tra</string>
+    <string name="doctor_check_nat_fix">Kết nối trực tiếp thường thất bại trong trường hợp này. Hãy thử mạng khác, hoặc dùng VPN đưa điện thoại vào cùng mạng với máy chơi game.</string>
+    <string name="doctor_check_public_ip_title">Địa chỉ IPv4 công khai</string>
+    <string name="doctor_check_public_ip_pass">Mạng này có địa chỉ IPv4 công khai</string>
+    <string name="doctor_check_public_ip_fail">Mạng này không có địa chỉ IPv4 công khai</string>
+    <string name="doctor_check_public_ip_skipped">Không kết nối được tới máy chủ kiểm tra</string>
+    <string name="doctor_check_public_ip_fix">Tính năng chơi từ xa cần IPv4. Hãy chuyển sang mạng có cung cấp IPv4.</string>
+    <string name="doctor_check_account_title">Tài khoản</string>
+    <string name="doctor_check_account_ready">Điện thoại này có tài khoản có thể dùng để chơi từ xa</string>
+    <string name="doctor_check_account_none">Điện thoại này không lưu tài khoản nào</string>
+    <string name="doctor_check_account_none_fix">Hãy đăng nhập từ màn hình thiết lập ban đầu hoặc từ Cài đặt → Tài khoản, rồi chạy lại phần kiểm tra này.</string>
+    <string name="doctor_check_account_needs_relogin">Thông tin đăng nhập đã lưu không dùng được để chơi từ xa</string>
+    <string name="doctor_check_account_needs_relogin_fix">Hãy đăng nhập lại bằng chính tài khoản đó. Ghép nối trong mạng nội bộ vẫn hoạt động bình thường, nhưng chơi từ xa cần đăng nhập lại.</string>
+    <string name="doctor_check_device_title">Khả năng của thiết bị</string>
+    <string name="doctor_check_device_ok">%1$s bộ nhớ, có giải mã H.264 bằng phần cứng</string>
+    <string name="doctor_check_device_warn">Điện thoại này có thể gặp khó khi stream: %1$s</string>
+    <string name="doctor_check_device_fix">Hãy đặt hình về 720p / 30 fps trong Cài đặt. Điện thoại này vẫn stream được, nhưng các mức cao hơn sẽ giật hoặc rớt kết nối.</string>
+    <string name="doctor_check_device_reason_separator">", "</string>
+    <string name="doctor_check_device_reason_ram">bộ nhớ dưới 4 GB</string>
+    <string name="doctor_check_device_reason_low_ram">chế độ thiết bị ít bộ nhớ</string>
+    <string name="doctor_check_device_reason_decoder">không có bộ giải mã video phần cứng</string>
+
+    <!-- 外接顯示（13 §5.4）：回答「線插了但 app 沒反應」 -->
+    <string name="doctor_check_external_display_title">Màn hình ngoài</string>
+    <string name="doctor_check_external_display_ready">Đã có màn hình ngoài được kết nối, nên khi stream hình có thể gửi sang đó</string>
+    <string name="doctor_check_external_display_none">Hiện không có màn hình ngoài nào được kết nối</string>
+    <string name="doctor_check_external_display_fix">Nếu cáp đã cắm rồi thì có thể điện thoại này không xuất được hình qua USB-C. Nhiều máy tầm trung không làm được, và cắm thử mới biết. Truyền màn hình không dây từ cài đặt hệ thống cũng dùng được, chỉ là trễ hơn.</string>
+
+    <!--
+      2026-10 大陸等地區的遠端連線：PSN 連線、VPN 繞過、主機網路三項、分享遠端診斷記錄。
+      「PlayStation Network」「PSN」屬 app 內敘述性使用（04 §5.6 收窄後允許）。
+      「Settings, PSN connection proxy」引用 app 模組 settings_row_psn_proxy 的字面，各語言要跟著那條走。
+      doctor_check_host_detail_measured 的 %2$s 是系統產生的相對時間（「3 hours ago」），本身已在地化。
+    -->
+    <string name="doctor_action_open_settings">Mở Cài đặt</string>
+    <string name="doctor_share_diagnostics">Chia sẻ nhật ký kết nối từ xa</string>
+    <string name="doctor_share_diagnostics_subject">Nhật ký kết nối từ xa của Relaypad</string>
+
+    <string name="doctor_check_vpn_bypass_ok">VPN đang bật, nhưng tính năng chơi từ xa tự động đưa luồng game đi vòng qua nó</string>
+    <string name="doctor_check_vpn_bypass_blocked">Ứng dụng VPN hoặc proxy này không cho ứng dụng khác đi vòng qua, nên luồng game khi chơi từ xa bị chặn</string>
+    <string name="doctor_check_vpn_bypass_fix">Trong ứng dụng VPN hoặc proxy, hãy thêm Relaypad vào danh sách bỏ qua của nó (proxy theo ứng dụng), rồi thiết lập Cài đặt → Proxy kết nối PSN để lưu lượng PSN vẫn đi qua proxy của bạn.</string>
+
+    <string name="doctor_check_psn_title">Kết nối PlayStation Network</string>
+    <string name="doctor_check_psn_pass">Kết nối được từ điện thoại này</string>
+    <string name="doctor_check_psn_pass_proxy">Kết nối được qua proxy của bạn</string>
+    <string name="doctor_check_psn_slow">Kết nối được nhưng chậm, nên việc đăng nhập và kết nối từ xa sẽ lâu hơn</string>
+    <string name="doctor_check_psn_fail">Không kết nối được tới PlayStation Network từ điện thoại này</string>
+    <string name="doctor_check_psn_fail_proxy">Không kết nối được tới PlayStation Network qua proxy trong Cài đặt</string>
+    <string name="doctor_check_psn_skipped">Chưa kiểm tra xong trong thời gian cho phép</string>
+    <string name="doctor_check_psn_fix">Nếu PlayStation Network bị chặn hoặc chậm ở nơi bạn ở, hãy thiết lập tại Cài đặt → Proxy kết nối PSN. Chỉ lưu lượng PSN đi qua proxy; luồng game vẫn kết nối trực tiếp.</string>
+    <string name="doctor_check_psn_fix_proxy">Hãy đảm bảo ứng dụng proxy đang chạy, và cổng tại Cài đặt → Proxy kết nối PSN khớp với cổng mà ứng dụng đó dùng.</string>
+
+    <string name="doctor_section_host_network">Mạng nhà của máy chơi game</string>
+    <string name="doctor_section_host_network_hint">Các mục ở trên là về mạng mà điện thoại đang dùng. Các mục dưới đây là về mạng phía máy chơi game.</string>
+    <string name="doctor_check_host_detail_measured">%1$s (kiểm tra lần cuối %2$s)</string>
+    <string name="doctor_check_host_unknown">Chưa kiểm tra. Hãy chạy chẩn đoán một lần khi điện thoại đang dùng Wi-Fi của máy chơi game, hoặc kết nối từ xa một lần.</string>
+
+    <string name="doctor_check_host_public_title">Địa chỉ công khai của máy chơi game</string>
+    <string name="doctor_check_host_public_ok">Mạng của máy chơi game có địa chỉ IP công khai riêng</string>
+    <string name="doctor_check_host_public_cgnat">Nhà mạng phía máy chơi game dùng chung một địa chỉ cho nhiều hộ gia đình (CGNAT)</string>
+    <string name="doctor_check_host_public_double_nat">Máy chơi game nằm sau hai router (NAT kép)</string>
+    <string name="doctor_check_host_public_cgnat_fix">Với địa chỉ dùng chung, kết nối trực tiếp từ bên ngoài gần như không bao giờ thành công, và chuyển tiếp cổng cũng không giúp được. Hãy xin nhà mạng cấp địa chỉ IP công khai, hoặc dùng VPN về mạng nhà như Tailscale để đưa điện thoại vào mạng nhà bạn.</string>
+    <string name="doctor_check_host_public_double_nat_fix">Thường đây là modem của nhà mạng cộng với router của riêng bạn. Hãy chuyển modem sang chế độ bridge, hoặc bật DMZ trên modem và trỏ nó tới router của bạn.</string>
+
+    <string name="doctor_check_host_upnp_title">UPnP của router phía máy chơi game</string>
+    <string name="doctor_check_host_upnp_ok">Router ở nhà chấp nhận chuyển tiếp cổng tự động</string>
+    <string name="doctor_check_host_upnp_off">Router ở nhà đang tắt UPnP</string>
+    <string name="doctor_check_host_upnp_fix">Hãy bật UPnP trong phần cài đặt của router ở nhà, hoặc chuyển tiếp cổng thủ công ở trang Cổng trên router khi bạn đang ở nhà.</string>
+
+    <string name="doctor_check_host_nat_title">Loại NAT của máy chơi game</string>
+    <string name="doctor_check_host_nat_ok">Router ở nhà giữ cổng ổn định, nên kết nối trực tiếp hoạt động được</string>
+    <string name="doctor_check_host_nat_strict">Router ở nhà cấp cổng một cách khó đoán, nên kết nối trực tiếp thường thất bại</string>
+    <string name="doctor_check_host_nat_fix">Hãy bật UPnP trên router ở nhà hoặc chuyển tiếp cổng thủ công. Nếu mục kiểm tra địa chỉ ở trên cho thấy địa chỉ dùng chung thì cách này không giúp được, khi đó hãy dùng VPN về mạng nhà.</string>
+</resources>

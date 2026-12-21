@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 元件內建的無障礙描述 -->
+    <string name="rp_expand">Uitvouwen</string>
+    <string name="rp_collapse">Samenvouwen</string>
+    <string name="rp_close">Sluiten</string>
+    <string name="rp_check_passed">Geslaagd</string>
+    <string name="rp_check_failed">Mislukt</string>
+    <string name="rp_step_of">Stap %1$d van %2$d</string>
+</resources>

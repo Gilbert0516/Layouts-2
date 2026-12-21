@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AI 副駕駛：串流頁入口、提問列、字幕條、錯誤文案（docs/23/06 §3.2、§3.3、§3.9）。 -->
+<resources>
+    <!-- HUD 入口（無障礙描述） -->
+    <string name="copilot_hud_voice">Спросить ИИ голосом</string>
+
+    <!-- 提問列 -->
+    <string name="copilot_prompt_listening">Слушаю…</string>
+    <string name="copilot_prompt_mic">Удерживайте, чтобы говорить</string>
+    <string name="copilot_prompt_no_speech">Не удалось разобрать. Удерживайте и скажите ещё раз</string>
+    <string name="copilot_prompt_mic_denied">Нет доступа к микрофону. Напишите текстом в панели гайдов</string>
+    <string name="copilot_close">Закрыть</string>
+
+    <!-- 字幕條 -->
+    <string name="copilot_bar_thinking">Думаю…</string>
+    <string name="copilot_bar_guess">Предположение</string>
+    <string name="copilot_bar_expand">Показать ответ полностью</string>
+    <string name="copilot_bar_collapse">Свернуть</string>
+    <string name="copilot_open_settings">Открыть настройки</string>
+
+    <!-- 快捷面板 -->
+    <string name="copilot_panel_title">ИИ-помощник</string>
+    <string name="copilot_panel_enabled">Вопросы об экране</string>
+    <string name="copilot_panel_enabled_subtitle">Картинка отправляется провайдеру, только когда вы спрашиваете</string>
+    <string name="copilot_panel_describe">Описать экран</string>
+
+    <!-- 錯誤：每一種 CopilotError 一條 -->
+    <string name="copilot_bar_error_no_key">Сначала добавьте API-ключ в настройках</string>
+    <string name="copilot_bar_error_unauthorized">Ключ не принят. Проверьте его в настройках</string>
+    <string name="copilot_bar_error_rate_limited">Слишком много вопросов сразу. Подождите немного и попробуйте снова</string>
+    <string name="copilot_bar_error_timeout">Провайдер не ответил</string>
+    <string name="copilot_bar_error_network">Не удаётся связаться с провайдером. Проверьте подключение</string>
+    <string name="copilot_bar_error_refused">На это я отвечать не буду</string>
+    <string name="copilot_bar_error_server">У провайдера неполадки. Попробуйте позже</string>
+    <string name="copilot_bar_error_malformed">Ответ пришёл искажённым. Спросите ещё раз</string>
+    <string name="copilot_bar_error_unknown">Что-то пошло не так. Попробуйте ещё раз</string>
+    <string name="copilot_bar_error_search_disabled">Организация этого ключа отключила веб-поиск.</string>
+
+    <!-- 攻略面板（docs/23/08 §2.2、§2.3） -->
+    <string name="copilot_hud_guide">Гайд по игре</string>
+    <string name="copilot_panel_guide">Панель гайдов</string>
+    <string name="copilot_guide_title">Гайд</string>
+    <string name="copilot_guide_tab_current">Текущий</string>
+    <string name="copilot_guide_tab_recent">Недавние</string>
+    <string name="copilot_guide_game_hint">Название игры (так точнее)</string>
+    <string name="copilot_guide_topic_hint">С чем нужна помощь?</string>
+    <string name="copilot_guide_search">Найти</string>
+    <string name="copilot_guide_cancel">Отмена</string>
+    <string name="copilot_guide_quick_boss">Бой с боссом</string>
+    <string name="copilot_guide_quick_stuck">Застрял по сюжету</string>
+    <string name="copilot_guide_quick_collect">Коллекционные предметы</string>
+    <string name="copilot_guide_quick_build">Билд и навыки</string>
+    <string name="copilot_guide_quick_start">Советы новичкам</string>
+    <string name="copilot_guide_suggest_loading">Определяю игру по экрану…</string>
+    <string name="copilot_guide_suggest_refresh">Определить заново</string>
+    <string name="copilot_guide_searching">Поиск…</string>
+    <string name="copilot_guide_searching_query">Ищу: %1$s</string>
+    <plurals name="copilot_guide_searched_count">
+        <item quantity="one">%1$d запрос</item>
+        <item quantity="few">%1$d запроса</item>
+        <item quantity="many">%1$d запросов</item>
+        <item quantity="other">%1$d запроса</item>
+    </plurals>
+    <string name="copilot_guide_elapsed">%1$d с</string>
+    <string name="copilot_guide_plain_notice">Без веб-поиска: написано по собственным знаниям модели и может быть устаревшим.</string>
+    <string name="copilot_guide_search_incomplete">Часть запросов не выполнилась.</string>
+    <string name="copilot_guide_sources">Источники</string>
+    <string name="copilot_guide_version">v%1$d</string>
+    <string name="copilot_guide_copy">Копировать</string>
+    <string name="copilot_guide_copied">Скопировано</string>
+    <string name="copilot_guide_followup_hint">Уточните вопрос или попросите переписать…</string>
+    <string name="copilot_guide_attach_frame">Приложить текущий экран</string>
+    <string name="copilot_guide_send">Отправить</string>
+    <string name="copilot_guide_recent_empty">Здесь сохраняются найденные гайды.</string>
+    <string name="copilot_guide_delete">Удалить</string>
+    <string name="copilot_guide_disclaimer">Если подсказки в игре расходятся с гайдом, верьте игре.</string>
+    <string name="copilot_guide_unknown_game">Неизвестная игра</string>
+    <string name="copilot_guide_section_summary">Кратко</string>
+    <string name="copilot_guide_section_prep">Подготовка</string>
+    <string name="copilot_guide_section_steps">Шаги</string>
+    <string name="copilot_guide_section_pitfalls">Частые ошибки</string>
+    <string name="copilot_guide_step_done">Выполнено</string>
+    <string name="copilot_guide_step_todo">Не выполнено</string>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        直播 alert 的文案（docs/28 §5.1）：畫進直播畫面，觀眾看得到。%1$s 是對方的名字（平台上的顯示名稱）。
+        要短，一行內放得下；畫面上最多兩行，超過會被截斷。
+    -->
+    <string name="live_chat_alert_follow">%1$s 关注了你</string>
+    <string name="live_chat_alert_subscribe">%1$s 订阅了频道</string>
+    <!-- 續訂：%2$d 是累計訂閱了幾個月 -->
+    <plurals name="live_chat_alert_resubscribe">
+        <item quantity="other">%1$s 已连续订阅 %2$d 个月</item>
+    </plurals>
+    <!-- 贈送訂閱（Twitch 的 gift sub、YouTube 的會員贈送） -->
+    <string name="live_chat_alert_gift">%1$s 赠送了订阅</string>
+    <!-- Twitch 的小奇點（Bits）：%2$d 是數量 -->
+    <plurals name="live_chat_alert_bits">
+        <item quantity="other">%1$s 送出了 %2$d 个 Bits</item>
+    </plurals>
+    <!-- 付費留言（YouTube Super Chat 這類）：%2$s 是已經格式化好的金額，例如「$5」「¥500」 -->
+    <string name="live_chat_alert_tip">%1$s 打赏了 %2$s</string>
+    <!-- 揪團（raid）：別的主播帶著觀眾過來，%2$d 是帶來的人數 -->
+    <plurals name="live_chat_alert_raid">
+        <item quantity="other">%1$s 带着 %2$d 位观众来突袭</item>
+    </plurals>
+    <!-- 匿名送禮、匿名小奇點時代替名字 -->
+    <string name="live_chat_anonymous">匿名</string>
+
+    <!-- 聊天朗讀（只進主播耳機，不進直播）：%1$s 是作者、%2$s 是訊息內容。各語言用自己的冒號與停頓 -->
+    <string name="live_chat_read_aloud_line">%1$s 说：%2$s</string>
+</resources>

@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AI 副駕駛：設定頁、語音指令表（docs/23/06 §3.6、§3.8、§3.11）。服務商與產品名不翻譯。 -->
+<resources>
+    <!-- 設定頁入口 -->
+    <string name="copilot_section">AI 코파일럿</string>
+    <string name="copilot_settings_row">AI 코파일럿</string>
+    <string name="copilot_settings_row_subtitle">스트리밍 화면에서 공략 검색, 음성 명령, 화면 설명</string>
+
+    <!-- 設定頁 -->
+    <string name="copilot_title">AI 코파일럿</string>
+    <string name="copilot_remote_off">이 기능은 지금 꺼져 있어요.</string>
+    <string name="copilot_enable">AI 코파일럿 사용</string>
+    <string name="copilot_enable_subtitle">스트리밍 화면을 길게 눌러 보이는 걸 물어보세요</string>
+    <string name="copilot_not_set_up">아직 설정하지 않았어요. 제공업체를 고르고 키를 추가하세요.</string>
+
+    <string name="copilot_section_provider">제공업체</string>
+    <string name="copilot_provider_anthropic">Anthropic</string>
+    <string name="copilot_provider_anthropic_desc">내 Anthropic 키로 Claude 모델을 사용해요</string>
+    <string name="copilot_provider_google">Google</string>
+    <string name="copilot_provider_google_desc">내 Google AI Studio 키로 Gemini 모델을 사용해요</string>
+    <string name="copilot_provider_deepseek">DeepSeek</string>
+    <string name="copilot_provider_deepseek_desc">내 DeepSeek 키로 DeepSeek V4.1 Flash 모델을 사용해요</string>
+    <string name="copilot_provider_openai">OpenAI 호환</string>
+    <string name="copilot_provider_openai_desc">OpenAI, OpenRouter, Ollama 등 호환되는 모든 엔드포인트</string>
+    <string name="copilot_provider_short_anthropic">Anthropic</string>
+    <string name="copilot_provider_short_google">Google</string>
+    <string name="copilot_provider_short_deepseek">DeepSeek</string>
+    <string name="copilot_provider_short_openai">OpenAI</string>
+    <string name="copilot_get_key">키 발급받기</string>
+    <string name="copilot_price_format">질문 1회에 약 $%1$s</string>
+    <string name="copilot_price_unknown">비용은 엔드포인트에 따라 달라요</string>
+
+    <string name="copilot_key_saved">저장된 키</string>
+    <string name="copilot_key_stored_note">이 휴대폰에만 암호화해서 저장해요.</string>
+    <string name="copilot_key_clear">지우기</string>
+    <string name="copilot_key_label">API 키</string>
+    <string name="copilot_key_label_replace">키 바꾸기</string>
+    <string name="copilot_key_placeholder">여기에 키를 붙여 넣으세요</string>
+    <string name="copilot_key_show">보기</string>
+    <string name="copilot_key_hide">숨기기</string>
+    <string name="copilot_key_paste">붙여넣기</string>
+    <string name="copilot_key_save">저장</string>
+    <string name="copilot_key_warning_format">%1$s 키처럼 보여요. 그래도 저장할 수 있어요.</string>
+
+    <string name="copilot_model_label">모델</string>
+    <string name="copilot_model_placeholder_empty">모델 이름 입력</string>
+    <string name="copilot_base_url_label">Base URL</string>
+
+    <string name="copilot_probe">연결 테스트</string>
+    <string name="copilot_probe_running">테스트 중…</string>
+    <string name="copilot_probe_ok_format">%1$d ms 만에 연결됐어요. 응답: %2$s</string>
+    <string name="copilot_probe_missing_base_url">Base URL을 먼저 입력하세요.</string>
+    <string name="copilot_probe_missing_model">모델 이름을 먼저 입력하세요.</string>
+
+    <string name="copilot_error_no_key">먼저 키를 추가하세요.</string>
+    <string name="copilot_error_unauthorized">키가 거부됐어요. 빠진 부분은 없는지, 이 제공업체의 키가 맞는지 확인하세요.</string>
+    <string name="copilot_error_rate_limited">요청이 너무 많거나 계정 크레딧이 떨어졌어요. 나중에 다시 시도하세요.</string>
+    <string name="copilot_error_timeout">제시간에 응답이 오지 않았어요. 연결을 확인하세요.</string>
+    <string name="copilot_error_network">제공업체에 연결할 수 없어요. 연결을 확인하세요.</string>
+    <string name="copilot_error_refused">모델이 답변을 거절했어요.</string>
+    <string name="copilot_error_server_format">제공업체 쪽에 문제가 생겼어요(%1$d). 나중에 다시 시도하세요.</string>
+    <string name="copilot_error_malformed">읽을 수 없는 형식으로 응답이 왔어요. 모델 이름을 확인하세요.</string>
+    <string name="copilot_error_unknown">문제가 생겼어요. 다시 시도하세요.</string>
+    <string name="copilot_error_search_disabled">이 키가 속한 조직에서 웹 검색을 꺼 두었어요.</string>
+
+    <string name="copilot_section_behavior">동작 방식</string>
+    <string name="copilot_long_press">길게 눌러 공략 보기</string>
+    <string name="copilot_long_press_subtitle">스트리밍 화면을 길게 누르면 공략 패널이 열려요</string>
+    <string name="copilot_tts">답변 소리 내어 읽기</string>
+    <string name="copilot_tts_subtitle">휴대폰의 텍스트 음성 변환을 사용해요</string>
+
+    <string name="copilot_section_guide">공략 검색</string>
+    <string name="copilot_guide_depth">검색 깊이</string>
+    <string name="copilot_guide_depth_subtitle">공략 하나에 쓸 수 있는 웹 검색 횟수</string>
+    <string name="copilot_guide_depth_low">가볍게 (최대 3회)</string>
+    <string name="copilot_guide_depth_medium">표준 (최대 5회)</string>
+    <string name="copilot_guide_depth_high">꼼꼼하게 (최대 8회)</string>
+    <string name="copilot_guide_english">영어로도 검색</string>
+    <string name="copilot_guide_english_subtitle">영어 자료가 가장 풍부한 경우가 많아요. 공략은 그대로 내 언어로 작성돼요</string>
+    <string name="copilot_guide_price">공략 1개당 예상 비용</string>
+    <string name="copilot_guide_price_value">약 $%1$s</string>
+    <string name="copilot_guide_clear">저장된 공략 삭제</string>
+    <plurals name="copilot_guide_clear_subtitle">
+        <item quantity="other">이 휴대폰에 공략 %1$d개 저장됨</item>
+    </plurals>
+    <string name="copilot_guide_clear_confirm">저장된 공략을 모두 삭제할까요? 되돌릴 수 없어요.</string>
+
+    <string name="copilot_section_voice">음성 명령</string>
+    <string name="copilot_voice_row">음성 명령</string>
+    <string name="copilot_voice_row_subtitle">‘지도 열어 줘’라고 말하면 바로 버튼을 눌러요. 모델은 쓰지 않아요</string>
+
+    <string name="copilot_section_usage">사용량</string>
+    <string name="copilot_usage_title">이번 달</string>
+    <string name="copilot_usage_subtitle">이 휴대폰에서만 집계하고 업로드하지 않아요. 비용은 추정치예요.</string>
+    <plurals name="copilot_usage_value">
+        <item quantity="other">질문 %1$d회 · 약 $%2$s</item>
+    </plurals>
+    <plurals name="copilot_usage_searches">
+        <item quantity="other">웹 검색 %1$d회</item>
+    </plurals>
+
+    <string name="copilot_privacy_title">키를 저장하기 전에</string>
+    <string name="copilot_privacy_body">화면은 질문할 때만, 여기서 설정한 제공업체에만 보내요. 중간에 저희 서버가 없어서 질문이나 화면을 볼 수 없고, 기록도 남기지 않아요.</string>
+    <string name="copilot_privacy_ok">알겠어요</string>
+    <string name="copilot_action_cancel">취소</string>
+
+    <!-- 語音指令表 -->
+    <string name="copilot_voice_title">음성 명령</string>
+    <string name="copilot_voice_intro">명령과 일치하면 모델에 묻지 않고 바로 실행해요. 명령을 누르면 누를 버튼을 바꾸거나 나만의 표현을 추가할 수 있어요.</string>
+    <string name="copilot_voice_off">꺼짐</string>
+    <string name="copilot_voice_action_buttons_format">%1$s 누르기</string>
+    <string name="copilot_voice_action_changed_format">%1$s(변경됨)</string>
+    <string name="copilot_voice_action_screenshot">이 휴대폰에 스크린샷 저장</string>
+    <string name="copilot_voice_action_home">콘솔 홈 화면으로 이동</string>
+    <string name="copilot_voice_action_mic">콘솔 마이크 음소거 켜기/끄기</string>
+    <string name="copilot_voice_action_describe">화면에 보이는 것 설명</string>
+    <string name="copilot_voice_button">버튼</string>
+    <string name="copilot_voice_button_default">기본값</string>
+    <string name="copilot_voice_button_picker_title">어떤 버튼을 누를까요?</string>
+    <string name="copilot_voice_button_picker_text">이 명령을 말하면 한 번 눌러요.</string>
+    <string name="copilot_voice_synonyms">나만의 표현</string>
+    <string name="copilot_voice_synonyms_empty">아직은 기본 표현만 있어요.</string>
+    <string name="copilot_voice_synonym_label">표현 추가</string>
+    <string name="copilot_voice_synonym_placeholder">예: 지도 띄워 줘</string>
+    <string name="copilot_voice_synonym_add">추가</string>
+    <string name="copilot_voice_synonym_remove">삭제</string>
+
+    <string name="voice_cmd_name_map">지도 열기</string>
+    <string name="voice_cmd_name_pause">일시정지</string>
+    <string name="voice_cmd_name_screenshot">스크린샷</string>
+    <string name="voice_cmd_name_share">공유</string>
+    <string name="voice_cmd_name_home">콘솔 홈</string>
+    <string name="voice_cmd_name_touchpad">터치패드</string>
+    <string name="voice_cmd_name_mic">콘솔 마이크</string>
+    <string name="voice_cmd_name_describe">화면 설명</string>
+
+    <!-- 改鍵選單的鍵名 -->
+    <string name="copilot_btn_cross">✕ 버튼</string>
+    <string name="copilot_btn_circle">○ 버튼</string>
+    <string name="copilot_btn_square">□ 버튼</string>
+    <string name="copilot_btn_triangle">△ 버튼</string>
+    <string name="copilot_btn_dpad_up">방향키 위</string>
+    <string name="copilot_btn_dpad_down">방향키 아래</string>
+    <string name="copilot_btn_dpad_left">방향키 왼쪽</string>
+    <string name="copilot_btn_dpad_right">방향키 오른쪽</string>
+    <string name="copilot_btn_share">Create/Share</string>
+    <string name="copilot_btn_touchpad">터치패드</string>
+    <string name="copilot_btn_ps">PS 버튼</string>
+</resources>

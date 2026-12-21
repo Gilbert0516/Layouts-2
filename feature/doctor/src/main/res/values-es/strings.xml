@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 頁面外框 -->
+    <string name="doctor_title">Diagnóstico de conexión</string>
+    <string name="doctor_back">Atrás</string>
+    <string name="doctor_status_checking">Comprobando…</string>
+    <string name="doctor_status_all_good">Todo correcto</string>
+    <string name="doctor_status_issue_one">1 problema</string>
+    <string name="doctor_status_issues">%1$d problemas</string>
+    <string name="doctor_how_to_fix">Cómo solucionarlo</string>
+    <string name="doctor_copy_report">Copiar informe</string>
+    <string name="doctor_share">Compartir</string>
+    <string name="doctor_run_again">Repetir</string>
+    <string name="doctor_copied">Informe copiado</string>
+    <string name="doctor_dismiss">Descartar</string>
+    <string name="doctor_share_unavailable">Ninguna app de este dispositivo puede compartir texto</string>
+    <string name="doctor_hint_no_console">Configura primero una consola y también se harán las comprobaciones que la necesitan.</string>
+
+    <!-- 報告文字（複製與分享用） -->
+    <string name="doctor_report_console">Consola</string>
+    <string name="doctor_report_generated">Generado</string>
+    <string name="doctor_report_fix">Solución</string>
+
+    <!-- 共用 -->
+    <string name="doctor_detail_pending">Comprobando…</string>
+    <string name="doctor_value_ms">%1$s ms</string>
+    <string name="doctor_value_mb">%1$d MB</string>
+    <string name="doctor_band_unknown">banda desconocida</string>
+
+    <!-- 01 手機網路類型與頻段 -->
+    <string name="doctor_check_network_title">Red del teléfono</string>
+    <string name="doctor_check_network_wifi">Wi-Fi, %1$s</string>
+    <string name="doctor_check_network_ethernet">Red por cable</string>
+    <string name="doctor_check_network_cellular">Datos móviles</string>
+    <string name="doctor_check_network_other">Conectado, pero ni por Wi-Fi ni por cable</string>
+    <string name="doctor_check_network_none">Sin conexión a ninguna red</string>
+    <string name="doctor_check_network_fix_band">La banda de 2.4 GHz está saturada y hace perder fotogramas. Conéctate a la red de 5 GHz o 6 GHz del mismo router.</string>
+    <string name="doctor_check_network_fix_cellular">El juego local necesita el teléfono y la consola en la misma red. Desactiva los datos móviles y conéctate a la Wi-Fi de casa.</string>
+    <string name="doctor_check_network_fix_none">Conecta primero el teléfono a la Wi-Fi de casa y repite la comprobación.</string>
+    <string name="doctor_check_network_fix_other">Conéctate a la Wi-Fi de casa para que el teléfono y la consola puedan verse.</string>
+
+    <!-- 02 與主機同網段 -->
+    <string name="doctor_check_subnet_title">Misma red que la consola</string>
+    <string name="doctor_check_subnet_pass">El teléfono (%1$s) y la consola (%2$s) comparten subred</string>
+    <string name="doctor_check_subnet_fail">El teléfono (%1$s) y la consola (%2$s) están en subredes distintas</string>
+    <string name="doctor_check_subnet_no_local">Este teléfono no tiene dirección IPv4 en la red actual</string>
+    <string name="doctor_check_subnet_skipped">No hay ninguna dirección de consola con la que comparar</string>
+    <string name="doctor_check_subnet_fix">Los dos dispositivos están detrás de routers distintos, o uno de ellos está en una red de invitados. Ponlos en el mismo router y desactiva el modo invitado y el aislamiento de AP.</string>
+
+    <!-- 03 主機狀態 -->
+    <string name="doctor_check_console_title">Estado de la consola</string>
+    <string name="doctor_check_console_ready">Lista para conectar</string>
+    <string name="doctor_check_console_standby">En modo de reposo</string>
+    <string name="doctor_check_console_missing">No responde en esta red</string>
+    <string name="doctor_check_console_skipped">Todavía no hay ninguna consola configurada</string>
+    <string name="doctor_check_console_fix_standby">Enciende la consola en Ajustes → Consolas con «Encender», o simplemente toca «Iniciar transmisión», que primero la enciende. Asegúrate también de que la consola tiene permitido encenderse desde un dispositivo de la red.</string>
+    <string name="doctor_check_console_fix_missing">Enciende la consola, comprueba que Remote Play está activado en ella y asegúrate de que está en la misma red que este teléfono.</string>
+    <string name="doctor_check_remote_play_title">Remote Play en la consola</string>
+    <string name="doctor_check_remote_play_on">Activado, según tu cuenta</string>
+    <string name="doctor_check_remote_play_off">Desactivado, según tu cuenta</string>
+    <string name="doctor_check_remote_play_refused">La consola rechazó la última conexión porque Remote Play estaba desactivado</string>
+    <string name="doctor_check_remote_play_unknown">No se puede comprobar desde este teléfono ahora mismo</string>
+    <string name="doctor_check_remote_play_fix">En la consola, ve a Ajustes → Sistema → Remote Play, activa Activar Remote Play y vuelve a conectarte.</string>
+
+    <!-- 04 主機有線或無線 -->
+
+    <!-- 05 到主機 RTT 與抖動 -->
+    <string name="doctor_check_rtt_title">Latencia y fluctuación</string>
+    <string name="doctor_check_rtt_detail">Media %1$s ms, fluctuación %2$s ms, %3$d de %4$d perdidos</string>
+    <string name="doctor_check_rtt_lost">La consola no responde en el puerto TCP 9295</string>
+    <string name="doctor_check_rtt_skipped">No hay ninguna dirección de consola que sondear</string>
+    <string name="doctor_check_rtt_fix_slow">Por encima de 30 ms en una red doméstica casi siempre significa Wi-Fi débil. Acércate al router, cambia a 5 GHz o conecta la consola por cable.</string>
+    <string name="doctor_check_rtt_fix_lost">Enciende la consola y comprueba que nada en el router bloquea el tráfico entre dispositivos.</string>
+
+    <!-- 06 上下行頻寬粗估 -->
+    <string name="doctor_check_bandwidth_title">Velocidad estimada del enlace</string>
+    <string name="doctor_check_bandwidth_detail">Bajada %1$s Mbps, subida %2$s Mbps (estimación del sistema)</string>
+    <string name="doctor_check_bandwidth_skipped">El sistema no informa de la velocidad del enlace en esta red</string>
+    <string name="doctor_check_bandwidth_fix">Por debajo de 15 Mbps la imagen se entrecorta. Baja la calidad de la transmisión o acércate al router.</string>
+
+    <!-- 07 VPN 與攔截 app -->
+    <string name="doctor_check_vpn_title">VPN y apps de filtrado</string>
+    <string name="doctor_check_vpn_pass">No hay ninguna VPN en la red activa</string>
+    <string name="doctor_check_vpn_fail">Una VPN o una app de filtrado controla la red activa</string>
+    <string name="doctor_check_vpn_tunnel">Hay una VPN activada, pero la consola responde a través de ella. Es la forma admitida de jugar desde fuera de tu red doméstica.</string>
+    <string name="doctor_check_vpn_fix">Las apps de VPN, DNS privado y bloqueo de anuncios pueden desviar el tráfico local y esconder la consola. En casa, desactívalas mientras juegas. Con una VPN doméstica, asegúrate de que enruta tu red de casa.</string>
+
+    <!-- 08 藍牙干擾 -->
+    <string name="doctor_check_bluetooth_title">Interferencias de Bluetooth</string>
+    <string name="doctor_check_bluetooth_off">El Bluetooth está desactivado</string>
+    <string name="doctor_check_bluetooth_pad">El Bluetooth está activado y hay un mando conectado</string>
+    <string name="doctor_check_bluetooth_idle">El Bluetooth y la Wi-Fi están en 2.4 GHz. Comparten la banda, lo que puede causar tirones.</string>
+    <string name="doctor_check_bluetooth_5ghz">El Bluetooth está activado, pero la Wi-Fi no está en 2.4 GHz. Eso no es problema.</string>
+    <string name="doctor_check_bluetooth_fix">Si la transmisión va a tirones, cambia la Wi-Fi a 5 GHz. Usa un cable USB para el mando solo si quieres evitar el Bluetooth por completo.</string>
+    <!-- 反饋郵件入口 -->
+    <string name="doctor_send_report">Escríbenos</string>
+    <string name="doctor_feedback_subject">Informe de conexión de Relaypad</string>
+
+    <string name="doctor_port_title">Puertos del router</string>
+    <string name="doctor_port_back">Atrás</string>
+    <string name="doctor_port_open">Abrir los ajustes de puertos del router</string>
+    <string name="doctor_port_console_section">Consola</string>
+    <string name="doctor_port_no_console">Todavía no hay ninguna consola emparejada</string>
+    <string name="doctor_port_generation_5">5.ª generación</string>
+    <string name="doctor_port_generation_4">4.ª generación</string>
+    <string name="doctor_port_address_label">Dirección de la consola en tu red doméstica</string>
+    <string name="doctor_port_address_hint">192.168.1.20</string>
+    <string name="doctor_port_address_invalid">Eso todavía no parece una dirección local.</string>
+    <string name="doctor_port_upnp_section">Automático (UPnP)</string>
+    <string name="doctor_port_gateway_found">Tu router admite UPnP</string>
+    <string name="doctor_port_gateway_missing">No se encontró ningún router con UPnP en esta red</string>
+    <string name="doctor_port_gateway_checking">Comprobando tu router…</string>
+    <string name="doctor_port_wan">El router indica %1$s como su dirección de internet</string>
+    <string name="doctor_port_map">Redirigir los puertos automáticamente</string>
+    <string name="doctor_port_renew">Renovar las redirecciones de puertos</string>
+    <string name="doctor_port_remove">Quitar las redirecciones de puertos</string>
+    <string name="doctor_port_mapped">Todos los puertos redirigidos.</string>
+    <string name="doctor_port_removed">Redirecciones de puertos quitadas.</string>
+    <string name="doctor_port_failed">El router rechazó la solicitud.</string>
+    <string name="doctor_port_no_gateway">Esta red no tiene ningún router con UPnP, así que no se cambió nada. Usa la lista manual de abajo.</string>
+    <string name="doctor_port_not_same_lan">Tu teléfono no está en la misma red que la consola, así que no se cambió nada. Conéctate al Wi-Fi de casa y vuelve a intentarlo.</string>
+    <string name="doctor_port_partial">Algunos puertos se rechazaron, normalmente porque ya los usa otra cosa.</string>
+    <string name="doctor_port_upnp_disabled">La redirección automática no está disponible temporalmente. Configura los puertos a mano más abajo.</string>
+    <string name="doctor_port_permanent_lease">Tu router solo admite redirecciones permanentes. Quítalas desde aquí cuando ya no las necesites.</string>
+    <string name="doctor_port_entry_ok">Redirigido</string>
+    <string name="doctor_port_entry_failed">Rechazado</string>
+    <string name="doctor_port_role_wake">Encendido</string>
+    <string name="doctor_port_role_control">Control</string>
+    <string name="doctor_port_role_data">Vídeo y audio</string>
+    <string name="doctor_port_manual_section">Configúralo a mano</string>
+    <string name="doctor_port_manual_steps">Abre la página de administración de tu router, busca la redirección de puertos y añade una regla por cada línea de abajo. Apunta cada regla a la dirección de la consola de arriba y usa el mismo número para el puerto externo y el interno.</string>
+    <string name="doctor_port_copy">Copiar estos ajustes</string>
+    <string name="doctor_port_router_hint">La página de administración suele estar en una de estas direcciones:</string>
+    <string name="doctor_port_security_note">Redirigir puertos expone la consola a internet. Es mejor una VPN que ponga tu teléfono en la misma red que la consola, y quita las redirecciones cuando ya no las necesites.</string>
+    <string name="doctor_check_upnp_title">UPnP del router</string>
+    <string name="doctor_check_upnp_pass">Tu router admite la redirección automática de puertos</string>
+    <string name="doctor_check_upnp_warn">Ningún router con UPnP en esta red</string>
+    <string name="doctor_check_upnp_unknown">No se pudo comprobar el router</string>
+    <string name="doctor_check_upnp_fix">La redirección automática no está disponible, así que configura los puertos a mano en Ajustes → Redirección de puertos del router. Todo lo demás sigue funcionando.</string>
+    <string name="doctor_check_nat_title">Traducción de direcciones de red</string>
+    <string name="doctor_check_nat_pass">Tu red permite una conexión directa</string>
+    <string name="doctor_check_nat_cgnat">Tu operador comparte una dirección entre muchas casas</string>
+    <string name="doctor_check_nat_symmetric">Tu red asigna un puerto distinto para cada destino</string>
+    <string name="doctor_check_nat_random_ports">Los puertos se asignan al azar, así que hay que adivinarlos</string>
+    <string name="doctor_check_nat_skipped">No se pudo contactar con un servidor de prueba</string>
+    <string name="doctor_check_nat_fix">Aquí las conexiones directas suelen fallar. Prueba con otra red o usa una VPN que ponga tu teléfono en la misma red que la consola.</string>
+    <string name="doctor_check_public_ip_title">Dirección IPv4 pública</string>
+    <string name="doctor_check_public_ip_pass">Esta red tiene una dirección IPv4 pública</string>
+    <string name="doctor_check_public_ip_fail">Esta red no tiene dirección IPv4 pública</string>
+    <string name="doctor_check_public_ip_skipped">No se pudo contactar con un servidor de prueba</string>
+    <string name="doctor_check_public_ip_fix">La conexión remota necesita IPv4. Cámbiate a una red que la proporcione.</string>
+    <string name="doctor_check_account_title">Cuenta</string>
+    <string name="doctor_check_account_ready">Este teléfono tiene una cuenta que sirve para Remote Play</string>
+    <string name="doctor_check_account_none">En este teléfono no hay ninguna cuenta guardada</string>
+    <string name="doctor_check_account_none_fix">Inicia sesión desde el asistente de configuración o desde Ajustes y vuelve a ejecutar esta comprobación.</string>
+    <string name="doctor_check_account_needs_relogin">La sesión guardada no sirve para Remote Play</string>
+    <string name="doctor_check_account_needs_relogin_fix">Vuelve a iniciar sesión con la misma cuenta. El emparejamiento local sigue funcionando, pero Remote Play necesita una sesión nueva.</string>
+    <string name="doctor_check_device_title">Capacidad del dispositivo</string>
+    <string name="doctor_check_device_ok">%1$s de memoria, con decodificación H.264 por hardware</string>
+    <string name="doctor_check_device_warn">Puede que este teléfono no dé la talla con la transmisión: %1$s</string>
+    <string name="doctor_check_device_fix">Pon la imagen a 720p / 30 fps en Ajustes. La transmisión sigue funcionando en este teléfono, pero con ajustes más altos se verá a tirones o se cortará.</string>
+    <string name="doctor_check_device_reason_separator">", "</string>
+    <string name="doctor_check_device_reason_ram">menos de 4 GB de memoria</string>
+    <string name="doctor_check_device_reason_low_ram">modo de dispositivo de poca memoria</string>
+    <string name="doctor_check_device_reason_decoder">sin decodificador de vídeo por hardware</string>
+
+    <!-- 外接顯示（13 §5.4）：回答「線插了但 app 沒反應」 -->
+    <string name="doctor_check_external_display_title">Pantalla externa</string>
+    <string name="doctor_check_external_display_ready">Hay una pantalla conectada, así que la imagen puede enviarse a ella mientras transmites</string>
+    <string name="doctor_check_external_display_none">Ahora mismo no hay ninguna pantalla externa conectada</string>
+    <string name="doctor_check_external_display_fix">Si el cable ya está enchufado, puede que este teléfono no sea capaz de sacar vídeo por el USB-C. Muchos teléfonos de gama media no pueden, y no hay forma de saberlo sin probar. La proyección inalámbrica desde los ajustes del sistema también sirve, con más retardo.</string>
+
+    <!--
+      2026-10 Conexión remota en regiones como China continental: conexión a PSN, exclusión de VPN, tres comprobaciones de la red de la consola y compartir el registro remoto.
+      «Ajustes → Proxy de conexión a PSN» cita literalmente settings_row_psn_proxy del módulo app.
+      En doctor_check_host_detail_measured, %2$s es un tiempo relativo generado por el sistema («hace 3 horas»), ya localizado.
+    -->
+    <string name="doctor_action_open_settings">Abrir Ajustes</string>
+    <string name="doctor_share_diagnostics">Compartir registro de conexión remota</string>
+    <string name="doctor_share_diagnostics_subject">Registro de conexión remota de Relaypad</string>
+
+    <string name="doctor_check_vpn_bypass_ok">Hay una VPN activada, pero la conexión remota hace que la transmisión del juego la esquive automáticamente</string>
+    <string name="doctor_check_vpn_bypass_blocked">Esta VPN o app de proxy no deja que otras apps la esquiven, así que bloquea la transmisión remota del juego</string>
+    <string name="doctor_check_vpn_bypass_fix">En tu app de VPN o de proxy, añade Relaypad a su lista de exclusión (proxy por aplicación) y luego configura Ajustes → Proxy de conexión a PSN para que el tráfico de PSN siga pasando por tu proxy.</string>
+
+    <string name="doctor_check_psn_title">Conexión a PlayStation Network</string>
+    <string name="doctor_check_psn_pass">Accesible desde este teléfono</string>
+    <string name="doctor_check_psn_pass_proxy">Accesible a través de tu proxy</string>
+    <string name="doctor_check_psn_slow">Accesible, pero lenta, así que el inicio de sesión y las conexiones remotas tardarán más</string>
+    <string name="doctor_check_psn_fail">No se puede conectar con PlayStation Network desde este teléfono</string>
+    <string name="doctor_check_psn_fail_proxy">No se puede conectar con PlayStation Network a través del proxy configurado en Ajustes</string>
+    <string name="doctor_check_psn_skipped">La comprobación no terminó a tiempo</string>
+    <string name="doctor_check_psn_fix">Si PlayStation Network está bloqueada o va lenta donde estás, configura un proxy en Ajustes → Proxy de conexión a PSN. Solo el tráfico de PSN pasa por el proxy; la transmisión del juego sigue conectándose directamente.</string>
+    <string name="doctor_check_psn_fix_proxy">Asegúrate de que tu app de proxy esté abierta y de que el puerto de Ajustes → Proxy de conexión a PSN coincida con el que usa.</string>
+
+    <string name="doctor_section_host_network">Red doméstica de la consola</string>
+    <string name="doctor_section_host_network_hint">Las comprobaciones de arriba tratan de la red a la que está conectado tu teléfono ahora mismo. Estas tratan de la red del lado de la consola.</string>
+    <string name="doctor_check_host_detail_measured">%1$s (última comprobación: %2$s)</string>
+    <string name="doctor_check_host_unknown">Aún sin comprobar. Ejecuta el diagnóstico de conexión una vez con el teléfono conectado al Wi-Fi de la consola, o conéctate en remoto una vez.</string>
+
+    <string name="doctor_check_host_public_title">Dirección pública de la consola</string>
+    <string name="doctor_check_host_public_ok">La red de la consola tiene su propia dirección IP pública</string>
+    <string name="doctor_check_host_public_cgnat">El operador de la consola comparte una dirección entre muchas casas (CGNAT)</string>
+    <string name="doctor_check_host_public_double_nat">La consola está detrás de dos routers (doble NAT)</string>
+    <string name="doctor_check_host_public_cgnat_fix">Con una dirección compartida, las conexiones directas desde fuera casi nunca funcionan, y redirigir puertos no sirve. Pide a tu operador una dirección IP pública o usa una VPN doméstica como Tailscale, que pone tu teléfono en tu red de casa.</string>
+    <string name="doctor_check_host_public_double_nat_fix">Normalmente es el módem del operador más tu propio router. Pon el módem en modo puente o activa la DMZ en el módem y apúntala a tu router.</string>
+
+    <string name="doctor_check_host_upnp_title">UPnP del router de la consola</string>
+    <string name="doctor_check_host_upnp_ok">El router de casa admite la redirección automática de puertos</string>
+    <string name="doctor_check_host_upnp_off">El router de casa tiene el UPnP desactivado</string>
+    <string name="doctor_check_host_upnp_fix">Activa el UPnP en los ajustes del router de casa, o redirige los puertos a mano en la página Puertos del router mientras estés en casa.</string>
+
+    <string name="doctor_check_host_nat_title">Tipo de NAT de la consola</string>
+    <string name="doctor_check_host_nat_ok">El router de casa mantiene los puertos estables, así que las conexiones directas funcionan</string>
+    <string name="doctor_check_host_nat_strict">El router de casa elige los puertos de forma impredecible, así que las conexiones directas suelen fallar</string>
+    <string name="doctor_check_host_nat_fix">Activa el UPnP en el router de casa o redirige los puertos a mano. Si la comprobación de dirección de arriba muestra una dirección compartida, eso no servirá, así que usa una VPN doméstica.</string>
+</resources>

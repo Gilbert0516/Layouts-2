@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tv_stream_pro_title">TV 스트리밍 잠금 해제</string>
+    <string name="tv_stream_pro_body">Android TV에서 스트리밍하려면 Pro가 필요해요. 같은 Google 계정으로 휴대폰에서 Pro를 이미 구매했다면 여기서도 열려요.</string>
+    <string name="tv_stream_pro_action">Pro 잠금 해제</string>
+    <string name="tv_stream_back">뒤로</string>
+    <string name="tv_stream_gamepad_title">컨트롤러를 연결하면 시작해요</string>
+    <string name="tv_stream_gamepad_body">블루투스로 이 TV와 컨트롤러를 페어링하거나 USB 케이블로 연결하세요. 연결되면 스트리밍이 자동으로 시작돼요.</string>
+    <string name="tv_stream_gamepad_lost">컨트롤러 연결이 끊겼어요. 다시 연결하면 계속 플레이할 수 있어요.</string>
+    <string name="tv_stream_back_again">뒤로를 한 번 더 누르면 세션이 끝나요</string>
+    <string name="tv_stream_panel_hint">리모컨의 확인 버튼을 누르거나 L1 + R1 + L3 + R3를 길게 누르면 퀵 패널이 열려요</string>
+    <string name="tv_stream_waking">콘솔 깨우는 중(%1$d번째 시도)</string>
+    <string name="tv_stream_waking_body">콘솔이 아직 응답하지 않아요. 깨우기 신호를 보냈고, 30초 정도 계속 시도할게요.</string>
+    <string name="tv_stream_on">켜짐</string>
+    <string name="tv_stream_off">꺼짐</string>
+</resources>

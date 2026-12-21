@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_feedback">Gửi phản hồi</string>
+    <string name="settings_feedback_desc">Thắc mắc, lỗi hay ý tưởng — hãy gửi email cho chúng tôi.</string>
+    <string name="feedback_subject">Phản hồi về Relaypad</string>
+    <string name="feedback_body_hint">Các thông tin bên dưới giúp nhà phát triển chẩn đoán vấn đề. Vui lòng giữ nguyên.</string>
+    <string name="feedback_body_prompt">Vui lòng mô tả vấn đề hoặc góp ý của bạn bên dưới:</string>
+    <string name="feedback_diagnostics_copied">Đã sao chép thông tin chẩn đoán</string>
+    <string name="error_no_app_to_handle">Không có ứng dụng nào xử lý được thao tác này.</string>
+</resources>

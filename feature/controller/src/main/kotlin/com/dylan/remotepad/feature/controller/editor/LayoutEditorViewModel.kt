@@ -1,0 +1,217 @@
+package com.dylan.remotepad.feature.controller.editor
+
+import androidx.lifecycle.SavedStateHandle
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.viewModelScope
+import com.dylan.remotepad.core.data.repo.PadLayoutRepository
+import com.dylan.remotepad.core.input.layout.BuiltInLayouts
+import com.dylan.remotepad.core.input.layout.PadLayout
+import com.dylan.remotepad.core.input.layout.PadLayoutJson
+import com.dylan.remotepad.core.input.layout.PadOrientation
+import com.dylan.remotepad.core.input.layout.toPadLayout
+import com.dylan.remotepad.core.input.layout.toStored
+import com.dylan.remotepad.feature.controller.ControllerRoutes
+import dagger.hilt.android.lifecycle.HiltViewModel
+import java.util.UUID
+import javax.inject.Inject
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.update
+import kotlinx.coroutines.launch
+
+data class EditorUiState(
+    val layout: PadLayout? = null,
+    val isBuiltIn: Boolean = false,
+    val selectedIndex: Int? = null,
+    val dirty: Boolean = false,
+    val safeArea: SafeArea = SafeArea.Full,
+    val presetMenuOpen: Boolean = false,
+    val message: EditorMessage? = null,
+    val saved: Boolean = false,
+    /**
+     * 這次進編輯器最後一次存檔的佈局 id；沒存過為 null。
+     *
+     * 內建佈局第一次改動會另存成新 id，離開時要把這個 id 交回手柄頁，
+     * 否則手柄頁記的還是內建 id、畫面停在改之前的樣子（19 B2c）。
+     */
+    val savedLayoutId: String? = null,
+    /** 面板展開中；收起後只剩邊緣的把手，整塊畫布都能點。 */
+    val panelExpanded: Boolean = true,
+    val panelSide: PanelSide = PanelSide.END,
+    /** 使用者手動換過邊之後就不再自動跟著選取跑。 */
+    val panelPinned: Boolean = false,
+    val dragging: Boolean = false,
+)
+
+/** 面板停靠的一側；START／END 交給 UI 依語系方向解讀。 */
+enum class PanelSide { START, END }
+
+enum class EditorMessage { SAVED, IMPORT_FAILED, IMPORTED, EXPORTED }
+
+/**
+ * 佈局編輯器（01 §4.2）：拖曳、縮放、透明度、隱藏、直橫向各自一份、預設、JSON 匯出匯入。
+ * 內建佈局不可覆寫，第一次改動時複製成使用者佈局。
+ */
+@HiltViewModel
+class LayoutEditorViewModel @Inject constructor(
+    savedState: SavedStateHandle,
+    private val repository: PadLayoutRepository,
+) : ViewModel() {
+
+    private val orientation: PadOrientation =
+        if (savedState.get<String>(ControllerRoutes.ARG_ORIENTATION) == "portrait") PadOrientation.PORTRAIT else PadOrientation.LANDSCAPE
+    private val requestedId: String? = savedState.get<String>(ControllerRoutes.ARG_LAYOUT)?.ifBlank { null }
+
+    private val _uiState = MutableStateFlow(EditorUiState())
+    val uiState: StateFlow<EditorUiState> = _uiState.asStateFlow()
+
+    val isLandscape: Boolean get() = orientation == PadOrientation.LANDSCAPE
+
+    private var width = 0f
+    private var height = 0f
+
+    init {
+        viewModelScope.launch {
+            val stored = requestedId?.let { repository.load(it) }
+            val layout = stored?.toPadLayout()
+                ?: requestedId?.let(BuiltInLayouts::byId)
+                ?: BuiltInLayouts.defaultFor(orientation)
+            val builtIn = stored?.isBuiltIn ?: (BuiltInLayouts.byId(layout.id) != null)
+            _uiState.update { it.copy(layout = layout, isBuiltIn = builtIn) }
+        }
+    }
+
+    fun onCanvasSize(w: Float, h: Float) {
+        width = w
+        height = h
+    }
+
+    fun setSafeArea(area: SafeArea) = _uiState.update { it.copy(safeArea = area) }
+
+    fun select(x: Float, y: Float) {
+        val layout = _uiState.value.layout ?: return
+        val index = EditorLogic.hitTest(layout, x, y, width, height)
+        _uiState.update { state ->
+            state.copy(
+                selectedIndex = index,
+                // 點中控件就展開面板；點空白處收起面板，把整塊畫布讓出來
+                panelExpanded = index != null,
+                panelSide = sideAvoiding(state, index?.let(layout.controls::getOrNull)),
+            )
+        }
+    }
+
+    fun onDragStart(x: Float, y: Float) {
+        select(x, y)
+        _uiState.update { it.copy(dragging = true) }
+    }
+
+    /** 放手時再判一次停靠邊：把控件拖過中線後，面板要讓到另一側去。 */
+    fun onDragEnd() = _uiState.update { state ->
+        state.copy(
+            dragging = false,
+            panelSide = sideAvoiding(state, state.selectedIndex?.let { state.layout?.controls?.getOrNull(it) }),
+        )
+    }
+
+    fun setPanelExpanded(expanded: Boolean) = _uiState.update { it.copy(panelExpanded = expanded) }
+
+    /** 手動換邊：換過就固定住，不再自動跟著選取跑。 */
+    fun togglePanelSide() = _uiState.update {
+        it.copy(
+            panelSide = if (it.panelSide == PanelSide.END) PanelSide.START else PanelSide.END,
+            panelPinned = true,
+        )
+    }
+
+    /** 面板停到選取控件的對側，免得擋住正在編輯的那顆鍵。 */
+    private fun sideAvoiding(state: EditorUiState, spec: com.dylan.remotepad.core.input.layout.PadControlSpec?): PanelSide = when {
+        state.panelPinned || spec == null -> state.panelSide
+        spec.centerX >= 0.5f -> PanelSide.START
+        else -> PanelSide.END
+    }
+
+    fun drag(dxPx: Float, dyPx: Float) = editSelected { spec, safe ->
+        EditorLogic.move(spec, dxPx, dyPx, safe, width, height)
+    }
+
+    fun setSize(size: Float) = editSelected { spec, safe -> EditorLogic.resize(spec, size, safe, width, height) }
+
+    fun setOpacity(opacity: Float) = editSelected { spec, _ -> EditorLogic.setOpacity(spec, opacity) }
+
+    fun toggleVisible() = editSelected { spec, _ -> spec.copy(visible = !spec.visible) }
+
+    private fun editSelected(transform: (spec: com.dylan.remotepad.core.input.layout.PadControlSpec, safe: SafeArea) -> com.dylan.remotepad.core.input.layout.PadControlSpec) {
+        val state = _uiState.value
+        val layout = state.layout ?: return
+        val index = state.selectedIndex ?: return
+        val edited = layout.copy(
+            controls = layout.controls.mapIndexed { i, c -> if (i == index) transform(c, state.safeArea) else c },
+        )
+        _uiState.update { it.copy(layout = fork(edited, it), isBuiltIn = false, dirty = true) }
+    }
+
+    private fun fork(layout: PadLayout, state: EditorUiState): PadLayout =
+        EditorLogic.forkIfBuiltIn(layout, state.isBuiltIn, "user.${UUID.randomUUID()}", COPY_SUFFIX)
+
+    fun setPresetMenuOpen(open: Boolean) = _uiState.update { it.copy(presetMenuOpen = open) }
+
+    /** 以某套內建佈局重置（保留目前 id 與名稱，內建則複製）。 */
+    fun resetToPreset(presetId: String) {
+        val preset = BuiltInLayouts.byId(presetId) ?: return
+        _uiState.update { state ->
+            val current = state.layout
+            val base = if (current != null && !state.isBuiltIn) preset.copy(id = current.id, name = current.name) else preset
+            state.copy(
+                layout = if (state.isBuiltIn || current == null) fork(base, state.copy(isBuiltIn = true)) else base,
+                isBuiltIn = false,
+                dirty = true,
+                selectedIndex = null,
+                presetMenuOpen = false,
+            )
+        }
+    }
+
+    fun exportJson(): String? = _uiState.value.layout?.let(PadLayoutJson::encodePretty)
+
+    fun onExported() = _uiState.update { it.copy(message = EditorMessage.EXPORTED) }
+
+    fun importJson(text: String) {
+        val imported = PadLayoutJson.decode(text).getOrNull()
+        if (imported == null) {
+            _uiState.update { it.copy(message = EditorMessage.IMPORT_FAILED) }
+            return
+        }
+        // 匯入的佈局一律成為新的使用者佈局，避免覆蓋內建或他人的 id
+        val layout = imported.copy(id = "user.${UUID.randomUUID()}", orientation = orientation)
+        _uiState.update { it.copy(layout = layout, isBuiltIn = false, dirty = true, selectedIndex = null, message = EditorMessage.IMPORTED) }
+    }
+
+    fun save() {
+        val state = _uiState.value
+        val layout = state.layout ?: return
+        viewModelScope.launch {
+            val existing = repository.load(layout.id)
+            val sortOrder = existing?.sortOrder ?: (repository.count() + 1)
+            val toSave = EditorLogic.forSave(layout, orientation)
+            repository.save(toSave.toStored(sortOrder, System.currentTimeMillis(), builtIn = false))
+            _uiState.update {
+                it.copy(
+                    // 存檔後畫面上的佈局也換成存進去的那份，下一次存檔的方向與 id 才一致
+                    layout = it.layout?.takeIf { l -> l.id == toSave.id }?.copy(orientation = toSave.orientation) ?: it.layout,
+                    dirty = false,
+                    saved = true,
+                    savedLayoutId = toSave.id,
+                    message = EditorMessage.SAVED,
+                )
+            }
+        }
+    }
+
+    fun dismissMessage() = _uiState.update { it.copy(message = null) }
+
+    private companion object {
+        const val COPY_SUFFIX = "•"
+    }
+}

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 設定頁新增列 -->
+    <string name="settings_section_pro">Pro</string>
+    <string name="settings_row_pro">Consigue Pro</string>
+    <string name="settings_row_pro_subtitle">1080p · 60 fps · Conexión remota · TV</string>
+    <string name="settings_row_pro_unlocked">Pro desbloqueado</string>
+    <string name="settings_row_pro_unlocked_subtitle">Todas las funciones Pro están disponibles en este dispositivo.</string>
+    <string name="settings_row_scaling">Escalado</string>
+    <string name="settings_row_scaling_subtitle">Toca para cambiar cómo llena la imagen la pantalla</string>
+    <string name="settings_row_mobile_data">Datos móviles</string>
+    <string name="settings_row_mobile_data_subtitle">Usar 720p a 30 fps con datos móviles</string>
+    <string name="settings_row_pip">Imagen en imagen</string>
+    <string name="settings_row_pip_subtitle">Seguir transmitiendo en una ventana pequeña al salir de la app</string>
+    <string name="settings_row_gamepads">Asignación de botones</string>
+    <string name="settings_row_gamepads_subtitle">Mandos físicos</string>
+    <string name="settings_row_privacy">Privacidad</string>
+    <string name="settings_row_privacy_subtitle">Qué recogemos y qué no</string>
+    <string name="settings_row_about">Acerca de</string>
+
+    <!-- 畫質頁 -->
+    <string name="quality_title">Calidad de imagen</string>
+    <string name="quality_section_resolution">Resolución</string>
+    <string name="quality_section_fps">Frecuencia de fotogramas</string>
+    <string name="quality_section_codec">Códec</string>
+    <string name="quality_section_scaling">Escalado</string>
+    <string name="quality_scaling_fit">Ajustar a la pantalla</string>
+    <string name="quality_scaling_fit_subtitle">Muestra la imagen completa; con bandas negras si las proporciones no coinciden</string>
+    <string name="quality_scaling_stretch">Estirar para llenar</string>
+    <string name="quality_scaling_stretch_subtitle">Llena la pantalla y deforma la imagen</string>
+    <string name="quality_scaling_crop">Ampliar para llenar</string>
+    <string name="quality_scaling_crop_subtitle">Llena la pantalla y recorta los bordes</string>
+    <string name="quality_section_bitrate">Tasa de bits</string>
+    <string name="quality_summary_format">%1$s · %2$d fps</string>
+    <string name="quality_fps_format">%1$d fps</string>
+    <string name="quality_bitrate_auto">Automática</string>
+    <string name="quality_bitrate_auto_subtitle">Usa la tasa de bits recomendada para la resolución</string>
+    <string name="quality_bitrate_manual">Manual</string>
+    <string name="quality_codec_unsupported_device">No compatible con este dispositivo</string>
+    <string name="quality_codec_unsupported_screen">Esta pantalla no admite HDR</string>
+    <string name="quality_codec_unavailable">No disponible por ahora</string>
+    <string name="quality_codec_ps5_only">Solo PS5; una PS4 siempre transmite en H.264</string>
+    <string name="quality_section_decoder">Decodificador</string>
+    <string name="quality_decoder_auto">Automático</string>
+    <string name="quality_decoder_auto_desc">Elige un decodificador por hardware de baja latencia cuando hay uno disponible</string>
+    <string name="quality_decoder_hardware">Solo hardware</string>
+    <string name="quality_decoder_hardware_desc">Nunca recurre a un decodificador por software</string>
+    <string name="quality_decoder_hw">Hardware</string>
+    <string name="quality_decoder_sw">Software</string>
+    <string name="quality_decoder_low_latency">baja latencia</string>
+
+    <!-- FSR (Pro, 02 §4): takes effect on the next stream, because the GL path is a separate pipeline -->
+    <string name="quality_section_enhance">Mejora</string>
+    <string name="quality_fsr">Escalado FSR</string>
+    <string name="quality_fsr_subtitle">Aumenta la resolución de la transmisión para llenar la pantalla y mejora la nitidez.</string>
+    <string name="quality_fsr_sharpening_format">Nitidez: %1$s</string>
+    <string name="quality_fsr_restart">Se aplica la próxima vez que empieces a transmitir.</string>
+    <string name="quality_hint">La versión gratuita transmite hasta 720p · 30 fps. Los ajustes superiores necesitan Pro.</string>
+
+    <!-- 隱私頁 -->
+    <string name="privacy_title">Privacidad</string>
+    <string name="privacy_collect_title">Qué recogemos</string>
+    <string name="privacy_collect_body">Eventos de uso anónimos y ajustes remotos, para ver qué pantallas se rompen y poder desactivar una función cuando una actualización de la consola la estropee. Puedes desactivar las estadísticas más abajo. Los eventos nunca llevan tu Account ID, tu dirección IP ni el nombre de tu consola.</string>
+    <string name="privacy_no_collect_title">Qué no recogemos</string>
+    <string name="privacy_no_collect_body">En esta app no hay ninguna cuenta y no hay ningún servidor nuestro entre tú y tu consola. Las claves de emparejamiento y los tokens de inicio de sesión se cifran con el Android Keystore y se quedan en este dispositivo. Nada de lo que escribes se nos envía. La única excepción es buscar un Online ID: el nombre que escribes se envía a un servicio público de terceros (psn.flipscreen.games) para encontrar tu Account ID.</string>
+    <string name="privacy_signin_title">Por qué iniciar sesión</string>
+    <string name="privacy_signin_body">La página de inicio de sesión es del fabricante de la consola, no nuestra. El token de inicio de sesión se queda en este dispositivo y solo se envía a los servicios del fabricante de la consola: para leer tu Account ID, ver las consolas de tu cuenta, configurar una consola sin código, conectarte desde fuera de tu red doméstica y que el diagnóstico de conexión compruebe si Remote Play está activado.</string>
+
+    <!-- 關於頁 -->
+    <string name="about_title">Acerca de</string>
+    <string name="about_row_source">Código fuente</string>
+    <string name="about_section_help">Ayuda</string>
+    <string name="about_section_app">Información de la app</string>
+    <string name="about_trademark_title">Aviso sobre marcas</string>
+    <string name="about_trademark_notice">PlayStation®, PS4® y PS5® son marcas comerciales de Sony Interactive Entertainment Inc. Relaypad es un cliente independiente de Remote Play para esas consolas, sin relación con Sony y sin su autorización ni su aval. Está pensado para usarse en hardware de tu propiedad, con tu propia cuenta y con contenidos que hayas adquirido o tengas licencia para usar. Relaypad no elude la protección anticopia, no omite ninguna comprobación de cuenta o licencia y no facilita la piratería.</string>
+
+    <!-- 開源授權二級頁 -->
+    <string name="licenses_title">Licencias de código abierto</string>
+    <string name="licenses_summary">Esta app es software libre con licencia AGPL-3.0.</string>
+    <string name="licenses_summary_with_source">Esta app es software libre con licencia AGPL-3.0. Código fuente: %1$s</string>
+    <string name="licenses_section_third_party">Componentes de terceros</string>
+    <string name="licenses_section_license">Licencia</string>
+    <string name="licenses_loading">Cargando…</string>
+
+</resources>

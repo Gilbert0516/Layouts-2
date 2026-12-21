@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AI 副駕駛：串流頁入口、提問列、字幕條、錯誤文案（docs/23/06 §3.2、§3.3、§3.9）。 -->
+<resources>
+    <!-- HUD 入口（無障礙描述） -->
+    <string name="copilot_hud_voice">音声で AI に質問</string>
+
+    <!-- 提問列 -->
+    <string name="copilot_prompt_listening">聞き取り中…</string>
+    <string name="copilot_prompt_mic">長押しで話す</string>
+    <string name="copilot_prompt_no_speech">聞き取れませんでした。もう一度長押しして話してください</string>
+    <string name="copilot_prompt_mic_denied">マイクへのアクセスが許可されていません。攻略パネルで文字入力してください</string>
+    <string name="copilot_close">閉じる</string>
+
+    <!-- 字幕條 -->
+    <string name="copilot_bar_thinking">考え中…</string>
+    <string name="copilot_bar_guess">推測</string>
+    <string name="copilot_bar_expand">回答をすべて表示</string>
+    <string name="copilot_bar_collapse">折りたたむ</string>
+    <string name="copilot_open_settings">設定を開く</string>
+
+    <!-- 快捷面板 -->
+    <string name="copilot_panel_title">AI コパイロット</string>
+    <string name="copilot_panel_enabled">画面について質問</string>
+    <string name="copilot_panel_enabled_subtitle">質問したときだけ、映像をプロバイダーに送ります</string>
+    <string name="copilot_panel_describe">画面を説明</string>
+
+    <!-- 錯誤：每一種 CopilotError 一條 -->
+    <string name="copilot_bar_error_no_key">先に設定で API キーを追加してください</string>
+    <string name="copilot_bar_error_unauthorized">このキーは受け付けられませんでした。設定で確認してください</string>
+    <string name="copilot_bar_error_rate_limited">質問が多すぎます。少し待ってからもう一度お試しください</string>
+    <string name="copilot_bar_error_timeout">プロバイダーから応答がありません</string>
+    <string name="copilot_bar_error_network">プロバイダーに接続できません。接続を確認してください</string>
+    <string name="copilot_bar_error_refused">その質問には答えられません</string>
+    <string name="copilot_bar_error_server">プロバイダー側で問題が起きています。しばらくしてからもう一度お試しください</string>
+    <string name="copilot_bar_error_malformed">返答が崩れて届きました。もう一度質問してください</string>
+    <string name="copilot_bar_error_unknown">問題が発生しました。もう一度お試しください</string>
+    <string name="copilot_bar_error_search_disabled">このキーの組織では Web 検索がオフになっています。</string>
+
+    <!-- 攻略面板（docs/23/08 §2.2、§2.3） -->
+    <string name="copilot_hud_guide">攻略</string>
+    <string name="copilot_panel_guide">攻略パネル</string>
+    <string name="copilot_guide_title">攻略</string>
+    <string name="copilot_guide_tab_current">現在</string>
+    <string name="copilot_guide_tab_recent">履歴</string>
+    <string name="copilot_guide_game_hint">ゲーム名（入力すると精度が上がります）</string>
+    <string name="copilot_guide_topic_hint">どこで詰まっていますか？</string>
+    <string name="copilot_guide_search">検索</string>
+    <string name="copilot_guide_cancel">キャンセル</string>
+    <string name="copilot_guide_quick_boss">ボス攻略</string>
+    <string name="copilot_guide_quick_stuck">ストーリーで詰まった</string>
+    <string name="copilot_guide_quick_collect">収集要素</string>
+    <string name="copilot_guide_quick_build">ビルド・スキル</string>
+    <string name="copilot_guide_quick_start">序盤の進め方</string>
+    <string name="copilot_guide_suggest_loading">画面からゲームを判別中…</string>
+    <string name="copilot_guide_suggest_refresh">もう一度判別</string>
+    <string name="copilot_guide_searching">検索中…</string>
+    <string name="copilot_guide_searching_query">検索中：%1$s</string>
+    <plurals name="copilot_guide_searched_count">
+        <item quantity="other">%1$d 回検索</item>
+    </plurals>
+    <string name="copilot_guide_elapsed">%1$d 秒</string>
+    <string name="copilot_guide_plain_notice">Web 検索なし：モデル自身の知識で書かれているため、情報が古い可能性があります。</string>
+    <string name="copilot_guide_search_incomplete">一部の検索が完了しませんでした。</string>
+    <string name="copilot_guide_sources">出典</string>
+    <string name="copilot_guide_version">v%1$d</string>
+    <string name="copilot_guide_copy">コピー</string>
+    <string name="copilot_guide_copied">コピーしました</string>
+    <string name="copilot_guide_followup_hint">追加で質問、または書き直しを依頼…</string>
+    <string name="copilot_guide_attach_frame">現在の画面を添付</string>
+    <string name="copilot_guide_send">送信</string>
+    <string name="copilot_guide_recent_empty">検索した攻略はここに保存されます。</string>
+    <string name="copilot_guide_delete">削除</string>
+    <string name="copilot_guide_disclaimer">ゲーム内の表示と異なる場合は、ゲーム内の表示に従ってください。</string>
+    <string name="copilot_guide_unknown_game">不明なゲーム</string>
+    <string name="copilot_guide_section_summary">概要</string>
+    <string name="copilot_guide_section_prep">準備</string>
+    <string name="copilot_guide_section_steps">手順</string>
+    <string name="copilot_guide_section_pitfalls">よくある失敗</string>
+    <string name="copilot_guide_step_done">完了</string>
+    <string name="copilot_guide_step_todo">未完了</string>
+</resources>

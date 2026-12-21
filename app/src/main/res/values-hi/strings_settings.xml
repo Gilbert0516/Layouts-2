@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- सेटिंग्स की नई पंक्तियाँ -->
+    <string name="settings_section_pro">Pro</string>
+    <string name="settings_row_pro">Pro में अपग्रेड करें</string>
+    <string name="settings_row_pro_subtitle">1080p · 60 fps · रिमोट कनेक्शन · TV</string>
+    <string name="settings_row_pro_unlocked">Pro अनलॉक है</string>
+    <string name="settings_row_pro_unlocked_subtitle">इस डिवाइस पर हर Pro सुविधा उपलब्ध है।</string>
+    <string name="settings_row_scaling">स्केलिंग</string>
+    <string name="settings_row_scaling_subtitle">तस्वीर स्क्रीन को कैसे भरे, यह बदलने के लिए टैप करें</string>
+    <string name="settings_row_mobile_data">मोबाइल डेटा</string>
+    <string name="settings_row_mobile_data_subtitle">मोबाइल डेटा पर 720p और 30 fps इस्तेमाल करें</string>
+    <string name="settings_row_pip">पिक्चर-इन-पिक्चर</string>
+    <string name="settings_row_pip_subtitle">ऐप से बाहर जाने पर छोटी विंडो में स्ट्रीमिंग जारी रखें</string>
+    <string name="settings_row_gamepads">बटन मैपिंग</string>
+    <string name="settings_row_gamepads_subtitle">फ़िज़िकल गेमपैड</string>
+    <string name="settings_row_privacy">प्राइवेसी</string>
+    <string name="settings_row_privacy_subtitle">हम क्या इकट्ठा करते हैं और क्या नहीं</string>
+    <string name="settings_row_about">ऐप के बारे में</string>
+
+    <!-- क्वालिटी पेज -->
+    <string name="quality_title">वीडियो क्वालिटी</string>
+    <string name="quality_section_resolution">रेज़ोल्यूशन</string>
+    <string name="quality_section_fps">फ़्रेम रेट</string>
+    <string name="quality_section_codec">कोडेक</string>
+    <string name="quality_section_scaling">स्केलिंग</string>
+    <string name="quality_scaling_fit">स्क्रीन में फ़िट</string>
+    <string name="quality_scaling_fit_subtitle">पूरी तस्वीर दिखाता है; अनुपात अलग हो तो काली पट्टियाँ आती हैं</string>
+    <string name="quality_scaling_stretch">खींचकर भरें</string>
+    <string name="quality_scaling_stretch_subtitle">स्क्रीन भर देता है और तस्वीर खिंच जाती है</string>
+    <string name="quality_scaling_crop">ज़ूम करके भरें</string>
+    <string name="quality_scaling_crop_subtitle">स्क्रीन भर देता है और किनारे कट जाते हैं</string>
+    <string name="quality_section_bitrate">बिटरेट</string>
+    <string name="quality_summary_format">%1$s · %2$d fps</string>
+    <string name="quality_fps_format">%1$d fps</string>
+    <string name="quality_bitrate_auto">ऑटो</string>
+    <string name="quality_bitrate_auto_subtitle">रेज़ोल्यूशन के हिसाब से सुझाया गया बिटरेट इस्तेमाल करता है</string>
+    <string name="quality_bitrate_manual">मैनुअल</string>
+    <string name="quality_codec_unsupported_device">इस डिवाइस पर सपोर्ट नहीं है</string>
+    <string name="quality_codec_unsupported_screen">यह स्क्रीन HDR सपोर्ट नहीं करती</string>
+    <string name="quality_codec_unavailable">फ़िलहाल उपलब्ध नहीं है</string>
+    <string name="quality_codec_ps5_only">सिर्फ़ PS5; PS4 हमेशा H.264 में स्ट्रीम करता है</string>
+    <string name="quality_section_decoder">डिकोडर</string>
+    <string name="quality_decoder_auto">ऑटो</string>
+    <string name="quality_decoder_auto_desc">उपलब्ध हो तो कम विलंब वाला हार्डवेयर डिकोडर चुनता है</string>
+    <string name="quality_decoder_hardware">सिर्फ़ हार्डवेयर</string>
+    <string name="quality_decoder_hardware_desc">सॉफ़्टवेयर डिकोडर पर कभी वापस नहीं जाता</string>
+    <string name="quality_decoder_hw">हार्डवेयर</string>
+    <string name="quality_decoder_sw">सॉफ़्टवेयर</string>
+    <string name="quality_decoder_low_latency">कम विलंब</string>
+
+    <!-- FSR (Pro, 02 §4): सेटिंग बदलने पर अगली स्ट्रीमिंग से लागू होता है, क्योंकि GL का रास्ता अलग पाइपलाइन है -->
+    <string name="quality_section_enhance">सुधार</string>
+    <string name="quality_fsr">FSR अपस्केलिंग</string>
+    <string name="quality_fsr_subtitle">स्ट्रीम को अपस्केल करके स्क्रीन भर देता है और तस्वीर शार्प कर देता है</string>
+    <string name="quality_fsr_sharpening_format">शार्पनेस: %1$s</string>
+    <string name="quality_fsr_restart">अगली बार स्ट्रीमिंग शुरू करने पर लागू होगा</string>
+    <string name="quality_hint">मुफ़्त वर्शन 720p · 30 fps तक स्ट्रीम करता है। इससे ऊपर की सेटिंग्स के लिए Pro चाहिए।</string>
+
+    <!-- प्राइवेसी पेज -->
+    <string name="privacy_title">प्राइवेसी</string>
+    <string name="privacy_collect_title">हम क्या इकट्ठा करते हैं</string>
+    <string name="privacy_collect_body">सिर्फ़ अनाम उपयोग इवेंट और रिमोट सेटिंग्स, ताकि हम देख सकें कि कौन-सी स्क्रीन पर दिक़्क़त आती है और कंसोल के किसी अपडेट से कोई सुविधा टूट जाए तो उसे बंद कर सकें। आँकड़े नीचे से बंद किए जा सकते हैं। इवेंट में कभी आपका Account ID, आपका IP पता या आपके कंसोल का नाम नहीं जाता।</string>
+    <string name="privacy_no_collect_title">हम क्या इकट्ठा नहीं करते</string>
+    <string name="privacy_no_collect_body">इस ऐप में कोई अकाउंट नहीं है, और आपके तथा आपके कंसोल के बीच हमारा कोई सर्वर नहीं है। पेयरिंग कीज़ और साइन-इन टोकन Android कीस्टोर से एन्क्रिप्ट होकर इसी डिवाइस पर रहते हैं। आप जो कुछ भी डालते हैं, वह हमें नहीं भेजा जाता। बस एक अपवाद है, Online ID से खोजना: आपका Account ID ढूँढने के लिए आपका लिखा नाम एक सार्वजनिक थर्ड-पार्टी सेवा (psn.flipscreen.games) को भेजा जाता है।</string>
+    <string name="privacy_signin_title">साइन इन क्यों ज़रूरी है</string>
+    <string name="privacy_signin_body">साइन-इन पेज कंसोल बनाने वाली कंपनी का है, हमारा नहीं। साइन-इन टोकन इसी डिवाइस पर रहता है और सिर्फ़ कंसोल बनाने वाली कंपनी की सेवाओं को भेजा जाता है: आपका Account ID वापस पढ़ने, आपके अकाउंट के कंसोल की सूची लाने, बिना कोड कंसोल सेट करने, घर के नेटवर्क के बाहर से कनेक्ट करने, और कनेक्शन डॉक्टर से यह जाँचने के लिए कि Remote Play चालू है या नहीं।</string>
+
+    <!-- ऐप के बारे में -->
+    <string name="about_title">ऐप के बारे में</string>
+    <string name="about_row_source">सोर्स कोड</string>
+    <string name="about_section_help">सहायता</string>
+    <string name="about_section_app">ऐप जानकारी</string>
+    <string name="about_trademark_title">ट्रेडमार्क सूचना</string>
+    <string name="about_trademark_notice">PlayStation®, PS4® और PS5®, Sony Interactive Entertainment Inc. के ट्रेडमार्क हैं। Relaypad इन कंसोल के लिए एक स्वतंत्र Remote Play क्लाइंट है, जो Sony से संबद्ध नहीं है और न ही Sony द्वारा अधिकृत या समर्थित है। यह ऐप आपके अपने हार्डवेयर पर, आपके अपने खाते से, और ऐसी सामग्री के साथ उपयोग के लिए है जिसके आप स्वामी हैं या जिसका लाइसेंस आपके पास है। Relaypad कॉपी सुरक्षा को नहीं तोड़ता, किसी भी खाता या लाइसेंस जाँच को बायपास नहीं करता, और पायरेसी को बढ़ावा नहीं देता।</string>
+
+    <!-- ओपन सोर्स लाइसेंस -->
+    <string name="licenses_title">ओपन सोर्स लाइसेंस</string>
+    <string name="licenses_summary">यह ऐप AGPL-3.0 लाइसेंस वाला स्वतंत्र सॉफ़्टवेयर है।</string>
+    <string name="licenses_summary_with_source">यह ऐप AGPL-3.0 लाइसेंस वाला स्वतंत्र सॉफ़्टवेयर है। सोर्स: %1$s</string>
+    <string name="licenses_section_third_party">तीसरे पक्ष के घटक</string>
+    <string name="licenses_section_license">लाइसेंस</string>
+    <string name="licenses_loading">लोड हो रहा है…</string>
+
+</resources>

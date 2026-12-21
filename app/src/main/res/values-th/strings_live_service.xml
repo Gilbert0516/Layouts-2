@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  熄屏與背景直播的常駐通知（docs/28 §7.8、L9）。只在 Remote Config live_background_enabled 與使用者開關都開、
+  而且正在直播時才會出現。通知在鎖定畫面上也看得到：不放平台名稱、頻道名、標題。
+  功能名稱沿用 feature-live 的 live_feature_name（docs/28 §14 #1 命名還沒拍板，名稱只集中在那幾個 key）。
+-->
+<resources>
+
+    <string name="live_service_channel_name">ไลฟ์สด</string>
+    <string name="live_service_channel_description">แสดงขณะที่ไลฟ์ยังทำงานต่อระหว่างปิดหน้าจอ หรือระหว่างที่คุณใช้แอปอื่น</string>
+
+    <string name="live_service_status_live">คุณกำลังไลฟ์</string>
+    <string name="live_service_status_live_recording">คุณกำลังไลฟ์และบันทึก</string>
+    <string name="live_service_status_recording">กำลังบันทึก</string>
+    <string name="live_service_status_reconnecting">กำลังเชื่อมต่อแพลตฟอร์มไลฟ์ใหม่…</string>
+    <string name="live_service_status_host_lost">เครื่องเกมหลุดการเชื่อมต่อ ผู้ชมกำลังเห็นหน้าจอ เดี๋ยวกลับมานะ</string>
+    <string name="live_service_status_starting">กำลังให้ไลฟ์ทำงานต่อในเบื้องหลัง</string>
+
+    <string name="live_service_action_end">จบไลฟ์</string>
+    <string name="live_service_action_open">เปิดแอป</string>
+</resources>

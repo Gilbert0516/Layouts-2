@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  熄屏與背景直播的常駐通知（docs/28 §7.8、L9）。只在 Remote Config live_background_enabled 與使用者開關都開、
+  而且正在直播時才會出現。通知在鎖定畫面上也看得到：不放平台名稱、頻道名、標題。
+  功能名稱沿用 feature-live 的 live_feature_name（docs/28 §14 #1 命名還沒拍板，名稱只集中在那幾個 key）。
+-->
+<resources>
+    <string name="live_service_channel_name">Directos</string>
+    <string name="live_service_channel_description">Se muestra mientras un directo sigue con la pantalla apagada o mientras usas otras apps.</string>
+
+    <string name="live_service_status_live">Estás en directo</string>
+    <string name="live_service_status_live_recording">Estás en directo y grabando</string>
+    <string name="live_service_status_recording">Grabando</string>
+    <string name="live_service_status_reconnecting">Reconectando con la plataforma de streaming…</string>
+    <string name="live_service_status_host_lost">Consola desconectada. Los espectadores ven tu pantalla «Vuelvo enseguida».</string>
+    <string name="live_service_status_starting">Manteniendo tu directo en segundo plano</string>
+
+    <string name="live_service_action_end">Terminar directo</string>
+    <string name="live_service_action_open">Abrir la app</string>
+</resources>

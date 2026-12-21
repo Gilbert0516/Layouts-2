@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="tv_home_subtitle">Pilih konsol untuk dimainkan</string>
+    <string name="tv_home_add_host">Tambah konsol</string>
+    <string name="tv_home_add_host_subtitle">Sandingkan dengan PIN yang tampil di konsol</string>
+    <string name="tv_home_empty_description">Sandingkan konsol di jaringan rumah yang sama, lalu sambungkan kontroler untuk mulai streaming.</string>
+    <string name="tv_home_need_gamepad">Sambungkan kontroler untuk streaming. Bisa lewat Bluetooth maupun USB.</string>
+
+    <string name="tv_host_status_standby">Mode istirahat</string>
+    <string name="tv_host_status_offline">Offline</string>
+    <string name="tv_host_status_searching">Mencari…</string>
+    <string name="tv_host_playing">Memainkan %1$s</string>
+
+    <string name="tv_paywall_same_account">Sudah membeli Pro di ponsel dengan akun Google yang sama? Pro terbuka otomatis di sini. Jika belum, tekan Pulihkan pembelian.</string>
+    <string name="tv_settings_restore_subtitle">Sudah membeli di ponsel? Pulihkan di TV ini.</string>
+
+</resources>

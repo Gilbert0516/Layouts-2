@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 語音指令關鍵詞（docs/23/06 §3.8）。名稱與順序跟 values/strings_voice.xml 一致。 -->
+<resources>
+    <string-array name="voice_cmd_map">
+        <item>mở bản đồ</item>
+        <item>xem bản đồ</item>
+        <item>hiện bản đồ</item>
+        <item>mở map</item>
+        <item>bản đồ</item>
+        <item>map</item>
+    </string-array>
+    <string-array name="voice_cmd_pause">
+        <item>tạm dừng</item>
+        <item>dừng game</item>
+        <item>tạm dừng game</item>
+        <item>dừng lại</item>
+        <item>pause</item>
+    </string-array>
+    <string-array name="voice_cmd_screenshot">
+        <item>chụp màn hình</item>
+        <item>chụp ảnh màn hình</item>
+        <item>chụp lại màn hình</item>
+        <item>chụp màn</item>
+        <item>screenshot</item>
+    </string-array>
+    <string-array name="voice_cmd_share">
+        <item>chia sẻ</item>
+        <item>chia sẻ cái này</item>
+        <item>nút create</item>
+        <item>bấm nút create</item>
+        <item>share</item>
+    </string-array>
+    <string-array name="voice_cmd_home">
+        <item>về màn hình chính</item>
+        <item>màn hình chính</item>
+        <item>về trang chủ</item>
+        <item>nút ps</item>
+        <item>bấm nút ps</item>
+        <item>home</item>
+    </string-array>
+    <string-array name="voice_cmd_touchpad">
+        <item>touchpad</item>
+        <item>bấm touchpad</item>
+        <item>nhấn touchpad</item>
+        <item>chạm touchpad</item>
+    </string-array>
+    <string-array name="voice_cmd_mic">
+        <item>tắt tiếng</item>
+        <item>bật tiếng</item>
+        <item>tắt mic</item>
+        <item>bật mic</item>
+        <item>micrô</item>
+        <item>mic</item>
+    </string-array>
+    <string-array name="voice_cmd_describe">
+        <item>mô tả màn hình</item>
+        <item>đọc màn hình</item>
+        <item>trên màn hình có gì</item>
+        <item>đọc cho tôi nghe</item>
+        <item>mô tả</item>
+    </string-array>
+</resources>

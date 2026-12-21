@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- साझा कार्रवाइयाँ -->
+    <string name="hosts_wizard_next">आगे</string>
+    <string name="hosts_wizard_back">वापस</string>
+    <string name="hosts_wizard_skip">अभी छोड़ें</string>
+
+    <!-- स्वागत पेज -->
+    <string name="hosts_wizard_welcome_title">अपना कंसोल सेट करें</string>
+    <string name="hosts_wizard_welcome_steps_title">तीन स्टेप में खेलना शुरू</string>
+    <string name="hosts_wizard_welcome_steps_desc">अपने अकाउंट से साइन इन करें, अपना कंसोल चुनें और इस फ़ोन को जोड़ें। यह सिर्फ़ एक बार करना है।</string>
+    <string name="hosts_wizard_welcome_need_title">आपके पास अपना PS5 या PS4 होना चाहिए</string>
+    <string name="hosts_wizard_welcome_need_desc">Relaypad घर पर रखे कंसोल से कनेक्ट होता है। इसमें गेम शामिल नहीं हैं।</string>
+    <string name="hosts_wizard_welcome_ads_title">न विज्ञापन, न सब्सक्रिप्शन</string>
+    <string name="hosts_wizard_welcome_ads_desc">खेलते समय कोई विज्ञापन नहीं आता, और कोई मासिक शुल्क नहीं है।</string>
+    <string name="hosts_wizard_welcome_action">शुरू करें</string>
+    <string name="hosts_wizard_welcome_prepare_title">पहले Remote Play चालू करें</string>
+    <string name="hosts_wizard_welcome_prepare_desc">कंसोल पर Settings → System → Remote Play → Enable Remote Play चालू करें। फिर कंसोल को चालू रखें या रेस्ट मोड में रहने दें।</string>
+
+    <!-- चरण 1: कंसोल का प्रकार -->
+    <string name="hosts_wizard_console_title">आपके पास कौन-सा कंसोल है?</string>
+    <string name="hosts_wizard_console_gen5_title">पाँचवीं पीढ़ी</string>
+    <string name="hosts_wizard_console_gen5_desc">मौजूदा पीढ़ी, डिजिटल और स्लिम मॉडल समेत।</string>
+    <string name="hosts_wizard_console_gen4_title">चौथी पीढ़ी</string>
+    <string name="hosts_wizard_console_gen4_desc">पिछली पीढ़ी, स्लिम और हाई-एंड मॉडल समेत।</string>
+    <string name="hosts_wizard_console_firmware_label">सिस्टम सॉफ़्टवेयर वर्शन</string>
+    <string name="hosts_wizard_console_firmware_hint">इसे कंसोल पर Settings → System → System Software में देखें।</string>
+    <string name="hosts_wizard_console_firmware_modern_title">8.0 या उसके बाद का</string>
+    <string name="hosts_wizard_console_firmware_modern_desc">Account ID लेने के लिए साइन इन करना ज़रूरी है।</string>
+    <string name="hosts_wizard_console_firmware_legacy_title">7.x</string>
+    <string name="hosts_wizard_console_firmware_legacy_desc">आपके अकाउंट और कंसोल पर दिखने वाले कोड से पेयर किया जाता है।</string>
+    <string name="hosts_wizard_console_firmware_ancient_title">7.0 से पुराना</string>
+    <string name="hosts_wizard_console_firmware_ancient_desc">आपके अकाउंट और कंसोल पर दिखने वाले कोड से पेयर किया जाता है।</string>
+
+    <!-- चरण 2: Account ID -->
+    <string name="hosts_wizard_account_title">अपना Account ID लें</string>
+    <string name="hosts_wizard_account_selected">%1$s इस्तेमाल हो रहा है</string>
+    <string name="hosts_wizard_account_online_id_blocked">आपके कंसोल को साइन-इन से मिला Account ID चाहिए, इसलिए Online ID वाला विकल्प बंद है।</string>
+
+    <!-- चरण 3: कंसोल ढूँढना -->
+    <string name="hosts_wizard_discover_title">अपना कंसोल ढूँढें</string>
+    <string name="hosts_wizard_discover_scanning">इस नेटवर्क को स्कैन किया जा रहा है…</string>
+    <string name="hosts_wizard_discover_found_label">इस नेटवर्क पर मौजूद कंसोल</string>
+    <string name="hosts_wizard_discover_empty_title">कोई कंसोल नहीं मिला</string>
+    <string name="hosts_wizard_discover_empty_desc">फ़ोन को उसी Wi-Fi पर रखें जिस पर कंसोल है, और कंसोल को चालू या रेस्ट मोड में रहने दें। आप नीचे उसका पता ख़ुद भी डाल सकते हैं।</string>
+    <string name="hosts_wizard_discover_vpn_warning">VPN चालू है, इसलिए नेटवर्क की खोज में कंसोल नहीं मिलेगा। घर पर हैं तो VPN बंद करके दोबारा स्कैन करें। होम VPN से जुड़े हैं तो अपने अकाउंट से कंसोल चुनें या उसका IP पता डालें।</string>
+    <string name="hosts_wizard_discover_vpn_action">VPN सेटिंग्स खोलें</string>
+    <string name="hosts_wizard_discover_network_warning">यह फ़ोन Wi-Fi पर नहीं है। लोकल गेमप्ले के लिए फ़ोन और कंसोल का एक ही नेटवर्क पर होना ज़रूरी है।</string>
+    <string name="hosts_wizard_discover_network_action">Wi-Fi सेटिंग्स खोलें</string>
+    <string name="hosts_wizard_discover_manual_label">पता ख़ुद डालें</string>
+    <string name="hosts_wizard_discover_manual_field">कंसोल का IP</string>
+    <string name="hosts_wizard_discover_manual_hint">192.168.1.24</string>
+    <string name="hosts_wizard_discover_manual_error">192.168.1.24 जैसा पता डालें।</string>
+    <string name="hosts_wizard_discover_manual_action">यही पता इस्तेमाल करें</string>
+    <string name="hosts_wizard_discover_wake">कंसोल जगाएँ</string>
+    <string name="hosts_wizard_discover_waking">जगाया जा रहा है…</string>
+    <string name="hosts_wizard_host_ready">तैयार</string>
+    <string name="hosts_wizard_host_standby">रेस्ट मोड</string>
+    <string name="hosts_wizard_host_unknown">जवाब नहीं दे रहा</string>
+    <string name="hosts_wizard_consoles_title">अपना कंसोल चुनें</string>
+    <string name="hosts_wizard_consoles_found_label">आपके कंसोल</string>
+    <string name="hosts_wizard_consoles_empty_desc">अभी कुछ नहीं मिला। फ़ोन को उसी Wi-Fi पर रखें जिस पर कंसोल है और कंसोल को चालू या रेस्ट मोड में रहने दें, या साइन इन करके अपने अकाउंट वाले कंसोल देखें।</string>
+    <string name="hosts_wizard_consoles_presence_both">नेटवर्क + अकाउंट</string>
+    <string name="hosts_wizard_consoles_presence_lan">इस नेटवर्क पर</string>
+    <string name="hosts_wizard_consoles_presence_psn">सिर्फ़ अकाउंट में</string>
+    <string name="hosts_wizard_consoles_paired">पहले से सेट है</string>
+    <string name="hosts_wizard_consoles_remote_off">इस कंसोल पर Remote Play बंद है</string>
+    <string name="hosts_wizard_consoles_same_name">दूसरे कंसोल जैसा ही नाम है, इसलिए अपने-आप मिलान नहीं हो सका</string>
+    <string name="hosts_wizard_consoles_needs_account">अपने अकाउंट में साइन इन करें, या इस कंसोल वाले नेटवर्क पर आ जाएँ।</string>
+    <string name="hosts_wizard_consoles_rescan">दोबारा स्कैन करें</string>
+    <string name="hosts_wizard_consoles_manual">IP पता डालें</string>
+    <string name="hosts_wizard_consoles_manual_generation_hint">हाथ से डाले गए पते से यह पता नहीं चलता कि कौन-सा कंसोल है, इसलिए मॉडल ख़ुद चुनें।</string>
+    <string name="hosts_wizard_consoles_manual_needs_generation">यह पता इस्तेमाल करने से पहले कंसोल का मॉडल चुनें।</string>
+    <string name="hosts_wizard_consoles_psn_loading">आपके अकाउंट वाले कंसोल लोड हो रहे हैं…</string>
+    <string name="hosts_wizard_consoles_psn_relogin">आपका PlayStation Network साइन-इन ख़त्म हो गया, इसलिए आपके अकाउंट वाले कंसोल सूची में नहीं हैं। उन्हें वापस पाने के लिए दोबारा साइन इन करें।</string>
+    <string name="hosts_wizard_consoles_psn_unreachable">PlayStation Network तक नहीं पहुँचा जा सका, इसलिए सिर्फ़ इस नेटवर्क वाले कंसोल दिख रहे हैं।</string>
+
+    <!-- चरण 4: PIN से पेयरिंग -->
+    <string name="hosts_wizard_pair_title">कंसोल के साथ पेयर करें</string>
+    <string name="hosts_wizard_pair_intro">कंसोल पर यह खोलें:</string>
+    <string name="hosts_wizard_pair_path_gen5">Settings → System → Remote Play → Link Device</string>
+    <string name="hosts_wizard_pair_path_gen4">Settings → Remote Play Connection Settings → Add Device</string>
+    <string name="hosts_wizard_pair_code_label">पेयरिंग कोड</string>
+    <string name="hosts_wizard_pair_code_hint">8 अंक</string>
+    <string name="hosts_wizard_pair_paste">पेस्ट करें</string>
+    <string name="hosts_wizard_pair_console_pin_label">कंसोल का पासकोड (वैकल्पिक)</string>
+    <string name="hosts_wizard_pair_console_pin_hint">4 अंक</string>
+    <string name="hosts_wizard_pair_console_pin_desc">यह सिर्फ़ तब चाहिए जब नया डिवाइस जोड़ते समय कंसोल पासकोड माँगे।</string>
+    <string name="hosts_wizard_pair_diagram_console">कंसोल की स्क्रीन पर</string>
+    <string name="hosts_wizard_pair_hint">कंसोल 8 अंकों का कोड दिखाता है। उसे 5 मिनट के भीतर नीचे डालें।</string>
+    <string name="hosts_wizard_remote_play_hint">कंसोल पर Settings → System → Remote Play → Enable Remote Play चालू करें। इसके बिना कंसोल तक पहुँचना बिल्कुल संभव नहीं।</string>
+    <string name="hosts_wizard_pair_countdown_label">कोड की मियाद ख़त्म होने में</string>
+    <string name="hosts_wizard_pair_expired">कोड की मियाद ख़त्म हो गई। कंसोल पर नया कोड लें।</string>
+    <string name="hosts_wizard_pair_retry">फिर कोशिश करें</string>
+    <string name="hosts_wizard_pair_cancel">पेयरिंग रद्द करें</string>
+    <string name="hosts_wizard_pair_action">पेयर करें</string>
+    <string name="hosts_wizard_pair_running">पेयरिंग हो रही है…</string>
+    <string name="hosts_wizard_register_title">यह कंसोल सेट करें</string>
+    <string name="hosts_wizard_register_method_intro">चुनें कि यह फ़ोन कंसोल में कैसे जोड़ना है। कोई भी तरीका चुनें, बाद में सब एक जैसा ही चलेगा।</string>
+    <string name="hosts_wizard_register_method_pin_title">कोड से पेयर करें</string>
+    <string name="hosts_wizard_register_method_pin_desc">कंसोल पहले से चालू हो तो यह सबसे तेज़ है: पेयरिंग कुछ ही सेकंड में हो जाती है। कंसोल के पास जाएँ, Link Device वाली स्क्रीन खोलें और वहाँ दिख रहा 8 अंकों का कोड डालें। फ़ोन और कंसोल एक ही नेटवर्क पर होने चाहिए।</string>
+    <string name="hosts_wizard_register_method_pin_unavailable">यह सिर्फ़ तब काम करता है जब फ़ोन और कंसोल एक ही नेटवर्क पर हों। यह कंसोल सिर्फ़ आपके अकाउंट के ज़रिए मिला है।</string>
+    <string name="hosts_wizard_register_method_psn_title">बिना कोड सेटअप</string>
+    <string name="hosts_wizard_register_method_psn_desc">कंसोल के पास जाने की ज़रूरत नहीं, और रेस्ट मोड में भी चलेगा, लेकिन लगभग 30 सेकंड लगते हैं। कंसोल पर Remote Play चालू होना चाहिए और वह इंटरनेट से जुड़ा होना चाहिए।</string>
+    <string name="hosts_wizard_register_change_method">दूसरा तरीका चुनें</string>
+    <string name="hosts_wizard_register_limits">कंसोल चालू या रेस्ट मोड में होना चाहिए, उस पर Remote Play चालू हो, नवीनतम सिस्टम सॉफ़्टवेयर चल रहा हो, और वह इंटरनेट तक पहुँच सकता हो।</string>
+    <string name="hosts_wizard_register_step_token">आपका अकाउंट रिफ़्रेश हो रहा है</string>
+    <string name="hosts_wizard_register_step_session">सेशन खोला जा रहा है</string>
+    <string name="hosts_wizard_register_step_addresses">पतों का आदान-प्रदान हो रहा है</string>
+    <string name="hosts_wizard_register_step_register">कंसोल पर रजिस्टर किया जा रहा है</string>
+    <string name="hosts_wizard_register_cancel">सेटअप रद्द करें</string>
+    <string name="hosts_wizard_register_cancelled">बिना कोड वाला सेटअप रद्द कर दिया गया। आप अब भी कंसोल से लिए कोड से पेयर कर सकते हैं।</string>
+    <string name="hosts_wizard_register_retry_psn">बिना कोड फिर कोशिश करें</string>
+    <string name="hosts_wizard_register_failed_disabled">बिना कोड सेटअप अभी बंद है। इसकी जगह कंसोल से लिए कोड से पेयर करें।</string>
+    <string name="hosts_wizard_register_failed_account">बिना कोड सेटअप के लिए साइन-इन किया हुआ PlayStation Network अकाउंट चाहिए। इसकी जगह कंसोल से लिए कोड से पेयर करें।</string>
+    <string name="hosts_wizard_register_failed_relogin">आपका PlayStation Network साइन-इन ख़त्म हो गया। दोबारा साइन इन करें, या कंसोल से लिए कोड से पेयर करें।</string>
+    <string name="hosts_wizard_register_failed_psn">PlayStation Network तक नहीं पहुँचा जा सका। कनेक्शन जाँचें, या कंसोल से लिए कोड से पेयर करें।</string>
+    <string name="hosts_wizard_register_failed_offline">कंसोल ने जवाब नहीं दिया। उसे चालू करें या रेस्ट मोड में रहने दें, फिर कोशिश करें, या कोड से पेयर करें।</string>
+    <string name="hosts_wizard_register_failed_punch">कंसोल से सीधा कनेक्शन नहीं खुल सका। कुछ नेटवर्क इसे रोकते हैं, जिनमें वे मोबाइल नेटवर्क भी हैं जो एक ही पता कई लोगों में बाँटते हैं। इसकी जगह कंसोल से लिए कोड से पेयर करें।</string>
+    <string name="hosts_wizard_register_failed_rejected">कंसोल ने अनुरोध ठुकरा दिया। इसकी जगह कंसोल से लिए कोड से पेयर करें।</string>
+    <string name="hosts_wizard_register_failed_not_primary">यह कंसोल आपके अकाउंट का प्राइमरी कंसोल नहीं है, इसलिए इसे बिना कोड सेट नहीं किया जा सकता। इसकी जगह कंसोल से लिए कोड से पेयर करें।</string>
+    <string name="hosts_wizard_register_failed_timeout">बिना कोड सेटअप में बहुत ज़्यादा समय लग गया। इसकी जगह कंसोल से लिए कोड से पेयर करें।</string>
+    <string name="hosts_wizard_register_needs_address">यह कंसोल सिर्फ़ आपके अकाउंट से मिला है, इसलिए कोड से पेयर करने के लिए कोई पता नहीं है। फ़ोन को कंसोल वाले नेटवर्क पर लाएँ और दोबारा स्कैन करें।</string>
+    <string name="hosts_wizard_register_failed_unknown">बिना कोड सेटअप नहीं हो सका। इसकी जगह कंसोल से लिए कोड से पेयर करें।</string>
+    <string name="hosts_wizard_register_pin_manual">बिना कोड सेटअप सिर्फ़ लिस्ट से चुने गए कंसोल के लिए काम करता है। पता खुद टाइप किया है तो कंसोल से लिए कोड से पेयर करें।</string>
+    <string name="hosts_wizard_register_pin_not_signed_in">यह अकाउंट साइन इन किए बिना जोड़ा गया था, इसलिए बिना कोड सेटअप उपलब्ध नहीं है। कंसोल से लिए कोड से पेयर करें, या अगली बार कोड से बचने के लिए अपने अकाउंट से साइन इन करें।</string>
+    <string name="hosts_wizard_register_pin_gen4">चौथी पीढ़ी के कंसोल सिर्फ़ कंसोल से लिए कोड से सेट किए जा सकते हैं।</string>
+    <string name="hosts_wizard_register_pin_ambiguous">आपके अकाउंट में इस नाम के एक से ज़्यादा कंसोल हैं, इसलिए इस कंसोल का मिलान नहीं हो सका। वापस जाकर “बिना कोड सेटअप” वाला कंसोल चुनें, या कंसोल से लिए कोड से पेयर करें।</string>
+    <string name="hosts_wizard_register_pin_not_on_account">यह कंसोल आपके PlayStation Network अकाउंट में नहीं मिला, इसलिए इसे बिना कोड सेट नहीं किया जा सकता। देखें कि कंसोल पर उसी अकाउंट से साइन इन है, या कंसोल से लिए कोड से पेयर करें।</string>
+    <string name="hosts_wizard_register_pin_remote_off">इस कंसोल पर Remote Play बंद है, इसलिए इसे बिना कोड सेट नहीं किया जा सकता। Settings → System → Remote Play में इसे चालू करें, या कंसोल से लिए कोड से पेयर करें।</string>
+
+    <!-- चरण 5: त्वरित जाँच -->
+    <string name="hosts_wizard_check_title">त्वरित जाँच</string>
+    <string name="hosts_wizard_check_all_good">सब ठीक है</string>
+    <string name="hosts_wizard_check_issue_one">1 समस्या</string>
+    <string name="hosts_wizard_check_issues">%1$d समस्याएँ</string>
+    <string name="hosts_wizard_check_network_title">लोकल नेटवर्क</string>
+    <string name="hosts_wizard_check_network_pass">फ़ोन Wi-Fi या वायर्ड नेटवर्क पर है।</string>
+    <string name="hosts_wizard_check_network_fail">फ़ोन किसी लोकल नेटवर्क पर नहीं है।</string>
+    <string name="hosts_wizard_check_network_fix">फ़ोन को उसी Wi-Fi से जोड़ें जिस पर कंसोल है। मोबाइल डेटा घर पर रखे कंसोल तक नहीं पहुँच सकता।</string>
+    <string name="hosts_wizard_check_vpn_title">VPN और फ़िल्टर</string>
+    <string name="hosts_wizard_check_vpn_pass">लोकल ट्रैफ़िक को कोई नहीं रोक रहा।</string>
+    <string name="hosts_wizard_check_vpn_fail">कोई VPN या फ़िल्टर करने वाला ऐप चालू है, और कंसोल ने जवाब नहीं दिया।</string>
+    <string name="hosts_wizard_check_vpn_fix">घर पर हैं तो VPN, प्राइवेट DNS या विज्ञापन रोकने वाले ऐप बंद करें, फिर यह जाँच दोबारा खोलें। होम VPN इस्तेमाल कर रहे हैं तो देख लें कि वह आपके घर के नेटवर्क तक रूट करता हो।</string>
+    <string name="hosts_wizard_check_vpn_tunnel">VPN चालू है, पर कंसोल अब भी उसी के रास्ते जवाब दे रहा है।</string>
+    <string name="hosts_wizard_check_console_title">कंसोल</string>
+    <string name="hosts_wizard_check_console_pass">कंसोल ने इस नेटवर्क पर जवाब दिया।</string>
+    <string name="hosts_wizard_check_console_standby">कंसोल रेस्ट मोड में है।</string>
+    <string name="hosts_wizard_check_console_standby_fix">“कंसोल जगाएँ” पर टैप करें, या कंसोल का पावर बटन दबाएँ।</string>
+    <string name="hosts_wizard_check_console_pending">अभी तक इस नेटवर्क पर नहीं दिखा।</string>
+    <string name="hosts_wizard_check_console_pending_fix">कंसोल चालू करें और उसे फ़ोन वाले नेटवर्क पर ही रखें।</string>
+    <string name="hosts_wizard_check_pairing_title">पेयरिंग</string>
+    <string name="hosts_wizard_check_pairing_pass">यह फ़ोन कंसोल के साथ पेयर है।</string>
+    <string name="hosts_wizard_check_pairing_fail">यह फ़ोन अभी पेयर नहीं है।</string>
+    <string name="hosts_wizard_check_pairing_fix">पेयरिंग वाले चरण पर वापस जाएँ और कंसोल से लिया नया कोड डालें।</string>
+    <string name="hosts_wizard_check_via_psn">बिना पेयरिंग कोड के सेट हुआ।</string>
+    <string name="hosts_wizard_check_via_pin">कंसोल से लिए पेयरिंग कोड से सेट हुआ।</string>
+    <string name="hosts_wizard_check_controller">कंट्रोलर इस्तेमाल करें</string>
+    <string name="hosts_wizard_check_stream">स्ट्रीमिंग शुरू करें</string>
+    <string name="hosts_wizard_check_home">होम</string>
+</resources>

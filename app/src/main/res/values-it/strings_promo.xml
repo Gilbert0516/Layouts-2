@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Questionario di benvenuto (it). I nomi dei prodotti con translatable="false" non sono in questo file.
+  Relaypad, Gamepad Pro, JoyLink, PS5, PS4, PC, Mac, Android TV e Bluetooth non si traducono.
+-->
+<resources>
+
+    <!-- Intestazione -->
+    <string name="promo_welcome_title">Prima di iniziare</string>
+    <string name="promo_welcome_subtitle">Una domanda veloce</string>
+    <string name="promo_welcome_body">Relaypad si collega a una PS5 o PS4 che possiedi. Che cosa hai a portata di mano?</string>
+    <string name="promo_welcome_section">Scegline una</string>
+
+    <!-- Opzione 1 -->
+    <string name="promo_option_console_title">Una console PS5 o PS4</string>
+    <string name="promo_option_console_body">La tua console è a casa e puoi accenderla. Trasmetti i suoi giochi in streaming su questo telefono, oppure usa il telefono come controller.</string>
+    <string name="promo_option_console_action">Continua</string>
+
+    <!-- Opzione 2 -->
+    <string name="promo_option_gamepad_title">Un controller, nessuna console</string>
+    <string name="promo_option_gamepad_body">Gamepad Pro mappa il controller che hai già sui comandi touch, così puoi giocare a qualsiasi gioco Android con pulsanti, levette e grilletti veri. Senza root.</string>
+
+    <!-- Opzione 3 -->
+    <string name="promo_option_joylink_title">Nessuno dei due</string>
+    <string name="promo_option_joylink_body">JoyLink trasforma questo telefono in un controller Bluetooth, un touchpad e un telecomando per PC, Mac e Android TV. Non serve altro hardware.</string>
+
+    <!-- Pulsanti -->
+    <string name="promo_action_get">Ottieni %1$s</string>
+    <string name="promo_action_open">Apri %1$s</string>
+    <string name="promo_from_developer">Dello stesso sviluppatore di Relaypad.</string>
+    <string name="promo_skip">Salta per ora</string>
+
+    <!-- 首頁空狀態的「我沒有主機」面板（27 B1） -->
+    <string name="promo_no_console_action">Non ho una console</string>
+    <string name="promo_no_console_title">Niente console? Queste app non ne hanno bisogno</string>
+    <string name="promo_no_console_body">Relaypad funziona solo con una PS5 o PS4.</string>
+</resources>

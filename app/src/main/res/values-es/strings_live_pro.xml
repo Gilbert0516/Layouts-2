@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  直播 Pro 的付費牆內容（docs/28 §9.2、§9.3、§9.7）。key 前綴 live_pro_。
+  文案規則（docs/28 §9.3 第 1、2 點）：不寫「沒有訂閱」「永久」「一次付清就是全部」「以後所有功能」，
+  寫的是買斷「目前的」Pro 功能。不得含主機商標字樣（04 §5.6）。
+  這一輪只寫 en，19 語在 docs/28 第四輪統一走 android-strings-sync。
+-->
+<resources>
+
+    <!-- 付費牆標題下的一句 -->
+    <string name="live_pro_subtitle">Una compra única que desbloquea las funciones Pro de directo disponibles hoy.</string>
+    <string name="live_pro_subtitle_early">Ya tienes todas las funciones de directo. Ahora Pro solo añade una cosa: quitar la marca de agua de la esquina.</string>
+
+    <!-- 對照表：免費也有的列 -->
+    <string name="live_pro_row_free_live">Emitir en directo en una plataforma hasta 1080p60, sin límite de tiempo</string>
+    <string name="live_pro_row_free_tools">Tarjetas de escena y grabación</string>
+
+    <!-- 對照表：Pro 列，順序與 ProFeature 的五個 LIVE_* 對應。圖片與文字圖層還沒有介面，不列 -->
+    <string name="live_pro_row_overlays">Ventana de cámara y los diseños que le hacen sitio</string>
+    <string name="live_pro_row_vertical">Diseños verticales 9:16</string>
+    <string name="live_pro_row_simulcast">Dos plataformas a la vez, y además una copia en el otro formato</string>
+    <string name="live_pro_row_replay">Repetición instantánea de los últimos 30 segundos</string>
+    <string name="live_pro_row_watermark">Quitar la marca de agua de la esquina</string>
+
+    <!-- 對照表下的一行：既有的串流功能本來就免費，Pro 只多直播這一組 -->
+    <string name="live_pro_existing_free">Jugar con tu consola hasta 1080p y 60 fps, el modo mando, jugar fuera de casa y Android TV ya son gratis. Pro solo añade las funciones de directo de arriba.</string>
+
+    <!-- 從試用結束的總結頁進來時（PaywallSource.LIVE_TRIAL_END） -->
+    <string name="live_pro_trial_end_note">Ya has usado tus directos de prueba de Pro. Tu cámara, tus diseños y el resto de ajustes están guardados y vuelven en cuanto desbloquees Pro.</string>
+
+    <!-- 已解鎖 -->
+    <string name="live_pro_unlocked_desc">Las funciones Pro de directo de arriba están desbloqueadas.</string>
+    <string name="live_pro_unlocked_desc_early">Ya puedes quitar la marca de agua en «Marca de agua», en la pestaña «Escena» del panel del directo.</string>
+
+    <!--
+      設定頁 Pro 入口的副標，給設定頁換掉 settings_row_pro_subtitle（那一句列的是 17 D10 起已經免費的功能）。
+      設定頁由另一批維護，這裡只先備好字串。
+    -->
+    <string name="live_pro_settings_subtitle">Cámara · Vertical · Dos plataformas · Sin marca de agua</string>
+    <string name="live_pro_settings_subtitle_early">Quitar la marca de agua de la esquina</string>
+
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_quick_wake_title">Uyandır: %1$s</string>
+    <string name="home_quick_wake_hint">Dinlenme modunda. Önce uyandırın; ardından bu düğme Akış olarak değişir.</string>
+    <string name="home_quick_wake_sending">Uyandırma gönderiliyor…</string>
+    <string name="home_quick_wake_sent">Uyandırma gönderildi. Konsola birkaç saniye tanıyın.</string>
+    <string name="home_quick_wake_failed">Uyandırma gönderilemedi. Tekrar denemek için dokunun.</string>
+
+    <string name="widget_name">Konsol kısayolu</string>
+    <string name="widget_description">Eşleştirilmiş bir konsolu uyandırın veya doğrudan kumanda moduna geçin.</string>
+    <string name="widget_action_wake">Uyandır</string>
+    <string name="widget_action_connect">Bağlan</string>
+    <string name="widget_status_sending">Gönderiliyor…</string>
+    <string name="widget_status_sent">Uyandırma gönderildi</string>
+    <string name="widget_status_failed">Uyandırılamadı</string>
+    <string name="widget_status_no_address">Bilinen adres yok</string>
+    <string name="widget_host_removed">Konsol kaldırıldı</string>
+    <string name="widget_host_removed_hint">Yeniden kurmak için dokunun</string>
+    <string name="widget_not_configured">Konsol seçilmedi</string>
+    <string name="widget_not_configured_hint">Seçmek için dokunun</string>
+    <string name="widget_preview_name">Oturma odası</string>
+
+    <string name="widget_config_title">Bir konsol seçin</string>
+    <string name="widget_config_subtitle">Widget bu konsolu uyandırır ve ona bağlanır.</string>
+    <string name="widget_config_empty_title">Henüz eşleştirilmiş konsol yok</string>
+    <string name="widget_config_empty_description">Önce uygulamada bir konsol eşleştirin, sonra widget\'ı yeniden ekleyin.</string>
+    <string name="widget_config_open_app">Uygulamayı aç</string>
+</resources>

@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 共用動作 -->
+    <string name="hosts_wizard_next">ถัดไป</string>
+    <string name="hosts_wizard_back">ย้อนกลับ</string>
+    <string name="hosts_wizard_skip">ข้ามไปก่อน</string>
+
+    <!-- 歡迎頁 -->
+    <string name="hosts_wizard_welcome_title">ตั้งค่าเครื่องเกมของคุณ</string>
+    <string name="hosts_wizard_welcome_steps_title">เล่นได้ใน 3 ขั้นตอน</string>
+    <string name="hosts_wizard_welcome_steps_desc">ลงชื่อเข้าใช้บัญชี เลือกเครื่องเกม แล้วเชื่อมโทรศัพท์เครื่องนี้ ทำแค่ครั้งเดียวก็พอ</string>
+    <string name="hosts_wizard_welcome_need_title">ต้องมี PS5 หรือ PS4 ของตัวเอง</string>
+    <string name="hosts_wizard_welcome_need_desc">Relaypad เชื่อมต่อกับเครื่องเกมที่บ้าน ตัวแอปไม่มีเกมมาให้</string>
+    <string name="hosts_wizard_welcome_ads_title">ไม่มีโฆษณา ไม่มีการสมัครสมาชิก</string>
+    <string name="hosts_wizard_welcome_ads_desc">ไม่มีโฆษณาเด้งขึ้นระหว่างเล่น และไม่มีค่ารายเดือน</string>
+    <string name="hosts_wizard_welcome_action">เริ่มเลย</string>
+    <string name="hosts_wizard_welcome_prepare_title">เปิด Remote Play ก่อน</string>
+    <string name="hosts_wizard_welcome_prepare_desc">บนเครื่องเกม ให้เปิด: การตั้งค่า → ระบบ → Remote Play → เปิดใช้ Remote Play จากนั้นเปิดเครื่องเกมทิ้งไว้หรือให้อยู่ในโหมดพัก</string>
+
+    <!-- 步 1 主機類型 -->
+    <string name="hosts_wizard_console_title">คุณมีเครื่องเกมรุ่นไหน</string>
+    <string name="hosts_wizard_console_gen5_title">รุ่นที่ 5</string>
+    <string name="hosts_wizard_console_gen5_desc">รุ่นปัจจุบัน รวมถึงรุ่นดิจิทัลและรุ่นบาง</string>
+    <string name="hosts_wizard_console_gen4_title">รุ่นที่ 4</string>
+    <string name="hosts_wizard_console_gen4_desc">รุ่นก่อนหน้า รวมถึงรุ่นบางและรุ่นระดับสูง</string>
+    <string name="hosts_wizard_console_firmware_label">เวอร์ชันซอฟต์แวร์ระบบ</string>
+    <string name="hosts_wizard_console_firmware_hint">ดูได้ที่เครื่องเกม การตั้งค่า → ระบบ → ซอฟต์แวร์ระบบ</string>
+    <string name="hosts_wizard_console_firmware_modern_title">8.0 ขึ้นไป</string>
+    <string name="hosts_wizard_console_firmware_modern_desc">ต้องเข้าสู่ระบบเพื่อรับ Account ID</string>
+    <string name="hosts_wizard_console_firmware_legacy_title">7.x</string>
+    <string name="hosts_wizard_console_firmware_legacy_desc">จับคู่ด้วยบัญชีของคุณและรหัสจับคู่บนเครื่องเกม</string>
+    <string name="hosts_wizard_console_firmware_ancient_title">เก่ากว่า 7.0</string>
+    <string name="hosts_wizard_console_firmware_ancient_desc">จับคู่ด้วยบัญชีของคุณและรหัสจับคู่บนเครื่องเกม</string>
+
+    <!-- 步 2 Account ID -->
+    <string name="hosts_wizard_account_title">รับ Account ID ของคุณ</string>
+    <string name="hosts_wizard_account_selected">กำลังใช้ %1$s</string>
+    <string name="hosts_wizard_account_online_id_blocked">เครื่องเกมของคุณต้องใช้ Account ID ที่ผ่านการเข้าสู่ระบบ ตัวเลือก Online ID จึงถูกปิดไว้</string>
+
+    <!-- 步 3 發現主機 -->
+    <string name="hosts_wizard_discover_title">ค้นหาเครื่องเกม</string>
+    <string name="hosts_wizard_discover_scanning">กำลังค้นหาบนเครือข่ายนี้…</string>
+    <string name="hosts_wizard_discover_found_label">เครื่องเกมบนเครือข่ายนี้</string>
+    <string name="hosts_wizard_discover_empty_title">ไม่พบเครื่องเกม</string>
+    <string name="hosts_wizard_discover_empty_desc">ให้โทรศัพท์อยู่บน Wi-Fi เดียวกับเครื่องเกม และเปิดเครื่องเกมไว้หรือให้อยู่ในโหมดพัก หรือจะพิมพ์ที่อยู่ด้านล่างก็ได้</string>
+    <string name="hosts_wizard_discover_vpn_warning">VPN เปิดอยู่ การค้นหาในเครือข่ายจึงหาเครื่องเกมไม่พบ ถ้าอยู่บ้าน ให้ปิด VPN แล้วค้นหาใหม่ ถ้าเชื่อมต่อผ่าน VPN ที่บ้าน ให้เลือกเครื่องเกมจากบัญชีของคุณ หรือพิมพ์ที่อยู่ IP</string>
+    <string name="hosts_wizard_discover_vpn_action">เปิดการตั้งค่า VPN</string>
+    <string name="hosts_wizard_discover_network_warning">โทรศัพท์เครื่องนี้ไม่ได้ต่อ Wi-Fi การเล่นในเครือข่ายบ้านต้องให้โทรศัพท์และเครื่องเกมอยู่บนเครือข่ายเดียวกัน</string>
+    <string name="hosts_wizard_discover_network_action">เปิดการตั้งค่า Wi-Fi</string>
+    <string name="hosts_wizard_discover_manual_label">พิมพ์ที่อยู่</string>
+    <string name="hosts_wizard_discover_manual_field">IP ของเครื่องเกม</string>
+    <string name="hosts_wizard_discover_manual_hint">192.168.1.24</string>
+    <string name="hosts_wizard_discover_manual_error">ป้อนที่อยู่ในรูปแบบ 192.168.1.24</string>
+    <string name="hosts_wizard_discover_manual_action">ใช้ที่อยู่นี้</string>
+    <string name="hosts_wizard_discover_wake">ปลุกเครื่องเกม</string>
+    <string name="hosts_wizard_discover_waking">กำลังปลุก…</string>
+    <string name="hosts_wizard_host_ready">พร้อมใช้งาน</string>
+    <string name="hosts_wizard_host_standby">โหมดพัก</string>
+    <string name="hosts_wizard_host_unknown">ไม่ตอบสนอง</string>
+    <string name="hosts_wizard_consoles_title">เลือกเครื่องเกมของคุณ</string>
+    <string name="hosts_wizard_consoles_found_label">เครื่องเกมของคุณ</string>
+    <string name="hosts_wizard_consoles_empty_desc">ยังไม่พบอะไร ให้โทรศัพท์อยู่บน Wi-Fi เดียวกับเครื่องเกมและเปิดเครื่องเกมไว้หรือให้อยู่ในโหมดพัก หรือเข้าสู่ระบบเพื่อดูเครื่องเกมในบัญชีของคุณ</string>
+    <string name="hosts_wizard_consoles_presence_both">เครือข่าย + บัญชี</string>
+    <string name="hosts_wizard_consoles_presence_lan">อยู่บนเครือข่ายนี้</string>
+    <string name="hosts_wizard_consoles_presence_psn">จากบัญชีเท่านั้น</string>
+    <string name="hosts_wizard_consoles_paired">ตั้งค่าไว้แล้ว</string>
+    <string name="hosts_wizard_consoles_remote_off">Remote Play ถูกปิดไว้ที่เครื่องเกมนี้</string>
+    <string name="hosts_wizard_consoles_same_name">ชื่อซ้ำกับเครื่องเกมอีกเครื่อง จึงระบุให้อัตโนมัติไม่ได้</string>
+    <string name="hosts_wizard_consoles_needs_account">เข้าสู่ระบบบัญชีของคุณ หรือย้ายมาอยู่บนเครือข่ายเดียวกับเครื่องเกมนี้</string>
+    <string name="hosts_wizard_consoles_rescan">ค้นหาใหม่</string>
+    <string name="hosts_wizard_consoles_manual">พิมพ์ที่อยู่ IP</string>
+    <string name="hosts_wizard_consoles_manual_generation_hint">ที่อยู่ที่พิมพ์เองไม่บอกว่าเป็นเครื่องเกมรุ่นใด จึงต้องเลือกรุ่นด้วยตัวเอง</string>
+    <string name="hosts_wizard_consoles_manual_needs_generation">เลือกรุ่นของเครื่องเกมก่อนใช้ที่อยู่นี้</string>
+    <string name="hosts_wizard_consoles_psn_loading">กำลังโหลดเครื่องเกมในบัญชีของคุณ…</string>
+    <string name="hosts_wizard_consoles_psn_relogin">การเข้าสู่ระบบ PlayStation Network ของคุณหมดอายุ จึงไม่แสดงเครื่องเกมในบัญชีของคุณ เข้าสู่ระบบอีกครั้งเพื่อให้กลับมาแสดง</string>
+    <string name="hosts_wizard_consoles_psn_unreachable">เข้าถึง PlayStation Network ไม่ได้ จึงแสดงเฉพาะเครื่องเกมบนเครือข่ายนี้</string>
+
+    <!-- 步 4 PIN 配對 -->
+    <string name="hosts_wizard_pair_title">จับคู่กับเครื่องเกม</string>
+    <string name="hosts_wizard_pair_intro">บนเครื่องเกม ให้เปิด:</string>
+    <string name="hosts_wizard_pair_path_gen5">การตั้งค่า → ระบบ → Remote Play → เชื่อมโยงอุปกรณ์</string>
+    <string name="hosts_wizard_pair_path_gen4">การตั้งค่า → การตั้งค่าการเชื่อมต่อ Remote Play → เพิ่มอุปกรณ์</string>
+    <string name="hosts_wizard_pair_code_label">รหัสจับคู่</string>
+    <string name="hosts_wizard_pair_code_hint">8 หลัก</string>
+    <string name="hosts_wizard_pair_paste">วาง</string>
+    <string name="hosts_wizard_pair_console_pin_label">รหัสผ่านเครื่องเกม (ไม่บังคับ)</string>
+    <string name="hosts_wizard_pair_console_pin_hint">4 หลัก</string>
+    <string name="hosts_wizard_pair_console_pin_desc">จำเป็นเฉพาะเมื่อเครื่องเกมขอรหัสผ่านตอนเพิ่มอุปกรณ์ใหม่</string>
+    <string name="hosts_wizard_pair_diagram_console">บนหน้าจอเครื่องเกม</string>
+    <string name="hosts_wizard_pair_hint">เครื่องเกมจะแสดงรหัส 8 หลัก ให้พิมพ์รหัสนั้นด้านล่างภายใน 5 นาที</string>
+    <string name="hosts_wizard_remote_play_hint">บนเครื่องเกม ให้เปิด: การตั้งค่า → ระบบ → Remote Play → เปิดใช้ Remote Play ถ้าไม่เปิดไว้ จะเชื่อมต่อกับเครื่องเกมไม่ได้เลย</string>
+    <string name="hosts_wizard_pair_countdown_label">รหัสหมดอายุใน</string>
+    <string name="hosts_wizard_pair_expired">รหัสหมดอายุแล้ว ขอรหัสใหม่ที่เครื่องเกม</string>
+    <string name="hosts_wizard_pair_retry">ลองอีกครั้ง</string>
+    <string name="hosts_wizard_pair_cancel">ยกเลิกการจับคู่</string>
+    <string name="hosts_wizard_pair_action">จับคู่</string>
+    <string name="hosts_wizard_pair_running">กำลังจับคู่…</string>
+    <string name="hosts_wizard_register_title">ตั้งค่าเครื่องเกมนี้</string>
+    <string name="hosts_wizard_register_method_intro">เลือกวิธีเพิ่มโทรศัพท์เครื่องนี้เข้ากับเครื่องเกม ไม่ว่าจะเลือกแบบไหน หลังตั้งค่าเสร็จก็ใช้งานได้เหมือนกัน</string>
+    <string name="hosts_wizard_register_method_pin_title">จับคู่ด้วยรหัส</string>
+    <string name="hosts_wizard_register_method_pin_desc">เร็วที่สุดถ้าเครื่องเกมเปิดอยู่แล้ว จับคู่เสร็จในไม่กี่วินาที ไปที่เครื่องเกม เปิดหน้าเชื่อมโยงอุปกรณ์ แล้วพิมพ์รหัส 8 หลักที่แสดงอยู่ โทรศัพท์และเครื่องเกมต้องอยู่บนเครือข่ายเดียวกัน</string>
+    <string name="hosts_wizard_register_method_pin_unavailable">ใช้ได้เฉพาะเมื่อโทรศัพท์อยู่บนเครือข่ายเดียวกับเครื่องเกม เครื่องเกมนี้พบผ่านบัญชีของคุณเท่านั้น</string>
+    <string name="hosts_wizard_register_method_psn_title">ตั้งค่าแบบไม่ใช้รหัส</string>
+    <string name="hosts_wizard_register_method_psn_desc">ไม่ต้องไปที่เครื่องเกม และอยู่ในโหมดพักก็ได้ แต่จะใช้เวลาประมาณ 30 วินาที เครื่องเกมต้องเปิด Remote Play ไว้และเชื่อมต่ออินเทอร์เน็ตได้</string>
+    <string name="hosts_wizard_register_change_method">เลือกวิธีอื่น</string>
+    <string name="hosts_wizard_register_limits">เครื่องเกมต้องเปิดอยู่หรืออยู่ในโหมดพัก เปิดใช้ Remote Play ไว้ ใช้ซอฟต์แวร์ระบบเวอร์ชันล่าสุด และเชื่อมต่ออินเทอร์เน็ตได้</string>
+    <string name="hosts_wizard_register_step_token">กำลังรีเฟรชบัญชีของคุณ</string>
+    <string name="hosts_wizard_register_step_session">กำลังเปิดเซสชัน</string>
+    <string name="hosts_wizard_register_step_addresses">กำลังแลกเปลี่ยนที่อยู่</string>
+    <string name="hosts_wizard_register_step_register">กำลังลงทะเบียนกับเครื่องเกม</string>
+    <string name="hosts_wizard_register_cancel">ยกเลิกการตั้งค่า</string>
+    <string name="hosts_wizard_register_cancelled">ยกเลิกการตั้งค่าแบบไม่ใช้รหัสแล้ว คุณยังจับคู่ด้วยรหัสจากเครื่องเกมได้</string>
+    <string name="hosts_wizard_register_retry_psn">ลองแบบไม่ใช้รหัสอีกครั้ง</string>
+    <string name="hosts_wizard_register_failed_disabled">การตั้งค่าแบบไม่ใช้รหัสถูกปิดอยู่ตอนนี้ ให้จับคู่ด้วยรหัสจากเครื่องเกมแทน</string>
+    <string name="hosts_wizard_register_failed_account">การตั้งค่าแบบไม่ใช้รหัสต้องมีบัญชี PlayStation Network ที่เข้าสู่ระบบไว้ ให้จับคู่ด้วยรหัสจากเครื่องเกมแทน</string>
+    <string name="hosts_wizard_register_failed_relogin">การเข้าสู่ระบบ PlayStation Network ของคุณหมดอายุ เข้าสู่ระบบอีกครั้ง หรือจับคู่ด้วยรหัสจากเครื่องเกม</string>
+    <string name="hosts_wizard_register_failed_psn">เข้าถึง PlayStation Network ไม่ได้ ตรวจสอบการเชื่อมต่อ หรือจับคู่ด้วยรหัสจากเครื่องเกม</string>
+    <string name="hosts_wizard_register_failed_offline">เครื่องเกมไม่ตอบสนอง เปิดเครื่องหรือให้อยู่ในโหมดพัก แล้วลองอีกครั้ง หรือจับคู่ด้วยรหัส</string>
+    <string name="hosts_wizard_register_failed_punch">เปิดการเชื่อมต่อตรงไปยังเครื่องเกมไม่ได้ บางเครือข่ายบล็อกไว้ รวมถึงเครือข่ายมือถือที่ใช้ที่อยู่เดียวร่วมกันหลายคน ให้จับคู่ด้วยรหัสจากเครื่องเกมแทน</string>
+    <string name="hosts_wizard_register_failed_rejected">เครื่องเกมปฏิเสธคำขอ ให้จับคู่ด้วยรหัสจากเครื่องเกมแทน</string>
+    <string name="hosts_wizard_register_failed_not_primary">เครื่องนี้ไม่ใช่เครื่องเกมหลักของบัญชีคุณ จึงตั้งค่าแบบไม่ใช้รหัสไม่ได้ ให้จับคู่ด้วยรหัสจากเครื่องเกมแทน</string>
+    <string name="hosts_wizard_register_failed_timeout">การตั้งค่าแบบไม่ใช้รหัสใช้เวลานานเกินไป ให้จับคู่ด้วยรหัสจากเครื่องเกมแทน</string>
+    <string name="hosts_wizard_register_needs_address">พบเครื่องเกมนี้ผ่านบัญชีของคุณเท่านั้น จึงไม่มีที่อยู่สำหรับจับคู่ด้วยรหัส ให้โทรศัพท์อยู่บนเครือข่ายเดียวกับเครื่องเกมแล้วค้นหาใหม่</string>
+    <string name="hosts_wizard_register_failed_unknown">ตั้งค่าแบบไม่ใช้รหัสไม่สำเร็จ ให้จับคู่ด้วยรหัสจากเครื่องเกมแทน</string>
+    <string name="hosts_wizard_register_pin_manual">การตั้งค่าแบบไม่ใช้รหัสใช้ได้เฉพาะเครื่องเกมที่เลือกจากรายการ ถ้าพิมพ์ที่อยู่เอง ให้จับคู่ด้วยรหัสจากเครื่องเกม</string>
+    <string name="hosts_wizard_register_pin_not_signed_in">บัญชีนี้เพิ่มไว้โดยไม่ได้เข้าสู่ระบบ จึงตั้งค่าแบบไม่ใช้รหัสไม่ได้ ให้จับคู่ด้วยรหัสจากเครื่องเกม หรือเข้าสู่ระบบบัญชีเพื่อข้ามขั้นตอนรหัสในครั้งถัดไป</string>
+    <string name="hosts_wizard_register_pin_gen4">เครื่องเกมรุ่นที่ 4 ตั้งค่าได้ด้วยรหัสจากเครื่องเกมเท่านั้น</string>
+    <string name="hosts_wizard_register_pin_ambiguous">บัญชีของคุณมีเครื่องเกมชื่อนี้มากกว่าหนึ่งเครื่อง จึงระบุไม่ได้ว่าเป็นเครื่องไหน กลับไปเลือกเครื่องที่มีข้อความ “ตั้งค่าแบบไม่ใช้รหัส” หรือจับคู่ด้วยรหัสจากเครื่องเกมแทน</string>
+    <string name="hosts_wizard_register_pin_not_on_account">ไม่พบเครื่องเกมนี้ในบัญชี PlayStation Network ของคุณ จึงตั้งค่าแบบไม่ใช้รหัสไม่ได้ ตรวจสอบว่าเครื่องเกมเข้าสู่ระบบด้วยบัญชีเดียวกัน หรือจับคู่ด้วยรหัสจากเครื่องเกมแทน</string>
+    <string name="hosts_wizard_register_pin_remote_off">Remote Play ถูกปิดไว้ที่เครื่องเกมนี้ จึงตั้งค่าแบบไม่ใช้รหัสไม่ได้ เปิดได้ที่ การตั้งค่า → ระบบ → Remote Play หรือจับคู่ด้วยรหัสจากเครื่องเกมแทน</string>
+
+    <!-- 步 5 精簡體檢 -->
+    <string name="hosts_wizard_check_title">ตรวจสอบอย่างเร็ว</string>
+    <string name="hosts_wizard_check_all_good">ปกติทั้งหมด</string>
+    <string name="hosts_wizard_check_issue_one">1 ปัญหา</string>
+    <string name="hosts_wizard_check_issues">%1$d ปัญหา</string>
+    <string name="hosts_wizard_check_network_title">เครือข่ายภายใน</string>
+    <string name="hosts_wizard_check_network_pass">โทรศัพท์อยู่บน Wi-Fi หรือเครือข่ายแบบมีสาย</string>
+    <string name="hosts_wizard_check_network_fail">โทรศัพท์ไม่ได้อยู่บนเครือข่ายภายใน</string>
+    <string name="hosts_wizard_check_network_fix">ต่อโทรศัพท์เข้ากับ Wi-Fi เดียวกับเครื่องเกม อินเทอร์เน็ตมือถือเข้าถึงเครื่องเกมที่บ้านไม่ได้</string>
+    <string name="hosts_wizard_check_vpn_title">VPN และตัวกรอง</string>
+    <string name="hosts_wizard_check_vpn_pass">ไม่มีอะไรดักทราฟฟิกภายใน</string>
+    <string name="hosts_wizard_check_vpn_fail">มี VPN หรือแอปกรองทำงานอยู่ และเครื่องเกมไม่ตอบสนอง</string>
+    <string name="hosts_wizard_check_vpn_fix">ถ้าอยู่บ้าน ให้ปิดแอป VPN, private DNS หรือแอปบล็อกโฆษณา แล้วเปิดการตรวจนี้อีกครั้ง ถ้าใช้ VPN ที่บ้าน ให้ตรวจสอบว่า VPN กำหนดเส้นทางไปยังเครือข่ายที่บ้านของคุณ</string>
+    <string name="hosts_wizard_check_vpn_tunnel">VPN เปิดอยู่ แต่เครื่องเกมยังตอบกลับผ่าน VPN ได้</string>
+    <string name="hosts_wizard_check_console_title">เครื่องเกม</string>
+    <string name="hosts_wizard_check_console_pass">เครื่องเกมตอบสนองบนเครือข่ายนี้</string>
+    <string name="hosts_wizard_check_console_standby">เครื่องเกมอยู่ในโหมดพัก</string>
+    <string name="hosts_wizard_check_console_standby_fix">แตะ “ปลุกเครื่องเกม” หรือกดปุ่มเปิดปิดบนตัวเครื่องเกม</string>
+    <string name="hosts_wizard_check_console_pending">ยังไม่พบบนเครือข่ายนี้</string>
+    <string name="hosts_wizard_check_console_pending_fix">เปิดเครื่องเกม และให้อยู่บนเครือข่ายเดียวกับโทรศัพท์</string>
+    <string name="hosts_wizard_check_pairing_title">การจับคู่</string>
+    <string name="hosts_wizard_check_pairing_pass">โทรศัพท์เครื่องนี้จับคู่กับเครื่องเกมแล้ว</string>
+    <string name="hosts_wizard_check_pairing_fail">โทรศัพท์เครื่องนี้ยังไม่ได้จับคู่</string>
+    <string name="hosts_wizard_check_pairing_fix">กลับไปที่ขั้นตอนจับคู่ แล้วป้อนรหัสใหม่จากเครื่องเกม</string>
+    <string name="hosts_wizard_check_via_psn">ตั้งค่าโดยไม่ใช้รหัสจับคู่</string>
+    <string name="hosts_wizard_check_via_pin">ตั้งค่าด้วยรหัสจับคู่จากเครื่องเกม</string>
+    <string name="hosts_wizard_check_controller">ใช้คอนโทรลเลอร์</string>
+    <string name="hosts_wizard_check_stream">เริ่มสตรีม</string>
+    <string name="hosts_wizard_check_home">หน้าหลัก</string>
+</resources>

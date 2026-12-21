@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 不翻譯詞表（04 §5.1）：一律拉丁大寫 -->
+    <string name="rp_tag_pro" translatable="false">PRO</string>
+    <string name="rp_tag_free" translatable="false">FREE</string>
+    <string name="rp_unit_ping" translatable="false">PING</string>
+    <string name="rp_unit_ms" translatable="false">MS</string>
+
+    <!-- 元件內建的無障礙描述 -->
+    <string name="rp_expand">Expand</string>
+    <string name="rp_collapse">Collapse</string>
+    <string name="rp_close">Close</string>
+    <string name="rp_check_passed">Passed</string>
+    <string name="rp_check_failed">Failed</string>
+    <string name="rp_step_of">Step %1$d of %2$d</string>
+</resources>

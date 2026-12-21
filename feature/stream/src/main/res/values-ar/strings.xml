@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- صفحة البث (العربية). النص الأصلي في values/strings.xml. -->
+<resources>
+    <!-- الاتصال وإعادة الاتصال -->
+    <string name="stream_connecting">جارٍ الاتصال…</string>
+    <string name="stream_reconnecting">إعادة الاتصال (%1$d/%2$d)</string>
+
+    <!-- اللوحة السريعة -->
+    <string name="stream_panel_title">اللوحة السريعة</string>
+    <string name="stream_panel_quality">جودة الفيديو</string>
+    <string name="stream_quality_value">%1$dp · %2$d fps · %3$s</string>
+    <string name="stream_quality_live">%1$d fps · %2$dp</string>
+    <string name="stream_quality_unknown">لم يبدأ بعد</string>
+    <string name="stream_quality_resolution">الدقة</string>
+    <string name="stream_quality_fps">معدل الإطارات</string>
+    <string name="stream_quality_fps_format">%1$d fps</string>
+    <string name="stream_quality_apply">إعادة الاتصال للتطبيق</string>
+    <string name="stream_quality_apply_note">ستتوقف الصورة بضع ثوانٍ أثناء إعادة الاتصال.</string>
+    <string name="stream_quality_remote_note">لا يمكن التغيير أثناء الاتصال عن بُعد، وسيُطبَّق اختيارك في الاتصال التالي.</string>
+    <string name="stream_quality_more_note">دقة 1080p ومعدل 60 fps من ميزات Pro. يمكنك ضبط الترميز ومعدل البت وفك الترميز من الإعدادات.</string>
+    <string name="stream_quality_more_note_free">يمكنك ضبط الترميز ومعدل البت وفك الترميز من الإعدادات.</string>
+    <string name="stream_panel_scaling">تحجيم الصورة</string>
+    <string name="stream_scaling_fit">ملاءمة الشاشة</string>
+    <string name="stream_scaling_stretch">تمديد للملء</string>
+    <string name="stream_scaling_crop">تكبير للملء</string>
+    <string name="stream_panel_layout">التخطيط</string>
+    <string name="stream_layout_auto">تلقائي</string>
+    <string name="stream_layout_overlay">تراكب</string>
+    <string name="stream_layout_split">تقسيم</string>
+    <string name="stream_layout_subtitle">«تقسيم» يفصل الصورة عن يد التحكم على الشاشة فلا تغطي إحداهما الأخرى. و«تلقائي» يقسم الشاشة عندما تكون في الوضع الطولي أو عندما يكون الهاتف القابل للطي نصف مفتوح.</string>
+    <string name="stream_pad_preset_compact">مُصغّر</string>
+    <string name="stream_pad_preset_standard">قياسي</string>
+    <string name="stream_pad_preset_subtitle">«مُصغّر» يستخدم أزرارًا أصغر وأخف ظهورًا فتغطي جزءًا أقل من الصورة. و«قياسي» يستخدم يد التحكم بحجمها الكامل. و«مخصّص» يستخدم تخطيطًا أنشأته بنفسك.</string>
+    <string name="stream_pad_preset_custom">مخصّص</string>
+    <string name="stream_pad_preset_custom_empty">لا توجد تخطيطات مخصّصة بعد. أنشئ واحدًا من الإعدادات → تخطيطات يد التحكم.</string>
+    <string name="stream_panel_pad">يد التحكم</string>
+    <string name="stream_pad_visible_subtitle">«تلقائي» يخفي يد التحكم على الشاشة عند توصيل يد تحكم فعلية، و«دائمًا» يبقي الاثنتين قابلتين للاستخدام معًا.</string>
+    <string name="stream_pad_auto">تلقائي</string>
+    <string name="stream_pad_always">دائمًا</string>
+    <string name="stream_pad_hidden">مخفي</string>
+    <string name="stream_pad_alpha">شفافية الطبقة</string>
+    <string name="stream_pad_scrim">تعتيم الشاشة</string>
+    <string name="stream_pad_scrim_subtitle">يُعتّم الصورة لتبرز الأزرار على الشاشة بوضوح. اضبطه على 0% لإيقافه.</string>
+    <string name="stream_pad_coexist_hint">تم توصيل يد تحكم. هل تريد إظهار يد التحكم على الشاشة أيضًا؟</string>
+    <string name="stream_pad_coexist_action">إظهار الاثنتين</string>
+    <string name="stream_pad_coexist_dismiss">ليس الآن</string>
+    <string name="stream_panel_actions">الإجراءات</string>
+    <string name="stream_screenshot">لقطة شاشة</string>
+    <string name="stream_screenshot_saved">تم حفظ لقطة الشاشة في صورك.</string>
+    <string name="stream_screenshot_failed">تعذّر حفظ لقطة الشاشة.</string>
+    <string name="stream_key_frame">إصلاح الصورة</string>
+    <string name="stream_key_frame_requested">تم طلب صورة جديدة من جهاز الألعاب.</string>
+    <string name="stream_switch_controller">التبديل إلى وضع يد التحكم</string>
+    <string name="stream_close_panel">إغلاق</string>
+    <string name="stream_end_session">إنهاء الجلسة</string>
+    <string name="stream_hold_to_exit">اضغط مطولًا للخروج</string>
+
+    <!-- أزرار مشتركة -->
+    <string name="stream_ok">موافق</string>
+    <string name="stream_cancel">إلغاء</string>
+    <string name="stream_back_home">العودة إلى الصفحة الرئيسية</string>
+    <string name="stream_open_doctor">تشخيص الاتصال</string>
+
+    <!-- تأكيد الإنهاء -->
+    <string name="stream_confirm_end_title">إنهاء الجلسة؟</string>
+    <string name="stream_confirm_end_text">تستمر اللعبة في العمل على جهاز الألعاب.</string>
+
+    <!-- رمز PIN لتسجيل الدخول -->
+    <string name="stream_login_pin_title">رمز PIN لتسجيل الدخول</string>
+    <string name="stream_login_pin_text">يطلب جهاز الألعاب رمز PIN الذي ضبطته للوصول عن بُعد.</string>
+    <string name="stream_login_pin_hint">رمز PIN من 4 أرقام</string>
+    <string name="stream_login_pin_incorrect">لم ينجح رمز PIN هذا. حاول مرة أخرى.</string>
+
+    <!-- 主機要求輸入文字（19 B1） -->
+
+    <!-- أسباب الإنهاء -->
+    <string name="stream_end_stopped_title">انتهت الجلسة</string>
+    <string name="stream_end_stopped_body">أنهيت الجلسة بنفسك.</string>
+    <string name="stream_end_in_use_title">جهاز الألعاب مشغول</string>
+    <string name="stream_end_in_use_body">يوجد بث جارٍ بالفعل من جهاز الألعاب هذا. أنهِ تلك الجلسة وحاول مرة أخرى.</string>
+    <string name="stream_end_shutdown_title">تم إيقاف تشغيل جهاز الألعاب</string>
+    <string name="stream_end_shutdown_body">تم إيقاف تشغيل جهاز الألعاب. أيقظه وابدأ من جديد.</string>
+    <string name="stream_end_version_title">يلزم تحديث التطبيق</string>
+    <string name="stream_end_version_body">تم تحديث نظام جهاز الألعاب. يرجى انتظار تحديث للتطبيق يدعمه.</string>
+    <string name="stream_end_unreachable_title">تعذّر الوصول إلى جهاز الألعاب</string>
+    <string name="stream_end_unreachable_body">تأكد من أن الهاتف وجهاز الألعاب على شبكة Wi-Fi نفسها ومن تفعيل اللعب عن بُعد.</string>
+    <string name="stream_end_unreachable_remote_body">لم تكتمل قناة البيانات إلى جهاز الألعاب. إذا كان تطبيق VPN أو بروكسي مفعّلًا، فأضف Relaypad إلى قائمة التجاوز فيه. ويمكنك أيضًا فحص شبكة جهاز الألعاب في تشخيص الاتصال.</string>
+    <string name="stream_end_vpn_hint">كان VPN مفعّلًا أثناء هذا الاتصال. إذا كان تطبيق VPN أو بروكسي، فأضف Relaypad إلى قائمة التجاوز فيه ثم أعد المحاولة.</string>
+    <string name="stream_end_setup_failed_title">لم يبدأ جهاز الألعاب الجلسة</string>
+    <string name="stream_end_setup_failed_body">تم الاتصال بجهاز الألعاب، لكنه توقف أثناء بدء الجلسة. انتظر قليلًا ثم أعد المحاولة. إذا تكرر ذلك، فاضغط على «مشاركة بيانات التشخيص» وأرسلها إلينا.</string>
+    <string name="stream_share_diagnostics">مشاركة بيانات التشخيص</string>
+    <string name="stream_end_disconnected_title">انقطع الاتصال</string>
+    <string name="stream_end_disconnected_body">قطع جهاز الألعاب الاتصال. يكون السبب عادةً ضعف إشارة Wi-Fi.</string>
+    <string name="stream_end_unknown_title">انتهت الجلسة</string>
+    <string name="stream_end_unknown_body">انتهت الجلسة لسبب غير معروف.</string>
+    <string name="stream_end_regist_title">رفض جهاز الألعاب الاتصال</string>
+    <string name="stream_end_regist_body">لم يتمكن جهاز الألعاب من تسجيل الدخول إلى حسابك. تأكد من أنه مسجّل الدخول إلى حسابك، وأن خيار Remote Play مفعّل، وأن التطبيق يستخدم الحساب نفسه.</string>
+    <string name="stream_end_remote_play_off_title">اللعب عن بُعد معطّل على جهاز الألعاب</string>
+    <string name="stream_end_remote_play_off_body">جهاز الألعاب يعمل، لكنه لا يقبل اتصالات اللعب عن بُعد. على جهاز الألعاب، افتح الإعدادات → النظام → اللعب عن بُعد وفعّل خيار تفعيل اللعب عن بُعد، ثم حاول مرة أخرى.</string>
+    <string name="stream_end_not_found_title">جهاز الألعاب غير محفوظ</string>
+    <string name="stream_end_not_found_body">لم يعد جهاز الألعاب هذا في قائمتك. أضفه من جديد لتتمكن من البث.</string>
+    <string name="stream_end_repair_title">الإقران يحتاج إلى إصلاح</string>
+    <string name="stream_end_repair_body">تعذّرت قراءة المفاتيح المحفوظة لجهاز الألعاب هذا. أعد الإقران به.</string>
+    <string name="stream_end_no_address_title">لا يوجد عنوان محفوظ</string>
+    <string name="stream_end_no_address_body">اعثر على جهاز الألعاب على شبكتك أولًا، ثم ابدأ البث.</string>
+    <string name="stream_share">مشاركة</string>
+    <string name="stream_usb_pad_title">يد التحكم عبر USB</string>
+    <string name="stream_usb_pad_permission">اسمح بالوصول إلى USB لاستخدام الزنادين التكيفيين والاهتزاز</string>
+    <string name="stream_usb_pad_grant">سماح</string>
+    <string name="stream_usb_pad_busy_title">الوصول إلى USB محجوب</string>
+    <string name="stream_usb_pad_busy_body">هناك برنامج تشغيل آخر على هذا الهاتف يحتجز يد التحكم، لذا لا يمكن إرسال التأثيرات. استخدم Bluetooth للاتصال بها بدلًا من ذلك.</string>
+    <string name="stream_minimal_mode">الوضع المبسّط</string>
+    <string name="stream_minimal_mode_subtitle">يخفي يد التحكم على الشاشة ويُبقي الصورة فقط</string>
+    <string name="stream_perf_overlay">طبقة الأداء</string>
+    <string name="stream_perf_overlay_subtitle">يعرض أرقام الفيديو والشبكة مباشرةً فوق الصورة</string>
+    <string name="stream_perf_style_compact">مُصغّر</string>
+    <string name="stream_perf_style_detailed">مفصّل</string>
+    <string name="stream_stats_video">فيديو</string>
+    <string name="stream_stats_fps">الإطارات</string>
+    <string name="stream_stats_bitrate">معدل البت</string>
+    <string name="stream_stats_rtt">زمن الذهاب والإياب</string>
+    <string name="stream_stats_loss">فقدان الحزم</string>
+    <string name="stream_stats_decode">فك الترميز</string>
+    <string name="stream_stats_render">التصيير</string>
+    <string name="stream_stats_total">الإجمالي ≈ زمن الذهاب والإياب + فك الترميز + التصيير</string>
+    <string name="stream_stats_latency_short">التأخير</string>
+    <string name="stream_stats_loss_short">الفقدان</string>
+    <string name="stream_notice_hevc_unavailable">لا يستطيع هذا الجهاز فك ترميز HEVC، لذا يستخدم البث H.264 بدلًا منه.</string>
+    <string name="stream_notice_hdr_unavailable">لا يستطيع هذا الجهاز أو هذه الشاشة عرض HDR، لذا يستخدم البث SDR بدلًا منه.</string>
+    <string name="stream_notice_codec_ps4_h264">يبث PS4 بترميز H.264 فقط، لذا تم إيقاف HEVC لجهاز الألعاب هذا.</string>
+    <string name="stream_notice_fsr_unavailable">لا يستطيع هذا الجهاز تشغيل FSR، لذا تخرج الصورة مباشرةً.</string>
+    <string name="stream_notice_mic_denied">تم رفض إذن الميكروفون.</string>
+    <string name="stream_notice_mic_failed">تعذّر تشغيل الميكروفون.</string>
+    <string name="stream_notice_mic_not_connected">اتصل بجهاز الألعاب أولًا.</string>
+    <string name="stream_cant_display">يعرض جهاز الألعاب محتوى لا يمكن بثّه. ستعود الصورة عندما تغادر تلك الشاشة.</string>
+    <string name="stream_remote_title">الاتصال عن بُعد</string>
+    <string name="stream_remote_back">رجوع</string>
+    <string name="stream_remote_cancel">إلغاء</string>
+    <string name="stream_remote_retry">حاول مرة أخرى</string>
+    <string name="stream_remote_open_doctor">افتح تشخيص الاتصال</string>
+    <string name="stream_remote_failed_section">تعذّر الاتصال</string>
+    <string name="stream_remote_retrying">لم تنجح المحاولة الأولى. تجري إعادة المحاولة بتخمين منافذ أوسع.</string>
+    <string name="stream_remote_step_token">تسجيل الدخول إلى حسابك</string>
+    <string name="stream_remote_step_session">فتح جلسة عن بُعد</string>
+    <string name="stream_remote_step_addresses">تبادل عناوين الشبكة</string>
+    <string name="stream_remote_step_direct">إنشاء اتصال مباشر</string>
+    <string name="stream_remote_fail_no_account">أضف حسابًا أولًا. تسجيل الدخول داخل التطبيق أو عبر المتصفح كلاهما يعمل؛ أما البحث بـ Online ID فلا.</string>
+    <string name="stream_remote_fail_needs_relogin">انتهت صلاحية تسجيل الدخول لهذا الحساب، أو تم قبل وجود الاتصال عن بُعد. سجّل الدخول مرة أخرى ثم أعد المحاولة.</string>
+    <string name="stream_remote_fail_needs_match">لم تتم مطابقة جهاز الألعاب هذا مع أي جهاز في حسابك بعد. افتح «أجهزة الألعاب في حسابك» واختره مرة واحدة.</string>
+    <string name="stream_remote_fail_needs_pairing">لا توجد مفاتيح إقران لجهاز الألعاب هذا على هذا الهاتف. أقرِنه مرة واحدة في المنزل أولًا.</string>
+    <string name="stream_remote_fail_host_remote_off">اللعب عن بُعد معطّل على جهاز الألعاب نفسه. فعّله من الإعدادات → النظام → اللعب عن بُعد → تفعيل اللعب عن بُعد.</string>
+    <string name="stream_remote_fail_check_remote_play">تأكد أيضًا من أن اللعب عن بُعد ما زال مفعّلًا على جهاز الألعاب: الإعدادات → النظام → اللعب عن بُعد → تفعيل اللعب عن بُعد.</string>
+    <string name="stream_remote_fail_psn">لم تستجب خدمة الحساب. تحقق من اتصالك وأعد المحاولة بعد قليل. وإذا كان الوصول إلى PlayStation Network صعبًا في منطقتك، فانتقل إلى الإعدادات → بروكسي اتصال PSN لتمرير حركة بيانات PSN عبر تطبيق البروكسي على هاتفك.</string>
+    <string name="stream_remote_fail_host_offline">لم يستجب جهاز الألعاب. تأكد من أنه يعمل أو في وضع السكون، وأن «البقاء متصلًا بالإنترنت» و«تمكين تشغيل جهاز الألعاب من الشبكة» مفعّلان في إعدادات الطاقة لديه.</string>
+    <string name="stream_remote_fail_nat_symmetric">لا تسمح شبكتك الحالية باتصال مباشر. جرّب شبكة أخرى، أو فعّل تخمين المنافذ في الإعدادات، أو استخدم VPN يضعك على الشبكة نفسها مع جهاز الألعاب.</string>
+    <string name="stream_remote_fail_cgnat">يشارك مشغّل شبكتك عنوانًا عامًا واحدًا بين عدة مستخدمين، لذا لا يستطيع جهاز الألعاب الوصول إليك مباشرة. لن يفيد تمرير المنافذ يدويًا هنا؛ جرّب شبكة أخرى أو VPN.</string>
+    <string name="stream_remote_fail_signaling_timeout">تلقّى جهاز الألعاب الطلب، لكن رده تأخر كثيرًا في العودة عبر PlayStation Network. أعد المحاولة. وإذا كانت PSN بطيئة أو غير مستقرة في منطقتك، فاضبط الإعدادات → بروكسي اتصال PSN. وتأكد أيضًا من تفعيل «البقاء متصلًا بالإنترنت» في إعدادات الطاقة لجهاز الألعاب.</string>
+    <string name="stream_remote_fail_host_network_strict">جهة هاتفك تبدو سليمة، لكن جهاز الألعاب خلف أكثر من طبقة NAT (المودم ليس في وضع الجسر، أو المزوّد يستخدم CGNAT)، لذا نادرًا ما ينجح الاتصال المباشر. ضع المودم في وضع الجسر أو فعّل UPnP على الراوتر، أو اطلب من المزوّد عنوان IP عامًا، أو استخدم VPN منزليًا مثل Tailscale.</string>
+    <string name="stream_remote_fail_vpn_blocking">تطبيق VPN أو بروكسي على هذا الهاتف يعترض بث اللعبة. أضف Relaypad إلى قائمة التجاوز فيه (بروكسي لكل تطبيق)، ثم أدخل منفذه المحلي في الإعدادات → بروكسي اتصال PSN، مثل 127.0.0.1:7890.</string>
+    <string name="stream_remote_fail_punch">تعذّر الوصول إلى جهاز الألعاب مباشرة. يعني هذا عادةً أن الشبكة تحجبه: جرّب شبكة أخرى، أو استخدم VPN يضعك على الشبكة نفسها مع جهاز الألعاب.</string>
+    <string name="stream_remote_fail_cancelled">أُلغيت.</string>
+    <string name="stream_remote_fail_unknown">تعذّر الاتصال. يستطيع تشخيص الاتصال أن يخبرك أي جزء من الشبكة هو السبب.</string>
+    <string name="stream_remote_fail_disabled">الاتصال عن بُعد غير متاح مؤقتًا. حدّث التطبيق أو أعد المحاولة لاحقًا.</string>
+    <string name="stream_remote_open_accounts">الانتقال إلى الحسابات</string>
+    <string name="stream_remote_open_match">مطابقة جهاز الألعاب</string>
+    <string name="stream_remote_open_pairing">إقران جهاز ألعاب</string>
+    <string name="stream_remote_open_psn_proxy">إعدادات بروكسي اتصال PSN</string>
+
+    <!-- 外接顯示（13）：手機接電視，畫面過去、手柄留下 -->
+    <string name="stream_external_stage_title">الصورة على التلفزيون</string>
+    <string name="stream_external_stage_body">هذه الشاشة هي يد التحكم. افصل الكابل أو أوقف البث اللاسلكي لتعود الصورة إلى هنا.</string>
+    <string name="stream_external_locked">هناك شاشة متصلة. يرسل Pro اللعبة وحدها إليها ويُبقي يد التحكم هنا على هاتفك.</string>
+    <string name="stream_external_locked_action">فتح</string>
+    <string name="stream_external_hint_title">فعّل وضع الألعاب في تلفزيونك</string>
+    <string name="stream_external_hint_body">في أوضاع الصورة العادية تضيف معظم التلفزيونات من 60 إلى 120 ms من التأخير. ووضع الألعاب يخفضها إلى 10 حتى 30 ms، وهو أكبر تغيير يمكنك إجراؤه. كما أن الكابل أسرع من البث اللاسلكي الذي يضيف 100 ms أو أكثر.</string>
+    <string name="stream_external_hint_dismiss">فهمت</string>
+
+    <!-- 直播助手（docs/28 §4.1、§7.2）：QuickPanel 入口、HDR 提示、返回確認多的一句 -->
+    <string name="stream_live_entry">ابدأ البث المباشر</string>
+    <string name="stream_live_entry_subtitle">بث هذه اللعبة مباشرةً على قناتك</string>
+    <string name="stream_live_entry_active">أنت على الهواء. اضغط لعناصر التحكم في البث المباشر.</string>
+    <string name="stream_live_hdr_notice">تقنية HDR مفعّلة، لذا قد تبدو ألوان البث المباشر باهتة. للحصول على ألوان دقيقة، أوقف HDR من الإعدادات وأعد الاتصال.</string>
+    <string name="stream_confirm_end_live">أنت على الهواء. مغادرة هذه الشاشة تُنهي البث المباشر.</string>
+</resources>

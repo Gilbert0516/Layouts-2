@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 控制器頁 -->
+    <string name="controller_title">Controller</string>
+    <string name="controller_menu">Menu</string>
+    <string name="controller_hold_to_exit">Houd ingedrukt om af te sluiten</string>
+    <string name="controller_hud_battery">ACCU %1$d%%</string>
+    <string name="controller_close_menu">Sluiten</string>
+    <string name="controller_exit">Afsluiten</string>
+    <string name="controller_open_doctor">Verbindingsdokter</string>
+    <string name="controller_ok">OK</string>
+    <string name="controller_cancel">Annuleren</string>
+    <string name="controller_retry">Opnieuw proberen</string>
+    <string name="controller_unlock">Ontgrendelen</string>
+
+    <string name="controller_phase_loading">Laden</string>
+    <string name="controller_phase_connecting">Verbinden</string>
+    <string name="controller_phase_waking">Wekpoging %1$d</string>
+    <string name="controller_phase_connected">Verbonden</string>
+    <string name="controller_phase_ended">Beëindigd</string>
+    <string name="controller_phase_failed">Mislukt</string>
+
+    <string name="controller_section_layout">Indeling</string>
+    <string name="controller_remote_layout">Afstandsbediening</string>
+    <string name="controller_remote_layout_subtitle">Grote knoppen voor media-apps</string>
+    <string name="controller_layout_current">Huidige</string>
+    <string name="controller_layout_remote_note">De indeling voor de afstandsbediening is actief. Schakel deze uit om een andere indeling te kiezen.</string>
+    <string name="controller_edit_layout">Indeling bewerken</string>
+
+    <string name="controller_section_input">Invoer</string>
+    <string name="controller_gyro">Bewegingssensor</string>
+    <string name="controller_gyro_subtitle">Stuurt gyroscoop en versnellingsmeter door</string>
+    <string name="controller_haptics">Trillingen bij knoppen</string>
+    <string name="controller_mic">Microfoon</string>
+    <string name="controller_mic_muted">Gedempt</string>
+    <string name="controller_mic_live">Live</string>
+
+    <string name="controller_section_actions">Acties</string>
+    <string name="controller_wake">Console wekken</string>
+    <string name="controller_sleep">Console in slaapstand zetten</string>
+    <string name="controller_home">Beginscherm van de console</string>
+    <string name="controller_lock">Scherm vergrendelen</string>
+    <string name="controller_lock_subtitle">Negeert aanrakingen tot je ontgrendelt</string>
+    <string name="controller_switch_stream">Overschakelen naar streamen</string>
+
+    <string name="controller_notice_wake_sent">Wekpakket verzonden. Geef de console een paar seconden.</string>
+    <string name="controller_notice_wake_failed">Het wekpakket kon niet worden verzonden.</string>
+    <string name="controller_notice_sleep_sent">Verzoek voor de slaapstand verzonden.</string>
+
+    <string name="controller_login_pin_title">Inlog-PIN</string>
+    <string name="controller_login_pin_hint">Voer de PIN in die op de console staat</string>
+    <string name="controller_login_pin_incorrect">Verkeerde PIN, probeer het opnieuw.</string>
+
+    <string name="controller_ended_title">Sessie beëindigd</string>
+    <string name="controller_failed_title">Kan niet starten</string>
+    <string name="controller_error_not_found">Deze console is niet meer opgeslagen.</string>
+    <string name="controller_error_needs_repair">De koppelsleutels ontbreken na een herstel. Koppel de console opnieuw.</string>
+    <string name="controller_error_no_address">Van deze console is geen adres bekend. Scan er eerst naar.</string>
+    <string name="controller_error_start_failed">De sessie kon niet worden gestart.</string>
+
+    <string name="controller_quit_stopped">Gestopt.</string>
+    <string name="controller_quit_refused">De console heeft de verbinding geweigerd.</string>
+    <string name="controller_quit_in_use">Remote Play is al in gebruik op de console.</string>
+    <string name="controller_quit_crash">De console heeft de sessie onverwacht beëindigd.</string>
+    <string name="controller_quit_version">Deze systeemversie van de console wordt nog niet ondersteund. Wacht op een update van de app.</string>
+    <string name="controller_quit_unreachable">De console is niet bereikbaar.</string>
+    <string name="controller_quit_disconnected">De console heeft de verbinding verbroken.</string>
+    <string name="controller_quit_shutdown">De console is uitgeschakeld.</string>
+    <string name="controller_quit_regist_failed">De console kon zich niet aanmelden bij je account. Controleer of de console is aangemeld, of Remote Play is ingeschakeld en of de app hetzelfde account gebruikt.</string>
+    <string name="controller_quit_remote_play_off">Remote Play staat uit op de console. Ga op de console naar Instellingen → Systeem → Remote Play, zet Remote Play inschakelen aan en probeer het opnieuw.</string>
+    <string name="controller_quit_unknown">Onbekende reden.</string>
+
+    <!-- 佈局編輯器 -->
+    <string name="editor_section_control">Geselecteerd element</string>
+    <string name="editor_select_hint">Tik op een element om het te selecteren, sleep om het te verplaatsen.</string>
+    <string name="editor_size">Grootte</string>
+    <string name="editor_opacity">Doorzichtigheid</string>
+    <string name="editor_hide">Dit element verbergen</string>
+    <string name="editor_show">Dit element tonen</string>
+    <string name="editor_section_layout">Indeling</string>
+    <string name="editor_presets">Voorinstellingen</string>
+    <string name="editor_presets_text">Vervang de huidige indeling door een voorinstelling.</string>
+    <string name="editor_export">JSON exporteren</string>
+    <string name="editor_export_subtitle">Kopieert de indeling naar het klembord</string>
+    <string name="editor_import">JSON importeren</string>
+    <string name="editor_import_subtitle">Leest een indeling van het klembord</string>
+    <string name="editor_close">Sluiten</string>
+    <string name="editor_save">Opslaan</string>
+    <string name="editor_unsaved">Niet-opgeslagen wijzigingen</string>
+    <string name="editor_saved">Indeling opgeslagen.</string>
+    <string name="editor_import_failed">Het klembord bevat geen geldige indeling.</string>
+    <string name="editor_imported">Indeling geïmporteerd. Sla op om hem te bewaren.</string>
+    <string name="editor_exported">Indeling naar het klembord gekopieerd.</string>
+    <string name="editor_panel_expand">Bewerkingspaneel tonen</string>
+    <string name="editor_panel_collapse">Bewerkingspaneel verbergen</string>
+    <string name="editor_panel_swap_side">Paneel naar de andere kant verplaatsen</string>
+
+    <!-- 佈局清單頁（19 B2c） -->
+    <string name="layouts_title">Controllerindelingen</string>
+    <string name="layouts_hint">Tik op een indeling om die te bewerken. Bewerk je een ingebouwde indeling, dan worden je wijzigingen als kopie opgeslagen.</string>
+    <string name="layouts_tab_landscape">Liggend</string>
+    <string name="layouts_tab_portrait">Staand</string>
+    <string name="layouts_builtin_tag">Ingebouwd</string>
+    <string name="layouts_rename">Hernoemen</string>
+    <string name="layouts_rename_title">Indeling hernoemen</string>
+    <string name="layouts_rename_hint">Deze naam staat in de controllermodus in het menu onder Indeling.</string>
+    <string name="layouts_rename_label">Naam</string>
+    <string name="layouts_delete">Verwijderen</string>
+    <string name="layouts_delete_title">Deze indeling verwijderen?</string>
+    <string name="layouts_delete_text">%1$s wordt verwijderd. Dit kun je niet ongedaan maken.</string>
+    <string name="controller_section_gamepad">Fysieke controller</string>
+    <string name="controller_gamepad_none">Geen controller verbonden. Controllers via bluetooth en USB worden automatisch doorgestuurd.</string>
+    <string name="controller_gamepad_active">%1$s in gebruik. Open het menu om de schermcontroller te tonen.</string>
+    <string name="controller_virtual_pad">Schermcontroller</string>
+    <string name="controller_virtual_pad_subtitle">Met Auto blijft de schermcontroller op deze pagina zichtbaar en wordt hij alleen bij streamen verborgen zolang er een controller is verbonden. Met Altijd is hij op allebei zichtbaar.</string>
+    <string name="controller_pad_auto">Auto</string>
+    <string name="controller_pad_always">Altijd</string>
+    <string name="controller_pad_hidden">Verborgen</string>
+    <string name="controller_gamepad_connected_hint">%1$s verbonden. Schakel over naar streamen om de game op deze telefoon te zien.</string>
+    <string name="controller_pad_alpha">Doorzichtigheid van de schermcontroller</string>
+    <string name="controller_confirm_end_title">Sessie beëindigen?</string>
+    <string name="controller_confirm_end_text">De verbinding met de console wordt verbroken.</string>
+    <string name="controller_mic_off">Uit. Tik om aan te zetten</string>
+    <string name="controller_notice_mic_denied">Toestemming voor de microfoon is geweigerd.</string>
+    <string name="controller_notice_mic_failed">De microfoon kon niet worden gestart.</string>
+    <string name="controller_notice_mic_not_connected">Maak eerst verbinding met de console.</string>
+    <string name="controller_gamepad_mapping">Knoppentoewijzing</string>
+
+    <!-- 手柄映射頁 -->
+    <string name="mapping_title">Knoppentoewijzing</string>
+    <string name="mapping_back">Terug</string>
+    <string name="mapping_section_devices">Controllers</string>
+    <string name="mapping_selected">Bewerken</string>
+    <string name="mapping_empty_title">Geen controller verbonden</string>
+    <string name="mapping_empty_description">Verbind een controller via bluetooth of USB en kom dan hier terug.</string>
+    <string name="mapping_section_test">Live test</string>
+    <string name="mapping_section_buttons">Knoppen</string>
+    <string name="mapping_unbound">Niet toegewezen</string>
+    <string name="mapping_clear">Wissen</string>
+    <string name="mapping_section_combos">Combinaties</string>
+    <string name="mapping_combos_note">Knopcombinaties liggen vast. Wil je PS, touchpad of MIC met één knop bedienen, wijs die dan hierboven toe onder Knoppen.</string>
+    <string name="mapping_section_axes">Sticks</string>
+    <string name="mapping_invert">Omkeren</string>
+    <string name="mapping_reset">Herstellen</string>
+    <string name="mapping_save">Opslaan</string>
+    <string name="mapping_cancel">Annuleren</string>
+    <string name="mapping_capture_title">%1$s toewijzen</string>
+    <string name="mapping_capture_text">Druk op een knop op de controller.</string>
+    <string name="mapping_saved">Toewijzing opgeslagen voor deze controller.</string>
+    <string name="mapping_reset_done">Teruggezet naar de standaardtoewijzing. Sla op om dit te bewaren.</string>
+</resources>

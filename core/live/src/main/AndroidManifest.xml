@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 鏡頭小窗（docs/28 §7.5）；執行期權限在使用者第一次開鏡頭時由 feature-live 請求 -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <!-- 沒有鏡頭的裝置（Android TV、部分平板）照樣能裝：鏡頭只是直播的選配 -->
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <uses-feature android:name="android.hardware.camera.any" android:required="false" />
+    <uses-feature android:name="android.hardware.camera.autofocus" android:required="false" />
+
+    <application>
+        <!--
+            YouTube 一鍵登入的跳板（docs/28 §6.2）：透明、沒有畫面，只開 Google 的同意畫面再把結果交回連接器。
+            exported 是因為畫面用 ACTION_VIEW 開 LoginChallenge.Browser 的網址（隱式 intent 只送得到 exported 元件）；
+            別的 app 打開它也只會立刻關掉。scheme 帶 applicationId（合併後是 com.relaypad.remoteplay.app.liveauth），不會跟別的 app 撞。
+            不加 BROWSABLE：網頁不能觸發它。
+        -->
+        <activity
+            android:name="com.dylan.remotepad.core.live.platform.auth.LiveAuthActivity"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden|uiMode"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data
+                    android:host="youtube"
+                    android:scheme="${applicationId}.liveauth" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

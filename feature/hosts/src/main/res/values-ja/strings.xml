@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- feature-hosts の共通文字列（アカウント、検索、ペアリング、起動） -->
+
+    <!-- Account ID の 3 つの取得方法 -->
+    <string name="hosts_account_existing">保存済みのアカウント</string>
+    <string name="hosts_account_in_use">使用中</string>
+    <string name="hosts_account_masked">%1$s••••••••</string>
+    <string name="hosts_account_paths">Account ID を取得</string>
+    <string name="hosts_account_recommended">おすすめ</string>
+    <string name="hosts_account_path_embedded_title">アプリ内でログイン</string>
+    <string name="hosts_account_path_embedded_desc">アプリを離れずに、公式ページでパスワードを使ってログインします。パスキーはここでは使えないので、その場合はブラウザを選んでください。</string>
+    <string name="hosts_account_path_browser_title">ブラウザでログイン</string>
+    <string name="hosts_account_path_browser_desc">ブラウザが開くので、パスキーやパスワード管理アプリを使えます。ここに戻ると、アドレスは自動で読み取られます。</string>
+    <string name="hosts_account_path_online_id_title">Online ID を使う</string>
+    <string name="hosts_account_path_online_id_desc">ログインは不要です。ローカルのペアリングのみで、リモート接続にはあとでログインが必要です。</string>
+    <string name="hosts_account_login_notice">ログインページはゲーム機メーカーのものです。このアプリはサーバーを持たず、パスワードを見ることはありません。</string>
+    <string name="hosts_account_try_other_path">下の別の方法をお試しください。</string>
+    <string name="hosts_account_reopen_login">ログインページをもう一度開く</string>
+    <string name="hosts_account_relogin_notice">このアカウントのログインの有効期限が切れました。もう一度ログインすればそのまま使えます。</string>
+    <string name="hosts_account_back_to_paths">別の方法を選ぶ</string>
+    <string name="hosts_account_browser_steps">1. 下のボタンをタップしてログインページを開きます。\n2. ログインすると、ブラウザは空白のページになります。これは正常です。\n3. アドレスバーからアドレス全体をコピーします。\n4. ここに戻ると、アドレスが自動で読み取られます。</string>
+    <string name="hosts_account_redirect_label">アドレスはこのような形です</string>
+    <string name="hosts_account_redirect_hint">code= の後ろの部分も含めて、全体をコピーしてください。そのページには何も表示されないので、アドレスバーからしか取得できません。</string>
+    <string name="hosts_account_paste_manual">自動で読み取られない場合はここに貼り付けてください</string>
+    <string name="hosts_account_open_browser">ログインページを開く</string>
+    <string name="hosts_account_paste_label">リダイレクト先のアドレス</string>
+    <string name="hosts_account_paste_hint">https://…/redirect?code=…</string>
+    <string name="hosts_account_paste_from_clipboard">クリップボードから貼り付け</string>
+    <string name="hosts_account_online_id_steps">ゲーム機に表示されている Online ID を入力してください。公開サービスを通じて照会します。</string>
+    <string name="hosts_account_online_id_label">Online ID</string>
+    <string name="hosts_account_lookup">照会</string>
+    <string name="hosts_account_online_id_limit">Online ID が使えるのは、8.0 未満の第4世代のゲーム機でのローカルペアリングだけです。</string>
+    <string name="hosts_account_error_no_code">このアドレスにはログインコードが含まれていません。リダイレクト先のアドレス全体をコピーしてください。</string>
+    <string name="hosts_account_error_login_page">ログインページを読み込めませんでした。</string>
+    <string name="hosts_account_error_network">ネットワークがありません。接続を確認してもう一度お試しください。</string>
+    <string name="hosts_account_error_service">アカウントのサービスから想定どおりの応答がありませんでした。</string>
+    <string name="hosts_account_error_expired">このログインコードの有効期限が切れました。ログインページをもう一度開いて、新しいコードを取得してください。</string>
+    <string name="hosts_account_error_not_found">その Online ID のアカウントは見つかりませんでした。</string>
+    <string name="hosts_account_error_online_id_service">Online ID の照会が現在応答していません。代わりに PlayStation Network にログインしてください。</string>
+    <string name="hosts_account_error_account_id_format">有効な Account ID ではありません。12 文字で、通常は = で終わります。</string>
+
+    <!-- 2 段階の方法選択 -->
+    <string name="hosts_account_group_sign_in_title">PlayStation Network にログイン</string>
+    <string name="hosts_account_group_sign_in_desc">Account ID を取得し、ログインした状態を保ちます。自宅の外からも接続できるようになります。</string>
+    <string name="hosts_account_group_local_title">ローカルの設定だけ</string>
+    <string name="hosts_account_group_local_desc">ログインは不要です。自宅のネットワークでペアリングするには十分ですが、外から接続するにはあとでログインが必要です。</string>
+    <string name="hosts_account_advanced_show">詳細設定</string>
+    <string name="hosts_account_advanced_hide">詳細設定を隠す</string>
+    <string name="hosts_account_path_account_id_title">Account ID を入力</string>
+    <string name="hosts_account_path_account_id_desc">すでにログインしている端末から、12 文字の ID を入力します。どこにも送信されません。</string>
+    <string name="hosts_account_account_id_steps">すでにログインしている端末でこのアプリを開き、アカウント一覧から Account ID をコピーして、ここに入力してください。</string>
+    <string name="hosts_account_account_id_label">Account ID</string>
+    <string name="hosts_account_account_id_hint">12 文字、通常は = で終わります</string>
+    <string name="hosts_account_account_id_use">この ID を使う</string>
+    <!-- Account ID 欄打進 Online ID 或 email 時的即時提示（docs/38 B1） -->
+    <string name="hosts_account_account_id_looks_online_id">これは Online ID（PlayStation での名前）のようです。Account ID は別の 12 文字のコードです。お持ちでない場合は、代わりにログインしてください。</string>
+    <string name="hosts_account_account_id_looks_email">これはメールアドレスのようです。代わりに PlayStation Network にログインしてください。</string>
+    <string name="hosts_account_account_id_sign_in_instead">ログインに切り替える</string>
+    <!-- 帳號步選擇器底下的出口：回首頁並打開「沒有主機」面板（docs/38 B2） -->
+    <string name="hosts_account_no_account_exit">PlayStation のアカウントもゲーム機も持っていません</string>
+
+    <!-- アプリ内のログインページを開けなかったとき -->
+    <string name="hosts_account_web_error_http">ログインページがエラーを返しました（HTTP %1$d）。</string>
+    <string name="hosts_account_web_error_ssl">ログインページのセキュリティ証明書をこの端末が信頼していないため、開きませんでした。</string>
+    <string name="hosts_account_web_error_blank">ログインページは読み込まれましたが、空白のままです。ネットワークや端末によっては、ここでは表示できないことがあります。</string>
+    <string name="hosts_account_web_error_network">ログインページに接続できませんでした。接続を確認してください。</string>
+    <string name="hosts_account_web_error_renderer">ログインページが応答しなくなったため、読み込み直しました。</string>
+    <string name="hosts_account_web_retry">もう一度試す</string>
+    <string name="hosts_account_web_use_browser">代わりにブラウザを使う</string>
+
+    <!-- アカウント画面の「再ログイン」 -->
+    <string name="hosts_accounts_relogin">もう一度ログイン</string>
+
+    <!-- 検索、起動、ペアリング -->
+    <string name="hosts_discovery_failed">検索に失敗しました。Wi‑Fi がオンになっているか確認してください。</string>
+    <string name="hosts_wake_sent">起動の要求を送信しました。ゲーム機が起動するまで数秒お待ちください。</string>
+    <string name="hosts_wake_failed">起動パケットを送信できませんでした。</string>
+    <string name="hosts_pair_error_account">ペアリングの前にアカウントを追加してください。</string>
+    <string name="hosts_pair_error_failed">ペアリングに失敗しました。ペアリングコードを確認してもう一度お試しください。</string>
+</resources>

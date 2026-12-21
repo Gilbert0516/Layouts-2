@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  M3b Android TV（docs/11 批次 6、7）：TV 首頁、設定、付費牆補充說明。key 前綴 tv_。
+  文字不得含主機商標字樣（04 §5.6）。只維護 en 與 zh-TW，其餘語言在批次 10 統一同步。
+-->
+<resources>
+
+    <!-- 首頁 -->
+    <string name="tv_home_subtitle">Pick a console to play</string>
+    <string name="tv_home_add_host">Add a console</string>
+    <string name="tv_home_add_host_subtitle">Pair with the PIN shown on the console</string>
+    <string name="tv_home_empty_description">Pair a console on the same home network, then connect a gamepad to start streaming.</string>
+    <string name="tv_home_need_gamepad">Connect a gamepad to stream. Bluetooth and USB both work.</string>
+
+    <!-- 主機卡片狀態（「就緒」沿用 host_state_ready） -->
+    <string name="tv_host_status_standby">Rest mode</string>
+    <string name="tv_host_status_offline">Offline</string>
+    <string name="tv_host_status_searching">Looking…</string>
+    <string name="tv_host_playing">Playing %1$s</string>
+
+    <!-- 付費牆與設定：手機上買過的人在 TV 上也要知道怎麼拿回來（docs/11 D4） -->
+    <string name="tv_paywall_same_account">Bought Pro on your phone with the same Google account? It unlocks here automatically. If it does not, press Restore purchase.</string>
+    <string name="tv_settings_restore_subtitle">Bought on your phone? Restore it on this TV.</string>
+
+</resources>

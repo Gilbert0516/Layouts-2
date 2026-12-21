@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="doctor_title">連線醫生</string>
+    <string name="doctor_back">返回</string>
+    <string name="doctor_status_checking">檢測中…</string>
+    <string name="doctor_status_all_good">一切正常</string>
+    <string name="doctor_status_issue_one">1 個問題</string>
+    <string name="doctor_status_issues">%1$d 個問題</string>
+    <string name="doctor_how_to_fix">怎麼修</string>
+    <string name="doctor_copy_report">複製報告</string>
+    <string name="doctor_share">分享</string>
+    <string name="doctor_run_again">重新檢測</string>
+    <string name="doctor_copied">報告已複製</string>
+    <string name="doctor_dismiss">關閉</string>
+    <string name="doctor_share_unavailable">這台裝置沒有可分享文字的 app</string>
+    <string name="doctor_hint_no_console">先設定一台主機，需要主機的檢測項目也會一起跑。</string>
+
+    <string name="doctor_report_console">主機</string>
+    <string name="doctor_report_generated">產生時間</string>
+    <string name="doctor_report_fix">修法</string>
+
+    <string name="doctor_detail_pending">檢測中…</string>
+    <string name="doctor_value_ms">%1$s ms</string>
+    <string name="doctor_value_mb">%1$d MB</string>
+    <string name="doctor_band_unknown">未知頻段</string>
+
+    <string name="doctor_check_network_title">手機網路</string>
+    <string name="doctor_check_network_wifi">Wi-Fi，%1$s</string>
+    <string name="doctor_check_network_ethernet">有線網路</string>
+    <string name="doctor_check_network_cellular">行動數據</string>
+    <string name="doctor_check_network_other">已連線，但不是 Wi-Fi 也不是有線</string>
+    <string name="doctor_check_network_none">沒有連到任何網路</string>
+    <string name="doctor_check_network_fix_band">2.4 GHz 很擁擠、容易掉幀。改連同一台路由器的 5 GHz 或 6 GHz 網路。</string>
+    <string name="doctor_check_network_fix_cellular">本地遊玩需要手機和主機在同一個網路。關掉行動數據，改連家裡的 Wi-Fi。</string>
+    <string name="doctor_check_network_fix_none">先把手機連上家裡的 Wi-Fi，再重新檢測。</string>
+    <string name="doctor_check_network_fix_other">改連家裡的 Wi-Fi，手機和主機才看得到彼此。</string>
+
+    <string name="doctor_check_subnet_title">與主機在同一個網路</string>
+    <string name="doctor_check_subnet_pass">手機 %1$s 與主機 %2$s 在同一個子網</string>
+    <string name="doctor_check_subnet_fail">手機 %1$s 與主機 %2$s 在不同子網</string>
+    <string name="doctor_check_subnet_no_local">手機在目前網路上沒有 IPv4 位址</string>
+    <string name="doctor_check_subnet_skipped">沒有可比對的主機位址</string>
+    <string name="doctor_check_subnet_fix">兩台裝置在不同路由器後面，或其中一台連到訪客網路。把兩台都連到同一台路由器，並關閉訪客模式與 AP 隔離。</string>
+
+    <string name="doctor_check_console_title">主機狀態</string>
+    <string name="doctor_check_console_ready">可以連線</string>
+    <string name="doctor_check_console_standby">待機中</string>
+    <string name="doctor_check_console_missing">在這個網路上沒有回應</string>
+    <string name="doctor_check_console_skipped">還沒設定主機</string>
+    <string name="doctor_check_console_fix_standby">到「設定 → 主機」點「喚醒」，或直接點「開始串流」（會先喚醒主機）；並確認主機允許透過網路裝置開機。</string>
+    <string name="doctor_check_console_fix_missing">開啟主機，確認主機端已啟用 Remote Play，且和這支手機在同一個網路。</string>
+    <string name="doctor_check_remote_play_title">主機的 Remote Play</string>
+    <string name="doctor_check_remote_play_on">已開啟（依帳號查到的狀態）</string>
+    <string name="doctor_check_remote_play_off">已關閉（依帳號查到的狀態）</string>
+    <string name="doctor_check_remote_play_refused">上次連線時，主機因為 Remote Play 沒開而拒絕了連線</string>
+    <string name="doctor_check_remote_play_unknown">這支手機目前查不到</string>
+    <string name="doctor_check_remote_play_fix">到主機的「設定 → 系統 → 遠端遊玩」打開「啟用遠端遊玩」，再重新連線。</string>
+
+    <string name="doctor_check_rtt_title">往返時間與抖動</string>
+    <string name="doctor_check_rtt_detail">平均 %1$s ms，抖動 %2$s ms，%4$d 次中掉了 %3$d 次</string>
+    <string name="doctor_check_rtt_lost">主機的 TCP 9295 沒有回應</string>
+    <string name="doctor_check_rtt_skipped">沒有可探測的主機位址</string>
+    <string name="doctor_check_rtt_fix_slow">家用網路超過 30 ms 幾乎都是 Wi-Fi 太弱。靠近路由器、改用 5 GHz，或讓主機接網路線。</string>
+    <string name="doctor_check_rtt_fix_lost">喚醒主機，再確認路由器沒有擋住裝置之間的流量。</string>
+
+    <string name="doctor_check_bandwidth_title">連線速度粗估</string>
+    <string name="doctor_check_bandwidth_detail">下行 %1$s Mbps，上行 %2$s Mbps（系統回報的估計值）</string>
+    <string name="doctor_check_bandwidth_skipped">系統沒有回報這個網路的連線速度</string>
+    <string name="doctor_check_bandwidth_fix">低於 15 Mbps 畫面會卡頓。降低串流畫質，或靠近路由器。</string>
+
+    <string name="doctor_check_vpn_title">VPN 與過濾 app</string>
+    <string name="doctor_check_vpn_pass">目前網路沒有 VPN</string>
+    <string name="doctor_check_vpn_fail">有 VPN 或過濾 app 佔用目前網路</string>
+    <string name="doctor_check_vpn_tunnel">VPN 開著，但主機透過它連得到。這正是從家用網路以外遊玩的建議做法。</string>
+    <string name="doctor_check_vpn_fix">VPN、私人 DNS 與廣告攔截 app 會改變區域網路流量的路徑，讓主機被藏起來。人在家裡就在遊玩時關掉；透過家用 VPN 連線的話，確認 VPN 有把家裡的網段路由進來。</string>
+
+    <string name="doctor_check_bluetooth_title">藍牙干擾</string>
+    <string name="doctor_check_bluetooth_off">藍牙已關閉</string>
+    <string name="doctor_check_bluetooth_pad">藍牙開啟且已接上手柄</string>
+    <string name="doctor_check_bluetooth_idle">藍牙和 Wi-Fi 都在 2.4GHz，共用同一個頻段，可能造成卡頓。</string>
+    <string name="doctor_check_bluetooth_5ghz">藍牙開著，但 Wi-Fi 不在 2.4GHz，這樣沒問題。</string>
+    <string name="doctor_check_bluetooth_fix">如果串流會卡，把 Wi-Fi 換到 5GHz。想完全避開藍牙再考慮用 USB 線接手柄。</string>
+    <string name="doctor_send_report">寄信給我們</string>
+    <string name="doctor_feedback_subject">Relaypad 連線報告</string>
+
+    <string name="doctor_port_title">路由器埠設定</string>
+    <string name="doctor_port_back">返回</string>
+    <string name="doctor_port_open">開啟路由器埠設定</string>
+    <string name="doctor_port_console_section">主機</string>
+    <string name="doctor_port_no_console">還沒有配對過主機</string>
+    <string name="doctor_port_generation_5">第五代</string>
+    <string name="doctor_port_generation_4">第四代</string>
+    <string name="doctor_port_address_label">主機在家用網路上的位址</string>
+    <string name="doctor_port_address_hint">192.168.1.20</string>
+    <string name="doctor_port_address_invalid">這看起來還不像區域網路的位址。</string>
+    <string name="doctor_port_upnp_section">自動（UPnP）</string>
+    <string name="doctor_port_gateway_found">你的路由器支援 UPnP</string>
+    <string name="doctor_port_gateway_missing">這個網路上找不到支援 UPnP 的路由器</string>
+    <string name="doctor_port_gateway_checking">正在檢查路由器…</string>
+    <string name="doctor_port_wan">路由器回報的對外位址是 %1$s</string>
+    <string name="doctor_port_map">自動轉發這些埠</string>
+    <string name="doctor_port_renew">重新續期埠轉發</string>
+    <string name="doctor_port_remove">移除埠轉發</string>
+    <string name="doctor_port_mapped">所有埠都已轉發。</string>
+    <string name="doctor_port_removed">已移除埠轉發。</string>
+    <string name="doctor_port_failed">路由器拒絕了這個請求。</string>
+    <string name="doctor_port_no_gateway">這個網路沒有支援 UPnP 的路由器，所以什麼都沒改。請用下面的手動清單。</string>
+    <string name="doctor_port_not_same_lan">手機和主機不在同一個網路，所以什麼都沒改。請先連上家裡的 Wi-Fi 再試一次。</string>
+    <string name="doctor_port_partial">有幾個埠被拒絕，通常是已經被別的規則佔用。</string>
+    <string name="doctor_port_upnp_disabled">自動映射暫時停用，請照下面的清單手動設定。</string>
+    <string name="doctor_port_permanent_lease">你的路由器只接受永久映射。不再需要時請回到這裡移除。</string>
+    <string name="doctor_port_entry_ok">已轉發</string>
+    <string name="doctor_port_entry_failed">被拒絕</string>
+    <string name="doctor_port_role_wake">喚醒</string>
+    <string name="doctor_port_role_control">控制</string>
+    <string name="doctor_port_role_data">影音</string>
+    <string name="doctor_port_manual_section">自己動手設定</string>
+    <string name="doctor_port_manual_steps">打開路由器的管理頁，找到「埠轉發」，照下面每一行加一條規則。每條規則都指到上面那個主機位址，對外與對內用同一個號碼。</string>
+    <string name="doctor_port_copy">複製這些設定</string>
+    <string name="doctor_port_router_hint">管理頁通常在下面其中一個位址：</string>
+    <string name="doctor_port_security_note">把埠開到公網等於把主機暴露在網際網路上。建議優先改用能讓手機和主機在同一個網路的 VPN，不用時就移除轉發。</string>
+
+    <string name="doctor_check_upnp_title">路由器 UPnP</string>
+    <string name="doctor_check_upnp_pass">路由器支援自動埠轉發</string>
+    <string name="doctor_check_upnp_warn">這個網路上沒有支援 UPnP 的路由器</string>
+    <string name="doctor_check_upnp_unknown">無法檢查路由器</string>
+    <string name="doctor_check_upnp_fix">自動轉發不可用，請到「設定 → 路由器埠轉發」手動設定。其他功能不受影響。</string>
+    <string name="doctor_check_nat_title">網路位址轉換</string>
+    <string name="doctor_check_nat_pass">你的網路可以直連</string>
+    <string name="doctor_check_nat_cgnat">你的電信商讓多戶共用一個對外位址</string>
+    <string name="doctor_check_nat_symmetric">你的網路對每個目的地都換一個埠</string>
+    <string name="doctor_check_nat_random_ports">埠是隨機分配的，需要靠猜測</string>
+    <string name="doctor_check_nat_skipped">連不上測試伺服器</string>
+    <string name="doctor_check_nat_fix">這種網路通常無法直連。換一個網路，或改用能讓手機和主機在同一個網路的 VPN。</string>
+    <string name="doctor_check_public_ip_title">公網 IPv4 位址</string>
+    <string name="doctor_check_public_ip_pass">這個網路有公網 IPv4 位址</string>
+    <string name="doctor_check_public_ip_fail">這個網路沒有公網 IPv4 位址</string>
+    <string name="doctor_check_public_ip_skipped">連不上測試伺服器</string>
+    <string name="doctor_check_public_ip_fix">遠端遊玩需要 IPv4。請換到提供 IPv4 的網路。</string>
+    <string name="doctor_check_account_title">帳號</string>
+    <string name="doctor_check_account_ready">這支手機有可以用於遠端遊玩的帳號</string>
+    <string name="doctor_check_account_none">這支手機沒有存任何帳號</string>
+    <string name="doctor_check_account_none_fix">從設定精靈或設定的帳號頁登入一次，再回來跑這項檢查。</string>
+    <string name="doctor_check_account_needs_relogin">存下來的登入資訊不能用於遠端遊玩</string>
+    <string name="doctor_check_account_needs_relogin_fix">用同一個帳號重新登入一次。本機配對不受影響，但遠端遊玩需要重新登入才能用。</string>
+
+    <string name="doctor_check_device_title">裝置能力</string>
+    <string name="doctor_check_device_ok">記憶體 %1$s，具備硬體 H.264 解碼</string>
+    <string name="doctor_check_device_warn">這支手機串流可能會吃力：%1$s</string>
+    <string name="doctor_check_device_fix">到設定把畫質設成 720p / 30 fps。這支手機仍然可以串流，但更高的設定會卡頓或斷線。</string>
+    <string name="doctor_check_device_reason_separator">、</string>
+    <string name="doctor_check_device_reason_ram">記憶體不到 4 GB</string>
+    <string name="doctor_check_device_reason_low_ram">系統標記為低記憶體裝置</string>
+    <string name="doctor_check_device_reason_decoder">沒有硬體影片解碼器</string>
+
+    <!-- 外接顯示（13 §5.4）：回答「線插了但 app 沒反應」 -->
+    <string name="doctor_check_external_display_title">外接螢幕</string>
+    <string name="doctor_check_external_display_ready">已接上外接螢幕，串流時畫面可以送過去</string>
+    <string name="doctor_check_external_display_none">目前沒有接上外接螢幕</string>
+    <string name="doctor_check_external_display_fix">如果線已經插好了，可能是這支手機無法從 USB-C 輸出影像。不少中階機做不到，而且插上之前查不出來。從系統設定用無線投影也可以，只是延遲比較高。</string>
+
+    <!-- 2026-10 大陸等地區的遠端連線：PSN 連線、VPN 繞過、主機網路三項、分享遠端診斷記錄 -->
+    <string name="doctor_action_open_settings">開啟設定</string>
+    <string name="doctor_share_diagnostics">分享遠端連線記錄</string>
+    <string name="doctor_share_diagnostics_subject">Relaypad 遠端連線記錄</string>
+
+    <string name="doctor_check_vpn_bypass_ok">VPN 開著，但遠端遊玩的遊戲串流會自動繞過它</string>
+    <string name="doctor_check_vpn_bypass_blocked">這個 VPN／代理 App 不允許其他 App 繞過，遠端串流會被它攔住</string>
+    <string name="doctor_check_vpn_bypass_fix">在 VPN 或代理 App 裡把 Relaypad 加進繞過名單（分應用代理），再到「設定 → PSN 連線代理」設定，PSN 連線照樣走代理。</string>
+
+    <string name="doctor_check_psn_title">PlayStation Network 連線</string>
+    <string name="doctor_check_psn_pass">這支手機連得到</string>
+    <string name="doctor_check_psn_pass_proxy">透過代理連得到</string>
+    <string name="doctor_check_psn_slow">連得到但很慢，登入和遠端連線會等比較久</string>
+    <string name="doctor_check_psn_fail">這支手機連不上 PlayStation Network</string>
+    <string name="doctor_check_psn_fail_proxy">透過設定裡的代理連不上 PlayStation Network</string>
+    <string name="doctor_check_psn_skipped">檢查沒有及時完成</string>
+    <string name="doctor_check_psn_fix">所在地區連不上或很慢時，到「設定 → PSN 連線代理」設定。只有 PSN 連線走代理，遊戲串流照樣直連。</string>
+    <string name="doctor_check_psn_fix_proxy">確認代理 App 有在執行，而且「設定 → PSN 連線代理」填的埠跟它用的一樣。</string>
+
+    <string name="doctor_section_host_network">主機網路</string>
+    <string name="doctor_section_host_network_hint">上面幾項看的是手機現在所在的網路，這裡看的是主機那一端的網路。</string>
+    <string name="doctor_check_host_detail_measured">%1$s（上次量測：%2$s）</string>
+    <string name="doctor_check_host_unknown">還沒量過：手機連上主機所在的 Wi-Fi 時跑一次醫生，或從外面遠端連線一次。</string>
+
+    <string name="doctor_check_host_public_title">主機的公網位址</string>
+    <string name="doctor_check_host_public_ok">主機那邊有自己的公網 IP</string>
+    <string name="doctor_check_host_public_cgnat">主機那邊是電信商共用的位址（CGNAT）</string>
+    <string name="doctor_check_host_public_double_nat">主機那邊有兩層路由（雙層 NAT）</string>
+    <string name="doctor_check_host_public_cgnat_fix">共用位址從外面直連幾乎不可能，埠轉發也沒用。向電信商申請公網 IP，或改用 Tailscale 這類家用 VPN，讓手機直接進到家裡的網路。</string>
+    <string name="doctor_check_host_public_double_nat_fix">通常是電信商的數據機加上自己的路由器。把數據機改成橋接模式，或在數據機設定 DMZ 指向你的路由器。</string>
+
+    <string name="doctor_check_host_upnp_title">主機路由器 UPnP</string>
+    <string name="doctor_check_host_upnp_ok">家裡的路由器接受自動埠轉發</string>
+    <string name="doctor_check_host_upnp_off">家裡的路由器沒開 UPnP</string>
+    <string name="doctor_check_host_upnp_fix">到家裡路由器的設定開啟 UPnP，或人在家時到「路由器埠設定」頁手動轉發。</string>
+
+    <string name="doctor_check_host_nat_title">主機的 NAT 類型</string>
+    <string name="doctor_check_host_nat_ok">家裡的路由器埠號固定，直連容易成功</string>
+    <string name="doctor_check_host_nat_strict">家裡的路由器埠號不固定，直連成功率低</string>
+    <string name="doctor_check_host_nat_fix">在家裡的路由器開 UPnP，或手動轉發埠。如果上面的位址檢查顯示是共用位址，這招沒用，改用家用 VPN。</string>
+</resources>

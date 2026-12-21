@@ -1,0 +1,299 @@
+{
+  "formatVersion": 1,
+  "database": {
+    "version": 2,
+    "identityHash": "48d89a9780276c11e454d780dcde4595",
+    "entities": [
+      {
+        "tableName": "accounts",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`account_id` TEXT NOT NULL, `online_id` TEXT NOT NULL, `token_cipher` BLOB, `token_iv` BLOB, `token_expires_at` INTEGER, `refresh_token_cipher` BLOB, `refresh_token_iv` BLOB, `token_has_duid` INTEGER NOT NULL DEFAULT 0, `created_at` INTEGER NOT NULL, PRIMARY KEY(`account_id`))",
+        "fields": [
+          {
+            "fieldPath": "accountId",
+            "columnName": "account_id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "onlineId",
+            "columnName": "online_id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "tokenCipher",
+            "columnName": "token_cipher",
+            "affinity": "BLOB"
+          },
+          {
+            "fieldPath": "tokenIv",
+            "columnName": "token_iv",
+            "affinity": "BLOB"
+          },
+          {
+            "fieldPath": "tokenExpiresAt",
+            "columnName": "token_expires_at",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "refreshTokenCipher",
+            "columnName": "refresh_token_cipher",
+            "affinity": "BLOB"
+          },
+          {
+            "fieldPath": "refreshTokenIv",
+            "columnName": "refresh_token_iv",
+            "affinity": "BLOB"
+          },
+          {
+            "fieldPath": "tokenHasDuid",
+            "columnName": "token_has_duid",
+            "affinity": "INTEGER",
+            "notNull": true,
+            "defaultValue": "0"
+          },
+          {
+            "fieldPath": "createdAt",
+            "columnName": "created_at",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "account_id"
+          ]
+        }
+      },
+      {
+        "tableName": "hosts",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`host_id` TEXT NOT NULL, `nickname` TEXT NOT NULL, `target` INTEGER NOT NULL, `is_ps5` INTEGER NOT NULL, `server_mac` BLOB NOT NULL, `last_address` TEXT, `system_version` TEXT NOT NULL, `regist_key_cipher` BLOB NOT NULL, `regist_key_iv` BLOB NOT NULL, `rp_key_cipher` BLOB NOT NULL, `rp_key_iv` BLOB NOT NULL, `rp_key_type` INTEGER NOT NULL, `console_pin` INTEGER NOT NULL, `account_id` TEXT, `paired_at` INTEGER NOT NULL, `last_connected_at` INTEGER, `last_running_app_name` TEXT, PRIMARY KEY(`host_id`), FOREIGN KEY(`account_id`) REFERENCES `accounts`(`account_id`) ON UPDATE CASCADE ON DELETE SET NULL )",
+        "fields": [
+          {
+            "fieldPath": "hostId",
+            "columnName": "host_id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "nickname",
+            "columnName": "nickname",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "target",
+            "columnName": "target",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "isPs5",
+            "columnName": "is_ps5",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "serverMac",
+            "columnName": "server_mac",
+            "affinity": "BLOB",
+            "notNull": true
+          },
+          {
+            "fieldPath": "lastAddress",
+            "columnName": "last_address",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "systemVersion",
+            "columnName": "system_version",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "registKeyCipher",
+            "columnName": "regist_key_cipher",
+            "affinity": "BLOB",
+            "notNull": true
+          },
+          {
+            "fieldPath": "registKeyIv",
+            "columnName": "regist_key_iv",
+            "affinity": "BLOB",
+            "notNull": true
+          },
+          {
+            "fieldPath": "rpKeyCipher",
+            "columnName": "rp_key_cipher",
+            "affinity": "BLOB",
+            "notNull": true
+          },
+          {
+            "fieldPath": "rpKeyIv",
+            "columnName": "rp_key_iv",
+            "affinity": "BLOB",
+            "notNull": true
+          },
+          {
+            "fieldPath": "rpKeyType",
+            "columnName": "rp_key_type",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "consolePin",
+            "columnName": "console_pin",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "accountId",
+            "columnName": "account_id",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "pairedAt",
+            "columnName": "paired_at",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "lastConnectedAt",
+            "columnName": "last_connected_at",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "lastRunningAppName",
+            "columnName": "last_running_app_name",
+            "affinity": "TEXT"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "host_id"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_hosts_account_id",
+            "unique": false,
+            "columnNames": [
+              "account_id"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_hosts_account_id` ON `${TABLE_NAME}` (`account_id`)"
+          }
+        ],
+        "foreignKeys": [
+          {
+            "table": "accounts",
+            "onDelete": "SET NULL",
+            "onUpdate": "CASCADE",
+            "columns": [
+              "account_id"
+            ],
+            "referencedColumns": [
+              "account_id"
+            ]
+          }
+        ]
+      },
+      {
+        "tableName": "controller_mappings",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`device_key` TEXT NOT NULL, `display_name` TEXT NOT NULL, `mapping_json` TEXT NOT NULL, `updated_at` INTEGER NOT NULL, PRIMARY KEY(`device_key`))",
+        "fields": [
+          {
+            "fieldPath": "deviceKey",
+            "columnName": "device_key",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "displayName",
+            "columnName": "display_name",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "mappingJson",
+            "columnName": "mapping_json",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "updatedAt",
+            "columnName": "updated_at",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "device_key"
+          ]
+        }
+      },
+      {
+        "tableName": "pad_layouts",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`layout_id` TEXT NOT NULL, `name` TEXT NOT NULL, `orientation` TEXT NOT NULL, `is_built_in` INTEGER NOT NULL, `layout_json` TEXT NOT NULL, `sort_order` INTEGER NOT NULL, `updated_at` INTEGER NOT NULL, PRIMARY KEY(`layout_id`))",
+        "fields": [
+          {
+            "fieldPath": "layoutId",
+            "columnName": "layout_id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "name",
+            "columnName": "name",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "orientation",
+            "columnName": "orientation",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "isBuiltIn",
+            "columnName": "is_built_in",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "layoutJson",
+            "columnName": "layout_json",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "sortOrder",
+            "columnName": "sort_order",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "updatedAt",
+            "columnName": "updated_at",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "layout_id"
+          ]
+        }
+      }
+    ],
+    "setupQueries": [
+      "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '48d89a9780276c11e454d780dcde4595')"
+    ]
+  }
+}

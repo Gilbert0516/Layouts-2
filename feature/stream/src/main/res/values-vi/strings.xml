@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 連線與重連 -->
+    <string name="stream_connecting">Đang kết nối…</string>
+    <string name="stream_reconnecting">Đang kết nối lại (%1$d/%2$d)</string>
+
+    <!-- 快捷面板 -->
+    <string name="stream_panel_title">Bảng điều khiển nhanh</string>
+    <string name="stream_panel_quality">Chất lượng hình ảnh</string>
+    <string name="stream_quality_value">%1$dp · %2$d fps · %3$s</string>
+    <string name="stream_quality_live">%1$d fps · %2$dp</string>
+    <string name="stream_quality_unknown">Chưa bắt đầu</string>
+    <string name="stream_quality_resolution">Độ phân giải</string>
+    <string name="stream_quality_fps">Tốc độ khung hình</string>
+    <string name="stream_quality_fps_format">%1$d fps</string>
+    <string name="stream_quality_apply">Kết nối lại để áp dụng</string>
+    <string name="stream_quality_apply_note">Hình sẽ dừng vài giây trong lúc kết nối lại.</string>
+    <string name="stream_quality_remote_note">Kết nối từ xa không đổi được giữa chừng. Lựa chọn của bạn sẽ áp dụng ở lần kết nối sau.</string>
+    <string name="stream_quality_more_note">1080p và 60 fps là tính năng Pro. Codec, bitrate và bộ giải mã nằm trong Cài đặt.</string>
+    <string name="stream_quality_more_note_free">Codec, bitrate và bộ giải mã nằm trong Cài đặt.</string>
+    <string name="stream_panel_scaling">Tỷ lệ hiển thị</string>
+    <string name="stream_scaling_fit">Vừa màn hình</string>
+    <string name="stream_scaling_stretch">Kéo giãn cho đầy</string>
+    <string name="stream_scaling_crop">Phóng to cho đầy</string>
+    <string name="stream_panel_layout">Bố cục</string>
+    <string name="stream_layout_auto">Tự động</string>
+    <string name="stream_layout_overlay">Lớp phủ</string>
+    <string name="stream_layout_split">Chia đôi</string>
+    <string name="stream_layout_subtitle">Chia đôi tách riêng hình ảnh và tay cầm ảo để không bên nào che bên nào. Tự động sẽ chia đôi khi màn hình dựng đứng hoặc máy gập đang mở một nửa.</string>
+    <string name="stream_pad_preset_compact">Gọn</string>
+    <string name="stream_pad_preset_standard">Tiêu chuẩn</string>
+    <string name="stream_pad_preset_subtitle">Gọn dùng các nút nhỏ hơn và mờ hơn nên che ít hình ảnh hơn. Tiêu chuẩn dùng tay cầm với kích thước đầy đủ. Tùy chỉnh dùng bố cục do bạn tạo.</string>
+    <string name="stream_pad_preset_custom">Tùy chỉnh</string>
+    <string name="stream_pad_preset_custom_empty">Chưa có bố cục tùy chỉnh nào. Hãy tạo tại Cài đặt → Bố cục tay cầm.</string>
+    <string name="stream_panel_pad">Tay cầm</string>
+    <string name="stream_pad_visible_subtitle">Tự động sẽ ẩn tay cầm ảo khi có tay cầm vật lý được kết nối; Luôn hiện thì dùng được cả hai cùng lúc.</string>
+    <string name="stream_pad_auto">Tự động</string>
+    <string name="stream_pad_always">Luôn hiện</string>
+    <string name="stream_pad_hidden">Ẩn</string>
+    <string name="stream_pad_alpha">Độ mờ lớp phủ</string>
+    <string name="stream_pad_scrim">Làm tối màn hình</string>
+    <string name="stream_pad_scrim_subtitle">Làm tối hình ảnh để các nút trên màn hình nổi bật hơn. Đặt 0% là tắt.</string>
+    <string name="stream_pad_coexist_hint">Đã kết nối tay cầm vật lý. Hiện thêm tay cầm ảo chứ?</string>
+    <string name="stream_pad_coexist_action">Hiện cả hai</string>
+    <string name="stream_pad_coexist_dismiss">Để sau</string>
+    <string name="stream_panel_actions">Thao tác</string>
+    <string name="stream_screenshot">Chụp màn hình</string>
+    <string name="stream_screenshot_saved">Đã lưu ảnh chụp màn hình vào thư viện ảnh.</string>
+    <string name="stream_screenshot_failed">Không lưu được ảnh chụp màn hình.</string>
+    <string name="stream_key_frame">Sửa hình</string>
+    <string name="stream_key_frame_requested">Đã yêu cầu máy chơi game gửi lại hình mới.</string>
+    <string name="stream_switch_controller">Chuyển sang chế độ tay cầm</string>
+    <string name="stream_close_panel">Đóng</string>
+    <string name="stream_end_session">Kết thúc phiên</string>
+    <string name="stream_hold_to_exit">Giữ để thoát</string>
+
+    <!-- 共用按鈕 -->
+    <string name="stream_ok">OK</string>
+    <string name="stream_cancel">Hủy</string>
+    <string name="stream_back_home">Về trang chủ</string>
+    <string name="stream_open_doctor">Chẩn đoán kết nối</string>
+
+    <!-- 結束確認 -->
+    <string name="stream_confirm_end_title">Kết thúc phiên?</string>
+    <string name="stream_confirm_end_text">Trò chơi vẫn tiếp tục chạy trên máy chơi game.</string>
+
+    <!-- 登入 PIN -->
+    <string name="stream_login_pin_title">Mã PIN đăng nhập</string>
+    <string name="stream_login_pin_text">Máy chơi game đang hỏi mã PIN mà bạn đã đặt cho truy cập từ xa.</string>
+    <string name="stream_login_pin_hint">Mã PIN 4 chữ số</string>
+    <string name="stream_login_pin_incorrect">Mã PIN đó không đúng. Hãy thử lại.</string>
+
+    <!-- 主機要求輸入文字（19 B1） -->
+
+    <!-- 結束原因 -->
+    <string name="stream_end_stopped_title">Phiên đã kết thúc</string>
+    <string name="stream_end_stopped_body">Bạn đã kết thúc phiên.</string>
+    <string name="stream_end_in_use_title">Máy chơi game đang bận</string>
+    <string name="stream_end_in_use_body">Đã có người đang stream từ máy chơi game này. Hãy kết thúc phiên đó rồi thử lại.</string>
+    <string name="stream_end_shutdown_title">Máy chơi game đã tắt</string>
+    <string name="stream_end_shutdown_body">Máy chơi game đã tắt. Hãy đánh thức nó rồi bắt đầu lại.</string>
+    <string name="stream_end_version_title">Cần cập nhật ứng dụng</string>
+    <string name="stream_end_version_body">Hệ thống của máy chơi game đã được cập nhật. Vui lòng chờ bản cập nhật ứng dụng hỗ trợ phiên bản đó.</string>
+    <string name="stream_end_unreachable_title">Không kết nối được tới máy chơi game</string>
+    <string name="stream_end_unreachable_body">Hãy kiểm tra xem điện thoại và máy chơi game có cùng mạng Wi-Fi không, và Remote Play đã được bật chưa.</string>
+    <string name="stream_end_unreachable_remote_body">Kênh dữ liệu tới máy chơi game không thông được. Nếu đang bật ứng dụng VPN hoặc proxy, hãy thêm Relaypad vào danh sách bỏ qua của nó. Bạn cũng có thể kiểm tra mạng của máy chơi game trong chẩn đoán kết nối.</string>
+    <string name="stream_end_vpn_hint">Kết nối này có VPN đang bật. Nếu đó là ứng dụng VPN hoặc proxy, hãy thêm Relaypad vào danh sách bỏ qua của nó rồi thử lại.</string>
+    <string name="stream_end_setup_failed_title">Máy chơi game không bắt đầu phiên</string>
+    <string name="stream_end_setup_failed_body">Đã kết nối được tới máy chơi game, nhưng máy đã dừng lại trong lúc bắt đầu phiên. Hãy đợi một lát rồi thử lại. Nếu vẫn xảy ra, hãy nhấn Chia sẻ thông tin chẩn đoán và gửi cho chúng tôi.</string>
+    <string name="stream_share_diagnostics">Chia sẻ thông tin chẩn đoán</string>
+    <string name="stream_end_disconnected_title">Mất kết nối</string>
+    <string name="stream_end_disconnected_body">Máy chơi game đã ngắt kết nối. Nguyên nhân thường là tín hiệu Wi-Fi yếu.</string>
+    <string name="stream_end_unknown_title">Phiên đã kết thúc</string>
+    <string name="stream_end_unknown_body">Phiên đã kết thúc vì một nguyên nhân không rõ.</string>
+    <string name="stream_end_regist_title">Máy chơi game từ chối kết nối</string>
+    <string name="stream_end_regist_body">Máy chơi game không thể đăng nhập vào tài khoản của bạn. Hãy kiểm tra xem máy đã đăng nhập chưa, tính năng chơi từ xa đã được bật chưa, và ứng dụng có dùng cùng tài khoản đó không.</string>
+    <string name="stream_end_remote_play_off_title">Remote Play đang tắt trên máy chơi game</string>
+    <string name="stream_end_remote_play_off_body">Máy chơi game đang bật nhưng không nhận kết nối Remote Play. Trên máy, vào Cài đặt → Hệ thống → Remote Play, bật Bật Remote Play rồi thử lại.</string>
+    <string name="stream_end_not_found_title">Máy chơi game chưa được lưu</string>
+    <string name="stream_end_not_found_body">Máy chơi game này không còn trong danh sách của bạn. Hãy thêm lại để stream.</string>
+    <string name="stream_end_repair_title">Cần ghép nối lại</string>
+    <string name="stream_end_repair_body">Không đọc được khóa đã lưu cho máy chơi game này. Hãy ghép nối lại với máy.</string>
+    <string name="stream_end_no_address_title">Chưa lưu địa chỉ</string>
+    <string name="stream_end_no_address_body">Hãy tìm máy chơi game trên mạng của bạn trước, rồi bắt đầu stream.</string>
+
+    <string name="stream_share">Chia sẻ</string>
+    <string name="stream_usb_pad_title">Tay cầm qua USB</string>
+    <string name="stream_usb_pad_permission">Cho phép truy cập USB để dùng cò thích ứng và phản hồi rung</string>
+    <string name="stream_usb_pad_grant">Cho phép</string>
+    <string name="stream_usb_pad_busy_title">Truy cập USB bị chặn</string>
+    <string name="stream_usb_pad_busy_body">Một trình điều khiển khác trên điện thoại này đang giữ tay cầm nên không gửi được hiệu ứng. Hãy kết nối bằng Bluetooth.</string>
+
+    <string name="stream_minimal_mode">Chế độ tối giản</string>
+    <string name="stream_minimal_mode_subtitle">Ẩn tay cầm ảo và chỉ giữ lại hình</string>
+
+    <string name="stream_perf_overlay">Lớp phủ hiệu năng</string>
+    <string name="stream_perf_overlay_subtitle">Hiện chỉ số hình ảnh và mạng trực tiếp trên hình</string>
+    <string name="stream_perf_style_compact">Gọn</string>
+    <string name="stream_perf_style_detailed">Chi tiết</string>
+    <string name="stream_stats_video">Hình ảnh</string>
+    <string name="stream_stats_fps">Khung hình</string>
+    <string name="stream_stats_bitrate">Bitrate</string>
+    <string name="stream_stats_rtt">Khứ hồi</string>
+    <string name="stream_stats_loss">Mất gói</string>
+    <string name="stream_stats_decode">Giải mã</string>
+    <string name="stream_stats_render">Kết xuất</string>
+    <string name="stream_stats_total">Tổng ≈ Khứ hồi + Giải mã + Kết xuất</string>
+    <string name="stream_stats_latency_short">Độ trễ</string>
+    <string name="stream_stats_loss_short">Mất gói</string>
+
+    <string name="stream_notice_hevc_unavailable">Thiết bị này không giải mã được HEVC nên phiên stream đang dùng H.264.</string>
+    <string name="stream_notice_hdr_unavailable">Thiết bị hoặc màn hình này không hiện được HDR nên phiên stream đang dùng SDR.</string>
+    <string name="stream_notice_codec_ps4_h264">PS4 chỉ stream được bằng H.264 nên HEVC đã tắt cho máy chơi game này.</string>
+    <string name="stream_notice_fsr_unavailable">Thiết bị này không chạy được FSR nên hình được xuất trực tiếp.</string>
+    <string name="stream_notice_mic_denied">Quyền dùng micrô đã bị từ chối.</string>
+    <string name="stream_notice_mic_failed">Không khởi động được micrô.</string>
+    <string name="stream_notice_mic_not_connected">Hãy kết nối với máy chơi game trước.</string>
+    <string name="stream_cant_display">Máy chơi game đang hiện nội dung không stream được. Hình sẽ trở lại khi bạn thoát khỏi màn hình đó.</string>
+
+    <string name="stream_remote_title">Kết nối từ xa</string>
+    <string name="stream_remote_back">Quay lại</string>
+    <string name="stream_remote_cancel">Hủy</string>
+    <string name="stream_remote_retry">Thử lại</string>
+    <string name="stream_remote_open_doctor">Mở chẩn đoán kết nối</string>
+    <string name="stream_remote_failed_section">Không kết nối được</string>
+    <string name="stream_remote_retrying">Lần thử đầu tiên không qua được. Đang thử lại với phạm vi đoán cổng rộng hơn.</string>
+    <string name="stream_remote_step_token">Đang đăng nhập vào tài khoản của bạn</string>
+    <string name="stream_remote_step_session">Đang mở phiên từ xa</string>
+    <string name="stream_remote_step_addresses">Đang trao đổi địa chỉ mạng</string>
+    <string name="stream_remote_step_direct">Đang tạo kết nối trực tiếp</string>
+    <string name="stream_remote_fail_no_account">Hãy thêm tài khoản trước. Đăng nhập trong ứng dụng hoặc bằng trình duyệt đều được; cách tra Online ID thì không.</string>
+    <string name="stream_remote_fail_needs_relogin">Phiên đăng nhập của tài khoản này đã hết hạn, hoặc được thực hiện trước khi có kết nối từ xa. Hãy đăng nhập lại một lần rồi thử lại.</string>
+    <string name="stream_remote_fail_needs_match">Máy chơi game này chưa được khớp với máy nào trên tài khoản của bạn. Hãy mở “Máy chơi game trên tài khoản của bạn” và chọn một lần.</string>
+    <string name="stream_remote_fail_needs_pairing">Điện thoại này không có khóa ghép nối của máy chơi game này. Hãy ghép nối một lần ở nhà trước.</string>
+    <string name="stream_remote_fail_host_remote_off">Máy chơi game đã tự tắt tính năng chơi từ xa. Hãy bật tại Cài đặt → Hệ thống → Remote Play → Bật Remote Play.</string>
+    <string name="stream_remote_fail_check_remote_play">Hãy kiểm tra thêm xem Remote Play trên máy chơi game vẫn đang bật: Cài đặt → Hệ thống → Remote Play → Bật Remote Play.</string>
+    <string name="stream_remote_fail_psn">Dịch vụ tài khoản không phản hồi. Hãy kiểm tra kết nối rồi thử lại sau giây lát. Nếu nơi bạn ở khó kết nối tới PlayStation Network, hãy vào Cài đặt → Proxy kết nối PSN để cho lưu lượng PSN đi qua ứng dụng proxy trên điện thoại.</string>
+    <string name="stream_remote_fail_host_offline">Máy chơi game không phản hồi. Hãy kiểm tra xem máy đã bật hoặc đang ở chế độ nghỉ chưa, và bật “Duy trì kết nối với Internet” cùng “Cho phép bật máy chơi game từ mạng” trong phần cài đặt nguồn của máy.</string>
+    <string name="stream_remote_fail_nat_symmetric">Mạng hiện tại không cho phép kết nối trực tiếp. Hãy thử một mạng khác, bật tính năng đoán cổng trong cài đặt, hoặc dùng VPN đưa bạn vào cùng mạng với máy chơi game.</string>
+    <string name="stream_remote_fail_cgnat">Nhà mạng của bạn dùng chung một địa chỉ công cộng cho nhiều người dùng, nên máy chơi game không tới thẳng bạn được. Chuyển tiếp cổng thủ công không giúp được gì ở đây; hãy thử một mạng khác hoặc dùng VPN.</string>
+    <string name="stream_remote_fail_signaling_timeout">Máy chơi game đã nhận yêu cầu, nhưng phản hồi của máy mất quá lâu mới quay về qua PlayStation Network. Hãy thử lại. Nếu PSN ở nơi bạn chậm hoặc chập chờn, hãy thiết lập Cài đặt → Proxy kết nối PSN. Đồng thời kiểm tra xem “Duy trì kết nối với Internet” đã được bật trong phần cài đặt nguồn của máy chơi game chưa.</string>
+    <string name="stream_remote_fail_host_network_strict">Phía điện thoại của bạn có vẻ ổn, nhưng máy chơi game nằm sau nhiều lớp NAT (modem chưa ở chế độ bridge, hoặc nhà mạng dùng CGNAT), nên kết nối trực tiếp hiếm khi thông được. Hãy chuyển modem sang chế độ bridge hoặc bật UPnP trên router, xin nhà mạng cấp địa chỉ IP công khai, hoặc dùng VPN về mạng nhà như Tailscale.</string>
+    <string name="stream_remote_fail_vpn_blocking">Một ứng dụng VPN hoặc proxy trên điện thoại này đang kéo luồng game đi qua nó. Hãy thêm Relaypad vào danh sách bỏ qua của ứng dụng đó (proxy theo ứng dụng), rồi nhập cổng cục bộ của nó tại Cài đặt → Proxy kết nối PSN, ví dụ 127.0.0.1:7890.</string>
+    <string name="stream_remote_fail_punch">Không kết nối trực tiếp được tới máy chơi game. Điều này thường có nghĩa là mạng đang chặn: hãy thử một mạng khác, hoặc dùng VPN đưa bạn vào cùng mạng với máy chơi game.</string>
+    <string name="stream_remote_fail_cancelled">Đã hủy.</string>
+    <string name="stream_remote_fail_unknown">Không kết nối được. Chẩn đoán kết nối có thể cho biết phần nào của mạng đang có vấn đề.</string>
+    <string name="stream_remote_fail_disabled">Kết nối từ xa tạm thời không khả dụng. Hãy cập nhật ứng dụng hoặc thử lại sau.</string>
+    <string name="stream_remote_open_accounts">Tới tài khoản</string>
+    <string name="stream_remote_open_match">Khớp máy chơi game</string>
+    <string name="stream_remote_open_pairing">Ghép nối máy chơi game</string>
+    <string name="stream_remote_open_psn_proxy">Cài đặt proxy kết nối PSN</string>
+
+    <!-- 外接顯示（13）：手機接電視，畫面過去、手柄留下 -->
+    <string name="stream_external_stage_title">Hình đang ở trên TV</string>
+    <string name="stream_external_stage_body">Màn hình này chính là tay cầm của bạn. Rút cáp hoặc dừng truyền màn hình để đưa hình về lại đây.</string>
+    <string name="stream_external_locked">Đã phát hiện màn hình ngoài. Pro chỉ gửi hình ảnh game sang đó và giữ tay cầm lại trên điện thoại.</string>
+    <string name="stream_external_locked_action">Mở khóa</string>
+    <string name="stream_external_hint_title">Nhớ bật chế độ chơi game trên TV</string>
+    <string name="stream_external_hint_body">Ở các chế độ hình ảnh thông thường, phần lớn TV làm tăng thêm 60 đến 120 ms độ trễ. Chế độ chơi game kéo con số đó xuống còn 10 đến 30 ms, và đây là thay đổi có tác dụng lớn nhất mà bạn có thể làm. Cáp cũng nhanh hơn truyền màn hình không dây, vốn cộng thêm hơn 100 ms nữa.</string>
+    <string name="stream_external_hint_dismiss">Đã hiểu</string>
+    <!-- 直播助手（docs/28 §4.1、§7.2）：QuickPanel 入口、HDR 提示、返回確認多的一句 -->
+    <string name="stream_live_entry">Phát trực tiếp</string>
+    <string name="stream_live_entry_subtitle">Phát game này lên kênh của bạn</string>
+    <string name="stream_live_entry_active">Bạn đang phát trực tiếp. Chạm để mở điều khiển livestream.</string>
+    <string name="stream_live_hdr_notice">HDR đang bật nên màu trên livestream có thể bị nhạt. Để màu chuẩn, hãy tắt HDR trong cài đặt rồi kết nối lại.</string>
+    <string name="stream_confirm_end_live">Bạn đang phát trực tiếp. Rời màn hình này sẽ kết thúc livestream.</string>
+</resources>

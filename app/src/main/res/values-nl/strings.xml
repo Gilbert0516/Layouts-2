@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 設定與探索 -->
+    <string name="host_state_ready">Klaar</string>
+    <string name="console_generation_4">4e generatie</string>
+    <string name="console_generation_5">5e generatie</string>
+
+    <!-- 訊息 -->
+
+    <!-- 會話 -->
+    <string name="action_controller_mode">Controller</string>
+    <string name="action_stream_mode">Streamen</string>
+    <string name="action_ok">OK</string>
+
+    <!-- 串流疊層 -->
+
+    <!-- Log 面板 -->
+
+    <!-- 首頁 -->
+    <string name="home_subtitle">// Lobby</string>
+    <string name="home_section_hosts">Consoles</string>
+    <string name="home_notice_dismiss">Verbergen</string>
+    <string name="device_warning_body">Deze telefoon kan het met streamen moeilijk krijgen: %1$s. Je kunt het toch proberen; 720p / 30 fps is de veiligste instelling.</string>
+    <string name="device_warning_reason_separator">", "</string>
+    <string name="device_warning_reason_ram">minder dan 4 GB geheugen</string>
+    <string name="device_warning_reason_low_ram">door het systeem aangemerkt als apparaat met weinig geheugen</string>
+    <string name="device_warning_reason_decoder">geen hardwaredecoder voor video</string>
+    <string name="home_section_modes">Spelen</string>
+    <string name="home_section_doctor">Verbinding</string>
+    <string name="home_empty_title">Nog geen console</string>
+    <string name="home_empty_description">Met Relaypad speel je op de PS5 of PS4 die je al hebt. De app heeft zelf geen games en is geen cloudgamingdienst.</string>
+    <string name="home_empty_action">Console instellen</string>
+    <string name="home_add_host">Nog een console toevoegen</string>
+    <string name="home_manage_hosts">Beheren</string>
+    <string name="home_host_paired">Gekoppeld</string>
+    <string name="home_host_never_connected">Nog niet verbonden</string>
+    <string name="home_host_status_lan_ready">Op dit netwerk · Aan</string>
+    <string name="home_host_status_lan_standby">Op dit netwerk · Slaapstand</string>
+    <string name="home_host_status_searching">Zoeken…</string>
+    <string name="home_host_status_away">Niet op dit netwerk</string>
+    <string name="home_host_status_offline">Offline</string>
+    <string name="home_host_running_app">Speelt nu: %1$s</string>
+    <string name="home_play_searching">Console zoeken…</string>
+    <string name="home_play_waking">Wekken…</string>
+    <string name="home_play_cancel">Annuleren</string>
+    <string name="home_mode_stream">Streamen</string>
+    <string name="home_mode_remote">Extern</string>
+    <string name="home_mode_pad">Controller</string>
+    <string name="home_start_stream">Begin met streamen</string>
+    <string name="home_start_remote">Op afstand spelen</string>
+    <string name="home_start_pad">Als controller gebruiken</string>
+    <string name="home_hint_stream_ready">Streamt via dit netwerk met de laagste vertraging</string>
+    <string name="home_hint_standby_wake">In slaapstand. De console wordt eerst gewekt.</string>
+    <string name="home_hint_stream_away">Niet gevonden op dit netwerk. Niet thuis? Kies Extern.</string>
+    <string name="home_hint_remote_fallback">Niet gevonden op dit netwerk, dus Extern is gekozen. Tik om te verbinden.</string>
+    <string name="home_hint_pad_away">Voor de controllermodus moeten telefoon en console op hetzelfde netwerk zitten</string>
+    <string name="home_controller_subtitle">Gebruik deze telefoon als controller</string>
+    <string name="home_doctor_title">Verbindingsdokter</string>
+    <string name="home_doctor_description">Controleert je netwerk en de console.</string>
+    <string name="home_doctor_action">Starten</string>
+    <string name="home_footer_unofficial">Niet-officiële app. Geen banden met de fabrikant van de console.</string>
+    <string name="action_settings">Instellingen</string>
+    <string name="action_back">Terug</string>
+
+    <!-- 設定 -->
+    <string name="settings_title">Instellingen</string>
+    <string name="settings_section_consoles">Consoles</string>
+    <string name="settings_row_hosts">Consoles</string>
+    <string name="settings_row_hosts_subtitle">Hernoemen, wekken, opnieuw koppelen of vergeten</string>
+    <string name="settings_row_accounts">Accounts</string>
+    <string name="settings_row_accounts_subtitle">Aanmeldingen die voor het koppelen worden gebruikt</string>
+    <string name="settings_section_stream">Streamen</string>
+    <string name="settings_section_pad">Controller</string>
+    <string name="settings_section_network">Netwerk</string>
+    <string name="settings_section_privacy">Privacy</string>
+    <string name="settings_section_appearance">Uiterlijk</string>
+    <string name="settings_section_about">Over</string>
+    <string name="settings_row_quality">Beeldkwaliteit</string>
+    <string name="settings_row_layouts">Controllerindelingen</string>
+    <string name="settings_row_layouts_subtitle">Indelingen van de schermcontroller bewerken, hernoemen of verwijderen</string>
+    <string name="settings_row_remote">Verbinding van buitenaf</string>
+    <string name="settings_row_doctor">Verbindingsdokter</string>
+    <string name="settings_row_doctor_subtitle">Controleer netwerk en console met één tik</string>
+    <string name="settings_row_port_forward">Routerpoorten doorsturen</string>
+    <string name="settings_row_port_forward_subtitle">De poorten van de console op je router doorsturen of verwijderen</string>
+    <string name="settings_row_port_guessing">Zoeken naar poorten voor verbinding van buitenaf</string>
+    <string name="settings_row_port_guessing_subtitle">Helpt bij hotspots en strenge netwerken. Gebruikt meer sockets, dus laat het uit tenzij een verbinding is mislukt.</string>
+    <string name="settings_row_analytics">Gebruiksstatistieken</string>
+    <string name="settings_row_analytics_subtitle">Alleen anonieme gebeurtenissen. Geen account- of netwerkgegevens.</string>
+    <string name="settings_row_theme">Thema</string>
+    <string name="settings_row_version">Versie</string>
+    <string name="settings_row_licenses">Opensourcelicenties</string>
+
+    <!-- 外觀 -->
+    <string name="appearance_title">Uiterlijk</string>
+    <string name="theme_hud_name">Arena HUD</string>
+    <string name="theme_hud_description">Koele donkere basis, afgeschuinde panelen, blauwe gloed.</string>
+    <string name="theme_mecha_name">Mecha Industrial</string>
+    <string name="theme_mecha_description">Carbonpanelen, strakke randen, oranje en waarschuwingsgeel.</string>
+    <string name="theme_sunset_name">Sunset Strip</string>
+    <string name="theme_sunset_description">Diepviolette basis, avondrood, magenta en cyaan neon.</string>
+    <string name="theme_preview_host">Woonkamer</string>
+
+    <!-- Lab -->
+
+    <!-- 遠端連線入口（07 §9.1） -->
+    <string name="home_remote_subtitle">Speel van buiten je thuisnetwerk</string>
+    <string name="home_remote_disabled">Tijdelijk niet beschikbaar</string>
+    <string name="home_remote_host_off">Remote Play staat uit op de console</string>
+    <string name="home_remote_local_auto">Je console zit op dit netwerk, dus er wordt lokaal gestreamd</string>
+    <string name="home_remote_local_hint">Je console zit op dit netwerk. Streamen is sneller</string>
+    <string name="home_remote_needs_match">Heeft eerst een consolematch nodig. Tik om dit in te stellen.</string>
+    <string name="settings_row_remote_subtitle">Match een console en verbind vanaf elke plek</string>
+    <string name="settings_row_remote_prefer_local">Thuis lokaal streamen</string>
+    <string name="settings_row_remote_prefer_local_subtitle">Zit de console op hetzelfde netwerk, dan streamt Verbinding van buitenaf lokaal. Zet uit om altijd via PSN te verbinden.</string>
+
+    <!-- 直播助手（docs/28 §4.3）：設定頁的目的地管理入口。19 語等直播功能做完一次補（docs/28 §15.2） -->
+    <string name="settings_section_live">Livestreamen</string>
+    <string name="settings_row_live_destinations">Bestemmingen</string>
+    <string name="settings_row_live_destinations_subtitle">Opgeslagen platforms en streamsleutels</string>
+    <string name="settings_row_live_scene">Streambeeld</string>
+    <string name="settings_row_live_scene_subtitle">Indeling, camera en watermerk</string>
+    <!-- 應用內更新（docs/38 A2）：flexible 更新下載完，畫面底部的重新啟動橫條 -->
+    <string name="update_ready_title">Update gedownload</string>
+    <string name="update_ready_action">Opnieuw starten</string>
+    <!-- 付費牆（docs/38 A4）：Play 在這個地區或裝置不能付款時，價格區與購買失敗提示共用 -->
+    <string name="pro_billing_unavailable">Aankopen zijn niet beschikbaar in je regio of op dit apparaat.</string>
+</resources>

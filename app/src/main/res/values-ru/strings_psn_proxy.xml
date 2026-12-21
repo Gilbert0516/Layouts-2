@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Настройки → Сеть → Прокси для PSN (для регионов, где PSN плохо доступна). PlayStation Network, PSN, Clash, VPN, HTTP, SOCKS5 не переводятся. -->
+<resources>
+    <string name="settings_row_psn_proxy">Прокси для PSN</string>
+    <string name="settings_row_psn_proxy_subtitle">Нужен, только если PlayStation Network у вас плохо доступна</string>
+    <string name="settings_psn_proxy_value_auto">Авто</string>
+    <string name="settings_psn_proxy_value_off">Выключен</string>
+
+    <string name="settings_psn_proxy_dialog_body">Если PlayStation Network у вас недоступна, направьте трафик PSN через прокси-приложение на телефоне (например, через локальный порт Clash). Сама трансляция игры по-прежнему идёт напрямую.</string>
+    <string name="settings_psn_proxy_vpn_tip">Если прокси-приложение работает в режиме VPN, добавьте Relaypad в его список исключений.</string>
+
+    <string name="settings_psn_proxy_mode_auto">Авто (рекомендуется)</string>
+    <string name="settings_psn_proxy_mode_auto_subtitle">Использует прокси, который предоставляет система или VPN-приложение, а если его нет, подключается напрямую</string>
+    <string name="settings_psn_proxy_mode_off">Выключен</string>
+    <string name="settings_psn_proxy_mode_off_subtitle">Всегда подключаться к PlayStation Network напрямую</string>
+    <string name="settings_psn_proxy_mode_manual">Вручную</string>
+    <string name="settings_psn_proxy_mode_manual_subtitle">Использовать локальный порт прокси-приложения</string>
+
+    <string name="settings_psn_proxy_type">Тип</string>
+    <string name="settings_psn_proxy_host">Хост</string>
+    <string name="settings_psn_proxy_port">Порт</string>
+    <string name="settings_psn_proxy_host_error">Введите хост.</string>
+    <string name="settings_psn_proxy_port_error">Укажите порт от 1 до 65535.</string>
+
+    <string name="settings_psn_proxy_detect">Найти локальный прокси</string>
+    <string name="settings_psn_proxy_detecting">Поиск…</string>
+    <string name="settings_psn_proxy_detect_found">Найден %1$s</string>
+    <string name="settings_psn_proxy_detect_none">На обычных портах прокси-приложение не найдено. Убедитесь, что оно запущено, или введите порт вручную.</string>
+
+    <string name="settings_psn_proxy_test">Проверить подключение</string>
+    <string name="settings_psn_proxy_testing">Проверка…</string>
+    <string name="settings_psn_proxy_test_ok">Доступна · %1$d мс</string>
+    <string name="settings_psn_proxy_test_slow">Медленно · %1$d мс</string>
+    <string name="settings_psn_proxy_test_fail">PlayStation Network недоступна</string>
+
+    <string name="settings_psn_proxy_save">Сохранить</string>
+    <string name="settings_psn_proxy_cancel">Отмена</string>
+</resources>

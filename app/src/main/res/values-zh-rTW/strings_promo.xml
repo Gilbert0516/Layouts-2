@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  導流問卷（zh-TW）。translatable="false" 的產品名 key 不在此檔。
+  Relaypad、Gamepad Pro、JoyLink、PS5、PS4、PC、Mac、Android TV、Bluetooth 不翻譯（04 §5.1）。
+-->
+<resources>
+
+    <!-- 頁首 -->
+    <string name="promo_welcome_title">開始之前</string>
+    <string name="promo_welcome_subtitle">先問一個問題</string>
+    <string name="promo_welcome_body">Relaypad 要連到你自己的 PS5 或 PS4。你手邊有什麼？</string>
+    <string name="promo_welcome_section">選一個</string>
+
+    <!-- 選項一 -->
+    <string name="promo_option_console_title">有 PS5 或 PS4 主機</string>
+    <string name="promo_option_console_body">主機在家、開得了機。可以把畫面串到這支手機，或把手機當手把。</string>
+    <string name="promo_option_console_action">繼續</string>
+
+    <!-- 選項二 -->
+    <string name="promo_option_gamepad_title">有手把，沒有主機</string>
+    <string name="promo_option_gamepad_body">Gamepad Pro 把你現有的手把對應到觸控，用實體按鍵、搖桿和扳機玩任何 Android 遊戲。免 root。</string>
+
+    <!-- 選項三 -->
+    <string name="promo_option_joylink_title">兩者都沒有</string>
+    <string name="promo_option_joylink_body">JoyLink 把這支手機變成 PC、Mac 和 Android TV 的 Bluetooth 手把、觸控板和電視遙控器。不用另外買硬體。</string>
+
+    <!-- 導流按鈕 -->
+    <string name="promo_action_get">取得 %1$s</string>
+    <string name="promo_action_open">打開 %1$s</string>
+    <string name="promo_from_developer">與 Relaypad 同一位開發者出品。</string>
+    <string name="promo_skip">先略過</string>
+    
+    <!-- 首頁空狀態的「我沒有主機」面板（27 B1） -->
+    <string name="promo_no_console_action">我沒有主機</string>
+    <string name="promo_no_console_title">沒有主機？這些不需要</string>
+    <string name="promo_no_console_body">Relaypad 只能搭配 PS5 或 PS4 使用。</string>
+</resources>

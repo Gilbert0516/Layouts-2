@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  FAQ 頁（荷蘭文）。原文見 values/strings_faq.xml，key 順序必須與原文一致。
+  答案裡的功能名與設定路徑一律沿用本 locale 既有 UI 字串的寫法
+  （settings_row_*、hosts_wizard_*、doctor_check_*、controller_*、stream_*）。
+-->
+<resources>
+
+    <!-- ============================== 頁面框架 ============================== -->
+    <string name="faq_title">FAQ</string>
+    <string name="faq_intro">De vragen die we het vaakst krijgen, en wat je eraan kunt doen. Tik op een vraag om die uit te vouwen.</string>
+    <string name="faq_footer_title">Kom je er niet uit?</string>
+    <string name="faq_footer_body">Mail ons en beschrijf wat er gebeurde. Je telefoonmodel, de app-versie en de laatste samenvatting van de verbindingsdokter worden automatisch meegestuurd, zodat we er meteen naar kunnen kijken.</string>
+
+    <!-- 入口：首頁頂欄與設定 → 關於 -->
+    <string name="home_faq">FAQ</string>
+    <string name="settings_faq">FAQ</string>
+    <string name="settings_faq_desc">Manieren om te spelen, verbinden, instellen, streamen, controllers en Pro</string>
+    <string name="settings_faq_desc_paid">Manieren om te spelen, verbinden, instellen, streamen en controllers</string>
+
+    <!-- 行動按鈕 -->
+    <string name="faq_action_settings">Instellingen openen</string>
+    <string name="faq_action_email">Mail ons</string>
+
+    <!-- ============================== 分區 ============================== -->
+    <string name="faq_section_modes">Manieren om te spelen</string>
+    <string name="faq_section_connection">Verbinden</string>
+    <string name="faq_section_login">Instellen en aanmelden</string>
+    <string name="faq_section_quality">Streamen en beeld</string>
+    <string name="faq_section_gamepad">Controllers</string>
+    <!-- 與設定頁分區 settings_section_live 同名 -->
+    <string name="faq_section_live">Livestreamen</string>
+    <string name="faq_section_copilot">AI-copiloot</string>
+    <string name="faq_section_purchase">Pro, aankopen en terugbetalingen</string>
+    <string name="faq_section_purchase_paid">Aankoop en terugbetalingen</string>
+    <string name="faq_section_other">Meer</string>
+
+    <!-- ============================== 0. 玩法 ============================== -->
+    <string name="faq_q_home_card_modes">Wat is het verschil tussen Streamen, Extern en Controller op de consolekaart?</string>
+    <string name="faq_a_home_card_modes">Streamen speelt de console op deze telefoon via je thuisnetwerk. Dat is gratis, en staat de console in de slaapstand, dan wordt hij eerst gewekt. Extern doet hetzelfde vanaf elke plek via je aangemelde account en hoort bij Pro. Controller maakt van de telefoon een controller zonder beeld, voor als je het spel op de tv volgt, en is ook gratis. De kaart onthoudt per console je laatste keuze.</string>
+    <string name="faq_a_home_card_modes_paid">Streamen speelt de console op deze telefoon via je thuisnetwerk, en staat de console in de slaapstand, dan wordt hij eerst gewekt. Extern doet hetzelfde vanaf elke plek via je aangemelde account. Controller maakt van de telefoon een controller zonder beeld, voor als je het spel op de tv volgt. De kaart onthoudt per console je laatste keuze.</string>
+
+    <string name="faq_q_pad_mode_what">Waarom is er geen beeld in de controllermodus?</string>
+    <string name="faq_a_pad_mode_what">De controllermodus stuurt alleen je invoer naar de console, dus je kijkt naar het spel op de tv. Telefoon en console moeten daarvoor op hetzelfde netwerk zitten, en staat de console in de slaapstand, dan wordt hij gewekt en blijft de app het ongeveer 30 seconden opnieuw proberen. Wil je het spel op de telefoon zien, open dan het menu en tik op Overschakelen naar streamen.</string>
+
+    <string name="faq_q_extra_controller">Kan de telefoon een tweede controller zijn naast de controller die met de console is verbonden?</string>
+    <string name="faq_a_extra_controller">Nee. De telefoon verbindt als de Remote Play-controller van het account waarmee hij is ingesteld, dus hij vervangt je controller en komt er niet naast. Een controller die rechtstreeks met de console is verbonden, kan niet tegelijk spelen: de console laat hem een andere gebruiker gebruiken, zoals een gast, en daarna nemen de twee steeds de besturing van elkaar over. Gebruik de telefoon als er geen controller bij de hand is, niet als extra speler.</string>
+
+    <string name="faq_q_stream_switched_to_remote">Ik tikte op Begin met streamen en de kaart schakelde over naar Extern.</string>
+    <string name="faq_a_stream_switched_to_remote">De app zoekt een paar seconden naar de console op je huidige netwerk. Wordt hij niet gevonden, dan schakelt de kaart over naar Extern zonder verbinding te maken, zodat jij beslist of je via je account gaat. Thuis betekent dit meestal een VPN, een gastnetwerk of een console die helemaal uitstaat. De verbindingsdokter laat zien welke van de drie het is.</string>
+
+    <string name="faq_q_remote_goes_local">Ik koos thuis Extern, maar er wordt lokaal gestreamd.</string>
+    <string name="faq_a_remote_goes_local">Zit de console op hetzelfde netwerk, dan streamt Extern in plaats daarvan lokaal, omdat dat sneller is, en dan is Pro niet nodig. Zet Thuis lokaal streamen uit in Instellingen als Extern altijd via je account moet gaan, bijvoorbeeld om het uit te proberen voordat je de deur uitgaat.</string>
+    <string name="faq_a_remote_goes_local_paid">Zit de console op hetzelfde netwerk, dan streamt Extern in plaats daarvan lokaal, omdat dat sneller is. Zet Thuis lokaal streamen uit in Instellingen als Extern altijd via je account moet gaan, bijvoorbeeld om het uit te proberen voordat je de deur uitgaat.</string>
+
+    <!-- ============================== A. 連線 ============================== -->
+    <string name="faq_q_no_console_found">De scan vindt geen console.</string>
+    <string name="faq_a_no_console_found">Een console verschijnt op twee manieren: gevonden op hetzelfde Wi-Fi-netwerk als de telefoon, of uit je account gehaald zodra je bent aangemeld. Het zoeken op het netwerk komt niet door een gastnetwerk, een tweede router of een VPN heen, dus controleer die eerst en houd de console aan of in de slaapstand. Verschijnt hij dan nog steeds niet, tik dan bij de stap Kies je console op Een IP-adres invoeren en vul het adres van de console in. Een ingevoerd adres moet met een code worden gekoppeld.</string>
+
+    <string name="faq_q_same_network_but_not">Er staat Niet op dit netwerk, maar de telefoon zit op hetzelfde Wi-Fi.</string>
+    <string name="faq_a_same_network_but_not">Een paar dingen veroorzaken dit binnen wat één netwerk lijkt. Een gastnetwerk staat los van het hoofdnetwerk, ook op dezelfde router. Een router die zijn 2,4 GHz- en 5 GHz-band een andere naam geeft, kan de twee apparaten in verschillende subnetten zetten, en sommige routers zorgen ervoor dat draadloze apparaten elkaar niet zien. Ook een VPN of een app voor privé-DNS kan de route overnemen. Start de verbindingsdokter en lees de regel Zelfde netwerk als de console, die beide adressen toont.</string>
+
+    <string name="faq_q_wake_from_rest">De console staat in de slaapstand en maakt geen verbinding, of wekken doet niets.</string>
+    <string name="faq_a_wake_from_rest">Begin met streamen wekt een console in de slaapstand vanzelf en wacht tot ongeveer 25 seconden, en de controllermodus blijft het ongeveer 30 seconden opnieuw proberen. Je kunt hem ook met de hand wekken onder Instellingen, Consoles, met Console wekken in het menu van de controllermodus, of met de widget op je startscherm. Dit werkt alleen op hetzelfde netwerk, en alleen als de console het toestaat: zet bij de energie-instellingen van de console Verbonden blijven met internet en Inschakelen van console via netwerk aan.</string>
+
+    <string name="faq_q_console_in_use">Er staat Console is bezet.</string>
+    <string name="faq_a_console_in_use">De console draait één sessie op afstand tegelijk, en een andere telefoon, tablet of computer gebruikt hem nog. Ook de controllermodus op een andere telefoon telt mee. Beëindig de sessie op dat apparaat of op de console zelf, en probeer het dan opnieuw.</string>
+
+    <string name="faq_q_busy_wait_on_switch">Na het wisselen van modus of kwaliteit blijft hij een tijdje hangen op verbinden.</string>
+    <string name="faq_a_busy_wait_on_switch">De console heeft een paar seconden nodig om de vorige sessie los te laten. Ondertussen probeert de app het op de achtergrond elke 2 seconden opnieuw, tot 20 seconden lang, en verbindt zodra de console klaar is. Pas als de console daarna nog steeds bezet is, verschijnt Console is bezet.</string>
+
+    <string name="faq_q_remote_play_off">Er staat Remote Play staat uit op de console.</string>
+    <string name="faq_a_remote_play_off">De console staat aan, maar weigert verbindingen op afstand. Ga op de console naar Instellingen, Systeem, Remote Play, zet Remote Play inschakelen aan en maak opnieuw verbinding. De regel Remote Play op de console in de verbindingsdokter toont de laatst bekende status.</string>
+
+    <string name="faq_q_reconnect_three">Maakt de app zelf opnieuw verbinding als de stream wegvalt?</string>
+    <string name="faq_a_reconnect_three">Een lokale stream wel. Die probeert het tot drie keer met een steeds langere pauze, geeft na ongeveer 30 seconden op en biedt dan de verbindingsdokter aan. Een verbinding via Extern probeert het niet opnieuw, dus maak dan opnieuw verbinding via de consolekaart. Er wordt ook niet opnieuw geprobeerd als de console bezet is, uitstaat, Remote Play heeft uitgeschakeld of een app-update nodig heeft, want opnieuw proberen zou dan niet helpen.</string>
+
+    <string name="faq_q_doctor_what">Wat controleert de verbindingsdokter?</string>
+    <string name="faq_a_doctor_what">Achttien dingen op deze telefoon, op de weg naar de console, op de weg naar buiten het internet op en op het thuisnetwerk van de console: capaciteit van het apparaat, netwerk van de telefoon, zelfde netwerk als de console, status van de console, Remote Play op de console, roundtriptijd en jitter, geschatte verbindingssnelheid, VPN- en filter-apps, storing door bluetooth, UPnP van de router, netwerkadresvertaling, openbaar IPv4-adres, verbinding met PlayStation Network, account, extern scherm, en openbaar adres van de console, UPnP van de router van de console en NAT-type van de console. Bij rode en gele punten staat een oplossing, en het rapport kun je kopiëren, delen of naar ons mailen.</string>
+
+    <string name="faq_q_away_from_home">Thuis werkt het, maar onderweg niet.</string>
+    <string name="faq_a_away_from_home">Buitenshuis kies je Extern op de consolekaart en tik je op Op afstand spelen. Dat hoort bij Pro en verbindt via je account, dus het account moet zijn toegevoegd door aan te melden en de console moet één keer aan je account zijn toegewezen. Een verbinding duurt meestal 20 tot 40 seconden, en de app probeert zelf UPnP op je router thuis. Mislukt het, dan zegt de melding waarom; de volgende vragen behandelen de gebruikelijke oorzaken, en een VPN naar huis is de gratis manier om er omheen te komen.</string>
+    <string name="faq_a_away_from_home_paid">Buitenshuis kies je Extern op de consolekaart en tik je op Op afstand spelen. Dat verbindt via je account, dus het account moet zijn toegevoegd door aan te melden en de console moet één keer aan je account zijn toegewezen. Een verbinding duurt meestal 20 tot 40 seconden, en de app probeert zelf UPnP op je router thuis. Mislukt het, dan zegt de melding waarom; de volgende vragen behandelen de gebruikelijke oorzaken, en een VPN naar huis is een andere manier om er omheen te komen.</string>
+
+    <string name="faq_q_remote_needs_match">Extern zegt dat er eerst een console moet worden toegewezen.</string>
+    <string name="faq_a_remote_needs_match">Extern moet weten welke console op je account de console is die op deze telefoon is gekoppeld. Tik op de kaart, of open Instellingen, Verbinding van buitenaf, en kies hem één keer onder Consoles op je account. De console moet al op deze telefoon gekoppeld zijn, en het account moet zijn toegevoegd door aan te melden, niet met een Online ID.</string>
+
+    <string name="faq_q_remote_failed">Verbinden via Extern mislukt. Wat zijn de gebruikelijke oorzaken?</string>
+    <string name="faq_a_remote_failed">De melding op het scherm noemt de oorzaak. De console gaf geen antwoord: houd hem aan of in de slaapstand, met Verbonden blijven met internet en Inschakelen van console via netwerk aan bij de energie-instellingen. Het netwerk staat geen directe verbinding toe: probeer een ander netwerk, zet Zoeken naar poorten voor verbinding van buitenaf aan in Instellingen, of gebruik een VPN naar huis. Je provider deelt één openbaar adres tussen veel gebruikers: poorten doorsturen helpt dan niet, dus wissel van netwerk of gebruik een VPN. De aanmelding is verlopen: meld je opnieuw aan bij dat account.</string>
+
+    <!-- 2026-10 nieuw: proxy voor regio's waar PSN moeilijk bereikbaar is (Instellingen, PSN-verbindingsproxy). Clash, v2rayNG, HTTP niet vertalen, poortnummers overnemen -->
+    <string name="faq_q_psn_proxy_drops">PSN maakt geen verbinding, of de verbinding valt weg zodra mijn proxy aanstaat?</string>
+    <string name="faq_a_psn_proxy_drops">Waar PSN moeilijk bereikbaar is, heeft een verbinding van buitenaf twee verschillende routes nodig: de gamestream moet rechtstreeks verbinden, terwijl aanmelden en de PSN-verbinding via een proxy mogen lopen. Een proxy-app in VPN-modus trekt ook de gamestream zijn tunnel in, en dan wordt de sessie verbroken. Zet je proxy-app op proxy per app en voeg Relaypad toe aan de uitzonderingslijst. Open daarna Instellingen, PSN-verbindingsproxy en kies Automatisch, of kies Handmatig en vul de lokale poort van je proxy-app in (type HTTP, host 127.0.0.1; Clash gebruikt meestal 7890, v2rayNG 10809). De regel Verbinding met PlayStation Network in de verbindingsdokter laat zien of het werkt.</string>
+
+    <string name="faq_q_port_forward_when">Moet ik poorten doorsturen op mijn router?</string>
+    <string name="faq_a_port_forward_when">Meestal niet. Extern probeert zelf UPnP, en doorsturen helpt alleen als je router thuis de verbinding blokkeert, niet als een provider één adres tussen veel gebruikers deelt. Heb je het toch nodig, dan kan Instellingen, Routerpoorten doorsturen de poorten automatisch doorsturen of ze opsommen zodat je ze met de hand instelt. Doorgestuurde poorten stellen de console open voor internet, dus een VPN naar huis is de veiligere keuze.</string>
+
+    <!-- 2026-10 nieuw: het deel Thuisnetwerk van de console in de verbindingsdokter. CGNAT, NAT, DMZ, Tailscale niet vertalen -->
+    <string name="faq_q_console_cgnat">Wat als het netwerk van de console CGNAT of dubbele NAT heeft?</string>
+    <string name="faq_a_console_cgnat">Open de verbindingsdokter en kijk bij Thuisnetwerk van de console. Dat wordt gemeten als je telefoon op het Wi-Fi-netwerk van de console zit, of als je verbinding van buitenaf maakt. Dubbele NAT betekent twee routers achter elkaar, meestal het modem van je provider plus je eigen router: zet het modem in bridgemodus, of zet DMZ aan in het modem en laat die naar je router wijzen. CGNAT betekent dat je provider één openbaar adres deelt tussen veel huishoudens, dus poorten doorsturen helpt niet: vraag je provider om een openbaar IP-adres. In beide gevallen werkt ook een VPN naar huis zoals Tailscale, omdat die niet afhankelijk is van een directe verbinding van buitenaf.</string>
+
+    <string name="faq_q_away_vpn">Kan ik via een VPN van buiten mijn thuisnetwerk spelen?</string>
+    <string name="faq_a_away_vpn">Ja, met een VPN naar huis. Zet een apparaat dat altijd aanstaat op het netwerk van de console en verbind vanaf je telefoon met dat netwerk: Tailscale op een NAS, een Raspberry Pi of een pc doet dat met één opdracht (tailscale up --advertise-routes=je.thuis.subnet, en keur daarna de route goed in de beheeromgeving), en een router met een ingebouwde WireGuard- of OpenVPN-server werkt net zo. Is de VPN verbonden, tik dan zoals gewoonlijk op Begin met streamen op de consolekaart: het zoeken op het netwerk gaat niet door een VPN heen, dus de app probeert ook het adres dat de console thuis had. De console moet eerst thuis gekoppeld zijn, en de uploadsnelheid van je thuisverbinding wordt de limiet.</string>
+
+    <string name="faq_q_multiple_hosts">Kan ik meer dan één console of meer dan één account bewaren?</string>
+    <string name="faq_a_multiple_hosts">Allebei, en het kost niets. Elke console die je koppelt blijft in de lijst staan, en elke console kan aan een ander account worden gekoppeld onder Instellingen, Consoles. De accounts zelf beheer je onder Instellingen, Accounts.</string>
+
+    <string name="faq_q_restore_lost_keys">Ik ben overgestapt op een nieuwe telefoon en mijn consoles zijn weg of maken geen verbinding.</string>
+    <string name="faq_a_restore_lost_keys">Consoles, accounts en koppelsleutels zitten niet in cloudback-ups, dus op een nieuwe telefoon stel je alles opnieuw in: voeg je account toe en koppel elke console één keer. Heeft een overdracht van telefoon naar telefoon de lijst met consoles meegenomen, dan blijven de sleutels toch achter, omdat ze aan de oude telefoon vastzitten: open Instellingen, Consoles, kies de console en tik op Opnieuw koppelen. Bij een account dat door aanmelden is toegevoegd, kan ook gevraagd worden om opnieuw aan te melden.</string>
+
+    <!-- ============================== B. 設定與登入 ============================== -->
+    <string name="faq_q_account_id_why">Waarom is er een Account ID nodig?</string>
+    <string name="faq_a_account_id_why">De console koppelt alleen met een apparaat dat zegt bij welk account het hoort, dus het Account ID is onderdeel van het koppelen zelf. Het is een ID van 12 tekens dat aan je account vastzit, geen wachtwoord. Bij het instellen wordt er eerst om gevraagd, en later kun je meer accounts toevoegen onder Instellingen, Accounts. Een account dat door aanmelden is toegevoegd, kan ook de consoles op je account tonen, ze zonder code instellen en Extern gebruiken.</string>
+
+    <string name="faq_q_login_paths">Op welke manieren kan ik een account toevoegen?</string>
+    <string name="faq_a_login_paths">Je Account ID ophalen biedt twee groepen. Aanmelden, de aanbevolen groep, heeft Aanmelden in de app, waarbij je je wachtwoord invult op de officiële pagina, en Aanmelden via je browser, dat werkt met passkeys en wachtwoordmanagers. Alleen lokaal instellen heeft geen aanmelding nodig: open Geavanceerd, kies Account ID invoeren en typ het ID van 12 tekens over van een andere telefoon waarop deze app al is aangemeld. Zonder aanmelden kun je thuis nog steeds koppelen en spelen, maar niet instellen zonder code of Extern gebruiken.</string>
+
+    <string name="faq_q_passkey_login">Mijn account gebruikt een passkey. Hoe meld ik me aan?</string>
+    <string name="faq_a_passkey_login">Kies Aanmelden via je browser. Passkeys werken niet op de aanmeldpagina in de app, maar wel gewoon in je browser, en het adres wordt automatisch opgepikt als je terugkomt in de app.</string>
+
+    <string name="faq_q_browser_paste">Wat doe ik na het aanmelden in de browser?</string>
+    <string name="faq_a_browser_paste">Als het aanmelden klaar is, komt de browser op een lege pagina uit. Dat hoort zo. Kopieer het hele adres uit de adresbalk en ga terug naar de app, waar het automatisch wordt opgepikt. Gebeurt er niets, plak het dan in het veld hieronder en zorg dat alles na code= is meegekopieerd.</string>
+
+    <string name="faq_q_embedded_login_blank">De aanmeldpagina in de app blijft leeg of laadt niet.</string>
+    <string name="faq_a_embedded_login_blank">Sommige netwerken en telefoons blokkeren die pagina binnen apps. De app merkt het als de pagina leeg blijft of mislukt, zegt waarom en biedt Opnieuw proberen en In plaats daarvan de browser gebruiken aan. Aanmelden via de browser geeft hetzelfde resultaat, dus stap daarop over als opnieuw proberen niet helpt. Verificatie in twee stappen doe je gewoon op de aanmeldpagina zelf.</string>
+
+    <string name="faq_q_sign_in_code_expired">Er staat dat de aanmeldcode is verlopen.</string>
+    <string name="faq_a_sign_in_code_expired">De code in het adres is maar kort geldig. Open de aanmeldpagina opnieuw, meld je aan en ga meteen terug naar de app. Via de browser tik je op Aanmeldpagina opnieuw openen en kopieer je het nieuwe adres.</string>
+
+    <string name="faq_q_local_setup_limits">Kan ik de app instellen zonder aan te melden?</string>
+    <string name="faq_a_local_setup_limits">Ja, met Alleen lokaal instellen. Open Geavanceerd, kies Account ID invoeren en typ het ID van 12 tekens over dat onder Instellingen, Accounts staat op een andere telefoon waarop deze app is aangemeld. Dat is genoeg om op je thuisnetwerk te koppelen en te spelen, maar instellen zonder code, de consoles op je account en Extern hebben een aangemeld account nodig. Heb je geen andere aangemelde telefoon, gebruik dan Aanmelden in de app of Aanmelden via je browser.</string>
+
+    <string name="faq_q_account_relogin">Bij mijn account staat Aanmelding verlopen.</string>
+    <string name="faq_a_account_relogin">Tik ernaast op Opnieuw aanmelden onder Instellingen, Accounts; het opent op dezelfde manier als waarop je je eerder hebt aangemeld. De aanmelding wordt alleen gebruikt voor Extern, instellen zonder code en het tonen van de consoles op je account, dus consoles die je al hebt gekoppeld blijven thuis hoe dan ook werken.</string>
+
+    <string name="faq_q_pin_vs_no_pin">Moet ik Koppelen met een code of Instellen zonder code kiezen?</string>
+    <string name="faq_a_pin_vs_no_pin">Koppelen met een code duurt een paar seconden, maar je moet bij de console zijn en de telefoon moet op hetzelfde netwerk zitten. Instellen zonder code werkt vanaf elke plek, ook met de console in de slaapstand, en duurt ongeveer 30 seconden. Daarvoor heb je nodig: een console van de 5e generatie die met hetzelfde account is aangemeld, een account dat door aanmelden is toegevoegd, Remote Play ingeschakeld en de nieuwste systeemsoftware. Daarna werkt de console in beide gevallen hetzelfde.</string>
+
+    <string name="faq_q_pair_failed">Het koppelen is mislukt, of de koppelcode is verlopen.</string>
+    <string name="faq_a_pair_failed">Een koppelcode is 300 seconden geldig en kan maar één keer worden gebruikt. Haal een nieuwe op de console op onder Instellingen, Systeem, Remote Play, Apparaat koppelen, of onder Instellingen, Verbindingsinstellingen voor Remote Play, Apparaat toevoegen op een console van de 4e generatie, en voer die meteen in. Toegangscode van de console (optioneel) is een ander nummer: de viercijferige toegangscode die op de console is ingesteld. Dat veld blijft leeg tenzij de console erom vraagt. Op een console van de 5e generatie kun je ook op Andere manier kiezen tikken en Instellen zonder code proberen.</string>
+
+    <string name="faq_q_no_pin_failed">Instellen zonder code is mislukt.</string>
+    <string name="faq_a_no_pin_failed">De melding noemt de oorzaak: de console staat niet op je account of is niet de primaire console, Remote Play staat uit, de console gaf geen antwoord, twee consoles hebben dezelfde naam, het netwerk staat geen directe verbinding toe, of de aanmelding is verlopen. Los dat op en probeer het opnieuw zonder code, of tik op Andere manier kiezen en koppel met een code bij de console; daarvoor moet de telefoon op hetzelfde netwerk zitten.</string>
+
+    <string name="faq_q_remove_account">Wat gebeurt er als ik een account verwijder?</string>
+    <string name="faq_a_remove_account">Alleen deze telefoon vergeet het, samen met de aanmelding. Consoles die eraan gekoppeld zijn, blijven thuis werken, maar hebben geen account tot je er een kiest onder Instellingen, Consoles, de console, Account van de console. Op de console en aan het account zelf verandert niets.</string>
+
+    <string name="faq_q_login_privacy">Zien jullie mijn wachtwoord?</string>
+    <string name="faq_a_login_privacy">Nee. Je typt je wachtwoord op de officiële aanmeldpagina, en deze app heeft geen eigen server, dus niets van wat je daar typt komt bij ons langs. De app bewaart het Account ID, het Online ID en de aanmeldtokens op deze telefoon, en de tokens en koppelsleutels worden versleuteld met de Android-keystore. Een Online ID opzoeken gaat via een openbare dienst.</string>
+
+    <!-- ============================== C. 串流與畫面 ============================== -->
+    <string name="faq_q_hud_panel_where">Waar zitten de bedieningselementen tijdens een stream?</string>
+    <string name="faq_a_hud_panel_where">De bovenste balk verdwijnt na een paar seconden. Tik op een lege plek in het beeld om hem terug te halen: het pictogram met schuifregelaars opent het snelmenu, en Houd ingedrukt om af te sluiten beëindigt de stream. Lang drukken op een lege plek opent ook het snelmenu.</string>
+
+    <string name="faq_q_free_720p">Waartoe is de gratis versie beperkt?</string>
+    <string name="faq_a_free_720p">Streamen op je thuisnetwerk tot 720p en 30 fps met H.264, zonder tijdslimiet en zonder advertenties. De grens wordt toegepast elke keer dat een sessie start. De controllermodus is volledig gratis, zonder grens. Streamen op Android TV vereist Pro.</string>
+
+    <string name="faq_q_pro_quality">Hoe zet ik 1080p en 60 fps aan?</string>
+    <string name="faq_a_pro_quality">Allebei vereisen ze Pro, een eenmalige aankoop. Kies ze onder Instellingen, Beeldkwaliteit: de aankooppagina opent, en je keuze wordt toegepast als je terugkomt. Je kunt ze tijdens een stream ook kiezen onder Beeldkwaliteit in het snelmenu; heb je daar gekocht, kies de instelling dan opnieuw en tik op Opnieuw verbinden om toe te passen.</string>
+    <string name="faq_a_pro_quality_paid">Kies ze onder Instellingen, Beeldkwaliteit. Je kunt ze tijdens een stream ook kiezen onder Beeldkwaliteit in het snelmenu en daarna op Opnieuw verbinden om toe te passen tikken. Je telefoon moet het wel kunnen bijhouden, dus hapert het beeld op 1080p, laat dan de verbindingsdokter lopen.</string>
+
+    <string name="faq_q_change_quality_mid_stream">Kan ik de resolutie of framerate tijdens een stream wijzigen?</string>
+    <string name="faq_a_change_quality_mid_stream">Ja. Open het snelmenu, maak je keuze onder Beeldkwaliteit en tik op Opnieuw verbinden om toe te passen; het beeld pauzeert dan een paar seconden. Een verbinding via Extern kan niet halverwege de stream wisselen, dus je keuze geldt de volgende keer dat je verbindt. Codec, bitrate en decoder staan onder Instellingen, Beeldkwaliteit.</string>
+
+    <string name="faq_q_aspect_modes">Wat is het verschil tussen Volledig beeld, Uitgerekt vullen en Ingezoomd vullen?</string>
+    <string name="faq_a_aspect_modes">Volledig beeld houdt de verhoudingen aan en laat zwarte balken staan. Uitgerekt vullen vult het scherm en vervormt het beeld een beetje. Ingezoomd vullen vult het scherm door de randen eraf te snijden, en is op een lange telefoon de gebruikelijke keuze. Je wijzigt dit onder Instellingen, Schaling, of onder Schaling in het snelmenu.</string>
+
+    <string name="faq_q_split_layout">Op een tablet of vouwtelefoon bedekt de schermcontroller het beeld.</string>
+    <string name="faq_a_split_layout">Open het snelmenu en zet Indeling op Gesplitst: het beeld en de schermcontroller worden uit elkaar gezet, zodat ze elkaar niet bedekken. Auto doet dit al als het scherm rechtop staat of een vouwtelefoon half open is. Deze opties verschijnen alleen op tablets en vouwtelefoons, en ze zijn gratis.</string>
+
+    <string name="faq_q_screen_dim">Het beeld ziet er donkerder uit dan het zou moeten.</string>
+    <string name="faq_a_screen_dim">Dat is Schermverduistering in het snelmenu. Die maakt het beeld donkerder zodat de knoppen op het scherm beter opvallen; schuif hem helemaal naar beneden om hem uit te zetten. Het staat los van Doorzichtigheid van de overlay, die de knoppen zelf vervaagt.</string>
+
+    <string name="faq_q_stutter">Het beeld hapert of verliest frames.</string>
+    <string name="faq_a_stutter">Bijna altijd ligt het aan de draadloze verbinding en niet aan de telefoon. Ga naar het 5 GHz-netwerk van dezelfde router, ga er dichterbij zitten en sluit de console met een kabel aan als dat kan. Start de verbindingsdokter en kijk naar de roundtriptijd en de geschatte verbindingssnelheid: boven 30 ms of onder 15 Mbps houdt het beeld het niet. Tijdens een stream helpt het meteen om de resolutie of framerate te verlagen in het snelmenu.</string>
+
+    <string name="faq_q_picture_glitch_fix">Het beeld valt uit elkaar of bevriest, maar het geluid speelt door.</string>
+    <string name="faq_a_picture_glitch_fix">Open het snelmenu en tik op Beeld herstellen onder Acties: daarmee vraag je de console om een nieuw beeld. Blijft het gebeuren, verlaag dan de resolutie en start de verbindingsdokter.</string>
+
+    <string name="faq_q_perf_overlay_numbers">Wat betekenen de getallen op de prestatie-overlay?</string>
+    <string name="faq_a_perf_overlay_numbers">Vertraging telt de roundtriptijd op bij de tijd die deze telefoon nodig heeft om een frame te decoderen en te tekenen, dus het is een schatting zonder de console en je scherm. Onder 60 ms is de waarde groen, boven 100 ms rood. Ligt de bitrate ver onder wat je hebt ingesteld, dan houdt het netwerk hem tegen; is de bitrate in orde maar duurt het decoderen lang, dan ligt het aan de telefoon. Kies Compact of Uitgebreid in het snelmenu. De overlay hoort bij Pro.</string>
+    <string name="faq_a_perf_overlay_numbers_paid">Vertraging telt de roundtriptijd op bij de tijd die deze telefoon nodig heeft om een frame te decoderen en te tekenen, dus het is een schatting zonder de console en je scherm. Onder 60 ms is de waarde groen, boven 100 ms rood. Ligt de bitrate ver onder wat je hebt ingesteld, dan houdt het netwerk hem tegen; is de bitrate in orde maar duurt het decoderen lang, dan ligt het aan de telefoon. Kies Compact of Uitgebreid in het snelmenu.</string>
+
+    <string name="faq_q_hevc_hdr_unavailable">HEVC of HDR is niet te kiezen, of de stream gebruikt in plaats daarvan H.264.</string>
+    <string name="faq_a_hevc_hdr_unavailable">Beide horen bij Pro. HEVC heeft daarnaast een geschikte decoder op deze telefoon nodig, en HDR een scherm dat het ondersteunt; op de pagina Beeldkwaliteit staat waarom een optie niet beschikbaar is. Kan de telefoon het formaat bij het starten van een stream niet decoderen, dan schakelt de stream zelf over naar H.264 of SDR en laat je dat weten.</string>
+    <string name="faq_a_hevc_hdr_unavailable_paid">HEVC heeft een geschikte decoder op deze telefoon nodig, en HDR een scherm dat het ondersteunt; op de pagina Beeldkwaliteit staat waarom een optie niet beschikbaar is. Kan de telefoon het formaat bij het starten van een stream niet decoderen, dan schakelt de stream zelf over naar H.264 of SDR en laat je dat weten.</string>
+
+    <string name="faq_q_ps4_hevc">Werkt HEVC of HDR met een PS4?</string>
+    <string name="faq_a_ps4_hevc">Nee. Elke PS4, ook de Slim en de Pro, stuurt alleen H.264; HEVC en HDR zijn functies van de PS5. De codec-instelling geldt voor al je consoles: op een PS5 wordt hij zo gebruikt, en een stream naar een PS4 schakelt vanzelf over naar H.264 en meldt dat. Je kunt HEVC dus aan laten staan als je ook een PS5 hebt.</string>
+
+    <string name="faq_q_pip">Kan de stream doorspelen als ik naar een andere app ga?</string>
+    <string name="faq_a_pip">Ja, met Pro. Verlaat je de app tijdens een stream, dan krimpt het beeld tot een klein venster dat blijft doorspelen. Tik erop om zonder opnieuw te verbinden terug te gaan naar volledig scherm, of sluit het om de stream te beëindigen. Het start niet terwijl het beeld op een tv staat, en je kunt het uitzetten onder Instellingen, Scherm-in-scherm.</string>
+    <string name="faq_a_pip_paid">Ja. Verlaat je de app tijdens een stream, dan krimpt het beeld tot een klein venster dat blijft doorspelen. Tik erop om zonder opnieuw te verbinden terug te gaan naar volledig scherm, of sluit het om de stream te beëindigen. Het start niet terwijl het beeld op een tv staat, en je kunt het uitzetten onder Instellingen, Scherm-in-scherm.</string>
+
+    <string name="faq_q_mobile_data">Hoeveel data gebruikt streamen?</string>
+    <string name="faq_a_mobile_data">Dat hangt af van de resolutie: tot ongeveer 1 GB per uur bij 360p, 2,7 GB bij 540p, 4,5 GB bij 720p en 6,8 GB bij 1080p, en meer met een handmatige bitrate. Het werkelijke verbruik ligt vaak lager. Op mobiele data gebruikt de app standaard 720p met 30 fps, zowel bij streamen via een VPN naar huis als bij Extern. Wil je je eigen kwaliteit houden, zet dan Instellingen, Mobiele data uit.</string>
+
+    <!-- Extern scherm (13): beeld op de tv, controller op de telefoon -->
+    <string name="faq_q_external_display">Kan ik het beeld op een tv zetten?</string>
+    <string name="faq_a_external_display">Ja. Verbind je telefoon tijdens het streamen met een USB-C-naar-HDMI-kabel met de tv, of start het casten van je scherm vanuit de systeeminstellingen. De tv laat dan alleen het spel zien en je telefoon wordt de controller. Dit hoort bij Pro; zonder Pro spiegelt de tv nog steeds je hele telefoonscherm, inclusief de knoppen op het scherm. Op de tv wordt niets geïnstalleerd en je meldt je er nooit aan, dus een hoteltv of de tv van een vriend is prima.</string>
+    <string name="faq_a_external_display_paid">Ja. Verbind je telefoon tijdens het streamen met een USB-C-naar-HDMI-kabel met de tv, of start het casten van je scherm vanuit de systeeminstellingen. De tv laat dan alleen het spel zien en je telefoon wordt de controller. Op de tv wordt niets geïnstalleerd en je meldt je er nooit aan, dus een hoteltv of de tv van een vriend is prima.</string>
+
+    <string name="faq_q_external_lag">Het beeld op de tv loopt achter</string>
+    <string name="faq_a_external_lag">Zet de tv eerst in de gamemodus. In hun normale beeldmodi voegen de meeste tv\'s 60 tot 120 ms vertraging toe; in de gamemodus is dat nog 10 tot 30 ms, en niets anders wat je kunt aanpassen komt daarbij in de buurt. Daarna geldt: een kabel wint van casten, want draadloos casten moet het beeld een tweede keer coderen en kost nog eens 100 ms of meer. Als laatste komt de stream zelf, die sneller is op een goed netwerk en thuis veel sneller dan via internet.</string>
+
+    <string name="faq_q_external_not_working">Ik heb de kabel erin gestoken en er gebeurt niets</string>
+    <string name="faq_a_external_not_working">Niet elke telefoon kan video uit zijn USB-C-poort versturen. Topmodellen meestal wel, middenklassetelefoons vaak niet, en vooraf kun je het niet controleren. Voer de verbindingsdokter uit met de kabel erin: de regel Extern scherm vertelt je of het systeem de tv überhaupt ziet. Zo niet, dan ligt het aan de telefoon of de adapter, en is draadloos casten vanuit je systeeminstellingen de weg eromheen.</string>
+
+    <string name="faq_q_external_power">Kan ik opladen terwijl de HDMI-kabel erin zit?</string>
+    <string name="faq_a_external_power">Alleen met een adapter die een eigen stroomingang heeft. De USB-C-poort is bezet door het videosignaal, en streamen plus decoderen trekt de accu snel leeg. Voor lange sessies is een USB-C-hub met HDMI en doorvoerlading daarom de moeite waard.</string>
+
+    <string name="faq_q_external_hotel_tv">De tv op mijn hotelkamer doet het niet</string>
+    <string name="faq_a_external_hotel_tv">Bij sommige hoteltv\'s zijn de HDMI-poorten uitgeschakeld of weggewerkt achter het scherm, en daar kan de app niets aan doen. Heeft de tv een poort die je kunt bereiken, dan werkt de kabel net als bij elke andere tv. Zo niet, dan speelt de stream gewoon verder op je telefoon.</string>
+
+    <string name="faq_q_external_hdcp">Maakt kopieerbeveiliging het beeld zwart?</string>
+    <string name="faq_a_external_hdcp">Nee. Wat de app decodeert is een gewone videostream, geen beveiligde inhoud, dus de tv laat het via HDMI gewoon zien. Je krijgt niet het zwarte scherm dat sommige video-apps op een extern scherm geven.</string>
+
+    <!-- ============================== D. 手柄 ============================== -->
+    <string name="faq_q_virtual_pad_layout">Kan ik de knoppen op het scherm verplaatsen?</string>
+    <string name="faq_a_virtual_pad_layout">Ja, en het is gratis. Open Instellingen, Controllerindelingen om alle indelingen te zien en je eigen indelingen te hernoemen of te verwijderen, en tik op een indeling om elke knop te slepen, groter of kleiner te maken, doorzichtiger te maken of te verbergen. Voorinstellingen biedt Standard, Compact, Remote, Fighting en Racing om mee te beginnen, en met JSON exporteren en JSON importeren zet je een indeling via het klembord over naar een andere telefoon. Op telefoons bewerk je liggende indelingen; tablets krijgen er een tabblad Staand bij voor de indelingen in gesplitste weergave.</string>
+
+    <string name="faq_q_custom_layout_in_stream">Kan ik tijdens het streamen mijn eigen indeling gebruiken?</string>
+    <string name="faq_a_custom_layout_in_stream">Ja. Tik in het snelmenu onder Indeling op Aangepast en kies een van je liggende indelingen. Compact en Standaard zijn de ingebouwde keuzes, gemaakt om zo weinig mogelijk van het beeld te bedekken. Wordt de gekozen indeling verwijderd, dan gaat streamen terug naar Compact. Bewerk je een ingebouwde indeling, dan wordt jouw versie als kopie opgeslagen, zodat het origineel beschikbaar blijft.</string>
+
+    <string name="faq_q_pad_in_stream">De schermcontroller is weg of nauwelijks zichtbaar tijdens het streamen.</string>
+    <string name="faq_a_pad_in_stream">Kijk bij Controller in het snelmenu: Auto verbergt de schermcontroller zolang er een fysieke controller is verbonden, Verborgen verbergt hem altijd, en Altijd houdt hem in beeld. Minimale modus verbergt hem ook. Streams beginnen met de indeling Compact, met kleinere, lichtere knoppen, dus zet Indeling op Standaard of pas Doorzichtigheid van de overlay aan als de knoppen moeilijk te zien zijn.</string>
+
+    <string name="faq_q_stick_dpad_toggle">Hoe wissel ik bij de indeling Compact tussen een stick en een D-pad?</string>
+    <string name="faq_a_stick_dpad_toggle">Tik op het kleine lipje aan de onderrand van het ronde bedieningselement. Dat wisselt tussen stick en D-pad, en de linker- en rechterkant wisselen los van elkaar.</string>
+
+    <string name="faq_q_touchpad_onscreen">Hoe werkt de touchpad op het scherm?</string>
+    <string name="faq_a_touchpad_onscreen">Veeg er met een of twee vingers over om aanrakingen te sturen, en tik er snel op voor een klik op de touchpad. Een klik ingedrukt houden wordt niet ondersteund.</string>
+
+    <string name="faq_q_physical_gamepad">Kan ik er een echte controller mee gebruiken?</string>
+    <string name="faq_a_physical_gamepad">Ja. Elke controller die Android via bluetooth of USB herkent, wordt doorgestuurd, met een standaardtoewijzing op basis van de fabrikant. In de controllermodus blijft de schermcontroller ernaast bruikbaar. Tijdens het streamen vraagt de app één keer of de schermcontroller ook getoond moet worden, en met Controller in het snelmenu verander je dat later. Meerdere controllers en de schermcontroller tellen op de console samen als één controller.</string>
+
+    <string name="faq_q_remap_buttons">De knoppen van mijn controller zitten op de verkeerde plek.</string>
+    <string name="faq_a_remap_buttons">Open Instellingen, Knoppentoewijzing terwijl de controller verbonden is, en kies hem. Tik op een actie en druk op de knop die je wilt; sticks kun je omkeren, en Live test laat zien wat elke knop verstuurt. Tik op Opslaan om de wijzigingen te bewaren. De toewijzing wordt per controllermodel opgeslagen, dus twee controllers van hetzelfde model delen hem, en Herstellen zet de standaard terug.</string>
+
+    <string name="faq_q_missing_ps_button">Mijn controller heeft geen PS-knop of touchpad, of ze doen niets.</string>
+    <string name="faq_a_missing_ps_button">De meeste controllers krijgen combinaties: Select en Start samen werken als de PS-knop, en Select en L3 als een klik op de touchpad. Een controller die al een PS-knop heeft, krijgt alleen de touchpadcombinatie. De combinaties zijn niet aan te passen, maar onder Instellingen, Knoppentoewijzing kun je PS, Touchpad of MIC in plaats daarvan aan een losse knop naar keuze toewijzen. De schermindeling Standard heeft ook alle knoppen.</string>
+
+    <string name="faq_q_console_controller_phone">Werkt een controller die voor de console is gemaakt volledig op de telefoon?</string>
+    <string name="faq_a_console_controller_phone">Via bluetooth worden de knoppen en sticks doorgestuurd, maar veegbewegingen op de touchpad, de bewegingssensor en de microfoon niet. Is hij tijdens het streamen via USB aangesloten, tik dan op Toestaan in het snelmenu voor adaptieve triggers, de lichtbalk en trillingen van de controller, gratis voor iedereen. Staat er USB-toegang geblokkeerd, dan houdt een ander stuurprogramma op de telefoon de controller vast; verbind hem dan via bluetooth.</string>
+
+    <string name="faq_q_vibration">Hoe werken de trillingen van het spel en Trillingen bij knoppen?</string>
+    <string name="faq_a_vibration">Trillingen uit het spel gaan naar de fysieke controller als die motoren heeft, en anders naar de telefoon. Het korte trillen als je op knoppen op het scherm drukt, is Trillingen bij knoppen onder Invoer in het menu van de controllermodus: elke tik gaat naar het volgende niveau, van uit tot 3, en het gekozen niveau wordt onthouden.</string>
+
+    <string name="faq_q_mic_gyro">Waar vind ik de microfoon en de bewegingssensor?</string>
+    <string name="faq_a_mic_gyro">In de controllermodus staan ze allebei onder Invoer in het menu. De bewegingssensor stuurt de gyroscoop en versnellingsmeter van de telefoon door en staat bij elke verbinding eerst uit. De microfoon vraagt eerst om toestemming; daarna wissel je met een tik tussen Live en Gedempt. Tijdens het streamen is er geen bewegingssensor, en de microfoon is de MIC-knop op de schermcontroller. Beide zijn gratis.</string>
+
+    <string name="faq_q_quick_actions">Hoe zet ik de console in de slaapstand of ga ik naar het beginscherm van de console?</string>
+    <string name="faq_a_quick_actions">In de controllermodus vind je onder Acties in het menu Console wekken, Console in slaapstand zetten, Beginscherm van de console en Scherm vergrendelen, dat aanrakingen negeert tot je ontgrendelt. De PS-knop op de schermcontroller werkt ook.</string>
+
+    <string name="faq_q_remote_layout">Kan ik er video-apps op de console mee bedienen?</string>
+    <string name="faq_a_remote_layout">Ja. Zet in de controllermodus Afstandsbediening aan onder Indeling in het menu voor grote knoppen die gemaakt zijn voor media-apps. Zet het weer uit om een andere indeling te kiezen.</string>
+
+    <!-- ============================== D1. 直播（docs/28 §4.7、L10）==============================
+         答案逐題對過程式碼（2026-11-16）：畫面用詞照 feature/live 的 strings.xml（Go live、Live mode、
+         Status／Scene／Audio／Chat 分頁、Show my camera、Mic on stream、Hide、BRB 等），設定路徑照 app 的
+         settings_row_live_destinations。功能名稱暫定（docs/28 §14 #1），答案裡盡量少重複。
+         還沒真機驗證的行為（隊友語音進不進直播、主機內建直播能不能並用）寫成不承諾的說法；熄屏直播這一版沒開放。
+         平台名不翻譯（Twitch、YouTube、Kick、TikTok LIVE、Restream 等）。
+         收費相關三題依 FaqLiveOffer 放（FaqContent.live）：live_watermark 人人都有，關浮水印收費時用 _pro 那一版答案；
+         live_pro_trial 只給新用戶（進階功能收費）；live_early_access 只給 live_paid_since 之前裝的早期用戶。 -->
+    <string name="faq_q_live_what_needed">Wat heb ik nodig om live te gaan?</string>
+    <string name="faq_a_live_what_needed">Je eigen console, al ingesteld in deze app, en een account op het platform waarop je live wilt gaan. Geen computer en geen capturekaart. Tik op Live gaan op de consolekaart en volg de stappen: hoe je speelt, waar je live gaat, het platform koppelen en een laatste controle. Ben je al aan het spelen, open dan het snelmenu en tik daar op Live gaan. Terwijl je live bent, open je met een tik op het label in de hoek het livepaneel.</string>
+
+    <string name="faq_q_live_platforms">Op welke platforms kan ik live gaan?</string>
+    <string name="faq_a_live_platforms">Twitch, YouTube en Kick, en daarnaast TikTok LIVE, Facebook, Instagram, X, Rumble, Telegram, Bilibili, Huya, Douyu, TwitCasting, niconico, SOOP, CHZZK en VK Video Live. Multistreamdiensten zoals Restream en Castr sturen één livestream door naar nog veel meer platforms, en Eigen server accepteert elk RTMP- of RTMPS-adres. Platforms met het label Voorwaarden laten maar sommige accounts live gaan; kies er een om te zien wat het vraagt.</string>
+
+    <string name="faq_q_live_no_pc_quality">Werkt het echt zonder computer of capturekaart? Hoe ziet het eruit?</string>
+    <string name="faq_a_live_no_pc_quality">Ja. De telefoon doet allebei: hij ontvangt de game van de console, legt eroverheen wat je toevoegt en stuurt het resultaat naar het platform. Het beeld begint bij wat Remote Play stuurt, maximaal 1080p zonder HDR en al een keer gecomprimeerd door de console, dus een capturekaart ziet er scherper uit. Voor het beste resultaat stream je de console op 1080p via je wifi thuis. Gebruikt de consolestream HDR als je live gaat, dan kunnen de kleuren in de livestream flets lijken; zet HDR dan uit onder Instellingen, Beeldkwaliteit en verbind opnieuw.</string>
+
+    <string name="faq_q_live_capture_mode">Wat is de Livemodus, en waar sluit ik de controller aan?</string>
+    <string name="faq_a_live_capture_mode">Die is om op de tv te spelen terwijl de telefoon de livestream verzorgt, net als een capturekaart. Kies in de eerste stap Op de tv. De telefoon toont dan wat kijkers zien, zonder schermcontroller en zonder gamegeluid, want dat komt uit de tv. Verbind je controller via bluetooth of USB met de telefoon, waarbij USB het stabielst is, en speel terwijl je naar de tv kijkt. Een controller die rechtstreeks met de console is verbonden, kan niet tegelijk spelen: de console ziet hem als een andere gebruiker, en de twee nemen steeds de besturing van elkaar over. Met een koptelefoon, of met de telefoon uit de buurt van de tv-speakers, blijft het tv-geluid uit je microfoon.</string>
+
+    <string name="faq_q_live_stream_key">Waar vind ik de server-URL en de streamsleutel?</string>
+    <string name="faq_a_live_stream_key">Nadat je een platform hebt gekozen, staat bij de koppelstap Waar je je streamsleutel vindt: tik op Stappen tonen voor de uitleg van dat platform, of op de knop eronder om de pagina ervan te openen. Kopieer de streamsleutel, en ook de server-URL als het platform je die geeft. Staat er een adres of sleutel op je klembord, dan biedt de app aan om die te gebruiken en verdeelt hij een volledig adres over de twee vakken. Voor Twitch en YouTube krijg je misschien een knop Aanmelden met, en dan wordt de sleutel voor je opgehaald. Sleutels worden versleuteld op deze telefoon bewaard; wijzig of verwijder ze onder Instellingen, Bestemmingen.</string>
+
+    <string name="faq_q_live_key_rejected">Er staat dat het platform de streamsleutel heeft geweigerd.</string>
+    <string name="faq_a_live_key_rejected">Misschien is de sleutel verkeerd getypt, verlopen of vervangen door een nieuwere, of mag het account nog niet live gaan. Kopieer een nieuwe sleutel van het platform en plak hem onder Instellingen, Bestemmingen, Sleutel wijzigen. Klopt de sleutel, controleer dan de voorwaarden van het platform: Twitch toont pas een sleutel als je tweestapsverificatie hebt ingeschakeld, een YouTube-kanaal moet geverifieerd zijn en de eerste keer kan het tot 24 uur duren, en TikTok en Facebook hebben een minimum aantal volgers. Beëindigt het platform een livestream die al liep, dan is dezelfde sleutel misschien ergens anders live.</string>
+
+    <string name="faq_q_live_tiktok_key">TikTok geeft me geen streamsleutel. Wat nu?</string>
+    <string name="faq_a_live_tiktok_key">TikTok beslist welke accounts er een krijgen: je moet 18 jaar of ouder zijn en meestal minstens 1000 volgers hebben, en zelfs dan is het niet gegarandeerd. Heeft je account er een, dan vind je de sleutel op een computer in het LIVE Center van TikTok, nadat je een titel en categorie hebt ingesteld. TikTok geeft meestal per livestream een nieuwe sleutel, dus de app vraagt je elke keer dat je live gaat om de nieuwe te plakken; Instagram, Bilibili en Douyu werken net zo. Instagram vraagt ook 1000 volgers op een openbaar account, en Bilibili 5000 volgers met verificatie van je echte naam.</string>
+
+    <string name="faq_q_live_mic_voice">Horen kijkers mijn microfoon en mijn teamgenoten?</string>
+    <string name="faq_a_live_mic_voice">Je microfoon gaat alleen de livestream in als je hem aanzet, met Micro bovenaan het livepaneel of met Micro in de livestream op het tabblad Audio; standaard staat hij uit. Dat staat los van de voicechat met de console, de MIC-knop op de schermcontroller, dus je kunt met kijkers praten, met teamgenoten, met allebei of met niemand. Teamgenoten zijn alleen in de livestream te horen als de console hun stemmen mengt in het gamegeluid dat hij naar deze telefoon stuurt: wat je tijdens een gewone stream uit de telefoon hoort, horen kijkers ook.</string>
+
+    <string name="faq_q_live_viewers_see">Zien kijkers mijn meldingen of de knoppen op het scherm?</string>
+    <string name="faq_a_live_viewers_see">Nee. De livestream bestaat uit het gamebeeld en -geluid dat de console stuurt, plus je camera, de scènekaarten en het kleine merkteken in de hoek als die aanstaan. De schermcontroller, het snelmenu, het livepaneel en het label ervan, meldingen en al het andere op je telefoon komen er nooit in. Wil je de game even afdekken, bijvoorbeeld terwijl je een wachtwoord op de console typt, tik dan op Verbergen bovenaan het livepaneel: het gamebeeld en -geluid worden vervangen door een kaart tot je er opnieuw op tikt.</string>
+
+    <string name="faq_q_live_camera">Hoe voeg ik mijn camera toe?</string>
+    <string name="faq_a_live_camera">Open het livepaneel en zet op het tabblad Scène onder Camera de optie Mijn camera tonen aan. Kies een indeling met ruimte ervoor, zoals Camera in hoek of Zijbalk; Volledig scherm heeft die niet. Sleep het vak om de camera te verplaatsen, dan klikt hij vast in de dichtstbijzijnde hoek; op hetzelfde tabblad vind je voor- of achtercamera, spiegelen, vorm, rand en grootte. De app vraagt de eerste keer om cameratoegang, en al het andere blijft werken als je weigert.</string>
+
+    <string name="faq_q_live_vertical">Hoe ga ik staand live?</string>
+    <string name="faq_a_live_vertical">Zet in de laatste stap voordat je live gaat Vorm op Staand 9:16. De staande indelingen op het tabblad Scène zijn Gecentreerd, met de game in het midden op een vervaagde achtergrond, Gestapeld, met de game bovenaan en ruimte voor de camera eronder, en Vullen, waarbij de game wordt bijgesneden tot hij het scherm vult. Kies je een platform waarop staand wordt gekeken, zoals TikTok of Instagram, dan schakelt de app waar mogelijk zelf over naar staand.</string>
+
+    <string name="faq_q_live_two_platforms">Kan ik op twee platforms tegelijk live gaan?</string>
+    <string name="faq_a_live_two_platforms">Ja. Dezelfde livestream kan naar twee platforms, en je kunt ook een kopie in de andere vorm naar een derde sturen, bijvoorbeeld liggend naar Twitch en YouTube en staand naar TikTok. Stel het in onder Ook live op in de laatste stap voordat je live gaat. Elke livestream wordt vanaf je telefoon geüpload en heeft dus een eigen deel van de uploadsnelheid nodig, en een tweede vorm laat de telefoon ook harder werken. Valt één bestemming uit, dan blijven de andere live. Wil je meer platforms bereiken, ga dan één keer live via een multistreamdienst zoals Restream en koppel je platforms daar.</string>
+
+    <string name="faq_q_live_stutter">De livestream hapert of valt steeds weg.</string>
+    <string name="faq_a_live_stutter">Meestal ligt het aan de uploadsnelheid, want de livestream gaat naar buiten via dezelfde wifi waarover de game binnenkomt. Heeft de upload het zwaar, dan verlaagt de app eerst de bitrate en daarna de framerate, en verhoogt ze weer zodra het herstelt; de resolutie verandert tijdens een livestream niet. Valt de verbinding weg, dan verbindt de app vanzelf opnieuw en loopt een opname door. Ga live via je wifi thuis, liefst op 5 GHz en dicht bij de router, kies een lagere kwaliteit voordat je live gaat, en kijk op het tabblad Status van het livepaneel wat er gebeurt. Mobiele data en spelen buiten de deur werken, maar het beeld lijdt eronder.</string>
+
+    <string name="faq_q_live_phone_hot">De telefoon wordt heet terwijl ik live ben.</string>
+    <string name="faq_a_live_phone_hot">Tegelijk de game ontvangen, de livestream opbouwen en coderen is zwaar werk voor een telefoon. Als hij warm wordt, schaalt de app vanzelf terug: eerst de framerate, dan de camera naar 15 fps, dan de camera uit, en dan de tweede livestream als die er is, en het tabblad Status vertelt waarom. De resolutie blijft tijdens een livestream hetzelfde, dus blijft de telefoon heet worden, begin dan de volgende keer op 720p30. Haal de telefoon uit het hoesje en leg hem vrij neer; in de Livemodus helpt de Zwart-schermmodus ook.</string>
+
+    <string name="faq_q_live_screen_off">Kan ik het scherm uitzetten of van app wisselen terwijl ik live ben?</string>
+    <string name="faq_a_live_screen_off">Nee. De livestream draait op de streampagina. Staat Scherm-in-scherm aan in Instellingen, dan krimpt de game tot een klein venster als je de app verlaat, en loopt de livestream door. Is de streampagina langer dan ongeveer 15 seconden niet in beeld, bijvoorbeeld achter een andere app of met het scherm uit, dan stopt de livestream, en als je de streampagina verlaat, stopt hij meteen. In de Livemodus maakt de Zwart-schermmodus het scherm zwart en dimt het terwijl de livestream doorloopt; tik ergens om het te wekken.</string>
+
+    <string name="faq_q_live_console_drop">Wat gebeurt er als de console de verbinding verliest terwijl ik live ben?</string>
+    <string name="faq_a_live_console_drop">De livestream loopt door en kijkers zien de kaart Zo terug. Komt de verbinding met de console terug, dan keert de game vanzelf terug; na ongeveer 3 minuten zonder verbinding stopt de livestream. Dit geldt alleen als de verbinding vanzelf wegvalt: beëindig je de sessie zelf, dan stopt ook de livestream. Je kunt de kaart ook zelf tonen met BRB bovenaan het livepaneel.</string>
+
+    <string name="faq_q_live_blocked_card">Kijkers zien een kaart dat dit deel niet in de stream kan worden getoond.</string>
+    <string name="faq_a_live_blocked_card">Sommige games en consoleschermen staan weergave op afstand niet toe, dus de console stopt met het sturen van dat beeld. In plaats van een zwart of bevroren beeld krijgen kijkers die kaart, en de game komt vanzelf terug zodra de console hem weer stuurt. Geen enkele instelling verandert dit; het hangt af van de game.</string>
+
+    <string name="faq_q_live_recordings">Waar worden mijn opnames opgeslagen?</string>
+    <string name="faq_a_live_recordings">Zet Ook een video op deze telefoon opslaan aan in de laatste stap voordat je live gaat, of kies Alleen opnemen, niet live gaan. Op Android 10 en hoger komt de afgeronde video in Movies/Relaypad, zodat hij in je galerij en bestandsbeheer verschijnt. Op oudere versies blijft hij in de eigen map van de app, Android/data/com.relaypad.remoteplay.app/files/Movies, en wordt hij verwijderd als je de app verwijdert. Het overzicht na de livestream heeft Openen en Delen voor de video.</string>
+
+    <!-- 人人都有這一題。關浮水印不收費（live_watermark_paid 關著）時用這一版：任何人都能關，答案不提 Pro -->
+    <string name="faq_q_live_watermark">Kan ik het merkteken in de hoek van de livestream verplaatsen of uitzetten?</string>
+    <string name="faq_a_live_watermark">Ja. Op het tabblad Scène van het livepaneel heeft het onderdeel Watermerk de optie Watermerk tonen en een keuze voor de hoek.</string>
+    <!-- 關浮水印收費時（live_watermark_paid 預設開）用這一版。早期用戶也看得到，所以不提試用。預設角落照 LiveSettings.watermarkCorner -->
+    <string name="faq_a_live_watermark_pro">Verplaatsen kan, maar voor uitzetten heb je Pro nodig. Elke livestream toont vanaf de eerste een klein Relaypad-merkteken in een hoek. Kies onder Watermerk op het tabblad Scène van het livepaneel een van de vier hoeken; standaard staat het rechtsboven. Met Pro zet je op dezelfde plek Watermerk tonen uit.</string>
+
+    <!-- 只給新用戶（進階功能收費）。清單不在這裡重寫，指到購買區 faq_q_pro_contents 的題目原文，兩邊不會講得不一樣 -->
+    <string name="faq_q_live_pro_trial">Wat zit er in de Pro-proeflivestreams, en wat gebeurt er daarna?</string>
+    <string name="faq_a_live_pro_trial">In je eerste paar livestreams kun je het cameravenster, staand 9:16, een tweede platform en directe herhaling gebruiken, en het livepaneel toont hoeveel proeflivestreams er nog over zijn; een livestream korter dan 5 minuten telt niet mee. Het watermerk in de hoek uitzetten zit niet in de proef. Daarna kun je gratis en zonder tijdslimiet live blijven gaan, op één platform tot 1080p60, met opnemen; voor de rest heb je Pro nodig, die staat onder Wat voegt Pro toe?. Je camera, indeling en andere instellingen blijven bewaard, dus met Pro heb je ze meteen terug.</string>
+
+    <!-- 只給早期用戶（live_paid_since 有設、這支手機在那之前就裝了，FaqLiveOffer.earlyAccess）。
+         比的是首次安裝時間：換新手機或解除安裝重裝才算新安裝，清除資料不算 -->
+    <string name="faq_q_live_early_access">Heb ik Pro nodig voor de camera, staand beeld of een tweede platform?</string>
+    <string name="faq_a_live_early_access">Nee. Relaypad stond al op deze telefoon voordat die functies Pro nodig hadden, dus het cameravenster, staand 9:16, een tweede platform en directe herhaling zijn hier gratis, zonder proef die opraakt. Installeren op een nieuwe telefoon, of verwijderen en opnieuw installeren, telt als een nieuwe installatie.</string>
+
+    <string name="faq_q_live_console_broadcast">Kan ik tegelijk de ingebouwde uitzendfunctie van de console gebruiken?</string>
+    <string name="faq_a_live_console_broadcast">Meestal niet: de console zendt over het algemeen niet uit terwijl er een Remote Play-sessie loopt, en deze app komt nooit aan die functie. Je hebt hem ook niet nodig, want de telefoon gaat zelf live, en naar meer platforms dan de console aanbiedt.</string>
+
+    <!-- ============================== D2. AI 副駕駛（docs/23/06 §3.11）============================== -->
+    <string name="faq_q_copilot_cost">Kost de AI-copiloot iets?</string>
+    <string name="faq_a_copilot_cost">Niet bij ons. Hij werkt met je eigen API-sleutel: wij komen er niet aan en rekenen niets extra, en de aanbieder brengt je gebruik rechtstreeks bij je in rekening. Het onderdeel Gameguides onder Instellingen, AI-copiloot toont de geschatte kosten per guide voor de aanbieder die je hebt gekozen, en Gebruik houdt een schatting voor deze maand bij, inclusief het aantal webzoekopdrachten.</string>
+
+    <string name="faq_q_copilot_privacy">Waar gaat mijn scherm naartoe?</string>
+    <string name="faq_a_copilot_privacy">Alleen als je erom vraagt: je guide-onderwerp, de naam van de game en, als je die bijvoegt, een verkleind beeld van de stream gaan rechtstreeks naar de aanbieder die je hebt ingesteld, en die voert ook de webzoekopdrachten uit. Er zit geen server van ons tussen, en we houden geen logboeken bij; guides worden alleen op deze telefoon opgeslagen. Je sleutel staat versleuteld op deze telefoon, en zonder sleutel wordt er nergens iets naartoe gestuurd.</string>
+
+    <string name="faq_q_copilot_guide">Waar komen de gameguides vandaan?</string>
+    <string name="faq_a_copilot_guide">Als je een guide zoekt, zoekt het model dat je hebt ingesteld zelf op het web: Anthropic, Google, OpenAI en DeepSeek voeren de zoekopdrachten allemaal aan hun kant uit. Het model leest de resultaten en schrijft een stapsgewijze guide in jouw taal, met de bronnen eronder. Guides worden alleen op deze telefoon opgeslagen, dus een guide opnieuw openen kost niets.</string>
+
+    <string name="faq_q_copilot_guide_nosearch">Waarom staat er Niet op het web gezocht bij mijn guide?</string>
+    <string name="faq_a_copilot_guide_nosearch">Alleen Anthropic, Google, DeepSeek en het eigen endpoint van OpenAI kunnen op het web zoeken. Een zelf gehost OpenAI-compatibel endpoint of een van derden, zoals OpenRouter of Ollama, antwoordt vanuit de eigen kennis van het model, en die kan voor nieuwere games verouderd zijn. Wil je guides met webzoekopdrachten, kies dan de kaart van Anthropic, Google of DeepSeek, of vul op de kaart OpenAI-compatibel het eigen endpoint van OpenAI in.</string>
+
+    <string name="faq_q_copilot_guide_cost">Wat kost één guide?</string>
+    <string name="faq_a_copilot_guide_cost">Anthropic en OpenAI rekenen naast tokens ongeveer één dollarcent per webzoekopdracht, dus een guide kost zo\'n 8 tot 15 dollarcent. Bij Google zijn duizenden gratis zoekopdrachten per maand inbegrepen. DeepSeek rekent alleen tokens, ruim onder een cent. Zoekdiepte in Instellingen begrenst het aantal zoekopdrachten, en Gebruik toont de schatting voor deze maand.</string>
+
+    <string name="faq_q_copilot_get_key">Hoe kom ik aan een API-sleutel?</string>
+    <string name="faq_a_copilot_get_key">Anthropic: maak er een aan onder API keys in de Anthropic Console. Google: tik op Get API key in Google AI Studio. DeepSeek: maak er een aan onder API keys op het DeepSeek-platform. OpenAI-compatibel: gebruik de sleutel uit het dashboard van je aanbieder, zoals OpenAI of OpenRouter; voor Ollama op je eigen computer vul je het adres in als Basis-URL, typ je iets willekeurigs als sleutel en kies je een model dat afbeeldingen kan lezen. De kaarten van Anthropic, Google en DeepSeek onder Instellingen, AI-copiloot hebben een link Sleutel aanvragen.</string>
+
+    <string name="faq_q_copilot_wrong">Waarom klopt de guide niet?</string>
+    <string name="faq_a_copilot_wrong">Bronnen kunnen verouderd zijn of over een andere versie of een ander platform gaan; als de bronnen de versie noemen, noemt de guide die ook. Stel een vervolgvraag met het hoofdstuk, de naam van de eindbaas of je build, en de guide wordt voor je herschreven. Ontbreekt de naam van de game of klopt die niet, pas hem dan vóór het zoeken aan in het paneel, of probeer een ander model in Instellingen.</string>
+
+    <string name="faq_q_copilot_voice">Hoe pas ik de spraakopdrachten aan?</string>
+    <string name="faq_a_copilot_voice">Er zijn 8 ingebouwde opdrachten, zoals Kaart openen, Pauze en Schermafbeelding. Open Instellingen, AI-copiloot, Spraakopdrachten en tik op een opdracht om de knop te wijzigen die hij indrukt, of om eigen zinnen toe te voegen; alles wat geen opdracht is, gaat naar het gameguidepaneel, als onderwerp of als vervolgvraag. Op telefoons zonder spraakherkenningsdienst, of zonder toestemming voor de microfoon, typ je in plaats daarvan in het paneel.</string>
+
+    <string name="faq_q_copilot_region">De AI-copiloot kan de aanbieder niet bereiken?</string>
+    <string name="faq_a_copilot_region">AI-verzoeken gaan niet via de PSN-verbindingsproxy van de app, maar via de eigen verbinding van je telefoon. Kun je Anthropic, Google of DeepSeek niet bereiken waar je bent, kies dan een andere aanbieder of OpenAI-compatibel en vul een endpoint in dat je wel kunt bereiken, of Ollama op je eigen computer. Met Verbinding testen op dezelfde pagina zie je of het werkt.</string>
+
+    <string name="faq_q_copilot_off">Hoe zet ik de AI-copiloot uit?</string>
+    <string name="faq_a_copilot_off">Zet AI-copiloot gebruiken uit onder Instellingen, AI-copiloot. Lang drukken op de stream opent dan weer het snelmenu, en de AI-knoppen verdwijnen uit de bovenste balk. Wil je ook je sleutel verwijderen, tik dan op Wissen ernaast; de versleutelde kopie wordt meteen verwijderd.</string>
+
+    <string name="faq_q_copilot_accessibility">Kan ik het gebruiken als ik het scherm slecht zie?</string>
+    <string name="faq_a_copilot_accessibility">Ja. Scherm beschrijven in het snelmenu, of Lees het voor zeggen tegen de spraakknop, noemt eerst het belangrijkste en leest daarna de tekst op het scherm voor. Guides in het paneel werken met TalkBack, en elke stap kun je afvinken. Staat TalkBack aan, dan leest TalkBack schermbeschrijvingen in de ondertitelbalk voor; zonder TalkBack zet je Antwoorden voorlezen aan in Instellingen.</string>
+
+    <!-- ============================== E. 付費與退款 ============================== -->
+    <string name="faq_q_controller_free">Moet ik betalen om de telefoon als controller te gebruiken?</string>
+    <string name="faq_a_controller_free">Nee. De controllermodus is volledig gratis, zonder tijdslimiet en zonder advertenties: schermcontroller, indelingseditor, fysieke controllers, knoppentoewijzing, trillingen, bewegingssensor, touchpad, microfoon, de console wekken en in de slaapstand zetten, en zo veel consoles en accounts als je wilt. Nergens in de controllermodus wordt om een aankoop gevraagd.</string>
+
+    <string name="faq_q_pro_not_subscription">Is Pro een abonnement?</string>
+    <string name="faq_a_pro_not_subscription">Pro is op dit moment een eenmalige aankoop die aan je Google-account vastzit. Je betaalt één keer voor de Pro-functies die er zijn op het moment dat je koopt, zonder kosten per livestream, en je betaalt de prijs die in het betaalvenster van Google Play staat. Wordt een aankoop terugbetaald, dan wordt Pro verwijderd de volgende keer dat de app bij Google Play controleert.</string>
+
+    <string name="faq_q_pro_contents">Wat voegt Pro toe?</string>
+    <string name="faq_a_pro_contents">Pro breidt live gaan uit met: het cameravenster en de indelingen die er ruimte voor maken, staande 9:16-indelingen, twee platforms tegelijk plus een kopie in de andere vorm voor een derde, directe herhaling van de laatste 30 seconden, en het watermerk in de hoek uitzetten. In je eerste paar livestreams kun je het allemaal uitproberen, behalve het watermerk uitzetten. Al het andere is gratis: de volledige controllermodus, streamen tot 1080p en 60 fps met HEVC en HDR, spelen van buiten je thuisnetwerk, Android TV, scherm-in-scherm, de verbindingsdokter, en live gaan op één platform tot 1080p60 zonder tijdslimiet, inclusief handmatige bitrate en opnemen.</string>
+    <!-- 早期用戶（進階功能免費、只賣關浮水印）用這一版。不提試用 -->
+    <string name="faq_a_pro_contents_watermark">Op deze telefoon voegt Pro één ding toe: het watermerk in de hoek van je livestreams uitzetten. Alle livefuncties, waaronder de camera, staand beeld, twee platforms en directe herhaling, zijn hier al gratis, net als de controllermodus, streamen tot 1080p en 60 fps, spelen van buiten je thuisnetwerk en Android TV.</string>
+
+    <string name="faq_q_pro_restore">Ik heb een nieuwe telefoon en Pro is weg.</string>
+    <string name="faq_a_pro_restore">Aankopen volgen het Google-account, niet de telefoon. Bij het starten controleert de app bij Google Play en ontgrendelt Pro vanzelf, zolang Google Play op deze telefoon het account gebruikt waarmee je hebt gekocht. Gebeurt dat niet, open dan Instellingen, Upgraden naar Pro en tik op Aankoop herstellen. Is Google Play niet bereikbaar, dan meldt de app dat gewoon; controleer de verbinding en of Google Play is aangemeld, en probeer het dan opnieuw.</string>
+
+    <string name="faq_q_purchase_pending_failed">Ik heb betaald, maar Pro is nog niet ontgrendeld.</string>
+    <string name="faq_a_purchase_pending_failed">Sommige betaalmethoden, zoals contant betalen in een winkel, blijven in behandeling tot de betaling rond is. Pro wordt ontgrendeld zodra Google Play die bevestigt: meteen als de app open is, of anders de volgende keer dat je hem start. Is de aankoop mislukt, controleer dan de betaalmethode in Google Play en probeer het later opnieuw.</string>
+    <string name="faq_q_legacy_paid_locked">Ik heb de app gekocht toen hij nog betaald was, en nu zitten er functies op slot.</string>
+    <string name="faq_a_legacy_paid_locked">Alles wat je had, blijft van jou. Dit gebeurt meestal nadat de gegevens van de app zijn gewist of de app opnieuw is geïnstalleerd op een nieuwe telefoon, waardoor de installatiedatum waaraan de app je herkent wordt gereset. Mail ons met het bestelnummer van de bon van Google Play voor de app zelf, en we sturen je een promotiecode die alles weer ontgrendelt.</string>
+
+    <string name="faq_q_refund">Hoe krijg ik mijn geld terug?</string>
+    <string name="faq_a_refund">Binnen 48 uur na de aankoop vraag je de terugbetaling zelf aan in je bestelgeschiedenis in Google Play; dat gaat het snelst. Daarna mail je ons binnen 7 dagen na de aankoop en betalen we terug, zonder vragen. Vermeld het bestelnummer van de bon van Google Play, dan kunnen we de aankoop vinden.</string>
+    <string name="faq_q_paid_not_subscription">Is dit een abonnement?</string>
+    <string name="faq_a_paid_not_subscription">Nee. Je koopt de app één keer in Google Play en dat is het: geen abonnement, geen in-app-aankopen, geen advertenties en geen functie die later om een tweede betaling vraagt. De aankoop hangt aan je Google-account, niet aan de telefoon.</string>
+    <string name="faq_q_paid_promo_forever">Ik heb de app tijdens een gratis actie geïnstalleerd. Worden functies later op slot gezet?</string>
+    <string name="faq_a_paid_promo_forever">Nee. Installeren tijdens een actie geldt als het kopen van de app voor die prijs, dus hij is voorgoed van jou, met alle functies. Dat blijft zo nadat de actie is afgelopen, en met hetzelfde Google-account installeer je hem gratis opnieuw op een nieuwe telefoon.</string>
+    <string name="faq_q_paid_reinstall">Hoe installeer ik de app op een nieuwe telefoon?</string>
+    <string name="faq_a_paid_reinstall">Open de pagina in Google Play met hetzelfde Google-account waarmee je hebt gekocht; er staat dan Installeren in plaats van een prijs. Consoles gaan niet mee, dus koppel elke console opnieuw op de nieuwe telefoon; de koppelsleutels blijven op de telefoon waarop ze zijn gemaakt.</string>
+    <string name="faq_q_paid_included">Wat is er allemaal inbegrepen?</string>
+    <string name="faq_a_paid_included">Alles, vanaf de eerste start: streamen op 1080p en 60 fps, handmatige bitrate, HEVC en HDR, FSR-verscherping en de prestatie-overlay, spelen van buiten je thuisnetwerk, streamen op Android TV, scherm-in-scherm, en het spel op de tv met je telefoon als controller. Ook de controllermodus, de verbindingsdokter, de widget Console-snelkoppeling en zoveel consoles en accounts als je wilt zitten erbij.</string>
+    <string name="faq_q_paid_bought_before_sale">Ik heb vlak voor een aanbieding de volle prijs betaald.</string>
+    <string name="faq_a_paid_bought_before_sale">Schrijf ons. Binnen 48 uur na de aankoop gaat het het snelst als je de aankoop zelf terugvraagt in je bestelgeschiedenis in Google Play en opnieuw koopt tegen de actieprijs. Daarna mail je ons met het bestelnummer van de bon van Google Play, en betalen we het verschil terug.</string>
+
+    <!-- ============================== F. 其他 ============================== -->
+    <string name="faq_q_widget">Kan ik de console wekken vanaf het startscherm?</string>
+    <string name="faq_a_widget">Ja. Voeg de widget Console-snelkoppeling toe via de widgetlijst van je launcher en kies een console. Wekken stuurt het weksignaal zonder de app te openen. Verbinden opent de controllermodus als de widget de console de laatste keer op je netwerk vond, en anders de app. Beide werken alleen op hetzelfde netwerk, en de widget is gratis.</string>
+
+    <string name="faq_q_android_tv">Is er een versie voor Android TV?</string>
+    <string name="faq_a_android_tv">Ja, dezelfde app is te installeren op Android TV en Google TV. Streamen op een tv hoort bij Pro, en een aankoop op je telefoon met hetzelfde Google-account ontgrendelt het ook op de tv. Om te spelen heeft de tv een controller via bluetooth of USB nodig; met de afstandsbediening navigeer je alleen door de menu\'s. Druk tijdens een stream op OK of Menu op de afstandsbediening, of houd L1, R1, L3 en R3 tegelijk ingedrukt op de controller, om het snelmenu te openen.</string>
+    <string name="faq_a_android_tv_paid">Ja, dezelfde app is te installeren op Android TV en Google TV. Open Google Play op de tv met hetzelfde Google-account waarmee je hebt gekocht; de app wordt dan zonder extra kosten geïnstalleerd. Om te spelen heeft de tv een controller via bluetooth of USB nodig; met de afstandsbediening navigeer je alleen door de menu\'s. Druk tijdens een stream op OK of Menu op de afstandsbediening, of houd L1, R1, L3 en R3 tegelijk ingedrukt op de controller, om het snelmenu te openen.</string>
+    <!-- 免費下載版用（17 D10 起 TV 串流免費）：上面 _paid 那條講「用買的帳號裝」，只對付費下載版成立 -->
+    <string name="faq_a_android_tv_free">Ja, dezelfde app is te installeren op Android TV en Google TV, en streamen op de tv is gratis. Om te spelen heeft de tv een controller via bluetooth of USB nodig; met de afstandsbediening navigeer je alleen door de menu\'s. Druk tijdens een stream op OK of Menu op de afstandsbediening, of houd L1, R1, L3 en R3 tegelijk ingedrukt op de controller, om het snelmenu te openen.</string>
+
+    <string name="faq_q_tv_pairing">Hoe koppel ik een console op de tv?</string>
+    <string name="faq_a_tv_pairing">Kies Console toevoegen op het startscherm van de tv en kies je consolemodel. Open bij de accountstap deze app op je telefoon, ga naar Instellingen, Accounts, kopieer het Account ID dat daar staat en typ het op de tv in; het bestaat uit 12 tekens en eindigt meestal op =. Kies daarna de console en voer de koppelcode van de console in met het toetsenblok op het tv-scherm. Op de tv kun je alleen met een code koppelen.</string>
+
+    <string name="faq_q_version_mismatch">Er staat dat het systeem van de console is bijgewerkt en dat ik moet wachten.</string>
+    <string name="faq_a_version_mismatch">Een systeemupdate van de console heeft de versie van het Remote Play-protocol veranderd, en daar valt vanaf de telefoon niets aan te doen. De oplossing is een update van de app, en die behandelen we als spoed. Duurt het langer dan een paar dagen, schrijf ons dan en vermeld de versie van de systeemsoftware van de console.</string>
+
+    <string name="faq_q_language">Kan ik de taal van de app wijzigen?</string>
+    <string name="faq_a_language">De app volgt de taal van je telefoon en ondersteunt 19 talen. Vanaf Android 13 kun je in de systeeminstellingen onder Apps, Relaypad, Taal een taal kiezen voor alleen deze app. Op oudere versies wijzig je de taal van de telefoon.</string>
+
+    <string name="faq_q_privacy_data">Welke gegevens verzamelt deze app?</string>
+    <string name="faq_a_privacy_data">Anonieme gebruiksgebeurtenissen, zodat we kunnen zien welke schermen stukgaan, en instellingen op afstand, waarmee functies aan of uit worden gezet. Gebeurtenissen bevatten nooit je Account ID, je IP-adres of de naam van je console, en er zit geen server van ons tussen jou en je console. Gebruiksstatistieken kun je uitzetten onder Instellingen, Privacy; instellingen op afstand worden nog steeds opgehaald.</string>
+
+    <string name="faq_q_feedback">Hoe meld ik een probleem of doe ik een suggestie?</string>
+    <string name="faq_a_feedback">Gebruik Feedback sturen onder Instellingen, Over, de knop onderaan deze pagina, of Mail ons in de verbindingsdokter. De mail wordt vooraf ingevuld met je telefoonmodel, de systeem- en app-versie, de taal, de laatste samenvatting van de verbindingsdokter en je Pro-status; dat is wat we nodig hebben om je melding te koppelen aan wat wij zien. Schrijf er gewoon bij wat je deed en wat er gebeurde.</string>
+    <string name="faq_a_feedback_paid">Gebruik Feedback sturen onder Instellingen, Over, de knop onderaan deze pagina, of Mail ons in de verbindingsdokter. De mail wordt vooraf ingevuld met je telefoonmodel, de systeem- en app-versie, de taal en de laatste samenvatting van de verbindingsdokter; dat is wat we nodig hebben om je melding te koppelen aan wat wij zien. Schrijf er gewoon bij wat je deed en wat er gebeurde.</string>
+
+</resources>

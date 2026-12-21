@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 反饋郵件（01 §4.9，依 android-feedback-email skill）。其餘 17 語在 M1 第 6 週統一補上。 -->
+<resources>
+    <!-- 支援信箱：2026-09-15 定案（04 §1.3），2026-10-15 從 simplelifefirst@gmail.com 改成工作室網域信箱。
+         留空則所有反饋入口整列不出現（不能給一個點了只會 toast 的入口）。
+         feedback@ 與 Play Console 開發者聯絡信箱 hello@ 都由 Cloudflare Email Routing 轉進同一個收件匣；
+         商店文案裡寫的信箱要跟這裡一致 -->
+    <string name="support_email" translatable="false">feedback@dapplebyte.com</string>
+    <string name="settings_feedback">Send feedback</string>
+    <string name="settings_feedback_desc">Questions, bugs or ideas — drop us an email.</string>
+    <string name="feedback_subject">Relaypad feedback</string>
+    <!-- 信首診斷塊的第一行提示；診斷欄位本身不翻譯，只有這一行進多語言 -->
+    <string name="feedback_body_hint">The details below help the developer diagnose the issue. Please keep them.</string>
+    <!-- 資訊塊之後、留給使用者寫的引導行；也進多語言 -->
+    <string name="feedback_body_prompt">Please describe your problem or suggestion below:</string>
+    <string name="feedback_diagnostics_copied">Diagnostics copied</string>
+    <string name="error_no_app_to_handle">No app can handle this.</string>
+</resources>

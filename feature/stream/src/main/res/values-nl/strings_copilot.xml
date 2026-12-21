@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AI 副駕駛：串流頁入口、提問列、字幕條、錯誤文案（docs/23/06 §3.2、§3.3、§3.9）。 -->
+<resources>
+    <!-- HUD 入口（無障礙描述） -->
+    <string name="copilot_hud_voice">AI vragen met je stem</string>
+
+    <!-- 提問列 -->
+    <string name="copilot_prompt_listening">Luisteren…</string>
+    <string name="copilot_prompt_mic">Ingedrukt houden om te praten</string>
+    <string name="copilot_prompt_no_speech">Niet verstaan. Houd opnieuw ingedrukt om te praten</string>
+    <string name="copilot_prompt_mic_denied">Geen toegang tot de microfoon. Typ je vraag dan in het gameguidepaneel</string>
+    <string name="copilot_close">Sluiten</string>
+
+    <!-- 字幕條 -->
+    <string name="copilot_bar_thinking">Even denken…</string>
+    <string name="copilot_bar_guess">Gok</string>
+    <string name="copilot_bar_expand">Volledig antwoord tonen</string>
+    <string name="copilot_bar_collapse">Inklappen</string>
+    <string name="copilot_open_settings">Naar Instellingen</string>
+
+    <!-- 快捷面板 -->
+    <string name="copilot_panel_title">AI-copiloot</string>
+    <string name="copilot_panel_enabled">Vragen over het scherm</string>
+    <string name="copilot_panel_enabled_subtitle">Het beeld gaat alleen naar je aanbieder als je iets vraagt</string>
+    <string name="copilot_panel_describe">Scherm beschrijven</string>
+
+    <!-- 錯誤：每一種 CopilotError 一條 -->
+    <string name="copilot_bar_error_no_key">Voeg eerst een API-sleutel toe in Instellingen</string>
+    <string name="copilot_bar_error_unauthorized">Deze sleutel werd niet geaccepteerd. Controleer hem in Instellingen</string>
+    <string name="copilot_bar_error_rate_limited">Te veel vragen tegelijk. Wacht even en probeer het opnieuw</string>
+    <string name="copilot_bar_error_timeout">De aanbieder reageerde niet</string>
+    <string name="copilot_bar_error_network">Kan de aanbieder niet bereiken. Controleer je verbinding</string>
+    <string name="copilot_bar_error_refused">Daar geef ik geen antwoord op</string>
+    <string name="copilot_bar_error_server">De aanbieder heeft problemen. Probeer het later opnieuw</string>
+    <string name="copilot_bar_error_malformed">Het antwoord kwam verminkt terug. Stel je vraag opnieuw</string>
+    <string name="copilot_bar_error_unknown">Er ging iets mis. Probeer het opnieuw</string>
+    <string name="copilot_bar_error_search_disabled">De organisatie van deze sleutel heeft zoeken op het web uitgezet.</string>
+
+    <!-- 攻略面板（docs/23/08 §2.2、§2.3） -->
+    <string name="copilot_hud_guide">Gameguide</string>
+    <string name="copilot_panel_guide">Gameguidepaneel</string>
+    <string name="copilot_guide_title">Guide</string>
+    <string name="copilot_guide_tab_current">Huidig</string>
+    <string name="copilot_guide_tab_recent">Recent</string>
+    <string name="copilot_guide_game_hint">Naam van de game (voor betere resultaten)</string>
+    <string name="copilot_guide_topic_hint">Waar heb je hulp bij nodig?</string>
+    <string name="copilot_guide_search">Zoeken</string>
+    <string name="copilot_guide_cancel">Annuleren</string>
+    <string name="copilot_guide_quick_boss">Bossfight</string>
+    <string name="copilot_guide_quick_stuck">Vast in het verhaal</string>
+    <string name="copilot_guide_quick_collect">Verzamelobjecten</string>
+    <string name="copilot_guide_quick_build">Build &amp; skills</string>
+    <string name="copilot_guide_quick_start">Beginnerstips</string>
+    <string name="copilot_guide_suggest_loading">Game herkennen aan je scherm…</string>
+    <string name="copilot_guide_suggest_refresh">Opnieuw herkennen</string>
+    <string name="copilot_guide_searching">Zoeken…</string>
+    <string name="copilot_guide_searching_query">Zoeken: %1$s</string>
+    <plurals name="copilot_guide_searched_count">
+        <item quantity="one">%1$d zoekopdracht</item>
+        <item quantity="other">%1$d zoekopdrachten</item>
+    </plurals>
+    <string name="copilot_guide_elapsed">%1$d s</string>
+    <string name="copilot_guide_plain_notice">Niet op het web gezocht: geschreven vanuit de eigen kennis van het model en mogelijk verouderd.</string>
+    <string name="copilot_guide_search_incomplete">Niet alle zoekopdrachten zijn afgerond.</string>
+    <string name="copilot_guide_sources">Bronnen</string>
+    <string name="copilot_guide_version">v%1$d</string>
+    <string name="copilot_guide_copy">Kopiëren</string>
+    <string name="copilot_guide_copied">Gekopieerd</string>
+    <string name="copilot_guide_followup_hint">Stel een vervolgvraag of vraag om een herschrijving…</string>
+    <string name="copilot_guide_attach_frame">Huidig scherm bijvoegen</string>
+    <string name="copilot_guide_send">Versturen</string>
+    <string name="copilot_guide_recent_empty">Guides die je zoekt, worden hier bewaard.</string>
+    <string name="copilot_guide_delete">Verwijderen</string>
+    <string name="copilot_guide_disclaimer">Wijkt de game ervan af, volg dan de aanwijzingen in de game.</string>
+    <string name="copilot_guide_unknown_game">Onbekende game</string>
+    <string name="copilot_guide_section_summary">Samenvatting</string>
+    <string name="copilot_guide_section_prep">Voorbereiding</string>
+    <string name="copilot_guide_section_steps">Stappen</string>
+    <string name="copilot_guide_section_pitfalls">Veelgemaakte fouten</string>
+    <string name="copilot_guide_step_done">Klaar</string>
+    <string name="copilot_guide_step_todo">Te doen</string>
+</resources>

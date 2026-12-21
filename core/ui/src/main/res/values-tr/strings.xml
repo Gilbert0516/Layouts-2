@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Bileşenlerin yerleşik erişilebilirlik açıklamaları -->
+    <string name="rp_expand">Genişlet</string>
+    <string name="rp_collapse">Daralt</string>
+    <string name="rp_close">Kapat</string>
+    <string name="rp_check_passed">Başarılı</string>
+    <string name="rp_check_failed">Başarısız</string>
+    <string name="rp_step_of">%2$d adımdan %1$d. adım</string>
+</resources>

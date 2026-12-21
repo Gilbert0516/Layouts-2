@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Account ID 三條路徑 -->
+    <string name="hosts_account_existing">บัญชีที่บันทึกไว้</string>
+    <string name="hosts_account_in_use">ใช้อยู่</string>
+    <string name="hosts_account_masked">%1$s••••••••</string>
+    <string name="hosts_account_paths">รับ Account ID ของคุณ</string>
+    <string name="hosts_account_recommended">แนะนำ</string>
+    <string name="hosts_account_path_embedded_title">เข้าสู่ระบบในแอป</string>
+    <string name="hosts_account_path_embedded_desc">เข้าสู่ระบบด้วยรหัสผ่านบนหน้าอย่างเป็นทางการ โดยไม่ต้องออกจากแอป พาสคีย์ใช้ที่นี่ไม่ได้ ถ้าจะใช้พาสคีย์ให้เลือกเบราว์เซอร์</string>
+    <string name="hosts_account_path_browser_title">เข้าสู่ระบบด้วยเบราว์เซอร์</string>
+    <string name="hosts_account_path_browser_desc">เปิดเบราว์เซอร์ของคุณ พาสคีย์และตัวจัดการรหัสผ่านจึงใช้ได้ และเมื่อกลับมา ระบบจะดึงที่อยู่ให้อัตโนมัติ</string>
+    <string name="hosts_account_path_online_id_title">ใช้ Online ID</string>
+    <string name="hosts_account_path_online_id_desc">ไม่ต้องเข้าสู่ระบบ จับคู่ได้เฉพาะภายในเครือข่าย ส่วนการเชื่อมต่อระยะไกลต้องเข้าสู่ระบบภายหลัง</string>
+    <string name="hosts_account_login_notice">หน้าเข้าสู่ระบบเป็นของผู้ผลิตเครื่องเกม แอปนี้ไม่มีเซิร์ฟเวอร์และไม่เคยเห็นรหัสผ่านของคุณ</string>
+    <string name="hosts_account_try_other_path">ลองวิธีอื่นด้านล่าง</string>
+    <string name="hosts_account_reopen_login">เปิดหน้าลงชื่อเข้าใช้อีกครั้ง</string>
+    <string name="hosts_account_relogin_notice">การลงชื่อเข้าใช้ของบัญชีนี้หมดอายุแล้ว ลงชื่อเข้าใช้อีกครั้งเพื่อใช้งานต่อ</string>
+    <string name="hosts_account_back_to_paths">เลือกวิธีอื่น</string>
+    <string name="hosts_account_browser_steps">1. แตะปุ่มด้านล่างเพื่อเปิดหน้าเข้าสู่ระบบ\n2. เข้าสู่ระบบ จากนั้นเบราว์เซอร์จะไปหยุดที่หน้าว่าง ซึ่งเป็นเรื่องปกติ\n3. คัดลอกที่อยู่ทั้งเส้นจากแถบที่อยู่\n4. กลับมาที่นี่ ระบบจะดึงที่อยู่ให้อัตโนมัติ</string>
+    <string name="hosts_account_redirect_label">ที่อยู่จะหน้าตาแบบนี้</string>
+    <string name="hosts_account_redirect_hint">ให้คัดลอกทั้งเส้น รวมส่วนที่อยู่หลัง code= ด้วย หน้านั้นไม่แสดงอะไรเลย แถบที่อยู่จึงเป็นที่เดียวที่จะได้มา</string>
+    <string name="hosts_account_paste_manual">ถ้าระบบดึงให้ไม่ได้ ให้วางที่นี่</string>
+    <string name="hosts_account_open_browser">เปิดหน้าเข้าสู่ระบบ</string>
+    <string name="hosts_account_paste_label">ที่อยู่ปลายทาง</string>
+    <string name="hosts_account_paste_hint">https://…/redirect?code=…</string>
+    <string name="hosts_account_paste_from_clipboard">วางจากคลิปบอร์ด</string>
+    <string name="hosts_account_online_id_steps">ป้อน Online ID ที่แสดงบนเครื่องเกม ระบบจะค้นหาผ่านบริการสาธารณะ</string>
+    <string name="hosts_account_online_id_label">Online ID</string>
+    <string name="hosts_account_lookup">ค้นหา</string>
+    <string name="hosts_account_online_id_limit">Online ID ใช้ได้เฉพาะการจับคู่ภายในเครือข่ายบนเครื่องเกมรุ่นที่ 4 ที่ต่ำกว่า 8.0</string>
+    <string name="hosts_account_error_no_code">ที่อยู่นั้นไม่มีรหัสเข้าสู่ระบบ ให้คัดลอกที่อยู่ปลายทางทั้งเส้น</string>
+    <string name="hosts_account_error_login_page">โหลดหน้าเข้าสู่ระบบไม่สำเร็จ</string>
+    <string name="hosts_account_error_network">ไม่มีเครือข่าย ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง</string>
+    <string name="hosts_account_error_service">บริการบัญชีตอบกลับมาไม่ตรงตามที่คาดไว้</string>
+    <string name="hosts_account_error_expired">รหัสเข้าสู่ระบบนี้หมดอายุแล้ว เปิดหน้าเข้าสู่ระบบอีกครั้งเพื่อรับรหัสใหม่</string>
+    <string name="hosts_account_error_not_found">ไม่พบบัญชีที่ใช้ Online ID นั้น</string>
+    <string name="hosts_account_error_online_id_service">บริการค้นหา Online ID ไม่ตอบสนองในขณะนี้ ให้เข้าสู่ระบบ PlayStation Network แทน</string>
+    <string name="hosts_account_error_account_id_format">Account ID ไม่ถูกต้อง ต้องมี 12 ตัวอักษรและมักลงท้ายด้วย =</string>
+
+    <!-- 兩層路徑選擇器 -->
+    <string name="hosts_account_group_sign_in_title">เข้าสู่ระบบ PlayStation Network</string>
+    <string name="hosts_account_group_sign_in_desc">รับ Account ID ของคุณและคงสถานะเข้าสู่ระบบไว้ เพื่อให้เชื่อมต่อจากนอกเครือข่ายที่บ้านได้ด้วย</string>
+    <string name="hosts_account_group_local_title">ตั้งค่าเฉพาะในเครือข่าย</string>
+    <string name="hosts_account_group_local_desc">ไม่ต้องเข้าสู่ระบบ เพียงพอสำหรับการจับคู่บนเครือข่ายของคุณเอง ส่วนการเชื่อมต่อจากข้างนอกต้องเข้าสู่ระบบภายหลัง</string>
+    <string name="hosts_account_advanced_show">ขั้นสูง</string>
+    <string name="hosts_account_advanced_hide">ซ่อนตัวเลือกขั้นสูง</string>
+    <string name="hosts_account_path_account_id_title">ป้อน Account ID</string>
+    <string name="hosts_account_path_account_id_desc">พิมพ์ ID 12 ตัวอักษรจากอุปกรณ์ที่เข้าสู่ระบบไว้แล้ว ไม่มีการส่งข้อมูลไปที่ใดทั้งสิ้น</string>
+    <string name="hosts_account_account_id_steps">เปิดแอปนี้บนอุปกรณ์ที่เข้าสู่ระบบไว้แล้ว คัดลอก Account ID จากรายการบัญชีในเครื่องนั้น แล้วพิมพ์ที่นี่</string>
+    <string name="hosts_account_account_id_label">Account ID</string>
+    <string name="hosts_account_account_id_hint">12 ตัวอักษร มักลงท้ายด้วย =</string>
+    <string name="hosts_account_account_id_use">ใช้ ID นี้</string>
+    <!-- Account ID 欄打進 Online ID 或 email 時的即時提示（docs/38 B1） -->
+    <string name="hosts_account_account_id_looks_online_id">ดูเหมือนจะเป็น Online ID ซึ่งก็คือชื่อ PlayStation ของคุณ ส่วน Account ID เป็นรหัส 12 ตัวอักษรอีกแบบหนึ่ง ถ้าไม่มี ให้เข้าสู่ระบบแทน</string>
+    <string name="hosts_account_account_id_looks_email">ดูเหมือนจะเป็นอีเมล ให้เข้าสู่ระบบ PlayStation Network แทน</string>
+    <string name="hosts_account_account_id_sign_in_instead">เข้าสู่ระบบแทน</string>
+    <!-- 帳號步選擇器底下的出口：回首頁並打開「沒有主機」面板（docs/38 B2） -->
+    <string name="hosts_account_no_account_exit">ฉันไม่มีบัญชี PlayStation หรือเครื่องเกม</string>
+
+    <!-- 內嵌登入頁載不起來時的分類文案 -->
+    <string name="hosts_account_web_error_http">หน้าเข้าสู่ระบบส่งข้อผิดพลาดกลับมา (HTTP %1$d)</string>
+    <string name="hosts_account_web_error_ssl">ใบรับรองความปลอดภัยของหน้าเข้าสู่ระบบไม่ได้รับความเชื่อถือจากอุปกรณ์นี้ จึงไม่ได้เปิดหน้านั้น</string>
+    <string name="hosts_account_web_error_blank">หน้าเข้าสู่ระบบโหลดแล้วแต่ยังว่างเปล่า บางเครือข่ายและบางอุปกรณ์บล็อกหน้านี้ไว้</string>
+    <string name="hosts_account_web_error_network">เข้าถึงหน้าเข้าสู่ระบบไม่ได้ ตรวจสอบการเชื่อมต่อของคุณ</string>
+    <string name="hosts_account_web_error_renderer">หน้าเข้าสู่ระบบหยุดตอบสนอง จึงต้องโหลดใหม่</string>
+    <string name="hosts_account_web_retry">ลองอีกครั้ง</string>
+    <string name="hosts_account_web_use_browser">ใช้เบราว์เซอร์แทน</string>
+    <!-- 帳號頁的重新登入入口 -->
+    <string name="hosts_accounts_relogin">เข้าสู่ระบบอีกครั้ง</string>
+
+    <!-- 探索、喚醒、配對 -->
+    <string name="hosts_discovery_failed">ค้นหาไม่สำเร็จ ตรวจสอบว่าเปิด Wi-Fi อยู่</string>
+    <string name="hosts_wake_sent">ส่งคำสั่งปลุกแล้ว รอเครื่องเกมสักครู่</string>
+    <string name="hosts_wake_failed">ส่งแพ็กเก็ตปลุกไม่สำเร็จ</string>
+    <string name="hosts_pair_error_account">เพิ่มบัญชีก่อนจับคู่</string>
+    <string name="hosts_pair_error_failed">จับคู่ไม่สำเร็จ ตรวจสอบรหัสจับคู่แล้วลองอีกครั้ง</string>
+</resources>

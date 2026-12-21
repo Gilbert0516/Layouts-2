@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_quick_wake_title">喚醒 %1$s</string>
+    <string name="home_quick_wake_hint">主機在待機。先喚醒，醒來後這顆按鈕會換成串流。</string>
+    <string name="home_quick_wake_sending">正在送出喚醒…</string>
+    <string name="home_quick_wake_sent">喚醒已送出，給主機幾秒鐘。</string>
+    <string name="home_quick_wake_failed">喚醒送不出去，點一下再試。</string>
+
+    <string name="widget_name">主機捷徑</string>
+    <string name="widget_description">喚醒已配對的主機，或直接進控制器模式。</string>
+    <string name="widget_action_wake">喚醒</string>
+    <string name="widget_action_connect">連線</string>
+    <string name="widget_status_sending">送出中…</string>
+    <string name="widget_status_sent">已送出喚醒</string>
+    <string name="widget_status_failed">喚醒失敗</string>
+    <string name="widget_status_no_address">沒有已知位址</string>
+    <string name="widget_host_removed">主機已移除</string>
+    <string name="widget_host_removed_hint">點擊重新設定</string>
+    <string name="widget_not_configured">還沒選主機</string>
+    <string name="widget_not_configured_hint">點擊選一台</string>
+    <string name="widget_preview_name">客廳</string>
+
+    <string name="widget_config_title">選擇主機</string>
+    <string name="widget_config_subtitle">小工具會喚醒並連線到這台主機。</string>
+    <string name="widget_config_empty_title">還沒有配對的主機</string>
+    <string name="widget_config_empty_description">先到 app 裡配對一台主機，再回來新增小工具。</string>
+    <string name="widget_config_open_app">開啟 app</string>
+</resources>

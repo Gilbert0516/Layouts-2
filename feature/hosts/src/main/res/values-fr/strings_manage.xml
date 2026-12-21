@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Liste de gestion des consoles -->
+    <string name="hosts_manage_title">Consoles</string>
+    <string name="hosts_manage_back">Retour</string>
+    <string name="hosts_manage_unit">UNITÉ %1$02d</string>
+    <string name="hosts_manage_status_ready">Prête</string>
+    <string name="hosts_manage_status_rest">Mode repos</string>
+    <string name="hosts_manage_status_offline">Absente de ce réseau</string>
+    <string name="hosts_manage_wake">Réveiller</string>
+    <string name="hosts_manage_dismiss">Ignorer</string>
+    <string name="hosts_manage_running_now">En cours : %1$s</string>
+    <string name="hosts_manage_last_connected_at">Dernière connexion %1$s</string>
+    <string name="hosts_manage_never_connected">Jamais connectée</string>
+    <string name="hosts_manage_empty_title">Aucune console</string>
+    <string name="hosts_manage_empty_desc">Configurez une console une fois et elle reste dans cette liste.</string>
+    <string name="hosts_manage_empty_action">Configurer une console</string>
+    <string name="hosts_manage_add_another">Ajouter une autre console</string>
+    <string name="hosts_manage_wake_no_address">Aucune adresse pour cette console pour l\'instant. Lancez d\'abord une recherche.</string>
+
+    <!-- Détail de la console -->
+    <string name="hosts_manage_detail_untitled">Console</string>
+    <string name="hosts_manage_section_console">Console</string>
+    <string name="hosts_manage_section_account">Compte</string>
+    <string name="hosts_manage_section_actions">Actions</string>
+    <string name="hosts_manage_row_name">Nom</string>
+    <string name="hosts_manage_row_generation">Génération</string>
+    <string name="hosts_manage_row_system">Version du système</string>
+    <string name="hosts_manage_row_address">Adresse</string>
+    <string name="hosts_manage_row_paired">Appairée</string>
+    <string name="hosts_manage_row_last_connected">Dernière connexion</string>
+    <string name="hosts_manage_generation_4">4e génération</string>
+    <string name="hosts_manage_generation_5">5e génération</string>
+    <string name="hosts_manage_value_unknown">Inconnue</string>
+    <string name="hosts_manage_value_never">Jamais</string>
+    <string name="hosts_manage_cancel">Annuler</string>
+    <string name="hosts_manage_rename_title">Renommer la console</string>
+    <string name="hosts_manage_rename_desc">Ce nom n\'est utilisé qu\'à l\'intérieur de cette application.</string>
+    <string name="hosts_manage_rename_label">Nom</string>
+    <string name="hosts_manage_rename_confirm">Enregistrer</string>
+    <string name="hosts_manage_account_none">Aucun</string>
+    <string name="hosts_manage_account_title">Compte de la console</string>
+    <string name="hosts_manage_account_desc">Choisissez le compte avec lequel cette console est appairée.</string>
+    <string name="hosts_manage_account_empty">Ajoutez un compte dans Paramètres → Comptes</string>
+    <string name="hosts_manage_account_done">Terminé</string>
+    <string name="hosts_manage_repair">Appairer à nouveau</string>
+    <string name="hosts_manage_repair_notice">Les clés d\'appairage manquent après la restauration. Appairez à nouveau.</string>
+    <string name="hosts_manage_forget">Oublier cette console</string>
+    <string name="hosts_manage_forget_title">Oublier cette console ?</string>
+    <string name="hosts_manage_forget_desc">Vous devrez appairer à nouveau avant la prochaine session.</string>
+    <string name="hosts_manage_forget_confirm">Oublier</string>
+
+    <!-- Page Comptes -->
+    <string name="hosts_accounts_title">Comptes</string>
+    <string name="hosts_accounts_back">Retour</string>
+    <string name="hosts_accounts_empty_title">Aucun compte</string>
+    <string name="hosts_accounts_empty_desc">Un compte est nécessaire pour appairer une console, et pour se connecter depuis l\'extérieur de votre réseau domestique.</string>
+    <string name="hosts_accounts_add">Ajouter un compte</string>
+    <string name="hosts_accounts_cancel">Annuler</string>
+    <string name="hosts_accounts_signed_in">Connecté</string>
+    <string name="hosts_accounts_online_id_only">Online ID uniquement</string>
+    <string name="hosts_accounts_expired">%1$s · Connexion expirée</string>
+    <string name="hosts_accounts_needs_relogin">%1$s · Reconnectez-vous pour la connexion à distance</string>
+    <string name="hosts_accounts_remove">Supprimer</string>
+    <string name="hosts_accounts_remove_title">Supprimer ce compte ?</string>
+    <string name="hosts_accounts_remove_desc">Les consoles qui y sont reliées continuent de fonctionner en local, mais n\'auront plus de compte tant que vous n\'en aurez pas choisi un autre.</string>
+    <string name="hosts_accounts_remove_confirm">Supprimer</string>
+    <string name="hosts_accounts_account_id_copy">Copier</string>
+    <string name="hosts_accounts_account_id_copied">Account ID copié</string>
+
+    <string name="hosts_psn_match_title">Consoles de votre compte</string>
+    <string name="hosts_psn_match_back">Retour</string>
+    <string name="hosts_psn_match_subtitle">Choisissez quelle console de votre compte correspond à celle déjà appairée sur ce téléphone. L\'association est mémorisée : renommer une console ou en appairer une seconde plus tard ne la casse pas.</string>
+    <plurals name="hosts_psn_match_auto">
+        <item quantity="one">%1$d console associée automatiquement par son nom.</item>
+        <item quantity="many">%1$d consoles associées automatiquement par leur nom.</item>
+        <item quantity="other">%1$d consoles associées automatiquement par leur nom.</item>
+    </plurals>
+    <string name="hosts_psn_match_unbound">Pas encore associée · touchez pour choisir</string>
+    <string name="hosts_psn_match_bound">Associée à %1$s</string>
+    <string name="hosts_psn_match_disabled">La connexion à distance est désactivée sur cette console, la connexion échouera tant qu\'elle n\'y sera pas activée.</string>
+    <string name="hosts_psn_match_pick_title">Quelle console appairée est-ce ?</string>
+    <string name="hosts_psn_match_pick_desc">Choisissez la console de ce téléphone qui y correspond. La connexion à distance exige que la console ait été appairée ici au moins une fois.</string>
+    <string name="hosts_psn_match_pick_empty">Aucune console n\'a encore été appairée sur ce téléphone. Commencez par en appairer une depuis l\'écran d\'accueil.</string>
+    <string name="hosts_psn_match_current">Actuelle</string>
+    <string name="hosts_psn_match_choose">Choisir</string>
+    <string name="hosts_psn_match_unbind">Effacer cette association</string>
+    <string name="hosts_psn_match_cancel">Annuler</string>
+    <string name="hosts_psn_match_none_title">Aucune console trouvée</string>
+    <string name="hosts_psn_match_none_desc">Ce compte n\'a aucune console utilisable pour la connexion à distance. Vérifiez que la connexion à distance est activée sur la console.</string>
+    <string name="hosts_psn_match_needs_relogin">Reconnectez-vous à votre compte pour l\'utiliser pour la connexion à distance.</string>
+    <string name="hosts_psn_match_no_account">Ajoutez d\'abord un compte. Se connecter dans l\'application ou avec le navigateur fonctionne dans les deux cas ; la recherche par Online ID, non, car la connexion à distance exige une connexion complète.</string>
+</resources>

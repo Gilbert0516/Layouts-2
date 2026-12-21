@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AI 副駕駛：設定頁、語音指令表（docs/23/06 §3.6、§3.8、§3.11）。服務商與產品名不翻譯。 -->
+<resources>
+    <!-- 設定頁入口 -->
+    <string name="copilot_section">ИИ-помощник</string>
+    <string name="copilot_settings_row">ИИ-помощник</string>
+    <string name="copilot_settings_row_subtitle">Поиск гайдов на экране трансляции, голосовые команды, описание экрана</string>
+
+    <!-- 設定頁 -->
+    <string name="copilot_title">ИИ-помощник</string>
+    <string name="copilot_remote_off">Эта функция пока отключена.</string>
+    <string name="copilot_enable">Использовать ИИ-помощника</string>
+    <string name="copilot_enable_subtitle">Долгое нажатие на трансляцию — вопрос о том, что вы видите</string>
+    <string name="copilot_not_set_up">Ещё не настроено. Выберите провайдера и добавьте ключ.</string>
+
+    <string name="copilot_section_provider">Провайдер</string>
+    <string name="copilot_provider_anthropic">Anthropic</string>
+    <string name="copilot_provider_anthropic_desc">Модели Claude с вашим собственным ключом Anthropic</string>
+    <string name="copilot_provider_google">Google</string>
+    <string name="copilot_provider_google_desc">Модели Gemini с вашим собственным ключом Google AI Studio</string>
+    <string name="copilot_provider_deepseek">DeepSeek</string>
+    <string name="copilot_provider_deepseek_desc">Модели DeepSeek V4.1 Flash с вашим собственным ключом DeepSeek</string>
+    <string name="copilot_provider_openai">Совместимый с OpenAI</string>
+    <string name="copilot_provider_openai_desc">OpenAI, OpenRouter, Ollama или любой совместимый эндпоинт</string>
+    <string name="copilot_provider_short_anthropic">Anthropic</string>
+    <string name="copilot_provider_short_google">Google</string>
+    <string name="copilot_provider_short_deepseek">DeepSeek</string>
+    <string name="copilot_provider_short_openai">OpenAI</string>
+    <string name="copilot_get_key">Получить ключ</string>
+    <string name="copilot_price_format">Около %1$s $ за вопрос</string>
+    <string name="copilot_price_unknown">Стоимость зависит от эндпоинта</string>
+
+    <string name="copilot_key_saved">Сохранённый ключ</string>
+    <string name="copilot_key_stored_note">Хранится в зашифрованном виде только на этом телефоне.</string>
+    <string name="copilot_key_clear">Очистить</string>
+    <string name="copilot_key_label">API-ключ</string>
+    <string name="copilot_key_label_replace">Заменить ключ</string>
+    <string name="copilot_key_placeholder">Вставьте ключ сюда</string>
+    <string name="copilot_key_show">Показать</string>
+    <string name="copilot_key_hide">Скрыть</string>
+    <string name="copilot_key_paste">Вставить</string>
+    <string name="copilot_key_save">Сохранить</string>
+    <string name="copilot_key_warning_format">Похоже, это ключ %1$s. Сохранить его всё равно можно.</string>
+
+    <string name="copilot_model_label">Модель</string>
+    <string name="copilot_model_placeholder_empty">Введите название модели</string>
+    <string name="copilot_base_url_label">Базовый URL</string>
+
+    <string name="copilot_probe">Проверить подключение</string>
+    <string name="copilot_probe_running">Проверка…</string>
+    <string name="copilot_probe_ok_format">Подключено за %1$d мс. Ответ: %2$s</string>
+    <string name="copilot_probe_missing_base_url">Сначала укажите базовый URL.</string>
+    <string name="copilot_probe_missing_model">Сначала укажите название модели.</string>
+
+    <string name="copilot_error_no_key">Сначала добавьте ключ.</string>
+    <string name="copilot_error_unauthorized">Ключ отклонён. Проверьте, что он скопирован полностью и относится к этому провайдеру.</string>
+    <string name="copilot_error_rate_limited">Слишком много запросов, или на счёте закончились средства. Попробуйте позже.</string>
+    <string name="copilot_error_timeout">Ответ не пришёл вовремя. Проверьте подключение.</string>
+    <string name="copilot_error_network">Не удаётся связаться с провайдером. Проверьте подключение.</string>
+    <string name="copilot_error_refused">Модель отказалась отвечать.</string>
+    <string name="copilot_error_server_format">У провайдера возникла проблема (%1$d). Попробуйте позже.</string>
+    <string name="copilot_error_malformed">Ответ пришёл в непонятном формате. Проверьте название модели.</string>
+    <string name="copilot_error_unknown">Что-то пошло не так. Попробуйте ещё раз.</string>
+    <string name="copilot_error_search_disabled">Организация этого ключа отключила веб-поиск.</string>
+
+    <string name="copilot_section_behavior">Поведение</string>
+    <string name="copilot_long_press">Гайды долгим нажатием</string>
+    <string name="copilot_long_press_subtitle">Долгое нажатие на трансляцию открывает панель гайдов</string>
+    <string name="copilot_tts">Озвучивать ответы</string>
+    <string name="copilot_tts_subtitle">Используется синтез речи вашего телефона</string>
+
+    <string name="copilot_section_guide">Гайды по играм</string>
+    <string name="copilot_guide_depth">Глубина поиска</string>
+    <string name="copilot_guide_depth_subtitle">Сколько веб-запросов может сделать один гайд</string>
+    <string name="copilot_guide_depth_low">Быстрый (до 3)</string>
+    <string name="copilot_guide_depth_medium">Стандартный (до 5)</string>
+    <string name="copilot_guide_depth_high">Подробный (до 8)</string>
+    <string name="copilot_guide_english">Искать и на английском</string>
+    <string name="copilot_guide_english_subtitle">Англоязычные источники обычно самые полные; гайд всё равно пишется на вашем языке</string>
+    <string name="copilot_guide_price">Примерная стоимость гайда</string>
+    <string name="copilot_guide_price_value">Около %1$s $</string>
+    <string name="copilot_guide_clear">Удалить сохранённые гайды</string>
+    <plurals name="copilot_guide_clear_subtitle">
+        <item quantity="one">%1$d гайд сохранён на этом телефоне</item>
+        <item quantity="few">%1$d гайда сохранено на этом телефоне</item>
+        <item quantity="many">%1$d гайдов сохранено на этом телефоне</item>
+        <item quantity="other">%1$d гайда сохранено на этом телефоне</item>
+    </plurals>
+    <string name="copilot_guide_clear_confirm">Удалить все сохранённые гайды? Это нельзя отменить.</string>
+
+    <string name="copilot_section_voice">Голосовые команды</string>
+    <string name="copilot_voice_row">Голосовые команды</string>
+    <string name="copilot_voice_row_subtitle">Скажите «открой карту», и кнопка нажмётся сама, без модели</string>
+
+    <string name="copilot_section_usage">Использование</string>
+    <string name="copilot_usage_title">В этом месяце</string>
+    <string name="copilot_usage_subtitle">Считается только на этом телефоне и никуда не отправляется. Стоимость примерная.</string>
+    <plurals name="copilot_usage_value">
+        <item quantity="one">%1$d вопрос · около %2$s $</item>
+        <item quantity="few">%1$d вопроса · около %2$s $</item>
+        <item quantity="many">%1$d вопросов · около %2$s $</item>
+        <item quantity="other">%1$d вопроса · около %2$s $</item>
+    </plurals>
+    <plurals name="copilot_usage_searches">
+        <item quantity="one">%1$d поисковый запрос</item>
+        <item quantity="few">%1$d поисковых запроса</item>
+        <item quantity="many">%1$d поисковых запросов</item>
+        <item quantity="other">%1$d поискового запроса</item>
+    </plurals>
+
+    <string name="copilot_privacy_title">Прежде чем сохранить ключ</string>
+    <string name="copilot_privacy_body">Экран отправляется, только когда вы задаёте вопрос, и только провайдеру, которого вы здесь настроили. У нас нет промежуточного сервера, мы никогда не видим ваши вопросы и экран и не ведём никаких журналов.</string>
+    <string name="copilot_privacy_ok">Понятно</string>
+    <string name="copilot_action_cancel">Отмена</string>
+
+    <!-- 語音指令表 -->
+    <string name="copilot_voice_title">Голосовые команды</string>
+    <string name="copilot_voice_intro">Распознанная команда выполняется сразу, без обращения к модели. Нажмите на команду, чтобы сменить её кнопку или добавить свои фразы.</string>
+    <string name="copilot_voice_off">Выключена</string>
+    <string name="copilot_voice_action_buttons_format">Нажимает %1$s</string>
+    <string name="copilot_voice_action_changed_format">%1$s (изменено)</string>
+    <string name="copilot_voice_action_screenshot">Сохраняет снимок экрана на этом телефоне</string>
+    <string name="copilot_voice_action_home">Открывает главный экран консоли</string>
+    <string name="copilot_voice_action_mic">Выключает или включает микрофон консоли</string>
+    <string name="copilot_voice_action_describe">Описывает, что на экране</string>
+    <string name="copilot_voice_button">Кнопка</string>
+    <string name="copilot_voice_button_default">По умолчанию</string>
+    <string name="copilot_voice_button_picker_title">Какая кнопка?</string>
+    <string name="copilot_voice_button_picker_text">Нажимается один раз, когда вы произносите эту команду.</string>
+    <string name="copilot_voice_synonyms">Ваши фразы</string>
+    <string name="copilot_voice_synonyms_empty">Пока только встроенные фразы.</string>
+    <string name="copilot_voice_synonym_label">Добавить фразу</string>
+    <string name="copilot_voice_synonym_placeholder">например, покажи карту</string>
+    <string name="copilot_voice_synonym_add">Добавить</string>
+    <string name="copilot_voice_synonym_remove">Удалить</string>
+
+    <string name="voice_cmd_name_map">Открыть карту</string>
+    <string name="voice_cmd_name_pause">Пауза</string>
+    <string name="voice_cmd_name_screenshot">Снимок экрана</string>
+    <string name="voice_cmd_name_share">Поделиться</string>
+    <string name="voice_cmd_name_home">Главный экран консоли</string>
+    <string name="voice_cmd_name_touchpad">Тачпад</string>
+    <string name="voice_cmd_name_mic">Микрофон консоли</string>
+    <string name="voice_cmd_name_describe">Описать экран</string>
+
+    <!-- 改鍵選單的鍵名（ControllerButton 的 16 個常數） -->
+    <string name="copilot_btn_cross">Крест</string>
+    <string name="copilot_btn_circle">Круг</string>
+    <string name="copilot_btn_square">Квадрат</string>
+    <string name="copilot_btn_triangle">Треугольник</string>
+    <string name="copilot_btn_dpad_up">Крестовина вверх</string>
+    <string name="copilot_btn_dpad_down">Крестовина вниз</string>
+    <string name="copilot_btn_dpad_left">Крестовина влево</string>
+    <string name="copilot_btn_dpad_right">Крестовина вправо</string>
+    <string name="copilot_btn_share">Create / Share</string>
+    <string name="copilot_btn_touchpad">Тачпад</string>
+    <string name="copilot_btn_ps">Кнопка PS</string>
+</resources>

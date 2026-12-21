@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        一鍵登入開播（docs/28 §6.2）：LoginResult.NotEligible.detailKey 指到這裡的 key，
+        畫面拿到 key 後用一張 key → R.string 的表對照，不要用 getIdentifier（release 開了資源縮減，只靠名字查的字串會被刪）。
+        寫給第一次開播的人看：講清楚是平台那邊的帳號狀態，不是 app 壞了，以及去哪裡處理。
+    -->
+    <string name="live_auth_twitch_not_eligible">A Twitch ainda não libera uma chave de transmissão para esta conta. Normalmente é porque a autenticação de dois fatores não está ativada ou a conta não pode fazer live agora. Resolva nas configurações de segurança da Twitch e faça login de novo.</string>
+    <string name="live_auth_youtube_not_enabled">As transmissões ao vivo ainda não estão ativadas neste canal do YouTube. Ative no YouTube Studio. Na primeira vez pode levar até 24 horas; depois, faça login de novo.</string>
+    <string name="live_auth_youtube_blocked">O YouTube pausou as transmissões ao vivo deste canal. Confira o status do canal no YouTube Studio.</string>
+    <string name="live_auth_youtube_no_channel">Esta Conta do Google ainda não tem um canal no YouTube. Crie um no YouTube e faça login de novo.</string>
+    <!-- 新建 YouTube 直播時的預設標題（使用者還沒改過標題時），觀眾會看到；%1$s 是頻道名稱 -->
+    <string name="live_auth_youtube_default_title">%1$s está ao vivo</string>
+</resources>

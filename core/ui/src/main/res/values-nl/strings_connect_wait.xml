@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rp_connect_wait_estimate">Duurt meestal 20–40 seconden</string>
+    <string name="rp_connect_wait_details_show">Details tonen</string>
+    <string name="rp_connect_wait_details_hide">Details verbergen</string>
+    <string name="rp_connect_wait_details_empty">Nog niets vastgelegd.</string>
+    <string name="rp_connect_wait_tip_label">Tip</string>
+    <string name="rp_connect_wait_tip_setup_once">Dit stel je maar één keer in. Daarna tik je gewoon op ‘Spelen’ op het beginscherm.</string>
+    <string name="rp_connect_wait_tip_psn_wait">Het grootste deel van dit wachten is PlayStation Network dat het verzoek doorgeeft aan je console. Er hangt niets.</string>
+    <string name="rp_connect_wait_tip_same_wifi">Op hetzelfde Wi-Fi-netwerk als de console maakt ‘Spelen’ binnen een paar seconden verbinding.</string>
+    <string name="rp_connect_wait_tip_wake_settings">Om de console van buitenaf te wekken, zet je ‘Verbonden blijven met internet’ en ‘Inschakelen van console via netwerk’ aan bij de energie-instellingen van de console.</string>
+    <string name="rp_connect_wait_tip_5ghz">Wi-Fi op 5 GHz voor de telefoon en een kabel aan de console geven het soepelste beeld.</string>
+    <string name="rp_connect_wait_tip_mobile_data">Mobiele data werkt ook, met ongeveer 2 tot 6 GB per uur. Via ‘Instellingen → Mobiele data’ kun je de stream naar 720p verlagen.</string>
+</resources>

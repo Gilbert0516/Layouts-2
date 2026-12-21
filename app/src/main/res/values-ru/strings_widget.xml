@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_quick_wake_title">Разбудить %1$s</string>
+    <string name="home_quick_wake_hint">В режиме ожидания. Сначала разбудите консоль, затем эта кнопка сменится на «Трансляция».</string>
+    <string name="home_quick_wake_sending">Отправка пробуждения…</string>
+    <string name="home_quick_wake_sent">Пробуждение отправлено. Дайте консоли несколько секунд.</string>
+    <string name="home_quick_wake_failed">Не удалось отправить пробуждение. Нажмите, чтобы повторить.</string>
+
+    <string name="widget_name">Ярлык консоли</string>
+    <string name="widget_description">Разбудите сопряжённую консоль или сразу перейдите в режим контроллера.</string>
+    <string name="widget_action_wake">Разбудить</string>
+    <string name="widget_action_connect">Подключить</string>
+    <string name="widget_status_sending">Отправка…</string>
+    <string name="widget_status_sent">Отправлено</string>
+    <string name="widget_status_failed">Ошибка пробуждения</string>
+    <string name="widget_status_no_address">Адрес неизвестен</string>
+    <string name="widget_host_removed">Консоль удалена</string>
+    <string name="widget_host_removed_hint">Нажмите, чтобы настроить</string>
+    <string name="widget_not_configured">Консоль не выбрана</string>
+    <string name="widget_not_configured_hint">Нажмите, чтобы выбрать</string>
+    <string name="widget_preview_name">Гостиная</string>
+
+    <string name="widget_config_title">Выберите консоль</string>
+    <string name="widget_config_subtitle">Виджет будит эту консоль и подключается к ней.</string>
+    <string name="widget_config_empty_title">Нет сопряжённых консолей</string>
+    <string name="widget_config_empty_description">Сначала выполните сопряжение с консолью в приложении, затем добавьте виджет снова.</string>
+    <string name="widget_config_open_app">Открыть приложение</string>
+</resources>

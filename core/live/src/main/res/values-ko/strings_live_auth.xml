@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        一鍵登入開播（docs/28 §6.2）：LoginResult.NotEligible.detailKey 指到這裡的 key，
+        畫面拿到 key 後用一張 key → R.string 的表對照，不要用 getIdentifier（release 開了資源縮減，只靠名字查的字串會被刪）。
+        寫給第一次開播的人看：講清楚是平台那邊的帳號狀態，不是 app 壞了，以及去哪裡處理。
+    -->
+    <string name="live_auth_twitch_not_eligible">Twitch가 아직 이 계정에 스트림 키를 내주지 않아요. 보통 2단계 인증이 꺼져 있거나, 계정이 지금 방송할 수 없는 상태예요. Twitch 보안 설정에서 해결한 다음 다시 로그인하세요.</string>
+    <string name="live_auth_youtube_not_enabled">이 YouTube 채널은 아직 라이브 스트리밍이 켜져 있지 않아요. YouTube 스튜디오에서 켜세요. 처음에는 최대 24시간이 걸릴 수 있고, 그 뒤에 다시 로그인하세요.</string>
+    <string name="live_auth_youtube_blocked">YouTube가 이 채널의 라이브 스트리밍을 중지했어요. YouTube 스튜디오에서 채널 상태를 확인하세요.</string>
+    <string name="live_auth_youtube_no_channel">이 Google 계정에는 아직 YouTube 채널이 없어요. YouTube에서 채널을 만든 다음 다시 로그인하세요.</string>
+    <!-- 新建 YouTube 直播時的預設標題（使用者還沒改過標題時），觀眾會看到；%1$s 是頻道名稱 -->
+    <string name="live_auth_youtube_default_title">%1$s 라이브 방송 중</string>
+</resources>

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 主機管理清單 -->
+    <string name="hosts_manage_title">Konsol</string>
+    <string name="hosts_manage_back">Kembali</string>
+    <string name="hosts_manage_unit">UNIT %1$02d</string>
+    <string name="hosts_manage_status_ready">Siap</string>
+    <string name="hosts_manage_status_rest">Mode istirahat</string>
+    <string name="hosts_manage_status_offline">Tidak ada di jaringan ini</string>
+    <string name="hosts_manage_wake">Bangunkan</string>
+    <string name="hosts_manage_dismiss">Tutup</string>
+    <string name="hosts_manage_running_now">Sedang main: %1$s</string>
+    <string name="hosts_manage_last_connected_at">Terakhir tersambung %1$s</string>
+    <string name="hosts_manage_never_connected">Belum pernah tersambung</string>
+    <string name="hosts_manage_empty_title">Belum ada konsol</string>
+    <string name="hosts_manage_empty_desc">Siapkan konsol sekali dan konsol itu tetap ada di daftar ini.</string>
+    <string name="hosts_manage_empty_action">Siapkan konsol</string>
+    <string name="hosts_manage_add_another">Tambah konsol lain</string>
+    <string name="hosts_manage_wake_no_address">Belum ada alamat untuk konsol ini. Pindai dulu.</string>
+
+    <!-- 主機詳情 -->
+    <string name="hosts_manage_detail_untitled">Konsol</string>
+    <string name="hosts_manage_section_console">Konsol</string>
+    <string name="hosts_manage_section_account">Akun</string>
+    <string name="hosts_manage_section_actions">Aksi</string>
+    <string name="hosts_manage_row_name">Nama</string>
+    <string name="hosts_manage_row_generation">Generasi</string>
+    <string name="hosts_manage_row_system">Versi sistem</string>
+    <string name="hosts_manage_row_address">Alamat</string>
+    <string name="hosts_manage_row_paired">Tersanding</string>
+    <string name="hosts_manage_row_last_connected">Terakhir tersambung</string>
+    <string name="hosts_manage_generation_4">Generasi ke-4</string>
+    <string name="hosts_manage_generation_5">Generasi ke-5</string>
+    <string name="hosts_manage_value_unknown">Tidak diketahui</string>
+    <string name="hosts_manage_value_never">Belum pernah</string>
+    <string name="hosts_manage_cancel">Batal</string>
+    <string name="hosts_manage_rename_title">Ganti nama konsol</string>
+    <string name="hosts_manage_rename_desc">Nama ini hanya dipakai di dalam aplikasi ini.</string>
+    <string name="hosts_manage_rename_label">Nama</string>
+    <string name="hosts_manage_rename_confirm">Simpan</string>
+    <string name="hosts_manage_account_none">Tidak ada</string>
+    <string name="hosts_manage_account_title">Akun konsol</string>
+    <string name="hosts_manage_account_desc">Pilih akun yang dipakai untuk menyandingkan konsol ini.</string>
+    <string name="hosts_manage_account_empty">Tambahkan akun di Setelan → Akun</string>
+    <string name="hosts_manage_account_done">Selesai</string>
+    <string name="hosts_manage_repair">Sandingkan lagi</string>
+    <string name="hosts_manage_repair_notice">Kunci penyandingan hilang setelah pemulihan. Sandingkan lagi.</string>
+    <string name="hosts_manage_forget">Lupakan konsol ini</string>
+    <string name="hosts_manage_forget_title">Lupakan konsol ini?</string>
+    <string name="hosts_manage_forget_desc">Anda perlu menyandingkan lagi sebelum sesi berikutnya.</string>
+    <string name="hosts_manage_forget_confirm">Lupakan</string>
+
+    <!-- 帳號頁 -->
+    <string name="hosts_accounts_title">Akun</string>
+    <string name="hosts_accounts_back">Kembali</string>
+    <string name="hosts_accounts_empty_title">Belum ada akun</string>
+    <string name="hosts_accounts_empty_desc">Akun dibutuhkan untuk menyandingkan konsol, dan untuk menyambung dari luar jaringan rumah.</string>
+    <string name="hosts_accounts_add">Tambah akun</string>
+    <string name="hosts_accounts_cancel">Batal</string>
+    <string name="hosts_accounts_signed_in">Sudah masuk</string>
+    <string name="hosts_accounts_online_id_only">Hanya Online ID</string>
+    <string name="hosts_accounts_expired">%1$s · Sesi masuk kedaluwarsa</string>
+    <string name="hosts_accounts_needs_relogin">%1$s · Masuk lagi untuk koneksi jarak jauh</string>
+    <string name="hosts_accounts_remove">Hapus</string>
+    <string name="hosts_accounts_remove_title">Hapus akun ini?</string>
+    <string name="hosts_accounts_remove_desc">Konsol yang tertaut ke akun ini tetap bisa dipakai secara lokal, tetapi tidak punya akun sampai Anda memilih yang baru.</string>
+    <string name="hosts_accounts_remove_confirm">Hapus</string>
+    <string name="hosts_accounts_account_id_copy">Salin</string>
+    <string name="hosts_accounts_account_id_copied">Account ID disalin</string>
+
+    <string name="hosts_psn_match_title">Konsol di akun Anda</string>
+    <string name="hosts_psn_match_back">Kembali</string>
+    <string name="hosts_psn_match_subtitle">Pilih konsol mana di akun Anda yang merupakan konsol yang sudah tersanding di ponsel ini. Hasil pencocokannya diingat, jadi mengganti nama konsol atau menyandingkan konsol kedua nanti tidak merusaknya.</string>
+    <plurals name="hosts_psn_match_auto">
+        <item quantity="other">Otomatis mencocokkan %1$d konsol berdasarkan nama.</item>
+    </plurals>
+    <string name="hosts_psn_match_unbound">Belum dicocokkan · ketuk untuk memilih</string>
+    <string name="hosts_psn_match_bound">Dicocokkan dengan %1$s</string>
+    <string name="hosts_psn_match_disabled">Main jarak jauh dinonaktifkan di konsol ini sendiri, jadi koneksi akan gagal sampai fitur itu dinyalakan di sana.</string>
+    <string name="hosts_psn_match_pick_title">Ini konsol tersanding yang mana?</string>
+    <string name="hosts_psn_match_pick_desc">Pilih konsol di ponsel ini yang bersesuaian dengannya. Koneksi jarak jauh mengharuskan konsol pernah tersanding di sini setidaknya sekali.</string>
+    <string name="hosts_psn_match_pick_empty">Belum ada konsol yang tersanding di ponsel ini. Sandingkan satu dulu dari layar beranda.</string>
+    <string name="hosts_psn_match_current">Saat ini</string>
+    <string name="hosts_psn_match_choose">Pilih</string>
+    <string name="hosts_psn_match_unbind">Hapus pencocokan ini</string>
+    <string name="hosts_psn_match_cancel">Batal</string>
+    <string name="hosts_psn_match_none_title">Konsol tidak ditemukan</string>
+    <string name="hosts_psn_match_none_desc">Akun ini tidak punya konsol yang bisa dipakai untuk main jarak jauh. Periksa apakah fitur main jarak jauh di konsol sudah aktif.</string>
+    <string name="hosts_psn_match_needs_relogin">Masuk lagi ke akun Anda untuk memakainya bagi koneksi jarak jauh.</string>
+    <string name="hosts_psn_match_no_account">Tambahkan akun dulu. Masuk di dalam aplikasi atau lewat browser sama-sama bisa; pencarian Online ID tidak bisa, karena koneksi jarak jauh butuh proses masuk yang lengkap.</string>
+</resources>

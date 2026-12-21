@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Bağlantı ve yeniden bağlanma -->
+    <string name="stream_connecting">Bağlanıyor…</string>
+    <string name="stream_reconnecting">Yeniden bağlanıyor (%1$d/%2$d)</string>
+
+    <!-- Hızlı panel -->
+    <string name="stream_panel_title">Hızlı panel</string>
+    <string name="stream_panel_quality">Görüntü kalitesi</string>
+    <string name="stream_quality_value">%1$dp · %2$d fps · %3$s</string>
+    <string name="stream_quality_live">%1$d fps · %2$dp</string>
+    <string name="stream_quality_unknown">Henüz başlamadı</string>
+    <string name="stream_quality_resolution">Çözünürlük</string>
+    <string name="stream_quality_fps">Kare hızı</string>
+    <string name="stream_quality_fps_format">%1$d fps</string>
+    <string name="stream_quality_apply">Uygulamak için yeniden bağlan</string>
+    <string name="stream_quality_apply_note">Yeniden bağlanırken görüntü birkaç saniye donar.</string>
+    <string name="stream_quality_remote_note">Uzaktan bağlantıda yayın sırasında değiştirilemez. Seçiminiz bir sonraki bağlantıda geçerli olur.</string>
+    <string name="stream_quality_more_note">1080p ve 60 fps Pro özellikleridir. Kodek, bit hızı ve kod çözücü Ayarlar\'da.</string>
+    <string name="stream_quality_more_note_free">Kodek, bit hızı ve kod çözücü Ayarlar\'da.</string>
+    <string name="stream_panel_scaling">Ölçekleme</string>
+    <string name="stream_scaling_fit">Ekrana sığdır</string>
+    <string name="stream_scaling_stretch">Uzatarak doldur</string>
+    <string name="stream_scaling_crop">Yakınlaştırarak doldur</string>
+    <string name="stream_panel_layout">Düzen</string>
+    <string name="stream_layout_auto">Otomatik</string>
+    <string name="stream_layout_overlay">Üst üste</string>
+    <string name="stream_layout_split">Bölünmüş</string>
+    <string name="stream_layout_subtitle">“Bölünmüş”, görüntüyü ve ekran kumandasını ayrı tutar; böylece biri diğerini kapatmaz. “Otomatik”, ekran dikken veya katlanabilir telefon yarı açıkken ekranı böler.</string>
+    <string name="stream_pad_preset_compact">Kompakt</string>
+    <string name="stream_pad_preset_standard">Standart</string>
+    <string name="stream_pad_preset_subtitle">“Kompakt”, daha küçük ve daha soluk tuşlar kullanır; böylece görüntünün daha azı kapanır. “Standart”, tam boyutlu kumandayı kullanır. “Özel”, sizin oluşturduğunuz bir yerleşimi kullanır.</string>
+    <string name="stream_pad_preset_custom">Özel</string>
+    <string name="stream_pad_preset_custom_empty">Henüz özel yerleşim yok. “Ayarlar → Kumanda yerleşimleri” bölümünden bir tane oluşturun.</string>
+    <string name="stream_panel_pad">Oyun kumandası</string>
+    <string name="stream_pad_visible_subtitle">“Otomatik”, fiziksel bir kumanda bağlıyken ekran kumandasını gizler; “Her zaman” ikisini de aynı anda kullanılır tutar.</string>
+    <string name="stream_pad_auto">Otomatik</string>
+    <string name="stream_pad_always">Her zaman</string>
+    <string name="stream_pad_hidden">Gizli</string>
+    <string name="stream_pad_alpha">Bindirme saydamlığı</string>
+    <string name="stream_pad_scrim">Ekran karartma</string>
+    <string name="stream_pad_scrim_subtitle">Ekrandaki tuşların öne çıkması için görüntüyü karartır. %0\'a ayarlanırsa kapanır.</string>
+    <string name="stream_pad_coexist_hint">Bir kumanda bağlı. Ekran kumandası da gösterilsin mi?</string>
+    <string name="stream_pad_coexist_action">İkisini göster</string>
+    <string name="stream_pad_coexist_dismiss">Şimdi değil</string>
+    <string name="stream_panel_actions">Eylemler</string>
+    <string name="stream_screenshot">Ekran görüntüsü</string>
+    <string name="stream_screenshot_saved">Ekran görüntüsü fotoğraflarınıza kaydedildi.</string>
+    <string name="stream_screenshot_failed">Ekran görüntüsü kaydedilemedi.</string>
+    <string name="stream_key_frame">Görüntüyü düzelt</string>
+    <string name="stream_key_frame_requested">Konsoldan yeni bir görüntü istendi.</string>
+    <string name="stream_switch_controller">Kumanda moduna geç</string>
+    <string name="stream_close_panel">Kapat</string>
+    <string name="stream_end_session">Oturumu bitir</string>
+    <string name="stream_hold_to_exit">Çıkmak için basılı tutun</string>
+
+    <!-- Ortak düğmeler -->
+    <string name="stream_ok">Tamam</string>
+    <string name="stream_cancel">İptal</string>
+    <string name="stream_back_home">Ana ekrana dön</string>
+    <string name="stream_open_doctor">Bağlantı doktoru</string>
+
+    <!-- Bitirme onayı -->
+    <string name="stream_confirm_end_title">Oturum bitirilsin mi?</string>
+    <string name="stream_confirm_end_text">Oyun konsolda çalışmaya devam eder.</string>
+
+    <!-- Giriş PIN kodu -->
+    <string name="stream_login_pin_title">Giriş PIN\'i</string>
+    <string name="stream_login_pin_text">Konsol, uzaktan erişim için belirlediğiniz PIN\'i istiyor.</string>
+    <string name="stream_login_pin_hint">4 haneli PIN</string>
+    <string name="stream_login_pin_incorrect">Bu PIN işe yaramadı. Tekrar deneyin.</string>
+
+    <!-- 主機要求輸入文字（19 B1） -->
+
+    <!-- Bitiş nedenleri -->
+    <string name="stream_end_stopped_title">Oturum sona erdi</string>
+    <string name="stream_end_stopped_body">Oturumu siz bitirdiniz.</string>
+    <string name="stream_end_in_use_title">Konsol meşgul</string>
+    <string name="stream_end_in_use_body">Bu konsoldan zaten biri akış yapıyor. O oturumu bitirip tekrar deneyin.</string>
+    <string name="stream_end_shutdown_title">Konsol kapandı</string>
+    <string name="stream_end_shutdown_body">Konsol kapandı. Uyandırıp yeniden başlatın.</string>
+    <string name="stream_end_version_title">Uygulama güncellemesi gerekiyor</string>
+    <string name="stream_end_version_body">Konsol sistemi güncellendi. Lütfen bunu destekleyen bir uygulama güncellemesini bekleyin.</string>
+    <string name="stream_end_unreachable_title">Konsola ulaşılamıyor</string>
+    <string name="stream_end_unreachable_body">Telefon ile konsolun aynı Wi-Fi ağında olduğunu ve uzaktan oynatmanın açık olduğunu kontrol edin.</string>
+    <string name="stream_end_unreachable_remote_body">Konsola giden veri kanalı kurulamadı. Bir VPN ya da proxy uygulaması açıksa Relaypad\'i onun hariç tutma listesine ekleyin. Konsolun ağını bağlantı doktorunda da kontrol edebilirsiniz.</string>
+    <string name="stream_end_vpn_hint">Bu bağlantı sırasında bir VPN açıktı. Bu bir VPN ya da proxy uygulamasıysa Relaypad\'i onun hariç tutma listesine ekleyip yeniden deneyin.</string>
+    <string name="stream_end_setup_failed_title">Konsol oturumu başlatmadı</string>
+    <string name="stream_end_setup_failed_body">Konsola bağlantı kuruldu, ancak konsol oturum başlarken durdu. Biraz bekleyip yeniden deneyin. Bu sürekli oluyorsa Tanılama kaydını paylaş seçeneğine dokunup bize gönderin.</string>
+    <string name="stream_share_diagnostics">Tanılama kaydını paylaş</string>
+    <string name="stream_end_disconnected_title">Bağlantı koptu</string>
+    <string name="stream_end_disconnected_body">Konsol bağlantıyı kesti. Bunun nedeni genellikle zayıf Wi-Fi sinyalidir.</string>
+    <string name="stream_end_unknown_title">Oturum sona erdi</string>
+    <string name="stream_end_unknown_body">Oturum bilinmeyen bir nedenle sona erdi.</string>
+    <string name="stream_end_regist_title">Konsol bağlantıyı reddetti</string>
+    <string name="stream_end_regist_body">Konsol hesabınıza giriş yapamadı. Konsolun bir hesaba giriş yaptığını, Remote Play\'in açık olduğunu ve uygulamanın aynı hesabı kullandığını kontrol edin.</string>
+    <string name="stream_end_remote_play_off_title">Konsolda uzaktan bağlantı kapalı</string>
+    <string name="stream_end_remote_play_off_body">Konsol açık ama uzaktan bağlantıları kabul etmiyor. Konsolda Ayarlar → Sistem → Uzaktan bağlantı bölümüne gidip Uzaktan bağlantıyı etkinleştir seçeneğini açın ve tekrar deneyin.</string>
+    <string name="stream_end_not_found_title">Konsol kayıtlı değil</string>
+    <string name="stream_end_not_found_body">Bu konsol artık listenizde yok. Akış yapmak için yeniden ekleyin.</string>
+    <string name="stream_end_repair_title">Eşleştirme onarılmalı</string>
+    <string name="stream_end_repair_body">Bu konsol için kayıtlı anahtarlar okunamıyor. Konsolla yeniden eşleştirin.</string>
+    <string name="stream_end_no_address_title">Kayıtlı adres yok</string>
+    <string name="stream_end_no_address_body">Önce konsolu ağınızda bulun, sonra akışı başlatın.</string>
+
+    <string name="stream_share">Paylaş</string>
+
+    <string name="stream_usb_pad_title">USB ile kumanda</string>
+    <string name="stream_usb_pad_permission">Uyarlanabilir tetikleri ve titreşimi kullanmak için USB erişimine izin verin</string>
+    <string name="stream_usb_pad_grant">İzin ver</string>
+    <string name="stream_usb_pad_busy_title">USB erişimi engellendi</string>
+    <string name="stream_usb_pad_busy_body">Bu telefonda kumandayı başka bir sürücü tuttuğu için efektler gönderilemiyor. Kumandayı bunun yerine Bluetooth ile bağlayın.</string>
+
+    <string name="stream_minimal_mode">Minimal mod</string>
+    <string name="stream_minimal_mode_subtitle">Ekran kumandasını gizler ve yalnızca görüntüyü bırakır</string>
+
+    <string name="stream_perf_overlay">Performans bindirmesi</string>
+    <string name="stream_perf_overlay_subtitle">Görüntünün üzerinde canlı video ve ağ değerlerini gösterir</string>
+    <string name="stream_perf_style_compact">Kompakt</string>
+    <string name="stream_perf_style_detailed">Ayrıntılı</string>
+    <string name="stream_stats_video">Video</string>
+    <string name="stream_stats_fps">Kare</string>
+    <string name="stream_stats_bitrate">Bit hızı</string>
+    <string name="stream_stats_rtt">Gidiş-dönüş</string>
+    <string name="stream_stats_loss">Paket kaybı</string>
+    <string name="stream_stats_decode">Kod çözme</string>
+    <string name="stream_stats_render">İşleme</string>
+    <string name="stream_stats_total">Toplam ≈ gidiş-dönüş + kod çözme + işleme</string>
+    <string name="stream_stats_latency_short">Gecikme</string>
+    <string name="stream_stats_loss_short">Kayıp</string>
+
+    <string name="stream_notice_hevc_unavailable">Bu cihaz HEVC kodunu çözemiyor, bu yüzden akış H.264 kullanıyor.</string>
+    <string name="stream_notice_hdr_unavailable">Bu cihaz veya ekran HDR gösteremiyor, bu yüzden akış SDR kullanıyor.</string>
+    <string name="stream_notice_codec_ps4_h264">PS4 yalnızca H.264 ile akış yapar, bu yüzden bu konsol için HEVC kapalı.</string>
+    <string name="stream_notice_fsr_unavailable">Bu cihaz FSR çalıştıramıyor, bu yüzden görüntü doğrudan aktarılıyor.</string>
+    <string name="stream_notice_mic_denied">Mikrofon izni reddedildi.</string>
+    <string name="stream_notice_mic_failed">Mikrofon başlatılamadı.</string>
+    <string name="stream_notice_mic_not_connected">Önce konsola bağlanın.</string>
+    <string name="stream_cant_display">Konsolda akışı yapılamayan bir içerik açık. O ekrandan çıktığınızda görüntü geri gelir.</string>
+
+    <string name="stream_remote_title">Uzaktan bağlantı</string>
+    <string name="stream_remote_back">Geri</string>
+    <string name="stream_remote_cancel">İptal</string>
+    <string name="stream_remote_retry">Yeniden dene</string>
+    <string name="stream_remote_open_doctor">Bağlantı doktorunu aç</string>
+    <string name="stream_remote_failed_section">Bağlanılamadı</string>
+    <string name="stream_remote_retrying">İlk deneme geçemedi. Daha geniş port tahminiyle yeniden deneniyor.</string>
+    <string name="stream_remote_step_token">Hesabınıza giriş yapılıyor</string>
+    <string name="stream_remote_step_session">Uzak oturum açılıyor</string>
+    <string name="stream_remote_step_addresses">Ağ adresleri paylaşılıyor</string>
+    <string name="stream_remote_step_direct">Doğrudan bağlantı kuruluyor</string>
+    <string name="stream_remote_fail_no_account">Önce bir hesap ekleyin. Uygulama içinden ya da tarayıcıyla giriş yapmak olur; Online ID ile arama olmaz.</string>
+    <string name="stream_remote_fail_needs_relogin">Bu hesabın girişinin süresi dolmuş ya da giriş, uzaktan bağlantı yokken yapılmış. Bir kez daha giriş yapıp yeniden deneyin.</string>
+    <string name="stream_remote_fail_needs_match">Bu konsol henüz hesabınızdaki bir konsolla eşlenmedi. “Hesabınızdaki konsollar” sayfasını açıp bir kez seçin.</string>
+    <string name="stream_remote_fail_needs_pairing">Bu telefonda bu konsolun eşleştirme anahtarları yok. Önce evde bir kez eşleştirin.</string>
+    <string name="stream_remote_fail_host_remote_off">Uzaktan bağlantı konsolun kendisinde kapalı. Konsolun ayarlarından açın: Ayarlar → Sistem → Uzaktan bağlantı → Uzaktan bağlantıyı etkinleştir.</string>
+    <string name="stream_remote_fail_check_remote_play">Konsolda uzaktan bağlantının hâlâ açık olduğunu da kontrol edin: Ayarlar → Sistem → Uzaktan bağlantı → Uzaktan bağlantıyı etkinleştir.</string>
+    <string name="stream_remote_fail_psn">Hesap hizmeti yanıt vermedi. Bağlantınızı kontrol edip birazdan yeniden deneyin. Bulunduğunuz yerde PlayStation Network\'e ulaşmak zorsa PSN trafiğini telefonunuzdaki proxy uygulaması üzerinden göndermek için Ayarlar → PSN bağlantı proxy\'si bölümüne gidin.</string>
+    <string name="stream_remote_fail_host_offline">Konsol yanıt vermedi. Açık ya da dinlenme modunda olduğundan ve güç tasarrufu ayarlarında “İnternete bağlı kal” ile “Konsolun ağ üzerinden açılmasını etkinleştir” seçeneklerinin açık olduğundan emin olun.</string>
+    <string name="stream_remote_fail_nat_symmetric">Mevcut ağınız doğrudan bağlantıya izin vermiyor. Başka bir ağ deneyin, ayarlardan port tahminini açın ya da sizi konsolla aynı ağa koyan bir VPN kullanın.</string>
+    <string name="stream_remote_fail_cgnat">Operatörünüz tek bir genel adresi birçok kullanıcı arasında paylaştırıyor, bu yüzden konsol size doğrudan ulaşamıyor. Elle port yönlendirme burada işe yaramaz; başka bir ağ ya da VPN deneyin.</string>
+    <string name="stream_remote_fail_signaling_timeout">Konsol isteği aldı, ancak yanıtı PlayStation Network üzerinden geri gelirken çok gecikti. Yeniden deneyin. Bulunduğunuz yerde PSN yavaş ya da kararsızsa Ayarlar → PSN bağlantı proxy\'si bölümünü ayarlayın. Ayrıca konsolun güç tasarrufu ayarlarında “İnternete bağlı kal” seçeneğinin açık olduğundan emin olun.</string>
+    <string name="stream_remote_fail_host_network_strict">Telefon tarafı sorunsuz görünüyor, ancak konsol birden fazla NAT katmanının arkasında (modem köprü modunda değil ya da sağlayıcı CGNAT kullanıyor), bu yüzden doğrudan bağlantı nadiren kurulur. Modemi köprü moduna alın ya da yönlendiricide UPnP\'yi açın, sağlayıcınızdan genel bir IP adresi isteyin veya Tailscale gibi bir ev VPN\'i kullanın.</string>
+    <string name="stream_remote_fail_vpn_blocking">Bu telefondaki bir VPN ya da proxy uygulaması oyun akışını yakalıyor. Relaypad\'i onun hariç tutma listesine ekleyin (uygulama bazlı proxy), ardından uygulamanın yerel portunu Ayarlar → PSN bağlantı proxy\'si bölümüne girin; örneğin 127.0.0.1:7890.</string>
+    <string name="stream_remote_fail_punch">Konsola doğrudan ulaşılamadı. Bunun nedeni genellikle ağın engellemesidir: başka bir ağ deneyin ya da sizi konsolla aynı ağa koyan bir VPN kullanın.</string>
+    <string name="stream_remote_fail_cancelled">İptal edildi.</string>
+    <string name="stream_remote_fail_unknown">Bağlanılamadı. Bağlantı doktoru, ağın hangi kısmında sorun olduğunu söyler.</string>
+    <string name="stream_remote_fail_disabled">Uzaktan bağlantı geçici olarak kullanılamıyor. Lütfen uygulamayı güncelleyin ya da daha sonra yeniden deneyin.</string>
+    <string name="stream_remote_open_accounts">Hesapları aç</string>
+    <string name="stream_remote_open_match">Konsolu eşle</string>
+    <string name="stream_remote_open_pairing">Konsol eşleştir</string>
+    <string name="stream_remote_open_psn_proxy">PSN bağlantı proxy\'si ayarları</string>
+
+    <!-- 外接顯示（13）：手機接上電視，畫面過去、手柄留下 -->
+    <string name="stream_external_stage_title">Görüntü TV\'de</string>
+    <string name="stream_external_stage_body">Bu ekran sizin kumandanız. Görüntüyü buraya geri getirmek için kabloyu çıkarın ya da ekran yayınlamayı durdurun.</string>
+    <string name="stream_external_locked">Bir ekran bağlı. Pro, TV\'ye yalnızca oyunu gönderir ve kumandayı telefonunuzda bırakır.</string>
+    <string name="stream_external_locked_action">Kilidi aç</string>
+    <string name="stream_external_hint_title">TV\'nizin oyun modunu açın</string>
+    <string name="stream_external_hint_body">Normal görüntü modlarında çoğu TV 60 ila 120 ms gecikme ekler. Oyun modu bunu 10 ila 30 ms\'ye indirir ve yapabileceğiniz en etkili değişiklik budur. Kablo da ekran yayınlamadan hızlıdır; kablosuz yayınlama 100 ms veya daha fazlasını ekler.</string>
+    <string name="stream_external_hint_dismiss">Anladım</string>
+    <!-- 直播助手（docs/28 §4.1、§7.2）：QuickPanel 入口、HDR 提示、返回確認多的一句 -->
+    <string name="stream_live_entry">Yayına başla</string>
+    <string name="stream_live_entry_subtitle">Bu oyunu kanalınızda yayınlayın</string>
+    <string name="stream_live_entry_active">Yayındasınız. Yayın kontrolleri için dokunun.</string>
+    <string name="stream_live_hdr_notice">HDR açık, bu yüzden yayınınızın renkleri soluk görünebilir. Doğru renkler için ayarlardan HDR\'yi kapatıp yeniden bağlanın.</string>
+    <string name="stream_confirm_end_live">Yayındasınız. Bu ekrandan çıkarsanız yayınınız biter.</string>
+</resources>

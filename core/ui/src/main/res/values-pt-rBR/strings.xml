@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rp_expand">Expandir</string>
+    <string name="rp_collapse">Recolher</string>
+    <string name="rp_close">Fechar</string>
+    <string name="rp_check_passed">Passou</string>
+    <string name="rp_check_failed">Falhou</string>
+    <string name="rp_step_of">Etapa %1$d de %2$d</string>
+</resources>

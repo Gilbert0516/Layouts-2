@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  設定 → 網路 → PSN 連線代理（大陸等連不上 PSN 的地區用）。key 前綴 settings_psn_proxy_／settings_row_psn_proxy。
+  「PlayStation Network」「PSN」屬敘述性使用（04 §5.6 收窄後允許）；Clash、VPN、HTTP、SOCKS5 不翻譯。
+-->
+<resources>
+    <string name="settings_row_psn_proxy">พร็อกซีการเชื่อมต่อ PSN</string>
+    <string name="settings_row_psn_proxy_subtitle">จำเป็นเฉพาะในพื้นที่ที่เชื่อมต่อ PlayStation Network ได้ยาก</string>
+    <string name="settings_psn_proxy_value_auto">อัตโนมัติ</string>
+    <string name="settings_psn_proxy_value_off">ปิด</string>
+
+    <string name="settings_psn_proxy_dialog_body">ถ้าพื้นที่ของคุณเชื่อมต่อ PlayStation Network ไม่ได้ ให้ส่งทราฟฟิก PSN ผ่านแอปพร็อกซีบนโทรศัพท์ (เช่น พอร์ตภายในเครื่องของ Clash) ส่วนการสตรีมเกมยังเชื่อมต่อโดยตรงเหมือนเดิม</string>
+    <string name="settings_psn_proxy_vpn_tip">ถ้าแอปพร็อกซีทำงานในโหมด VPN ให้เพิ่ม Relaypad ลงในรายการบายพาสของแอปนั้น</string>
+
+    <string name="settings_psn_proxy_mode_auto">อัตโนมัติ (แนะนำ)</string>
+    <string name="settings_psn_proxy_mode_auto_subtitle">ใช้พร็อกซีที่ระบบหรือแอป VPN แชร์ไว้ ถ้าไม่มีจะเชื่อมต่อโดยตรง</string>
+    <string name="settings_psn_proxy_mode_off">ปิด</string>
+    <string name="settings_psn_proxy_mode_off_subtitle">เชื่อมต่อ PlayStation Network โดยตรงเสมอ</string>
+    <string name="settings_psn_proxy_mode_manual">กำหนดเอง</string>
+    <string name="settings_psn_proxy_mode_manual_subtitle">ใช้พอร์ตภายในเครื่องของแอปพร็อกซี</string>
+
+    <string name="settings_psn_proxy_type">ประเภท</string>
+    <string name="settings_psn_proxy_host">โฮสต์</string>
+    <string name="settings_psn_proxy_port">พอร์ต</string>
+    <string name="settings_psn_proxy_host_error">กรอกโฮสต์</string>
+    <string name="settings_psn_proxy_port_error">ใช้พอร์ตตั้งแต่ 1 ถึง 65535</string>
+
+    <string name="settings_psn_proxy_detect">ค้นหาพร็อกซีในเครื่อง</string>
+    <string name="settings_psn_proxy_detecting">กำลังค้นหา…</string>
+    <string name="settings_psn_proxy_detect_found">พบ %1$s</string>
+    <string name="settings_psn_proxy_detect_none">ไม่พบแอปพร็อกซีบนพอร์ตที่ใช้กันทั่วไป ตรวจสอบว่าแอปเปิดทำงานอยู่ หรือกรอกพอร์ตเอง</string>
+
+    <string name="settings_psn_proxy_test">ทดสอบการเชื่อมต่อ</string>
+    <string name="settings_psn_proxy_testing">กำลังทดสอบ…</string>
+    <string name="settings_psn_proxy_test_ok">เชื่อมต่อได้ · %1$d ms</string>
+    <string name="settings_psn_proxy_test_slow">ช้า · %1$d ms</string>
+    <string name="settings_psn_proxy_test_fail">เชื่อมต่อ PlayStation Network ไม่ได้</string>
+
+    <string name="settings_psn_proxy_save">บันทึก</string>
+    <string name="settings_psn_proxy_cancel">ยกเลิก</string>
+</resources>

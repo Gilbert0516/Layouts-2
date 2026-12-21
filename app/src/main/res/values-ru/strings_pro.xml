@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Заголовок -->
+    <string name="pro_title">Открыть Pro</string>
+    <string name="pro_subtitle">Одна покупка — и всё открыто навсегда. Без подписки и без рекламы.</string>
+    <string name="pro_close">Закрыть</string>
+
+    <!-- Сравнение бесплатной версии и Pro -->
+    <string name="pro_column_free">Бесплатно</string>
+    <string name="pro_row_controller">Режим контроллера целиком</string>
+    <string name="pro_row_stream_local">Локальная трансляция 720p / 30 fps</string>
+    <string name="pro_row_doctor">Диагностика подключения</string>
+    <string name="pro_row_hosts">Несколько консолей и аккаунтов</string>
+    <string name="pro_row_resolution">1080p и 60 fps</string>
+    <string name="pro_row_bitrate">Ручной битрейт</string>
+    <string name="pro_row_hevc">HEVC и HDR</string>
+    <string name="pro_row_enhance">Резкость FSR и панель производительности</string>
+    <string name="pro_row_remote">Игра вне домашней сети</string>
+    <string name="pro_row_tv">Android TV</string>
+    <string name="pro_row_pip">Картинка в картинке</string>
+    <string name="pro_row_external_display">Игра на телевизоре, контроллер в телефоне</string>
+    <string name="pro_row_haptics">Виброотдача по USB и адаптивные курки</string>
+    <string name="pro_row_soon">Появится в одном из обновлений</string>
+    <string name="pro_section_roadmap">Появится в одном из обновлений (покупка сейчас не откроет это раньше)</string>
+
+    <!-- Карточка цены -->
+    <string name="pro_discount_label">Цена на старте</string>
+    <string name="pro_discount_countdown">Осталось %1$s</string>
+    <string name="pro_countdown_days">%1$d д %2$02d:%3$02d</string>
+    <string name="pro_price_original_label">Обычная цена</string>
+
+    <!-- Покупка -->
+    <string name="pro_buy_now">Открыть сейчас</string>
+    <string name="pro_one_time_note">Разовый платёж. Работает на всех устройствах с тем же аккаунтом Google.</string>
+    <string name="pro_restore">Восстановить покупку</string>
+    <string name="pro_privacy_policy">Конфиденциальность</string>
+    <string name="pro_pending_note">Платёж ещё обрабатывается в Google Play. Pro откроется сам, как только оплата пройдёт, так что покупать заново не нужно.</string>
+    <string name="pro_refund_note">Возврат: в течение 48 часов после покупки запросите его в Google Play. Позже напишите нам в течение 7 дней с момента покупки — вернём деньги без лишних вопросов.</string>
+
+    <!-- Состояние «открыто» -->
+    <string name="pro_unlocked_title">Pro открыт</string>
+    <string name="pro_unlocked_desc">Все возможности Pro доступны на этом устройстве.</string>
+
+    <!-- Уведомления -->
+    <string name="pro_purchase_success">Покупка завершена, Pro открыт.</string>
+    <string name="pro_purchase_failed">Не удалось оформить покупку, попробуйте позже.</string>
+    <string name="pro_purchase_canceled">Покупка отменена.</string>
+    <string name="pro_restore_success">Покупка восстановлена, Pro открыт.</string>
+    <string name="pro_restore_none">Для аккаунта Google, в который выполнен вход в Google Play, покупок не найдено.</string>
+    <string name="pro_price_not_ready">Идёт подключение к Google Play, попробуйте через минуту.</string>
+    <string name="pro_purchase_pending">Платёж обрабатывается. Pro откроется автоматически, как только Google Play его подтвердит.</string>
+    <string name="pro_restore_error">Не удалось связаться с Google Play. Проверьте подключение и вход в аккаунт в Google Play, затем попробуйте снова.</string>
+    <string name="pro_restore_pending">Покупка ещё ожидает оплаты в Google Play. Pro откроется, как только платёж пройдёт.</string>
+
+</resources>

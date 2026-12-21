@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tv_stream_pro_title">Odblokuj strumieniowanie na TV</string>
+    <string name="tv_stream_pro_body">Strumieniowanie na Android TV jest częścią Pro. Jeśli Pro zostało już kupione na telefonie na tym samym koncie Google, odblokuje się także tutaj.</string>
+    <string name="tv_stream_pro_action">Odblokuj Pro</string>
+    <string name="tv_stream_back">Wstecz</string>
+    <string name="tv_stream_gamepad_title">Podłącz kontroler, aby zacząć</string>
+    <string name="tv_stream_gamepad_body">Sparuj kontroler z tym telewizorem przez Bluetooth albo podłącz go kablem USB. Strumień uruchomi się sam, gdy tylko kontroler się połączy.</string>
+    <string name="tv_stream_gamepad_lost">Kontroler rozłączony. Podłącz go ponownie, aby grać dalej.</string>
+    <string name="tv_stream_back_again">Naciśnij Wstecz jeszcze raz, aby zakończyć sesję</string>
+    <string name="tv_stream_panel_hint">Naciśnij OK na pilocie albo przytrzymaj L1 + R1 + L3 + R3, aby otworzyć panel podręczny</string>
+    <string name="tv_stream_waking">Wybudzanie konsoli (próba %1$d)</string>
+    <string name="tv_stream_waking_body">Konsola jeszcze nie odpowiada. Wysłano sygnał wybudzający i będziemy próbować przez około 30 sekund.</string>
+    <string name="tv_stream_on">Wł.</string>
+    <string name="tv_stream_off">Wył.</string>
+</resources>

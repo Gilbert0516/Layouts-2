@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tv_pairing_step_progress">चरण %1$d / %2$d</string>
+    <string name="tv_pairing_method_account_id_title">Account ID डालें</string>
+    <string name="tv_pairing_method_account_id_desc">हर कंसोल के साथ काम करता है। इसे फ़ोन वाले ऐप से कॉपी करें।</string>
+    <string name="tv_pairing_account_id_where">फ़ोन पर Relaypad खोलें और सेटिंग्स → अकाउंट में जाकर अपना Account ID देखें, फिर उसे यहाँ टाइप करें।</string>
+    <string name="tv_pairing_account_id_placeholder">12 कैरेक्टर, आम तौर पर आख़िर में =</string>
+    <string name="tv_pairing_discover_empty_desc">इस TV को उसी नेटवर्क से जोड़ें जिस पर कंसोल है, और कंसोल को चालू या रेस्ट मोड में रहने दें। चाहें तो नीचे उसका पता भी टाइप कर सकते हैं।</string>
+    <string name="tv_pairing_discover_network_warning">यह TV किसी लोकल नेटवर्क पर नहीं है। लोकल प्ले के लिए TV और कंसोल का एक ही नेटवर्क पर होना ज़रूरी है।</string>
+    <string name="tv_pairing_code_input_hint">कोई फ़ील्ड चुनें, फिर कीपैड या रिमोट के नंबर बटन से अंक डालें।</string>
+    <string name="tv_pairing_pad_delete">मिटाएँ</string>
+    <string name="tv_pairing_pad_clear">साफ़ करें</string>
+    <string name="tv_pairing_saving">कंसोल सेव हो रहा है…</string>
+</resources>

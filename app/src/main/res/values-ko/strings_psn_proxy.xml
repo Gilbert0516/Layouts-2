@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 설정 → 네트워크 → PSN 연결 프록시. -->
+<resources>
+    <string name="settings_row_psn_proxy">PSN 연결 프록시</string>
+    <string name="settings_row_psn_proxy_subtitle">PlayStation Network 접속이 어려운 지역에서만 필요해요</string>
+    <string name="settings_psn_proxy_value_auto">자동</string>
+    <string name="settings_psn_proxy_value_off">꺼짐</string>
+
+    <string name="settings_psn_proxy_dialog_body">지금 있는 곳에서 PlayStation Network에 연결되지 않으면, PSN 트래픽만 휴대폰의 프록시 앱(예: Clash의 로컬 포트)으로 보낼 수 있어요. 게임 스트리밍 자체는 그대로 직접 연결돼요.</string>
+    <string name="settings_psn_proxy_vpn_tip">프록시 앱을 VPN 모드로 쓰고 있다면 Relaypad를 그 앱의 우회 목록에 추가하세요.</string>
+
+    <string name="settings_psn_proxy_mode_auto">자동(권장)</string>
+    <string name="settings_psn_proxy_mode_auto_subtitle">시스템이나 VPN 앱이 제공하는 프록시가 있으면 쓰고, 없으면 직접 연결해요</string>
+    <string name="settings_psn_proxy_mode_off">꺼짐</string>
+    <string name="settings_psn_proxy_mode_off_subtitle">PlayStation Network에 항상 직접 연결해요</string>
+    <string name="settings_psn_proxy_mode_manual">수동</string>
+    <string name="settings_psn_proxy_mode_manual_subtitle">프록시 앱의 로컬 포트를 사용해요</string>
+
+    <string name="settings_psn_proxy_type">유형</string>
+    <string name="settings_psn_proxy_host">호스트</string>
+    <string name="settings_psn_proxy_port">포트</string>
+    <string name="settings_psn_proxy_host_error">호스트를 입력하세요.</string>
+    <string name="settings_psn_proxy_port_error">포트는 1부터 65535 사이로 입력하세요.</string>
+
+    <string name="settings_psn_proxy_detect">로컬 프록시 찾기</string>
+    <string name="settings_psn_proxy_detecting">찾는 중…</string>
+    <string name="settings_psn_proxy_detect_found">찾았어요: %1$s</string>
+    <string name="settings_psn_proxy_detect_none">자주 쓰는 포트에서 프록시 앱을 찾지 못했어요. 앱이 실행 중인지 확인하거나 포트를 직접 입력하세요.</string>
+
+    <string name="settings_psn_proxy_test">연결 테스트</string>
+    <string name="settings_psn_proxy_testing">테스트 중…</string>
+    <string name="settings_psn_proxy_test_ok">연결됨 · %1$d ms</string>
+    <string name="settings_psn_proxy_test_slow">느림 · %1$d ms</string>
+    <string name="settings_psn_proxy_test_fail">PlayStation Network에 연결할 수 없어요</string>
+
+    <string name="settings_psn_proxy_save">저장</string>
+    <string name="settings_psn_proxy_cancel">취소</string>
+</resources>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  導流問卷（21 §2、05 §9）：首次進入首頁的全屏三選一，把沒有主機的人帶去同開發者的
+  Gamepad Pro 或 JoyLink；首頁空狀態的「我沒有主機」面板（27 B1）也用這批。key 前綴 promo_。
+  獨立成檔：這批文案的生命週期跟導流活動綁在一起，哪天不推了整檔刪掉即可。
+  不翻譯詞表（04 §5.1）：Relaypad、Gamepad Pro、JoyLink、PS5、PS4、PC、Mac、Android TV、Bluetooth。
+  兩個產品名走 translatable="false" 的 key，按鈕文案用 %1$s 帶入（取得 <產品名>，不寫「立即下載」）。
+-->
+<resources>
+
+    <!-- 頁首 -->
+    <string name="promo_welcome_title">Before you start</string>
+    <string name="promo_welcome_subtitle">One quick question</string>
+    <string name="promo_welcome_body">Relaypad connects to a PS5 or PS4 that you own. What do you have on hand?</string>
+    <string name="promo_welcome_section">Pick one</string>
+
+    <!-- 選項一：有主機，留在本 app -->
+    <string name="promo_option_console_title">A PS5 or PS4 console</string>
+    <string name="promo_option_console_body">Your console is at home and you can turn it on. Stream it to this phone, or use the phone as its controller.</string>
+    <string name="promo_option_console_action">Continue</string>
+
+    <!-- 選項二：只有手把，去 Gamepad Pro -->
+    <string name="promo_option_gamepad_title">A controller, no console</string>
+    <string name="promo_option_gamepad_body">Gamepad Pro maps the controller you already own to touch, so you can play any Android game with real buttons, sticks and triggers. No root.</string>
+
+    <!-- 選項三：都沒有，去 JoyLink -->
+    <string name="promo_option_joylink_title">Neither</string>
+    <string name="promo_option_joylink_body">JoyLink turns this phone into a Bluetooth controller, touchpad and TV remote for PC, Mac and Android TV. No extra hardware needed.</string>
+
+    <!-- 導流按鈕：未安裝／已安裝；%1$s 是產品名 -->
+    <string name="promo_action_get">Get %1$s</string>
+    <string name="promo_action_open">Open %1$s</string>
+    <!-- 兩張導流卡下方的小字；讓卡片從廣告變成推薦 -->
+    <string name="promo_from_developer">From the same developer as Relaypad.</string>
+    <!-- 頁底文字按鈕；等同作答「略過」，之後不再問 -->
+    <string name="promo_skip">Skip for now</string>
+
+    <!-- 首頁空狀態（27 B1）：主按鈕下面的文字按鈕，點了開底部面板放兩張導流卡；卡片標題直接用產品名 -->
+    <string name="promo_no_console_action">I don\'t have a console</string>
+    <string name="promo_no_console_title">No console? These don\'t need one</string>
+    <!-- 只寫需求、不寫「這兩個」：只裝了其中一個時面板只放一張卡；「同一位開發者」由卡片下方的 promo_from_developer 講 -->
+    <string name="promo_no_console_body">Relaypad only works with a PS5 or PS4.</string>
+
+    <!-- 產品名不翻譯 -->
+    <string name="promo_name_gamepad" translatable="false">Gamepad Pro</string>
+    <string name="promo_name_joylink" translatable="false">JoyLink</string>
+</resources>

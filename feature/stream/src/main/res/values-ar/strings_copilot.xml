@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AI 副駕駛：串流頁入口、提問列、字幕條、錯誤文案（docs/23/06 §3.2、§3.3、§3.9）。 -->
+<resources>
+    <!-- HUD 入口（無障礙描述） -->
+    <string name="copilot_hud_voice">اسأل AI بالصوت</string>
+
+    <!-- 提問列 -->
+    <string name="copilot_prompt_listening">أستمع…</string>
+    <string name="copilot_prompt_mic">اضغط مع الاستمرار وتحدّث</string>
+    <string name="copilot_prompt_no_speech">لم أفهم ذلك. اضغط مع الاستمرار وتحدّث مجددًا</string>
+    <string name="copilot_prompt_mic_denied">لا يوجد إذن للميكروفون. اكتب في لوحة دليل اللعبة بدلًا من ذلك</string>
+    <string name="copilot_close">إغلاق</string>
+
+    <!-- 字幕條 -->
+    <string name="copilot_bar_thinking">أفكّر…</string>
+    <string name="copilot_bar_guess">تخمين</string>
+    <string name="copilot_bar_expand">عرض الإجابة كاملة</string>
+    <string name="copilot_bar_collapse">طيّ</string>
+    <string name="copilot_open_settings">الانتقال إلى الإعدادات</string>
+
+    <!-- 快捷面板 -->
+    <string name="copilot_panel_title">مساعد AI</string>
+    <string name="copilot_panel_enabled">اسأل عن الشاشة</string>
+    <string name="copilot_panel_enabled_subtitle">لا تُرسل الصورة إلى مزوّدك إلا عندما تسأل</string>
+    <string name="copilot_panel_describe">صف الشاشة</string>
+
+    <!-- 錯誤：每一種 CopilotError 一條 -->
+    <string name="copilot_bar_error_no_key">أضف مفتاح API من الإعدادات أولًا</string>
+    <string name="copilot_bar_error_unauthorized">لم يُقبل هذا المفتاح. تحقّق منه في الإعدادات</string>
+    <string name="copilot_bar_error_rate_limited">أسئلة كثيرة في وقت واحد. انتظر قليلًا وحاول مجددًا</string>
+    <string name="copilot_bar_error_timeout">لم يستجب المزوّد</string>
+    <string name="copilot_bar_error_network">تعذّر الوصول إلى المزوّد. تحقق من اتصالك</string>
+    <string name="copilot_bar_error_refused">لن أجيب عن ذلك</string>
+    <string name="copilot_bar_error_server">يواجه المزوّد مشكلة. حاول مرة أخرى لاحقًا</string>
+    <string name="copilot_bar_error_malformed">وصل الرد مشوّشًا. جرّب السؤال مرة أخرى</string>
+    <string name="copilot_bar_error_unknown">حدث خطأ ما. حاول مرة أخرى</string>
+    <string name="copilot_bar_error_search_disabled">أوقفت المؤسسة التي يتبع لها هذا المفتاح البحث على الويب.</string>
+
+    <!-- 攻略面板（docs/23/08 §2.2、§2.3） -->
+    <string name="copilot_hud_guide">دليل اللعبة</string>
+    <string name="copilot_panel_guide">لوحة دليل اللعبة</string>
+    <string name="copilot_guide_title">الدليل</string>
+    <string name="copilot_guide_tab_current">الحالي</string>
+    <string name="copilot_guide_tab_recent">الأخيرة</string>
+    <string name="copilot_guide_game_hint">اسم اللعبة (يزيد الدقة)</string>
+    <string name="copilot_guide_topic_hint">بماذا تحتاج إلى مساعدة؟</string>
+    <string name="copilot_guide_search">بحث</string>
+    <string name="copilot_guide_cancel">إلغاء</string>
+    <string name="copilot_guide_quick_boss">قتال الزعيم</string>
+    <string name="copilot_guide_quick_stuck">عالق في القصة</string>
+    <string name="copilot_guide_quick_collect">المقتنيات</string>
+    <string name="copilot_guide_quick_build">التجهيز والمهارات</string>
+    <string name="copilot_guide_quick_start">للمبتدئين</string>
+    <string name="copilot_guide_suggest_loading">جارٍ التعرّف على اللعبة من الشاشة…</string>
+    <string name="copilot_guide_suggest_refresh">إعادة التعرّف</string>
+    <string name="copilot_guide_searching">جارٍ البحث…</string>
+    <string name="copilot_guide_searching_query">جارٍ البحث: %1$s</string>
+    <plurals name="copilot_guide_searched_count">
+        <item quantity="zero">%1$d عملية بحث</item>
+        <item quantity="one">%1$d عملية بحث</item>
+        <item quantity="two">%1$d عمليتا بحث</item>
+        <item quantity="few">%1$d عمليات بحث</item>
+        <item quantity="many">%1$d عملية بحث</item>
+        <item quantity="other">%1$d عملية بحث</item>
+    </plurals>
+    <string name="copilot_guide_elapsed">%1$d ث</string>
+    <string name="copilot_guide_plain_notice">بلا بحث على الويب: مكتوب من معرفة النموذج نفسه وقد يكون قديمًا.</string>
+    <string name="copilot_guide_search_incomplete">لم تكتمل بعض عمليات البحث.</string>
+    <string name="copilot_guide_sources">المصادر</string>
+    <string name="copilot_guide_version">v%1$d</string>
+    <string name="copilot_guide_copy">نسخ</string>
+    <string name="copilot_guide_copied">تم النسخ</string>
+    <string name="copilot_guide_followup_hint">اطرح سؤالًا متابعًا أو اطلب إعادة الكتابة…</string>
+    <string name="copilot_guide_attach_frame">إرفاق الشاشة الحالية</string>
+    <string name="copilot_guide_send">إرسال</string>
+    <string name="copilot_guide_recent_empty">تُحفظ هنا الأدلة التي تبحث عنها.</string>
+    <string name="copilot_guide_delete">حذف</string>
+    <string name="copilot_guide_disclaimer">إذا اختلف عمّا تعرضه اللعبة من تعليمات، فاتبع ما في اللعبة.</string>
+    <string name="copilot_guide_unknown_game">لعبة غير معروفة</string>
+    <string name="copilot_guide_section_summary">الملخّص</string>
+    <string name="copilot_guide_section_prep">التحضير</string>
+    <string name="copilot_guide_section_steps">الخطوات</string>
+    <string name="copilot_guide_section_pitfalls">أخطاء شائعة</string>
+    <string name="copilot_guide_step_done">تم</string>
+    <string name="copilot_guide_step_todo">لم يُنجز بعد</string>
+</resources>

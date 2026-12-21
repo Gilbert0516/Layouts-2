@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Пять шагов мастера первой настройки. Общие строки в strings.xml. -->
+
+    <!-- Общие действия -->
+    <string name="hosts_wizard_next">Далее</string>
+    <string name="hosts_wizard_back">Назад</string>
+    <string name="hosts_wizard_skip">Пропустить</string>
+
+    <!-- Приветствие -->
+    <string name="hosts_wizard_welcome_title">Настройте свою консоль</string>
+    <string name="hosts_wizard_welcome_steps_title">Три шага до игры</string>
+    <string name="hosts_wizard_welcome_steps_desc">Войдите в аккаунт, выберите консоль и привяжите этот телефон. Это нужно сделать только один раз.</string>
+    <string name="hosts_wizard_welcome_need_title">Нужна своя PS5 или PS4</string>
+    <string name="hosts_wizard_welcome_need_desc">Relaypad подключается к консоли у вас дома. Игры в него не входят.</string>
+    <string name="hosts_wizard_welcome_ads_title">Без рекламы и без подписки</string>
+    <string name="hosts_wizard_welcome_ads_desc">Во время игры не всплывает реклама, и нет ежемесячной платы.</string>
+    <string name="hosts_wizard_welcome_action">Начать</string>
+    <string name="hosts_wizard_welcome_prepare_title">Сначала включите Remote Play</string>
+    <string name="hosts_wizard_welcome_prepare_desc">На консоли включите: «Настройки → Система → Remote Play → Включить Remote Play». Потом просто оставьте консоль включённой или в режиме ожидания.</string>
+
+    <!-- Шаг 1: тип консоли -->
+    <string name="hosts_wizard_console_title">Какая у вас консоль?</string>
+    <string name="hosts_wizard_console_gen5_title">5-е поколение</string>
+    <string name="hosts_wizard_console_gen5_desc">Текущее поколение, включая цифровую и тонкую модели.</string>
+    <string name="hosts_wizard_console_gen4_title">4-е поколение</string>
+    <string name="hosts_wizard_console_gen4_desc">Прошлое поколение, включая тонкую и продвинутую модели.</string>
+    <string name="hosts_wizard_console_firmware_label">Версия системного ПО</string>
+    <string name="hosts_wizard_console_firmware_hint">Посмотрите её на консоли: «Настройки → Система → Системное ПО».</string>
+    <string name="hosts_wizard_console_firmware_modern_title">8.0 или новее</string>
+    <string name="hosts_wizard_console_firmware_modern_desc">Чтобы получить Account ID, нужен вход.</string>
+    <string name="hosts_wizard_console_firmware_legacy_title">7.x</string>
+    <string name="hosts_wizard_console_firmware_legacy_desc">Сопряжение по вашему аккаунту и коду на консоли.</string>
+    <string name="hosts_wizard_console_firmware_ancient_title">Старее 7.0</string>
+    <string name="hosts_wizard_console_firmware_ancient_desc">Сопряжение по вашему аккаунту и коду на консоли.</string>
+
+    <!-- Шаг 2: Account ID -->
+    <string name="hosts_wizard_account_title">Получите свой Account ID</string>
+    <string name="hosts_wizard_account_selected">Используется %1$s</string>
+    <string name="hosts_wizard_account_online_id_blocked">Вашей консоли нужен Account ID, полученный через вход, поэтому вариант с Online ID отключён.</string>
+
+    <!-- Шаг 3: поиск консоли -->
+    <string name="hosts_wizard_discover_title">Найдите консоль</string>
+    <string name="hosts_wizard_discover_scanning">Идёт поиск в этой сети…</string>
+    <string name="hosts_wizard_discover_found_label">Консоли в этой сети</string>
+    <string name="hosts_wizard_discover_empty_title">Консоль не найдена</string>
+    <string name="hosts_wizard_discover_empty_desc">Подключите телефон к тому же Wi‑Fi, что и консоль, и оставьте консоль включённой или в режиме ожидания. Можно также ввести её адрес ниже.</string>
+    <string name="hosts_wizard_discover_vpn_warning">Включён VPN, поэтому поиск по сети не найдёт консоль. Дома отключите VPN и повторите поиск. Если это домашний VPN, выберите консоль из своего аккаунта или введите её IP-адрес.</string>
+    <string name="hosts_wizard_discover_vpn_action">Открыть настройки VPN</string>
+    <string name="hosts_wizard_discover_network_warning">Телефон не в сети Wi-Fi. Для игры по локальной сети телефон и консоль должны быть в одной сети.</string>
+    <string name="hosts_wizard_discover_network_action">Открыть настройки Wi-Fi</string>
+    <string name="hosts_wizard_discover_manual_label">Ввести адрес</string>
+    <string name="hosts_wizard_discover_manual_field">IP консоли</string>
+    <string name="hosts_wizard_discover_manual_hint">192.168.1.24</string>
+    <string name="hosts_wizard_discover_manual_error">Введите адрес вида 192.168.1.24.</string>
+    <string name="hosts_wizard_discover_manual_action">Использовать этот адрес</string>
+    <string name="hosts_wizard_discover_wake">Разбудить консоль</string>
+    <string name="hosts_wizard_discover_waking">Пробуждение…</string>
+    <string name="hosts_wizard_host_ready">Готова</string>
+    <string name="hosts_wizard_host_standby">Режим ожидания</string>
+    <string name="hosts_wizard_host_unknown">Не отвечает</string>
+    <string name="hosts_wizard_consoles_title">Выберите консоль</string>
+    <string name="hosts_wizard_consoles_found_label">Ваши консоли</string>
+    <string name="hosts_wizard_consoles_empty_desc">Пока ничего не найдено. Подключите телефон к тому же Wi‑Fi, что и консоль, и оставьте её включённой или в режиме ожидания — либо войдите в аккаунт, чтобы увидеть привязанные к нему консоли.</string>
+    <string name="hosts_wizard_consoles_presence_both">Сеть + аккаунт</string>
+    <string name="hosts_wizard_consoles_presence_lan">В этой сети</string>
+    <string name="hosts_wizard_consoles_presence_psn">Только аккаунт</string>
+    <string name="hosts_wizard_consoles_paired">Уже настроена</string>
+    <string name="hosts_wizard_consoles_remote_off">На этой консоли выключен Remote Play</string>
+    <string name="hosts_wizard_consoles_same_name">То же имя, что у другой консоли, поэтому сопоставить автоматически не удалось</string>
+    <string name="hosts_wizard_consoles_needs_account">Войдите в аккаунт или подключитесь к той же сети, что и эта консоль.</string>
+    <string name="hosts_wizard_consoles_rescan">Искать снова</string>
+    <string name="hosts_wizard_consoles_manual">Ввести IP-адрес</string>
+    <string name="hosts_wizard_consoles_manual_generation_hint">По введённому адресу не понять, что это за консоль, поэтому выберите модель сами.</string>
+    <string name="hosts_wizard_consoles_manual_needs_generation">Выберите модель консоли, прежде чем использовать этот адрес.</string>
+    <string name="hosts_wizard_consoles_psn_loading">Загрузка консолей вашего аккаунта…</string>
+    <string name="hosts_wizard_consoles_psn_relogin">Срок входа в PlayStation Network истёк, поэтому консоли вашего аккаунта не показаны. Войдите снова, чтобы вернуть их.</string>
+    <string name="hosts_wizard_consoles_psn_unreachable">Не удалось связаться с PlayStation Network, поэтому показаны только консоли из этой сети.</string>
+
+    <!-- Шаг 4: сопряжение по PIN -->
+    <string name="hosts_wizard_pair_title">Сопряжение с консолью</string>
+    <string name="hosts_wizard_pair_intro">На консоли откройте:</string>
+    <string name="hosts_wizard_pair_path_gen5">Настройки → Система → Remote Play → Связать устройство</string>
+    <string name="hosts_wizard_pair_path_gen4">Настройки → Настройки соединения Remote Play → Добавить устройство</string>
+    <string name="hosts_wizard_pair_code_label">Код сопряжения</string>
+    <string name="hosts_wizard_pair_code_hint">8 цифр</string>
+    <string name="hosts_wizard_pair_paste">Вставить</string>
+    <string name="hosts_wizard_pair_console_pin_label">Код-пароль консоли (необязательно)</string>
+    <string name="hosts_wizard_pair_console_pin_hint">4 цифры</string>
+    <string name="hosts_wizard_pair_console_pin_desc">Нужен, только если консоль запрашивает код-пароль при добавлении нового устройства.</string>
+    <string name="hosts_wizard_pair_diagram_console">На экране консоли</string>
+    <string name="hosts_wizard_pair_hint">Консоль показывает 8-значный код. Введите его ниже в течение 5 минут.</string>
+    <string name="hosts_wizard_remote_play_hint">На консоли включите: «Настройки → Система → Remote Play → Включить Remote Play». Без этого до консоли вообще не достучаться.</string>
+    <string name="hosts_wizard_pair_countdown_label">Код истекает через</string>
+    <string name="hosts_wizard_pair_expired">Код истёк. Получите новый на консоли.</string>
+    <string name="hosts_wizard_pair_retry">Попробовать снова</string>
+    <string name="hosts_wizard_pair_cancel">Отменить сопряжение</string>
+    <string name="hosts_wizard_pair_action">Сопрячь</string>
+    <string name="hosts_wizard_pair_running">Сопряжение…</string>
+    <string name="hosts_wizard_register_title">Настроить эту консоль</string>
+    <string name="hosts_wizard_register_method_intro">Выберите, как добавить этот телефон на консоль. В любом случае дальше всё работает одинаково.</string>
+    <string name="hosts_wizard_register_method_pin_title">Сопряжение по коду</string>
+    <string name="hosts_wizard_register_method_pin_desc">Быстрее всего, если консоль уже включена: сопряжение занимает несколько секунд. Подойдите к консоли, откройте экран связывания устройства и введите показанный 8-значный код. Телефон и консоль должны быть в одной сети.</string>
+    <string name="hosts_wizard_register_method_pin_unavailable">Работает, только если телефон в той же сети, что и консоль. Эта консоль найдена только через ваш аккаунт.</string>
+    <string name="hosts_wizard_register_method_psn_title">Настройка без кода</string>
+    <string name="hosts_wizard_register_method_psn_desc">Подходить к консоли не нужно, режим ожидания тоже подойдёт, но это занимает около 30 секунд. На консоли должен быть включён Remote Play, а сама она — подключена к интернету.</string>
+    <string name="hosts_wizard_register_change_method">Выбрать другой способ</string>
+    <string name="hosts_wizard_register_limits">Консоль должна быть включена или в режиме ожидания, с включённым Remote Play, с последней версией системного ПО и с доступом в интернет.</string>
+    <string name="hosts_wizard_register_step_token">Обновляем аккаунт</string>
+    <string name="hosts_wizard_register_step_session">Открываем сессию</string>
+    <string name="hosts_wizard_register_step_addresses">Обмениваемся адресами</string>
+    <string name="hosts_wizard_register_step_register">Регистрируемся на консоли</string>
+    <string name="hosts_wizard_register_cancel">Отменить настройку</string>
+    <string name="hosts_wizard_register_cancelled">Настройка без кода отменена. Вы по-прежнему можете выполнить сопряжение по коду с консоли.</string>
+    <string name="hosts_wizard_register_retry_psn">Снова попробовать без кода</string>
+    <string name="hosts_wizard_register_failed_disabled">Настройка без кода сейчас отключена. Выполните сопряжение по коду с консоли.</string>
+    <string name="hosts_wizard_register_failed_account">Для настройки без кода нужен аккаунт PlayStation Network с выполненным входом. Выполните сопряжение по коду с консоли.</string>
+    <string name="hosts_wizard_register_failed_relogin">Срок входа в PlayStation Network истёк. Войдите снова или выполните сопряжение по коду с консоли.</string>
+    <string name="hosts_wizard_register_failed_psn">Не удалось связаться с PlayStation Network. Проверьте подключение или выполните сопряжение по коду с консоли.</string>
+    <string name="hosts_wizard_register_failed_offline">Консоль не ответила. Включите её или оставьте в режиме ожидания и попробуйте снова — либо выполните сопряжение по коду.</string>
+    <string name="hosts_wizard_register_failed_punch">Не удалось установить прямое соединение с консолью. Некоторые сети его блокируют, в том числе мобильные операторы, у которых один адрес делится между многими абонентами. Выполните сопряжение по коду с консоли.</string>
+    <string name="hosts_wizard_register_failed_rejected">Консоль отклонила запрос. Выполните сопряжение по коду с консоли.</string>
+    <string name="hosts_wizard_register_failed_not_primary">Эта консоль не является основной для вашего аккаунта, поэтому её нельзя настроить без кода. Выполните сопряжение по коду с консоли.</string>
+    <string name="hosts_wizard_register_failed_timeout">Настройка без кода заняла слишком много времени. Выполните сопряжение по коду с консоли.</string>
+    <string name="hosts_wizard_register_needs_address">Эта консоль найдена только через аккаунт, поэтому адреса для сопряжения по коду нет. Подключите телефон к той же сети, что и консоль, и выполните поиск снова.</string>
+    <string name="hosts_wizard_register_failed_unknown">Настроить без кода не получилось. Выполните сопряжение по коду с консоли.</string>
+    <string name="hosts_wizard_register_pin_manual">Настройка без кода работает только для консоли, выбранной из списка. Если адрес введён вручную, выполните сопряжение по коду с консоли.</string>
+    <string name="hosts_wizard_register_pin_not_signed_in">Этот аккаунт добавлен без входа, поэтому настройка без кода недоступна. Выполните сопряжение по коду с консоли или войдите в аккаунт, чтобы в следующий раз обойтись без кода.</string>
+    <string name="hosts_wizard_register_pin_gen4">Консоли 4-го поколения можно настроить только по коду с консоли.</string>
+    <string name="hosts_wizard_register_pin_ambiguous">В вашем аккаунте несколько консолей с этим именем, поэтому эту не удалось сопоставить. Вернитесь и выберите консоль с пометкой «Настройка без кода» или выполните сопряжение по коду с консоли.</string>
+    <string name="hosts_wizard_register_pin_not_on_account">Эта консоль не найдена в вашем аккаунте PlayStation Network, поэтому её нельзя настроить без кода. Проверьте, что на консоли выполнен вход в тот же аккаунт, или выполните сопряжение по коду с консоли.</string>
+    <string name="hosts_wizard_register_pin_remote_off">На этой консоли выключен Remote Play, поэтому её нельзя настроить без кода. Включите его в разделе «Настройки → Система → Remote Play» или выполните сопряжение по коду с консоли.</string>
+
+    <!-- Шаг 5: быстрая проверка -->
+    <string name="hosts_wizard_check_title">Быстрая проверка</string>
+    <string name="hosts_wizard_check_all_good">Всё в порядке</string>
+    <string name="hosts_wizard_check_issue_one">1 замечание</string>
+    <string name="hosts_wizard_check_issues">Замечаний: %1$d</string>
+    <string name="hosts_wizard_check_network_title">Локальная сеть</string>
+    <string name="hosts_wizard_check_network_pass">Телефон подключён к Wi‑Fi или проводной сети.</string>
+    <string name="hosts_wizard_check_network_fail">Телефон не подключён к локальной сети.</string>
+    <string name="hosts_wizard_check_network_fix">Подключите телефон к тому же Wi‑Fi, что и консоль. С мобильного интернета до домашней консоли не достучаться.</string>
+    <string name="hosts_wizard_check_vpn_title">VPN и фильтры</string>
+    <string name="hosts_wizard_check_vpn_pass">Локальный трафик никто не перехватывает.</string>
+    <string name="hosts_wizard_check_vpn_fail">Включён VPN или фильтрующее приложение, и консоль не ответила.</string>
+    <string name="hosts_wizard_check_vpn_fix">Дома отключите VPN, частный DNS или блокировщики рекламы и откройте эту проверку снова. Если это домашний VPN, убедитесь, что он пропускает трафик в домашнюю сеть.</string>
+    <string name="hosts_wizard_check_vpn_tunnel">VPN включён, но консоль всё равно отвечает через него.</string>
+    <string name="hosts_wizard_check_console_title">Консоль</string>
+    <string name="hosts_wizard_check_console_pass">Консоль ответила в этой сети.</string>
+    <string name="hosts_wizard_check_console_standby">Консоль в режиме ожидания.</string>
+    <string name="hosts_wizard_check_console_standby_fix">Нажмите «Разбудить консоль» или кнопку питания на консоли.</string>
+    <string name="hosts_wizard_check_console_pending">В этой сети пока не обнаружена.</string>
+    <string name="hosts_wizard_check_console_pending_fix">Включите консоль и держите её в одной сети с телефоном.</string>
+    <string name="hosts_wizard_check_pairing_title">Сопряжение</string>
+    <string name="hosts_wizard_check_pairing_pass">Этот телефон сопряжён с консолью.</string>
+    <string name="hosts_wizard_check_pairing_fail">Этот телефон ещё не сопряжён.</string>
+    <string name="hosts_wizard_check_pairing_fix">Вернитесь к шагу сопряжения и введите новый код с консоли.</string>
+    <string name="hosts_wizard_check_via_psn">Настроена без кода сопряжения.</string>
+    <string name="hosts_wizard_check_via_pin">Настроена по коду сопряжения с консоли.</string>
+    <string name="hosts_wizard_check_controller">Играть с геймпадом</string>
+    <string name="hosts_wizard_check_stream">Начать трансляцию</string>
+    <string name="hosts_wizard_check_home">Главная</string>
+</resources>

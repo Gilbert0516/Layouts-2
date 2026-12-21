@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Каркас страницы -->
+    <string name="doctor_title">Диагностика подключения</string>
+    <string name="doctor_back">Назад</string>
+    <string name="doctor_status_checking">Проверка…</string>
+    <string name="doctor_status_all_good">Всё в порядке</string>
+    <string name="doctor_status_issue_one">1 замечание</string>
+    <string name="doctor_status_issues">Замечаний: %1$d</string>
+    <string name="doctor_how_to_fix">Как исправить</string>
+    <string name="doctor_copy_report">Копировать отчёт</string>
+    <string name="doctor_share">Поделиться</string>
+    <string name="doctor_run_again">Проверить снова</string>
+    <string name="doctor_copied">Отчёт скопирован</string>
+    <string name="doctor_dismiss">Закрыть</string>
+    <string name="doctor_share_unavailable">На этом устройстве нет приложения для отправки текста</string>
+    <string name="doctor_hint_no_console">Настройте консоль, и проверки, которым она нужна, тоже будут выполняться.</string>
+
+    <!-- Текст отчёта (для копирования и отправки) -->
+    <string name="doctor_report_console">Консоль</string>
+    <string name="doctor_report_generated">Создан</string>
+    <string name="doctor_report_fix">Решение</string>
+
+    <!-- Общее -->
+    <string name="doctor_detail_pending">Проверка…</string>
+    <string name="doctor_value_ms">%1$s мс</string>
+    <string name="doctor_value_mb">%1$d МБ</string>
+    <string name="doctor_band_unknown">неизвестный диапазон</string>
+
+    <!-- 01 Тип сети телефона и диапазон -->
+    <string name="doctor_check_network_title">Сеть телефона</string>
+    <string name="doctor_check_network_wifi">Wi-Fi, %1$s</string>
+    <string name="doctor_check_network_ethernet">Проводная сеть</string>
+    <string name="doctor_check_network_cellular">Мобильный интернет</string>
+    <string name="doctor_check_network_other">Подключено, но это не Wi-Fi и не проводная сеть</string>
+    <string name="doctor_check_network_none">Нет подключения ни к одной сети</string>
+    <string name="doctor_check_network_fix_band">Диапазон 2,4 ГГц перегружен, из-за него теряются кадры. Подключитесь к сети 5 ГГц или 6 ГГц того же роутера.</string>
+    <string name="doctor_check_network_fix_cellular">Для локальной игры телефон и консоль должны быть в одной сети. Отключите мобильный интернет и подключитесь к домашнему Wi-Fi.</string>
+    <string name="doctor_check_network_fix_none">Сначала подключите телефон к домашнему Wi-Fi, затем повторите проверку.</string>
+    <string name="doctor_check_network_fix_other">Подключитесь к домашнему Wi-Fi, чтобы телефон и консоль видели друг друга.</string>
+
+    <!-- 02 Одна подсеть с консолью -->
+    <string name="doctor_check_subnet_title">Одна сеть с консолью</string>
+    <string name="doctor_check_subnet_pass">Телефон %1$s и консоль %2$s в одной подсети</string>
+    <string name="doctor_check_subnet_fail">Телефон %1$s и консоль %2$s в разных подсетях</string>
+    <string name="doctor_check_subnet_no_local">У телефона нет адреса IPv4 в текущей сети</string>
+    <string name="doctor_check_subnet_skipped">Нет адреса консоли для сравнения</string>
+    <string name="doctor_check_subnet_fix">Устройства стоят за разными роутерами, либо одно из них в гостевой сети. Подключите оба к одному роутеру и отключите гостевой режим и изоляцию клиентов.</string>
+
+    <!-- 03 Состояние консоли -->
+    <string name="doctor_check_console_title">Состояние консоли</string>
+    <string name="doctor_check_console_ready">Готова к подключению</string>
+    <string name="doctor_check_console_standby">Режим ожидания</string>
+    <string name="doctor_check_console_missing">Не отвечает в этой сети</string>
+    <string name="doctor_check_console_skipped">Консоль ещё не настроена</string>
+    <string name="doctor_check_console_fix_standby">Разбудите консоль кнопкой «Разбудить» в разделе «Настройки → Консоли» или просто нажмите «Начать трансляцию» — консоль сначала проснётся. Также убедитесь, что на ней разрешено включение по сети.</string>
+    <string name="doctor_check_console_fix_missing">Включите консоль, проверьте, что на ней включён Remote Play, и убедитесь, что она в одной сети с этим телефоном.</string>
+    <string name="doctor_check_remote_play_title">Remote Play на консоли</string>
+    <string name="doctor_check_remote_play_on">Включён (по данным вашего аккаунта)</string>
+    <string name="doctor_check_remote_play_off">Выключен (по данным вашего аккаунта)</string>
+    <string name="doctor_check_remote_play_refused">Консоль отклонила последнее подключение, потому что Remote Play был выключен</string>
+    <string name="doctor_check_remote_play_unknown">Сейчас это нельзя проверить с этого телефона</string>
+    <string name="doctor_check_remote_play_fix">На консоли откройте Настройки → Система → Удалённое подключение, включите «Включить удалённое подключение» и подключитесь снова.</string>
+
+    <!-- 04 Проводное или беспроводное подключение консоли -->
+
+    <!-- 05 Время отклика и джиттер до консоли -->
+    <string name="doctor_check_rtt_title">Время отклика и джиттер</string>
+    <string name="doctor_check_rtt_detail">В среднем %1$s мс, джиттер %2$s мс, потеряно %3$d из %4$d</string>
+    <string name="doctor_check_rtt_lost">Консоль не отвечает на TCP 9295</string>
+    <string name="doctor_check_rtt_skipped">Нет адреса консоли для проверки</string>
+    <string name="doctor_check_rtt_fix_slow">Больше 30 мс в домашней сети почти всегда означает слабый Wi-Fi. Подойдите ближе к роутеру, перейдите на 5 ГГц или подключите консоль кабелем.</string>
+    <string name="doctor_check_rtt_fix_lost">Разбудите консоль, а затем проверьте, не блокирует ли роутер обмен между устройствами.</string>
+
+    <!-- 06 Оценка скорости канала -->
+    <string name="doctor_check_bandwidth_title">Оценка скорости канала</string>
+    <string name="doctor_check_bandwidth_detail">Приём %1$s Мбит/с, передача %2$s Мбит/с (оценка от системы)</string>
+    <string name="doctor_check_bandwidth_skipped">Система не сообщает скорость канала в этой сети</string>
+    <string name="doctor_check_bandwidth_fix">Ниже 15 Мбит/с картинка будет дёргаться. Снизьте качество трансляции или подойдите ближе к роутеру.</string>
+
+    <!-- 07 VPN и фильтрующие приложения -->
+    <string name="doctor_check_vpn_title">VPN и фильтрующие приложения</string>
+    <string name="doctor_check_vpn_pass">В активной сети нет VPN</string>
+    <string name="doctor_check_vpn_fail">Активную сеть удерживает VPN или фильтрующее приложение</string>
+    <string name="doctor_check_vpn_tunnel">VPN включён, но консоль отвечает через него. Это поддерживаемый способ игры вне домашней сети.</string>
+    <string name="doctor_check_vpn_fix">VPN, частный DNS и блокировщики рекламы могут перенаправлять локальный трафик и прятать консоль. Дома отключайте их на время игры. Если это домашний VPN, убедитесь, что он пропускает трафик в домашнюю сеть.</string>
+
+    <!-- 08 Помехи от Bluetooth -->
+    <string name="doctor_check_bluetooth_title">Помехи от Bluetooth</string>
+    <string name="doctor_check_bluetooth_off">Bluetooth выключен</string>
+    <string name="doctor_check_bluetooth_pad">Bluetooth включён, контроллер подключён</string>
+    <string name="doctor_check_bluetooth_idle">Bluetooth и Wi-Fi работают одновременно в диапазоне 2,4 ГГц. Они делят этот диапазон, из-за чего возможны подёргивания.</string>
+    <string name="doctor_check_bluetooth_5ghz">Bluetooth включён, но Wi-Fi работает не в диапазоне 2,4 ГГц, так что всё в порядке.</string>
+    <string name="doctor_check_bluetooth_fix">Если трансляция дёргается, переключите Wi-Fi на 5 ГГц. Используйте кабель USB для контроллера, только если хотите полностью отказаться от Bluetooth.</string>
+    <!-- Кнопка обратной связи -->
+    <string name="doctor_send_report">Написать нам</string>
+    <string name="doctor_feedback_subject">Отчёт о подключении Relaypad</string>
+
+    <string name="doctor_port_title">Порты роутера</string>
+    <string name="doctor_port_back">Назад</string>
+    <string name="doctor_port_open">Открыть настройки портов роутера</string>
+    <string name="doctor_port_console_section">Консоль</string>
+    <string name="doctor_port_no_console">Консоль ещё не сопряжена</string>
+    <string name="doctor_port_generation_5">5-е поколение</string>
+    <string name="doctor_port_generation_4">4-е поколение</string>
+    <string name="doctor_port_address_label">Адрес консоли в домашней сети</string>
+    <string name="doctor_port_address_hint">192.168.1.20</string>
+    <string name="doctor_port_address_invalid">Это пока не похоже на локальный адрес.</string>
+    <string name="doctor_port_upnp_section">Автоматически (UPnP)</string>
+    <string name="doctor_port_gateway_found">Ваш роутер поддерживает UPnP</string>
+    <string name="doctor_port_gateway_missing">В этой сети нет роутера с UPnP</string>
+    <string name="doctor_port_gateway_checking">Проверка роутера…</string>
+    <string name="doctor_port_wan">Роутер сообщает внешний адрес: %1$s</string>
+    <string name="doctor_port_map">Пробросить порты автоматически</string>
+    <string name="doctor_port_renew">Обновить проброс портов</string>
+    <string name="doctor_port_remove">Удалить проброс портов</string>
+    <string name="doctor_port_mapped">Все порты проброшены.</string>
+    <string name="doctor_port_removed">Проброс портов удалён.</string>
+    <string name="doctor_port_failed">Роутер отклонил запрос.</string>
+    <string name="doctor_port_no_gateway">В этой сети нет роутера с UPnP, поэтому ничего не изменилось. Воспользуйтесь списком ниже.</string>
+    <string name="doctor_port_not_same_lan">Телефон не в одной сети с консолью, поэтому ничего не изменилось. Подключитесь к домашнему Wi-Fi и попробуйте снова.</string>
+    <string name="doctor_port_partial">Часть портов отклонена — обычно потому, что их уже занимает что-то другое.</string>
+    <string name="doctor_port_upnp_disabled">Автоматический проброс временно недоступен. Настройте порты вручную по списку ниже.</string>
+    <string name="doctor_port_permanent_lease">Ваш роутер принимает только постоянные правила проброса. Удалите их здесь, когда они больше не нужны.</string>
+    <string name="doctor_port_entry_ok">Проброшен</string>
+    <string name="doctor_port_entry_failed">Отклонён</string>
+    <string name="doctor_port_role_wake">Пробуждение</string>
+    <string name="doctor_port_role_control">Управление</string>
+    <string name="doctor_port_role_data">Видео и звук</string>
+    <string name="doctor_port_manual_section">Настроить вручную</string>
+    <string name="doctor_port_manual_steps">Откройте панель администратора роутера, найдите проброс портов и добавьте по одному правилу на каждую строку ниже. Каждое правило должно указывать на адрес консоли выше, а номер внешнего и внутреннего порта должен совпадать.</string>
+    <string name="doctor_port_copy">Скопировать эти настройки</string>
+    <string name="doctor_port_router_hint">Панель администратора обычно доступна по одному из этих адресов:</string>
+    <string name="doctor_port_security_note">Проброс портов открывает консоль в интернет. Лучше использовать VPN, который помещает телефон в одну сеть с консолью, а проброс удалять, когда он больше не нужен.</string>
+    <string name="doctor_check_upnp_title">UPnP роутера</string>
+    <string name="doctor_check_upnp_pass">Роутер поддерживает автоматический проброс портов</string>
+    <string name="doctor_check_upnp_warn">В этой сети нет роутера с UPnP</string>
+    <string name="doctor_check_upnp_unknown">Не удалось проверить роутер</string>
+    <string name="doctor_check_upnp_fix">Автоматический проброс недоступен, настройте порты вручную в разделе «Настройки → Проброс портов роутера». Всё остальное продолжит работать.</string>
+    <string name="doctor_check_nat_title">Преобразование сетевых адресов</string>
+    <string name="doctor_check_nat_pass">Ваша сеть допускает прямое подключение</string>
+    <string name="doctor_check_nat_cgnat">Провайдер делит один адрес между многими домами</string>
+    <string name="doctor_check_nat_symmetric">Ваша сеть выделяет отдельный порт для каждого получателя</string>
+    <string name="doctor_check_nat_random_ports">Порты выдаются случайно, поэтому их приходится угадывать</string>
+    <string name="doctor_check_nat_skipped">Не удалось связаться с тестовым сервером</string>
+    <string name="doctor_check_nat_fix">Прямое подключение здесь обычно не проходит. Попробуйте другую сеть или VPN, который помещает телефон в одну сеть с консолью.</string>
+    <string name="doctor_check_public_ip_title">Публичный адрес IPv4</string>
+    <string name="doctor_check_public_ip_pass">В этой сети есть публичный адрес IPv4</string>
+    <string name="doctor_check_public_ip_fail">В этой сети нет публичного адреса IPv4</string>
+    <string name="doctor_check_public_ip_skipped">Не удалось связаться с тестовым сервером</string>
+    <string name="doctor_check_public_ip_fix">Для удалённого подключения нужен IPv4. Переключитесь на сеть, которая его предоставляет.</string>
+    <string name="doctor_check_account_title">Аккаунт</string>
+    <string name="doctor_check_account_ready">На этом телефоне есть аккаунт, который подходит для удалённого подключения</string>
+    <string name="doctor_check_account_none">На этом телефоне не сохранён ни один аккаунт</string>
+    <string name="doctor_check_account_none_fix">Войдите в аккаунт в мастере настройки или в «Настройках», затем повторите проверку.</string>
+    <string name="doctor_check_account_needs_relogin">Сохранённый вход не подходит для удалённого подключения</string>
+    <string name="doctor_check_account_needs_relogin_fix">Войдите снова с тем же аккаунтом. Локальное сопряжение продолжит работать, но для удалённого подключения нужен новый вход.</string>
+    <string name="doctor_check_device_title">Возможности устройства</string>
+    <string name="doctor_check_device_ok">%1$s памяти, есть аппаратное декодирование H.264</string>
+    <string name="doctor_check_device_warn">Этот телефон может не справиться с трансляцией: %1$s</string>
+    <string name="doctor_check_device_fix">В настройках выставьте картинку на 720p / 30 fps. Трансляция на этом телефоне всё равно работает, но при более высоких настройках картинка будет подтормаживать или обрываться.</string>
+    <string name="doctor_check_device_reason_separator">", "</string>
+    <string name="doctor_check_device_reason_ram">меньше 4 ГБ памяти</string>
+    <string name="doctor_check_device_reason_low_ram">режим устройства с малым объёмом памяти</string>
+    <string name="doctor_check_device_reason_decoder">нет аппаратного видеодекодера</string>
+
+    <!-- 外接顯示（13 §5.4）：回答「線插了但 app 沒反應」 -->
+    <string name="doctor_check_external_display_title">Внешний экран</string>
+    <string name="doctor_check_external_display_ready">Внешний экран подключён — во время трансляции картинку можно вывести на него</string>
+    <string name="doctor_check_external_display_none">Сейчас внешний экран не подключён</string>
+    <string name="doctor_check_external_display_fix">Если кабель уже вставлен, возможно, ваш телефон не умеет выводить видео через USB-C. Многие телефоны среднего класса этого не могут, и проверить заранее никак нельзя. Беспроводная трансляция экрана из системных настроек тоже подойдёт, но задержка будет больше.</string>
+
+    <!-- 2026-10 大陸等地區的遠端連線：PSN 連線、VPN 繞過、主機網路三項、分享遠端診斷記錄 -->
+    <string name="doctor_action_open_settings">Открыть настройки</string>
+    <string name="doctor_share_diagnostics">Поделиться журналом удалённого подключения</string>
+    <string name="doctor_share_diagnostics_subject">Журнал удалённого подключения Relaypad</string>
+
+    <string name="doctor_check_vpn_bypass_ok">VPN включён, но трансляция игры при удалённом подключении автоматически идёт в обход него</string>
+    <string name="doctor_check_vpn_bypass_blocked">Это VPN- или прокси-приложение не пропускает другие приложения в обход себя, поэтому блокирует трансляцию игры при удалённом подключении</string>
+    <string name="doctor_check_vpn_bypass_fix">В VPN- или прокси-приложении добавьте Relaypad в список исключений (прокси для отдельных приложений), затем настройте раздел «Настройки → Прокси для PSN», чтобы трафик PSN по-прежнему шёл через прокси.</string>
+
+    <string name="doctor_check_psn_title">Подключение к PlayStation Network</string>
+    <string name="doctor_check_psn_pass">Доступна с этого телефона</string>
+    <string name="doctor_check_psn_pass_proxy">Доступна через ваш прокси</string>
+    <string name="doctor_check_psn_slow">Доступна, но медленно, поэтому вход и удалённые подключения займут больше времени</string>
+    <string name="doctor_check_psn_fail">PlayStation Network недоступна с этого телефона</string>
+    <string name="doctor_check_psn_fail_proxy">PlayStation Network недоступна через прокси из настроек</string>
+    <string name="doctor_check_psn_skipped">Проверка не успела завершиться</string>
+    <string name="doctor_check_psn_fix">Если PlayStation Network у вас заблокирована или работает медленно, настройте раздел «Настройки → Прокси для PSN». Через прокси идёт только трафик PSN, а трансляция игры по-прежнему подключается напрямую.</string>
+    <string name="doctor_check_psn_fix_proxy">Убедитесь, что прокси-приложение запущено и что порт в разделе «Настройки → Прокси для PSN» совпадает с тем, который оно использует.</string>
+
+    <string name="doctor_section_host_network">Домашняя сеть консоли</string>
+    <string name="doctor_section_host_network_hint">Проверки выше касаются сети, к которой телефон подключён сейчас. Эти — сети на стороне консоли.</string>
+    <string name="doctor_check_host_detail_measured">%1$s (последняя проверка: %2$s)</string>
+    <string name="doctor_check_host_unknown">Ещё не проверялось. Запустите диагностику, когда телефон подключён к Wi-Fi консоли, или один раз подключитесь удалённо.</string>
+
+    <string name="doctor_check_host_public_title">Публичный адрес консоли</string>
+    <string name="doctor_check_host_public_ok">У сети консоли есть собственный публичный IP-адрес</string>
+    <string name="doctor_check_host_public_cgnat">Провайдер консоли делит один адрес между многими домами (CGNAT)</string>
+    <string name="doctor_check_host_public_double_nat">Консоль находится за двумя роутерами (двойной NAT)</string>
+    <string name="doctor_check_host_public_cgnat_fix">С общим адресом прямые подключения извне почти никогда не проходят, и проброс портов не поможет. Попросите у провайдера публичный IP-адрес или используйте домашний VPN, например Tailscale, который подключает телефон к домашней сети.</string>
+    <string name="doctor_check_host_public_double_nat_fix">Обычно это модем провайдера плюс ваш собственный роутер. Переведите модем в режим моста или включите на модеме DMZ, указав адрес вашего роутера.</string>
+
+    <string name="doctor_check_host_upnp_title">UPnP роутера консоли</string>
+    <string name="doctor_check_host_upnp_ok">Домашний роутер принимает автоматический проброс портов</string>
+    <string name="doctor_check_host_upnp_off">На домашнем роутере выключен UPnP</string>
+    <string name="doctor_check_host_upnp_fix">Включите UPnP в настройках домашнего роутера или, находясь дома, пробросьте порты вручную на странице «Порты роутера».</string>
+
+    <string name="doctor_check_host_nat_title">Тип NAT консоли</string>
+    <string name="doctor_check_host_nat_ok">Домашний роутер сохраняет порты неизменными, поэтому прямые подключения проходят</string>
+    <string name="doctor_check_host_nat_strict">Домашний роутер выбирает порты непредсказуемо, поэтому прямые подключения часто не проходят</string>
+    <string name="doctor_check_host_nat_fix">Включите UPnP на домашнем роутере или пробросьте порты вручную. Если проверка адреса выше показывает общий адрес, это не поможет — используйте домашний VPN.</string>
+</resources>

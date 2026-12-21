@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 共用動作 -->
+    <string name="hosts_wizard_next">Lanjut</string>
+    <string name="hosts_wizard_back">Kembali</string>
+    <string name="hosts_wizard_skip">Nanti saja</string>
+
+    <!-- 歡迎頁 -->
+    <string name="hosts_wizard_welcome_title">Siapkan konsol Anda</string>
+    <string name="hosts_wizard_welcome_steps_title">Tiga langkah untuk main</string>
+    <string name="hosts_wizard_welcome_steps_desc">Masuk ke akun Anda, pilih konsol, lalu hubungkan ponsel ini. Cukup dilakukan sekali.</string>
+    <string name="hosts_wizard_welcome_need_title">Anda perlu PS5 atau PS4 sendiri</string>
+    <string name="hosts_wizard_welcome_need_desc">Relaypad terhubung ke konsol di rumah. Game tidak termasuk di dalamnya.</string>
+    <string name="hosts_wizard_welcome_ads_title">Tanpa iklan, tanpa langganan</string>
+    <string name="hosts_wizard_welcome_ads_desc">Tidak ada iklan yang muncul saat bermain, dan tidak ada biaya bulanan.</string>
+    <string name="hosts_wizard_welcome_action">Mulai</string>
+    <string name="hosts_wizard_welcome_prepare_title">Aktifkan Remote Play dulu</string>
+    <string name="hosts_wizard_welcome_prepare_desc">Di konsol, aktifkan: Setelan → Sistem → Remote Play → Aktifkan Remote Play. Setelah itu, biarkan konsol menyala atau dalam mode istirahat.</string>
+
+    <!-- 步 1 主機類型 -->
+    <string name="hosts_wizard_console_title">Konsol mana yang Anda punya?</string>
+    <string name="hosts_wizard_console_gen5_title">Generasi ke-5</string>
+    <string name="hosts_wizard_console_gen5_desc">Generasi saat ini, termasuk model digital dan slim.</string>
+    <string name="hosts_wizard_console_gen4_title">Generasi ke-4</string>
+    <string name="hosts_wizard_console_gen4_desc">Generasi sebelumnya, termasuk model slim dan kelas atas.</string>
+    <string name="hosts_wizard_console_firmware_label">Versi perangkat lunak sistem</string>
+    <string name="hosts_wizard_console_firmware_hint">Periksa di konsol lewat Setelan, Sistem, Perangkat Lunak Sistem.</string>
+    <string name="hosts_wizard_console_firmware_modern_title">8.0 atau lebih baru</string>
+    <string name="hosts_wizard_console_firmware_modern_desc">Anda harus masuk untuk mendapatkan Account ID.</string>
+    <string name="hosts_wizard_console_firmware_legacy_title">7.x</string>
+    <string name="hosts_wizard_console_firmware_legacy_desc">Disandingkan dengan akun Anda dan kode yang tampil di konsol.</string>
+    <string name="hosts_wizard_console_firmware_ancient_title">Lebih lama dari 7.0</string>
+    <string name="hosts_wizard_console_firmware_ancient_desc">Disandingkan dengan akun Anda dan kode yang tampil di konsol.</string>
+
+    <!-- 步 2 Account ID -->
+    <string name="hosts_wizard_account_title">Dapatkan Account ID Anda</string>
+    <string name="hosts_wizard_account_selected">Memakai %1$s</string>
+    <string name="hosts_wizard_account_online_id_blocked">Konsol Anda membutuhkan Account ID hasil proses masuk, jadi pilihan Online ID dimatikan.</string>
+
+    <!-- 步 3 發現主機 -->
+    <string name="hosts_wizard_discover_title">Temukan konsol Anda</string>
+    <string name="hosts_wizard_discover_scanning">Memindai jaringan ini…</string>
+    <string name="hosts_wizard_discover_found_label">Konsol di jaringan ini</string>
+    <string name="hosts_wizard_discover_empty_title">Konsol tidak ditemukan</string>
+    <string name="hosts_wizard_discover_empty_desc">Tempatkan ponsel di Wi-Fi yang sama dengan konsol, dan biarkan konsol menyala atau dalam mode istirahat. Anda juga bisa mengetik alamatnya di bawah.</string>
+    <string name="hosts_wizard_discover_vpn_warning">VPN sedang aktif, jadi pencarian jaringan tidak bisa menemukan konsol. Di rumah, matikan VPN lalu pindai lagi. Dengan VPN ke rumah, pilih konsol dari akun Anda atau ketik alamat IP-nya.</string>
+    <string name="hosts_wizard_discover_vpn_action">Buka setelan VPN</string>
+    <string name="hosts_wizard_discover_network_warning">Ponsel ini tidak terhubung ke Wi-Fi. Main di jaringan lokal butuh ponsel dan konsol berada di jaringan yang sama.</string>
+    <string name="hosts_wizard_discover_network_action">Buka setelan Wi-Fi</string>
+    <string name="hosts_wizard_discover_manual_label">Ketik alamat</string>
+    <string name="hosts_wizard_discover_manual_field">IP konsol</string>
+    <string name="hosts_wizard_discover_manual_hint">192.168.1.24</string>
+    <string name="hosts_wizard_discover_manual_error">Masukkan alamat seperti 192.168.1.24.</string>
+    <string name="hosts_wizard_discover_manual_action">Pakai alamat ini</string>
+    <string name="hosts_wizard_discover_wake">Bangunkan konsol</string>
+    <string name="hosts_wizard_discover_waking">Membangunkan…</string>
+    <string name="hosts_wizard_host_ready">Siap</string>
+    <string name="hosts_wizard_host_standby">Mode istirahat</string>
+    <string name="hosts_wizard_host_unknown">Tidak menjawab</string>
+    <string name="hosts_wizard_consoles_title">Pilih konsol Anda</string>
+    <string name="hosts_wizard_consoles_found_label">Konsol Anda</string>
+    <string name="hosts_wizard_consoles_empty_desc">Belum ada yang ditemukan. Tempatkan ponsel di Wi-Fi yang sama dengan konsol dan biarkan konsol menyala atau dalam mode istirahat, atau masuk ke akun Anda untuk melihat konsol di akun itu.</string>
+    <string name="hosts_wizard_consoles_presence_both">Jaringan + akun</string>
+    <string name="hosts_wizard_consoles_presence_lan">Di jaringan ini</string>
+    <string name="hosts_wizard_consoles_presence_psn">Hanya di akun</string>
+    <string name="hosts_wizard_consoles_paired">Sudah disiapkan</string>
+    <string name="hosts_wizard_consoles_remote_off">Remote Play mati di konsol ini</string>
+    <string name="hosts_wizard_consoles_same_name">Namanya sama dengan konsol lain, jadi tidak bisa dicocokkan otomatis</string>
+    <string name="hosts_wizard_consoles_needs_account">Masuk ke akun Anda, atau berada di jaringan yang sama dengan konsol ini.</string>
+    <string name="hosts_wizard_consoles_rescan">Pindai lagi</string>
+    <string name="hosts_wizard_consoles_manual">Ketik alamat IP</string>
+    <string name="hosts_wizard_consoles_manual_generation_hint">Alamat yang diketik tidak memberi tahu konsol mana itu, jadi pilih sendiri modelnya.</string>
+    <string name="hosts_wizard_consoles_manual_needs_generation">Pilih model konsol sebelum memakai alamat ini.</string>
+    <string name="hosts_wizard_consoles_psn_loading">Memuat konsol di akun Anda…</string>
+    <string name="hosts_wizard_consoles_psn_relogin">Login PlayStation Network Anda sudah kedaluwarsa, jadi konsol di akun Anda tidak ditampilkan. Masuk lagi untuk memunculkannya kembali.</string>
+    <string name="hosts_wizard_consoles_psn_unreachable">Tidak bisa menjangkau PlayStation Network, jadi hanya konsol di jaringan ini yang ditampilkan.</string>
+
+    <!-- 步 4 PIN 配對 -->
+    <string name="hosts_wizard_pair_title">Sandingkan dengan konsol</string>
+    <string name="hosts_wizard_pair_intro">Di konsol, buka:</string>
+    <string name="hosts_wizard_pair_path_gen5">Setelan → Sistem → Remote Play → Tautkan Perangkat</string>
+    <string name="hosts_wizard_pair_path_gen4">Setelan → Setelan Koneksi Remote Play → Tambah Perangkat</string>
+    <string name="hosts_wizard_pair_code_label">Kode penyandingan</string>
+    <string name="hosts_wizard_pair_code_hint">8 digit</string>
+    <string name="hosts_wizard_pair_paste">Tempel</string>
+    <string name="hosts_wizard_pair_console_pin_label">Kode sandi konsol (opsional)</string>
+    <string name="hosts_wizard_pair_console_pin_hint">4 digit</string>
+    <string name="hosts_wizard_pair_console_pin_desc">Hanya diperlukan jika konsol meminta kode sandi saat perangkat baru ditambahkan.</string>
+    <string name="hosts_wizard_pair_diagram_console">Di layar konsol</string>
+    <string name="hosts_wizard_pair_hint">Konsol menampilkan kode 8 digit. Ketik kodenya di bawah dalam 5 menit.</string>
+    <string name="hosts_wizard_remote_play_hint">Di konsol, aktifkan: Setelan → Sistem → Remote Play → Aktifkan Remote Play. Tanpa itu, konsol sama sekali tidak bisa dijangkau.</string>
+    <string name="hosts_wizard_pair_countdown_label">Kode kedaluwarsa dalam</string>
+    <string name="hosts_wizard_pair_expired">Kode sudah kedaluwarsa. Ambil kode baru di konsol.</string>
+    <string name="hosts_wizard_pair_retry">Coba lagi</string>
+    <string name="hosts_wizard_pair_cancel">Batalkan penyandingan</string>
+    <string name="hosts_wizard_pair_action">Sandingkan</string>
+    <string name="hosts_wizard_pair_running">Menyandingkan…</string>
+    <string name="hosts_wizard_register_title">Siapkan konsol ini</string>
+    <string name="hosts_wizard_register_method_intro">Pilih cara menambahkan ponsel ini ke konsol. Cara mana pun, hasilnya sama saja setelahnya.</string>
+    <string name="hosts_wizard_register_method_pin_title">Sandingkan dengan kode</string>
+    <string name="hosts_wizard_register_method_pin_desc">Paling cepat jika konsol sudah menyala: penyandingan hanya butuh beberapa detik. Datangi konsol, buka layar untuk menautkan perangkat, lalu ketik kode 8 digit yang ditampilkan. Ponsel dan konsol harus berada di jaringan yang sama.</string>
+    <string name="hosts_wizard_register_method_pin_unavailable">Hanya bisa dipakai jika ponsel berada di jaringan yang sama dengan konsol. Konsol ini hanya ditemukan lewat akun Anda.</string>
+    <string name="hosts_wizard_register_method_psn_title">Siapkan tanpa kode penyandingan</string>
+    <string name="hosts_wizard_register_method_psn_desc">Tidak perlu mendatangi konsol, dan mode istirahat pun tidak masalah, tapi butuh sekitar 30 detik. Konsol harus mengaktifkan Remote Play dan terhubung ke internet.</string>
+    <string name="hosts_wizard_register_change_method">Pilih cara lain</string>
+    <string name="hosts_wizard_register_limits">Konsol harus menyala atau dalam mode istirahat, Remote Play aktif, memakai perangkat lunak sistem terbaru, dan bisa terhubung ke internet.</string>
+    <string name="hosts_wizard_register_step_token">Menyegarkan akun Anda</string>
+    <string name="hosts_wizard_register_step_session">Membuka sesi</string>
+    <string name="hosts_wizard_register_step_addresses">Bertukar alamat</string>
+    <string name="hosts_wizard_register_step_register">Mendaftar ke konsol</string>
+    <string name="hosts_wizard_register_cancel">Batalkan penyiapan</string>
+    <string name="hosts_wizard_register_cancelled">Penyiapan tanpa kode penyandingan dibatalkan. Anda tetap bisa menyandingkan dengan kode dari konsol.</string>
+    <string name="hosts_wizard_register_retry_psn">Coba lagi tanpa kode</string>
+    <string name="hosts_wizard_register_failed_disabled">Penyiapan tanpa kode penyandingan sedang dimatikan. Sandingkan dengan kode dari konsol saja.</string>
+    <string name="hosts_wizard_register_failed_account">Penyiapan tanpa kode penyandingan butuh akun PlayStation Network yang sudah masuk. Sandingkan dengan kode dari konsol saja.</string>
+    <string name="hosts_wizard_register_failed_relogin">Login PlayStation Network Anda sudah kedaluwarsa. Masuk lagi, atau sandingkan dengan kode dari konsol.</string>
+    <string name="hosts_wizard_register_failed_psn">Tidak bisa menjangkau PlayStation Network. Periksa koneksinya, atau sandingkan dengan kode dari konsol.</string>
+    <string name="hosts_wizard_register_failed_offline">Konsol tidak menjawab. Nyalakan atau biarkan dalam mode istirahat lalu coba lagi, atau sandingkan dengan kode.</string>
+    <string name="hosts_wizard_register_failed_punch">Tidak bisa membuka koneksi langsung ke konsol. Sebagian jaringan memblokirnya, termasuk operator seluler yang memakai satu alamat untuk banyak orang. Sandingkan dengan kode dari konsol saja.</string>
+    <string name="hosts_wizard_register_failed_rejected">Konsol menolak permintaan ini. Sandingkan dengan kode dari konsol saja.</string>
+    <string name="hosts_wizard_register_failed_not_primary">Konsol ini bukan konsol utama akun Anda, jadi tidak bisa disiapkan tanpa kode penyandingan. Sandingkan dengan kode dari konsol saja.</string>
+    <string name="hosts_wizard_register_failed_timeout">Penyiapan tanpa kode penyandingan terlalu lama. Sandingkan dengan kode dari konsol saja.</string>
+    <string name="hosts_wizard_register_needs_address">Konsol ini hanya ditemukan lewat akun Anda, jadi tidak ada alamat untuk menyandingkan dengan kode. Tempatkan ponsel di jaringan yang sama dengan konsol lalu pindai lagi.</string>
+    <string name="hosts_wizard_register_failed_unknown">Penyiapan tanpa kode penyandingan tidak berhasil. Sandingkan dengan kode dari konsol saja.</string>
+    <string name="hosts_wizard_register_pin_manual">Penyiapan tanpa kode penyandingan hanya bisa untuk konsol yang dipilih dari daftar. Jika Anda mengetik alamat, sandingkan dengan kode dari konsol.</string>
+    <string name="hosts_wizard_register_pin_not_signed_in">Akun ini ditambahkan tanpa masuk, jadi penyiapan tanpa kode penyandingan tidak tersedia. Sandingkan dengan kode dari konsol, atau masuk ke akun Anda agar lain kali tidak perlu kode.</string>
+    <string name="hosts_wizard_register_pin_gen4">Konsol generasi ke-4 hanya bisa disiapkan dengan kode dari konsol.</string>
+    <string name="hosts_wizard_register_pin_ambiguous">Akun Anda punya lebih dari satu konsol dengan nama ini, jadi konsol ini tidak bisa dicocokkan. Kembali dan pilih konsol bertuliskan “Siapkan tanpa kode penyandingan”, atau sandingkan dengan kode dari konsol.</string>
+    <string name="hosts_wizard_register_pin_not_on_account">Konsol ini tidak ditemukan di akun PlayStation Network Anda, jadi tidak bisa disiapkan tanpa kode penyandingan. Pastikan konsol masuk dengan akun yang sama, atau sandingkan dengan kode dari konsol.</string>
+    <string name="hosts_wizard_register_pin_remote_off">Remote Play mati di konsol ini, jadi tidak bisa disiapkan tanpa kode penyandingan. Aktifkan di Setelan → Sistem → Remote Play, atau sandingkan dengan kode dari konsol.</string>
+
+    <!-- 步 5 精簡體檢 -->
+    <string name="hosts_wizard_check_title">Pemeriksaan cepat</string>
+    <string name="hosts_wizard_check_all_good">Semua baik</string>
+    <string name="hosts_wizard_check_issue_one">1 masalah</string>
+    <string name="hosts_wizard_check_issues">%1$d masalah</string>
+    <string name="hosts_wizard_check_network_title">Jaringan lokal</string>
+    <string name="hosts_wizard_check_network_pass">Ponsel berada di Wi-Fi atau jaringan kabel.</string>
+    <string name="hosts_wizard_check_network_fail">Ponsel tidak berada di jaringan lokal.</string>
+    <string name="hosts_wizard_check_network_fix">Sambungkan ponsel ke Wi-Fi yang sama dengan konsol. Data seluler tidak bisa menjangkau konsol yang ada di rumah.</string>
+    <string name="hosts_wizard_check_vpn_title">VPN dan penyaring</string>
+    <string name="hosts_wizard_check_vpn_pass">Tidak ada yang mencegat lalu lintas lokal.</string>
+    <string name="hosts_wizard_check_vpn_fail">Ada aplikasi VPN atau penyaring yang aktif, dan konsol tidak menjawab.</string>
+    <string name="hosts_wizard_check_vpn_fix">Di rumah, matikan aplikasi VPN, DNS pribadi, atau pemblokir iklan, lalu buka pemeriksaan ini lagi. Dengan VPN ke rumah, pastikan VPN itu merutekan jaringan rumah Anda.</string>
+    <string name="hosts_wizard_check_vpn_tunnel">VPN aktif, tetapi konsol tetap menjawab melaluinya.</string>
+    <string name="hosts_wizard_check_console_title">Konsol</string>
+    <string name="hosts_wizard_check_console_pass">Konsol menjawab di jaringan ini.</string>
+    <string name="hosts_wizard_check_console_standby">Konsol sedang dalam mode istirahat.</string>
+    <string name="hosts_wizard_check_console_standby_fix">Ketuk Bangunkan konsol, atau tekan tombol daya konsol.</string>
+    <string name="hosts_wizard_check_console_pending">Belum terlihat di jaringan ini.</string>
+    <string name="hosts_wizard_check_console_pending_fix">Nyalakan konsol dan biarkan berada di jaringan yang sama dengan ponsel.</string>
+    <string name="hosts_wizard_check_pairing_title">Penyandingan</string>
+    <string name="hosts_wizard_check_pairing_pass">Ponsel ini sudah tersanding dengan konsol.</string>
+    <string name="hosts_wizard_check_pairing_fail">Ponsel ini belum tersanding.</string>
+    <string name="hosts_wizard_check_pairing_fix">Kembali ke langkah penyandingan lalu masukkan kode baru dari konsol.</string>
+    <string name="hosts_wizard_check_via_psn">Disiapkan tanpa kode penyandingan.</string>
+    <string name="hosts_wizard_check_via_pin">Disiapkan dengan kode penyandingan dari konsol.</string>
+    <string name="hosts_wizard_check_controller">Pakai kontroler</string>
+    <string name="hosts_wizard_check_stream">Mulai streaming</string>
+    <string name="hosts_wizard_check_home">Beranda</string>
+</resources>

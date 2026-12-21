@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rp_connect_wait_estimate">Di solito servono 20-40 secondi</string>
+    <string name="rp_connect_wait_details_show">Mostra dettagli</string>
+    <string name="rp_connect_wait_details_hide">Nascondi dettagli</string>
+    <string name="rp_connect_wait_details_empty">Ancora nulla di registrato.</string>
+    <string name="rp_connect_wait_tip_label">Suggerimento</string>
+    <string name="rp_connect_wait_tip_setup_once">Questa configurazione si fa una volta sola. Poi basta toccare «Gioca» nella schermata principale.</string>
+    <string name="rp_connect_wait_tip_psn_wait">Gran parte di questa attesa è PlayStation Network che inoltra la richiesta alla tua console. Non si è bloccato nulla.</string>
+    <string name="rp_connect_wait_tip_same_wifi">Sulla stessa rete Wi-Fi della console, «Gioca» si collega in pochi secondi.</string>
+    <string name="rp_connect_wait_tip_wake_settings">Per accendere la console quando sei fuori casa, attiva «Resta connesso a Internet» e «Consenti l\'accensione della console dalla rete» nelle sue impostazioni di risparmio energetico.</string>
+    <string name="rp_connect_wait_tip_5ghz">Wi-Fi a 5 GHz sul telefono e console collegata via cavo danno l\'immagine più fluida.</string>
+    <string name="rp_connect_wait_tip_mobile_data">Funziona anche con i dati mobili, con un consumo di circa 2-6 GB all\'ora. In «Impostazioni → Dati mobili» puoi abbassare lo streaming a 720p.</string>
+</resources>

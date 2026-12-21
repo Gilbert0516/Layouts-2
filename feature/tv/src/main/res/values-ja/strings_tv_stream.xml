@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tv_stream_pro_title">テレビでのストリーミングを解除</string>
+    <string name="tv_stream_pro_body">Android TV でのストリーミングは Pro の機能です。同じ Google アカウントでスマートフォンから Pro を購入済みなら、ここでもロックが解除されます。</string>
+    <string name="tv_stream_pro_action">Pro のロックを解除</string>
+    <string name="tv_stream_back">戻る</string>
+    <string name="tv_stream_gamepad_title">コントローラーをつないで開始</string>
+    <string name="tv_stream_gamepad_body">このテレビとコントローラーを Bluetooth でペアリングするか、USB ケーブルでつないでください。接続されると自動でストリーミングが始まります。</string>
+    <string name="tv_stream_gamepad_lost">コントローラーの接続が切れました。つなぎ直すとプレイを続けられます。</string>
+    <string name="tv_stream_back_again">もう一度戻るを押すとセッションを終了します</string>
+    <string name="tv_stream_panel_hint">リモコンの決定ボタンを押すか、L1 + R1 + L3 + R3 を長押しすると、クイックパネルが開きます</string>
+    <string name="tv_stream_waking">ゲーム機を起動中（%1$d 回目）</string>
+    <string name="tv_stream_waking_body">ゲーム機がまだ応答していません。起動信号を送信済みで、30 秒ほど再試行を続けます。</string>
+    <string name="tv_stream_on">オン</string>
+    <string name="tv_stream_off">オフ</string>
+</resources>

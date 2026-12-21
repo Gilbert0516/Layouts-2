@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  FileProvider 的路徑（01 §4.3 的「截圖附進反饋郵件」）。
+  只開串流截圖的快取目錄：分享用的那一份寫在 cacheDir/shots，其他一律不暴露。
+-->
+<paths>
+    <cache-path name="shots" path="shots/" />
+</paths>
