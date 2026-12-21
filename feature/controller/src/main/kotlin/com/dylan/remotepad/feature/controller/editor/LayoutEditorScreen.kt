@@ -65,6 +65,9 @@ import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.dylan.remotepad.core.input.layout.BuiltInLayouts
 import com.dylan.remotepad.core.input.layout.PadControlKind
+import com.dylan.remotepad.core.input.layout.PadControlSpec
+import com.dylan.remotepad.core.input.layout.StickMode
+import com.dylan.remotepad.core.input.layout.SwipeZone
 import com.dylan.remotepad.core.input.layout.skinKey
 import com.dylan.remotepad.core.session.ControllerButton
 import com.dylan.remotepad.core.input.touch.PadVisual
@@ -161,6 +164,7 @@ fun LayoutEditorScreen(
                     visual = PadVisual.Empty,
                     selectedIndex = state.selectedIndex,
                     showHidden = true,
+                    editorMode = true,
                     onCanvasSize = { w, h ->
                         viewModel.onCanvasSize(w, h)
                         if (w > 0f && h > 0f) {
@@ -215,6 +219,11 @@ fun LayoutEditorScreen(
                     onSize = viewModel::setSize,
                     onOpacity = viewModel::setOpacity,
                     onToggleVisible = viewModel::toggleVisible,
+                    onStickMode = viewModel::setStickMode,
+                    onSensitivity = viewModel::setSensitivity,
+                    onDeadZone = viewModel::setDeadZone,
+                    onSwipeArea = viewModel::setSwipeArea,
+                    onSwipeFill = viewModel::fillSwipeRightHalf,
                     onPresetMenu = { viewModel.setPresetMenuOpen(true) },
                     onSwapSide = viewModel::togglePanelSide,
                     onCollapse = { viewModel.setPanelExpanded(false) },
@@ -416,12 +425,95 @@ private fun PanelIconButton(description: String, onClick: () -> Unit, content: @
     }
 }
 
+/** Pilihan mode joystick kanan: Fixed / Follow / Swipe. */
+@Composable
+private fun StickModeRows(current: StickMode, onSelect: (StickMode) -> Unit) {
+    val colors = RemotePadTheme.colors
+    Text(text = "Mode joystick", style = RemotePadTheme.type.bodySmall.localized(), color = colors.textSecondary)
+    SettingRow(
+        title = "Tetap (Fixed)",
+        subtitle = "Joystick bulat biasa",
+        value = if (current == StickMode.FIXED) "Aktif" else null,
+        onClick = { onSelect(StickMode.FIXED) },
+    )
+    SettingRow(
+        title = "Mengikuti jari (Follow)",
+        subtitle = "Titik awal ikut jari",
+        value = if (current == StickMode.FOLLOW) "Aktif" else null,
+        onClick = { onSelect(StickMode.FOLLOW) },
+    )
+    SettingRow(
+        title = "Geser kamera (Swipe)",
+        subtitle = "Geser jari langsung memutar kamera",
+        value = if (current == StickMode.SWIPE) "Aktif" else null,
+        onClick = { onSelect(StickMode.SWIPE) },
+    )
+}
+
+/** Pengaturan khusus mode SWIPE: sensitivitas, dead zone, dan ukuran area. */
+@Composable
+private fun SwipeSettings(
+    selected: PadControlSpec,
+    onSensitivity: (Float) -> Unit,
+    onDeadZone: (Float) -> Unit,
+    onSwipeArea: (Float, Float) -> Unit,
+    onSwipeFill: () -> Unit,
+) {
+    val colors = RemotePadTheme.colors
+    val labelStyle = RemotePadTheme.type.bodySmall.localized()
+    val params = selected.params
+    val widthRatio = (if (params.widthRatio > 0f) params.widthRatio else SwipeZone.DEFAULT_WIDTH_RATIO)
+        .coerceIn(EditorLogic.MIN_AREA_RATIO, EditorLogic.MAX_AREA_RATIO)
+    val heightRatio = (if (params.heightRatio > 0f) params.heightRatio else SwipeZone.DEFAULT_HEIGHT_RATIO)
+        .coerceIn(EditorLogic.MIN_AREA_RATIO, EditorLogic.MAX_AREA_RATIO)
+
+    Text(text = "Sensitivitas (naikkan bila kamera lambat): " + "%.2f".format(params.sensitivity), style = labelStyle, color = colors.textSecondary)
+    Slider(
+        value = params.sensitivity,
+        onValueChange = onSensitivity,
+        valueRange = EditorLogic.MIN_SENSITIVITY..EditorLogic.MAX_SENSITIVITY,
+    )
+    Text(text = "Dead zone game: " + "%.2f".format(params.deadZone), style = labelStyle, color = colors.textSecondary)
+    Slider(
+        value = params.deadZone,
+        onValueChange = onDeadZone,
+        valueRange = 0f..EditorLogic.MAX_DEAD_ZONE,
+    )
+    Text(text = "Lebar area: " + "%.2f".format(widthRatio), style = labelStyle, color = colors.textSecondary)
+    Slider(
+        value = widthRatio,
+        onValueChange = { onSwipeArea(it, params.heightRatio) },
+        valueRange = EditorLogic.MIN_AREA_RATIO..EditorLogic.MAX_AREA_RATIO,
+    )
+    Text(text = "Tinggi area: " + "%.2f".format(heightRatio), style = labelStyle, color = colors.textSecondary)
+    Slider(
+        value = heightRatio,
+        onValueChange = { onSwipeArea(params.widthRatio, it) },
+        valueRange = EditorLogic.MIN_AREA_RATIO..EditorLogic.MAX_AREA_RATIO,
+    )
+    SettingRow(
+        title = "Ukuran area bawaan",
+        subtitle = "Kembalikan lebar dan tinggi area ke bawaan",
+        onClick = { onSwipeArea(0f, 0f) },
+    )
+    SettingRow(
+        title = "Isi separuh layar kanan",
+        subtitle = "Pindahkan area swipe ke sisi kanan layar",
+        onClick = onSwipeFill,
+    )
+}
+
 @Composable
 private fun EditorPanel(
     state: EditorUiState,
     onSize: (Float) -> Unit,
     onOpacity: (Float) -> Unit,
     onToggleVisible: () -> Unit,
+    onStickMode: (StickMode) -> Unit,
+    onSensitivity: (Float) -> Unit,
+    onDeadZone: (Float) -> Unit,
+    onSwipeArea: (Float, Float) -> Unit,
+    onSwipeFill: () -> Unit,
     onPresetMenu: () -> Unit,
     onSwapSide: () -> Unit,
     onCollapse: () -> Unit,
@@ -493,13 +585,28 @@ private fun EditorPanel(
             Slider(
                 value = selected.opacity,
                 onValueChange = onOpacity,
-                valueRange = com.dylan.remotepad.core.input.layout.PadControlSpec.MIN_OPACITY..1f,
+                // Area SWIPE boleh 0.0: tak terlihat saat bermain tapi tetap menerima sentuhan
+                valueRange = selected.minOpacity..1f,
             )
             SettingRow(
                 title = stringResource(if (selected.visible) R.string.editor_hide else R.string.editor_show),
                 onClick = onToggleVisible,
             )
-            if (selected.kind.isStick) {
+            if (selected.kind == PadControlKind.STICK_RIGHT) {
+                StickModeRows(current = selected.params.stickMode, onSelect = onStickMode)
+                if (selected.isSwipeZone) {
+                    SwipeSettings(
+                        selected = selected,
+                        onSensitivity = onSensitivity,
+                        onDeadZone = onDeadZone,
+                        onSwipeArea = onSwipeArea,
+                        onSwipeFill = onSwipeFill,
+                    )
+                }
+            }
+            if (selected.isSwipeZone) {
+                // Area SWIPE tidak punya gambar joystick, jadi tidak ada pilihan skin.
+            } else if (selected.kind.isStick) {
                 SkinRows("Gambar dasar joystick", selected.skinKey, onPickSkin, onClearSkin)
                 SkinRows("Gambar bulatan joystick", selected.skinKey + ButtonSkins.KNOB_SUFFIX, onPickSkin, onClearSkin)
             } else if (ButtonSkins.supports(selected.kind)) {
