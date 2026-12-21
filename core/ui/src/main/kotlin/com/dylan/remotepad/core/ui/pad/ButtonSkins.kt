@@ -34,6 +34,9 @@ object ButtonSkins {
 
     fun get(kind: PadControlKind): ImageBitmap? = images[kind.name]
 
+    /** Ambil gambar berdasarkan kunci (skinKey): jenis tombol, atau COMBO_<id> untuk tombol COMBO. */
+    fun get(key: String): ImageBitmap? = images[key]
+
     private fun dir(context: Context): File = File(context.filesDir, "button_skins").also { it.mkdirs() }
 
     suspend fun load(context: Context) {
