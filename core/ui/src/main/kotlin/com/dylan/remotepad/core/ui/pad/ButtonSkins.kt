@@ -14,10 +14,15 @@ import java.io.File
 import kotlin.math.roundToInt
 
 /**
- * Gambar kustom untuk tombol virtual. Satu gambar per jenis tombol (misalnya FACE_CROSS),
- * berlaku di semua layout. File disimpan di folder internal aplikasi: files/button_skins/<JENIS>.png
+ * Gambar kustom untuk tombol virtual. Kunci gambar = PadControlSpec.skinKey
+ * (nama jenis tombol, atau COMBO_<id> untuk tombol tambahan/kombinasi/arah D-pad).
+ * Joystick punya dua gambar: kunci biasa = gambar dasar, kunci + KNOB_SUFFIX = bulatan yang bergerak.
+ * File disimpan di folder internal aplikasi: files/button_skins/<kunci>.png
  */
 object ButtonSkins {
+    /** Tambahan pada kunci joystick untuk gambar bulatan (knob). */
+    const val KNOB_SUFFIX: String = "_KNOB"
+
     private const val MAX_SIDE = 512f
 
     private val supported = setOf(
@@ -25,6 +30,8 @@ object ButtonSkins {
         PadControlKind.L1, PadControlKind.R1, PadControlKind.L2, PadControlKind.R2,
         PadControlKind.L3, PadControlKind.R3,
         PadControlKind.OPTIONS, PadControlKind.SHARE, PadControlKind.PS, PadControlKind.MIC,
+        PadControlKind.STICK_LEFT, PadControlKind.STICK_RIGHT,
+        PadControlKind.TOUCHPAD,
         PadControlKind.COMBO,
     )
 
@@ -33,9 +40,7 @@ object ButtonSkins {
 
     fun supports(kind: PadControlKind): Boolean = kind in supported
 
-    fun get(kind: PadControlKind): ImageBitmap? = images[kind.name]
-
-    /** Ambil gambar berdasarkan kunci (skinKey): nama jenis tombol, atau COMBO_<id> untuk tombol COMBO. */
+    /** Ambil gambar berdasarkan kunci; null kalau belum ada gambar kustom. */
     fun get(key: String): ImageBitmap? = images[key]
 
     private fun dir(context: Context): File = File(context.filesDir, "button_skins").also { it.mkdirs() }
