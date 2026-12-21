@@ -9,6 +9,7 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material3.Text
 import androidx.compose.foundation.Image
 import androidx.compose.runtime.Composable
@@ -20,6 +21,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.layout.onSizeChanged
@@ -43,6 +45,7 @@ import com.dylan.remotepad.core.input.touch.PadVisual
 import com.dylan.remotepad.core.ui.components.RpMicIcon
 import com.dylan.remotepad.core.ui.theme.RemotePadTheme
 import com.dylan.remotepad.core.ui.theme.localized
+import kotlin.math.hypot
 import kotlin.math.roundToInt
 
 /** 畫布送給引擎的 pointer 事件（像素座標、uptime 毫秒）。 */
@@ -225,22 +228,40 @@ private fun ControlView(
 ) {
     val colors = RemotePadTheme.colors
     val shapes = RemotePadTheme.shapes
-    val skin = ButtonSkins.get(spec.skinKey)
-    if (skin != null) {
-        Image(
-            bitmap = skin,
-            contentDescription = PadLabels.of(spec.kind, isPs5),
-            contentScale = ContentScale.Fit,
-            modifier = Modifier
-                .fillMaxSize()
-                .graphicsLayer {
-                    val s = if (pressed) 0.9f else 1f
-                    scaleX = s
-                    scaleY = s
-                    alpha = if (pressed) 0.7f else 1f
-                },
-        )
-        return
+    if (spec.kind.isStick) {
+        // Joystick: gambar dasar (kunci biasa) + gambar bulatan yang ikut bergerak (kunci + _KNOB)
+        val stickBase = ButtonSkins.get(spec.skinKey)
+        val stickKnob = ButtonSkins.get(spec.skinKey + ButtonSkins.KNOB_SUFFIX)
+        if (stickBase != null || stickKnob != null) {
+            val stickOffset = visual.stickOffsets[index]
+            SkinnedStick(
+                base = stickBase,
+                knob = stickKnob,
+                offset = Offset(stickOffset?.x ?: 0f, stickOffset?.y ?: 0f),
+                size = boxWidth,
+            )
+            return
+        }
+    } else if (ButtonSkins.supports(spec.kind)) {
+        val skin = ButtonSkins.get(spec.skinKey)
+        if (skin != null) {
+            val isTouchpad = spec.kind == PadControlKind.TOUCHPAD
+            Image(
+                bitmap = skin,
+                contentDescription = PadLabels.of(spec.kind, isPs5),
+                contentScale = if (isTouchpad) ContentScale.FillBounds else ContentScale.Fit,
+                modifier = Modifier
+                    .fillMaxSize()
+                    .graphicsLayer {
+                        val squeeze = pressed && !isTouchpad
+                        val s = if (squeeze) 0.9f else 1f
+                        scaleX = s
+                        scaleY = s
+                        alpha = if (squeeze) 0.7f else 1f
+                    },
+            )
+            return
+        }
     }
     when (spec.kind) {
         PadControlKind.FACE_CROSS -> FaceButton(PadSymbol.CROSS, pressed, size = boxWidth, contentDescription = "Cross")
@@ -392,5 +413,50 @@ private fun TogglePillView(mode: StickDpadMode, width: Dp, height: Dp, modifier:
             overflow = TextOverflow.Clip,
             softWrap = false,
         )
+    }
+}
+
+/** Joystick dengan gambar kustom: dasar dan bulatan boleh diganti sendiri-sendiri. */
+@Composable
+private fun SkinnedStick(base: ImageBitmap?, knob: ImageBitmap?, offset: Offset, size: Dp) {
+    val colors = RemotePadTheme.colors
+    val shapes = RemotePadTheme.shapes
+    val knobSize = size * 0.42f
+    val travel = (size - knobSize) / 2f
+    val magnitude = hypot(offset.x, offset.y)
+    val scale = if (magnitude > 1f) 1f / magnitude else 1f
+    Box(modifier = Modifier.size(size), contentAlignment = Alignment.Center) {
+        if (base != null) {
+            Image(
+                bitmap = base,
+                contentDescription = null,
+                contentScale = ContentScale.Fit,
+                modifier = Modifier.fillMaxSize(),
+            )
+        } else {
+            Box(
+                modifier = Modifier
+                    .fillMaxSize()
+                    .background(colors.padFill, CircleShape)
+                    .border(shapes.padStrokeWidth, colors.padStickRing, CircleShape),
+            )
+        }
+        val knobModifier = Modifier
+            .size(knobSize)
+            .offset(x = travel * (offset.x * scale), y = travel * (offset.y * scale))
+        if (knob != null) {
+            Image(
+                bitmap = knob,
+                contentDescription = null,
+                contentScale = ContentScale.Fit,
+                modifier = knobModifier,
+            )
+        } else {
+            Box(
+                modifier = knobModifier
+                    .background(colors.padStickKnobFill, CircleShape)
+                    .border(shapes.padStrokeWidth, colors.padStickKnobStroke, CircleShape),
+            )
+        }
     }
 }
