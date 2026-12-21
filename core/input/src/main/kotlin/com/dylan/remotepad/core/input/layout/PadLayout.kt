@@ -16,6 +16,14 @@ enum class StickMode {
 
     /** 原點取第一次落點，手指拉出半徑後原點跟著移動。 */
     FOLLOW,
+
+    /**
+     * Geser kamera langsung (swipe-to-look), berbasis delta gerak jari.
+     *
+     * Hanya berlaku untuk [PadControlKind.STICK_RIGHT]; pada kontrol lain nilai ini diperlakukan
+     * seperti [FIXED]. Area sentuhnya persegi panjang dan digambar di lapisan paling belakang.
+     */
+    SWIPE,
 }
 
 /**
@@ -137,7 +145,7 @@ data class PadControlParams(
     /** 搖桿死區，0..0.5。 */
     val deadZone: Float = 0.15f,
 
-    /** 搖桿靈敏度，0.5..2。 */
+    /** Sensitivitas joystick / swipe, 0.25..5. */
     val sensitivity: Float = 1f,
 
     /** 命中框寬 ÷ size；0 表示用 kind 預設。 */
@@ -177,7 +185,7 @@ data class PadControlParams(
     /** 夾到合法範圍；解析外部 JSON 後一律走一次。 */
     fun sanitized(): PadControlParams = copy(
         deadZone = deadZone.coerceIn(0f, 0.5f),
-        sensitivity = sensitivity.coerceIn(0.5f, 2f),
+        sensitivity = sensitivity.coerceIn(0.25f, 5f),
         widthRatio = widthRatio.coerceIn(0f, 8f),
         heightRatio = heightRatio.coerceIn(0f, 8f),
         centerDeadZone = centerDeadZone.coerceIn(0f, 0.6f),
@@ -201,11 +209,18 @@ data class PadControlSpec(
     val visible: Boolean = true,
     val params: PadControlParams = PadControlParams(),
 ) {
+    /** STICK_RIGHT dengan [StickMode.SWIPE]: area geser kamera, bukan joystick bulat. */
+    val isSwipeZone: Boolean
+        get() = kind == PadControlKind.STICK_RIGHT && params.stickMode == StickMode.SWIPE
+
+    /** Opasitas minimum; area SWIPE boleh 0.0 (tak terlihat tapi tetap menerima sentuhan). */
+    val minOpacity: Float get() = if (isSwipeZone) 0f else MIN_OPACITY
+
     fun sanitized(): PadControlSpec = copy(
         centerX = centerX.coerceIn(0f, 1f),
         centerY = centerY.coerceIn(0f, 1f),
         size = size.coerceIn(MIN_SIZE, MAX_SIZE),
-        opacity = opacity.coerceIn(MIN_OPACITY, 1f),
+        opacity = opacity.coerceIn(minOpacity, 1f),
         params = params.sanitized(),
     )
 
@@ -214,6 +229,18 @@ data class PadControlSpec(
         const val MAX_SIZE: Float = 1f
         const val MIN_OPACITY: Float = 0.05f
     }
+}
+
+/**
+ * Ukuran bawaan area [StickMode.SWIPE] bila `widthRatio` / `heightRatio` bernilai 0.
+ *
+ * Rasio dikali `size` × sisi pendek layar: dengan `size = 0.5` di layar landscape 16:9
+ * area kira-kira menutup separuh kanan layar (lebar ≈ 0.9 × sisi pendek, tinggi ≈ 1.0 × sisi pendek
+ * pada 1.8 / 2.0).
+ */
+object SwipeZone {
+    const val DEFAULT_WIDTH_RATIO: Float = 1.8f
+    const val DEFAULT_HEIGHT_RATIO: Float = 2.0f
 }
 
 /** 一套佈局。[version] 不符時 [PadLayoutJson.decode] 會失敗。 */
@@ -256,8 +283,17 @@ data class PadControlBox(
 /** 把比例換算成畫布上的像素盒子。 */
 fun PadControlSpec.boxIn(width: Float, height: Float): PadControlBox {
     val shortSide = min(width, height)
-    val wr = if (params.widthRatio > 0f) params.widthRatio else kind.defaultWidthRatio
-    val hr = if (params.heightRatio > 0f) params.heightRatio else kind.defaultHeightRatio
+    val swipe = isSwipeZone
+    val wr = when {
+        params.widthRatio > 0f -> params.widthRatio
+        swipe -> SwipeZone.DEFAULT_WIDTH_RATIO
+        else -> kind.defaultWidthRatio
+    }
+    val hr = when {
+        params.heightRatio > 0f -> params.heightRatio
+        swipe -> SwipeZone.DEFAULT_HEIGHT_RATIO
+        else -> kind.defaultHeightRatio
+    }
     return PadControlBox(
         centerX = centerX * width,
         centerY = centerY * height,
@@ -311,7 +347,9 @@ fun PadControlSpec.containsPoint(x: Float, y: Float, width: Float, height: Float
     if (box.halfWidth <= 0f || box.halfHeight <= 0f) return false
     val dx = (x - box.centerX) / box.halfWidth
     val dy = (y - box.centerY) / box.halfHeight
-    return if (kind.isRound) dx * dx + dy * dy <= 1f else dx in -1f..1f && dy in -1f..1f
+    // Area SWIPE selalu persegi panjang: elips akan membuang sudut-sudut area yang lebar.
+    val round = kind.isRound && !isSwipeZone
+    return if (round) dx * dx + dy * dy <= 1f else dx in -1f..1f && dy in -1f..1f
 }
 
 /** Bit tombol yang dikirim saat kontrol ini ditekan; COMBO memakai comboMask. */
