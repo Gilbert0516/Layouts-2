@@ -32,6 +32,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.IntSize
+import androidx.compose.ui.unit.dp
 import com.dylan.remotepad.core.input.layout.PadControlKind
 import com.dylan.remotepad.core.input.layout.PadControlSpec
 import com.dylan.remotepad.core.input.layout.PadLayout
@@ -107,6 +108,8 @@ fun PadCanvas(
     selectedIndex: Int? = null,
     showHidden: Boolean = false,
     isPs5: Boolean = true,
+    /** Layout Editor: area SWIPE digambar dengan garis batas dan label walau opasitasnya 0. */
+    editorMode: Boolean = false,
 ) {
     val density = LocalDensity.current
     val appContext = LocalContext.current.applicationContext
@@ -176,8 +179,12 @@ fun PadCanvas(
         val w = canvasSize.width.toFloat()
         val h = canvasSize.height.toFloat()
         if (w <= 0f || h <= 0f) return@Box
-        layout.controls.forEachIndexed { index, spec ->
-            if (!spec.visible && !showHidden) return@forEachIndexed
+        // Area SWIPE digambar paling dulu (lapisan paling belakang) supaya tombol tetap di atasnya;
+        // sortedBy stabil, jadi urutan kontrol lain tidak berubah.
+        val drawOrder = layout.controls.indices.sortedBy { if (layout.controls[it].isSwipeZone) 0 else 1 }
+        drawOrder.forEach { index ->
+            val spec = layout.controls[index]
+            if (!spec.visible && !showHidden) return@forEach
             val box = spec.boxIn(w, h)
             val pressed = index in visual.pressed
             val hiddenAlpha = if (spec.visible) 1f else 0.35f
@@ -192,7 +199,11 @@ fun PadCanvas(
                 modifier = Modifier
                     .offset { IntOffset(left.roundToInt(), top.roundToInt()) }
                     .size(width = with(density) { box.width.toDp() }, height = with(density) { box.height.toDp() })
-                    .graphicsLayer { this.alpha = spec.opacity * alpha * hiddenAlpha }
+                    .graphicsLayer {
+                        // Di editor outline area SWIPE harus tetap terlihat walau opacity 0.
+                        val controlAlpha = if (spec.isSwipeZone && editorMode) 1f else spec.opacity
+                        this.alpha = controlAlpha * alpha * hiddenAlpha
+                    }
                     .then(
                         if (selectedIndex == index) {
                             val selection = if (colors.hasAccent) colors.accent else colors.primaryBright
@@ -210,6 +221,7 @@ fun PadCanvas(
                     boxWidth = with(density) { box.width.toDp() },
                     boxHeight = with(density) { box.height.toDp() },
                     isPs5 = isPs5,
+                    editorMode = editorMode,
                 )
             }
         }
@@ -225,9 +237,14 @@ private fun ControlView(
     boxWidth: Dp,
     boxHeight: Dp,
     isPs5: Boolean,
+    editorMode: Boolean,
 ) {
     val colors = RemotePadTheme.colors
     val shapes = RemotePadTheme.shapes
+    if (spec.isSwipeZone) {
+        SwipeZoneView(spec, pressed, editorMode)
+        return
+    }
     if (spec.kind.isStick) {
         // Joystick: gambar dasar (kunci biasa) + gambar bulatan yang ikut bergerak (kunci + _KNOB)
         val stickBase = ButtonSkins.get(spec.skinKey)
@@ -374,6 +391,40 @@ private fun ControlView(
                 }
             }
         }
+    }
+}
+
+/**
+ * Area swipe-to-look. Saat bermain hanya tampil samar sesuai `opacity` (0.0 = tak terlihat, tetap aktif);
+ * di Layout Editor selalu ada garis batas tipis dan label SWIPE.
+ */
+@Composable
+private fun SwipeZoneView(spec: PadControlSpec, pressed: Boolean, editorMode: Boolean) {
+    val colors = RemotePadTheme.colors
+    val shapes = RemotePadTheme.shapes
+    if (editorMode) {
+        Box(
+            modifier = Modifier
+                .fillMaxSize()
+                .background(colors.padFill.copy(alpha = 0.6f * spec.opacity), shapes.panel)
+                .border(1.dp, colors.primaryBright.copy(alpha = 0.6f), shapes.panel),
+            contentAlignment = Alignment.Center,
+        ) {
+            Text(
+                text = "SWIPE",
+                style = RemotePadTheme.type.label.localized(),
+                color = colors.text.copy(alpha = 0.8f),
+                maxLines = 1,
+                softWrap = false,
+            )
+        }
+    } else {
+        Box(
+            modifier = Modifier
+                .fillMaxSize()
+                .background(if (pressed) colors.padPressed.copy(alpha = 0.35f) else colors.padFill, shapes.panel)
+                .border(shapes.padStrokeWidth, colors.padStroke, shapes.panel),
+        )
     }
 }
 
