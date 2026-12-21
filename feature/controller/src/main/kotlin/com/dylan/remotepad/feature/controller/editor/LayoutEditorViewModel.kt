@@ -11,6 +11,7 @@ import com.dylan.remotepad.core.input.layout.PadControlSpec
 import com.dylan.remotepad.core.input.layout.PadLayout
 import com.dylan.remotepad.core.input.layout.PadLayoutJson
 import com.dylan.remotepad.core.input.layout.PadOrientation
+import com.dylan.remotepad.core.input.layout.separatedDpad
 import com.dylan.remotepad.core.input.layout.toPadLayout
 import com.dylan.remotepad.core.input.layout.toStored
 import com.dylan.remotepad.feature.controller.ControllerRoutes
@@ -195,6 +196,18 @@ class LayoutEditorViewModel @Inject constructor(
         val index = state.selectedIndex ?: return
         if (layout.controls.getOrNull(index)?.kind != PadControlKind.COMBO) return
         val edited = layout.copy(controls = layout.controls.filterIndexed { i, _ -> i != index })
+        _uiState.update { it.copy(layout = fork(edited, it), isBuiltIn = false, dirty = true, selectedIndex = null) }
+    }
+
+    /** Pecah D-pad terpilih menjadi 4 tombol terpisah (atas, bawah, kiri, kanan). */
+    fun splitSelectedDpad() {
+        val state = _uiState.value
+        val layout = state.layout ?: return
+        val index = state.selectedIndex ?: return
+        val spec = layout.controls.getOrNull(index) ?: return
+        if (spec.kind != PadControlKind.DPAD) return
+        val parts = spec.separatedDpad(width, height)
+        val edited = layout.copy(controls = layout.controls.filterIndexed { i, _ -> i != index } + parts)
         _uiState.update { it.copy(layout = fork(edited, it), isBuiltIn = false, dirty = true, selectedIndex = null) }
     }
 
