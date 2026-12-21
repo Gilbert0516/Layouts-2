@@ -37,6 +37,7 @@ import com.dylan.remotepad.core.input.layout.StickDpadMode
 import com.dylan.remotepad.core.input.layout.StickMode
 import com.dylan.remotepad.core.input.layout.TogglePill
 import com.dylan.remotepad.core.input.layout.boxIn
+import com.dylan.remotepad.core.input.layout.skinKey
 import com.dylan.remotepad.core.input.touch.DpadDirection
 import com.dylan.remotepad.core.input.touch.PadVisual
 import com.dylan.remotepad.core.ui.components.RpMicIcon
@@ -224,7 +225,7 @@ private fun ControlView(
 ) {
     val colors = RemotePadTheme.colors
     val shapes = RemotePadTheme.shapes
-    val skin = ButtonSkins.get(spec.kind)
+    val skin = ButtonSkins.get(spec.skinKey)
     if (skin != null) {
         Image(
             bitmap = skin,
@@ -321,6 +322,17 @@ private fun ControlView(
                 contentDescription = PadLabels.of(spec.kind, isPs5),
             )
         }
+
+        // Tombol COMBO: lingkaran dengan teks dari comboLabel (mis. "L1+R1").
+        PadControlKind.COMBO ->
+            SmallButton(
+                label = spec.params.comboLabel.ifBlank { "+" },
+                pressed = pressed,
+                round = true,
+                showLabel = true,
+                width = boxWidth,
+                height = boxHeight,
+            )
 
         PadControlKind.TOUCHPAD -> {
             val points = visual.touchpadPoints[index].orEmpty()
