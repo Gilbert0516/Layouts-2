@@ -68,7 +68,10 @@ import com.dylan.remotepad.core.input.layout.PadControlKind
 import com.dylan.remotepad.core.input.layout.PadControlSpec
 import com.dylan.remotepad.core.input.layout.StickMode
 import com.dylan.remotepad.core.input.layout.SwipeZone
+import com.dylan.remotepad.core.input.layout.SwitchTrigger
 import com.dylan.remotepad.core.input.layout.skinKey
+import com.dylan.remotepad.core.input.layout.supportsAutoActions
+import com.dylan.remotepad.core.input.layout.supportsLayoutSwitch
 import com.dylan.remotepad.core.session.ControllerButton
 import com.dylan.remotepad.core.input.touch.PadVisual
 import com.dylan.remotepad.core.ui.components.PrimaryButton
@@ -249,6 +252,11 @@ fun LayoutEditorScreen(
                     onAddCombo = { viewModel.setComboDialogOpen(true) },
                     onRemoveCombo = viewModel::removeSelected,
                     onSplitDpad = viewModel::splitSelectedDpad,
+                    onAutoHold = viewModel::setAutoHold,
+                    onTurbo = viewModel::setTurbo,
+                    onTurboRate = viewModel::cycleTurboHz,
+                    onPickSwitchTarget = { viewModel.setSwitchDialogOpen(true) },
+                    onSwitchTrigger = viewModel::toggleSwitchTrigger,
                 )
             }
             AnimatedVisibility(
@@ -300,6 +308,19 @@ fun LayoutEditorScreen(
             )
         }
 
+        if (state.switchDialogOpen) {
+            val switchSpec = state.selectedIndex?.let { state.layout?.controls?.getOrNull(it) }
+            SwitchTargetDialog(
+                choices = state.layoutChoices.filter { it.id != state.layout?.id },
+                selectedId = switchSpec?.params?.switchLayoutId.orEmpty(),
+                onPick = { id ->
+                    viewModel.setSwitchTarget(id)
+                    viewModel.setSwitchDialogOpen(false)
+                },
+                onDismiss = { viewModel.setSwitchDialogOpen(false) },
+            )
+        }
+
         if (state.comboDialogOpen) {
             ComboDialog(
                 onAdd = viewModel::addCombo,
@@ -325,6 +346,7 @@ private val comboChoices: List<ComboChoice> = listOf(
     ComboChoice("SHR", "Share / Create", ControllerButton.SHARE),
     ComboChoice("PS", "Tombol PS", ControllerButton.PS),
     ComboChoice("TP", "Klik touchpad", ControllerButton.TOUCHPAD),
+    ComboChoice("LAY", "Hanya pindah layout (tanpa tombol)", 0),
     ComboChoice("\u2191", "D-pad atas", ControllerButton.DPAD_UP),
     ComboChoice("\u2193", "D-pad bawah", ControllerButton.DPAD_DOWN),
     ComboChoice("\u2190", "D-pad kiri", ControllerButton.DPAD_LEFT),
@@ -526,6 +548,11 @@ private fun EditorPanel(
     onAddCombo: () -> Unit,
     onRemoveCombo: () -> Unit,
     onSplitDpad: () -> Unit,
+    onAutoHold: (Boolean) -> Unit,
+    onTurbo: (Boolean) -> Unit,
+    onTurboRate: () -> Unit,
+    onPickSwitchTarget: () -> Unit,
+    onSwitchTrigger: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
     val colors = RemotePadTheme.colors
@@ -622,6 +649,53 @@ private fun EditorPanel(
             if (selected.kind == PadControlKind.COMBO) {
                 SettingRow(title = "Hapus tombol ini", onClick = onRemoveCombo)
             }
+            if (selected.kind.supportsAutoActions) {
+                val params = selected.params
+                SettingRow(
+                    title = "Tahan otomatis",
+                    subtitle = "Ketuk sekali = tertahan terus, ketuk lagi = lepas",
+                    value = if (params.autoHold) "Aktif" else "Mati",
+                    onClick = { onAutoHold(!params.autoHold) },
+                )
+                SettingRow(
+                    title = "Tekan otomatis (turbo)",
+                    subtitle = "Ditekan-lepas sendiri selama ditahan",
+                    value = if (params.turbo) "Aktif" else "Mati",
+                    onClick = { onTurbo(!params.turbo) },
+                )
+                if (params.turbo) {
+                    SettingRow(
+                        title = "Kecepatan turbo",
+                        value = params.turboHz.toString() + " kali/detik",
+                        onClick = onTurboRate,
+                    )
+                }
+            }
+            if (selected.kind.supportsLayoutSwitch) {
+                val params = selected.params
+                val switchName = when {
+                    params.switchLayoutId.isBlank() -> "Tidak ada"
+                    else -> state.layoutChoices.firstOrNull { it.id == params.switchLayoutId }?.name
+                        ?: "(layout tidak ditemukan)"
+                }
+                SettingRow(
+                    title = "Pindah layout",
+                    subtitle = if (selected.kind == PadControlKind.STICK_DPAD_TOGGLE) {
+                        "Hanya saat dalam mode D-pad"
+                    } else {
+                        "Pindah ke layout lain saat tombol ini dipakai"
+                    },
+                    value = switchName,
+                    onClick = onPickSwitchTarget,
+                )
+                if (params.switchLayoutId.isNotBlank()) {
+                    SettingRow(
+                        title = "Pindah saat",
+                        value = if (params.switchTrigger == SwitchTrigger.PRESS) "Ditekan (menetap)" else "Ditahan (kembali saat dilepas)",
+                        onClick = onSwitchTrigger,
+                    )
+                }
+            }
         }
 
         SectionLabel(text = stringResource(R.string.editor_section_layout))
@@ -637,4 +711,43 @@ private fun EditorPanel(
             TextActionButton(text = stringResource(R.string.editor_unsaved), onClick = {}, enabled = false)
         }
     }
+}
+
+/** Pilih layout tujuan untuk tombol "pindah layout". */
+@Composable
+private fun SwitchTargetDialog(
+    choices: List<LayoutChoice>,
+    selectedId: String,
+    onPick: (String) -> Unit,
+    onDismiss: () -> Unit,
+) {
+    RpDialog(
+        title = "Pindah layout",
+        text = "Pilih layout tujuan. Saat tombol ini dipakai, layar pindah ke layout tersebut.",
+        confirmText = "Tutup",
+        onConfirm = onDismiss,
+        onDismissRequest = onDismiss,
+        content = {
+            Column(
+                modifier = Modifier
+                    .heightIn(max = 240.dp)
+                    .verticalScroll(rememberScrollState()),
+            ) {
+                SettingRow(
+                    title = "Tidak pindah layout",
+                    value = if (selectedId.isBlank()) "dipilih" else null,
+                    onClick = { onPick("") },
+                    dense = true,
+                )
+                choices.forEach { choice ->
+                    SettingRow(
+                        title = choice.name,
+                        value = if (choice.id == selectedId) "dipilih" else null,
+                        onClick = { onPick(choice.id) },
+                        dense = true,
+                    )
+                }
+            }
+        },
+    )
 }
