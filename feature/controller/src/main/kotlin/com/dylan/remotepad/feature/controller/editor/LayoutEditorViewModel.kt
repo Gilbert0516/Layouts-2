@@ -3,6 +3,7 @@ package com.dylan.remotepad.feature.controller.editor
 import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.dylan.remotepad.core.data.db.LayoutOrientation
 import com.dylan.remotepad.core.data.repo.PadLayoutRepository
 import com.dylan.remotepad.core.input.layout.BuiltInLayouts
 import com.dylan.remotepad.core.input.layout.PadControlKind
@@ -12,6 +13,7 @@ import com.dylan.remotepad.core.input.layout.PadLayout
 import com.dylan.remotepad.core.input.layout.PadLayoutJson
 import com.dylan.remotepad.core.input.layout.PadOrientation
 import com.dylan.remotepad.core.input.layout.StickMode
+import com.dylan.remotepad.core.input.layout.SwitchTrigger
 import com.dylan.remotepad.core.input.layout.separatedDpad
 import com.dylan.remotepad.core.input.layout.toPadLayout
 import com.dylan.remotepad.core.input.layout.toStored
@@ -48,7 +50,13 @@ data class EditorUiState(
     val panelPinned: Boolean = false,
     val dragging: Boolean = false,
     val comboDialogOpen: Boolean = false,
+    /** Daftar layout tujuan untuk tombol "pindah layout" (arah yang sama dengan layout yang diedit). */
+    val layoutChoices: List<LayoutChoice> = emptyList(),
+    val switchDialogOpen: Boolean = false,
 )
+
+/** Satu layout yang bisa dijadikan tujuan tombol "pindah layout". */
+data class LayoutChoice(val id: String, val name: String)
 
 /** 面板停靠的一側；START／END 交給 UI 依語系方向解讀。 */
 enum class PanelSide { START, END }
@@ -85,6 +93,13 @@ class LayoutEditorViewModel @Inject constructor(
                 ?: BuiltInLayouts.defaultFor(orientation)
             val builtIn = stored?.isBuiltIn ?: (BuiltInLayouts.byId(layout.id) != null)
             _uiState.update { it.copy(layout = layout, isBuiltIn = builtIn) }
+        }
+        viewModelScope.launch {
+            val dataOrientation =
+                if (orientation == PadOrientation.PORTRAIT) LayoutOrientation.PORTRAIT else LayoutOrientation.LANDSCAPE
+            repository.observeLayouts(dataOrientation).collect { rows ->
+                _uiState.update { state -> state.copy(layoutChoices = rows.map { LayoutChoice(it.layoutId, it.name) }) }
+            }
         }
     }
 
@@ -183,7 +198,7 @@ class LayoutEditorViewModel @Inject constructor(
     /** Tambah tombol baru (satu tombol = tombol tambahan, beberapa = kombinasi) di tengah layar. */
     fun addCombo(mask: Int, label: String) {
         val layout = _uiState.value.layout ?: return
-        if (mask == 0) return
+        if (mask == 0 && label.isBlank()) return
         val spec = PadControlSpec(
             kind = PadControlKind.COMBO,
             centerX = 0.5f,
@@ -228,6 +243,36 @@ class LayoutEditorViewModel @Inject constructor(
         val edited = layout.copy(controls = layout.controls.filterIndexed { i, _ -> i != index } + parts)
         _uiState.update { it.copy(layout = fork(edited, it), isBuiltIn = false, dirty = true, selectedIndex = null) }
     }
+
+    /** Tahan otomatis: ketuk sekali = tertahan terus, ketuk lagi = lepas. */
+    fun setAutoHold(on: Boolean) = editSelected { spec, _ -> spec.copy(params = spec.params.copy(autoHold = on)) }
+
+    /** Tekan otomatis (turbo): ditekan-lepas sendiri selama ditahan. */
+    fun setTurbo(on: Boolean) = editSelected { spec, _ -> spec.copy(params = spec.params.copy(turbo = on)) }
+
+    /** Ganti kecepatan turbo bergilir: 5, 10, 15, 20 kali per detik. */
+    fun cycleTurboHz() = editSelected { spec, _ ->
+        val hz = spec.params.turboHz
+        val next = when {
+            hz < 5 -> 5
+            hz < 10 -> 10
+            hz < 15 -> 15
+            hz < 20 -> 20
+            else -> 5
+        }
+        spec.copy(params = spec.params.copy(turboHz = next))
+    }
+
+    /** Layout tujuan tombol terpilih; string kosong = tidak pindah layout. */
+    fun setSwitchTarget(layoutId: String) =
+        editSelected { spec, _ -> spec.copy(params = spec.params.copy(switchLayoutId = layoutId)) }
+
+    fun toggleSwitchTrigger() = editSelected { spec, _ ->
+        val next = if (spec.params.switchTrigger == SwitchTrigger.PRESS) SwitchTrigger.HOLD else SwitchTrigger.PRESS
+        spec.copy(params = spec.params.copy(switchTrigger = next))
+    }
+
+    fun setSwitchDialogOpen(open: Boolean) = _uiState.update { it.copy(switchDialogOpen = open) }
 
     fun setPresetMenuOpen(open: Boolean) = _uiState.update { it.copy(presetMenuOpen = open) }
 
