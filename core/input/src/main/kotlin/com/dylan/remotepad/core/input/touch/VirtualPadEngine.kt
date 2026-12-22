@@ -6,9 +6,12 @@ import com.dylan.remotepad.core.input.layout.PadLayout
 import com.dylan.remotepad.core.input.layout.PadStickSide
 import com.dylan.remotepad.core.input.layout.StickDpadMode
 import com.dylan.remotepad.core.input.layout.StickMode
+import com.dylan.remotepad.core.input.layout.SwitchTrigger
 import com.dylan.remotepad.core.input.layout.boxIn
 import com.dylan.remotepad.core.input.layout.effectiveMask
 import com.dylan.remotepad.core.input.layout.containsPoint
+import com.dylan.remotepad.core.input.layout.supportsAutoActions
+import com.dylan.remotepad.core.input.layout.supportsLayoutSwitch
 import com.dylan.remotepad.core.input.layout.togglePillContains
 import com.dylan.remotepad.core.session.ControllerButton
 import com.dylan.remotepad.core.session.ControllerState
@@ -20,8 +23,12 @@ import kotlin.math.exp
 import kotlin.math.hypot
 import kotlin.math.roundToInt
 import kotlin.math.sqrt
+import kotlinx.coroutines.channels.BufferOverflow
+import kotlinx.coroutines.flow.MutableSharedFlow
 import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.SharedFlow
 import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asSharedFlow
 import kotlinx.coroutines.flow.asStateFlow
 
 /** 引擎可調參數。 */
@@ -74,6 +81,21 @@ class VirtualPadEngine(
 
     private val _output = MutableStateFlow(PadEngineOutput())
 
+    private val _layoutSwitches = MutableSharedFlow<PadLayoutSwitch>(
+        extraBufferCapacity = 16,
+        onBufferOverflow = BufferOverflow.DROP_OLDEST,
+    )
+
+    /** Permintaan pindah layout dari tombol (lihat PadControlParams.switchLayoutId). */
+    val layoutSwitches: SharedFlow<PadLayoutSwitch> = _layoutSwitches.asSharedFlow()
+
+    /** Event pindah layout yang menunggu dikirim setelah state engine selesai diubah. */
+    private val pendingSwitches = ArrayList<PadLayoutSwitch>()
+
+    /** Tombol tahan-otomatis yang sedang terkunci (indeks kontrol) dan kapan mulai terkunci. */
+    private val latched = HashSet<Int>()
+    private val latchStartMs = HashMap<Int, Long>()
+
     /** 最新輸出；StateFlow 本身會合併連續更新。 */
     val output: StateFlow<PadEngineOutput> = _output.asStateFlow()
 
@@ -82,8 +104,76 @@ class VirtualPadEngine(
     fun setLayout(newLayout: PadLayout) {
         layout = newLayout.sanitized()
         controls = layout.controls
-        bindings.clear()
+        clearBindings()
+        latched.clear()
+        latchStartMs.clear()
         publish(0L)
+        flushSwitches()
+    }
+
+    /**
+     * Ganti layout tanpa memutus jari yang sedang menekan (dipakai tombol "pindah layout").
+     *
+     * Jari yang menekan tombol dicocokkan ke tombol yang sama di layout baru; kalau tombolnya tidak ada,
+     * tombol tetap tertekan sampai jari diangkat. Tahan-otomatis tetap terkunci hanya bila layout baru
+     * punya tombol yang sama dengan tahan-otomatis aktif, selain itu dilepas supaya tidak nyangkut.
+     */
+    fun switchLayout(newLayout: PadLayout) {
+        val next = newLayout.sanitized()
+        // Host boleh menerapkan ulang layout yang sama (mis. setelah pengaturan berubah).
+        if (next == layout) return
+        val oldControls = controls
+        layout = next
+        controls = next.controls
+
+        val carriedLatches = HashMap<Int, Long>()
+        for (index in latched) {
+            val old = oldControls.getOrNull(index) ?: continue
+            val target = findSameControl(old) ?: continue
+            if (controls[target].params.autoHold) carriedLatches[target] = latchStartMs[index] ?: 0L
+        }
+        latched.clear()
+        latchStartMs.clear()
+        latched += carriedLatches.keys
+        latchStartMs.putAll(carriedLatches)
+
+        val iterator = bindings.entries.iterator()
+        while (iterator.hasNext()) {
+            val binding = iterator.next().value
+            if (binding.detached) continue
+            val old = oldControls.getOrNull(binding.controlIndex)
+            var target = if (old == null) null else findSameControl(old)
+            // D-pad yang pindah tempat akan membaca arah yang salah: pertahankan arah lama saja.
+            if (target != null && old?.actsAsDpad() == true &&
+                !controls[target].containsPoint(binding.lastX, binding.lastY, width, height)
+            ) {
+                target = null
+            }
+            if (target != null) {
+                binding.controlIndex = target
+                updateBinding(binding, binding.lastX, binding.lastY, binding.lastMotionMs)
+            } else if (old != null && (old.kind.supportsLayoutSwitch || binding.holdSwitch)) {
+                carry(binding, old)
+            } else {
+                iterator.remove()
+            }
+        }
+        publish(0L)
+    }
+
+    /** Lepaskan jari dari kontrol lama, tapi tombolnya tetap tertekan sampai jari diangkat. */
+    private fun carry(binding: PointerBinding, old: PadControlSpec) {
+        val latching = old.kind.supportsAutoActions && old.params.autoHold
+        if (!latching) {
+            when {
+                old.kind == PadControlKind.L2 -> binding.carryL2 = TRIGGER_MAX
+                old.kind == PadControlKind.R2 -> binding.carryR2 = TRIGGER_MAX
+                old.actsAsDpad() -> binding.carryMask = binding.directions.toMask()
+                else -> binding.carryMask = old.effectiveMask
+            }
+        }
+        binding.detached = true
+        binding.controlIndex = -1
     }
 
     fun setConsoleGeneration(ps5: Boolean) {
@@ -95,8 +185,9 @@ class VirtualPadEngine(
         if (this.width == width && this.height == height) return
         this.width = width
         this.height = height
-        bindings.clear()
+        clearBindings()
         publish(0L)
+        flushSwitches()
     }
 
     /** 併入最新的感測器資料；null 表示沒有感測器。 */
@@ -127,9 +218,76 @@ class VirtualPadEngine(
         }
         bindings[pointerId] = binding
         updateBinding(binding, x, y, nowMs)
+        onControlPressed(index, spec, binding, nowMs)
         publish(nowMs)
+        flushSwitches()
         return true
     }
+
+    /** Tombol baru ditekan: kunci/lepas tahan-otomatis dan minta pindah layout bila diatur. */
+    private fun onControlPressed(index: Int, spec: PadControlSpec, binding: PointerBinding, nowMs: Long) {
+        if (spec.kind.supportsAutoActions && spec.params.autoHold) {
+            if (!latched.remove(index)) {
+                latched += index
+                latchStartMs[index] = nowMs
+            } else {
+                latchStartMs.remove(index)
+            }
+        }
+        // Kontrol gabungan hanya dianggap tombol saat sedang dalam mode D-pad.
+        val isButton = spec.kind.supportsLayoutSwitch && !spec.actsAsStick()
+        val target = spec.params.switchLayoutId
+        if (isButton && target.isNotBlank()) {
+            val hold = spec.params.switchTrigger == SwitchTrigger.HOLD
+            binding.holdSwitch = hold
+            pendingSwitches += PadLayoutSwitch(target, hold)
+        }
+    }
+
+    /** Tombol "pindah layout saat ditahan" dilepas: minta host kembali ke layout sebelumnya. */
+    private fun releaseSwitch(binding: PointerBinding) {
+        if (!binding.holdSwitch) return
+        binding.holdSwitch = false
+        // Kembali ke layout asal hanya setelah tombol "tahan" terakhir dilepas.
+        if (bindings.values.none { it !== binding && it.holdSwitch }) {
+            pendingSwitches += PadLayoutSwitch(null, true)
+        }
+    }
+
+    /**
+     * Kirim event pindah layout. Dipanggil paling akhir: host boleh langsung memanggil
+     * [switchLayout] dari dalam collector, jadi state engine harus sudah konsisten.
+     */
+    private fun flushSwitches() {
+        if (pendingSwitches.isEmpty()) return
+        val events = pendingSwitches.toList()
+        pendingSwitches.clear()
+        for (event in events) _layoutSwitches.tryEmit(event)
+    }
+
+    private fun clearBindings() {
+        for (binding in bindings.values) releaseSwitch(binding)
+        bindings.clear()
+    }
+
+    private fun findSameControl(old: PadControlSpec): Int? {
+        var best: Int? = null
+        var bestDistance = Float.MAX_VALUE
+        controls.forEachIndexed { index, spec ->
+            if (!spec.visible || !spec.isSameControlAs(old)) return@forEachIndexed
+            val distance = hypot(spec.centerX - old.centerX, spec.centerY - old.centerY)
+            if (distance < bestDistance) {
+                best = index
+                bestDistance = distance
+            }
+        }
+        return best
+    }
+
+    private fun PadControlSpec.isSameControlAs(other: PadControlSpec): Boolean =
+        kind == other.kind &&
+            isSwipeZone == other.isSwipeZone &&
+            (kind != PadControlKind.COMBO || params.comboMask == other.params.comboMask)
 
     /** @return 這個 pointer 是否綁在控件上；沒綁的話上層不該吃掉事件（長按面板要靠它）。 */
     fun onPointerMove(pointerId: Int, x: Float, y: Float, nowMs: Long): Boolean {
@@ -145,6 +303,7 @@ class VirtualPadEngine(
     /** @return 這個 pointer 是否綁在控件上。 */
     fun onPointerUp(pointerId: Int, nowMs: Long): Boolean {
         val binding = bindings.remove(pointerId) ?: return false
+        releaseSwitch(binding)
         val spec = controls.getOrNull(binding.controlIndex)
         if (spec?.kind == PadControlKind.TOUCHPAD) {
             val shortSide = minOf(width, height)
@@ -153,13 +312,16 @@ class VirtualPadEngine(
             if (isTap) tapPulseUntil = nowMs + options.tapPulseMillis
         }
         publish(nowMs)
+        flushSwitches()
         return true
     }
 
     /** @return 這個 pointer 是否綁在控件上。 */
     fun onPointerCancel(pointerId: Int, nowMs: Long): Boolean {
-        bindings.remove(pointerId) ?: return false
+        val binding = bindings.remove(pointerId) ?: return false
+        releaseSwitch(binding)
         publish(nowMs)
+        flushSwitches()
         return true
     }
 
@@ -182,13 +344,29 @@ class VirtualPadEngine(
                 changed = true
             }
         }
-        if (changed) publish(nowMs)
+        if (changed || turboRunning()) publish(nowMs)
+    }
+
+    /** Ada tombol turbo yang sedang aktif (ditekan jari atau terkunci): keluarannya berdenyut menurut waktu. */
+    private fun turboRunning(): Boolean {
+        for (binding in bindings.values) {
+            if (binding.inert || binding.detached) continue
+            val spec = controls.getOrNull(binding.controlIndex) ?: continue
+            if (spec.kind.supportsAutoActions && spec.params.turbo && !spec.params.autoHold) return true
+        }
+        for (index in latched) {
+            if (controls.getOrNull(index)?.params?.turbo == true) return true
+        }
+        return false
     }
 
     fun reset(nowMs: Long = 0L) {
-        bindings.clear()
+        clearBindings()
+        latched.clear()
+        latchStartMs.clear()
         tapPulseUntil = 0L
         publish(nowMs)
+        flushSwitches()
     }
 
     /**
@@ -205,14 +383,19 @@ class VirtualPadEngine(
         val updated = spec.copy(params = spec.params.copy(toggleMode = next))
         layout = layout.copy(controls = layout.controls.mapIndexed { i, c -> if (i == index) updated else c })
         controls = layout.controls
-        bindings.entries.removeAll { it.value.controlIndex == index }
+        val dropped = bindings.filterValues { it.controlIndex == index }
+        for ((pointerId, binding) in dropped) {
+            bindings.remove(pointerId)
+            releaseSwitch(binding)
+        }
         publish(nowMs)
+        flushSwitches()
     }
 
     // ---- 內部 ----
 
     private class PointerBinding(
-        val controlIndex: Int,
+        var controlIndex: Int,
         val downX: Float,
         val downY: Float,
         val downMs: Long,
@@ -227,6 +410,15 @@ class VirtualPadEngine(
         var stickY: Float = 0f
         var directions: Set<DpadDirection> = emptySet()
         var triggerValue: Int = 0
+
+        /** Tombol "pindah layout saat ditahan" yang jarinya belum diangkat. */
+        var holdSwitch: Boolean = false
+
+        /** Jari terlepas dari kontrolnya karena layout berganti; tombolnya tetap tertekan (carry*) sampai jari diangkat. */
+        var detached: Boolean = false
+        var carryMask: Int = 0
+        var carryL2: Int = 0
+        var carryR2: Int = 0
 
         // ---- SWIPE (hanya dipakai bila isSwipe) ----
         var isSwipe: Boolean = false
@@ -418,9 +610,33 @@ class VirtualPadEngine(
         val touchpadPoints = HashMap<Int, MutableList<TouchpadPoint>>()
         val touches = ArrayList<Touch>(ControllerButton.TOUCHES_MAX)
 
+        fun addOutput(spec: PadControlSpec) {
+            when (spec.kind) {
+                PadControlKind.L2 -> l2 = maxOf(l2, TRIGGER_MAX)
+                PadControlKind.R2 -> r2 = maxOf(r2, TRIGGER_MAX)
+                else -> buttons = buttons or spec.effectiveMask
+            }
+        }
+
         for (binding in bindings.values) {
             if (binding.inert) continue
+            if (binding.detached) {
+                // Layout berganti saat jari menekan: tombolnya tetap tertekan sampai jari diangkat
+                buttons = buttons or binding.carryMask
+                l2 = maxOf(l2, binding.carryL2)
+                r2 = maxOf(r2, binding.carryR2)
+                continue
+            }
             val spec = controls.getOrNull(binding.controlIndex) ?: continue
+            if (spec.kind.supportsAutoActions) {
+                // Tahan-otomatis: keluarannya dari status terkunci (lihat di bawah), bukan dari jari
+                if (spec.params.autoHold) continue
+                if (spec.params.turbo) {
+                    pressed += binding.controlIndex
+                    if (turboPhaseOn(nowMs - binding.downMs, spec.params.turboHz)) addOutput(spec)
+                    continue
+                }
+            }
             pressed += binding.controlIndex
             when {
                 // 合體控件在搖桿模式時就是它 params 指定的那一根（左或右），與 STICK_* 同一條路徑
@@ -475,6 +691,14 @@ class VirtualPadEngine(
             }
         }
 
+        // Tombol tahan-otomatis yang terkunci tetap menekan walau jari sudah diangkat
+        for (index in latched) {
+            val spec = controls.getOrNull(index) ?: continue
+            pressed += index
+            val startMs = latchStartMs[index] ?: nowMs
+            if (!spec.params.turbo || turboPhaseOn(nowMs - startMs, spec.params.turboHz)) addOutput(spec)
+        }
+
         if (tapPulseUntil != 0L && nowMs < tapPulseUntil) {
             buttons = buttons or ControllerButton.TOUCHPAD
         }
@@ -520,6 +744,12 @@ class VirtualPadEngine(
 
     private companion object {
         const val TRIGGER_MAX = 255
+
+        /** Turbo: setengah siklus ON lalu setengah siklus OFF; siklus pertama selalu mulai ON. */
+        fun turboPhaseOn(elapsedMs: Long, hz: Int): Boolean {
+            val halfPeriodMs = 500f / hz.coerceIn(1, 20)
+            return (elapsedMs.coerceAtLeast(0L) / halfPeriodMs).toLong() % 2L == 0L
+        }
 
         // SWIPE
         const val SWIPE_MIN_DT_MS = 4f
