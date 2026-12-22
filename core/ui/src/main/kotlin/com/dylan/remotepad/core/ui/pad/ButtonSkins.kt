@@ -23,18 +23,10 @@ object ButtonSkins {
     /** Akhiran kunci untuk gambar bulatan joystick (kunci dasar + KNOB_SUFFIX). */
     const val KNOB_SUFFIX: String = "_KNOB"
 
-    private val supported = setOf(
-        PadControlKind.FACE_CROSS, PadControlKind.FACE_MOON, PadControlKind.FACE_BOX, PadControlKind.FACE_PYRAMID,
-        PadControlKind.L1, PadControlKind.R1, PadControlKind.L2, PadControlKind.R2,
-        PadControlKind.L3, PadControlKind.R3,
-        PadControlKind.OPTIONS, PadControlKind.SHARE, PadControlKind.PS, PadControlKind.MIC,
-        PadControlKind.COMBO,
-    )
-
     private val images = mutableStateMapOf<String, ImageBitmap>()
     private var loaded = false
 
-    fun supports(kind: PadControlKind): Boolean = kind in supported
+    fun supports(kind: PadControlKind): Boolean = true
 
     fun get(kind: PadControlKind): ImageBitmap? = images[kind.name]
 
@@ -63,7 +55,7 @@ object ButtonSkins {
                 val raw = context.contentResolver.openInputStream(uri)?.use { BitmapFactory.decodeStream(it) }
                     ?: return@runCatching null
                 val scale = MAX_SIDE / maxOf(raw.width, raw.height)
-                val scaled = if (scale < 1f) {
+                val sized = if (scale < 1f) {
                     Bitmap.createScaledBitmap(
                         raw,
                         (raw.width * scale).roundToInt().coerceAtLeast(1),
@@ -73,12 +65,48 @@ object ButtonSkins {
                 } else {
                     raw
                 }
+                val scaled = trim(sized)
                 File(dir(context), "$key.png").outputStream().use { scaled.compress(Bitmap.CompressFormat.PNG, 100, it) }
                 scaled
             }.getOrNull()
         } ?: return false
         images[key] = bmp.asImageBitmap()
         return true
+    }
+
+    /** Buang tepi transparan supaya gambar pas dengan hitbox. */
+    private fun trim(src: Bitmap): Bitmap {
+        if (!src.hasAlpha()) return src
+        val w = src.width
+        val h = src.height
+        val px = IntArray(w * h)
+        src.getPixels(px, 0, w, 0, 0, w, h)
+        var left = w
+        var top = h
+        var right = -1
+        var bottom = -1
+        for (i in px.indices) {
+            if (px[i] ushr 24 > 8) {
+                left = minOf(left, i % w)
+                right = maxOf(right, i % w)
+                top = minOf(top, i / w)
+                bottom = maxOf(bottom, i / w)
+            }
+        }
+        return if (right < 0) src else Bitmap.createBitmap(src, left, top, right - left + 1, bottom - top + 1)
+    }
+
+    /** Salin gambar ke id baru (agar layout lain tidak ikut berubah); uri null berarti hapus bagian [suffix]. */
+    suspend fun replace(context: Context, old: String, new: String, suffix: String, uri: Uri?): Boolean {
+        val keep = listOf("", KNOB_SUFFIX).filter { it != suffix && old.isNotBlank() }
+        withContext(Dispatchers.IO) {
+            keep.forEach {
+                val file = File(dir(context), "$old$it.png")
+                if (file.exists()) file.copyTo(File(dir(context), "$new$it.png"), overwrite = true)
+            }
+        }
+        keep.forEach { s -> images[old + s]?.let { images[new + s] = it } }
+        return uri == null || set(context, new + suffix, uri)
     }
 
     suspend fun clear(context: Context, key: String) {
