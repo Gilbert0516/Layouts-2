@@ -7,6 +7,7 @@ import com.dylan.remotepad.core.input.layout.PadControlSpec
 import com.dylan.remotepad.core.input.layout.PadLayout
 import com.dylan.remotepad.core.input.layout.PadOrientation
 import com.dylan.remotepad.core.input.layout.StickMode
+import com.dylan.remotepad.core.input.layout.SwitchTrigger
 import com.dylan.remotepad.core.input.layout.boxIn
 import com.dylan.remotepad.core.input.layout.togglePillIn
 import com.dylan.remotepad.core.session.ControllerButton
@@ -16,6 +17,9 @@ import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertFalse
 import kotlin.test.assertTrue
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.runBlocking
 
 class VirtualPadEngineTest {
 
@@ -463,5 +467,109 @@ class VirtualPadEngineTest {
     fun `compact layout reports both toggle modes for drawing`() {
         val e = engine(BuiltInLayouts.streamCompactLandscape())
         assertEquals(2, e.output.value.visual.toggleModes.size)
+    }
+
+    // ---- auto-hold, turbo, pindah layout ----
+
+    private fun custom(vararg controls: PadControlSpec): PadLayout =
+        BuiltInLayouts.standardLandscape().copy(controls = controls.toList())
+
+    private fun button(kind: PadControlKind, x: Float, params: PadControlParams = PadControlParams()) =
+        PadControlSpec(kind = kind, centerX = x, centerY = 0.5f, size = 0.1f, params = params)
+
+    private fun switches(e: VirtualPadEngine, block: () -> Unit): List<PadLayoutSwitch> = runBlocking {
+        val events = ArrayList<PadLayoutSwitch>()
+        val job = launch(Dispatchers.Unconfined) { e.layoutSwitches.collect { events += it } }
+        block()
+        job.cancel()
+        events
+    }
+
+    @Test
+    fun `auto hold latches until tapped again`() {
+        val e = engine(custom(button(PadControlKind.R2, 0.5f, PadControlParams(autoHold = true))))
+        e.onPointerDown(1, 1000f, 500f, 0L)
+        e.onPointerUp(1, 10L)
+        assertEquals(255, e.output.value.state.r2)
+        e.onPointerDown(2, 1000f, 500f, 20L)
+        e.onPointerUp(2, 30L)
+        assertEquals(0, e.output.value.state.r2)
+    }
+
+    @Test
+    fun `turbo pulses while held`() {
+        val params = PadControlParams(turbo = true, turboHz = 10)
+        val e = engine(custom(button(PadControlKind.FACE_CROSS, 0.5f, params)))
+        e.onPointerDown(1, 1000f, 500f, 0L)
+        assertEquals(ControllerButton.CROSS, e.output.value.state.buttons)
+        e.tick(60L)
+        assertEquals(0, e.output.value.state.buttons)
+        e.tick(110L)
+        assertEquals(ControllerButton.CROSS, e.output.value.state.buttons)
+        e.onPointerUp(1, 120L)
+        assertEquals(0, e.output.value.state.buttons)
+    }
+
+    @Test
+    fun `any button kind can switch layout but sticks cannot`() {
+        val params = PadControlParams(switchLayoutId = "car")
+        val kinds = PadControlKind.entries.filter { it != PadControlKind.STICK_DPAD_TOGGLE }
+        for (kind in kinds) {
+            val e = engine(custom(button(kind, 0.5f, params)))
+            val events = switches(e) { e.onPointerDown(1, 1000f, 500f, 0L) }
+            val expected = if (kind.isStick) emptyList() else listOf(PadLayoutSwitch("car", false))
+            assertEquals(expected, events, kind.name)
+        }
+    }
+
+    @Test
+    fun `hold switch returns only after the last holding button is released`() {
+        val params = PadControlParams(switchLayoutId = "aim", switchTrigger = SwitchTrigger.HOLD)
+        val e = engine(custom(button(PadControlKind.L1, 0.2f, params), button(PadControlKind.R1, 0.8f, params)))
+        val events = switches(e) {
+            e.onPointerDown(1, 400f, 500f, 0L)
+            e.onPointerDown(2, 1600f, 500f, 1L)
+            e.onPointerUp(1, 2L)
+            e.onPointerUp(2, 3L)
+        }
+        assertEquals(1, events.count { it.targetId == null })
+        assertEquals(PadLayoutSwitch(null, true), events.last())
+    }
+
+    @Test
+    fun `button stays pressed when the next layout does not have it`() {
+        val e = engine(custom(button(PadControlKind.FACE_PYRAMID, 0.5f)))
+        e.onPointerDown(1, 1000f, 500f, 0L)
+        e.switchLayout(custom(button(PadControlKind.FACE_CROSS, 0.2f)))
+        assertEquals(ControllerButton.PYRAMID, e.output.value.state.buttons)
+        e.onPointerUp(1, 10L)
+        assertEquals(0, e.output.value.state.buttons)
+    }
+
+    @Test
+    fun `reapplying the same layout keeps auto hold`() {
+        val layout = custom(button(PadControlKind.R2, 0.5f, PadControlParams(autoHold = true)))
+        val e = engine(layout)
+        e.onPointerDown(1, 1000f, 500f, 0L)
+        e.onPointerUp(1, 10L)
+        e.switchLayout(layout)
+        assertEquals(255, e.output.value.state.r2)
+    }
+
+    @Test
+    fun `host may switch layout from inside the collector during reset`() {
+        val params = PadControlParams(switchLayoutId = "aim", switchTrigger = SwitchTrigger.HOLD)
+        val base = custom(button(PadControlKind.L1, 0.2f, params), button(PadControlKind.R1, 0.8f, params))
+        val e = engine(base)
+        runBlocking {
+            val job = launch(Dispatchers.Unconfined) {
+                e.layoutSwitches.collect { e.switchLayout(custom(button(PadControlKind.FACE_CROSS, 0.5f))) }
+            }
+            e.onPointerDown(1, 400f, 500f, 0L)
+            e.onPointerDown(2, 1600f, 500f, 1L)
+            e.reset(2L)
+            job.cancel()
+        }
+        assertEquals(0, e.output.value.state.buttons)
     }
 }
