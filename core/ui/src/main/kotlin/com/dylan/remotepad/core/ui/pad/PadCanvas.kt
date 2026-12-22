@@ -247,8 +247,8 @@ private fun ControlView(
     }
     if (spec.kind.isStick) {
         // Joystick: gambar dasar (kunci biasa) + gambar bulatan yang ikut bergerak (kunci + _KNOB)
-        val stickBase = ButtonSkins.get(spec.skinKey)
-        val stickKnob = ButtonSkins.get(spec.skinKey + ButtonSkins.KNOB_SUFFIX)
+        val stickBase = ButtonSkins.get(spec.params.skinId)
+        val stickKnob = ButtonSkins.get(spec.params.skinId + ButtonSkins.KNOB_SUFFIX)
         if (stickBase != null || stickKnob != null) {
             val stickOffset = visual.stickOffsets[index]
             SkinnedStick(
@@ -260,13 +260,13 @@ private fun ControlView(
             return
         }
     } else if (ButtonSkins.supports(spec.kind)) {
-        val skin = ButtonSkins.get(spec.skinKey)
+        val skin = ButtonSkins.get(spec.params.skinId)
         if (skin != null) {
             val isTouchpad = spec.kind == PadControlKind.TOUCHPAD
             Image(
                 bitmap = skin,
                 contentDescription = PadLabels.of(spec.kind, isPs5),
-                contentScale = if (isTouchpad) ContentScale.FillBounds else ContentScale.Fit,
+                contentScale = ContentScale.FillBounds,
                 modifier = Modifier
                     .fillMaxSize()
                     .graphicsLayer {
