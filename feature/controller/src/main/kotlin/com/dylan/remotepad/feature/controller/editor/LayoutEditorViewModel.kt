@@ -171,6 +171,8 @@ class LayoutEditorViewModel @Inject constructor(
     fun setDeadZone(value: Float) = editSelected { spec, _ -> EditorLogic.setDeadZone(spec, value) }
 
     /** Pindahkan area SWIPE ke separuh kanan layar dengan ukuran bawaan. */
+    fun setSkin(id: String) = editSelected { spec, _ -> spec.copy(params = spec.params.copy(skinId = id)) }
+
     fun fillSwipeRightHalf() = editSelected { spec, safe ->
         EditorLogic.swipeFillRightHalf(spec, safe, width, height)
     }
