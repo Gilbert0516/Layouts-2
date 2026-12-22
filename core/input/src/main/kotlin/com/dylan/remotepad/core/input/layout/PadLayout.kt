@@ -164,6 +164,9 @@ data class PadControlParams(
     /** 命中框高 ÷ size；0 表示用 kind 預設。 */
     val heightRatio: Float = 0f,
 
+    /** Id gambar kustom milik tombol di layout ini saja. */
+    val skinId: String = "",
+
     /** 十字鍵中心不觸發的半徑比例，0..0.6。 */
     val centerDeadZone: Float = 0.25f,
 
@@ -209,8 +212,8 @@ data class PadControlParams(
 ) {
     /** 夾到合法範圍；解析外部 JSON 後一律走一次。 */
     fun sanitized(): PadControlParams = copy(
-        deadZone = deadZone.coerceIn(0f, 0.5f),
-        sensitivity = sensitivity.coerceIn(0.25f, 5f),
+        deadZone = deadZone.coerceIn(0f, 0.9f),
+        sensitivity = sensitivity.coerceIn(0.25f, 20f),
         widthRatio = widthRatio.coerceIn(0f, 8f),
         heightRatio = heightRatio.coerceIn(0f, 8f),
         centerDeadZone = centerDeadZone.coerceIn(0f, 0.6f),
