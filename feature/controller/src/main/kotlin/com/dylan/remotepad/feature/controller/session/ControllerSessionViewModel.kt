@@ -31,6 +31,7 @@ import com.dylan.remotepad.core.input.layout.toPadLayout
 import com.dylan.remotepad.core.input.motion.MotionSource
 import com.dylan.remotepad.core.input.touch.InputMerger
 import com.dylan.remotepad.core.input.touch.PadEngineOutput
+import com.dylan.remotepad.core.input.touch.PadLayoutSwitch
 import com.dylan.remotepad.core.input.touch.VirtualPadEngine
 import com.dylan.remotepad.core.media.MicrophoneCapture
 import com.dylan.remotepad.core.session.ConnectInfo
@@ -179,6 +180,11 @@ class ControllerSessionViewModel @Inject constructor(
     private var wakeStartedAt = 0L
     private var lastPressed: Set<Int> = emptySet()
     private var selectedLayoutId: String? = null
+
+    /** Tombol "pindah layout saat ditahan": layout yang dipakai sebelum ditahan, untuk kembali saat dilepas. */
+    private var switchHoldActive = false
+    private var switchHoldBase: String? = null
+    private var layoutLoadJob: Job? = null
     private var padVisibility: PadVisibility = PadVisibility.AUTO
 
     /** 這一頁是否已經向好評引導報過「控制器會話成功建立」。 */
@@ -260,11 +266,36 @@ class ControllerSessionViewModel @Inject constructor(
         if (current == null) {
             engine = VirtualPadEngine(layout, isPs5).also { created ->
                 viewModelScope.launch { created.output.collect(::onEngineOutput) }
+                viewModelScope.launch { created.layoutSwitches.collect(::onLayoutSwitch) }
             }
         } else {
-            current.setLayout(layout)
+            current.switchLayout(layout)
         }
         _uiState.update { it.copy(layout = layout, remoteMode = remote) }
+    }
+
+    /** Permintaan pindah layout dari tombol di layar (lihat PadControlParams.switchLayoutId). */
+    private fun onLayoutSwitch(event: PadLayoutSwitch) {
+        val target = event.targetId
+        if (target == null) {
+            // Tombol "pindah saat ditahan" dilepas: kembali ke layout sebelumnya
+            if (!switchHoldActive) return
+            switchHoldActive = false
+            val base = switchHoldBase
+            switchHoldBase = null
+            if (base != null) loadLayout(base)
+            return
+        }
+        if (event.hold) {
+            if (!switchHoldActive) {
+                switchHoldActive = true
+                switchHoldBase = selectedLayoutId ?: BuiltInLayouts.STANDARD_LANDSCAPE
+            }
+        } else {
+            switchHoldActive = false
+            switchHoldBase = null
+        }
+        loadLayout(target)
     }
 
     // ---- 會話 ----
@@ -531,8 +562,17 @@ class ControllerSessionViewModel @Inject constructor(
     fun setDrawerOpen(open: Boolean) = _uiState.update { it.copy(drawerOpen = open) }
 
     fun selectLayout(layoutId: String) {
+        // Pilihan manual menggantikan perpindahan sementara dari tombol.
+        switchHoldActive = false
+        switchHoldBase = null
+        loadLayout(layoutId)
+    }
+
+    private fun loadLayout(layoutId: String) {
         selectedLayoutId = layoutId
-        viewModelScope.launch {
+        // Batalkan pemuatan sebelumnya: tekan-lepas cepat tidak boleh selesai dengan urutan terbalik.
+        layoutLoadJob?.cancel()
+        layoutLoadJob = viewModelScope.launch {
             // 找不到就退回標準：佈局可能已在清單頁被刪掉（19 B2c），例如遠端模式關掉時要切回的那一份。
             // 以前這裡直接 return，遠端模式就關不掉
             val layout = layoutRepository.load(layoutId)?.toPadLayout()
@@ -547,6 +587,7 @@ class ControllerSessionViewModel @Inject constructor(
         if (state.remoteMode) {
             selectLayout(selectedLayoutId ?: BuiltInLayouts.STANDARD_LANDSCAPE)
         } else {
+            layoutLoadJob?.cancel()
             applyLayout(BuiltInLayouts.remoteLandscape(), remote = true)
         }
     }
