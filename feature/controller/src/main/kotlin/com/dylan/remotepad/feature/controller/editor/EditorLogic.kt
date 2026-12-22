@@ -90,7 +90,6 @@ object EditorLogic {
         width: Float,
         height: Float,
     ): PadControlSpec {
-        if (!spec.isSwipeZone) return spec
         val resized = spec.copy(
             params = spec.params.copy(
                 widthRatio = areaRatio(widthRatio),
@@ -135,9 +134,9 @@ object EditorLogic {
     const val MAX_EDIT_SIZE: Float = 0.6f
 
     const val MIN_SENSITIVITY: Float = 0.25f
-    const val MAX_SENSITIVITY: Float = 5f
-    const val MAX_DEAD_ZONE: Float = 0.5f
+    const val MAX_SENSITIVITY: Float = 20f
+    const val MAX_DEAD_ZONE: Float = 0.9f
     const val MIN_AREA_RATIO: Float = 0.3f
     const val SWIPE_FILL_SIZE: Float = 0.5f
-    const val MAX_AREA_RATIO: Float = 4f
+    const val MAX_AREA_RATIO: Float = 8f
 }
