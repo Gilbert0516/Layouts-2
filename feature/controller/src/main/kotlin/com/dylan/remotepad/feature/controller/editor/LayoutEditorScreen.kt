@@ -118,7 +118,11 @@ fun LayoutEditorScreen(
     val pickImage = rememberLauncherForActivityResult(ActivityResultContracts.PickVisualMedia()) { uri ->
         val key = pendingSkinKey
         if (uri != null && key != null) {
-            scope.launch { ButtonSkins.set(context, key, uri) }
+            val suffix = if (key.endsWith(ButtonSkins.KNOB_SUFFIX)) ButtonSkins.KNOB_SUFFIX else ""
+            val id = "s" + java.util.UUID.randomUUID().toString().take(12)
+            scope.launch {
+                if (ButtonSkins.replace(context, key.removeSuffix(suffix), id, suffix, uri)) viewModel.setSkin(id)
+            }
         }
     }
 
@@ -248,7 +252,14 @@ fun LayoutEditorScreen(
                         pendingSkinKey = key
                         pickImage.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly))
                     },
-                    onClearSkin = { key -> scope.launch { ButtonSkins.clear(context, key) } },
+                    onClearSkin = { key ->
+                        val suffix = if (key.endsWith(ButtonSkins.KNOB_SUFFIX)) ButtonSkins.KNOB_SUFFIX else ""
+                        val id = "s" + java.util.UUID.randomUUID().toString().take(12)
+                        scope.launch {
+                            ButtonSkins.replace(context, key.removeSuffix(suffix), id, suffix, null)
+                            viewModel.setSkin(id)
+                        }
+                    },
                     onAddCombo = { viewModel.setComboDialogOpen(true) },
                     onRemoveCombo = viewModel::removeSelected,
                     onSplitDpad = viewModel::splitSelectedDpad,
@@ -615,6 +626,15 @@ private fun EditorPanel(
                 // Area SWIPE boleh 0.0: tak terlihat saat bermain tapi tetap menerima sentuhan
                 valueRange = selected.minOpacity..1f,
             )
+            if (!selected.isSwipeZone) {
+                val p = selected.params
+                val wr = if (p.widthRatio > 0f) p.widthRatio else selected.kind.defaultWidthRatio
+                val hr = if (p.heightRatio > 0f) p.heightRatio else selected.kind.defaultHeightRatio
+                Text(text = "Lebar tombol", color = colors.textSecondary)
+                Slider(value = wr.coerceIn(0.3f, 8f), onValueChange = { onSwipeArea(it, p.heightRatio) }, valueRange = 0.3f..8f)
+                Text(text = "Tinggi tombol", color = colors.textSecondary)
+                Slider(value = hr.coerceIn(0.3f, 8f), onValueChange = { onSwipeArea(p.widthRatio, it) }, valueRange = 0.3f..8f)
+            }
             SettingRow(
                 title = stringResource(if (selected.visible) R.string.editor_hide else R.string.editor_show),
                 onClick = onToggleVisible,
@@ -634,10 +654,10 @@ private fun EditorPanel(
             if (selected.isSwipeZone) {
                 // Area SWIPE tidak punya gambar joystick, jadi tidak ada pilihan skin.
             } else if (selected.kind.isStick) {
-                SkinRows("Gambar dasar joystick", selected.skinKey, onPickSkin, onClearSkin)
-                SkinRows("Gambar bulatan joystick", selected.skinKey + ButtonSkins.KNOB_SUFFIX, onPickSkin, onClearSkin)
+                SkinRows("Gambar dasar joystick", selected.params.skinId, onPickSkin, onClearSkin)
+                SkinRows("Gambar bulatan joystick", selected.params.skinId + ButtonSkins.KNOB_SUFFIX, onPickSkin, onClearSkin)
             } else if (ButtonSkins.supports(selected.kind)) {
-                SkinRows("Ganti gambar tombol", selected.skinKey, onPickSkin, onClearSkin)
+                SkinRows("Ganti gambar tombol", selected.params.skinId, onPickSkin, onClearSkin)
             }
             if (selected.kind == PadControlKind.DPAD) {
                 SettingRow(
