@@ -8,6 +8,16 @@ import kotlin.math.min
 @Serializable
 enum class PadOrientation { LANDSCAPE, PORTRAIT }
 
+/** Kapan tombol "pindah layout" bekerja. */
+@Serializable
+enum class SwitchTrigger {
+    /** Pindah saat tombol ditekan; layout baru menetap sampai ada tombol pindah lain. */
+    PRESS,
+
+    /** Pindah selama tombol ditahan; kembali ke layout sebelumnya saat dilepas. */
+    HOLD,
+}
+
 /** 搖桿模式。 */
 @Serializable
 enum class StickMode {
@@ -181,6 +191,21 @@ data class PadControlParams(
 
     /** Khusus COMBO: id unik untuk menyimpan gambar kustomnya. */
     val comboId: String = "",
+
+    /** Tombol biasa: ketuk sekali = tertahan terus, ketuk lagi = lepas. */
+    val autoHold: Boolean = false,
+
+    /** Tombol biasa: selama ditekan (atau tertahan), tombol ditekan-lepas sendiri. */
+    val turbo: Boolean = false,
+
+    /** Kecepatan turbo: siklus tekan-lepas per detik (1..20). */
+    val turboHz: Int = 10,
+
+    /** Id layout tujuan saat tombol ini dipakai; kosong = tidak pindah layout. */
+    val switchLayoutId: String = "",
+
+    /** Pindah saat ditekan (menetap) atau selama ditahan (kembali saat dilepas). */
+    val switchTrigger: SwitchTrigger = SwitchTrigger.PRESS,
 ) {
     /** 夾到合法範圍；解析外部 JSON 後一律走一次。 */
     fun sanitized(): PadControlParams = copy(
@@ -190,6 +215,7 @@ data class PadControlParams(
         heightRatio = heightRatio.coerceIn(0f, 8f),
         centerDeadZone = centerDeadZone.coerceIn(0f, 0.6f),
         pressureBase = pressureBase.coerceIn(0.1f, 1f),
+        turboHz = turboHz.coerceIn(1, 20),
     )
 }
 
@@ -407,3 +433,32 @@ fun PadLayout.withSeparatedDpad(): PadLayout {
     val h = if (portrait) 1920f else 1080f
     return copy(controls = controls.flatMap { it.separatedDpad(w, h) })
 }
+
+/**
+ * Semua tombol boleh memindah layout. Joystick dan area SWIPE tidak, karena setiap geseran
+ * akan memindah layout (pakai L3 / R3 untuk klik stik).
+ */
+val PadControlKind.supportsLayoutSwitch: Boolean
+    get() = !isStick
+
+/** Jenis tombol yang boleh punya tahan-otomatis dan tekan-otomatis (turbo). */
+val PadControlKind.supportsAutoActions: Boolean
+    get() = when (this) {
+        PadControlKind.FACE_CROSS,
+        PadControlKind.FACE_MOON,
+        PadControlKind.FACE_BOX,
+        PadControlKind.FACE_PYRAMID,
+        PadControlKind.L1,
+        PadControlKind.R1,
+        PadControlKind.L2,
+        PadControlKind.R2,
+        PadControlKind.L3,
+        PadControlKind.R3,
+        PadControlKind.OPTIONS,
+        PadControlKind.SHARE,
+        PadControlKind.PS,
+        PadControlKind.COMBO,
+        -> true
+
+        else -> false
+    }
