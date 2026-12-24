@@ -1,6 +1,7 @@
 package com.dylan.remotepad.feature.controller.editor
 
 import com.dylan.remotepad.core.input.layout.PadControlKind
+import com.dylan.remotepad.core.input.layout.PadControlParams
 import com.dylan.remotepad.core.input.layout.PadControlSpec
 import com.dylan.remotepad.core.input.layout.PadLayout
 import com.dylan.remotepad.core.input.layout.PadOrientation
@@ -112,6 +113,22 @@ object EditorLogic {
             params = spec.params.copy(widthRatio = 0f, heightRatio = 0f),
         )
         return clampIntoSafeArea(filled, safe, width, height)
+    }
+
+    /** Setir atau tombol belok baru, di tengah layar. */
+    fun newDrivingControl(kind: PadControlKind): PadControlSpec {
+        val wheel = kind == PadControlKind.STEERING
+        return PadControlSpec(
+            kind = kind,
+            centerX = when (kind) {
+                PadControlKind.STEER_LEFT -> 0.4f
+                PadControlKind.STEER_RIGHT -> 0.6f
+                else -> 0.5f
+            },
+            centerY = 0.5f,
+            size = if (wheel) 0.45f else 0.16f,
+            params = if (wheel) PadControlParams(deadZone = 0.05f) else PadControlParams(),
+        )
     }
 
     private fun areaRatio(value: Float): Float = if (value <= 0f) 0f else value.coerceIn(MIN_AREA_RATIO, MAX_AREA_RATIO)
