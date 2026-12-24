@@ -170,6 +170,19 @@ class LayoutEditorViewModel @Inject constructor(
 
     fun setDeadZone(value: Float) = editSelected { spec, _ -> EditorLogic.setDeadZone(spec, value) }
 
+    fun setAntiDeadZone(value: Float) = editSelected { spec, _ ->
+        val stepped = kotlin.math.round(value * 100f) / 100f
+        spec.copy(params = spec.params.copy(antiDeadZone = stepped.coerceIn(0f, 0.4f)))
+    }
+
+    fun setMouseQueueMax(value: Float) = editSelected { spec, _ ->
+        spec.copy(params = spec.params.copy(mouseQueueMax = value.coerceIn(0.5f, 8f)))
+    }
+
+    fun setMouseDrainSpeed(value: Float) = editSelected { spec, _ ->
+        spec.copy(params = spec.params.copy(mouseDrainSpeed = value.coerceIn(0.25f, 3f)))
+    }
+
     /** Pindahkan area SWIPE ke separuh kanan layar dengan ukuran bawaan. */
     fun setSkin(id: String) = editSelected { spec, _ -> spec.copy(params = spec.params.copy(skinId = id)) }
 
