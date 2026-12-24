@@ -96,6 +96,9 @@ class VirtualPadEngine(
     private val latched = HashSet<Int>()
     private val latchStartMs = HashMap<Int, Long>()
 
+    /** Kamera MOUSE_LIKE yang sedang aktif; tetap ada setelah jari diangkat sampai tabungannya habis. */
+    private var mouse: MouseAim? = null
+
     /** 最新輸出；StateFlow 本身會合併連續更新。 */
     val output: StateFlow<PadEngineOutput> = _output.asStateFlow()
 
@@ -125,6 +128,7 @@ class VirtualPadEngine(
         val oldControls = controls
         layout = next
         controls = next.controls
+        mouse = null // ganti layout: hentikan sisa putaran
 
         val carriedLatches = HashMap<Int, Long>()
         for (index in latched) {
@@ -157,6 +161,12 @@ class VirtualPadEngine(
             } else {
                 iterator.remove()
             }
+        }
+        // Jari yang masih di area mouse mulai lagi dari tabungan kosong
+        for (binding in bindings.values) {
+            if (!binding.isMouse || binding.inert || binding.detached) continue
+            val spec = controls.getOrNull(binding.controlIndex) ?: continue
+            mouse = MouseAim(spec, binding.lastX, binding.lastY, -1L)
         }
         publish(0L)
     }
@@ -211,7 +221,12 @@ class VirtualPadEngine(
         if (spec.kind == PadControlKind.TOUCHPAD) {
             binding.touchId = allocateTouchId()
         }
-        if (spec.isSwipeZone) {
+        if (spec.isMouseZone) {
+            binding.isMouse = true
+            binding.inert = bindings.values.any { it.isMouse && !it.inert }
+            // Sentuhan baru = jangkar baru dan tabungan nol, jadi putaran berhenti seketika
+            if (!binding.inert) mouse = MouseAim(spec, x, y, nowMs)
+        } else if (spec.isSwipeZone) {
             binding.isSwipe = true
             // Satu area SWIPE hanya melacak satu pointer aktif.
             binding.inert = bindings.values.any { it.isSwipe && !it.inert && it.controlIndex == index }
@@ -268,6 +283,7 @@ class VirtualPadEngine(
     private fun clearBindings() {
         for (binding in bindings.values) releaseSwitch(binding)
         bindings.clear()
+        mouse = null
     }
 
     private fun findSameControl(old: PadControlSpec): Int? {
@@ -287,6 +303,7 @@ class VirtualPadEngine(
     private fun PadControlSpec.isSameControlAs(other: PadControlSpec): Boolean =
         kind == other.kind &&
             isSwipeZone == other.isSwipeZone &&
+            isMouseZone == other.isMouseZone &&
             (kind != PadControlKind.COMBO || params.comboMask == other.params.comboMask)
 
     /** @return 這個 pointer 是否綁在控件上；沒綁的話上層不該吃掉事件（長按面板要靠它）。 */
@@ -304,6 +321,7 @@ class VirtualPadEngine(
     fun onPointerUp(pointerId: Int, nowMs: Long): Boolean {
         val binding = bindings.remove(pointerId) ?: return false
         releaseSwitch(binding)
+        if (binding.isMouse && !binding.inert) mouse?.down = false
         val spec = controls.getOrNull(binding.controlIndex)
         if (spec?.kind == PadControlKind.TOUCHPAD) {
             val shortSide = minOf(width, height)
@@ -320,6 +338,7 @@ class VirtualPadEngine(
     fun onPointerCancel(pointerId: Int, nowMs: Long): Boolean {
         val binding = bindings.remove(pointerId) ?: return false
         releaseSwitch(binding)
+        if (binding.isMouse && !binding.inert) mouse = null
         publish(nowMs)
         flushSwitches()
         return true
@@ -344,6 +363,7 @@ class VirtualPadEngine(
                 changed = true
             }
         }
+        if (stepMouse(nowMs)) changed = true
         if (changed || turboRunning()) publish(nowMs)
     }
 
@@ -422,6 +442,7 @@ class VirtualPadEngine(
 
         // ---- SWIPE (hanya dipakai bila isSwipe) ----
         var isSwipe: Boolean = false
+        var isMouse: Boolean = false
 
         /** Pointer kedua di area SWIPE yang sama: ditelan supaya tidak memicu long-press, tapi tak menghasilkan output. */
         var inert: Boolean = false
@@ -480,6 +501,8 @@ class VirtualPadEngine(
         val spec = controls.getOrNull(binding.controlIndex) ?: return
         val box = spec.boxIn(width, height)
         when {
+            binding.isMouse -> updateMouse(x, y)
+
             binding.isSwipe -> updateSwipe(binding, spec, x, y, nowMs)
 
             spec.actsAsStick() -> {
@@ -526,6 +549,88 @@ class VirtualPadEngine(
 
             else -> Unit
         }
+    }
+
+    /** MOUSE_LIKE: event sentuh hanya menabung gerak; analog dikirim oleh [stepMouse]. */
+    private fun updateMouse(x: Float, y: Float) {
+        val aim = mouse ?: return
+        val shortSide = minOf(width, height)
+        if (shortSide <= 0f) return
+        val params = aim.spec.params
+        val rawX = (x - aim.lastX) / shortSide
+        val rawY = (y - aim.lastY) / shortSide
+        aim.lastX = x
+        aim.lastY = y
+        val dx = rawX * params.sensitivity
+        val dy = rawY * params.sensitivity
+        // Ganti arah membuang tabungan lama. Getaran kecil (mis. saat jari diangkat) tidak dihitung.
+        if (abs(rawX) > MOUSE_REVERSE_MIN && dx * aim.residualX < 0f) aim.residualX = 0f
+        if (abs(rawY) > MOUSE_REVERSE_MIN && dy * aim.residualY < 0f) aim.residualY = 0f
+        aim.residualX += dx
+        aim.residualY += dy
+        val length = hypot(aim.residualX, aim.residualY)
+        if (length > params.mouseQueueMax) {
+            val scale = params.mouseQueueMax / length
+            aim.residualX *= scale
+            aim.residualY *= scale
+        }
+    }
+
+    /** Langkah ~60 Hz dari [tick]: kuras sebagian tabungan menjadi analog kanan. @return true bila output berubah. */
+    private fun stepMouse(nowMs: Long): Boolean {
+        val aim = mouse ?: return false
+        if (aim.lastStepMs < 0L) {
+            aim.lastStepMs = nowMs
+            return false
+        }
+        val elapsed = nowMs - aim.lastStepMs
+        if (elapsed < MOUSE_STEP_MS) return false
+        aim.lastStepMs = nowMs
+        val params = aim.spec.params
+        val magnitude = hypot(aim.residualX, aim.residualY)
+        val noise = maxOf(MOUSE_EPSILON, params.deadZone * MOUSE_NOISE_SCALE)
+        var outX = 0f
+        var outY = 0f
+        if (elapsed > MOUSE_STALE_MS) {
+            // Loop sempat berhenti: jangan lanjutkan putaran lama
+            aim.residualX = 0f
+            aim.residualY = 0f
+        } else if (magnitude >= noise) {
+            val dt = (elapsed / 1000f).coerceAtMost(MOUSE_MAX_DT)
+            val maxDrain = params.mouseDrainSpeed * MOUSE_BASE_DRAIN * dt
+            val drain = minOf(magnitude, maxDrain)
+            val dirX = aim.residualX / magnitude
+            val dirY = aim.residualY / magnitude
+            val raw = (drain / maxDrain).coerceIn(0f, 1f)
+            val level = params.antiDeadZone + raw * (1f - params.antiDeadZone)
+            val shaped = clampToUnitCircle(dirX * level, dirY * level)
+            outX = shaped.first
+            outY = shaped.second
+            aim.residualX -= dirX * drain
+            aim.residualY -= dirY * drain
+        } else if (!aim.down) {
+            aim.residualX = 0f
+            aim.residualY = 0f
+        }
+        // Selama jari menempel, sisa kecil di bawah ambang tetap disimpan supaya geseran pelan terkumpul
+        val changed = outX != aim.outX || outY != aim.outY
+        aim.outX = outX
+        aim.outY = outY
+        if (!aim.down && outX == 0f && outY == 0f) mouse = null
+        return changed
+    }
+
+    private class MouseAim(
+        val spec: PadControlSpec,
+        var lastX: Float,
+        var lastY: Float,
+        var lastStepMs: Long,
+    ) {
+        var down: Boolean = true
+        var residualX: Float = 0f
+        var residualY: Float = 0f
+        var outX: Float = 0f
+        var outY: Float = 0f
     }
 
     /**
@@ -628,6 +733,10 @@ class VirtualPadEngine(
                 continue
             }
             val spec = controls.getOrNull(binding.controlIndex) ?: continue
+            if (binding.isMouse) {
+                pressed += binding.controlIndex
+                continue
+            }
             if (spec.kind.supportsAutoActions) {
                 // Tahan-otomatis: keluarannya dari status terkunci (lihat di bawah), bukan dari jari
                 if (spec.params.autoHold) continue
@@ -699,6 +808,11 @@ class VirtualPadEngine(
             if (!spec.params.turbo || turboPhaseOn(nowMs - startMs, spec.params.turboHz)) addOutput(spec)
         }
 
+        mouse?.let {
+            rightX = pick(rightX, it.outX)
+            rightY = pick(rightY, it.outY)
+        }
+
         if (tapPulseUntil != 0L && nowMs < tapPulseUntil) {
             buttons = buttons or ControllerButton.TOUCHPAD
         }
@@ -756,6 +870,15 @@ class VirtualPadEngine(
         const val SWIPE_NOMINAL_DT_MS = 16f
         const val SWIPE_EPSILON = 1e-4f
         const val SWIPE_MAX_FLOOR = 0.6f
+
+        // MOUSE_LIKE
+        const val MOUSE_STEP_MS = 16L
+        const val MOUSE_STALE_MS = 250L
+        const val MOUSE_MAX_DT = 0.05f
+        const val MOUSE_BASE_DRAIN = 1f
+        const val MOUSE_EPSILON = 0.001f
+        const val MOUSE_NOISE_SCALE = 0.02f
+        const val MOUSE_REVERSE_MIN = 0.004f
 
         fun clampToUnitCircle(x: Float, y: Float): Pair<Float, Float> {
             val magnitude = hypot(x, y)
