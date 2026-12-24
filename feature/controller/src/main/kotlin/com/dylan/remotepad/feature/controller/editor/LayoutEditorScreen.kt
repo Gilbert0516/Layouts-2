@@ -231,6 +231,9 @@ fun LayoutEditorScreen(
                     onDeadZone = viewModel::setDeadZone,
                     onSwipeArea = viewModel::setSwipeArea,
                     onSwipeFill = viewModel::fillSwipeRightHalf,
+                    onAntiDeadZone = viewModel::setAntiDeadZone,
+                    onMouseQueueMax = viewModel::setMouseQueueMax,
+                    onMouseDrainSpeed = viewModel::setMouseDrainSpeed,
                     onPresetMenu = { viewModel.setPresetMenuOpen(true) },
                     onSwapSide = viewModel::togglePanelSide,
                     onCollapse = { viewModel.setPanelExpanded(false) },
@@ -481,6 +484,12 @@ private fun StickModeRows(current: StickMode, onSelect: (StickMode) -> Unit) {
         value = if (current == StickMode.SWIPE) "Aktif" else null,
         onClick = { onSelect(StickMode.SWIPE) },
     )
+    SettingRow(
+        title = "Mouse-like (flick)",
+        subtitle = "Geseran ditabung, flick cepat tetap berputar",
+        value = if (current == StickMode.MOUSE_LIKE) "Aktif" else null,
+        onClick = { onSelect(StickMode.MOUSE_LIKE) },
+    )
 }
 
 /** Pengaturan khusus mode SWIPE: sensitivitas, dead zone, dan ukuran area. */
@@ -491,6 +500,9 @@ private fun SwipeSettings(
     onDeadZone: (Float) -> Unit,
     onSwipeArea: (Float, Float) -> Unit,
     onSwipeFill: () -> Unit,
+    onAntiDeadZone: (Float) -> Unit,
+    onMouseQueueMax: (Float) -> Unit,
+    onMouseDrainSpeed: (Float) -> Unit,
 ) {
     val colors = RemotePadTheme.colors
     val labelStyle = RemotePadTheme.type.bodySmall.localized()
@@ -512,6 +524,14 @@ private fun SwipeSettings(
         onValueChange = onDeadZone,
         valueRange = 0f..EditorLogic.MAX_DEAD_ZONE,
     )
+    if (selected.isMouseZone) {
+        Text(text = "Anti-Deadzone: " + "%.2f".format(params.antiDeadZone), style = labelStyle, color = colors.textSecondary)
+        Slider(value = params.antiDeadZone, onValueChange = onAntiDeadZone, valueRange = 0f..0.4f)
+        Text(text = "Max Queue: " + "%.2f".format(params.mouseQueueMax), style = labelStyle, color = colors.textSecondary)
+        Slider(value = params.mouseQueueMax, onValueChange = onMouseQueueMax, valueRange = 0.5f..8f)
+        Text(text = "Drain Speed: " + "%.2f".format(params.mouseDrainSpeed), style = labelStyle, color = colors.textSecondary)
+        Slider(value = params.mouseDrainSpeed, onValueChange = onMouseDrainSpeed, valueRange = 0.25f..3f)
+    }
     Text(text = "Lebar area: " + "%.2f".format(widthRatio), style = labelStyle, color = colors.textSecondary)
     Slider(
         value = widthRatio,
@@ -547,6 +567,9 @@ private fun EditorPanel(
     onDeadZone: (Float) -> Unit,
     onSwipeArea: (Float, Float) -> Unit,
     onSwipeFill: () -> Unit,
+    onAntiDeadZone: (Float) -> Unit,
+    onMouseQueueMax: (Float) -> Unit,
+    onMouseDrainSpeed: (Float) -> Unit,
     onPresetMenu: () -> Unit,
     onSwapSide: () -> Unit,
     onCollapse: () -> Unit,
@@ -648,6 +671,9 @@ private fun EditorPanel(
                         onDeadZone = onDeadZone,
                         onSwipeArea = onSwipeArea,
                         onSwipeFill = onSwipeFill,
+                        onAntiDeadZone = onAntiDeadZone,
+                        onMouseQueueMax = onMouseQueueMax,
+                        onMouseDrainSpeed = onMouseDrainSpeed,
                     )
                 }
             }
