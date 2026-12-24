@@ -106,6 +106,15 @@ enum class PadControlKind {
 
     /** Tombol tambahan / kombinasi: menekan beberapa tombol sekaligus (lihat params.comboMask). */
     COMBO,
+
+    /** Setir virtual: diputar dengan jari, menggerakkan analog kiri sumbu X secara proporsional. */
+    STEERING,
+
+    /** Tombol belok kiri: analog kiri penuh ke kiri selama ditekan. */
+    STEER_LEFT,
+
+    /** Tombol belok kanan: analog kiri penuh ke kanan selama ditekan. */
+    STEER_RIGHT,
     ;
 
     /** 對應的按鍵位元；沒有直接對應的回 0。 */
@@ -128,13 +137,26 @@ enum class PadControlKind {
     /** 命中判定用圓形（true）或矩形（false）。 */
     val isRound: Boolean
         get() = when (this) {
-            DPAD, L1, R1, L2, R2, TOUCHPAD -> false
+            DPAD, L1, R1, L2, R2, TOUCHPAD, STEER_LEFT, STEER_RIGHT -> false
             else -> true
         }
 
     val isStick: Boolean get() = this == STICK_LEFT || this == STICK_RIGHT
 
     val isAnalogTrigger: Boolean get() = this == L2 || this == R2
+
+    val isSteerButton: Boolean get() = this == STEER_LEFT || this == STEER_RIGHT
+
+    /** Kontrol mengemudi; bisa ditambah dan dihapus dari editor. */
+    val isDriving: Boolean get() = this == STEERING || isSteerButton
+
+    /** Arah analog kiri untuk tombol belok: -1 kiri, 1 kanan, 0 untuk kontrol lain. */
+    val steerDirection: Int
+        get() = when (this) {
+            STEER_LEFT -> -1
+            STEER_RIGHT -> 1
+            else -> 0
+        }
 
     /** 命中框寬 ÷ size 的預設值（params 沒填時用）。 */
     val defaultWidthRatio: Float get() = 1f
@@ -230,6 +252,9 @@ data class PadControlParams(
 
     /** MOUSE_LIKE: laju menguras tabungan (0.25..3). Lebih besar = putaran lebih cepat selesai. */
     val mouseDrainSpeed: Float = 1f,
+
+    /** STEERING: sudut putar maksimum ke tiap sisi (derajat); di sudut ini analog penuh. */
+    val steerMaxAngle: Float = DEFAULT_STEER_ANGLE,
 ) {
     /** 夾到合法範圍；解析外部 JSON 後一律走一次。 */
     fun sanitized(): PadControlParams = copy(
@@ -243,7 +268,14 @@ data class PadControlParams(
         antiDeadZone = antiDeadZone.coerceIn(0f, 0.4f),
         mouseQueueMax = mouseQueueMax.coerceIn(0.5f, 8f),
         mouseDrainSpeed = mouseDrainSpeed.coerceIn(0.25f, 3f),
+        steerMaxAngle = steerMaxAngle.coerceIn(MIN_STEER_ANGLE, MAX_STEER_ANGLE),
     )
+
+    companion object {
+        const val MIN_STEER_ANGLE: Float = 45f
+        const val MAX_STEER_ANGLE: Float = 450f
+        const val DEFAULT_STEER_ANGLE: Float = 135f
+    }
 }
 
 /**
@@ -471,7 +503,7 @@ fun PadLayout.withSeparatedDpad(): PadLayout {
  * akan memindah layout (pakai L3 / R3 untuk klik stik).
  */
 val PadControlKind.supportsLayoutSwitch: Boolean
-    get() = !isStick
+    get() = !isStick && this != PadControlKind.STEERING
 
 /** Jenis tombol yang boleh punya tahan-otomatis dan tekan-otomatis (turbo). */
 val PadControlKind.supportsAutoActions: Boolean
@@ -490,6 +522,8 @@ val PadControlKind.supportsAutoActions: Boolean
         PadControlKind.SHARE,
         PadControlKind.PS,
         PadControlKind.COMBO,
+        PadControlKind.STEER_LEFT,
+        PadControlKind.STEER_RIGHT,
         -> true
 
         else -> false
