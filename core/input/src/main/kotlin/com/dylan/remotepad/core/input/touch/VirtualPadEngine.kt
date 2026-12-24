@@ -166,6 +166,8 @@ class VirtualPadEngine(
             }
             if (target != null) {
                 binding.controlIndex = target
+                // Setir di layout baru bisa beda posisi: ambil ulang sudut jari supaya tidak melompat.
+                binding.steerLastTouch = Float.NaN
                 updateBinding(binding, binding.lastX, binding.lastY, binding.lastMotionMs)
             } else if (old != null && (old.kind.supportsLayoutSwitch || binding.holdSwitch)) {
                 carry(binding, old)
@@ -187,6 +189,7 @@ class VirtualPadEngine(
         val latching = old.kind.supportsAutoActions && old.params.autoHold
         if (!latching) {
             when {
+                old.kind.isSteerButton -> binding.carrySteer = old.kind.steerDirection
                 old.kind == PadControlKind.L2 -> binding.carryL2 = TRIGGER_MAX
                 old.kind == PadControlKind.R2 -> binding.carryR2 = TRIGGER_MAX
                 old.kind == PadControlKind.COMBO -> {
@@ -246,6 +249,9 @@ class VirtualPadEngine(
             binding.isSwipe = true
             // Satu area SWIPE hanya melacak satu pointer aktif.
             binding.inert = bindings.values.any { it.isSwipe && !it.inert && it.controlIndex == index }
+        } else if (spec.kind == PadControlKind.STEERING) {
+            // Satu setir hanya mengikuti satu jari.
+            binding.inert = bindings.values.any { !it.inert && it.controlIndex == index }
         }
         bindings[pointerId] = binding
         updateBinding(binding, x, y, nowMs)
@@ -259,6 +265,8 @@ class VirtualPadEngine(
     private fun onControlPressed(index: Int, spec: PadControlSpec, binding: PointerBinding, nowMs: Long) {
         if (spec.kind.supportsAutoActions && spec.params.autoHold) {
             if (!latched.remove(index)) {
+                // Mengunci satu arah belok melepas kuncian arah lawannya.
+                if (spec.kind.isSteerButton) releaseOppositeSteerLatch(spec.kind)
                 latched += index
                 latchStartMs[index] = nowMs
             } else {
@@ -272,6 +280,17 @@ class VirtualPadEngine(
             val hold = spec.params.switchTrigger == SwitchTrigger.HOLD
             binding.holdSwitch = hold
             pendingSwitches += PadLayoutSwitch(target, hold)
+        }
+    }
+
+    private fun releaseOppositeSteerLatch(kind: PadControlKind) {
+        val opposite = latched.filter {
+            val other = controls.getOrNull(it)?.kind
+            other != null && other.steerDirection == -kind.steerDirection
+        }
+        for (index in opposite) {
+            latched.remove(index)
+            latchStartMs.remove(index)
         }
     }
 
@@ -479,6 +498,13 @@ class VirtualPadEngine(
         var carryMask: Int = 0
         var carryL2: Int = 0
         var carryR2: Int = 0
+        var carrySteer: Int = 0
+
+        // ---- STEERING ----
+        var steerAngle: Float = 0f
+
+        /** Sudut jari terakhir terhadap pusat setir; NaN = belum ada acuan. */
+        var steerLastTouch: Float = Float.NaN
 
         // ---- SWIPE (hanya dipakai bila isSwipe) ----
         var isSwipe: Boolean = false
@@ -545,6 +571,8 @@ class VirtualPadEngine(
 
             binding.isSwipe -> updateSwipe(binding, spec, x, y, nowMs)
 
+            spec.kind == PadControlKind.STEERING -> updateSteering(binding, spec, box.centerX, box.centerY, box.inscribedRadius, x, y)
+
             spec.actsAsStick() -> {
                 val radius = box.inscribedRadius
                 if (radius <= 0f) return
@@ -589,6 +617,40 @@ class VirtualPadEngine(
 
             else -> Unit
         }
+    }
+
+    /**
+     * Setir: sudutnya mengikuti perubahan sudut jari terhadap pusat, jadi boleh dipegang di mana saja
+     * tanpa melompat. Terlalu dekat pusat sudutnya tidak stabil, sehingga diabaikan.
+     */
+    private fun updateSteering(
+        binding: PointerBinding,
+        spec: PadControlSpec,
+        centerX: Float,
+        centerY: Float,
+        radius: Float,
+        x: Float,
+        y: Float,
+    ) {
+        val maxAngle = spec.params.steerMaxAngle
+        val dx = x - centerX
+        val dy = y - centerY
+        if (hypot(dx, dy) < radius * STEER_HUB_FRACTION) {
+            binding.steerLastTouch = Float.NaN
+        } else {
+            val touch = Math.toDegrees(atan2(dy, dx).toDouble()).toFloat()
+            val last = binding.steerLastTouch
+            if (!last.isNaN()) {
+                var delta = touch - last
+                if (delta > 180f) delta -= 360f
+                if (delta < -180f) delta += 360f
+                binding.steerAngle += delta
+            }
+            binding.steerLastTouch = touch
+        }
+        binding.steerAngle = binding.steerAngle.coerceIn(-maxAngle, maxAngle)
+        binding.stickX =
+            applyDeadZone(binding.steerAngle / maxAngle, 0f, spec.params.deadZone, spec.params.sensitivity).first
     }
 
     /** MOUSE_LIKE: event sentuh hanya menabung gerak; analog dikirim oleh [stepMouse]. */
@@ -754,6 +816,22 @@ class VirtualPadEngine(
         val triggers = HashMap<Int, Int>()
         val touchpadPoints = HashMap<Int, MutableList<TouchpadPoint>>()
         val touches = ArrayList<Touch>(ControllerButton.TOUCHES_MAX)
+        val steerAngles = HashMap<Int, Float>()
+
+        // Tombol belok: yang terakhir ditekan menang; ditekan persis bersamaan = netral.
+        var steerDirection = 0
+        var steerSince = Long.MIN_VALUE
+        var steerOn = false
+
+        fun offerSteer(direction: Int, sinceMs: Long, on: Boolean) {
+            if (sinceMs > steerSince) {
+                steerDirection = direction
+                steerSince = sinceMs
+                steerOn = on
+            } else if (sinceMs == steerSince && direction != steerDirection) {
+                steerDirection = 0
+            }
+        }
 
         fun addOutput(spec: PadControlSpec) {
             when (spec.kind) {
@@ -775,11 +853,20 @@ class VirtualPadEngine(
                 buttons = buttons or binding.carryMask
                 l2 = maxOf(l2, binding.carryL2)
                 r2 = maxOf(r2, binding.carryR2)
+                if (binding.carrySteer != 0) offerSteer(binding.carrySteer, binding.downMs, true)
                 continue
             }
             val spec = controls.getOrNull(binding.controlIndex) ?: continue
             if (binding.isMouse) {
                 pressed += binding.controlIndex
+                continue
+            }
+            if (spec.kind.isSteerButton) {
+                if (!spec.params.autoHold) {
+                    pressed += binding.controlIndex
+                    val on = !spec.params.turbo || turboPhaseOn(nowMs - binding.downMs, spec.params.turboHz)
+                    offerSteer(spec.kind.steerDirection, binding.downMs, on)
+                }
                 continue
             }
             if (spec.kind.supportsAutoActions) {
@@ -793,6 +880,11 @@ class VirtualPadEngine(
             }
             pressed += binding.controlIndex
             when {
+                spec.kind == PadControlKind.STEERING -> {
+                    leftX = pick(leftX, binding.stickX)
+                    steerAngles[binding.controlIndex] = binding.steerAngle
+                }
+
                 // 合體控件在搖桿模式時就是它 params 指定的那一根（左或右），與 STICK_* 同一條路徑
                 spec.kind == PadControlKind.STICK_LEFT ||
                     (spec.actsAsStick() && spec.stickSideOf() == PadStickSide.LEFT) -> {
@@ -850,13 +942,21 @@ class VirtualPadEngine(
             val spec = controls.getOrNull(index) ?: continue
             pressed += index
             val startMs = latchStartMs[index] ?: nowMs
-            if (!spec.params.turbo || turboPhaseOn(nowMs - startMs, spec.params.turboHz)) addOutput(spec)
+            val on = !spec.params.turbo || turboPhaseOn(nowMs - startMs, spec.params.turboHz)
+            if (spec.kind.isSteerButton) {
+                offerSteer(spec.kind.steerDirection, startMs, on)
+            } else if (on) {
+                addOutput(spec)
+            }
         }
 
         mouse?.let {
             rightX = pick(rightX, it.outX)
             rightY = pick(rightY, it.outY)
         }
+
+        // Tombol belok mengalahkan joystick / setir selama ditekan.
+        if (steerDirection != 0 && steerOn) leftX = steerDirection.toFloat()
 
         if (tapPulseUntil != 0L && nowMs < tapPulseUntil) {
             buttons = buttons or ControllerButton.TOUCHPAD
@@ -894,6 +994,7 @@ class VirtualPadEngine(
             triggerValues = triggers,
             touchpadPoints = touchpadPoints,
             toggleModes = toggleModes,
+            steerAngles = steerAngles,
         )
         return PadEngineOutput(state = state, visual = visual, micPressed = micPressed)
     }
@@ -917,6 +1018,9 @@ class VirtualPadEngine(
             val halfPeriodMs = 500f / hz.coerceIn(1, 20)
             return (elapsedMs.coerceAtLeast(0L) / halfPeriodMs).toLong() % 2L == 0L
         }
+
+        /** Radius pusat setir (x radius) yang tidak dipakai membaca sudut. */
+        const val STEER_HUB_FRACTION = 0.15f
 
         // SWIPE
         const val SWIPE_MIN_DT_MS = 4f
