@@ -39,6 +39,8 @@ data class PadEngineOptions(
     val tapMaxMoveFraction: Float = 0.02f,
     /** 點擊送出的 TOUCHPAD 鍵脈衝長度。 */
     val tapPulseMillis: Long = 60L,
+    /** Klik singkat tombol COMBO dipertahankan minimal selama ini (ms) agar terbaca bersamaan. */
+    val comboMinHoldMillis: Long = 60L,
     /** 同時追蹤的 pointer 上限。 */
     val maxPointers: Int = 10,
     /** SWIPE: tanpa gerak baru selama ini (ms) -> analog kanan di-reset ke (0, 0) walau jari masih menempel. */
@@ -76,6 +78,15 @@ class VirtualPadEngine(
     private val bindings = HashMap<Int, PointerBinding>()
     private var touchIdNext = 0
     private var tapPulseUntil = 0L
+
+    private class ActiveComboPulse(
+        val mask: Int,
+        val l2: Boolean,
+        val r2: Boolean,
+        val untilMs: Long,
+    )
+
+    private val comboPulses = ArrayList<ActiveComboPulse>()
     private var motion: Motion? = null
     private var lastOutput = PadEngineOutput()
 
@@ -178,6 +189,11 @@ class VirtualPadEngine(
             when {
                 old.kind == PadControlKind.L2 -> binding.carryL2 = TRIGGER_MAX
                 old.kind == PadControlKind.R2 -> binding.carryR2 = TRIGGER_MAX
+                old.kind == PadControlKind.COMBO -> {
+                    binding.carryMask = old.effectiveMask
+                    if (old.params.comboL2) binding.carryL2 = TRIGGER_MAX
+                    if (old.params.comboR2) binding.carryR2 = TRIGGER_MAX
+                }
                 old.actsAsDpad() -> binding.carryMask = binding.directions.toMask()
                 else -> binding.carryMask = old.effectiveMask
             }
@@ -284,6 +300,7 @@ class VirtualPadEngine(
         for (binding in bindings.values) releaseSwitch(binding)
         bindings.clear()
         mouse = null
+        comboPulses.clear()
     }
 
     private fun findSameControl(old: PadControlSpec): Int? {
@@ -304,7 +321,10 @@ class VirtualPadEngine(
         kind == other.kind &&
             isSwipeZone == other.isSwipeZone &&
             isMouseZone == other.isMouseZone &&
-            (kind != PadControlKind.COMBO || params.comboMask == other.params.comboMask)
+            (kind != PadControlKind.COMBO ||
+                (params.comboMask == other.params.comboMask &&
+                    params.comboL2 == other.params.comboL2 &&
+                    params.comboR2 == other.params.comboR2))
 
     /** @return 這個 pointer 是否綁在控件上；沒綁的話上層不該吃掉事件（長按面板要靠它）。 */
     fun onPointerMove(pointerId: Int, x: Float, y: Float, nowMs: Long): Boolean {
@@ -329,6 +349,22 @@ class VirtualPadEngine(
                 binding.maxMove <= shortSide * options.tapMaxMoveFraction
             if (isTap) tapPulseUntil = nowMs + options.tapPulseMillis
         }
+        if (spec?.kind == PadControlKind.COMBO &&
+            !binding.detached &&
+            !spec.params.autoHold &&
+            !spec.params.turbo &&
+            (spec.effectiveMask != 0 || spec.params.comboL2 || spec.params.comboR2)
+        ) {
+            val untilMs = binding.downMs + options.comboMinHoldMillis
+            if (nowMs < untilMs) {
+                comboPulses += ActiveComboPulse(
+                    mask = spec.effectiveMask,
+                    l2 = spec.params.comboL2,
+                    r2 = spec.params.comboR2,
+                    untilMs = untilMs,
+                )
+            }
+        }
         publish(nowMs)
         flushSwitches()
         return true
@@ -350,6 +386,10 @@ class VirtualPadEngine(
         if (tapPulseUntil != 0L && nowMs >= tapPulseUntil) {
             tapPulseUntil = 0L
             changed = true
+        }
+        if (comboPulses.isNotEmpty()) {
+            val removed = comboPulses.removeAll { nowMs >= it.untilMs }
+            if (removed) changed = true
         }
         // SWIPE: jari diam di layar tidak boleh membuat kamera nyangkut.
         for (binding in bindings.values) {
@@ -719,6 +759,11 @@ class VirtualPadEngine(
             when (spec.kind) {
                 PadControlKind.L2 -> l2 = maxOf(l2, TRIGGER_MAX)
                 PadControlKind.R2 -> r2 = maxOf(r2, TRIGGER_MAX)
+                PadControlKind.COMBO -> {
+                    buttons = buttons or spec.effectiveMask
+                    if (spec.params.comboL2) l2 = maxOf(l2, TRIGGER_MAX)
+                    if (spec.params.comboR2) r2 = maxOf(r2, TRIGGER_MAX)
+                }
                 else -> buttons = buttons or spec.effectiveMask
             }
         }
@@ -796,7 +841,7 @@ class VirtualPadEngine(
 
                 spec.kind == PadControlKind.MIC -> micPressed = true
 
-                else -> buttons = buttons or spec.effectiveMask
+                else -> addOutput(spec)
             }
         }
 
@@ -815,6 +860,14 @@ class VirtualPadEngine(
 
         if (tapPulseUntil != 0L && nowMs < tapPulseUntil) {
             buttons = buttons or ControllerButton.TOUCHPAD
+        }
+
+        for (pulse in comboPulses) {
+            if (nowMs < pulse.untilMs) {
+                buttons = buttons or pulse.mask
+                if (pulse.l2) l2 = maxOf(l2, TRIGGER_MAX)
+                if (pulse.r2) r2 = maxOf(r2, TRIGGER_MAX)
+            }
         }
 
         val state = ControllerState(
