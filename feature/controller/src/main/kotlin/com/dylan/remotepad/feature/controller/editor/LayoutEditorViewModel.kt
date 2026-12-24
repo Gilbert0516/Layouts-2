@@ -239,12 +239,32 @@ class LayoutEditorViewModel @Inject constructor(
         }
     }
 
-    /** Hapus tombol terpilih; hanya tombol COMBO yang boleh dihapus. */
+    /** Tambah setir atau tombol belok ke layout. */
+    fun addDriving(kind: PadControlKind) {
+        val layout = _uiState.value.layout ?: return
+        if (!kind.isDriving) return
+        val edited = layout.copy(controls = layout.controls + EditorLogic.newDrivingControl(kind))
+        _uiState.update {
+            it.copy(layout = fork(edited, it), isBuiltIn = false, dirty = true, selectedIndex = edited.controls.lastIndex)
+        }
+    }
+
+    fun setSteerMaxAngle(value: Float) = editSelected { spec, _ ->
+        val stepped = kotlin.math.round(value / 5f) * 5f
+        spec.copy(
+            params = spec.params.copy(
+                steerMaxAngle = stepped.coerceIn(PadControlParams.MIN_STEER_ANGLE, PadControlParams.MAX_STEER_ANGLE),
+            ),
+        )
+    }
+
+    /** Hapus tombol terpilih; hanya tombol COMBO dan kontrol mengemudi yang boleh dihapus. */
     fun removeSelected() {
         val state = _uiState.value
         val layout = state.layout ?: return
         val index = state.selectedIndex ?: return
-        if (layout.controls.getOrNull(index)?.kind != PadControlKind.COMBO) return
+        val kind = layout.controls.getOrNull(index)?.kind ?: return
+        if (kind != PadControlKind.COMBO && !kind.isDriving) return
         val edited = layout.copy(controls = layout.controls.filterIndexed { i, _ -> i != index })
         _uiState.update { it.copy(layout = fork(edited, it), isBuiltIn = false, dirty = true, selectedIndex = null) }
     }
