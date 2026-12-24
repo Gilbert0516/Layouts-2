@@ -14,14 +14,24 @@ import java.io.File
 import kotlin.math.roundToInt
 
 /**
- * Gambar kustom untuk tombol virtual. Satu gambar per jenis tombol (misalnya FACE_CROSS),
- * berlaku di semua layout. File disimpan di folder internal aplikasi: files/button_skins/<JENIS>.png
+ * Gambar kustom untuk tombol virtual. Tiap tombol di tiap layout punya id sendiri (params.skinId),
+ * jadi mengganti gambar tidak menimpa layout lain. File: files/button_skins/<id><akhiran>.png
  */
 object ButtonSkins {
     private const val MAX_SIDE = 512f
 
     /** Akhiran kunci untuk gambar bulatan joystick (kunci dasar + KNOB_SUFFIX). */
     const val KNOB_SUFFIX: String = "_KNOB"
+
+    /** Kontrol gabungan: gambar mode D-pad. */
+    const val DPAD_SUFFIX: String = "_DPAD"
+
+    /** Kontrol gabungan: gambar tombol ganti mode. */
+    const val PILL_SUFFIX: String = "_PILL"
+
+    private val suffixes = listOf("", KNOB_SUFFIX, DPAD_SUFFIX, PILL_SUFFIX)
+
+    fun suffixOf(key: String): String = suffixes.firstOrNull { it.isNotEmpty() && key.endsWith(it) }.orEmpty()
 
     private val images = mutableStateMapOf<String, ImageBitmap>()
     private var loaded = false
@@ -98,7 +108,7 @@ object ButtonSkins {
 
     /** Salin gambar ke id baru (agar layout lain tidak ikut berubah); uri null berarti hapus bagian [suffix]. */
     suspend fun replace(context: Context, old: String, new: String, suffix: String, uri: Uri?): Boolean {
-        val keep = listOf("", KNOB_SUFFIX).filter { it != suffix && old.isNotBlank() }
+        val keep = suffixes.filter { it != suffix && old.isNotBlank() }
         withContext(Dispatchers.IO) {
             keep.forEach {
                 val file = File(dir(context), "$old$it.png")
