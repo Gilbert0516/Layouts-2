@@ -201,6 +201,12 @@ data class PadControlParams(
     /** Khusus COMBO: id unik untuk menyimpan gambar kustomnya. */
     val comboId: String = "",
 
+    /** Khusus COMBO: ikut menekan pelatuk L2 penuh (255). */
+    val comboL2: Boolean = false,
+
+    /** Khusus COMBO: ikut menekan pelatuk R2 penuh (255). */
+    val comboR2: Boolean = false,
+
     /** Tombol biasa: ketuk sekali = tertahan terus, ketuk lagi = lepas. */
     val autoHold: Boolean = false,
 
