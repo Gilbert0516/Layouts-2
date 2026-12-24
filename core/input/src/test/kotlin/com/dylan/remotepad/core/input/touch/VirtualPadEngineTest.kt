@@ -213,7 +213,7 @@ class VirtualPadEngineTest {
 
     @Test
     fun `dpad resolves eight directions`() {
-        val layout = BuiltInLayouts.standardLandscape()
+        val layout = custom(PadControlSpec(PadControlKind.DPAD, 0.25f, 0.5f, 0.3f))
         val e = engine(layout)
         val (cx, cy) = layout.center(PadControlKind.DPAD)
         val box = layout.controls.first { it.kind == PadControlKind.DPAD }.boxIn(width, height)
@@ -462,10 +462,22 @@ class VirtualPadEngineTest {
         )
     }
 
-    /** 內建的 Compact 佈局裝進引擎就該有兩個合體控件的模式可以畫。 */
+    /** Dua kontrol gabungan di layout harus menghasilkan dua mode untuk digambar. */
     @Test
-    fun `compact layout reports both toggle modes for drawing`() {
-        val e = engine(BuiltInLayouts.streamCompactLandscape())
+    fun `two toggle controls report both toggle modes for drawing`() {
+        fun toggle(x: Float, side: com.dylan.remotepad.core.input.layout.PadStickSide) = PadControlSpec(
+            kind = PadControlKind.STICK_DPAD_TOGGLE,
+            centerX = x,
+            centerY = 0.5f,
+            size = 0.3f,
+            params = PadControlParams(toggleSide = side),
+        )
+        val e = engine(
+            custom(
+                toggle(0.2f, com.dylan.remotepad.core.input.layout.PadStickSide.LEFT),
+                toggle(0.8f, com.dylan.remotepad.core.input.layout.PadStickSide.RIGHT),
+            ),
+        )
         assertEquals(2, e.output.value.visual.toggleModes.size)
     }
 
@@ -497,6 +509,61 @@ class VirtualPadEngineTest {
     }
 
     @Test
+    fun `steering wheel is proportional, clamped and returns to center`() {
+        val params = PadControlParams(deadZone = 0f, steerMaxAngle = 90f)
+        val e = engine(custom(PadControlSpec(PadControlKind.STEERING, 0.5f, 0.5f, 0.4f, params = params)))
+        e.onPointerDown(1, 1000f, 350f, 0L)
+        assertEquals(0, e.output.value.state.leftX)
+        // Dari atas ke kanan atas = 45 derajat = setengah defleksi
+        e.onPointerMove(1, 1106f, 394f, 10L)
+        assertTrue(abs(e.output.value.state.leftX - ControllerState.AXIS_MAX / 2) < 300)
+        e.onPointerMove(1, 1150f, 500f, 20L)
+        e.onPointerMove(1, 1000f, 650f, 30L)
+        assertEquals(ControllerState.AXIS_MAX, e.output.value.state.leftX)
+        e.onPointerUp(1, 40L)
+        assertEquals(0, e.output.value.state.leftX)
+        assertTrue(e.output.value.visual.steerAngles.isEmpty())
+    }
+
+    @Test
+    fun `last pressed steer button wins and works together with gas`() {
+        val e = engine(
+            custom(
+                button(PadControlKind.STEER_LEFT, 0.2f),
+                button(PadControlKind.STEER_RIGHT, 0.5f),
+                button(PadControlKind.R2, 0.8f),
+            ),
+        )
+        e.onPointerDown(1, 400f, 500f, 0L)
+        e.onPointerDown(2, 1600f, 500f, 1L)
+        assertTrue(e.output.value.state.leftX < -32000)
+        assertEquals(255, e.output.value.state.r2)
+        e.onPointerDown(3, 1000f, 500f, 2L)
+        assertEquals(ControllerState.AXIS_MAX, e.output.value.state.leftX)
+        e.onPointerUp(3, 3L)
+        assertTrue(e.output.value.state.leftX < -32000)
+        e.onPointerUp(1, 4L)
+        assertEquals(0, e.output.value.state.leftX)
+        assertEquals(255, e.output.value.state.r2)
+    }
+
+    @Test
+    fun `auto held steer button is released by the opposite one`() {
+        val hold = PadControlParams(autoHold = true)
+        val e = engine(
+            custom(button(PadControlKind.STEER_LEFT, 0.2f, hold), button(PadControlKind.STEER_RIGHT, 0.8f, hold)),
+        )
+        e.onPointerDown(1, 400f, 500f, 0L)
+        e.onPointerUp(1, 1L)
+        e.onPointerDown(2, 1600f, 500f, 2L)
+        e.onPointerUp(2, 3L)
+        assertEquals(ControllerState.AXIS_MAX, e.output.value.state.leftX)
+        e.onPointerDown(3, 1600f, 500f, 4L)
+        e.onPointerUp(3, 5L)
+        assertEquals(0, e.output.value.state.leftX)
+    }
+
+    @Test
     fun `turbo pulses while held`() {
         val params = PadControlParams(turbo = true, turboHz = 10)
         val e = engine(custom(button(PadControlKind.FACE_CROSS, 0.5f, params)))
@@ -517,7 +584,7 @@ class VirtualPadEngineTest {
         for (kind in kinds) {
             val e = engine(custom(button(kind, 0.5f, params)))
             val events = switches(e) { e.onPointerDown(1, 1000f, 500f, 0L) }
-            val expected = if (kind.isStick) emptyList() else listOf(PadLayoutSwitch("car", false))
+            val expected = if (kind.isStick || kind == PadControlKind.STEERING) emptyList() else listOf(PadLayoutSwitch("car", false))
             assertEquals(expected, events, kind.name)
         }
     }
