@@ -43,6 +43,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -65,6 +66,7 @@ import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.dylan.remotepad.core.input.layout.BuiltInLayouts
 import com.dylan.remotepad.core.input.layout.PadControlKind
+import com.dylan.remotepad.core.input.layout.PadControlParams
 import com.dylan.remotepad.core.input.layout.PadControlSpec
 import com.dylan.remotepad.core.input.layout.StickMode
 import com.dylan.remotepad.core.input.layout.SwipeZone
@@ -114,11 +116,13 @@ fun LayoutEditorScreen(
     val layoutDirection = LocalLayoutDirection.current
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
-    var pendingSkinKey by remember { mutableStateOf<String?>(null) }
+    // Saveable: activity bisa dibuat ulang selama galeri terbuka.
+    var pendingSkinKey by rememberSaveable { mutableStateOf<String?>(null) }
+    var drivingDialog by remember { mutableStateOf(false) }
     val pickImage = rememberLauncherForActivityResult(ActivityResultContracts.PickVisualMedia()) { uri ->
         val key = pendingSkinKey
         if (uri != null && key != null) {
-            val suffix = if (key.endsWith(ButtonSkins.KNOB_SUFFIX)) ButtonSkins.KNOB_SUFFIX else ""
+            val suffix = ButtonSkins.suffixOf(key)
             val id = "s" + java.util.UUID.randomUUID().toString().take(12)
             scope.launch {
                 if (ButtonSkins.replace(context, key.removeSuffix(suffix), id, suffix, uri)) viewModel.setSkin(id)
@@ -256,7 +260,7 @@ fun LayoutEditorScreen(
                         pickImage.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly))
                     },
                     onClearSkin = { key ->
-                        val suffix = if (key.endsWith(ButtonSkins.KNOB_SUFFIX)) ButtonSkins.KNOB_SUFFIX else ""
+                        val suffix = ButtonSkins.suffixOf(key)
                         val id = "s" + java.util.UUID.randomUUID().toString().take(12)
                         scope.launch {
                             ButtonSkins.replace(context, key.removeSuffix(suffix), id, suffix, null)
@@ -264,6 +268,8 @@ fun LayoutEditorScreen(
                         }
                     },
                     onAddCombo = { viewModel.setComboDialogOpen(true) },
+                    onAddDriving = { drivingDialog = true },
+                    onSteerMaxAngle = viewModel::setSteerMaxAngle,
                     onRemoveCombo = viewModel::removeSelected,
                     onSplitDpad = viewModel::splitSelectedDpad,
                     onAutoHold = viewModel::setAutoHold,
@@ -332,6 +338,16 @@ fun LayoutEditorScreen(
                     viewModel.setSwitchDialogOpen(false)
                 },
                 onDismiss = { viewModel.setSwitchDialogOpen(false) },
+            )
+        }
+
+        if (drivingDialog) {
+            DrivingDialog(
+                onAdd = { kind ->
+                    viewModel.addDriving(kind)
+                    drivingDialog = false
+                },
+                onDismiss = { drivingDialog = false },
             )
         }
 
@@ -427,6 +443,25 @@ private fun ComboDialog(onAdd: (Int, String, Boolean, Boolean) -> Unit, onDismis
                         dense = true,
                     )
                 }
+            }
+        },
+    )
+}
+
+/** Pilih kontrol mengemudi yang akan ditambahkan. */
+@Composable
+private fun DrivingDialog(onAdd: (PadControlKind) -> Unit, onDismiss: () -> Unit) {
+    RpDialog(
+        title = "Kontrol mengemudi",
+        text = "Pilih kontrol, lalu geser ke posisi yang diinginkan. Semuanya menggerakkan analog kiri.",
+        confirmText = "Tutup",
+        onConfirm = onDismiss,
+        onDismissRequest = onDismiss,
+        content = {
+            Column {
+                SettingRow(title = "Setir", subtitle = "Diputar dengan jari", onClick = { onAdd(PadControlKind.STEERING) })
+                SettingRow(title = "Tombol belok kiri", onClick = { onAdd(PadControlKind.STEER_LEFT) })
+                SettingRow(title = "Tombol belok kanan", onClick = { onAdd(PadControlKind.STEER_RIGHT) })
             }
         },
     )
@@ -594,6 +629,8 @@ private fun EditorPanel(
     onClearSkin: (String) -> Unit,
     onAddCombo: () -> Unit,
     onRemoveCombo: () -> Unit,
+    onAddDriving: () -> Unit,
+    onSteerMaxAngle: (Float) -> Unit,
     onSplitDpad: () -> Unit,
     onAutoHold: (Boolean) -> Unit,
     onTurbo: (Boolean) -> Unit,
@@ -640,6 +677,11 @@ private fun EditorPanel(
             subtitle = "Tombol tambahan atau kombinasi",
             onClick = onAddCombo,
         )
+        SettingRow(
+            title = "+ Kontrol mengemudi",
+            subtitle = "Setir, belok kiri, belok kanan",
+            onClick = onAddDriving,
+        )
         SectionLabel(text = stringResource(R.string.editor_section_control))
         if (selected == null) {
             Text(
@@ -662,7 +704,8 @@ private fun EditorPanel(
                 // Area SWIPE boleh 0.0: tak terlihat saat bermain tapi tetap menerima sentuhan
                 valueRange = selected.minOpacity..1f,
             )
-            if (!selected.isSwipeZone) {
+            // Setir selalu bulat, jadi cukup diatur lewat ukuran.
+            if (!selected.isSwipeZone && selected.kind != PadControlKind.STEERING) {
                 val p = selected.params
                 val wr = if (p.widthRatio > 0f) p.widthRatio else selected.kind.defaultWidthRatio
                 val hr = if (p.heightRatio > 0f) p.heightRatio else selected.kind.defaultHeightRatio
@@ -690,13 +733,35 @@ private fun EditorPanel(
                     )
                 }
             }
-            if (selected.isSwipeZone) {
-                // Area SWIPE tidak punya gambar joystick, jadi tidak ada pilihan skin.
-            } else if (selected.kind.isStick) {
-                SkinRows("Gambar dasar joystick", selected.params.skinId, onPickSkin, onClearSkin)
-                SkinRows("Gambar bulatan joystick", selected.params.skinId + ButtonSkins.KNOB_SUFFIX, onPickSkin, onClearSkin)
-            } else if (ButtonSkins.supports(selected.kind)) {
-                SkinRows("Ganti gambar tombol", selected.params.skinId, onPickSkin, onClearSkin)
+            if (selected.kind == PadControlKind.STEERING) {
+                val p = selected.params
+                Text(text = "Sudut putar maksimum: " + p.steerMaxAngle.toInt() + "\u00B0", color = colors.textSecondary)
+                Slider(
+                    value = p.steerMaxAngle,
+                    onValueChange = onSteerMaxAngle,
+                    valueRange = PadControlParams.MIN_STEER_ANGLE..PadControlParams.MAX_STEER_ANGLE,
+                )
+                Text(text = "Sensitivitas: " + "%.2f".format(p.sensitivity), color = colors.textSecondary)
+                Slider(value = p.sensitivity.coerceIn(0.25f, 3f), onValueChange = onSensitivity, valueRange = 0.25f..3f)
+                Text(text = "Dead zone: " + "%.2f".format(p.deadZone), color = colors.textSecondary)
+                Slider(value = p.deadZone.coerceIn(0f, 0.5f), onValueChange = onDeadZone, valueRange = 0f..0.5f)
+            }
+            val skinId = selected.params.skinId
+            val knobKey = skinId + ButtonSkins.KNOB_SUFFIX
+            when {
+                selected.isSwipeZone -> SkinRows("Gambar area swipe", skinId, onPickSkin, onClearSkin)
+                selected.kind.isStick -> {
+                    SkinRows("Gambar dasar joystick", skinId, onPickSkin, onClearSkin)
+                    SkinRows("Gambar bulatan joystick", knobKey, onPickSkin, onClearSkin)
+                }
+                selected.kind == PadControlKind.STICK_DPAD_TOGGLE -> {
+                    SkinRows("Gambar dasar joystick", skinId, onPickSkin, onClearSkin)
+                    SkinRows("Gambar bulatan joystick", knobKey, onPickSkin, onClearSkin)
+                    SkinRows("Gambar mode D-pad", skinId + ButtonSkins.DPAD_SUFFIX, onPickSkin, onClearSkin)
+                    SkinRows("Gambar tombol ganti mode", skinId + ButtonSkins.PILL_SUFFIX, onPickSkin, onClearSkin)
+                }
+                selected.kind == PadControlKind.STEERING -> SkinRows("Gambar setir", skinId, onPickSkin, onClearSkin)
+                else -> SkinRows("Ganti gambar tombol", skinId, onPickSkin, onClearSkin)
             }
             if (selected.kind == PadControlKind.DPAD) {
                 SettingRow(
@@ -705,7 +770,7 @@ private fun EditorPanel(
                     onClick = onSplitDpad,
                 )
             }
-            if (selected.kind == PadControlKind.COMBO) {
+            if (selected.kind == PadControlKind.COMBO || selected.kind.isDriving) {
                 SettingRow(title = "Hapus tombol ini", onClick = onRemoveCombo)
             }
             if (selected.kind.supportsAutoActions) {
