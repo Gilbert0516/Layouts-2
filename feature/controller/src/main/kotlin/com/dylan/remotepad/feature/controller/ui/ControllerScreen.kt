@@ -107,6 +107,15 @@ fun ControllerScreen(
     ImmersiveEffect(enabled = true, landscape = true)
     DisposableEffect(Unit) { onDispose { viewModel.close() } }
 
+    val pauseOwner = androidx.lifecycle.compose.LocalLifecycleOwner.current
+    DisposableEffect(pauseOwner) {
+        val observer = androidx.lifecycle.LifecycleEventObserver { _, event ->
+            if (event == androidx.lifecycle.Lifecycle.Event.ON_PAUSE) viewModel.releaseTouches()
+        }
+        pauseOwner.lifecycle.addObserver(observer)
+        onDispose { pauseOwner.lifecycle.removeObserver(observer) }
+    }
+
     val micPermission = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
         if (granted) viewModel.enableMicrophone() else viewModel.onMicrophoneDenied()
     }
