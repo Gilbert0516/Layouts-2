@@ -1,6 +1,10 @@
 package com.dylan.remotepad.core.ui.pad
 
 import android.os.SystemClock
+import androidx.compose.animation.core.Spring
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.snap
+import androidx.compose.animation.core.spring
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -22,6 +26,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.ImageBitmap
+import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.layout.onSizeChanged
@@ -81,6 +86,9 @@ object PadLabels {
         PadControlKind.MIC -> "MIC"
         PadControlKind.STICK_LEFT -> "L"
         PadControlKind.STICK_RIGHT -> "R"
+        PadControlKind.STEERING -> "SETIR"
+        PadControlKind.STEER_LEFT -> "BELOK KIRI"
+        PadControlKind.STEER_RIGHT -> "BELOK KANAN"
         else -> kind.name
     }
 
@@ -242,7 +250,12 @@ private fun ControlView(
     val colors = RemotePadTheme.colors
     val shapes = RemotePadTheme.shapes
     if (spec.isSwipeZone) {
-        SwipeZoneView(spec, pressed, editorMode)
+        val zoneSkin = ButtonSkins.get(spec.params.skinId)
+        if (zoneSkin != null) {
+            SkinImage(zoneSkin, "SWIPE", pressed = false)
+        } else {
+            SwipeZoneView(spec, pressed, editorMode)
+        }
         return
     }
     if (spec.kind.isStick) {
@@ -259,24 +272,10 @@ private fun ControlView(
             )
             return
         }
-    } else if (ButtonSkins.supports(spec.kind)) {
+    } else if (spec.kind != PadControlKind.STICK_DPAD_TOGGLE && spec.kind != PadControlKind.STEERING) {
         val skin = ButtonSkins.get(spec.params.skinId)
         if (skin != null) {
-            val isTouchpad = spec.kind == PadControlKind.TOUCHPAD
-            Image(
-                bitmap = skin,
-                contentDescription = PadLabels.of(spec.kind, isPs5),
-                contentScale = ContentScale.FillBounds,
-                modifier = Modifier
-                    .fillMaxSize()
-                    .graphicsLayer {
-                        val squeeze = pressed && !isTouchpad
-                        val s = if (squeeze) 0.9f else 1f
-                        scaleX = s
-                        scaleY = s
-                        alpha = if (squeeze) 0.7f else 1f
-                    },
-            )
+            SkinImage(skin, PadLabels.of(spec.kind, isPs5), pressed = pressed && spec.kind != PadControlKind.TOUCHPAD)
             return
         }
     }
@@ -293,10 +292,20 @@ private fun ControlView(
         PadControlKind.STICK_DPAD_TOGGLE -> {
             val mode = visual.toggleModes[index] ?: spec.params.toggleMode
             Box(modifier = Modifier.fillMaxSize()) {
+                val skinId = spec.params.skinId
+                val dpadSkin = ButtonSkins.get(skinId + ButtonSkins.DPAD_SUFFIX)
+                val base = ButtonSkins.get(skinId)
+                val knob = ButtonSkins.get(skinId + ButtonSkins.KNOB_SUFFIX)
+                val offset = visual.stickOffsets[index]
                 if (mode == StickDpadMode.DPAD) {
-                    DPad(pressedDirections = visual.directionsAt(index), size = boxWidth)
+                    if (dpadSkin != null) {
+                        SkinImage(dpadSkin, "D-PAD", pressed = visual.directionsAt(index).isNotEmpty())
+                    } else {
+                        DPad(pressedDirections = visual.directionsAt(index), size = boxWidth)
+                    }
+                } else if (base != null || knob != null) {
+                    SkinnedStick(base, knob, Offset(offset?.x ?: 0f, offset?.y ?: 0f), boxWidth)
                 } else {
-                    val offset = visual.stickOffsets[index]
                     Stick(
                         offset = Offset(offset?.x ?: 0f, offset?.y ?: 0f),
                         pressed = false,
@@ -307,6 +316,7 @@ private fun ControlView(
                 }
                 TogglePillView(
                     mode = mode,
+                    skin = ButtonSkins.get(skinId + ButtonSkins.PILL_SUFFIX),
                     width = boxWidth * TogglePill.WIDTH_RATIO,
                     height = boxHeight * TogglePill.HEIGHT_RATIO,
                     modifier = Modifier
@@ -371,6 +381,19 @@ private fun ControlView(
                 width = boxWidth,
                 height = boxHeight,
             )
+
+        PadControlKind.STEERING ->
+            SteeringWheelView(
+                skin = ButtonSkins.get(spec.params.skinId),
+                angle = visual.steerAngles[index],
+                size = minOf(boxWidth, boxHeight),
+            )
+
+        PadControlKind.STEER_LEFT ->
+            ShoulderButton(label = "\u2190", pressed = pressed, width = boxWidth, height = boxHeight)
+
+        PadControlKind.STEER_RIGHT ->
+            ShoulderButton(label = "\u2192", pressed = pressed, width = boxWidth, height = boxHeight)
 
         PadControlKind.TOUCHPAD -> {
             val points = visual.touchpadPoints[index].orEmpty()
@@ -446,9 +469,24 @@ private fun PadVisual.directionsAt(index: Int): Set<PadDirection> =
  * 所以編輯器（沒有引擎、`onPointer` 是 null）裡它按不動，拖曳與縮放仍然吃整個控件。
  */
 @Composable
-private fun TogglePillView(mode: StickDpadMode, width: Dp, height: Dp, modifier: Modifier = Modifier) {
+private fun TogglePillView(
+    mode: StickDpadMode,
+    skin: ImageBitmap?,
+    width: Dp,
+    height: Dp,
+    modifier: Modifier = Modifier,
+) {
     val colors = RemotePadTheme.colors
     val shapes = RemotePadTheme.shapes
+    if (skin != null) {
+        Image(
+            bitmap = skin,
+            contentDescription = PadLabels.togglePill(mode),
+            contentScale = ContentScale.FillBounds,
+            modifier = modifier.size(width = width, height = height),
+        )
+        return
+    }
     Box(
         modifier = modifier
             .size(width = width, height = height)
@@ -464,6 +502,65 @@ private fun TogglePillView(mode: StickDpadMode, width: Dp, height: Dp, modifier:
             overflow = TextOverflow.Clip,
             softWrap = false,
         )
+    }
+}
+
+/** Gambar kustom yang mengisi kotak tombol; mengecil sedikit saat ditekan. */
+@Composable
+private fun SkinImage(skin: ImageBitmap, description: String, pressed: Boolean) {
+    Image(
+        bitmap = skin,
+        contentDescription = description,
+        contentScale = ContentScale.FillBounds,
+        modifier = Modifier
+            .fillMaxSize()
+            .graphicsLayer {
+                val s = if (pressed) 0.9f else 1f
+                scaleX = s
+                scaleY = s
+                alpha = if (pressed) 0.7f else 1f
+            },
+    )
+}
+
+/**
+ * Setir. [angle] null = tidak dipegang: berputar halus kembali lurus. Saat dipegang mengikuti jari
+ * tanpa animasi supaya tidak terasa lambat. Gambar kustom ikut berputar.
+ */
+@Composable
+private fun SteeringWheelView(skin: ImageBitmap?, angle: Float?, size: Dp) {
+    val colors = RemotePadTheme.colors
+    val shown by animateFloatAsState(
+        targetValue = angle ?: 0f,
+        animationSpec = if (angle != null) {
+            snap<Float>()
+        } else {
+            spring<Float>(dampingRatio = Spring.DampingRatioNoBouncy, stiffness = Spring.StiffnessMediumLow)
+        },
+        label = "steerAngle",
+    )
+    Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
+        val rotated = Modifier.size(size).graphicsLayer { rotationZ = shown }
+        if (skin != null) {
+            Image(bitmap = skin, contentDescription = "SETIR", contentScale = ContentScale.Fit, modifier = rotated)
+        } else {
+            Canvas(modifier = rotated) {
+                val radius = this.size.minDimension / 2f
+                val rim = radius * 0.18f
+                val line = 1.dp.toPx()
+                drawCircle(color = colors.padFill, radius = radius - rim / 2f, style = Stroke(rim))
+                drawCircle(color = colors.padStickRing, radius = radius - line, style = Stroke(line * 2f))
+                drawCircle(color = colors.padStickRing, radius = radius - rim, style = Stroke(line * 2f))
+                val inner = radius - rim
+                listOf(Offset(-inner, 0f), Offset(inner, 0f), Offset(0f, inner)).forEach { end ->
+                    drawLine(colors.padStickKnobStroke, center, center + end, strokeWidth = rim * 0.6f)
+                }
+                drawCircle(color = colors.padStickKnobFill, radius = radius * 0.24f)
+                drawCircle(color = colors.padStickKnobStroke, radius = radius * 0.24f, style = Stroke(line))
+                // Penanda posisi jam 12 supaya putarannya terlihat.
+                drawCircle(colors.primaryBright, radius = rim * 0.35f, center = center + Offset(0f, -radius + rim / 2f))
+            }
+        }
     }
 }
 
