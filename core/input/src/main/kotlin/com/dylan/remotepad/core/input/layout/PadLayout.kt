@@ -34,6 +34,12 @@ enum class StickMode {
      * seperti [FIXED]. Area sentuhnya persegi panjang dan digambar di lapisan paling belakang.
      */
     SWIPE,
+
+    /**
+     * Seperti mouse: gerak jari ditabung lalu dikuras menjadi analog kanan, jadi flick cepat
+     * tetap berputar sampai tabungannya habis. Hanya untuk STICK_RIGHT; areanya seperti SWIPE.
+     */
+    MOUSE_LIKE,
 }
 
 /**
@@ -209,6 +215,15 @@ data class PadControlParams(
 
     /** Pindah saat ditekan (menetap) atau selama ditahan (kembali saat dilepas). */
     val switchTrigger: SwitchTrigger = SwitchTrigger.PRESS,
+
+    /** MOUSE_LIKE: dorongan minimum analog untuk melewati deadzone game (0..0.4). */
+    val antiDeadZone: Float = 0.12f,
+
+    /** MOUSE_LIKE: tabungan gerak maksimum; 1.0 = satu detik dorongan penuh pada drain speed 1. */
+    val mouseQueueMax: Float = 3f,
+
+    /** MOUSE_LIKE: laju menguras tabungan (0.25..3). Lebih besar = putaran lebih cepat selesai. */
+    val mouseDrainSpeed: Float = 1f,
 ) {
     /** 夾到合法範圍；解析外部 JSON 後一律走一次。 */
     fun sanitized(): PadControlParams = copy(
@@ -219,6 +234,9 @@ data class PadControlParams(
         centerDeadZone = centerDeadZone.coerceIn(0f, 0.6f),
         pressureBase = pressureBase.coerceIn(0.1f, 1f),
         turboHz = turboHz.coerceIn(1, 20),
+        antiDeadZone = antiDeadZone.coerceIn(0f, 0.4f),
+        mouseQueueMax = mouseQueueMax.coerceIn(0.5f, 8f),
+        mouseDrainSpeed = mouseDrainSpeed.coerceIn(0.25f, 3f),
     )
 }
 
@@ -238,9 +256,14 @@ data class PadControlSpec(
     val visible: Boolean = true,
     val params: PadControlParams = PadControlParams(),
 ) {
-    /** STICK_RIGHT dengan [StickMode.SWIPE]: area geser kamera, bukan joystick bulat. */
+    /** STICK_RIGHT dengan SWIPE atau MOUSE_LIKE: area geser kamera, bukan joystick bulat. */
     val isSwipeZone: Boolean
-        get() = kind == PadControlKind.STICK_RIGHT && params.stickMode == StickMode.SWIPE
+        get() = kind == PadControlKind.STICK_RIGHT &&
+            (params.stickMode == StickMode.SWIPE || params.stickMode == StickMode.MOUSE_LIKE)
+
+    /** Area geser dengan mode [StickMode.MOUSE_LIKE]. */
+    val isMouseZone: Boolean
+        get() = kind == PadControlKind.STICK_RIGHT && params.stickMode == StickMode.MOUSE_LIKE
 
     /** Opasitas minimum; area SWIPE boleh 0.0 (tak terlihat tapi tetap menerima sentuhan). */
     val minOpacity: Float get() = if (isSwipeZone) 0f else MIN_OPACITY
