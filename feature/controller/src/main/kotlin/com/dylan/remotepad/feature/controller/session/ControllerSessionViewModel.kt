@@ -720,6 +720,11 @@ class ControllerSessionViewModel @Inject constructor(
         viewModelScope.launch { runCatching { remote?.close() } }
     }
 
+    /** App di-pause: lepas semua input layar supaya kamera tidak nyangkut berputar. */
+    fun releaseTouches() {
+        engine?.reset(SystemClock.uptimeMillis())
+    }
+
     override fun onCleared() {
         close()
         super.onCleared()
