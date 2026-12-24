@@ -411,7 +411,7 @@ private fun SwipeZoneView(spec: PadControlSpec, pressed: Boolean, editorMode: Bo
             contentAlignment = Alignment.Center,
         ) {
             Text(
-                text = "SWIPE",
+                text = if (spec.isMouseZone) "MOUSE" else "SWIPE",
                 style = RemotePadTheme.type.label.localized(),
                 color = colors.text.copy(alpha = 0.8f),
                 maxLines = 1,
