@@ -345,7 +345,13 @@ fun LayoutEditorScreen(
 }
 
 /** Pilihan tombol untuk dialog "Tambah tombol": label singkat di layar, nama, dan bit tombolnya. */
-private class ComboChoice(val label: String, val name: String, val mask: Int)
+private class ComboChoice(
+    val label: String,
+    val name: String,
+    val mask: Int,
+    val l2: Boolean = false,
+    val r2: Boolean = false,
+)
 
 private val comboChoices: List<ComboChoice> = listOf(
     ComboChoice("X", "Cross", ControllerButton.CROSS),
@@ -354,6 +360,8 @@ private val comboChoices: List<ComboChoice> = listOf(
     ComboChoice("TRI", "Triangle", ControllerButton.PYRAMID),
     ComboChoice("L1", "Bahu kiri", ControllerButton.L1),
     ComboChoice("R1", "Bahu kanan", ControllerButton.R1),
+    ComboChoice("L2", "Pelatuk kiri", 0, l2 = true),
+    ComboChoice("R2", "Pelatuk kanan", 0, r2 = true),
     ComboChoice("L3", "Tekan joystick kiri", ControllerButton.L3),
     ComboChoice("R3", "Tekan joystick kanan", ControllerButton.R3),
     ComboChoice("OPT", "Options", ControllerButton.OPTIONS),
@@ -373,7 +381,7 @@ private val comboChoices: List<ComboChoice> = listOf(
  * atau ketuk tombol yang sama dua kali untuk menambah satu tombol saja.
  */
 @Composable
-private fun ComboDialog(onAdd: (Int, String) -> Unit, onDismiss: () -> Unit) {
+private fun ComboDialog(onAdd: (Int, String, Boolean, Boolean) -> Unit, onDismiss: () -> Unit) {
     var first by remember { mutableStateOf<Int?>(null) }
     val firstChoice = first?.let { comboChoices[it] }
     RpDialog(
@@ -385,7 +393,7 @@ private fun ComboDialog(onAdd: (Int, String) -> Unit, onDismiss: () -> Unit) {
         },
         confirmText = "Tambah",
         onConfirm = {
-            if (firstChoice == null) onDismiss() else onAdd(firstChoice.mask, firstChoice.label)
+            if (firstChoice == null) onDismiss() else onAdd(firstChoice.mask, firstChoice.label, firstChoice.l2, firstChoice.r2)
         },
         onDismissRequest = onDismiss,
         dismissText = "Batal",
@@ -404,10 +412,15 @@ private fun ComboDialog(onAdd: (Int, String) -> Unit, onDismiss: () -> Unit) {
                             val f = first
                             when {
                                 f == null -> first = index
-                                f == index -> onAdd(choice.mask, choice.label)
+                                f == index -> onAdd(choice.mask, choice.label, choice.l2, choice.r2)
                                 else -> {
                                     val a = comboChoices[f]
-                                    onAdd(a.mask or choice.mask, a.label + "+" + choice.label)
+                                    onAdd(
+                                        a.mask or choice.mask,
+                                        a.label + "+" + choice.label,
+                                        a.l2 || choice.l2,
+                                        a.r2 || choice.r2,
+                                    )
                                 }
                             }
                         },
