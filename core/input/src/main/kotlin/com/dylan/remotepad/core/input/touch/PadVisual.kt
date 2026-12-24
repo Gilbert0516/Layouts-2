@@ -31,6 +31,8 @@ data class PadVisual(
      * 所以畫布要畫什麼看這裡：引擎每次組合輸出都把當下的模式一起帶出來。
      */
     val toggleModes: Map<Int, StickDpadMode> = emptyMap(),
+    /** Indeks setir yang sedang dipegang → sudut putar (derajat, positif = searah jarum jam). */
+    val steerAngles: Map<Int, Float> = emptyMap(),
 ) {
     companion object {
         val Empty: PadVisual = PadVisual()
