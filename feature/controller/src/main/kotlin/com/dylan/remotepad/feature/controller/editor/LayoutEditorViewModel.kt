@@ -211,9 +211,9 @@ class LayoutEditorViewModel @Inject constructor(
     fun setComboDialogOpen(open: Boolean) = _uiState.update { it.copy(comboDialogOpen = open) }
 
     /** Tambah tombol baru (satu tombol = tombol tambahan, beberapa = kombinasi) di tengah layar. */
-    fun addCombo(mask: Int, label: String) {
+    fun addCombo(mask: Int, label: String, l2: Boolean = false, r2: Boolean = false) {
         val layout = _uiState.value.layout ?: return
-        if (mask == 0 && label.isBlank()) return
+        if (mask == 0 && !l2 && !r2 && label.isBlank()) return
         val spec = PadControlSpec(
             kind = PadControlKind.COMBO,
             centerX = 0.5f,
@@ -223,6 +223,8 @@ class LayoutEditorViewModel @Inject constructor(
                 comboMask = mask,
                 comboLabel = label,
                 comboId = UUID.randomUUID().toString().replace("-", "").take(8),
+                comboL2 = l2,
+                comboR2 = r2,
             ),
         )
         val edited = layout.copy(controls = layout.controls + spec)
