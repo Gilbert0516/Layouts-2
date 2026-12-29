@@ -220,6 +220,11 @@ data class PadControlParams(
     /** Khusus COMBO: teks di tombol, misalnya "L1+R1". */
     val comboLabel: String = "",
 
+    /** Jeda (ms) sebelum tombol susulan COMBO ditekan. */
+    val comboStaggerMs: Long = 40L,
+    /** Lama minimal (ms) COMBO ditahan saat diketuk. */
+    val comboHoldMs: Long = 150L,
+
     /** Khusus COMBO: id unik untuk menyimpan gambar kustomnya. */
     val comboId: String = "",
 
@@ -258,6 +263,8 @@ data class PadControlParams(
 ) {
     /** 夾到合法範圍；解析外部 JSON 後一律走一次。 */
     fun sanitized(): PadControlParams = copy(
+        comboStaggerMs = comboStaggerMs.coerceIn(0L, 1000L),
+        comboHoldMs = comboHoldMs.coerceIn(0L, 3000L),
         deadZone = deadZone.coerceIn(0f, 0.9f),
         sensitivity = sensitivity.coerceIn(0.25f, 20f),
         widthRatio = widthRatio.coerceIn(0f, 8f),
