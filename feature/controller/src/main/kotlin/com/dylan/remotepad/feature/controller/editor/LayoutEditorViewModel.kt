@@ -184,6 +184,10 @@ class LayoutEditorViewModel @Inject constructor(
     }
 
     /** Pindahkan area SWIPE ke separuh kanan layar dengan ukuran bawaan. */
+    fun setComboTiming(staggerMs: Long, holdMs: Long) = editSelected { spec, _ ->
+        spec.copy(params = spec.params.copy(comboStaggerMs = staggerMs, comboHoldMs = holdMs))
+    }
+
     fun setSkin(id: String) = editSelected { spec, _ -> spec.copy(params = spec.params.copy(skinId = id)) }
 
     fun fillSwipeRightHalf() = editSelected { spec, safe ->
