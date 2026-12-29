@@ -376,7 +376,7 @@ class VirtualPadEngine(
             !spec.params.turbo &&
             (spec.effectiveMask != 0 || spec.params.comboL2 || spec.params.comboR2)
         ) {
-            val untilMs = binding.downMs + options.comboMinHoldMillis
+            val untilMs = binding.downMs + spec.params.comboHoldMs
             if (nowMs < untilMs) {
                 comboPulses += ActiveComboPulse(
                     mask = spec.effectiveMask,
@@ -429,7 +429,7 @@ class VirtualPadEngine(
         for (binding in bindings.values) {
             if (binding.inert || binding.detached) continue
             val spec = controls.getOrNull(binding.controlIndex) ?: continue
-            if (spec.kind == PadControlKind.COMBO && nowMs - binding.downMs <= options.comboStaggerMillis + 100L) {
+            if (spec.kind == PadControlKind.COMBO && nowMs - binding.downMs <= spec.params.comboStaggerMs + 100L) {
                 changed = true
             }
         }
@@ -478,4 +478,4 @@ class VirtualPadEngine(
             releaseSwitch(binding)
         }
         publish(nowMs)
-        flushSwitch
+        flushSwitches(
